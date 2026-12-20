@@ -9307,6 +9307,11 @@ window.CRONO = {
       "titulo": "Ashley Ekins, «The Armistice of 11 November 1918», Australian War Memorial",
       "url": "https://wm.awm.gov.au/read/armistice",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (en): Armistice of 11 November 1918",
+      "url": "https://en.wikipedia.org/wiki/Armistice_of_11_November_1918",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -9328,34 +9333,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Cómo se llegó",
-     "nivel": "hecho",
-     "texto": "El 29 de septiembre de 1918 el mando alemán comunicó al káiser que la situación era desesperada; Ludendorff pidió un alto el fuego inmediato y aceptar los Catorce Puntos con un gobierno parlamentario, lo que cargaba la capitulación sobre los partidos. Maximiliano de Baden fue nombrado canciller el 3 de octubre para negociar. Francia, Gran Bretaña e Italia se resistían a aceptar los puntos de Wilson. La delegación de Matthias Erzberger partió el 6 de noviembre; el 9 abdicó el káiser y Ebert, nuevo canciller, ordenó firmar."
+     "titulo": "Alemania se queda sin salida",
+     "cuando": "agosto – septiembre de 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde la batalla de Amiens, en agosto de 1918, el ejército alemán retrocedía ante la ofensiva aliada. El bloqueo provocaba escasez de alimentos y descontento, faltaban hombres por las bajas, el hambre y la gripe, y los aliados de Alemania se hundían: Bulgaria firmó su armisticio el 29 de septiembre. Ese día el mando supremo comunicó al káiser que la situación era desesperada y Ludendorff exigió pedir un alto el fuego inmediato."
+      }
+     ]
     },
     {
-     "titulo": "La firma y las condiciones",
-     "nivel": "hecho",
-     "texto": "Se firmó cerca de Compiègne a las 5:45 y entró en vigor a las 11:00 del 11 de noviembre. Los términos, escritos en gran parte por Foch, incluían retirada tras el Rin, ocupación de Renania, entrega de material, liberación de prisioneros, posibles reparaciones y la prolongación del bloqueo naval. No fue formalmente una rendición."
+     "titulo": "Las notas a Wilson y la revolución",
+     "cuando": "3 de octubre – 9 de noviembre de 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Maximiliano de Baden fue nombrado canciller el 3 de octubre y el día 5 pidió al presidente Wilson negociar sobre la base de sus Catorce Puntos. Wilson exigió evacuar los territorios ocupados, parar la guerra submarina y la abdicación del káiser. Franceses, británicos e italianos no querían atarse a los puntos de Wilson.\n\nEl motín de la flota se convirtió en revolución en toda Alemania. El 9 de noviembre se anunció la abdicación, se proclamó la república y el socialdemócrata Ebert asumió la cancillería."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien resume que Alemania, vencida y acosada por la revolución, pidió un armisticio y sus enemigos se lo concedieron."
+      }
+     ]
+    },
+    {
+     "titulo": "Compiègne",
+     "cuando": "8 – 11 de noviembre de 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La delegación alemana, encabezada por el político civil Matthias Erzberger, llegó el 8 de noviembre al tren del mariscal Foch en el bosque de Compiègne y recibió 72 horas para aceptar. Apenas hubo negociación. Hindenburg pidió firmar aunque las condiciones no mejorasen.\n\nSe acordó a las 5:00 del día 11 (las firmas se sitúan, según la fuente, entre las 5:00 y las 5:45) y entró en vigor a las 11:00. Se combatió hasta el último momento: ese día murieron 2738 hombres."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien fecha el 11 de noviembre la llegada a Foch de la petición alemana. No encaja con la secuencia documentada: la petición salió a comienzos de octubre y el 11 fue la firma."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué se impuso: armas, dinero y territorio",
+     "cuando": "11 de noviembre de 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las condiciones, redactadas en gran parte por Foch, obligaban a evacuar lo ocupado y Alsacia-Lorena, entregar artillería, aviones, submarinos, locomotoras y vagones, permitir la ocupación de Renania a costa de Alemania, renunciar al tratado de Brest-Litovsk, devolver los bienes saqueados y aceptar futuras reparaciones. El bloqueo naval continuaba. Formalmente no fue una rendición."
+      }
+     ]
     },
     {
      "titulo": "Después",
-     "nivel": "hecho",
-     "texto": "La paz no llegó hasta el Tratado de Versalles, firmado en junio de 1919. La dureza de las condiciones alimentó el nacionalismo y a Hitler."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra dice que Alemania, derrotada y asediada por la revolución, pidió un armisticio que sus enemigos aceptaron, y que Foch recibió la petición el 11 de noviembre."
-    },
-    {
-     "titulo": "Los tres días de Compiègne",
-     "nivel": "hecho",
-     "texto": "En la tarde del 7 de noviembre una delegación alemana cruzó el frente y, antes del amanecer, subió a un tren que la llevó a un apartadero en el bosque de Compiègne. Durante tres días los alemanes intentaron negociar; los mandos franceses y británicos exigieron el desarme completo. El 11 de noviembre a las 5:10 la delegación firmó y a las 11:00 callaron los cañones tras 1.567 días de guerra continua. Los aliados de Alemania habían caído antes: Bulgaria el 29 de septiembre, Turquía el 30 de octubre y Austria-Hungría el 3 de noviembre; el 10 de noviembre abdicó el káiser y huyó a Holanda."
+     "cuando": "1918 – 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El armisticio se prorrogó tres veces. El Tratado de Versalles se firmó el 28 de junio de 1919 y entró en vigor el 10 de enero de 1920. El alto mando alemán desvió la culpa de la capitulación hacia los socialistas y otros civiles; la derecha la cargó sobre la República de Weimar, lo que contribuyó a su inestabilidad."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La petición alemana consta, pero se inició semanas antes; el 11 fue la firma. Discrepa la hora: 5:10 en el Australian War Memorial y 5:45 en la ficha. Falta una historia académica de las negociaciones."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No está fijada la hora exacta de las firmas. Los mandos aliados discrepaban sobre la dureza de las condiciones: Haig pedía moderación porque Alemania no estaba militarmente rota, y queda abierto qué habría pasado con condiciones más suaves o seguir combatiendo."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -11079,12 +11121,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Atentado de Sarajevo",
       "url": "https://es.wikipedia.org/wiki/Atentado_de_Sarajevo",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "«Gavrilo Princip», Encyclopaedia Britannica",
       "url": "https://www.britannica.com/biography/Gavrilo-Princip",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (en): Assassination of Franz Ferdinand",
+      "url": "https://en.wikipedia.org/wiki/Assassination_of_Franz_Ferdinand",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -11098,34 +11145,75 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
+     "titulo": "Antecedentes",
+     "cuando": "1878 – 1913",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Tratado de Berlín de 1878 dio a Austria-Hungría la administración de Bosnia, que anexionó en 1908 contra la protesta de Serbia. La dinastía llegada al trono serbio en 1903 era más nacionalista y cercana a Rusia, y las guerras balcánicas de 1912-1913 agrandaron el reino."
+      }
+     ]
+    },
+    {
      "titulo": "La conspiración",
-     "nivel": "hecho",
-     "texto": "El 28 de junio de 1914 jóvenes de la Joven Bosnia atentaron en Sarajevo contra el archiduque Francisco Fernando. Detrás estaban Dimitrijević, jefe del espionaje serbio, el mayor Tankosić y el agente Malobabić. Tankosić entrenó a los ejecutores y les dio bombas, pistolas, dinero, cianuro y un mapa; Malobabić facilitó la ruta clandestina. El alcance completo de la conspiración no está aclarado."
+     "cuando": "finales de 1913 – junio de 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Sarajevo, Danilo Ilić, de la Joven Bosnia, reclutó a un grupo de jóvenes; en Belgrado, Gavrilo Princip, Nedeljko Čabrinović y Trifko Grabež llegaron, por el exguerrillero Milan Ciganović, al mayor Vojislav Tankosić, de la Mano Negra. Este les dio bombas, pistolas, dinero, cianuro, un mapa y entrenamiento. Cruzaron la frontera a finales de mayo y principios de junio con ayuda de agentes de la Narodna Odbrana y de oficiales fronterizos serbios. Detrás estaba también Apis, jefe de la inteligencia militar serbia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha sostenido que el ejecutor pertenecía a una «Joven Serbia» contada entre las organizaciones de Mazzini. El grupo era la Joven Bosnia; Mazzini había muerto en 1872."
+      }
+     ]
     },
     {
      "titulo": "El día",
-     "nivel": "hecho",
-     "texto": "Al paso de la comitiva varios conjurados no actuaron y Čabrinović lanzó una bomba que falló su objetivo. Más tarde el coche se detuvo para dar marcha atrás, el motor se paró y Princip disparó dos veces a quemarropa con una pistola FN Modelo 1910, matando al archiduque y a su esposa Sofía."
+     "cuando": "28 de junio de 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dos conjurados no actuaron al pasar la comitiva. Čabrinović lanzó una bomba que rebotó en el coche del archiduque y estalló bajo el siguiente, con una veintena de heridos; fue detenido. Tras la recepción en el ayuntamiento, Francisco Fernando quiso visitar a los heridos en el hospital. Nadie avisó al chófer del nuevo recorrido, giró por error y, al maniobrar, el motor se paró junto a Princip, que disparó dos veces con una pistola FN Modelo 1910. Murieron el archiduque y su esposa Sofía. Princip declaró que no quería matar a Sofía, sino apuntar al general Potiorek."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "El relato de que la pareja salió ilesa de un primer ataque con bombas atribuido a la Mano Negra, que hirió a otros del cortejo, y murió después al detenerse el coche camino del hospital coincide en lo esencial; quienes lanzaron la bomba eran del grupo que la Mano Negra había armado."
+      }
+     ]
     },
     {
-     "titulo": "Juicios y consecuencias",
-     "nivel": "hecho",
-     "texto": "Los apresados en Bosnia fueron juzgados en Sarajevo en octubre de 1914; los oficiales serbios, por un tribunal serbio en Salónica en 1916-1917, que acabó con tres ejecutados. El atentado desencadenó la crisis que llevó a la guerra."
+     "titulo": "Juicios",
+     "cuando": "1914 – 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En octubre de 1914 el tribunal de Sarajevo dio por probado que la Narodna Odbrana y círculos del espionaje militar serbio habían colaborado. Los menores de 20 años no podían ser ejecutados: Princip recibió veinte años y murió de tuberculosis en Theresienstadt el 28 de abril de 1918. En Salónica, en 1917, el Gobierno serbio juzgó a Apis y los suyos por cargos falsos ajenos a Sarajevo; Apis fue ejecutado. El Tribunal Supremo de Serbia los absolvió en 1953."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que el proceso de Salónica fue la ocasión del regente para librarse de la camarilla de Apis, en plenos tanteos de paz con Austria. El primer ministro Pašić escribió que Apis había admitido ordenar el asesinato."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra sostiene que el ejecutor pertenecía a la «Joven Serbia», una organización mazziniana, que la bomba hirió a otros del cortejo y que Princip disparó cuando el coche se detuvo."
-    },
-    {
-     "titulo": "Quién lo preparó",
-     "nivel": "hecho",
-     "texto": "Según Britannica, Princip, serbobosnio nacido en Obljaj el 25 de julio de 1894, fue adiestrado en el terrorismo por la sociedad secreta serbia Mano Negra (Ujedinjenje ili Smrt, «Unión o Muerte»). El 28 de junio de 1914 esperó el cortejo con otros cinco revolucionarios; Čabrinović lanzó una bomba que rebotó en el coche del archiduque y estalló bajo el vehículo siguiente, y más tarde, camino del hospital, Princip disparó contra Francisco Fernando y Sofía. Declaró que apuntaba al general Potiorek. Fue condenado el 28 de octubre de 1914 a veinte años, el máximo por ser menor el día del crimen, y murió de tuberculosis en Theresienstadt el 28 de abril de 1918."
+     "titulo": "De Sarajevo a la guerra",
+     "cuando": "julio de 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hubo disturbios antiserbios. Austria-Hungría, tras asegurarse el apoyo de Alemania, envió un ultimátum; Serbia, respaldada por Rusia, aceptó unos puntos y eludió o rechazó otros. El 28 de julio Austria-Hungría declaró la guerra, y las alianzas arrastraron a las demás potencias."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El relato del día coincide. Britannica no usa el nombre «Joven Bosnia» para el grupo y atribuye el entrenamiento a la Mano Negra; la ficha mantiene la filiación política y anota la doble conexión. Tampoco confirma la pistola FN, el calado del coche ni la declaración de guerra del 28 de julio, que sí da.\n\nAbierto: cuánto sabía el gobierno serbio."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No está aclarado cuánto sabía el Gobierno serbio. Un ministro afirmó después que Pašić conoció el plan a finales de mayo y que se habló de él en el gabinete; Serbia lo negó, y el aviso que habría llegado a Viena fue, como mucho, vago. Tampoco está claro el papel de Rusia: Apis dijo que su agregado militar prometió protección, él lo negó, y hay indicios discutidos de que Rusia sabía algo antes."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -20647,7 +20735,17 @@ window.CRONO = {
      {
       "titulo": "Freemasonry.bcy.ca: Russian masons",
       "url": "https://www.freemasonry.bcy.ca/texts/russia/russian_masons.html",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Grand Orient of Russia's Peoples",
+      "url": "https://en.wikipedia.org/wiki/Grand_Orient_of_Russia's_Peoples",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): History of Freemasonry in Russia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Freemasonry_in_Russia",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -20685,23 +20783,63 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "La masonería en Rusia",
-     "nivel": "hecho",
-     "texto": "Prohibida en 1822 por Alejandro I, la masonería volvió a ser posible tras la revolución de 1905, cuando antiguos exiliados ligados a obediencias francesas abrieron logias. En 1912 se separó el Gran Oriente de los Pueblos de Rusia, una organización mixta y muy política, de unos 400 miembros, en la que destacaban los demócratas constitucionales. Kérenski fue su secretario general desde 1916 hasta julio de 1917, y la mayoría de sus miembros estuvo ligada al Gobierno Provisional."
+     "cuando": "1822 – 1912",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Alejandro I prohibió las logias en 1822. Tras la revolución de 1905 volvieron a ser posibles, y antiguos exiliados ligados a obediencias francesas las abrieron en San Petersburgo y Moscú. De ellas surgió en 1912 el Gran Oriente de los Pueblos de Rusia, separado de la masonería extranjera, mixto y muy político, con unos 400 miembros entre los que destacaban los demócratas constitucionales."
+      }
+     ]
     },
     {
-     "titulo": "Los bolcheviques contra la masonería",
-     "nivel": "hecho",
-     "texto": "Tras la Revolución de Octubre la masonería se prohibió y muchos masones huyeron a Berlín y Francia. En la guerra civil se la consideraba aliada de los blancos. El IV Congreso de la Internacional Comunista, en Moscú en 1922, ordenó a todos los militantes romper con ella por incompatible."
+     "titulo": "Masones en el poder de febrero",
+     "cuando": "1916 – octubre de 1917",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La mayoría de sus miembros estuvo ligada al Gobierno Provisional nacido de la Revolución de Febrero. Aleksandr Kérenski fue secretario general de la organización de 1916 a julio de 1917."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que muchos bolcheviques eran masones, entre ellos Lenin y Trotski, y que antes de octubre de 1917 Zinóviev, Kámenev y Trotski visitaron una logia de San Petersburgo. Se añade que Lenin, Zinóviev, Radek y Sverdlov pertenecían a una logia llamada «Naybrit», cosa que se da por confirmada por especialistas en ella."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra dice que muchos bolcheviques, además de Lenin y Trotski, eran masones: un documento del KGB incluiría a Lunacharski en el Gran Oriente de Francia, y Lenin, Zinóviev, Radek y Sverdlov pertenecerían a una logia «Naybrit»."
+     "titulo": "Los bolcheviques contra las logias",
+     "cuando": "1917 – 1922",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la Revolución de Octubre la masonería se prohibió y muchos masones huyeron a Berlín y Francia. En la guerra civil se la tenía por aliada de los blancos. En 1922 el IV Congreso de la Internacional Comunista, reunido en Moscú, ordenó a los militantes romper todo vínculo con ella por incompatible."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha afirmado también que en ese congreso Trotski señaló como masones a Zinóviev, Radek y Bujarin."
+      }
+     ]
+    },
+    {
+     "titulo": "Las listas posteriores",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Una página masónica reproduce, como apéndice y avisando de que no ha verificado sus afirmaciones, una lista tomada de autores rusos no masones. En ella Anatoli Lunacharski, comisario de Educación, aparece en el Gran Oriente de Francia; de Trotski se cita el testimonio de Nina Berberova según el cual fue masón unos meses a los 17 años; y de Lenin se dice que supuestamente frecuentó una logia parisina."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores afirman que un documento del archivo del KGB, hallado por un historiador, incluye a Lunacharski en el Gran Oriente de Francia."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La masonería rusa documentada estaba sobre todo con el Gobierno Provisional que los bolcheviques derribaron. La orden de 1922 muestra que había algo que prohibir entre militantes, pero no dice quiénes. En lo leído no aparecen la logia ni los nombres que cita el autor."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La masonería rusa documentada estaba sobre todo con el gobierno que los bolcheviques derribaron. La orden de 1922 indica que había militantes a quienes prohibírsela, pero no dice quiénes. Las menciones a Lunacharski, Trotski y Lenin no están verificadas; en las fuentes leídas no aparecen la logia «Naybrit» ni respaldo para Zinóviev, Radek, Bujarin, Kámenev o Sverdlov."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -29877,7 +30015,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Checa",
       "url": "https://es.wikipedia.org/wiki/Checa",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Cheka",
+      "url": "https://en.wikipedia.org/wiki/Cheka",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Félix Dzerzhinski",
+      "url": "https://es.wikipedia.org/wiki/F%C3%A9lix_Dzerzhinski",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Felix Dzerzhinsky",
+      "url": "https://en.wikipedia.org/wiki/Felix_Dzerzhinsky",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -29895,24 +30048,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
+     "titulo": "El jefe",
+     "cuando": "1877 – 1917",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Félix Dzerzhinski nació en 1877 en una finca cerca de Ivianets, en la actual Bielorrusia, en una familia polaca de la baja nobleza. Se crio en un catolicismo intenso y de niño quiso ser sacerdote; a los diecisiete años dejó la fe al entrar en un círculo marxista. Pasó once años en prisiones y destierros del zarismo, se unió a los bolcheviques en 1917 y participó en la preparación de la Revolución de Octubre."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo retrata como un católico fanático y admirador de los jesuitas que llegó a querer entrar en la orden."
+      }
+     ]
+    },
+    {
      "titulo": "Creación",
-     "nivel": "hecho",
-     "texto": "La Comisión Extraordinaria Panrusa contra la contrarrevolución y el sabotaje, la Checa, se creó el 20 de diciembre de 1917 bajo Félix Dzerzhinski. Fue la primera policía política soviética; sucedió a la Ojrana zarista, cuya organización imitó, con el cometido de suprimir todo acto contrarrevolucionario."
+     "cuando": "diciembre de 1917",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 20 de diciembre de 1917 el Consejo de Comisarios del Pueblo creó la Comisión Extraordinaria para combatir la contrarrevolución y el sabotaje, la Checa, con Dzerzhinski al frente. Tomaba el relevo de los órganos de emergencia de la revolución y emuló la organización interna de la Ojrana zarista. Empezó con unos 40 funcionarios."
+      }
+     ]
     },
     {
-     "titulo": "Cambios y herencia",
-     "nivel": "hecho",
-     "texto": "En agosto de 1918 añadió a sus competencias la especulación y el abuso de cargo. Creó secciones en ciudades como Petrogrado y tuvo tropas propias. En febrero de 1922 la sustituyó el directorio político del NKVD; sus agentes siguieron llamándose chekistas y el organismo heredero actual es el FSB. El nombre se aplicó en otros países, como a las «checas» parapoliciales de la guerra civil española, con detenciones, torturas y ejecuciones sumarias. Las cifras de ejecutados que dieron sus responsables las discute el historiador Melgunov."
+     "titulo": "Terror Rojo",
+     "cuando": "1918 – 1921",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En abril de 1918 asaltó los centros anarquistas de Moscú, con unos 500 detenidos y decenas de muertos. Tras el atentado contra Lenin y los asesinatos de dirigentes bolcheviques en el verano de 1918 se generalizaron la toma de rehenes y las ejecuciones sin juicio, y los socialrevolucionarios de izquierda fueron apartados de la policía. Extendió comisiones por provincias, ferrocarriles y ejército, y en 1921 sus tropas sumaban al menos 200 000 hombres.\n\nLas cifras de ejecutados varían mucho. Martin Latsis, lugarteniente de Dzerzhinski, dio 12 733 para 1918-1920; los historiadores las consideran muy inferiores a las reales, y William H. Chamberlin estimó unas 50 000 como cifra probablemente moderada."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra señala que la fundó y dirigió Dzerzhinski, católico fanático y admirador de los jesuitas que quiso entrar en la orden."
+     "titulo": "Herencia",
+     "cuando": "1922 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En febrero de 1922 la sustituyó el GPU, todavía bajo Dzerzhinski, que murió en 1926. A los agentes soviéticos se les siguió llamando chekistas, y el organismo heredero es hoy el FSB. El nombre pasó a otros países: en la guerra civil española se llamó «checas» a locales donde se detenía, torturaba y ejecutaba sin garantías."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La fundación y la jefatura constan. Sobre la religiosidad, la biografía de Dzerzhinski confirma que de niño quiso ser sacerdote y que dejó la fe a los diecisiete años; no menciona a los jesuitas."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La fundación, la jefatura y la religiosidad juvenil de Dzerzhinski constan. En las biografías leídas no aparece admiración por los jesuitas ni intención de ingresar en la orden. El número total de víctimas sigue sin consenso."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -32816,7 +33002,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Committee on Public Information",
       "url": "https://en.wikipedia.org/wiki/Committee_on_Public_Information",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "National Archives: Records of the Committee on Public Information",
@@ -32835,29 +33021,61 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Creación",
-     "nivel": "hecho",
-     "texto": "Wilson lo creó por orden ejecutiva el 13 de abril de 1917 para ganar a la opinión pública, sobre todo interior, para la guerra. Lo presidió el periodista George Creel, con los secretarios de Estado, Guerra y Marina como miembros natos. Fue la primera oficina estatal de propaganda de EE. UU. y duró hasta junio de 1919."
+     "titulo": "Antecedentes",
+     "cuando": "1916 – 1917",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En noviembre de 1916 Wilson ganó la reelección con el lema de que había mantenido al país fuera de la guerra, y gran parte de la población veía el conflicto con apatía. Al entrar en él en abril de 1917, el periodista George Creel le propuso un organismo para coordinar lo que llamaba propagación de la fe. Walter Lippmann, periodista y consejero del presidente, también había abogado ante él por un comité de propaganda favorable a la guerra."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que fueron Edward Bernays y Lippmann quienes llevaron a Wilson a crearlo."
+      }
+     ]
     },
     {
-     "titulo": "Métodos",
-     "nivel": "hecho",
-     "texto": "Unos 75.000 voluntarios, los «hombres de cuatro minutos», daban discursos en cines y lugares públicos; produjo carteles como el del Tío Sam de Flagg, películas, noticiarios, folletos y un diario oficial, y colaboró con Correos para censurar material contrario a la guerra."
+     "titulo": "Creación y métodos",
+     "cuando": "abril de 1917 – 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Wilson lo creó por orden ejecutiva el 13 de abril de 1917, presidido por Creel y con los secretarios de Estado, Guerra y Marina como miembros natos. Fue la primera oficina estatal de propaganda de EE. UU. Unos 75 000 voluntarios, los «hombres de cuatro minutos», daban discursos breves en cines, iglesias y sindicatos. Difundió carteles como el del Tío Sam de James M. Flagg, películas, folletos y un diario oficial, y colaboró con Correos para censurar material contrario a la guerra. Con el tiempo pasó de defender la causa con datos a alimentar el odio al alemán."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores ven en él el laboratorio donde se ensayaron las técnicas de fabricación de opinión."
+      }
+     ]
     },
     {
-     "titulo": "Quiénes y críticas",
-     "nivel": "hecho",
-     "texto": "Edward Bernays dirigió su servicio de noticias para Latinoamérica. Walter Lippmann, asesor de Wilson, abogó por crear el comité y estuvo ligado a su propaganda en Europa, que después criticó. Se le ha descrito como una campaña de manipulación disfrazada de periodismo, con atrocidades alemanas inventadas."
+     "titulo": "Dinero, control y fuera de EE. UU.",
+     "cuando": "1917 – 1919",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dependía de fondos que aprobaba el Congreso. Tuvo oficinas en nueve países; Bernays dirigió su servicio de noticias para Latinoamérica. Creel usó las misiones en el exterior para ganarse a congresistas, enviando a amigos suyos a Europa, y la venta en exclusiva de fotografías del frente le valió críticas. Se le descubrieron exageraciones, como el anuncio de submarinos alemanes hundidos o fotos engañosas de aviones estadounidenses, y la prensa llegó a llamarlo comité de desinformación."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra sostiene que Bernays y Lippmann llevaron a Wilson a crearlo y que allí se ensayaron las técnicas de fabricación de opinión."
+     "titulo": "Cierre y balance",
+     "cuando": "1918 – 1940",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las actividades interiores cesaron con el armisticio y las exteriores en junio de 1919; Wilson lo abolió en agosto. Lippmann criticó después su labor en Europa, y Bernays se dedicó a teorizar sobre la propaganda en las democracias. Un informe de 1940 del Council on Foreign Relations lo calificó de la maquinaria de propaganda bélica más eficaz que se había visto. Creel negó que censurara; otros lo describen como manipulación disfrazada de periodismo, con atrocidades inventadas."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La influencia de Lippmann en su creación y la participación de Bernays constan. En lo leído no aparece que Bernays impulsara la creación."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La influencia de Lippmann en su creación y la participación de Bernays constan. En lo leído no aparece que Bernays impulsara la creación. Creel aseguraba que el comité desmentía atrocidades falsas, lo que choca con las críticas."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -42208,6 +42426,26 @@ window.CRONO = {
       "titulo": "Wikipedia: Imperio otomano",
       "url": "https://es.wikipedia.org/wiki/Imperio_otomano",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): Ottoman Empire",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Empire",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Russian Empire",
+      "url": "https://en.wikipedia.org/wiki/Russian_Empire",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): German Empire",
+      "url": "https://en.wikipedia.org/wiki/German_Empire",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Austria-Hungary",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -42225,24 +42463,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Austria-Hungría",
-     "nivel": "hecho",
-     "texto": "Creada en 1867 tras la derrota austriaca frente a Prusia, unía bajo un mismo Habsburgo dos Estados con parlamentos, gobiernos y tribunales propios, sin ciudadanía ni bandera comunes. Ocupaba Bosnia desde 1878 y la incorporó en 1908. Se disolvió en 1918."
+     "titulo": "Los dos más antiguos: otomanos y Románov",
+     "cuando": "siglo XIV – 1905",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Imperio otomano nació de un principado fundado hacia 1299 en Anatolia; desde Constantinopla, tomada en 1453, gobernó pueblos diversos en tres continentes. Perdió terreno desde finales del siglo XVII y en el XIX surgieron Estados nuevos en los Balcanes.\n\nEl Imperio ruso, proclamado en 1721, llegó a ocupar cerca de una sexta parte de las tierras del planeta. En 1897 tenía 126 millones de habitantes de muy distintas lenguas y era sobre todo agrario. Tras la revolución de 1905, Nicolás II permitió un parlamento, la Duma, pero conservó la autoridad última."
+      }
+     ]
     },
     {
-     "titulo": "El Imperio otomano",
-     "nivel": "hecho",
-     "texto": "Estado multiétnico gobernado por la dinastía osmanlí, que en su apogeo de los siglos XVI y XVII se extendía por tres continentes. En la Gran Guerra combatió con las Potencias Centrales."
+     "titulo": "Los dos recientes: Austria-Hungría y Alemania",
+     "cuando": "1867 – 1913",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Austria-Hungría surgió del compromiso de 1867, tras la derrota frente a Prusia: dos Estados con gobiernos propios bajo un mismo Habsburgo, con diplomacia, defensa y moneda comunes. Era la segunda potencia europea en superficie. Ocupó Bosnia en 1878 y la anexionó en 1908.\n\nEl Imperio alemán se fundó en 1871, con Prusia al frente y los Hohenzollern en el trono. En 1913 era la mayor economía del continente y la tercera del mundo. Se alió con Austria-Hungría en 1879."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra presenta el tablero de 1914 como un reparto entre cuatro imperios: Habsburgo, Románov, alemán y otomano."
+     "titulo": "El tablero de 1914",
+     "cuando": "1908 – 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1908 los Jóvenes Turcos impusieron una constitución en el Imperio otomano; tras perder en las guerras balcánicas casi todas sus tierras europeas, su comité dio un golpe en 1913. Alemania financiaba el ferrocarril de Berlín a Bagdad. Rusia, aliada de Francia desde 1894, protegía a los eslavos y ortodoxos de los Balcanes, donde chocaba con Austria.\n\nTras el atentado de Sarajevo, Austria-Hungría declaró la guerra a Serbia el 28 de julio de 1914; Rusia movilizó y Alemania le declaró la guerra. Los otomanos entraron en octubre junto a las potencias centrales."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "El mapa de 1914 se ha presentado como un reparto entre cuatro imperios: Habsburgo, Románov, alemán y otomano."
+      }
+     ]
+    },
+    {
+     "titulo": "La caída",
+     "cuando": "1917 – 1923",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Rusia, la revolución de febrero de 1917 forzó la abdicación de Nicolás II y en octubre tomaron el poder los bolcheviques, que firmaron la salida de la guerra. En 1918 la revolución de noviembre convirtió a Alemania en república y Austria-Hungría se disolvió. El Imperio otomano, derrotado, fue ocupado y repartido, con sus territorios del sur en manos británicas y francesas; la guerra de independencia de Mustafá Kemal llevó a abolir el sultanato en 1922 y a proclamar la República de Turquía en 1923."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La descripción es la habitual y coincide con la versión oficial. Hoy solo se han leído las entradas del austrohúngaro y del otomano; faltan el alemán y el ruso. Quedan fuera del recuento los imperios británico y francés, que también combatieron."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La cifra de cuatro es una forma de mirar el centro y el este de Europa: deja fuera los imperios británico y francés, que también combatieron y se repartieron parte de lo otomano."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -43116,6 +43387,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Declaración Balfour",
       "url": "https://es.wikipedia.org/wiki/Declaraci%C3%B3n_Balfour",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): Balfour Declaration",
+      "url": "https://en.wikipedia.org/wiki/Balfour_Declaration",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -43137,39 +43413,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Qué fue y qué dice",
-     "nivel": "hecho",
-     "texto": "La Declaración Balfour (2 de noviembre de 1917) fue una manifestación formal del gobierno británico, en plena Primera Guerra Mundial, de su apoyo al establecimiento de un «hogar nacional» para el pueblo judío en Palestina, entonces parte del Imperio otomano. Iba en una carta del ministro de Exteriores, Arthur James Balfour, al barón Lionel Walter Rothschild, líder de la comunidad judía británica, para trasladarla a la Federación Sionista de Gran Bretaña e Irlanda; se publicó en la prensa el 9 de noviembre. Es una sola frase de 67 palabras con cuatro cláusulas: el Gobierno «contempla con beneplácito» ese hogar nacional y hará sus mejores esfuerzos para facilitarlo, entendiéndose que no se hará nada que perjudique los derechos civiles y religiosos de las comunidades no judías existentes en Palestina ni los derechos y el estatus político de los judíos en otros países. Según la fuente, fue el primer apoyo público de una potencia mundial al sionismo. El término «hogar nacional» no tenía precedentes en el derecho internacional y era intencionalmente ambiguo respecto a un Estado judío: se evitó «Estado» por la oposición dentro del gabinete británico, aunque sus principales arquitectos consideraban que acabaría surgiendo. No se fijaron los límites de Palestina."
+     "titulo": "Antecedentes: sionismo e intereses británicos",
+     "cuando": "años 1840 – 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El apoyo político británico a una mayor presencia judía en Palestina empezó a principios de la década de 1840 con lord Palmerston y respondía a cálculos geopolíticos: Francia protegía a los católicos de la región y Rusia a los ortodoxos, y Londres carecía de protegidos propios. A ello se sumaba la simpatía evangélica por la «restauración de los judíos», con lord Shaftesbury como figura destacada.\n\nEl sionismo surgió a finales del siglo XIX frente al antisemitismo europeo. Theodor Herzl publicó «Der Judenstaat» en 1896 y fundó la Organización Sionista al año siguiente. Chaim Weizmann, instalado en el Reino Unido en 1904, se vio con Balfour y en 1914 conoció al barón Edmond de Rothschild, de la rama francesa, que había financiado las colonias agrícolas de la primera inmigración judía. En 1914 los judíos eran en torno al 7 % de la población de Palestina, entonces otomana."
+      }
+     ]
     },
     {
-     "titulo": "Antecedentes: el apoyo británico y el sionismo",
-     "nivel": "hecho",
-     "texto": "La fuente explica que el apoyo británico a una mayor presencia judía en Palestina nacía sobre todo de cálculos geopolíticos, como proteger el canal de Suez, que unía las colonias asiáticas con la metrópoli, y también de expectativas evangélicas sobre la «restauración de los judíos» defendidas por lord Shaftesbury y otros. Ese apoyo político empezó hacia 1830 con Palmerston, tras la crisis de Oriente por la ocupación de Siria y Palestina por Mehmet Alí, y buscaba una esfera de influencia frente a Francia, protectora de los católicos, y Rusia, de los ortodoxos. El sionismo surgió a finales del siglo XIX en reacción a los nacionalismos antisemitas; los pogromos rusos de 1881-1884 fortalecieron esa identidad. En 1896 Theodor Herzl publicó *Der Judenstaat*, y en 1897 fundó la Organización Sionista Mundial. Herzl murió en 1904 sin lograr apoyo internacional; entre las propuestas estuvo el Plan de Uganda (1903), que el Séptimo Congreso Sionista rechazó en 1905. Chaim Weizmann vivía en el Reino Unido desde 1904 y se reunió con Balfour en 1906; en 1914 conoció al barón Edmond de Rothschild, de la rama francesa, que había financiado las primeras colonias agrícolas judías en Palestina en los años 1880."
+     "titulo": "La guerra y las promesas cruzadas",
+     "cuando": "1914 – 1916",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gran Bretaña declaró la guerra al Imperio otomano en noviembre de 1914 y empezó a plantearse el futuro de Palestina. A comienzos de 1915 Herbert Samuel, ministro judío del gabinete, propuso anexionarla y apoyar las aspiraciones sionistas para ganar el apoyo judío en la guerra.\n\nAl mismo tiempo Londres adquiría otros compromisos. En la correspondencia con el jerife de La Meca, Husein, el alto comisario McMahon prometió reconocer la independencia árabe a cambio de una rebelión contra los turcos, que empezó en junio de 1916. Semanas antes, británicos, franceses y rusos habían firmado en secreto el acuerdo Sykes-Picot, que repartía zonas de influencia y preveía una administración internacional para Palestina."
+      }
+     ]
     },
     {
-     "titulo": "Por qué la emitió Gran Bretaña",
-     "nivel": "hecho",
-     "texto": "El proceso empezó en 1917 con una guerra estancada: las tropas estadounidenses aún no estaban desplegadas y Rusia se hallaba distraída por la agitación interna. Mark Sykes inició conversaciones formales con los dirigentes sionistas el 7 de febrero de 1917, y el 19 de junio Balfour pidió a Rothschild y a Weizmann un proyecto de declaración; otros borradores se discutieron en septiembre y octubre, con aportaciones de judíos sionistas y antisionistas, pero sin la población local de Palestina, y la emisión se autorizó el 31 de octubre. La fuente recoge las explicaciones de los historiadores: para unos pesaron la actividad de los sionistas (Leonard Stein) y para otros los intereses imperiales británicos en Oriente Medio (Mayir Vereté); Martin Kramer sostiene que el asentimiento de Francia, Estados Unidos y la Santa Sede era condición previa; otros historiadores, como James Gelvin, hablan de un «antisemitismo patricio», la sobreestimación del poder judío en Estados Unidos y Rusia. Lloyd George dio nueve motivos en sus memorias (1939), entre ellos reforzar la posición británica sobre Suez y el camino a la India, y dijo en 1937 a la Comisión Real Palestina que fue por razones de propaganda: la simpatía judía aseguraría el apoyo de los judíos estadounidenses y dificultaría a Alemania reducir sus compromisos en el frente oriental. Los británicos esperaban también que atrajera a los judíos de Alemania y de Rusia, y querían evitar la previsible presión francesa a favor de una administración internacional de Palestina. La fuente añade que Sykes buscaba movilizar al sionismo en favor de la soberanía británica en Palestina para poder presionar a Francia, y que los sionistas aún ignoraban el acuerdo Sykes-Picot, aunque lo sospechaban."
+     "titulo": "Cómo se decidió",
+     "cuando": "diciembre de 1916 – octubre de 1917",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El gobierno de Lloyd George, con Balfour en Exteriores, era partidario de repartir el Imperio otomano. El 7 de febrero de 1917 Mark Sykes abrió conversaciones con los dirigentes sionistas, que aún no conocían el acuerdo Sykes-Picot. El 19 de junio Balfour pidió a lord Rothschild y a Weizmann un proyecto de texto.\n\nLos borradores pasaron por el Gabinete de Guerra en septiembre y octubre, con aportaciones de judíos sionistas y antisionistas y sin representación de la población árabe local. Lord Milner redujo el alcance de «Palestina» a «en Palestina», y él y Leo Amery añadieron las dos salvaguardas. El presidente Wilson dio su conformidad en octubre y el Gabinete autorizó la declaración el 31 de ese mes."
+      }
+     ]
     },
     {
-     "titulo": "Quién la redactó",
-     "nivel": "hecho",
-     "texto": "Un memorando del Gabinete de enero de 1923 dijo que los autores principales fueron Balfour, Sykes, Weizmann y Sokolow, «tal vez» con lord Rothschild al fondo, y que las negociaciones fueron sobre todo orales y por notas privadas. Leonard Stein publicó en 1961 cuatro borradores previos. Weizmann orientó al equipo sionista el 20 de junio de 1917 diciendo que la declaración debía expresar apoyo al hogar nacional y no referirse al poder protector, para no incomodar a Francia, y que debía ser «una declaración sionista». Quienes han discutido el «autor principal» han propuesto a lord Milner (Carroll Quigley, 1981) y a Leo Amery (William Rubinstein)."
+     "titulo": "Qué dice",
+     "cuando": "2 – 9 de noviembre de 1917",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Es una carta de Arthur Balfour a lord Walter Rothschild, para que la trasladara a la Federación Sionista de Gran Bretaña e Irlanda, publicada en la prensa el 9 de noviembre. Una sola frase de 67 palabras expresa el apoyo del Gobierno a «un hogar nacional para el pueblo judío» en Palestina, con la condición de no perjudicar los derechos civiles y religiosos de las comunidades no judías ni los derechos y el estatus de los judíos en otros países. No menciona los derechos políticos de la mayoría árabe.\n\n«Hogar nacional» no tenía precedente en derecho internacional y era deliberadamente ambiguo: se evitó la palabra «Estado» por la oposición dentro del gabinete. Tampoco se fijaron fronteras. Fue el primer apoyo público de una gran potencia al sionismo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien la presenta ante todo como un aval oficial de Londres a la idea de una patria judía en un territorio que hasta entonces dominaban los turcos."
+      }
+     ]
     },
     {
-     "titulo": "Reacciones",
-     "nivel": "hecho",
-     "texto": "Los bolcheviques publicaron el acuerdo Sykes-Picot el 23 de noviembre de 1917 y, según la fuente, los británicos quedaron avergonzados, los árabes consternados y los turcos encantados; en una reunión del 1 de diciembre de 1918, Clemenceau y Lloyd George aceptaron modificaciones, incluido el control británico de Palestina. La declaración galvanizó al sionismo: se difundió con folletos, lanzados incluso desde el aire sobre comunidades judías de Alemania y Austria. Weizmann había argumentado que forzaría a Rusia a mantener la presión sobre Alemania, reuniría a la comunidad judía de Estados Unidos en apoyo del esfuerzo de guerra y socavaría el apoyo judío alemán al káiser. En 1914 la Federación Sionista estadounidense tenía unos 12.000 miembros y un presupuesto de alrededor de 5.000 dólares, entre tres millones de judíos. Con Gaza y Jaffa en manos británicas, se pudieron transferir fondos y se empezó a drenar el valle de Jezreel para los colonos de la tercera aliyá. La declaración tuvo también impacto entre los judíos religiosos, algunos de los cuales vieron en ella la providencia divina."
+     "titulo": "Por qué: propaganda e imperio",
+     "cuando": "1917",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 31 de octubre Balfour defendió ante el Gabinete que la declaración serviría de propaganda útil en Rusia y en Estados Unidos; antes había advertido de que Alemania intentaba atraerse al movimiento sionista. Lloyd George dijo en 1937 que se hizo por razones de propaganda y en sus memorias citó nueve motivos, entre ellos reforzar la posición británica en el canal de Suez y la ruta a la India. Londres quería además adelantarse a la presión francesa por una administración internacional.\n\nLos historiadores discuten el peso de cada factor: la actividad de los sionistas (Leonard Stein) o los intereses imperiales (Mayir Vereté). James Gelvin y Jonathan Schneer señalan que los dirigentes británicos exageraban el poder de los judíos en el mundo; la federación sionista estadounidense tenía en 1914 unos 12 000 miembros entre tres millones de judíos."
+      }
+     ]
     },
     {
-     "titulo": "Consecuencias a largo plazo",
-     "nivel": "hecho",
-     "texto": "Según la fuente, la declaración tuvo dos consecuencias indirectas: la aparición de un Estado judío y un conflicto crónico entre árabes y judíos en Oriente Medio. Se la ha descrito como el «pecado original» del fracaso británico en Palestina; el conflicto intercomunitario estalló desde 1920 y se amplió al conflicto árabe-israelí. Elizabeth Monroe la calificó, medida solo por los intereses británicos, como uno de los mayores errores de la historia imperial británica, y Jonathan Schneer (2010) concluyó que su elaboración estuvo marcada por «contradicciones, engaños, malas interpretaciones e ilusiones». Tras la revuelta árabe de 1936-1939, la Cámara de los Comunes aprobó el Libro Blanco de 1939. El documento lo entregó Walter Rothschild al Museo Británico en 1924 y hoy está en la Biblioteca Británica (Additional Manuscripts 41178); estuvo prestado a la Knéset entre octubre de 1987 y mayo de 1988."
+     "titulo": "Qué vino después",
+     "cuando": "1917 – 1948",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los árabes la vieron como una traición a lo pactado. El nuevo gobierno soviético filtró el acuerdo Sykes-Picot. En 1920 la conferencia de San Remo encargó a Gran Bretaña aplicar la declaración, Herbert Samuel fue nombrado primer gobernador civil y estallaron los choques entre comunidades. El texto se incorporó al Mandato de Palestina, formalizado en 1923, que sí era jurídicamente vinculante; ese año el Gabinete revisó en secreto la política y decidió mantenerla.\n\nTras la revuelta árabe de 1936-1939, el Libro Blanco de 1939 declaró que Palestina no debía convertirse en un Estado judío y limitó la inmigración. La declaración contribuyó indirectamente al nacimiento de Israel y se considera una de las causas principales del conflicto."
+      }
+     ]
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Esta ficha tiene un autor registrado (sus tesis están arriba, con su versión oficial al lado); la sección «En detalle» solo recoge la versión de la fuente abierta. La fuente es un artículo extenso de una enciclopedia abierta apoyado en historiadores de distintas escuelas; no he leído las secciones sobre las discusiones de agosto a octubre de 1917 ni sobre la formación del Mandato. Siguiendo la regla de seguir el dinero y el poder, queda abierto quién financiaba el sionismo político en 1917 (la fuente solo menciona a Edmond de Rothschild y la Federación Sionista), qué intereses petroleros y navales pesaron en el control británico de Palestina y qué peso real tuvo cada uno de los motivos que se atribuyen. No consta aquí y queda como tema abierto, no como dato."
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las negociaciones fueron en buena parte orales y por notas privadas, y queda poco registro. No está resuelto si fue decisiva la gestión de Weizmann o si Londres habría hecho una declaración parecida de todos modos, ni si contradecía las promesas a Husein. En lo leído no aparece qué intereses petroleros pudieron pesar ni cuánto dinero movía el sionismo británico en 1917."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -48241,7 +48555,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Eddington experiment",
       "url": "https://en.wikipedia.org/wiki/Eddington_experiment",
-      "consultado": "2026-12-07"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Physics Today (Kennefick): Testing relativity from the 1919 eclipse",
@@ -48257,6 +48571,71 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Antecedentes",
+     "cuando": "1801 – 1915",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ya en 1801 Johann Georg von Soldner señaló que la gravedad de Newton prevé que la luz de una estrella se desvíe al pasar junto a un cuerpo masivo. Einstein calculó en 1911 una desviación junto al Sol igual a la newtoniana, 0,83 segundos de arco, y en 1915, ya con la relatividad general, la corrigió a 1,75, el doble. Intentos de medirla en 1912, 1914 y 1918 fracasaron por la lluvia, las nubes, la guerra o la falta de equipo adecuado, lo que libró a Einstein de que se refutara su primera cifra."
+      }
+     ]
+    },
+    {
+     "titulo": "Preparativos en plena guerra",
+     "cuando": "1916 – 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Arthur Eddington conoció la teoría por los artículos que el holandés De Sitter envió a la Royal Astronomical Society, y el astrónomo real, Frank Dyson, empezó a planear la observación del eclipse de 1919, favorable porque el Sol estaría delante del cúmulo brillante de las Híades. Eddington, cuáquero y objetor de conciencia, corría el riesgo de ser llamado a filas; Dyson apoyó su exención proponiendo que dirigiera una expedición. La organizó un comité conjunto de la Royal Society y la Royal Astronomical Society, que pidió al fondo de ayudas del Gobierno 100 libras para instrumentos y 1000 para viajes y otros gastos."
+      }
+     ]
+    },
+    {
+     "titulo": "Las dos expediciones",
+     "cuando": "marzo – julio de 1919",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Eddington y el relojero Edwin Cottingham fueron a la isla de Príncipe; Andrew Crommelin y Charles Davidson, del observatorio de Greenwich, a Sobral (Brasil). El 29 de mayo en Príncipe llovió por la mañana y las nubes estropearon buena parte de las 16 placas. En Sobral el telescopio principal registró doce estrellas, pero con imágenes borrosas cuyo resultado se acercaba al newtoniano y que se descartó; el pequeño, de 4 pulgadas, dio las imágenes más nítidas y una desviación algo superior a la de Einstein."
+      }
+     ]
+    },
+    {
+     "titulo": "El anuncio y la fama",
+     "cuando": "noviembre de 1919 – 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 6 de noviembre de 1919 se presentaron los resultados en una sesión conjunta de las dos sociedades y en 1920 se publicaron. La prensa británica, estadounidense y alemana convirtió a Einstein en una celebridad mundial. En Bélgica se recibieron con frialdad, y Philipp Lenard, físico nacionalsocialista, los usó para acusar a Einstein de plagiar a Soldner."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que con este eclipse la relatividad general se dio por validada y que Einstein iba cambiando de posición según quién fuera ganando el debate."
+      }
+     ]
+    },
+    {
+     "titulo": "La discusión sobre los datos",
+     "cuando": "1922 – 1979",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las mediciones del eclipse de 1922 en Australia, con más de 200 estrellas según el anuncio preliminar de 1923, confirmaron la predicción, pero los valores exactos se discutieron durante una década, por el peso dado a cada estrella y por posibles errores sistemáticos. Desde los años setenta se planteó si Eddington había sesgado el análisis. Un reanálisis en 1979 de las placas de Sobral con máquinas modernas respaldó sus resultados, y el historiador Daniel Kennefick sostiene que sin Sobral no habrían sido concluyentes. La prueba definitiva llegó con la radioastronomía a finales de los sesenta."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El único cambio de cifra que consta en lo leído es el de 1911 a 1915, anterior al eclipse y debido a que la teoría estaba incompleta; las cartas de Einstein muestran que los resultados le impresionaron. Ninguna fuente leída apoya que cambiara de postura según quién ganara el debate."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -54411,7 +54790,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Little Albert experiment",
       "url": "https://en.wikipedia.org/wiki/Little_Albert_experiment",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "EBSCO Research Starters: Little Albert study",
@@ -54439,38 +54818,66 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Qué quería probar Watson",
-     "nivel": "hecho",
-     "texto": "John B. Watson y su estudiante de posgrado Rosalie Rayner hicieron el estudio en la Universidad Johns Hopkins y lo publicaron en el número de febrero de 1920 del Journal of Experimental Psychology. Watson había observado niños y planteó que la respuesta de miedo ante los ruidos fuertes es una reacción innata, no aprendida. Quería comprobar que, siguiendo los principios del procedimiento hoy llamado condicionamiento clásico, podía usar esa reacción para enseñar a un niño a temer un estímulo que normalmente no asusta: en este caso, objetos peludos. Él mismo admitió en su artículo que el miedo que generó no fue fuerte ni duradero."
+     "cuando": "antes de 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "John B. Watson, de la Universidad Johns Hopkins, había observado a niños y supuso que el miedo ante un ruido fuerte es innato. Con su alumna de posgrado Rosalie Rayner quiso comprobar si, mediante lo que hoy se llama condicionamiento clásico, podía usar esa reacción para que un niño temiera algo que normalmente no asusta, como un animal peludo."
+      }
+     ]
     },
     {
-     "titulo": "Qué se hizo",
-     "nivel": "hecho",
-     "texto": "Eligieron a un bebé de nueve meses de un hospital, al que llamaron «Albert». Siguieron los procedimientos que Pavlov había usado con perros. Antes de empezar le hicieron pruebas de base: lo expusieron, brevemente y por primera vez, a una rata blanca, un conejo, un perro, un mono, máscaras con y sin pelo, algodón, lana, papel de periódico ardiendo y otros estímulos, y Albert no mostró miedo a ninguno.\n\nEn el experimento propiamente dicho, Albert se sentó en un colchón sobre una mesa, en medio de una habitación, y se le puso cerca una rata blanca de laboratorio con la que podía jugar. Cada vez que el niño tocaba la rata, Watson y Rayner golpeaban con un martillo una barra de acero suspendida detrás de él. Albert respondía al ruido llorando y mostrando miedo. Tras varias parejas de estímulos, se le presentó solo la rata y se angustió mucho: lloró y se alejó gateando. La rata, que era un estímulo neutro, se había convertido en un estímulo condicionado que provocaba la respuesta de miedo que antes causaba el ruido, el estímulo incondicionado.\n\nEn experimentos posteriores, Albert pareció generalizar su respuesta: se angustió ante otros objetos peludos, como un conejo, un perro con pelo y un abrigo de piel, y tuvo una reacción «leve» ante una máscara de Papá Noel con bolas de algodón en la barba. Pero la generalización no alcanzó a todo lo que tuviera pelo. Cuando terminó el experimento Albert tenía un año, y según los informes abandonó el hospital poco después."
+     "titulo": "El experimento",
+     "cuando": "1919 – 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Eligieron a un bebé de nueve meses de un hospital, al que llamaron «Albert». En las pruebas previas no mostró miedo a una rata blanca, un conejo, un perro, un mono, máscaras, algodón ni otros estímulos. Después, cada vez que tocaba la rata, golpeaban con un martillo una barra de acero a su espalda. Tras varias repeticiones, la sola presencia de la rata le hacía llorar y alejarse gateando.\n\nMás adelante pareció angustiarse también ante un conejo, un perro, un abrigo de piel y, levemente, una máscara de Papá Noel, aunque la reacción no alcanzó a todo lo que tuviera pelo. El propio Watson admitió que el miedo no fue fuerte ni duradero. La madre, que no estaba plenamente informada, se lo llevó del hospital cuando tenía alrededor de un año, antes de que se intentara revertir nada. El artículo se publicó en febrero de 1920 en el Journal of Experimental Psychology."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien usa el caso como ejemplo de cómo se forman los complejos del subconsciente: el niño aprendió a temer a un ratón blanco unido a un ruido fuerte, el miedo se extendió a un conejo o a una careta, y algo parecido ocurriría con las experiencias que una persona no llega a integrar."
+      }
+     ]
     },
     {
-     "titulo": "Lo que vino después: Mary Cover Jones",
-     "nivel": "hecho",
-     "texto": "Watson había hablado de cómo eliminar los miedos condicionados de Albert, pero la madre del niño, que no estaba plenamente informada de la naturaleza del experimento, lo retiró del estudio antes de que se pudiera revertir nada; es probable que su miedo a las cosas peludas continuara después.\n\nWatson dio una serie de conferencias de fin de semana sobre el estudio. A una de ellas asistió Mary Cover Jones, a quien despertó el interés por hacer estudios de posgrado de psicología. Cover Jones investigó cómo eliminar las respuestas de miedo en niños con un niño de dos años, Peter, que compartía los miedos de Albert a los conejos blancos y a los objetos peludos. Logró aumentar su tolerancia al conejo exponiéndolo a distancias cada vez más cortas y poniéndolo a jugar con niños que no le tenían miedo. Watson figura en la publicación como asesor y editor. Cover Jones fue la primera psicóloga que desensibilizó o descondicionó una respuesta de miedo, y se la conoce como la «madre de la terapia de conducta»."
+     "titulo": "Lo que vino después",
+     "cuando": "años veinte",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Watson explicó el estudio en conferencias de fin de semana. Una de sus oyentes, Mary Cover Jones, quiso estudiar cómo quitar los miedos: con un niño de dos años, Peter, que temía a los conejos y a los objetos peludos, fue acercando poco a poco el animal y lo hizo jugar con niños sin miedo. Watson figura como asesor de la publicación. A Jones se la llama la «madre de la terapia de conducta»."
+      }
+     ]
     },
     {
-     "titulo": "Quién era Albert: una identificación discutida",
-     "nivel": "hecho",
-     "texto": "El nombre era un seudónimo y durante casi un siglo nadie supo quién era. En 2009, los psicólogos Hall P. Beck y Sharman Levinson publicaron que «Albert B.» era Douglas Merritte, hijo de Arvilla Merritte, que parece haber sido nodriza en el hospital Harriet Lane. Se llegó a saber que Merritte tenía hidrocefalia y murió a los seis años. De ser él, el niño podría haber tenido graves problemas de visión y señales de deterioro neurológico, lo que cuestionaría que fuera un bebé normal y sano, como decía el estudio.\n\nOtros investigadores, Russ Powell, Nancy Digdon y Ben Harris, discutieron esa identificación y propusieron a Albert Barger, que nació con un día de diferencia respecto a Merritte y cuya madre también trabajaba en el hospital. Su peso y su desarrollo coincidían con lo que documenta el experimento, y tenía 12 meses y 21 días cuando salió del hospital, la edad exacta que Watson y Rayner dan para el niño al terminar. Cuando pudieron revisar la historia clínica de Merritte, vieron que era «completamente ciego», lo que no encaja con las películas del experimento, donde Albert parece realizar acciones dirigidas a objetos. Barger murió en 2007 a los 87 años; su sobrina dijo que sentía aversión a los perros y a los animales en general, aunque no fuerte, y los investigadores concluyeron que no sabía que de bebé había sido sujeto de un experimento (no hay forma de saber si esa aversión se debió al experimento).\n\nQuienes defienden que era Merritte acusan a los autores de saber que el niño tenía un déficit cognitivo grave y de haber generalizado sus resultados a niños sanos, y llegan a hablar de fraude académico; esas acusaciones se han rechazado en otros artículos de las mismas revistas. El debate sigue."
+     "titulo": "Las críticas",
+     "cuando": "1979 en adelante",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hubo un solo sujeto, sin control ni repetición. Ben Harris concluyó en 1979 que el informe original apenas muestra que Albert desarrollara una fobia a las ratas y que sus datos son interesantes pero no interpretables. Los manuales cuentan el caso con inexactitudes que exageran o reducen sus miedos.\n\nHoy sería contrario al código ético de la Asociación Americana de Psicología. Las reglas que siguieron en Estados Unidos al Informe Belmont (1979), surgido de varios casos de abusos en la investigación, no lo habrían permitido."
+      }
+     ]
     },
     {
-     "titulo": "Críticas al método y a la ética",
-     "nivel": "hecho",
-     "texto": "Visto con criterios actuales, el experimento tiene muchos fallos: un solo participante, sin repetición y sin sujetos de control. Ben Harris (1979), tras una revisión detallada del estudio original y de sus interpretaciones posteriores, concluyó que el informe de Watson y Rayner muestra poca evidencia de que Albert desarrollara una fobia a las ratas o de que los animales le provocaran miedo de forma consistente, y propuso incluir sus datos en la categoría de resultados «interesantes pero no interpretables». Además, la propia lectura del informe muestra que el miedo no se generalizó por el color ni por la textura, aunque muchos manuales lo presentan como ejemplo de generalización.\n\nEs difícil saber con exactitud qué pasó, porque faltan pruebas concretas y registros científicos. Se rodó una película, pero los manuales la interpretan de formas distintas. Distintas fuentes dan versiones contradictorias de qué estímulos se usaron, a cuáles llegó a temer el bebé y qué fue de él después, y se ha dicho que la mayoría de los manuales tienen inexactitudes que exageran o minimizan el alcance de sus miedos tras el condicionamiento.\n\nEn lo ético, hoy no pasaría los criterios de la Asociación Americana de Psicología. En la década de 1970, tras casos muy publicitados de abusos, se creó la Comisión Nacional para la Protección de los Sujetos Humanos de la Investigación, que en 1979 publicó el Informe Belmont, base de la regulación federal estadounidense actual; con esos criterios, un experimento como el de Watson no se habría permitido."
+     "titulo": "Quién era Albert",
+     "cuando": "2009 – 2014",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 2009 Hall P. Beck y Sharman Levinson sostuvieron que era Douglas Merritte, que tenía hidrocefalia y murió a los seis años; si fuera así, no era el niño sano que describía el estudio. Russ Powell, Nancy Digdon y Ben Harris propusieron a Albert Barger, cuya edad y peso coincidían con lo publicado, y hallaron en la historia clínica de Merritte que era completamente ciego, lo que no encaja con las filmaciones. Barger murió en 2007; una sobrina contó que no le gustaban los perros ni los animales en general, sin que se pueda saber si venía del experimento."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Nacho López Cabanas lo usa como ejemplo de cómo se forman los complejos subconscientes. Cuenta que Watson y su colaboradora condicionaron el miedo a un ratón blanco en el pequeño Albert asociándolo con un ruido fuerte, y que el miedo se generalizó a un conejo o a una careta de ratón. Para él ilustra cómo las experiencias no integradas crean complejos subconscientes.\n\nComo lectura de ejemplo es suya. Conviene tener presente que el estudio original habla de una rata y no de un ratón, y que la generalización a otros objetos, según las críticas de la sección anterior, es más débil de lo que cuentan muchos relatos."
-    },
-    {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Lo que no se sabe es qué pasó realmente con Albert: si llegó a tener una fobia o solo malestar pasajero, quién era el niño y si tenía alguna condición neurológica. Las dos identificaciones propuestas se contradicen, y el informe original no permite zanjarlo. Lo que sí queda claro es que el estudio se ha citado durante un siglo como prueba de algo que su propio informe no demuestra bien.\n\nLa posición de Nexus es no usarlo como prueba de que los complejos se forman por condicionamiento, ni tampoco descartar esa idea por la debilidad del caso: la idea y el experimento son cosas separadas, y la primera tendría que apoyarse en otros estudios. Es una hipótesis de Nexus, no un dato."
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe con certeza quién era el niño, si tenía un daño neurológico ni si llegó a tener una fobia. El estímulo del estudio original fue una rata, no un ratón. La fuente leída no dice nada de complejos del subconsciente, y un caso tan débil no basta para probar ni descartar esa idea."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -54810,12 +55217,17 @@ window.CRONO = {
      {
       "titulo": "«On the epidemiology of influenza», Virology Journal (PMC2279112)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2279112/",
-      "consultado": "2026-11-18"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Milton J. Rosenau",
       "url": "https://en.wikipedia.org/wiki/Milton_J._Rosenau",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Spanish flu",
+      "url": "https://en.wikipedia.org/wiki/Spanish_flu",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -54829,34 +55241,71 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Quién los hizo",
-     "nivel": "hecho",
-     "texto": "Los dirigió Milton Rosenau (1869-1946), médico del Servicio de Salud Pública de EE. UU. y profesor en Harvard, antiguo director del laboratorio de higiene del Servicio y defensor de la pasteurización de la leche."
+     "titulo": "La pandemia",
+     "cuando": "agosto – otoño de 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La segunda ola de la gripe, mucho más grave que la primera, empezó en la segunda mitad de agosto de 1918 y llegó pronto a Boston, probablemente en barcos procedentes de Brest; desde allí se extendió a instalaciones militares. El virus era demasiado pequeño para verse al microscopio y se creyó por error que la causa era una bacteria, Haemophilus influenzae. La mayoría de las muertes se debieron a neumonías bacterianas secundarias."
+      }
+     ]
     },
     {
-     "titulo": "El procedimiento",
-     "nivel": "hecho",
-     "texto": "Con voluntarios de la Marina que no referían haber tenido gripe, se buscaron enfermos en los primeros días. Se recogieron lavados de nariz y garganta y mucosidad de 19 casos, se mezclaron y se rociaron en la nariz, la garganta y los ojos de diez voluntarios: ninguno enfermó. En otra prueba, diez enfermos tosieron directamente a la cara de voluntarios sanos: tampoco. Una revisión de 2008 sitúa las series en 1919 y habla de 100 voluntarios; la versión oficial de esta ficha las fecha en noviembre y diciembre de 1918, con más de 60 en Boston."
+     "titulo": "Quién los dirigió",
+     "cuando": "1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Milton Rosenau (1869-1946) venía del servicio sanitario marítimo de EE. UU., había dirigido el laboratorio de higiene del Servicio, había hecho campaña por la pasteurización de la leche y era profesor en Harvard. En los experimentos trabajó con seis colegas del Servicio de Salud Pública, con voluntarios de la Marina."
+      }
+     ]
+    },
+    {
+     "titulo": "Los experimentos",
+     "cuando": "noviembre de 1918 – marzo de 1919",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hubo series en Boston en noviembre y diciembre de 1918 y en febrero y marzo de 1919. Una revisión de 2008 habla de 100 voluntarios, sin antecedentes de gripe en el año anterior. Se recogieron lavados de nariz y garganta y mucosidad de 19 enfermos, se mezclaron y se rociaron en la nariz, la garganta y los ojos de diez voluntarios: ninguno enfermó. En otra prueba, diez enfermos en fase aguda tosieron a la cara de voluntarios sanos: tampoco."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta estos ensayos como la demostración de que la gripe no se pudo transmitir de una persona a otra, dentro de una crítica a la teoría del contagio por microbios."
+      }
+     ]
     },
     {
      "titulo": "No fueron los únicos",
-     "nivel": "hecho",
-     "texto": "Según la monografía de Jordan sobre la pandemia, citada en esa revisión, hubo cinco intentos de demostrar el contagio de enfermo a sano, con más de 150 personas sanas en total, y ninguno lo logró. En 2003 Bridges y otros no hallaron estudios experimentales en humanos publicados en inglés que describieran la transmisión de persona a persona de la gripe."
+     "cuando": "1919 – 2003",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Según la monografía de Jordan sobre la pandemia, hubo cinco intentos de demostrar el contagio de enfermo a sano, con más de 150 personas sanas en total, y ninguno lo logró. El de Rosenau fue el mayor. En 2003 Bridges y otros no hallaron estudios experimentales en humanos, publicados en inglés, que describieran la transmisión de persona a persona."
+      }
+     ]
     },
     {
-     "titulo": "Cómo se ha interpretado",
-     "nivel": "tesis",
-     "texto": "La revisión de 2008 (Cannell y otros, que defienden que la vitamina D influye en la gripe) enumera explicaciones: inmunidad de los voluntarios por la oleada de 1918, aunque no referían síntomas; donantes que ya no contagiaban; diagnósticos erróneos, que ellos dudan; o que la transmisión habitual no sea la de enfermo a sano. La misma revisión afirma que en laboratorio queda fuera de duda que gotas y aerosoles con virus pueden infectar a personas."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Rubén Avilés describe los experimentos de Boston, que no lograron transmitir la gripe de persona a persona."
+     "titulo": "Cómo se han interpretado",
+     "cuando": "2008",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La revisión de 2008, firmada por Cannell y otros, baraja que los voluntarios fueran ya inmunes, que los donantes hubieran dejado de contagiar, que no tuvieran gripe (no cabía confirmarlo en laboratorio, aunque los autores lo dudan) o que la vía habitual no sea de enfermo a sano. La misma revisión afirma que está fuera de duda que gotas y aerosoles con virus pueden infectar a personas y que el trato cercano propaga la gripe. Su primer firmante dirigía una asociación divulgadora de la vitamina D, factor que la revisión propone como explicación."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Los autores de esa revisión proponen que la gripe la mantendrían unos pocos «buenos transmisores», casi siempre sin síntomas, y que la vitamina D, ligada al sol, explicaría su estacionalidad."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El resultado negativo consta. No demuestra por sí solo que la gripe no se contagie: no había forma de confirmar en laboratorio quién tenía el virus ni quién era ya inmune. Quedan sin leer el informe original de Rosenau (la página de la Universidad de Michigan denegó el acceso) y sin resolver la diferencia de fechas y de número de voluntarios."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El resultado negativo consta, pero no demuestra por sí solo que la gripe no se contagie: no se podía saber quién tenía el virus ni quién era ya inmune. En esta lectura no se han consultado los informes originales de Rosenau, solo su descripción en la revisión de 2008."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -75772,12 +76221,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Joven Bosnia",
       "url": "https://es.wikipedia.org/wiki/Joven_Bosnia",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Origins (Ohio State University): Gavrilo Princip",
       "url": "https://origins.osu.edu/milestones/june-2014-assassin-s-shadow-beginning-world-war-i-and-legacy-gavrilo-princip",
       "consultado": "2026-12-04"
+     },
+     {
+      "titulo": "Wikipedia (en): Young Bosnia",
+      "url": "https://en.wikipedia.org/wiki/Young_Bosnia",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -75799,29 +76253,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
+     "titulo": "Antecedentes",
+     "cuando": "1878 – 1910",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Austria-Hungría ocupó Bosnia y Herzegovina en 1878 y la anexionó en octubre de 1908, lo que provocó una crisis europea y agitación en la provincia. Círculos de estudiantes, sobre todo serbobosnios, se movilizaron contra ese dominio. En junio de 1910 Bogdan Žerajić intentó matar al gobernador y se suicidó; los jóvenes lo tomaron como ejemplo."
+      }
+     ]
+    },
+    {
      "titulo": "Qué fue",
-     "nivel": "hecho",
-     "texto": "Movimiento revolucionario fundado por estudiantes en mayo de 1911 en Bosnia y Herzegovina, como respuesta a la anexión austrohúngara de 1908. Buscaba liberar Bosnia y unir a los eslavos del sur con Serbia. Lo formaban sobre todo escolares serbobosnios, pero también musulmanes y croatas de Bosnia."
+     "cuando": "1911 – 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "No fue una organización única: eran pequeños círculos sin estatutos ni jerarquía, unidos por intermediarios. Las fuentes no coinciden en el inicio (una lo fija en mayo de 1911 y otra habla de actividad desde 1904). Había escolares, estudiantes y campesinos, sobre todo serbios de Bosnia, pero también musulmanes y croatas.\n\nQuerían acabar con el dominio austrohúngaro; unos buscaban la unión de todos los eslavos del sur y otros una idea serbia. Se inspiraban en el romanticismo alemán, el anarquismo, el socialismo revolucionario ruso, el movimiento nacional italiano, Nietzsche, Dostoievski y el mito de Kosovo. Entre ellos estaban Vladimir Gaćinović, su principal ideólogo, Gavrilo Princip, Danilo Ilić, Nedeljko Čabrinović, Trifko Grabež e Ivo Andrić."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sitúa a Princip militando en ella desde muy joven, antes de pasar a la Mano Negra."
+      }
+     ]
     },
     {
-     "titulo": "Ideas y miembros",
-     "nivel": "hecho",
-     "texto": "Se inspiraba en el romanticismo alemán, el anarquismo, el socialismo revolucionario ruso, Dostoievski, Nietzsche y la memoria de la batalla de Kosovo. Entre sus miembros estuvieron Gavrilo Princip, Trifko Grabež, Nedeljko Čabrinović, Danilo Ilić, Muhamed Mehmedbašić y el futuro Nobel Ivo Andrić."
+     "titulo": "Sarajevo y quién puso las armas",
+     "cuando": "28 de junio de 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Princip mató al archiduque Francisco Fernando y a su esposa. La Mano Negra, sociedad secreta de militares serbios, ayudó: Dragutin Dimitrijević, «Apis», jefe de la inteligencia militar serbia, usó su influencia para introducir armas y hombres en Bosnia y en 1917 se declaró organizador ante un tribunal serbio que lo mandó fusilar.\n\nLas dos organizaciones no buscaban lo mismo: los jóvenes eran republicanos y ateos, y la Mano Negra quería un Estado dominado por Serbia, militarista y clerical. Parece que los contactos partieron sobre todo de los jóvenes."
+      }
+     ]
     },
     {
-     "titulo": "Relación con la Mano Negra",
-     "nivel": "hecho",
-     "texto": "Sus miembros ejecutaron el atentado de Sarajevo. Según lo leído, solo uno tuvo contactos con la organización serbia Unificación o Muerte, la Mano Negra."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra sitúa a Princip militando desde joven en ella antes de pasar a la Mano Negra."
+     "titulo": "Qué vino después",
+     "cuando": "1915 – 1953",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El atentado desencadenó de forma indirecta la Primera Guerra Mundial. Ilić fue ejecutado en 1915 y Princip murió preso en 1918. En 1920 sus restos se enterraron en Sarajevo, y en 1953 la Yugoslavia socialista abrió allí un museo dedicado a ellos."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La militancia consta. En lo leído no aparece Mazzini entre sus inspiradores.\n\nQue «solo un miembro» tuviera contacto contrasta con el reparto de armas por oficiales serbios que cuenta la entrada sobre el atentado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Se discute cuánto pesó Serbia y si el movimiento era nacionalista serbio o yugoslavo. Que Princip militó en la Joven Bosnia consta; las fuentes leídas no dicen que llegara a ingresar en la Mano Negra. Una afirma que solo un miembro tuvo contacto con ella, lo que encaja mal con la ayuda en armas. Mazzini no aparece nombrado entre sus inspiradores."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -82116,7 +82598,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (it): Gran loggia d'Italia degli Alam",
       "url": "https://it.wikipedia.org/wiki/Gran_loggia_d'Italia_degli_Alam",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Freemasonry in Italy",
+      "url": "https://en.wikipedia.org/wiki/Freemasonry_in_Italy",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -82141,29 +82628,61 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
+     "titulo": "El Grande Oriente",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Grande Oriente de Italia, creado en Milán en 1805, es la obediencia masónica más antigua del país. Tras elegir gran maestro a Ettore Ferrari siguió una línea radical y anticlerical."
+      }
+     ],
+     "cuando": "1805 – 1908"
+    },
+    {
      "titulo": "La escisión",
-     "nivel": "hecho",
-     "texto": "El Grande Oriente de Italia, creado en Milán en 1805, es la obediencia masónica más antigua del país. El 24 de junio de 1908 se separó un grupo del Rito Escocés encabezado por Saverio Fera, que dio lugar a la Gran Logia de Italia de Piazza del Gesù, fundada formalmente en 1910."
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ferrari propuso censurar a los diputados masones que no habían votado suprimir la religión en la escuela primaria. Saverio Fera, del Rito Escocés, vetó la censura y el 24 de junio de 1908 salió con un grupo más conservador y conciliador con la Iglesia. Nació así la Gran Logia de Italia de Piazza del Gesù, fundada formalmente en 1910. De nueve logias pasó a cincuenta en un año, superó al Grande Oriente en el sur y en 1912 logró reconocimiento internacional."
+      }
+     ],
+     "cuando": "1908 – 1912"
     },
     {
-     "titulo": "El motivo",
-     "nivel": "hecho",
-     "texto": "Fue político: bajo el gran maestre Ettore Ferrari el Grande Oriente seguía una línea radical y anticlerical, y los escindidos eran más conservadores y conciliadores con la Iglesia. El detonante fue la propuesta de censurar a diputados masones que no votaron suprimir la religión en la escuela primaria."
+     "titulo": "Masones y fascismo",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con Raoul Palermi la Gran Logia llegó a 14 000 miembros en 1921 y apoyó la marcha sobre Roma. Según el historiador Peter Tompkins, los cuatro jefes de la marcha y otros jerarcas fascistas pertenecían a ella. Muchos masones italianos fueron fascistas fervientes, pero el fascismo declaró la masonería incompatible en 1923, los escuadristas devastaron templos y en 1925 se prohibió. La Gran Logia se disolvió; el gran maestre del Grande Oriente y otros masones fueron confinados."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien subraya la abundancia de masones en las filas fascistas y sostiene que su eliminación dejó a la Iglesia un espacio exclusivo."
+      }
+     ],
+     "cuando": "1919 – 1925"
     },
     {
-     "titulo": "Después",
-     "nivel": "hecho",
-     "texto": "De nueve logias iniciales pasó a cincuenta en un año, superó al Grande Oriente en el sur y obtuvo reconocimiento internacional en 1912. El fascismo prohibió la masonería en 1925."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra dice que había muchos masones entre los fascistas y que su eliminación dio a la Iglesia un espacio exclusivo, recomendando en 1929 borrar de las listas a anticlericales y masones."
+     "titulo": "Clandestinidad y regreso",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La masonería siguió en el exilio. Tompkins sostiene que el vínculo masónico pesó en la votación del 25 de julio de 1943 que derribó a Mussolini. La Gran Logia se reconstituyó en Roma el 4 de diciembre de 1943."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores añaden que en las elecciones de 1929 la Iglesia recomendó borrar de las listas a anticlericales y masones, y que los masones fascistas se sometieron al partido."
+      }
+     ],
+     "cuando": "1926 – 1943"
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La escisión de 1908 consta. La relación con las elecciones de 1929 no se ha leído.\n\nLa división entre una masonería anticlerical y otra conciliadora es un dato que no encaja con tratarla como un bloque."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Lo ocurrido en las elecciones de 1929 no aparece en lo leído. La interpretación de Tompkins sobre el peso masónico en 1922 y 1943 es la de un historiador y no se ha contrastado con otros."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -83902,6 +84421,96 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "moises-y-las-tablas-de-la-ley",
+   "tipo": "hecho",
+   "titulo": "Moisés y las tablas de la Ley",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": -1299,
+    "hasta": -1200,
+    "aprox": true,
+    "texto": "siglo XIII a. C. (datación discutida)",
+    "fuente": "oficial"
+   },
+   "resumen": "Según la Biblia, Moisés sacó a los israelitas de Egipto y recibió en el monte Sinaí dos tablas de piedra con los Diez Mandamientos. La mayoría de los estudiosos lo considera una figura legendaria, sin descartar que existiera alguien semejante en el siglo XIII a. C.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Según la Biblia, Moisés sacó a los israelitas de Egipto y recibió en el monte Sinaí dos tablas de piedra con los Diez Mandamientos. La mayoría de los estudiosos lo considera una figura legendaria, sin descartar que existiera alguien semejante en el siglo XIII a. C.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Moses",
+      "url": "https://en.wikipedia.org/wiki/Moses",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): The Exodus",
+      "url": "https://en.wikipedia.org/wiki/The_Exodus",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Tablas de la Ley",
+      "url": "https://es.wikipedia.org/wiki/Tablas_de_la_Ley",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "El relato: nacimiento y huida",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El libro del Éxodo cuenta que el faraón, temiendo el crecimiento de los israelitas esclavizados, mandó matar a sus niños varones. La madre de Moisés, Yocabed, lo escondió entre los juncos del Nilo; la hija del faraón lo encontró y lo adoptó. De adulto mató a un egipcio que golpeaba a un hebreo, huyó a Madián y allí Dios le habló desde una zarza que ardía."
+      }
+     ]
+    },
+    {
+     "titulo": "El Éxodo y el Sinaí",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Según el mismo relato, tras las diez plagas Moisés sacó a su pueblo de Egipto a través del mar Rojo y lo llevó al monte Sinaí, donde Dios estableció la alianza y los Diez Mandamientos, escritos en tablas de piedra. Al bajar encontró al pueblo adorando un becerro de oro y rompió las tablas; después se grabó un segundo par, que según el Éxodo se guardó en el Arca de la Alianza. Moisés murió en el monte Nebo, a la vista de la tierra prometida."
+      }
+     ]
+    },
+    {
+     "titulo": "El contexto histórico",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ninguna fuente egipcia de la época menciona a Moisés ni una huida masiva de esclavos, y no hay pruebas arqueológicas del relato en Egipto o en el desierto del Sinaí. La primera mención conocida de Israel, la estela egipcia de Merneptah (hacia 1207 a. C.), lo sitúa en Canaán. El consenso actual es que los israelitas surgieron en las tierras altas de Canaán a partir de la población local, hacia la crisis del final de la Edad del Bronce."
+      }
+     ],
+     "cuando": "siglos XIII – XII a. C."
+    },
+    {
+     "titulo": "Cuándo se escribió",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La mayoría de los estudiosos fecha la redacción del Pentateuco en la época persa, en el siglo V a. C., aunque algunos elementos son anteriores: profetas del siglo VIII a. C. como Amós y Oseas ya aluden a ellos."
+      }
+     ],
+     "cuando": "siglos VIII – V a. C."
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe si Moisés existió ni qué hecho hay detrás del relato. Las cronologías tradicionales difieren: el Seder Olam le da de 1391 a 1271 a. C., y Jerónimo y James Ussher situaban su nacimiento en 1592 y 1571 a. C. Las tablas no se conservan."
+      }
+     ]
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "monarquia-unida-de-israel",
    "tipo": "hecho",
    "titulo": "La monarquía unida de Israel",
@@ -84584,12 +85193,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Alexander Garden Obelisk",
       "url": "https://en.wikipedia.org/wiki/Alexander_Garden_Obelisk",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Karl Kautsky",
       "url": "https://en.wikipedia.org/wiki/Karl_Kautsky",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Monumental propaganda",
+      "url": "https://en.wikipedia.org/wiki/Monumental_propaganda",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -84611,29 +85225,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El obelisco",
-     "nivel": "hecho",
-     "texto": "Se levantó en 1914 en el jardín Alexandrovski, junto al Kremlin, por el tercer centenario de los Románov, pagado por la duma de Moscú."
+     "titulo": "El obelisco de los Románov",
+     "cuando": "1912 – 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Para los 300 años de la dinastía Románov se levantó en el jardín Alexandrovski, junto al Kremlin, un obelisco de granito proyectado por Vlasev, coronado por el águila bicéfala y grabado con los nombres de los zares. La duma municipal de Moscú destinó hasta 50 000 rublos. Se inauguró en abril de 1914."
+      }
+     ]
+    },
+    {
+     "titulo": "El plan de propaganda monumental",
+     "cuando": "abril de 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lenin propuso usar el arte monumental como medio de propaganda. Un decreto del 12 de abril de 1918 ordenó retirar los monumentos en honor de los zares y preparar otros dedicados a la revolución. La crisis económica posterior limitó el plan, que recurrió a materiales baratos como yeso y hormigón."
+      }
+     ]
     },
     {
      "titulo": "La reconversión",
-     "nivel": "hecho",
-     "texto": "Dentro del plan de propaganda monumental de Lenin, que retiraba monumentos a los zares, en 1918 se sustituyeron los nombres de los soberanos por una lista de 19 pensadores y revolucionarios aprobada por Lenin y encargada a Vladímir Friche. Empieza por Marx y Engels e incluye a Campanella, Meslier, Winstanley y Tomás Moro, entre otros."
+     "cuando": "agosto – octubre de 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Por decisión del ayuntamiento, el arquitecto Vsevolozhski retiró el águila y los emblemas y sustituyó los nombres de los zares por 19 pensadores y políticos, lista encargada a Vladímir Friche y aprobada por Lenin. Empieza por Marx y Engels e incluye a Campanella, Meslier, Winstanley y Tomás Moro entre los precursores. Se abrió en octubre de 1918, coincidiendo con el primer aniversario de la revolución."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien cuenta que en 1918, por sugerencia de Lenin, se erigió junto al Kremlin un monumento a Moro, y que Marx, Engels y un tal «Karl Kowski» lo habían ensalzado como héroe comunista, apoyándose para ello en Margaret L. King."
+      }
+     ]
     },
     {
      "titulo": "Después",
-     "nivel": "hecho",
-     "texto": "Se trasladó en 1966 y en 2013 se desmontó para levantar una réplica del monumento original a los Románov."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra cuenta que por sugerencia de Lenin se erigió un monumento a Moro, y que Marx, Engels y un «Karl Kowski» lo aclamaron como héroe."
+     "cuando": "1966 – 2013",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1966 se trasladó al centro del jardín. En 2013 se desmontó para levantar una réplica del monumento original a los Románov, reconstrucción criticada por hacerse sin debate público y con errores."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "No fue un monumento a Moro: su nombre es uno de diecinueve en un obelisco reutilizado. La aprobación de Lenin consta. En lo leído no aparece nadie que corresponda a «Karl Kowski». Karl Kautsky publicó en 1888 «Thomas More y su utopía», así que puede tratarse de él: hipótesis de Nexus. No se ha localizado la antología de Margaret L. King que cita el autor."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No fue un monumento a Moro: su nombre es uno de diecinueve en un obelisco reutilizado. En lo leído no aparece ningún «Karl Kowski». Karl Kautsky publicó en 1888 «Thomas More y su utopía», así que podría tratarse de una deformación de su nombre, sin comprobar. No se ha consultado la obra de Margaret L. King."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -86318,6 +86960,101 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "nacimiento-de-mahoma",
+   "tipo": "hecho",
+   "titulo": "El nacimiento de Mahoma",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 570,
+    "aprox": true,
+    "texto": "hacia 570",
+    "fuente": "oficial"
+   },
+   "resumen": "Mahoma, fundador del islam, nació en La Meca hacia el año 570, en el clan de Háshim de la tribu de los coraichitas. Quedó huérfano de niño; murió en Medina en 632.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Mahoma, fundador del islam, nació en La Meca hacia el año 570, en el clan de Háshim de la tribu de los coraichitas. Quedó huérfano de niño; murió en Medina en 632.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Mahoma",
+      "url": "https://es.wikipedia.org/wiki/Mahoma",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Muhammad",
+      "url": "https://en.wikipedia.org/wiki/Muhammad",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Año del Elefante",
+      "url": "https://es.wikipedia.org/wiki/Año_del_Elefante",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "hegira-622",
+     "nota": "Su emigración a Medina, punto de partida del calendario musulmán."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "La Meca y su familia",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mahoma nació en La Meca en el clan de Háshim, de los coraichitas, la tribu que dominaba el oeste de Arabia. La mayoría de los mecanos eran politeístas. Las noticias históricas sobre La Meca de su infancia son escasas y fragmentarias, y cuesta separar el hecho de la leyenda."
+      }
+     ]
+    },
+    {
+     "titulo": "El Año del Elefante",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La tradición musulmana hace coincidir su nacimiento con el llamado Año del Elefante: Abraha, gobernante cristiano de Yemen ligado al reino de Aksum, habría marchado con un ejército y al menos un elefante para destruir la Kaaba, sin lograrlo. Hallazgos arqueológicos del sur de Arabia sugieren que ese año pudo ser 569 o 568, porque hacia 570 los sasánidas derribaron a los gobernantes afines a Aksum."
+      }
+     ],
+     "cuando": "hacia 570"
+    },
+    {
+     "titulo": "Huérfano y mercader",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Su padre, Abdullah, murió hacia la época de su nacimiento, y su madre, Amina, cuando él tenía seis años. Lo criaron su abuelo Abd al-Muttálib y después su tío Abu Tálib. A los veinticinco años condujo a Siria una caravana de Jadiya, comerciante viuda, que luego le propuso matrimonio."
+      }
+     ],
+     "cuando": "570 – 610"
+    },
+    {
+     "titulo": "Lo que vino después",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Según la tradición musulmana, hacia 610 recibió en la cueva de Hira la primera revelación por medio del arcángel Gabriel. Predicó en público desde 613, emigró a Medina en 622 (la Hégira, inicio del calendario musulmán), tomó La Meca y murió en 632, con la mayor parte de Arabia convertida al islam."
+      }
+     ],
+     "cuando": "610 – 632"
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se conoce con certeza el año ni el día de su nacimiento: la fecha del 12 de rabí al-áwwal y la coincidencia con el Año del Elefante vienen de la tradición."
+      }
+     ]
+    }
+   ],
+   "vista": "religion"
+  },
+  {
    "id": "nacimiento-del-euro-1999",
    "tipo": "hecho",
    "titulo": "El nacimiento del euro (1999)",
@@ -87435,12 +88172,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): National Foreign Trade Council",
       "url": "https://en.wikipedia.org/wiki/National_Foreign_Trade_Council",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Rufus Yerxa",
       "url": "https://en.wikipedia.org/wiki/Rufus_Yerxa",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -87454,29 +88191,51 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Qué es",
-     "nivel": "hecho",
-     "texto": "El National Foreign Trade Council es una asociación empresarial estadounidense dedicada a política de comercio internacional y fiscalidad, con sede en Washington."
+     "titulo": "La fundación",
+     "cuando": "1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El National Foreign Trade Council es una asociación empresarial estadounidense con sede en Washington, dedicada a la política de comercio internacional y fiscalidad. Se creó en 1914 por una resolución de la primera Convención Nacional de Comercio Exterior. Su primer presidente del consejo fue James A. Farrell, que presidía entonces U.S. Steel."
+      }
+     ]
     },
     {
-     "titulo": "Origen y acción",
-     "nivel": "hecho",
-     "texto": "Se creó en 1914 por una resolución de la primera convención nacional de comercio exterior; su primer presidente fue James Farrell, entonces presidente de U.S. Steel. Empezó con el comercio con el Caribe y Latinoamérica. Defiende financiación a la exportación para sus socios y ganó en el Tribunal Supremo el caso que anuló una ley de Massachusetts sobre Birmania."
+     "titulo": "Para quién trabaja",
+     "cuando": "Desde 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Empezó ocupándose del comercio con el Caribe y Latinoamérica y amplió después su campo. Defiende políticas de comercio y de financiación a la exportación que favorezcan a sus empresas socias, y trabaja en inversión, impuestos y empleo ligados al comercio. En el caso Crosby contra el NFTC, el Tribunal Supremo anuló la ley de Massachusetts sobre Birmania."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores la sitúan entre las organizaciones de una estructura de poder global."
+      }
+     ]
     },
     {
-     "titulo": "Rufus Yerxa",
-     "nivel": "hecho",
-     "texto": "Abogado y antiguo funcionario estadounidense, fue representante comercial adjunto con George H. W. Bush y Clinton, once años director general adjunto de la OMC y presidente del consejo de 2016 a 2021."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Giuseppe Nocera lo presenta como una de las organizaciones de la estructura global y destaca que su presidente fue subdirector de la OMC, situándolo en 2002."
+     "titulo": "Rufus Yerxa y la puerta giratoria",
+     "cuando": "1989 – 2024",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El abogado Rufus Yerxa fue representante comercial adjunto de Estados Unidos (1989-1995), con George H. W. Bush y Clinton, y trabajó después en el bufete Akin Gump en Bruselas. De 2002 a 2013 fue director general adjunto de la Organización Mundial del Comercio (OMC). De 2016 a 2021 presidió el NFTC y de 2022 a 2024 asesoró a la consultora McClarty Associates."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha destacado que un presidente de la asociación ocupó la subdirección de la OMC, como señal de ese entramado; la versión que se maneja lo sitúa presidiéndola ya en 2002."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El paso de Yerxa de la OMC al consejo consta, pero presidió el consejo de 2016 a 2021, no en 2002.\n\nEs un ejemplo claro de puerta giratoria entre un organismo y una asociación empresarial."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El paso de la OMC al NFTC consta, pero en 2002 Yerxa entraba en la OMC; presidió la asociación desde 2016. Los artículos leídos no dicen quién la financia ni qué influencia concreta tuvo en acuerdos de la OMC."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -88874,17 +89633,42 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Primera Guerra Mundial",
       "url": "https://es.wikipedia.org/wiki/Primera_Guerra_Mundial",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "FRUS 1916, suplemento, doc. 178: respuesta de los gobiernos aliados",
       "url": "https://history.state.gov/historicaldocuments/frus1916Supp/d178",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "FRUS 1916, suplemento, doc. 186: remisión de la nota aliada a las potencias centrales",
       "url": "https://history.state.gov/historicaldocuments/frus1916Supp/d186",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Diplomatic history of World War I",
+      "url": "https://en.wikipedia.org/wiki/Diplomatic_history_of_World_War_I",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "FRUS 1916, suplemento, doc. 122: discurso del canciller ante el Reichstag",
+      "url": "https://history.state.gov/historicaldocuments/frus1916Supp/d122",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "FRUS 1916, suplemento, doc. 125: nota alemana de paz",
+      "url": "https://history.state.gov/historicaldocuments/frus1916Supp/d125",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "FRUS 1916, suplemento, doc. 136: circular de Wilson",
+      "url": "https://history.state.gov/historicaldocuments/frus1916Supp/d136",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "FRUS 1916, suplemento, doc. 167: respuesta alemana a Wilson",
+      "url": "https://history.state.gov/historicaldocuments/frus1916Supp/d167",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -88902,24 +89686,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El contexto",
-     "nivel": "hecho",
-     "texto": "En 1916 la guerra se alargaba más de lo previsto; en Alemania hubo las primeras protestas por restricciones de comida, inflación y desorganización, y la Entente había planeado ofensivas coordinadas."
+     "titulo": "Antecedentes",
+     "cuando": "1915 – noviembre de 1916",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La guerra se alargaba mucho más de lo previsto. En Alemania había protestas por la escasez de comida y la inflación, y en noviembre los diputados socialdemócratas preguntaron al canciller en qué condiciones podrían abrirse negociaciones. La Entente había lanzado ofensivas simultáneas en 1916; las potencias centrales las resistieron, aplastaron a Rumanía y tomaron Bucarest, con lo que se hicieron con grano y petróleo."
+      }
+     ]
     },
     {
-     "titulo": "La oferta",
-     "nivel": "hecho",
-     "texto": "Tras la toma de Bucarest, las Potencias Centrales, con Austria-Hungría a la cabeza según lo leído, ofrecieron la paz a la Entente el 12 de diciembre de 1916. Fue rechazada el 30 de diciembre."
+     "titulo": "La nota",
+     "cuando": "12 de diciembre de 1916",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El canciller Theobald von Bethmann Hollweg entregó a los representantes de Estados Unidos, España y Suiza una nota, paralela a las de Austria-Hungría, Bulgaria y Turquía, en la que las cuatro potencias ofrecían abrir negociaciones. Ante el Reichstag la presentó desde una posición de fuerza. La nota proclamaba los éxitos militares alemanes, decía que las propuestas que llevarían a la mesa asegurarían su existencia, honor y libre desarrollo, y avisaba de que, si se rechazaba, combatirían hasta la victoria. No concretaba ninguna condición ni ofrecía un armisticio, e iba dirigida a varias potencias enemigas, no solo a Gran Bretaña."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Alemania iba ganando y ofreció a los británicos un armisticio sin exigencias, que estos habrían visto con buenos ojos."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra sostiene que en 1916 Alemania iba ganando y ofreció a Gran Bretaña un armisticio sin exigencias, que los británicos vieron con buenos ojos."
+     "titulo": "La gestión de Wilson",
+     "cuando": "18 – 26 de diciembre de 1916",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 18 de diciembre el presidente Woodrow Wilson pidió a los beligerantes que expusieran sus condiciones de paz. Alemania respondió el 26 sin darlas: propuso reunir delegados de los países en guerra en territorio neutral."
+      }
+     ]
+    },
+    {
+     "titulo": "El rechazo y lo que siguió",
+     "cuando": "30 de diciembre de 1916 – 1917",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Diez gobiernos aliados, entre ellos Francia, Gran Bretaña, Rusia e Italia, contestaron con una nota conjunta. Sostenían que una propuesta sin condiciones precisas no era una oferta de paz sino una maniobra de guerra para dividir a la opinión pública, culpaban a Alemania y Austria-Hungría del conflicto y exigían reparaciones y garantías. Estados Unidos la remitió a las potencias centrales el 2 de enero de 1917. A comienzos de ese año el mando militar alemán impuso la guerra submarina sin restricciones, contra las objeciones del canciller."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La oferta existió, dirigida a la Entente y rechazada. En lo leído no consta que fuera sin condiciones ni que Londres la viera bien, ni la gestión de Brandeis.\n\nContrastada la fecha: la nota aliada es del 30 de diciembre de 1916 y Estados Unidos la remitió a las potencias centrales el 2 de enero de 1917."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La nota existió y fue rechazada. En lo leído no consta que Londres la acogiera bien, ni que hubiera un armisticio sin exigencias, ni ninguna gestión de Louis Brandeis en este episodio. Qué habría pedido Alemania en la mesa no se sabe por la nota, que no lo decía."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -92637,12 +93454,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Mano Negra (Serbia)",
       "url": "https://es.wikipedia.org/wiki/Mano_Negra_(Serbia)",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Spartacus Educational: Black Hand",
       "url": "https://spartacus-educational.com/FWWblackhand.htm",
       "consultado": "2026-12-04"
+     },
+     {
+      "titulo": "Wikipedia (en): Black Hand (Serbia)",
+      "url": "https://en.wikipedia.org/wiki/Black_Hand_(Serbia)",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -92668,29 +93490,85 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Fundación",
-     "nivel": "hecho",
-     "texto": "Unificación o Muerte, la Mano Negra, fue una sociedad secreta militar serbia fundada en 1911 por conspiradores del golpe de 1903. Giraba en torno a Dragutin Dimitrijević, Apis, jefe del espionaje del Estado Mayor desde 1913. Exigía obediencia total y ordenaba ejecutar a quienes consideraba enemigos."
+     "titulo": "Antecedentes: los oficiales del golpe",
+     "cuando": "1901 – 1908",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1901 un grupo de oficiales jóvenes en torno a Dragutin Dimitrijević, Apis, empezó a conspirar contra la dinastía Obrenović. En el golpe de mayo de 1903 asesinaron al rey Alejandro I y a la reina Draga, y el trono pasó a Pedro I Karađorđević.\n\nEn octubre de 1908, tras la anexión de Bosnia por Austria-Hungría, ministros y militares serbios crearon la Narodna Odbrana (Defensa Nacional), sociedad semisecreta paneslava con grupos en Bosnia ligados a activistas como los de la Joven Bosnia."
+      }
+     ]
     },
     {
-     "titulo": "Programa",
-     "nivel": "hecho",
-     "texto": "Quería unir en un Estado a todos los serbios y a los eslavos del sur bajo mando serbio, enfrentándose a Austria-Hungría. Su revista se llamaba Pijemont, en alusión al papel de Piamonte en la unificación italiana. Reforzó el peso de los conspiradores en la corte, el Parlamento y los gobiernos."
+     "titulo": "Fundación y programa",
+     "cuando": "1911",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Unificación o Muerte, llamada la Mano Negra, se fundó en mayo de 1911 como sociedad secreta de militares. Quería reunir en un Estado a todos los serbios y eslavos del sur bajo mando serbio, lo que la enfrentaba a Austria-Hungría, y defendía el terrorismo como medio. Su modelo era la unificación italiana: se inspiraba también en los carbonarios y en sociedades nacionalistas alemanas, y su revista se llamaba Pijemont (Piamonte). Exigía obediencia total, funcionaba en células de tres a cinco miembros y ordenaba ejecutar a quienes tenía por enemigos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se la ha descrito como una organización militar secreta, dirigida por Dimitrijević, que quería liberar los territorios serbios sometidos a Austria-Hungría y levantar la Gran Serbia."
+      }
+     ]
     },
     {
-     "titulo": "Final",
-     "nivel": "hecho",
-     "texto": "Chocó con el poder civil. Dimitrijević y otros fueron detenidos en 1916 y juzgados en Salónica en 1917, en un proceso muy discutido que los acusó de conspirar contra la dinastía, planear la muerte del regente y negociar con Alemania. Se supone que el príncipe Alejandro quería acabar con su influencia."
+     "titulo": "Poder dentro de Serbia",
+     "cuando": "1911 – 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Llegó a tener varios cientos de miembros, con oficiales en puestos importantes del Ejército y del Estado, e influyó en nombramientos y políticas. Absorbió las actividades violentas de la Narodna Odbrana. El rey, algunos diputados y ministros sabían de su existencia y no la combatieron. Sus oficiales destacaron en las guerras balcánicas, lo que aumentó su peso.\n\nDesde 1913 Apis dirigía el espionaje militar. La sociedad chocó con el primer ministro Nikola Pašić por el control de los territorios conquistados. En mayo de 1914 Apis intentó sin éxito que los oficiales de Skopie marcharan sobre la capital. Pašić se sostuvo con el apoyo del embajador ruso y del príncipe Alejandro, que en junio asumió los poderes reales."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra la describe como organización secreta militar que quería liberar los territorios serbios y construir la Gran Serbia."
+     "titulo": "El atentado de Sarajevo",
+     "cuando": "1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Mano Negra participó en la preparación del asesinato del archiduque Francisco Fernando; quienes lo ejecutaron eran de la Joven Bosnia. Gavrilo Princip, Nedeljko Čabrinović y Trifko Grabež recibieron adiestramiento de militares y exmilitares serbios y volvieron a Bosnia por una cadena de contactos. El atentado precipitó la crisis de julio y la guerra."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La decisión de matar al archiduque habría partido de Apis sin aprobación del comité ejecutivo completo; que Apis llegara a intervenir en esa decisión sigue discutido."
+      }
+     ]
+    },
+    {
+     "titulo": "El proceso de Salónica y el final",
+     "cuando": "1916 – 1917",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1916 fueron arrestados Dimitrijević y otros oficiales, juzgados en 1917 en Salónica. Se les acusó de formar una sociedad contraria al Estado y a la dinastía, de planear la muerte del regente Alejandro y de negociar con Alemania. Los principales acusados fueron ejecutados, otros encarcelados y unos 180 oficiales internados en África. La sociedad quedó disuelta. Alejandro creó con sus partidarios otra organización, la Mano Blanca."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Las interpretaciones del juicio varían. Se supone que el regente quería librarse de una organización que ya no le servía."
+      }
+     ]
+    },
+    {
+     "titulo": "La revisión",
+     "cuando": "1953",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Tribunal Supremo de Serbia revisó el caso a título póstumo y declaró inocentes a Dimitrijević y sus coacusados por falta de pruebas del complot de asesinato."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La descripción coincide con lo leído. El modelo italiano aparece en el nombre de la revista, lo que no implica relación con la red de Mazzini."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El artículo en inglés dice que el Gobierno serbio estaba bastante informado de las actividades de la sociedad, pero lo leído no aclara cuánto sabía del plan de Sarajevo. El parecido con el modelo italiano está en el nombre de la revista y en la referencia a los carbonarios; no demuestra continuidad con la red de Mazzini."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -96903,17 +97781,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: History of Waldorf schools",
       "url": "https://en.wikipedia.org/wiki/History_of_Waldorf_schools",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Emil Molt",
       "url": "https://en.wikipedia.org/wiki/Emil_Molt",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Frontiers in Education (Bell, 2024): lectoescritura en escuelas Waldorf",
       "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2024.1387867/text",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (en): Waldorf education",
+      "url": "https://en.wikipedia.org/wiki/Waldorf_education",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -96929,6 +97812,67 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Antecedentes",
+     "cuando": "1906 – 1919",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Emil Molt (1876-1936), director de la fábrica de cigarrillos Waldorf-Astoria de Stuttgart, ingresó en la Sociedad Teosófica en 1906 y siguió después a Rudolf Steiner en la antroposofía, un movimiento esotérico según el cual existe un mundo espiritual que se puede conocer. Tras la Primera Guerra Mundial, en una Alemania revuelta, Steiner daba conferencias a obreros sobre su idea de reorganizar la sociedad separando la economía, el gobierno y la cultura."
+      }
+     ]
+    },
+    {
+     "titulo": "El encargo de la fábrica",
+     "cuando": "abril – mayo de 1919",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 23 de abril de 1919 Steiner habló a los obreros de la Waldorf-Astoria y mencionó la necesidad de una escuela de nuevo tipo; al día siguiente preguntaron si sus hijos podrían tenerla. Molt anunció por su parte al consejo de la empresa que la crearía y pidió a Steiner que la asesorara. Molt puso el dinero, el terreno, los edificios y los alumnos. El 13 de mayo negociaron con el Ministerio de Educación la forma legal de una escuela independiente. Steiner exigió que estuviera abierta a todos los niños, que fuera mixta, que abarcara doce cursos y que la gobernaran sobre todo los maestros, con la mínima injerencia del Estado y del dinero."
+      }
+     ]
+    },
+    {
+     "titulo": "La apertura",
+     "cuando": "agosto – septiembre de 1919",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A finales de agosto diecisiete aspirantes siguieron el primer curso pedagógico, y doce fueron elegidos maestros. La escuela abrió el 7 de septiembre con 256 alumnos en ocho cursos: 191 de familias de la fábrica y 65 de la ciudad, muchas ligadas ya a la antroposofía. El primer año fue una escuela de empresa, con los maestros en nómina de la Waldorf-Astoria; al segundo pasó a ser independiente."
+      }
+     ]
+    },
+    {
+     "titulo": "La pedagogía",
+     "cuando": "desde 1919",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se organiza en tres etapas de unos siete años. En la primera se aprende por imitación y juego; la lectura, la escritura y las materias académicas no se enseñan formalmente hasta alrededor de los siete años, porque Steiner creía que el trabajo intelectual temprano perjudica el desarrollo. Entre los siete y los catorce se enseña a través del arte, el relato y el movimiento. Ideas de Steiner como la reencarnación, el karma, los seres espirituales y la euritmia siguen presentes en las aulas."
+      }
+     ]
+    },
+    {
+     "titulo": "Expansión, nazismo y regreso",
+     "cuando": "1920 – 1945 y después",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1926 la escuela de Stuttgart pasaba de los 1000 alumnos, y en la primera década surgieron otras en Alemania, Suiza, Países Bajos, Reino Unido, Estados Unidos y más países. El régimen nazi las presionó: hacia 1937 la mayoría de las alemanas habían preferido cerrar, y en 1941 la Gestapo clausuró la última, en Dresde. Tras la guerra se reabrieron. Hoy hay más de 1200 escuelas independientes. Se las critica por el misticismo de la antroposofía, los vínculos de Steiner con ideas racistas y la baja vacunación de muchas familias."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas no detallan cuánto dinero puso Molt ni qué esperaba la empresa a cambio. Tampoco coinciden en la cifra inicial de alumnos (256 según la historia de las escuelas; 150 según la biografía de Molt)."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -97719,12 +98663,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Gavrilo Princip",
       "url": "https://es.wikipedia.org/wiki/Gavrilo_Princip",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Noticia de 2004 sobre el arma y el Museo de Historia Militar de Viena",
       "url": "http://news.sina.com.cn/w/2004-06-22/11362874884s.shtml",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): FN Model 1910",
+      "url": "https://en.wikipedia.org/wiki/FN_Model_1910",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -97747,23 +98696,60 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "El arma",
-     "nivel": "hecho",
-     "texto": "Gavrilo Princip disparó el 28 de junio de 1914 con una pistola FN Modelo 1910."
+     "cuando": "1910 – 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Era una pistola semiautomática FN Modelo 1910, diseñada por John Browning y fabricada por la Fabrique Nationale belga, del calibre .380 ACP (9 mm corto) y con número de serie 19074. Muchas obras la confundieron con el modelo 1900 de calibre .32."
+      }
+     ]
     },
     {
-     "titulo": "Su recorrido",
-     "nivel": "hecho",
-     "texto": "Las autoridades la confiscaron y se entregó, con la camisa ensangrentada del archiduque, a Anton Puntigam, sacerdote jesuita amigo cercano suyo, que dio los últimos sacramentos a la pareja. Los jesuitas austriacos las conservaron hasta que las ofrecieron en préstamo a un museo."
+     "titulo": "El atentado",
+     "cuando": "28 de junio de 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gavrilo Princip, serbobosnio de la organización Joven Bosnia, disparó con ella dos veces en Sarajevo contra el coche del archiduque Francisco Fernando y mató a este y a su esposa Sofía. Intentó después suicidarse, pero le arrebataron la pistola."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra sostiene que la pistola quedó en manos del jesuita que asistió a los archiduques y que años después los jesuitas la entregaron al museo militar de Viena."
+     "titulo": "Las manos jesuitas",
+     "cuando": "Desde 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las autoridades confiscaron el arma y acabó entregándose, con la camisa ensangrentada del archiduque, a Anton Puntigam, sacerdote jesuita, amigo cercano de este, que había dado los últimos sacramentos a la pareja. Los jesuitas austriacos conservaron ambos objetos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores subrayan que el arma quedó en poder del jesuita que asistió a los archiduques."
+      }
+     ]
+    },
+    {
+     "titulo": "En el museo",
+     "cuando": "Desde 2004",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 2004 los jesuitas ofrecieron la pistola y la camisa en préstamo a largo plazo al Museo de Historia Militar de Viena, donde forman parte de la exposición permanente."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "El relato que circula coincide: años después, los jesuitas la entregaron al museo militar de Viena."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Coincide con lo leído. Que el arma acabara con el confesor y amigo de la víctima no indica por sí mismo relación con la conspiración."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que el arma pasara al confesor y amigo de la víctima no indica por sí mismo ninguna relación de los jesuitas con la conspiración. Los artículos leídos no detallan cuándo ni por qué decisión se le entregó."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -99906,7 +100892,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Primera Guerra Mundial",
       "url": "https://es.wikipedia.org/wiki/Primera_Guerra_Mundial",
-      "consultado": "2026-11-25"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Armisticio del 11 de noviembre de 1918",
@@ -99917,64 +100903,89 @@ window.CRONO = {
    },
    "detalle": [
     {
-     "titulo": "Qué fue y cuándo",
-     "nivel": "hecho",
-     "texto": "La Primera Guerra Mundial (1914-1918), llamada entonces la Gran Guerra, enfrentó a los Imperios Centrales —Alemania, Austria-Hungría, el Imperio Otomano y Bulgaria— con los Aliados —Francia, Reino Unido, Rusia, Italia y Estados Unidos, entre otros—. Empezó el 28 de julio de 1914 con la declaración de guerra austrohúngara a Serbia, tras el asesinato del archiduque Francisco Fernando, y terminó con el armisticio del 11 de noviembre de 1918.\n\nSe combatió en toda Europa y también en África, Oriente Medio, el Cáucaso, el Pacífico y el Atlántico. La guerra dejó entre nueve y diez millones de militares muertos, unos veinte millones de heridos y más de siete millones de civiles muertos, y provocó la desaparición de cuatro imperios."
+     "titulo": "Por qué estalló: de las alianzas a Sarajevo",
+     "cuando": "1873 – agosto de 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1914 Europa dominaba el mundo: reunía una cuarta parte de la población mundial y controlaba el comercio y las finanzas. Pero dentro del continente las rivalidades imperiales se habían agravado, sobre todo por el reparto de África y Asia, al que Alemania e Italia llegaron tarde. El sistema de alianzas venía de lejos: la Liga de los Tres Emperadores de Bismarck (1873), la Doble Alianza austro-alemana (1879) y la Triple Alianza con Italia (1882); enfrente, la Alianza franco-rusa (1892) y los acuerdos de la Entente Cordiale con Francia (1904) y con Rusia (1907).\n\nA eso se sumó la carrera de armamentos. Desde mediados de la década de 1890 Alemania construyó una marina para rivalizar con la británica, y el HMS Dreadnought (1906) relanzó la competición. Entre 1870 y 1913 el gasto militar de Alemania y el Reino Unido se triplicó y el francés se dobló; entre 1908 y 1913 creció un 50 %. En vísperas de la guerra, las Potencias Centrales tenían 138 millones de habitantes y unos 33 millones de hombres movilizables; la Entente y sus colonias, 708 millones y 179 millones. Los Balcanes, el «polvorín de Europa», habían vivido dos guerras en 1912-1913.\n\nEl 28 de junio de 1914 Gavrilo Princip, de la organización Joven Bosnia, mató en Sarajevo al archiduque Francisco Fernando y a su esposa Sofía. La reacción en Austria fue casi indiferente, pero el gobierno austrohúngaro entregó a Serbia un ultimátum el 23 de julio con diez demandas imposibles de aceptar de forma intencionada. Serbia aceptó todas menos la sexta, que exigía una delegación austriaca en la investigación, y el 28 de julio Austria le declaró la guerra.\n\nEl engranaje de alianzas hizo el resto: Rusia movilizó en apoyo de Serbia, Alemania exigió a Rusia y a Francia que se desmovilizaran, declaró la guerra a Rusia el 1 de agosto y a Francia el 3; el 4 invadió Bélgica, y ese mismo día el Reino Unido le declaró la guerra por la violación de la neutralidad belga. En un mes, un atentado en los Balcanes había puesto en pie de guerra a toda Europa."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha subrayado que pasó un mes entre el atentado y la declaración de guerra de Viena a Belgrado."
+      }
+     ]
     },
     {
-     "titulo": "Por qué estalló: imperios, alianzas y carrera de armamentos",
-     "nivel": "hecho",
-     "texto": "En 1914 Europa dominaba el mundo: reunía una cuarta parte de la población mundial y controlaba el comercio y las finanzas. Pero dentro del continente las rivalidades imperiales se habían agravado, sobre todo por el reparto de África y Asia, al que Alemania e Italia llegaron tarde. El sistema de alianzas venía de lejos: la Liga de los Tres Emperadores de Bismarck (1873), la Doble Alianza austro-alemana (1879) y la Triple Alianza con Italia (1882); enfrente, la Alianza franco-rusa (1892) y los acuerdos de la Entente Cordiale con Francia (1904) y con Rusia (1907).\n\nA eso se sumó la carrera de armamentos. Desde mediados de la década de 1890 Alemania construyó una marina para rivalizar con la británica, y el HMS Dreadnought (1906) relanzó la competición. Entre 1870 y 1913 el gasto militar de Alemania y el Reino Unido se triplicó y el francés se dobló; entre 1908 y 1913 creció un 50 %. En vísperas de la guerra, las Potencias Centrales tenían 138 millones de habitantes y unos 33 millones de hombres movilizables; la Entente y sus colonias, 708 millones y 179 millones. Los Balcanes, el «polvorín de Europa», habían vivido dos guerras en 1912-1913."
+     "titulo": "De la guerra corta a las trincheras",
+     "cuando": "1914 – 1915",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Todos creían que sería corta. Alemania puso en marcha el plan Schlieffen: debilitar el flanco de Alsacia y Lorena para que los franceses atacaran allí, y barrer Bélgica con el grueso de las tropas para llegar a París. El avance inicial fue rapidísimo —las bajas francesas del primer mes superaron las 260.000—, pero una brecha entre los ejércitos alemanes permitió a franceses y británicos detenerlos en el Marne (5-12 de septiembre) y obligó a retroceder 50 kilómetros.\n\nFracasado el plan, empezó la «carrera hacia el mar» y la guerra de trincheras. El alambre de púas, la ametralladora y una artillería mucho más letal que la de 1870 hicieron imposible el asalto a campo abierto, y las tácticas no habían evolucionado al ritmo de la tecnología. En el este, los rusos invadieron Prusia Oriental y fueron aniquilados en Tannenberg, y en el sur ocuparon Galicia. A finales de 1914 Alemania había ganado terreno, pero había perdido la guerra rápida: era una derrota estratégica.\n\nEl 22 de abril de 1915, en la segunda batalla de Ypres, Alemania usó por primera vez gas de cloro letal: los franceses abandonaron sus posiciones y se abrió una brecha de seis kilómetros que los alemanes no supieron explotar. Las bajas británicas superaron las alemanas (unos 70.000 frente a 35.000). En Artois y Champaña los aliados gastaron un cuarto de millón de hombres para ganar poco.\n\nEn el este, la ofensiva de Gorlice-Tarnów colapsó el frente ruso y provocó la «Gran retirada» de septiembre: Rusia abandonó Polonia, Lituania y gran parte de Curlandia. En los Dardanelos, la operación de Galípoli ideada por Churchill, con australianos y neozelandeses (ANZAC) y más de 500.000 soldados de la Entente, fracasó ante la resistencia otomana de Mustafa Kemal y se evacuó el 9 de enero de 1916, con medio millón de bajas entre ambos bandos. Italia entró en guerra con la Entente en mayo de 1915 tras el tratado de Londres, a cambio de territorios austríacos."
+      }
+     ]
     },
     {
-     "titulo": "Sarajevo y la crisis de julio",
-     "nivel": "hecho",
-     "texto": "El 28 de junio de 1914 Gavrilo Princip, de la organización Joven Bosnia, mató en Sarajevo al archiduque Francisco Fernando y a su esposa Sofía. La reacción en Austria fue casi indiferente, pero el gobierno austrohúngaro entregó a Serbia un ultimátum el 23 de julio con diez demandas imposibles de aceptar de forma intencionada. Serbia aceptó todas menos la sexta, que exigía una delegación austriaca en la investigación, y el 28 de julio Austria le declaró la guerra.\n\nEl engranaje de alianzas hizo el resto: Rusia movilizó en apoyo de Serbia, Alemania exigió a Rusia y a Francia que se desmovilizaran, declaró la guerra a Rusia el 1 de agosto y a Francia el 3; el 4 invadió Bélgica, y ese mismo día el Reino Unido le declaró la guerra por la violación de la neutralidad belga. En un mes, un atentado en los Balcanes había puesto en pie de guerra a toda Europa."
+     "titulo": "Las grandes matanzas, Estados Unidos y Rusia",
+     "cuando": "1916 – 1917",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "1916 fue el año de las grandes matanzas. La batalla de Verdún empezó el 21 de febrero: 1.500 cañones alemanes bombardearon ocho horas una franja de trece kilómetros y la lucha se prolongó más de nueve meses, con cientos de miles de víctimas, sin que la ciudad cayera. El general Pétain se convirtió en héroe nacional por su defensa y la «Voie sacrée» mantuvo el suministro.\n\nEl 1 de julio comenzó la batalla del Somme, con un bombardeo previo de un millón y medio de proyectiles que no destruyó los refugios alemanes: los británicos tuvieron 57.740 bajas el primer día, de ellas 19.240 muertos, 8.000 en la primera media hora. En cuatro meses y medio avanzaron entre ocho y diez kilómetros. El 15 de septiembre aparecieron los primeros carros de combate. En el este, la ofensiva Brusílov fue la mayor victoria de la Entente en toda la guerra y llevó a Austria-Hungría al borde del colapso, pero costó tantas bajas que un año después el ejército ruso se derrumbó.\n\nEn enero de 1917 Alemania reanudó la guerra submarina sin restricciones. El telegrama Zimmermann, en el que Alemania ofrecía a México territorios estadounidenses si entraba en guerra, y el hundimiento de barcos mercantes llevaron a Estados Unidos a declarar la guerra el 2 de abril. Su ejército era minúsculo, pero con la Ley de Servicio Selectivo reclutó a 2,8 millones de hombres y en el verano de 1918 llegaban a Francia más de 10.000 soldados al día.\n\nEn Rusia, la revolución de febrero derribó al zar y la de octubre llevó al poder a los bolcheviques, que firmaron la paz de Brest-Litovsk el 3 de marzo de 1918 y sacaron al país de la guerra. En el frente occidental, el fracaso de la ofensiva de Nivelle provocó motines en 68 divisiones francesas, y la tercera batalla de Ypres dejó más de medio millón de bajas para avanzar ocho kilómetros. En Cambrai, en noviembre, se usaron por primera vez carros de combate en masa."
+      }
+     ]
     },
     {
-     "titulo": "1914: la guerra corta que no fue",
-     "nivel": "hecho",
-     "texto": "Todos creían que sería corta. Alemania puso en marcha el plan Schlieffen: debilitar el flanco de Alsacia y Lorena para que los franceses atacaran allí, y barrer Bélgica con el grueso de las tropas para llegar a París. El avance inicial fue rapidísimo —las bajas francesas del primer mes superaron las 260.000—, pero una brecha entre los ejércitos alemanes permitió a franceses y británicos detenerlos en el Marne (5-12 de septiembre) y obligó a retroceder 50 kilómetros.\n\nFracasado el plan, empezó la «carrera hacia el mar» y la guerra de trincheras. El alambre de púas, la ametralladora y una artillería mucho más letal que la de 1870 hicieron imposible el asalto a campo abierto, y las tácticas no habían evolucionado al ritmo de la tecnología. En el este, los rusos invadieron Prusia Oriental y fueron aniquilados en Tannenberg, y en el sur ocuparon Galicia. A finales de 1914 Alemania había ganado terreno, pero había perdido la guerra rápida: era una derrota estratégica."
+     "titulo": "La última ofensiva y el armisticio",
+     "cuando": "1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ludendorff jugó su última carta en primavera. La ofensiva «Michael» comenzó el 21 de marzo con las nuevas tácticas de infiltración y avanzó 60 kilómetros en pocos días; los alemanes llegaron a menos de 120 kilómetros de París y bombardearon la capital con cañones ferroviarios. Pero sin carros ni motorización no pudieron consolidar el avance, y el 15 de julio la segunda batalla del Marne abrió la contraofensiva aliada.\n\nLa «Ofensiva de los Cien Días» empezó el 8 de agosto en Amiens. Ludendorff lo llamó el «día negro del ejército alemán» y el 14 de agosto el mando alemán asumió que la guerra no podía terminar militarmente. Bulgaria firmó un armisticio el 29 de septiembre; el Imperio Otomano y Austria-Hungría se rindieron en octubre; en Alemania, los motines y la revolución de noviembre acabaron con el káiser. El armisticio con Alemania se firmó en Compiègne el 11 de noviembre de 1918 a las cinco de la mañana y entró en vigor a las once."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien fija el conflicto entre el 28 de julio de 1914 y las once de la mañana del 11 de noviembre de 1918, y recuerda que fue Alemania la que pidió el armisticio."
+      }
+     ]
     },
     {
-     "titulo": "1915: gas, Galípoli e Italia",
-     "nivel": "hecho",
-     "texto": "El 22 de abril de 1915, en la segunda batalla de Ypres, Alemania usó por primera vez gas de cloro letal: los franceses abandonaron sus posiciones y se abrió una brecha de seis kilómetros que los alemanes no supieron explotar. Las bajas británicas superaron las alemanas (unos 70.000 frente a 35.000). En Artois y Champaña los aliados gastaron un cuarto de millón de hombres para ganar poco.\n\nEn el este, la ofensiva de Gorlice-Tarnów colapsó el frente ruso y provocó la «Gran retirada» de septiembre: Rusia abandonó Polonia, Lituania y gran parte de Curlandia. En los Dardanelos, la operación de Galípoli ideada por Churchill, con australianos y neozelandeses (ANZAC) y más de 500.000 soldados de la Entente, fracasó ante la resistencia otomana de Mustafa Kemal y se evacuó el 9 de enero de 1916, con medio millón de bajas entre ambos bandos. Italia entró en guerra con la Entente en mayo de 1915 tras el tratado de Londres, a cambio de territorios austríacos."
-    },
-    {
-     "titulo": "1916: Verdún y el Somme",
-     "nivel": "hecho",
-     "texto": "1916 fue el año de las grandes matanzas. La batalla de Verdún empezó el 21 de febrero: 1.500 cañones alemanes bombardearon ocho horas una franja de trece kilómetros y la lucha se prolongó más de nueve meses, con cientos de miles de víctimas, sin que la ciudad cayera. El general Pétain se convirtió en héroe nacional por su defensa y la «Voie sacrée» mantuvo el suministro.\n\nEl 1 de julio comenzó la batalla del Somme, con un bombardeo previo de un millón y medio de proyectiles que no destruyó los refugios alemanes: los británicos tuvieron 57.740 bajas el primer día, de ellas 19.240 muertos, 8.000 en la primera media hora. En cuatro meses y medio avanzaron entre ocho y diez kilómetros. El 15 de septiembre aparecieron los primeros carros de combate. En el este, la ofensiva Brusílov fue la mayor victoria de la Entente en toda la guerra y llevó a Austria-Hungría al borde del colapso, pero costó tantas bajas que un año después el ejército ruso se derrumbó."
-    },
-    {
-     "titulo": "1917: entra Estados Unidos y sale Rusia",
-     "nivel": "hecho",
-     "texto": "En enero de 1917 Alemania reanudó la guerra submarina sin restricciones. El telegrama Zimmermann, en el que Alemania ofrecía a México territorios estadounidenses si entraba en guerra, y el hundimiento de barcos mercantes llevaron a Estados Unidos a declarar la guerra el 2 de abril. Su ejército era minúsculo, pero con la Ley de Servicio Selectivo reclutó a 2,8 millones de hombres y en el verano de 1918 llegaban a Francia más de 10.000 soldados al día.\n\nEn Rusia, la revolución de febrero derribó al zar y la de octubre llevó al poder a los bolcheviques, que firmaron la paz de Brest-Litovsk el 3 de marzo de 1918 y sacaron al país de la guerra. En el frente occidental, el fracaso de la ofensiva de Nivelle provocó motines en 68 divisiones francesas, y la tercera batalla de Ypres dejó más de medio millón de bajas para avanzar ocho kilómetros. En Cambrai, en noviembre, se usaron por primera vez carros de combate en masa."
-    },
-    {
-     "titulo": "1918: la última ofensiva y el armisticio",
-     "nivel": "hecho",
-     "texto": "Ludendorff jugó su última carta en primavera. La ofensiva «Michael» comenzó el 21 de marzo con las nuevas tácticas de infiltración y avanzó 60 kilómetros en pocos días; los alemanes llegaron a menos de 120 kilómetros de París y bombardearon la capital con cañones ferroviarios. Pero sin carros ni motorización no pudieron consolidar el avance, y el 15 de julio la segunda batalla del Marne abrió la contraofensiva aliada.\n\nLa «Ofensiva de los Cien Días» empezó el 8 de agosto en Amiens. Ludendorff lo llamó el «día negro del ejército alemán» y el 14 de agosto el mando alemán asumió que la guerra no podía terminar militarmente. Bulgaria firmó un armisticio el 29 de septiembre; el Imperio Otomano y Austria-Hungría se rindieron en octubre; en Alemania, los motines y la revolución de noviembre acabaron con el káiser. El armisticio se firmó el 11 de noviembre de 1918."
-    },
-    {
-     "titulo": "El dinero: cómo se pagó la guerra",
-     "nivel": "hecho",
-     "texto": "La guerra transformó la economía: los gobiernos tomaron el control de la producción y del abastecimiento, y en Alemania y Francia el gasto público superó el 50 % del PIB (el Reino Unido se acercó). Alemania racionó el pan en noviembre de 1914; el Reino Unido acabó controlando el 94 % de los alimentos y racionó en 1918.\n\nEl coste directo se estima en 956.000 millones de marcos oro: 208.000 millones el Imperio británico, 194.000 Alemania, 134.000 Francia, 129.000 Estados Unidos, 106.000 Rusia, 99.000 Austria-Hungría y 63.000 Italia. Aproximadamente el 87 % se pagó con bonos, deuda y emisión de papel moneda, no con impuestos: la deuda nacional alemana llegó a 145.000 millones de marcos. Solo Alemania gastaba en 1916 entre 60 y 70 millones de marcos diarios. El resultado fue una inflación gigantesca y un cambio de acreedor mundial: el Reino Unido pasó de ser el mayor acreedor a estar entre los más endeudados, y Estados Unidos se convirtió en el nuevo acreedor de Europa."
-    },
-    {
-     "titulo": "Las cuentas humanas y materiales",
-     "nivel": "hecho",
-     "texto": "Alemania movilizó a unos 11 millones de hombres y perdió 1,77 millones; Francia movilizó 7,8 millones y perdió 1,4 millones, con 3,2 millones de heridos; Rusia reclutó 12 millones y perdió 1,85 millones; el Reino Unido, 850.000 soldados; Austria-Hungría, 1,5 millones de 7,8; Italia, 700.000 de más de 5 millones. En proporción, las peores pérdidas fueron las de Serbia —130.000 soldados muertos y 540.000 personas, el 11 % de su población— y Montenegro, con el 16 %.\n\nEl bloqueo naval mató de hambre, según un estudio de la Sociedad de Naciones de 1928, a 424.000 alemanes en el invierno de 1916-1917 (hay estimaciones de hasta 733.000). Millones de heridos quedaron con secuelas permanentes y la proporción de mujeres respecto a hombres se disparó. El Imperio Otomano cometió además el genocidio armenio. El coste de reconstrucción de Bélgica, Serbia y el norte de Francia se estimó en más de 100.000 millones de francos."
+     "titulo": "El dinero y las cuentas humanas",
+     "cuando": "1914 – 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La guerra transformó la economía: los gobiernos tomaron el control de la producción y del abastecimiento, y en Alemania y Francia el gasto público superó el 50 % del PIB (el Reino Unido se acercó). Alemania racionó el pan en noviembre de 1914; el Reino Unido acabó controlando el 94 % de los alimentos y racionó en 1918.\n\nEl coste directo se estima en 956.000 millones de marcos oro: 208.000 millones el Imperio británico, 194.000 Alemania, 134.000 Francia, 129.000 Estados Unidos, 106.000 Rusia, 99.000 Austria-Hungría y 63.000 Italia. Aproximadamente el 87 % se pagó con bonos, deuda y emisiones, no con impuestos: la deuda nacional alemana llegó a 145.000 millones de marcos. Solo Alemania gastaba en 1916 entre 60 y 70 millones de marcos diarios. El resultado fue una inflación gigantesca y un cambio de acreedor mundial: el Reino Unido pasó de ser el mayor acreedor a estar entre los más endeudados, y Estados Unidos se convirtió en el nuevo acreedor de Europa.\n\nEl Imperio británico pagó sus compras en Estados Unidos y sostuvo a sus aliados con inversiones, oro, comercio y préstamos procedentes en gran medida de Wall Street.\n\nAlemania movilizó a unos 11 millones de hombres y perdió 1,77 millones; Francia movilizó 7,8 millones y perdió 1,4 millones, con 3,2 millones de heridos; Rusia reclutó 12 millones y perdió 1,85 millones; el Reino Unido, 850.000 soldados; Austria-Hungría, 1,5 millones de 7,8; Italia, 700.000 de más de 5 millones. En proporción, las peores pérdidas fueron las de Serbia —130.000 soldados muertos y 540.000 personas, el 11 % de su población— y Montenegro, con el 16 %.\n\nEl bloqueo naval mató de hambre, según un estudio de la Sociedad de Naciones de 1928, a 424.000 alemanes en el invierno de 1916-1917 (hay estimaciones de hasta 733.000). Millones de heridos quedaron con secuelas permanentes y la proporción de mujeres respecto a hombres se disparó. El Imperio Otomano cometió además el genocidio armenio. El coste de reconstrucción de Bélgica, Serbia y el norte de Francia se estimó en más de 100.000 millones de francos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La cifra que manejan algunos autores es de casi diez millones de militares y trece millones de civiles muertos, admitiendo que no hay datos fiables."
+      }
+     ]
     },
     {
      "titulo": "El mundo que dejó",
-     "nivel": "hecho",
-     "texto": "La guerra acabó con cuatro imperios —el alemán, el austrohúngaro, el ruso y el otomano— y con cuatro dinastías: los Romanov, los Osmanlí, los Hohenzollern y los Habsburgo. De sus ruinas salieron nuevos Estados y naciones que recuperaron la independencia. Los tratados de paz se firmaron entre 1919 y 1920, a partir de la Conferencia de Paz de París inaugurada el 18 de enero de 1919 y con la exclusión de Rusia y de los vencidos.\n\nEuropa perdió la hegemonía mundial en favor de Estados Unidos, y las reparaciones impuestas a Alemania —cobradas con préstamos estadounidenses en un circuito que se derrumbó en 1931— envenenaron la posguerra. El descontento, la inflación y el miedo al bolchevismo alimentaron el fascismo italiano y el nazismo alemán. En Rusia, la guerra fue la puerta de la revolución que cambió el siglo."
+     "cuando": "1918 – 1931",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La guerra acabó con cuatro imperios —el alemán, el austrohúngaro, el ruso y el otomano— y con cuatro dinastías: los Romanov, los Osmanlí, los Hohenzollern y los Habsburgo. De sus ruinas salieron nuevos Estados y naciones que recuperaron la independencia. Los tratados de paz se firmaron entre 1919 y 1920, a partir de la Conferencia de Paz de París inaugurada el 18 de enero de 1919 y con la exclusión de Rusia y de los vencidos.\n\nEuropa perdió la hegemonía mundial en favor de Estados Unidos, y las reparaciones impuestas a Alemania —cobradas con préstamos estadounidenses en un circuito que se derrumbó en 1931— envenenaron la posguerra. El descontento, la inflación y el miedo al bolchevismo alimentaron el fascismo italiano y el nazismo alemán. En Rusia, la guerra fue la puerta de la revolución que cambió el siglo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que la guerra acabó con cuatro imperios y abrió paso a la república y a la banca central de capital privado."
+      }
+     ]
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Quedan abiertas las cifras exactas: los muertos militares se sitúan entre nueve y diez millones y los civiles entre siete y trece, sin recuento fiable, y las estimaciones de hambre y enfermedades del bloqueo varían mucho (de 424.000 a 733.000 alemanes). Tampoco hay acuerdo sobre cuánto pesó cada causa en el estallido: la responsabilidad alemana, la carrera de armamentos, las alianzas rígidas o la propia crisis de julio.\n\nEsta ficha no ha leído del artículo las secciones de reclutamiento, experiencia de los soldados, mujeres, apoyo y oposición a la guerra, tecnología y testimonios. Para seguir el dinero falta además la parte de quién prestó a quién: la madeja de préstamos entre Reino Unido, Francia, Estados Unidos y Alemania, y el detalle de la deuda de guerra, que aquí solo se resume con las cifras del gasto."
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No hay recuento exacto de muertos: los militares se sitúan entre nueve y diez millones y los civiles se estiman en más de siete, con cifras que llegan a trece. No hay acuerdo sobre cuánto pesó cada causa. La fuente leída no permite comprobar el vínculo entre la guerra y la banca central de capital privado, ni detalla toda la cadena de préstamos entre las potencias."
+      }
+     ]
     }
    ],
    "citas": [],
@@ -105866,6 +106877,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Jekyll Island",
       "url": "https://en.wikipedia.org/wiki/Jekyll_Island",
       "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (en): Jekyll Island Club",
+      "url": "https://en.wikipedia.org/wiki/Jekyll_Island_Club",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): History of the Federal Reserve System",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Federal_Reserve_System",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -105881,6 +106902,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Antecedentes: el pánico de 1907",
+     "cuando": "1907 – 1910",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El sistema de bancos nacionales, creado en 1863, daba una moneda poco elástica y reservas inmovilizadas. Tras el pánico de 1907, el Congreso aprobó en 1908 la ley Aldrich-Vreeland, que creó la Comisión Monetaria Nacional. La presidió el senador republicano Nelson Aldrich, a quien sus críticos reprochaban sus lazos con banqueros como J. P. Morgan y la boda de su hija con John D. Rockefeller hijo. Aldrich viajó a Europa contrario a un banco central y volvió partidario de él, sobre todo al ver el sistema alemán."
+      }
+     ]
+    },
+    {
+     "titulo": "La reunión",
+     "cuando": "noviembre de 1910",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 22 de noviembre de 1910 un grupo salió en secreto en tren desde Hoboken hacia el club privado de la isla Jekyll, en Georgia, con el pretexto de cazar patos y usando nombres de pila o claves. Iban Aldrich, el subsecretario del Tesoro A. P. Andrew, Paul Warburg (Kuhn, Loeb), Frank Vanderlip (National City Bank), Henry Davison (J. P. Morgan), Charles Norton (First National Bank de Nueva York) y Benjamin Strong. Las dos fuentes leídas no dan la misma lista: una añade al coronel House y omite a otros.\n\nWarburg dirigió los trabajos y escribió lo principal del llamado plan Aldrich. Vanderlip contó en 1935 que actuaron tan a escondidas como conspiradores, aunque se veían como patriotas, porque si se sabía quiénes habían redactado el proyecto no habría tenido posibilidades."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores destacan que fueron seis, con Warburg entre ellos, que viajaron con nombres falsos y que allí prepararon la forma de volver a presentar el banco central con otro nombre y otro formato."
+      }
+     ]
+    },
+    {
+     "titulo": "Seguir el dinero: el plan Aldrich",
+     "cuando": "1911 – 1912",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El plan proponía una Asociación Nacional de Reserva con al menos 100 millones de dólares de capital y 15 sucursales, controladas por los bancos miembros según su capital, que emitiría moneda. Lo apoyaron la mayoría de los republicanos, los banqueros de Wall Street y la Asociación de Banqueros. Charles Lindbergh padre y Robert La Follette lo denunciaron como el plan del «trust del dinero», y la comisión Pujo investigó durante un año esa concentración de poder. Los demócratas lo rechazaron en su programa de 1912 y ganaron las elecciones."
+      }
+     ]
+    },
+    {
+     "titulo": "La Reserva Federal",
+     "cuando": "1913 – 1916",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Wilson firmó la Ley de la Reserva Federal el 23 de diciembre de 1913, con doce bancos regionales, una junta pública y billetes que son obligación del Gobierno. Vanderlip sostuvo que, aunque el plan Aldrich cayó, sus puntos esenciales estaban en la ley; Lindbergh la llamó el proyecto Aldrich disfrazado. En la práctica, el banco de Nueva York quedó como primero entre iguales, y Warburg fue uno de los nombrados para dirigir el sistema.\n\nEl secreto de Jekyll se conoció sobre todo por un artículo del periodista B. C. Forbes en 1916."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La reunión y la autoría del plan constan. Cuánto pesó ese texto en la ley final se discute: fue un compromiso entre republicanos, demócratas progresistas y conservadores. Las fuentes no concuerdan del todo en la lista de asistentes."
+      }
+     ]
+    }
+   ],
    "vista": "economia"
   },
   {
@@ -108121,90 +109197,97 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Revolución rusa",
       "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_rusa",
-      "consultado": "2026-11-25"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "«Russian Revolution of 1917», Encyclopaedia Britannica (resumen)",
       "url": "https://www.britannica.com/summary/Russian-Revolution",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (en): Russian Revolution",
+      "url": "https://en.wikipedia.org/wiki/Russian_Revolution",
+      "consultado": "2026-12-20"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Qué fue y cuándo",
-     "nivel": "hecho",
-     "texto": "La Revolución rusa es el conjunto de sucesos de 1917 que acabaron con el régimen zarista y llevaron al poder a los bolcheviques. En febrero (marzo en el calendario gregoriano: Rusia seguía usando el juliano) cayó Nicolás II y se formó un Gobierno provisional; en octubre (noviembre gregoriano) ese Gobierno fue derribado y sustituido por el Consejo de Comisarios del Pueblo, presidido por Lenin. De ahí salió la Rusia soviética, que en 1922 se convirtió en la Unión Soviética.\n\nNo fue un acto único. Entre febrero y octubre hubo un «doble poder»: el Gobierno provisional tenía el aparato del Estado y los sóviets, el de Petrogrado el primero, la confianza de obreros y soldados. Las crisis se sucedieron —abril, julio, el golpe de Kornílov en agosto— hasta que los bolcheviques, minoritarios en febrero, se hicieron con la mayoría en los sóviets de las grandes ciudades y tomaron el poder."
+     "titulo": "Antecedentes",
+     "cuando": "1861 – 1916",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Rusia era una autocracia con una economía atrasada: la producción industrial de 1913 era seis veces menor que la alemana y catorce veces menor que la estadounidense, y el capital extranjero poseía casi la mitad de las acciones. En 1905 el Domingo Sangriento, cuando las tropas tirotearon una manifestación pacífica, abrió una primera revolución en la que nació el sóviet de San Petersburgo y que obligó al zar a aceptar una Duma.\n\nLa Gran Guerra lo agravó todo: derrotas, falta de munición y de comida en las ciudades. Nicolás II asumió el mando del ejército en 1915 y quedó señalado como responsable. A finales de 1916 la Duma le advirtió del desastre y un grupo de nobles mató a Rasputín."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene, como hipótesis, que la revolución se montó contra los Romanov por haberse negado a un proyecto globalista surgido a finales del siglo XIX, con intervención de los jesuitas y de los Rothschild. En la misma línea se afirma que se preparaba un asedio a la Rusia zarista por su simpatía hacia Roma y por ser un modelo de monarquía, y se apunta a influencias católicas y jesuitas, la masonería, la banca y la aristocracia como sospechosos habituales."
+      }
+     ]
     },
     {
-     "titulo": "La Rusia zarista y las causas",
-     "nivel": "hecho",
-     "texto": "El imperio era una autocracia de tres siglos: la dinastía Románov reinaba desde 1613. La abolición de la servidumbre en 1861 por Alejandro II liberó mano de obra y empujó a los campesinos a las ciudades, donde la industria creció con capital extranjero: casi la mitad de las acciones rusas estaban en manos foráneas. La producción industrial de 1913 era dos veces y media menor que la francesa, seis veces menor que la alemana y catorce veces menor que la estadounidense, y la renta per cápita, inferior a la de Hungría o España.\n\nEl 85 % de la población vivía en el campo y la tierra se repartía mal: crecía el número de campesinos sin tierra, receptivos a las ideas revolucionarias. La derrota ante Japón en 1905 y el Domingo Sangriento del 22 de enero —una manifestación pacífica tiroteada ante el Palacio de Invierno— abrieron la primera revolución y crearon los sóviets. La Gran Guerra agravó todo: 1.700.000 muertos y 5.950.000 heridos, escasez de alimentos y de munición, y un zar que desoyó a la Duma cuando le advirtió del peligro."
+     "titulo": "Febrero: cae el zar",
+     "cuando": "febrero – marzo de 1917",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Huelgas en Petrogrado y las manifestaciones de mujeres del Día Internacional de la Mujer pidiendo pan derivaron en un levantamiento; la guarnición acabó pasándose a los sublevados. Los mandos del ejército y diputados de la Duma aconsejaron al zar abdicar, y lo hizo el 2 de marzo (15 del calendario gregoriano).\n\nSe formó un Gobierno provisional presidido por el príncipe Lvov. A la vez, los sóviets de obreros y soldados, con el de Petrogrado a la cabeza, controlaban milicias y contaban con la lealtad de las clases bajas: hubo dos poderes."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien subraya que la caída del zarismo y el estallido revolucionario fueron consecuencia de la guerra."
+      }
+     ]
     },
     {
-     "titulo": "La revolución de febrero",
-     "nivel": "hecho",
-     "texto": "El 23 de febrero (8 de marzo), Día Internacional de la Mujer, las mujeres de Petrogrado se manifestaron para exigir pan y se les unieron los obreros en huelga. En tres días las consignas se politizaron —«¡Abajo la guerra!», «¡Abajo la autocracia!»— y el zar ordenó movilizar la guarnición de la capital. Los soldados dispararon primero contra los manifestantes y después se pasaron a los insurgentes, que se armaron con las armas de los puestos de policía.\n\nEl 2 de marzo (15 gregoriano) Nicolás II abdicó y su hermano, el gran duque Miguel, rechazó la corona al día siguiente. Hubo más de un centenar de víctimas, casi todas manifestantes. La caída del régimen fue tan rápida que sorprendió a propios y extraños, y abrió semanas de entusiasmo: se abolió la pena de muerte, se abrieron las prisiones y se proclamaron las libertades de prensa, reunión y conciencia. Lenin llamó a aquella Rusia «el país más libre del mundo»."
+     "titulo": "Del doble poder a la crisis",
+     "cuando": "abril – agosto de 1917",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Gobierno siguió en la guerra. Alemania dejó que Lenin y otros exiliados en Suiza cruzaran su territorio, esperando que el pacifismo sacara a Rusia del conflicto. Lenin llegó con las Tesis de abril: todo el poder a los sóviets y ninguna cooperación con el Gobierno, posición que muchos bolcheviques no compartían.\n\nEn junio fracasó la ofensiva contra Alemania y en julio las protestas fueron reprimidas. En agosto el general Kornílov envió tropas contra Petrogrado y Kérenski tuvo que pedir ayuda a los bolcheviques. Estos pasaron de 24 000 miembros en febrero a 200 000 en septiembre."
+      }
+     ]
     },
     {
-     "titulo": "El doble poder",
-     "nivel": "hecho",
-     "texto": "La Duma formó un Gobierno provisional, primero con Rodzianko y desde el 15 de marzo con el príncipe Lvov, liberal del partido kadete. En paralelo, los sóviets de obreros, campesinos y soldados —el de Petrogrado como principal— se extendieron por todo el país en una semana y tenían la confianza de las clases bajas. La Orden n.º 1, del Sóviet de Petrogrado, prohibió a los oficiales humillar a los soldados y les reconoció derechos de reunión, petición y prensa.\n\nEl programa del Sóviet pedía paz inmediata, tierra para los campesinos, jornada de ocho horas y república democrática; el Gobierno, en cambio, siguió la guerra, no tocó la propiedad de la tierra y aplazó las reformas a una Asamblea Constituyente que nunca llegaba porque millones de votantes estaban en el frente. El Gobierno no podía gobernar sin los sóviets y los sóviets no se atrevían a gobernar solos: de ahí la dualidad, que cristalizó en la figura de Kérenski, socialrevolucionario, vicepresidente del Sóviet y ministro del Gobierno."
+     "titulo": "Octubre: los bolcheviques toman el poder",
+     "cuando": "octubre de 1917 – enero de 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 25 de octubre (7 de noviembre) el comité militar revolucionario, con Trotski, tomó Petrogrado y derribó al Gobierno provisional. El nuevo poder formó el Consejo de Comisarios del Pueblo, presidido por Lenin. En las elecciones de noviembre a la Asamblea Constituyente los bolcheviques sacaron el 25 % de los votos; la Asamblea fue disuelta en enero de 1918. En diciembre se creó la Checa, la policía política, sin base legal pública."
+      }
+     ]
     },
     {
-     "titulo": "De abril a julio",
-     "nivel": "hecho",
-     "texto": "En abril, la publicación de una nota del Gobierno a los aliados —Rusia no abandonaría la guerra— provocó manifestaciones y los primeros enfrentamientos armados; cayó el ministro Miliukov y entraron socialistas moderados en el Gobierno. Lenin, recién llegado del exilio, publicó las Tesis de abril: todo el poder para los sóviets, confiscación de la tierra, control obrero de las fábricas y república de sóviets. Era una posición minoritaria incluso en su propio partido.\n\nEn julio, la ofensiva lanzada por Kérenski fracasó y los soldados de Petrogrado se negaron a volver al frente. Los bolcheviques, desbordados, se opusieron a un levantamiento prematuro: solo eran mayoría en Petrogrado y Moscú. La represión llegó después: Trotski fue encarcelado, Lenin huyó a Finlandia y se restauró la pena de muerte. La reacción se cebó también con los soldados: el general Kornílov ordenó disparar contra los que abandonaran el frente."
+     "titulo": "Guerra civil y muerte de los Romanov",
+     "cuando": "1918 – 1922",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Para salir de la guerra, el nuevo gobierno firmó con Alemania la paz de Brest-Litovsk, con grandes pérdidas de territorio. Estalló la guerra civil entre el Ejército Rojo de Trotski, los blancos, apoyados por potencias extranjeras, y guerrillas campesinas. El régimen nacionalizó el comercio, la banca y la industria.\n\nNicolás II, su familia y sus sirvientes fueron fusilados en julio de 1918. La guerra terminó con la victoria bolchevique y en 1922 nació la Unión Soviética. Nicolas Werth cifra en 13 millones los rusos muertos de forma violenta entre 1914 y 1921, incluidos la guerra mundial, el hambre y el tifus."
+      }
+     ]
     },
     {
-     "titulo": "Kornílov y el giro bolchevique",
-     "nivel": "hecho",
-     "texto": "A finales de agosto de 1917 el general Kornílov envió tres regimientos de caballería contra Petrogrado para aplastar los sóviets y devolver el país a la guerra. El Gobierno no pudo defenderse y los bolcheviques organizaron la resistencia: los obreros cavaron trincheras y los ferroviarios desviaron los trenes a vías muertas hasta que el contingente se disolvió.\n\nEl episodio cambió la correlación de fuerzas. Las masas se rearmaron, los bolcheviques salieron de la semiclandestinidad y el Sóviet de Petrogrado pasó a ser mayoritariamente bolchevique, con Trotski en la presidencia desde el 30 de septiembre. En Moscú, entre junio y septiembre, los bolcheviques pasaron de 75.000 a 198.000 votos mientras socialrevolucionarios y mencheviques se hundían. En el campo, los campesinos se repartieron las tierras por su cuenta durante el verano, sin esperar la reforma prometida."
+     "titulo": "Seguir el dinero",
+     "cuando": "1917 – 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ya en 1917 circulaba en Rusia y en Occidente la idea de que Lenin era un «agente alemán» y de que los bolcheviques se financiaban con «oro alemán». Críticos de derechas han sostenido que la ayuda del espionaje alemán, a través de Alexander Parvus, fue decisiva; los historiadores están divididos porque hay pocas pruebas. Lo comprobado es el interés de Alemania en el regreso de Lenin."
+      }
+     ]
     },
     {
-     "titulo": "La toma del poder en octubre",
-     "nivel": "hecho",
-     "texto": "El Comité Militar Revolucionario del Sóviet de Petrogrado, dirigido por Trotski, preparó la insurrección para la víspera del II Congreso de los Sóviets, que se reunía el 25 de octubre. Los planes se discutieron casi a la vista de todos y Kérenski solo esperaba el desenlace.\n\nEn la noche del 6 al 7 de noviembre (24-25 de octubre juliano) la Guardia Roja ocupó sin resistencia los puentes, las estaciones, el banco central y las centrales de correos y teléfonos, y asaltó el Palacio de Invierno. Hubo cinco muertos y los tranvías siguieron circulando: uno de los acontecimientos más importantes del siglo XX pasó casi inadvertido. El Congreso, con 382 bolcheviques de 562 delegados, ratificó un gobierno formado solo por bolcheviques, el Sovnarkom. Sus primeros decretos: la paz sin anexiones, la tierra para los sóviets campesinos y, el 14 de diciembre, la nacionalización de la banca."
-    },
-    {
-     "titulo": "¿Golpe de Estado o revolución?",
-     "nivel": "hecho",
-     "texto": "El debate empezó el mismo día. La prensa socialista francesa tituló «golpe de Estado»; los propios bolcheviques hablaban entre ellos de «golpe de octubre» y Trotski, en su autobiografía, alternaba «insurrección», «toma del poder» y «golpe de Estado». Rosa Luxemburgo también lo llamó golpe.\n\nMarc Ferro sostiene que, técnicamente, octubre fue un golpe de Estado, pero que no se entiende sin la ebullición revolucionaria del país y el apoyo tácito de las masas a un Gobierno ya desacreditado e impotente. Nicolas Werth lo resume como el choque momentáneo entre un golpe político y una revolución social, antes de que ambos se separaran «hacia décadas de dictadura». La discusión sigue abierta y depende de dónde se ponga el foco: en la capital, donde fue un golpe de minoría; o en el país, donde la autoridad del Estado se había hundido."
-    },
-    {
-     "titulo": "La Constituyente disuelta y la Checa",
-     "nivel": "hecho",
-     "texto": "Las elecciones a la Asamblea Constituyente se celebraron en noviembre de 1917. Los bolcheviques obtuvieron el 25 % de los votos y 175 de los 707 diputados; ganaron los socialrevolucionarios y Víktor Chernov presidió la Asamblea. Se reunió una sola vez: la Guardia Roja la disolvió el 19 de enero de 1918 y murieron veinte manifestantes que protestaron. Fue, según varios historiadores, la decisión que cerró la vía democrática y abrió la guerra civil.\n\nEn diciembre de 1917 se había creado la Checa, la comisión extraordinaria contra el sabotaje y la contrarrevolución, sin base judicial pública y dirigida por Féliks Dzerzhinski. Empezó con unos cien funcionarios y en julio de 1918 tenía 12.000. En los seis primeros meses de 1918 ejecutó a 22 personas; en los seis últimos, a unas 6.000, tras los atentados contra Uritski y Lenin y la sublevación socialrevolucionaria de julio. El «terror rojo» se decretó entonces, como respuesta al «terror blanco» y con el ejemplo jacobino de la Revolución francesa como referencia."
-    },
-    {
-     "titulo": "Brest-Litovsk y el comunismo de guerra",
-     "nivel": "hecho",
-     "texto": "El armisticio con Alemania se firmó el 15 de diciembre de 1917 y la paz el 3 de marzo de 1918. Rusia perdió el 26 % de su población, el 27 % de la superficie cultivada y el 75 % de la producción de hierro y acero, además de Polonia, Lituania, Bielorrusia y Ucrania. Para sostener la guerra civil, el régimen nacionalizó el comercio, la banca, la industria y el artesanado, restableció la disciplina de fábrica (salario a destajo, libreta de trabajo, cierre patronal), impuso las requisas de grano (prodrazvyorstka) y pagó salarios en especie.\n\nLa moneda se hundió y el país volvió al trueque. Moscú y Petrogrado perdieron la mitad de su población y los obreros activos pasaron de tres millones en 1917 a menos de uno en 1921. En marzo de 1921, los marinos de Kronstadt se sublevaron pidiendo sóviets libres y el fin de la policía política; la rebelión se aplastó y el X Congreso del Partido aprobó a la vez la Nueva Política Económica (NEP), una vuelta limitada al mercado, y la prohibición de las tendencias internas."
-    },
-    {
-     "titulo": "La guerra civil y su precio",
-     "nivel": "hecho",
-     "texto": "Entre 1918 y 1921 se enfrentaron los rojos, los blancos —con apoyo de potencias extranjeras— y los verdes, campesinos que rechazaban a ambos. Hubo intervención japonesa y estadounidense en Vladivostok y británica en Múrmansk y Arjánguelsk, y en 1920 una guerra con Polonia que se perdió en el Vístula. Los blancos no ofrecían más que la vuelta al antiguo régimen y la restitución de las tierras, y su retaguardia protagonizó pogromos: unos 150.000 judíos asesinados.\n\nEl Ejército Rojo, fundado por Trotski el 23 de febrero de 1918, integró a 14.000 oficiales zaristas vigilados por comisarios políticos. Las cifras de víctimas siguen discutidas: Nicolas Werth habla de 13 millones de rusos muertos de forma violenta entre 1914 y 1921, de ellos 5 millones por hambre; el demógrafo A. G. Volkov calcula 4,5 millones de muertos en la guerra civil, algo más del 3 % de la población; George Leggett atribuye al Terror Rojo unas 140.000 víctimas."
-    },
-    {
-     "titulo": "Quién se quedó con el poder",
-     "nivel": "hecho",
-     "texto": "La revolución antiautoritaria acabó en un Estado policial de partido único. En marzo de 1921, con Kronstadt recién aplastada, el X Congreso suprimió el derecho de tendencia e implantó el «centralismo democrático». El partido creció como aparato y la burocracia se convirtió en su base social: de ella salió Stalin, secretario general desde el 3 de abril de 1922.\n\nLa revolución mundial que los bolcheviques esperaban no llegó. En Alemania la intentona espartaquista fue reprimida y murieron Liebknecht y Luxemburgo; en Hungría, la república soviética de Béla Kun duró 133 días. En 1919 se fundó en Moscú la III Internacional (Komintern) y la ruptura entre socialdemócratas y comunistas dividió el movimiento obrero. El régimen quedó aislado y fue reconocido por oleadas: Alemania en 1922 (Rapallo), Gran Bretaña, Francia e Italia en 1924, Estados Unidos en 1933 y la Sociedad de Naciones en 1934."
-    },
-    {
-     "titulo": "El dinero: la deuda, los bancos y el «oro alemán»",
-     "nivel": "hecho",
-     "texto": "Rusia era un país endeudado y dependiente del capital extranjero, que poseía casi la mitad de las acciones. La guerra se financió con emisión y deuda y ya antes de febrero los campesinos habían dejado de vender grano a las ciudades. Al llegar al poder, los bolcheviques nacionalizaron la banca el 14 de diciembre de 1917 y a comienzos de 1918 Lenin dejó de reconocer el empréstito ruso, lo que arruinó a miles de rentistas franceses y alimentó el anticomunismo de la clase media europea.\n\nAlemania facilitó el regreso de Lenin desde Suiza atravesando su territorio, con la esperanza de que el pacifismo sacara a Rusia de la guerra. Desde entonces circuló en Rusia y en Occidente la acusación de que Lenin era «agente alemán» y de que los bolcheviques se financiaban con «oro alemán». La fuente recoge la acusación como lo que circulaba, no como un hecho establecido: el alcance real de esa financiación no lo fija el artículo."
-    },
-    {
-     "titulo": "El relato de Britannica",
-     "nivel": "hecho",
-     "texto": "Britannica atribuye el estallido a la corrupción gubernamental, la política reaccionaria de Nicolás II y las pérdidas rusas en la Gran Guerra. En febrero de 1917 hubo disturbios por falta de comida en Petrogrado y el 23 de febrero (8 de marzo) no menos de 130.000 hombres estaban en piquetes; cuando el ejército se unió a los rebeldes, el zar abdicó. El Gobierno provisional de Lvov (marzo) quiso seguir la guerra y chocó con el Sóviet de Petrogrado; se reorganizó cuatro veces, con Kerensky desde julio y un intento de golpe de Kornílov. En septiembre los bolcheviques tenían mayoría en los sóviets de Petrogrado y Moscú y en octubre dieron un golpe «casi incruento»: ocuparon edificios y puntos estratégicos, Kerensky huyó y el congreso de sóviets aprobó un Gobierno mayoritariamente bolchevique."
-    },
-    {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Quedan abiertas varias cuestiones que la ficha no resuelve. Primera, las cifras: Werth, Volkov y Leggett no coinciden en los muertos de la guerra civil y el terror, y las diferencias son de millones. Segunda, el dinero: cuánto pesó la financiación alemana de los bolcheviques y qué papel tuvo la banca extranjera antes y después de octubre; la fuente solo recoge que la acusación del «oro alemán» circulaba. Tercera, la violencia: si los campos abiertos por la Checa anticiparon el Gulag estalinista, que la fuente deja explícitamente como cuestión abierta. Cuarta, la responsabilidad: unos historiadores la ponen en la ideología y otros en la dinámica de la guerra y la contrarrevolución.\n\nPara seguir el dinero y el poder harían falta fuentes primarias que esta ficha no tiene: los papeles alemanes del programa de apoyo a los revolucionarios, los archivos financieros soviéticos y la contabilidad de la deuda zarista. Mientras no se consulten, lo que aquí se dice del dinero es lo que dice la fuente abierta, ni más ni menos."
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe cuánto dinero alemán llegó a los bolcheviques ni cuánto pesó. No está confirmado que la orden de matar a la familia imperial saliera de Lenin y Sverdlov. En lo leído no aparece ninguna prueba de un complot jesuita, masónico, aristocrático o de los Rothschild. La historiografía sigue dividida entre escuelas sobre el sentido de octubre."
+      }
+     ]
     }
    ],
    "citas": [],
@@ -114239,7 +115322,7 @@ window.CRONO = {
      {
       "titulo": "American Cancer Society: Our History",
       "url": "https://www.cancer.org/about-us/who-we-are/our-history.html",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Philanthropy Roundtable: American Cancer Society",
@@ -114250,6 +115333,16 @@ window.CRONO = {
       "titulo": "Wikipedia (es): American Cancer Society",
       "url": "https://es.wikipedia.org/wiki/American_Cancer_Society",
       "consultado": "2026-11-24"
+     },
+     {
+      "titulo": "Wikipedia (en): American Cancer Society",
+      "url": "https://en.wikipedia.org/wiki/American_Cancer_Society",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): List of unproven and disproven cancer treatments",
+      "url": "https://en.wikipedia.org/wiki/List_of_unproven_and_disproven_cancer_treatments",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -114260,6 +115353,75 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Fundación",
+     "cuando": "mayo de 1913",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La American Society for the Control of Cancer se fundó en Nueva York el 22 de mayo de 1913 por diez médicos y cinco laicos o empresarios. Entonces se consideraba impropio nombrar el cáncer en público, y la sociedad puso la educación como primera tarea."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la sociedad la fundó Rockefeller."
+      }
+     ]
+    },
+    {
+     "titulo": "Campañas y voluntarios",
+     "cuando": "1913 – 1938",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Publicó artículos, un boletín mensual (Campaign Notes) y reclutó médicos por todo el país. En 1921 encargó una película muda, «The Reward of Courage», para animar a las revisiones. En 1936 se organizó el Ejército Femenino de Campo; entre 1935 y 1938 las personas dedicadas al control del cáncer en Estados Unidos pasaron de 15.000 a 150.000."
+      }
+     ]
+    },
+    {
+     "titulo": "Nuevo nombre y dinero para investigar",
+     "cuando": "1944 – 1946",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1944 tomó el nombre de American Cancer Society. En 1946 la filántropa Mary Lasker y sus colaboradores ayudaron a reunir más de 4 millones de dólares, de ellos 1 millón para un programa de investigación. Desde entonces financia a investigadores, entre ellos varios premios Nobel, y publica las revistas «Cancer» y «CA»."
+      }
+     ]
+    },
+    {
+     "titulo": "Los tratamientos no probados",
+     "cuando": "siglo XX – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La sociedad se pronuncia sobre tratamientos alternativos (homeopatía, naturopatía, ayunos, terapias magnéticas y otros) con la fórmula de que la evidencia disponible no respalda que curen o prevengan el cáncer."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que la sociedad y la agencia del medicamento estadounidense (FDA) mantienen una lista de métodos «no probados» cuyos criterios alcanzan a todo lo natural, barato, no tóxico y sin patente, mientras la quimioterapia y la radiación, caras y patentables, quedan como opción oficial."
+      }
+     ]
+    },
+    {
+     "titulo": "El dinero y las críticas",
+     "cuando": "1995 – 2023",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1995 dos economistas denunciaron que la delegación de Arizona dedicaba cerca del 95 % de los donativos a sueldos y gastos generales; la sociedad respondió que trabajaban para un grupo financiado por el tabaco. Su consejero delegado cobró 2,4 millones de dólares en 2009-2010, la segunda mayor remuneración de una entidad benéfica en EE. UU. En 2012 recaudó 934 millones y gastó 943, y en 2013 centralizó las filiales. En 2023 declaró destinar el 81 % a programas."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La aportación inicial de John D. Rockefeller Jr. que recoge la versión de la ficha no aparece en las páginas leídas hoy, y ninguna lo presenta como fundador. Tampoco se ha comprobado una lista conjunta con la FDA ni los criterios que se le atribuyen."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -114301,12 +115463,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Anthroposophical Society",
       "url": "https://en.wikipedia.org/wiki/Anthroposophical_Society",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Goetheanum: Rudolf Steiner (cronología)",
       "url": "https://goetheanum.ch/en/society/rudolf-steiner",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (en): Goetheanum",
+      "url": "https://en.wikipedia.org/wiki/Goetheanum",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -114328,29 +115495,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
+     "titulo": "Raíces teosóficas",
+     "cuando": "1902 – 1912",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Rudolf Steiner fue secretario general de la sección alemana de la Sociedad Teosófica desde 1902. La llevó con mucha independencia, enlazándola con la filosofía, la ciencia europea y el esoterismo cristiano, mientras la sociedad tenía su centro en Adyar, en la India. La ruptura llegó cuando la dirección teosófica presentó al niño Jiddu Krishnamurti como el Cristo reencarnado: Steiner vetó en su sección a los miembros de la orden creada en torno a él, y a finales de 1912 Annie Besant hizo retirar la carta a la sección alemana."
+      }
+     ]
+    },
+    {
      "titulo": "Fundación",
-     "nivel": "hecho",
-     "texto": "Nació el 28 de diciembre de 1912 en Colonia con unos 3.000 miembros; formaban el consejo Marie von Sivers, Michael Bauer y Carl Unger, con Steiner como asesor y conferenciante."
+     "cuando": "diciembre de 1912 – 1913",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Sociedad Antroposófica se fundó el 28 de diciembre de 1912 en Colonia con unos 3.000 miembros; el mismo artículo fecha en otro pasaje el nacimiento en febrero de 1913 y la primera asamblea en enero, en Berlín. Formaban el consejo Marie von Sivers, Michael Bauer y Carl Unger, y Steiner figuraba como asesor y conferenciante. Buscaba un camino espiritual más occidental. Con ella se marcharon 55 de las 69 logias alemanas, unas 2.500 personas."
+      }
+     ]
+    },
+    {
+     "titulo": "El primer Goetheanum",
+     "cuando": "1913 – 1923",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1913 empezó en Dornach (Suiza) un edificio de madera y hormigón diseñado por Steiner, con dos cúpulas, para las representaciones teatrales de la sociedad. A su alrededor creció una colonia de seguidores. Se abrió en septiembre de 1920 y ardió en la Nochevieja de 1922. Se ha dicho que el incendio fue provocado, pero no está probado."
+      }
+     ]
     },
     {
      "titulo": "Refundación",
-     "nivel": "hecho",
-     "texto": "En la Navidad de 1923 se refundó en Dornach como Sociedad Antroposófica General, con una Escuela de Ciencia Espiritual y sede en el Goetheanum. Hoy tiene sociedades nacionales en muchos países."
+     "cuando": "1923 – 1928",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre los miembros jóvenes, que impulsaban escuelas, clínicas y granjas, y los antiguos se produjo una división. En la Navidad de 1923 se refundó en Dornach como Sociedad Antroposófica General, con Steiner de presidente, sociedades nacionales y una Escuela de Ciencia Espiritual. El segundo Goetheanum, enteramente de hormigón, se empezó en 1924 y se terminó en 1928, ya muerto Steiner. Sigue siendo la sede."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien resume la historia diciendo que Steiner, al dejar la teosofía, fundó la sociedad en Dornach; lo comprobado es que la primera fundación fue en Colonia y que en Dornach fue la refundación."
+      }
+     ]
     },
     {
-     "titulo": "Crisis",
-     "nivel": "hecho",
-     "texto": "El régimen nazi la prohibió en Alemania el 1 de noviembre de 1935 por sus «estrechas relaciones» con el extranjero; según historiadores, Steiner atraía y a la vez inquietaba al nazismo y sostuvo posturas contradictorias sobre los judíos. De los años treinta a los sesenta, disputas por los derechos de sus libros y la dirección espiritual la partieron en grupos."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Artur Sala dice que Steiner la funda en Dornach tras dejar la teosofía y que, tras el incendio, el segundo Goetheanum es hoy su sede."
+     "titulo": "Nazismo y divisiones",
+     "cuando": "1925 – años sesenta",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 1 de noviembre de 1935 el régimen nazi la prohibió en Alemania, con una orden de Reinhard Heydrich que alegaba sus relaciones con masones, judíos y pacifistas extranjeros y su oposición a la idea nacionalsocialista de pueblo. Los maestros judíos de las escuelas Waldorf fueron despedidos. Muerto Steiner, la sociedad se dividió entre su viuda, Marie Steiner-von Sivers, e Ita Wegman, que había sido su amante; las disputas sobre los derechos de sus libros y la dirección espiritual la tuvieron partida en grupos hasta principios de los años sesenta."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos historiadores sostienen que las posturas contradictorias de Steiner hacían que la antroposofía atrajera y a la vez amenazara al nazismo, y que tuvo tanto opiniones antisemitas como filosemitas."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La primera fundación fue en Colonia, no en Dornach, según la fuente; Dornach es la sede y el lugar de la refundación."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fechas de la fundación inicial no coinciden ni dentro de un mismo artículo. La causa del incendio de 1922 no se ha establecido."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -121156,65 +122365,93 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Tratado de Versalles (1919)",
       "url": "https://es.wikipedia.org/wiki/Tratado_de_Versalles_(1919)",
-      "consultado": "2026-11-25"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "«Treaty of Versailles», Encyclopaedia Britannica (resumen)",
       "url": "https://www.britannica.com/summary/Treaty-of-Versailles-1919",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (en): Treaty of Versailles",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Versailles",
+      "consultado": "2026-12-20"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Qué fue y cuándo",
-     "nivel": "hecho",
-     "texto": "El Tratado de Versalles es el acuerdo de paz que terminó con el estado de guerra entre Alemania y los Aliados. Se firmó el 28 de junio de 1919 en la Galería de los Espejos del Palacio de Versalles, exactamente cinco años después del atentado de Sarajevo, y entró en vigor el 10 de enero de 1920.\n\nLo negociaron más de cincuenta países en la Conferencia de Paz de París, durante los seis meses que van del armisticio del 11 de noviembre de 1918 a la firma. No fue el único acuerdo: con Austria se firmó Saint-Germain-en-Laye (19 de septiembre de 1919), con Bulgaria Neuilly (27 de noviembre de 1919), con Hungría Trianon (2 de junio de 1920) y con Turquía Sèvres (10 de agosto de 1920)."
+     "titulo": "Cómo se negoció",
+     "cuando": "noviembre de 1918 – junio de 1919",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras el armisticio del 11 de noviembre de 1918, la Conferencia de Paz de París abrió las discusiones el 18 de enero de 1919. Decidían sobre todo Francia (Clemenceau), Reino Unido (Lloyd George), Estados Unidos (Wilson) e Italia (Orlando), los «cuatro grandes», en sesiones cerradas. Clemenceau quería garantizar la seguridad de Francia, cuyas regiones industriales del noreste estaban arrasadas, debilitando a Alemania; estadounidenses y británicos le negaron la frontera del Rin.\n\nEl texto se presentó a Alemania en mayo como única alternativa a reanudar la guerra; su delegación, encabezada por Brockdorff-Rantzau, lo consideró un dictado. Se firmó el 28 de junio en la Galería de los Espejos, la sala elegida a propósito por Clemenceau porque allí se había proclamado el Imperio alemán en 1871, y entró en vigor el 10 de enero de 1920."
+      }
+     ]
     },
     {
-     "titulo": "Cómo se negoció: el Diktat",
-     "nivel": "hecho",
-     "texto": "Las discusiones sobre los términos de la paz empezaron el 18 de enero de 1919. El texto se presentó a Alemania en mayo como única alternativa: rechazarlo habría supuesto reanudar las hostilidades. La delegación alemana, dirigida por el conde Ulrich von Brockdorff-Rantzau, no vio margen de negociación y lo consideró un dictado.\n\nEl día siguiente a la aceptación, el 23 de junio de 1919, fue declarado día de luto en Alemania y se recuerda como «el pecado original» de la recién nacida República de Weimar. El tratado dividió la política interior: la derecha y los nacionalistas rechazaban todo el texto y querían revocarlo; el centro liberal y los socialdemócratas intentaban suavizar las cláusulas más dañinas para evitar otra guerra."
+     "titulo": "Qué impuso",
+     "cuando": "1919 – 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El artículo 231 declaraba a Alemania y sus aliados responsables de la guerra y sostenía las reparaciones. Alemania perdió unos 65 000 km² en Europa y 7 millones de habitantes, además de todas sus colonias: Alsacia y Lorena volvieron a Francia, buena parte de Posen y Prusia Occidental pasaron a Polonia y se prohibió la unión con Austria. El ejército quedó en 100 000 hombres, sin artillería pesada, submarinos ni aviación, y se ocupó la orilla izquierda del Rin. Creó además la Sociedad de Naciones, sin Alemania, y fijó principios laborales como la jornada de ocho horas."
+      }
+     ]
     },
     {
-     "titulo": "Los territorios",
-     "nivel": "hecho",
-     "texto": "Alemania pasó de 540.766 km² en 1910 a 468.787 km² en 1925 y perdió todo su imperio colonial. Alsacia y Lorena volvieron a Francia (14.522 km², 1.815.000 habitantes en 1905). El Sarre quedó bajo la Sociedad de Naciones, que cedió a Francia su explotación económica durante quince años, y volvió a Alemania por el plebiscito de 1935. Eupen, Malmedy y Moresnet pasaron a Bélgica; el norte de Schleswig-Holstein, a Dinamarca tras un plebiscito.\n\nPosen y Prusia Occidental, con parte de Silesia, fueron a Polonia (53.800 km² y 4.224.000 habitantes en 1931); Danzig y Memel quedaron como ciudades libres. Las colonias se repartieron entre los vencedores: Togo y Camerún entre Francia y el Reino Unido, África del Sudoeste (la actual Namibia) bajo tutela de la Unión Sudafricana, Tanganica al Reino Unido —con Ruanda y Burundi para Bélgica— y Nueva Guinea Alemana a Australia. Se prohibió expresamente la unión política de Austria con Alemania (Anschluss)."
+     "titulo": "Las críticas al nacer",
+     "cuando": "1919 – 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La aceptación se vivió en Alemania con un día de luto. En Francia la derecha lo vio demasiado blando y la izquierda demasiado duro; el mariscal Foch dijo que no era una paz, sino un armisticio de veinte años, porque no se anexionaba Renania. Keynes, que había participado en las negociaciones, lo llamó «paz cartaginesa». El Senado de Estados Unidos no lo ratificó y el país quedó fuera de la Sociedad de Naciones."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que se humilló a Alemania a propósito, para que, herida en su orgullo, volviera a atacar."
+      }
+     ]
     },
     {
-     "titulo": "El desarme",
-     "nivel": "hecho",
-     "texto": "El ejército alemán quedó reducido a 100.000 hombres y 4.000 oficiales, sin artillería pesada, submarinos ni aviación. Se prohibió fabricar material de guerra, se disolvió el Estado Mayor del Ejército y se suprimió el servicio militar obligatorio. La orilla izquierda del Rin quedó ocupada y Renania desmilitarizada, y el canal de Kiel se internacionalizó.\n\nAlemania tuvo que entregar además material militar y su flota de guerra. Las condiciones estaban pensadas para que el país no pudiera volver a combatir en mucho tiempo: dejaban un ejército pequeño, sin aviación ni submarinos, y una industria militar prohibida."
+     "titulo": "Seguir el dinero: las reparaciones",
+     "cuando": "1919 – 1932",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Además de dinero, Alemania debía entregar barcos mercantes, carbón, ganado, productos químicos y cables submarinos. En 1921 la comisión de reparaciones fijó 132 000 millones de marcos oro, pero solo exigía en la práctica 50 000 millones; la cifra alta permitía a los aliados salvar la cara ante su público. Alemania hizo un único pago completo en efectivo, en junio de 1921. Los incumplimientos llevaron a Francia y Bélgica a ocupar el Ruhr en 1923, en plena hiperinflación. El plan Dawes (1924) y el plan Young (1929) reorganizaron y rebajaron los pagos."
+      }
+     ]
     },
     {
-     "titulo": "El artículo 231 y las reparaciones",
-     "nivel": "hecho",
-     "texto": "El artículo 231 hacía a Alemania y sus aliados responsables de haber causado la guerra, y de ahí salió la base jurídica de las reparaciones. El tratado creó una Comisión de Reparaciones de Guerra con el monto por definir; la cifra quedó fijada después en 132.000 millones de marcos de oro (31.400 millones de dólares y 6.600 millones de libras de la época, unos 642.000 millones de dólares de 2020). Muchos economistas la consideraron excesiva en su momento: superaba las reservas internacionales alemanas.\n\nEl pago no fue solo dinero. Alemania entregó todos sus barcos mercantes de más de 1.400 toneladas y 200.000 toneladas anuales de nuevos barcos, 44 millones de toneladas de carbón y 371.000 cabezas de ganado al año durante cinco años, la mitad de su producción química y farmacéutica y todos sus cables submarinos. La deuda se alargó décadas: el principal se liquidó en 1983 y los intereses, el 3 de octubre de 2010."
+     "titulo": "Del rechazo al nazismo",
+     "cuando": "1933 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hitler hizo del tratado una bandera. En 1933 canceló los pagos y abandonó la Sociedad de Naciones; en 1935 restableció el servicio militar y el rearme, en 1936 remilitarizó Renania y en 1938 anexionó Austria. El resentimiento contra el tratado impulsó al partido nazi; el historiador Richard Evans sostiene, en cambio, que lo que acabó con la República de Weimar fue la Gran Depresión."
+      }
+     ]
     },
     {
-     "titulo": "El trabajo: la parte XIII",
-     "nivel": "hecho",
-     "texto": "El tratado no solo repartió territorios y deudas. Su parte XIII, artículos 387 a 427, fijó por primera vez principios laborales comunes: que el trabajo no debe considerarse una mercancía, el derecho de asociación de trabajadores y empresarios, un salario que permita un nivel de vida razonable, la jornada de ocho horas o 48 semanales donde aún no existiera, el descanso semanal de al menos 24 horas, la abolición del trabajo infantil, la igualdad de remuneración entre hombres y mujeres por trabajo de igual valor y sistemas de inspección con participación de mujeres."
+     "titulo": "La deuda hasta el final",
+     "cuando": "1953 – 2010",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La conferencia de Londres de 1953 redujo a la mitad las deudas derivadas del tratado. Los intereses que habían quedado aplazados hasta la reunificación se terminaron de pagar el 3 de octubre de 2010."
+      }
+     ]
     },
     {
-     "titulo": "La Sociedad de Naciones y el Senado de EE. UU.",
-     "nivel": "hecho",
-     "texto": "El tratado creó la Sociedad de Naciones, impulsada por el presidente estadounidense Woodrow Wilson, para arbitrar las disputas internacionales y evitar nuevas guerras. Se vetó el ingreso de Alemania y de la Rusia bolchevique, lo que dejó fuera desde el principio a dos potencias.\n\nEl Senado de los Estados Unidos no ratificó el tratado, de modo que el país que había inspirado la organización no entró en ella. Eso redujo desde el primer día el peso de la Sociedad de Naciones."
-    },
-    {
-     "titulo": "La crítica: Keynes y el ascenso de Hitler",
-     "nivel": "hecho",
-     "texto": "La crítica más citada es la del economista británico John Maynard Keynes, que participó en las negociaciones y llamó al tratado «paz cartaginesa»: lo consideraba económicamente impagable y contraproducente. Desde entonces se discute cuánto contribuyó Versalles al ascenso del nazismo. Hitler se opuso al tratado desde el comienzo de su carrera política y lo usó como bandera, y las condiciones —la culpa, las reparaciones, los territorios perdidos— alimentaron el discurso nacionalista.\n\nLos historiadores no lo tienen por causa única: lo sitúan entre las causas, junto a la hiperinflación, la crisis de 1929 y la debilidad de la República de Weimar. Lo que sí consta es que el tratado fue violado abiertamente en los años treinta y que nadie lo impidió."
-    },
-    {
-     "titulo": "Lo que añade Britannica",
-     "nivel": "hecho",
-     "texto": "Britannica fecha la firma el 28 de junio de 1919 y precisa que lo negociaron sobre todo Estados Unidos, Gran Bretaña y Francia, sin participación de los vencidos. Alemania fue obligada a aceptar la culpa de las pérdidas aliadas y a pagar grandes reparaciones; su territorio europeo se redujo cerca de un 10 %, sus posesiones de ultramar fueron confiscadas y su ejército quedó recortado. El tratado creó la Sociedad de Naciones, la Organización Internacional del Trabajo y el Tribunal Permanente de Justicia Internacional, y la amargura que generó contribuyó al ambiente que llevó al fascismo en Italia y al ascenso del partido nazi en Alemania."
-    },
-    {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Queda abierto cuánto pesó exactamente Versalles en la llegada de Hitler frente a la crisis económica y a la política alemana, y cuánto de la hiperinflación de 1923 se debe a las reparaciones y cuánto a la forma de financiarlas. También falta el detalle de la deuda alemana entre 1920 y 2010, que esta ficha resume con una sola fuente, y la negociación interna entre los vencedores, que exigiría leer las actas de la Conferencia de Paz.\n\nSeguir el dinero aquí es seguir la deuda: quién prestó a Alemania el dinero con que pagó, con qué condiciones y qué garantías exigió, es la pieza que falta y no está en esta ficha. Lo que aquí se dice de las cifras es lo que dice la fuente abierta, sin añadidos."
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Se sigue discutiendo si el tratado fue demasiado duro o demasiado débil y cuánto pesó frente a la crisis económica. Las fuentes leídas describen un compromiso entre vencedores con fines opuestos, que ni reconcilió a Alemania ni la debilitó de forma permanente; no recogen un plan para que volviera a atacar."
+      }
+     ]
     }
    ],
    "citas": [],
@@ -130450,12 +131687,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (referencia, sin contrastar)",
       "url": "https://es.wikipedia.org/wiki/Abraham_Maslow",
-      "consultado": "2026-11-03"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Simply Psychology: Maslow's Hierarchy of Needs",
       "url": "https://www.simplypsychology.org/maslow.html",
       "consultado": "2026-12-04"
+     },
+     {
+      "titulo": "Wikipedia (en): Abraham Maslow",
+      "url": "https://en.wikipedia.org/wiki/Abraham_Maslow",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -130467,6 +131709,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nació en Brooklyn el 1 de abril de 1908, el mayor de siete hijos de emigrantes judíos de Ucrania, y recordaba una niñez solitaria entre libros. Iba a estudiar Derecho, pero se pasó a la psicología en la Universidad de Wisconsin, donde investigó la conducta de dominación y sexual de los primates con Harry Harlow y se doctoró en 1934."
+      }
+     ],
+     "cuando": "1908 – 1934"
+    },
+    {
+     "titulo": "Nueva York y la jerarquía de necesidades",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Trabajó con Edward Thorndike en Columbia y entre 1937 y 1951 enseñó en el Brooklyn College. Allí trató a exiliados europeos como Alfred Adler y Erich Fromm, y a la antropóloga Ruth Benedict y al psicólogo Max Wertheimer, cuya forma de ser fue la base de su estudio de las personas sanas. En 1943 propuso la jerarquía de necesidades: las superiores aparecen a medida que se cubren las básicas, desde las fisiológicas y la seguridad hasta la autorrealización."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien añade que el sistema mantiene a la gente atrapada en las necesidades básicas con el miedo a no llegar a fin de mes."
+      }
+     ],
+     "cuando": "1935 – 1951"
+    },
+    {
+     "titulo": "La «tercera fuerza»",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Brandeis dirigió el departamento de psicología y encabezó la psicología humanista, una «tercera fuerza» frente al psicoanálisis y el conductismo. Aplicada a la empresa, su teoría buscaba que los trabajadores crecieran e innovaran. Llamó «experiencias cumbre» a los momentos de plenitud, más frecuentes a su juicio en las personas autorrealizadas, y creía que el LSD o la psilocibina podían provocarlas en ciertas condiciones."
+      }
+     ],
+     "cuando": "1951 – 1967"
+    },
+    {
+     "titulo": "La psicología transpersonal y el final",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1967 la American Humanist Association lo nombró Humanista del Año y sufrió un infarto grave. Convencido de que la psicología humanista no explicaba los estados místicos, impulsó una cuarta corriente, la transpersonal, cuya revista nació en 1969. Murió de un infarto en Menlo Park el 8 de junio de 1970."
+      }
+     ],
+     "cuando": "1967 – 1970"
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La idea de que un sistema retiene deliberadamente a las personas en las necesidades básicas no aparece en los artículos leídos sobre Maslow."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -132323,7 +133620,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Aldous Huxley",
       "url": "https://es.wikipedia.org/wiki/Aldous_Huxley",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Aldous Huxley",
+      "url": "https://en.wikipedia.org/wiki/Aldous_Huxley",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -132353,23 +133655,70 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Escritor y filósofo británico (Godalming, 1894 – Los Ángeles, 1963), de una familia de intelectuales: nieto del biólogo Thomas Huxley y hermano de Julian. Estudió en Eton; una enfermedad lo dejó casi ciego año y medio."
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nació en Godalming el 26 de julio de 1894, en una familia de intelectuales: su abuelo paterno era el biólogo Thomas Henry Huxley y su hermano Julian fue también biólogo y divulgador. Estudió en Eton. A los dieciséis años una queratitis lo dejó casi ciego durante dieciocho meses y le quedó la visión muy limitada, por lo que abandonó la idea de ser médico y se graduó en literatura inglesa en Oxford."
+      }
+     ],
+     "cuando": "1894 – 1915"
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Profesor breve en Eton, novelista y ensayista crítico de las convenciones sociales, interesado en misticismo y parapsicología. En 1932 escribió Un mundo feliz, distopía de una sociedad gobernada por el condicionamiento."
+     "titulo": "El escritor satírico y «Un mundo feliz»",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dio clases de francés en Eton, donde tuvo de alumno a Eric Blair, el futuro George Orwell. Trabajó en revistas literarias y desde 1921 ganó fama con novelas que satirizaban a la burguesía y a los intelectuales ingleses, como «Contrapunto» (1928). En 1932 escribió en cuatro meses «Un mundo feliz», que describe una sociedad de castas regida por el condicionamiento psicológico."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que perteneció a la Sociedad Fabiana, la organización socialista británica, y que su novela anticipa un futuro de seres humanos diseñados biológicamente."
+      }
+     ],
+     "cuando": "1916 – 1936"
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, fue miembro de la Sociedad Fabiana, imaginó un futuro de humanos diseñados y previó dictaduras que necesitarían el consentimiento de los gobernados."
+     "titulo": "Estados Unidos, la mística y el pacifismo",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1937 se instaló en California con su familia. Expuso su pacifismo en «El fin y los medios», trabajó como guionista en Hollywood y desde 1939 se vinculó a la Sociedad Vedanta del sur de California, donde fue iniciado por el swami Prabhavananda. En «La filosofía perenne» (1945) sostuvo que las religiones comparten unas mismas verdades. En 1949 escribió a Orwell para elogiar «1984»."
+      }
+     ],
+     "cuando": "1937 – 1952"
+    },
+    {
+     "titulo": "Los psicodélicos y sus advertencias",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1953 probó la mescalina bajo la supervisión del psiquiatra Humphry Osmond y lo contó en «Las puertas de la percepción» (1954). Volvió a experimentar una docena de veces con mescalina, LSD y psilocibina.\n\nEn 1958 publicó «Nueva visita a un mundo feliz» y, en una entrevista televisada con Mike Wallace, alertó sobre la superpoblación, las jerarquías sociales y el uso de la tecnología en las sociedades de masas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores destacan su aviso de que las dictaduras futuras, para durar, necesitarán el consentimiento de los gobernados."
+      }
+     ],
+     "cuando": "1953 – 1958"
+    },
+    {
+     "titulo": "Los últimos años",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Enfermo de cáncer desde 1960, publicó «La isla» (1962), contrapunto de «Un mundo feliz», y siguió dando conferencias. Fue asesor de las primeras investigaciones de Timothy Leary en Harvard, de quien luego se distanció. Murió en Los Ángeles el 22 de noviembre de 1963, el mismo día que Kennedy, tras pedir que le administraran LSD."
+      }
+     ],
+     "cuando": "1960 – 1963"
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La novela y su tema constan. En lo leído no aparece la militancia fabiana.\n\nPendiente: fuentes de la Sociedad Fabiana sobre sus socios."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La militancia fabiana no consta: los dos artículos leídos no la mencionan. Haría falta una fuente sobre los socios de la Sociedad Fabiana."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -133830,12 +135179,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Alois Brunner",
       "url": "https://es.wikipedia.org/wiki/Alois_Brunner",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Alois Brunner",
       "url": "https://en.wikipedia.org/wiki/Alois_Brunner",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -133850,23 +135199,76 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Oficial de las SS y criminal de guerra austríaco (Nádkút, 8-4-1912 – Siria, c. 2001 o 2010), hijo de un granjero; estudió contabilidad y trabajó de vendedor hasta 1932."
+     "cuando": "1912 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Alois Brunner nació el 8 de abril de 1912 en Nádkút (hoy Rohrbrunn, Austria), hijo de un granjero. Estudió contabilidad y trabajó de vendedor. Ingresó muy joven en el partido nazi (los artículos leídos no coinciden en si a los 16 o a los 19 años) y en las SA. En 1933 pasó a Alemania y entró en la Legión Austríaca. Tras la anexión de Austria se incorporó a las SS y a la Oficina Central de Emigración Judía de Viena, que llegó a dirigir en 1939. Eichmann lo consideraba su mejor hombre."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Ayudante de Eichmann en la sección de la Gestapo encargada de las deportaciones, que lo llamó su mejor hombre, organizó transportes desde Austria, Francia, Eslovaquia y otros lugares y envió a unos 100.000 judíos a las cámaras de gas. Mandó el campo de Drancy de junio de 1943 a agosto de 1944. Eludió el juicio, se fue en 1954 a Egipto y después a Siria, donde perdió un ojo y varios dedos por cartas bomba en 1961 y 1980, atribuidas a la inteligencia israelí. Francia lo condenó en ausencia; murió sin cumplir pena y sin mostrar arrepentimiento."
+     "titulo": "Las deportaciones",
+     "cuando": "1939 – 1943",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Participó en el plan de Nisko para confinar judíos en Polonia y organizó las deportaciones de Austria. En febrero de 1942, al mando de un tren de Viena a Riga, mató a tiros al financiero Siegmund Bosel, enfermo y sacado de un hospital. Después dirigió las deportaciones de Salónica."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Brunner fue uno de los miles de nazis acogidos en El Cairo."
+     "titulo": "Drancy y Eslovaquia",
+     "cuando": "1943 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue comandante del campo de Drancy, junto a París, de junio de 1943 a agosto de 1944; desde allí salieron unas 24.000 personas, y se le recuerda por las torturas y los interrogatorios. En julio de 1944, con la Wehrmacht en retirada, hizo detener y deportar a más de un millar de niños. Desde septiembre de 1944 aplastó la resistencia judía en Eslovaquia y siguió deportando desde el campo de Sereď. En total se le atribuye el envío de más de 100.000 judíos a guetos y campos."
+      }
+     ]
+    },
+    {
+     "titulo": "La huida",
+     "cuando": "1945 – 1954",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se le confundió con Anton Brunner, otro deportador de Viena que fue ejecutado. Según contó él mismo en 1985, obtuvo de las autoridades estadounidenses documentos con nombre falso y trabajó de conductor para su ejército. En 1954, con un pasaporte falso de la Cruz Roja, salió por Roma a Egipto, donde traficó con armas, y de allí a Siria."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha dicho que colaboró tras la guerra con la Organización Gehlen, el servicio de espionaje alemán apoyado por Estados Unidos. También se sostiene que El Cairo acogió a miles de nazis y que Brunner fue uno de ellos."
+      }
+     ]
+    },
+    {
+     "titulo": "Protegido en Siria",
+     "cuando": "1954 – 2001 o 2010",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Damasco usó el nombre de Georg Fischer y fue asesor del Gobierno. El régimen baazista lo protegió y le pagó; según las informaciones recogidas, a cambio de enseñar técnicas de interrogatorio y tortura. Cartas bomba le costaron un ojo en 1961 y los dedos de la mano izquierda en 1980; la inteligencia militar israelí y el Mossad, respectivamente, figuran como autores según lo publicado en 2017 y 2018. A finales de los años ochenta Siria estuvo cerca de entregarlo a la Alemania Oriental, pero la caída del Muro cortó el plan. Nunca mostró arrepentimiento."
+      }
+     ]
+    },
+    {
+     "titulo": "Condenas y búsqueda",
+     "cuando": "1954 – 2021",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Francia lo condenó a muerte en ausencia en 1954 y a cadena perpetua en 2001, por la deportación de 345 huérfanos. Siria rechazó durante años a investigadores y peticiones de extradición. En 2014 el Centro Simon Wiesenthal informó de que habría muerto en Siria en 2010; en 2017 una investigación francesa, con testimonios de antiguos guardianes, situó la muerte en diciembre de 2001, encerrado en un sótano. Un tribunal de Viena lo declaró muerto en 2021."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su paso por Egipto en 1954 consta, antes de instalarse en Siria; no aparece El Cairo en el artículo en español ni la cifra de miles de nazis. La fecha de la muerte no está fijada: el Centro Simon Wiesenthal informó en 2014 de que habría muerto en Siria en 2010."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se conocen con certeza la fecha ni el lugar de su muerte: el servicio interior alemán mantiene 2010 frente a la fecha de 2001. El BND destruyó en los años noventa su expediente, y los restantes se contradicen sobre si trabajó para él. No se sabe en qué consistió exactamente su trabajo para Siria. La cifra de miles de nazis en El Cairo no aparece en lo leído."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -133980,7 +135382,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Prince_Aly_Khan",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Aly Khan",
@@ -133996,6 +135398,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Aly Khan",
       "url": "https://en.wikipedia.org/wiki/Aly_Khan",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): James H. Madole",
+      "url": "https://en.wikipedia.org/wiki/James_H._Madole",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -134005,23 +135412,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Príncipe ismaelí (Turín, 13-6-1911 – París, 12-5-1960), hijo del Aga Khan III y de una italiana, conocido como jinete, propietario de caballos de carreras y figura de la prensa."
+     "cuando": "1911 – 1935",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Aly Salomone Khan nació en Turín el 13 de junio de 1911, hijo del Aga Khan III, jefe de los ismaelíes nizaríes, y de la bailarina italiana Teresa Magliano. Lo educaron tutores en la India y en Francia y después estudió Derecho en Inglaterra."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Sirvió en la Legión Extranjera francesa desde 1939 y en un regimiento británico desde 1940, hasta teniente coronel. Se casó en 1936 con Joan Yarde-Buller y fue después el tercer marido de la actriz Rita Hayworth. En el testamento de 1957 su padre dejó el título a su hijo Karim, Aga Khan IV. Desde 1958 representó a Pakistán ante la ONU y fue vicepresidente de la Asamblea General. Murió tras un accidente de tráfico en Suresnes."
+     "titulo": "Guerra, bodas y caballos",
+     "cuando": "1936 – 1953",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1936 se casó en París con Joan Guinness, divorciada de un diputado de la familia cervecera, con quien tuvo a Karim y Amyn. Sirvió en la Legión Extranjera francesa desde 1939 y en un regimiento británico desde 1940, hasta teniente coronel; participó en el desembarco del sur de Francia de 1944.\n\nDespués de la guerra compró la mitad de las cuadras de carreras de su padre y fue uno de los principales criadores. Divorciado en 1949, se casó con Rita Hayworth, con quien tuvo a Yasmin; se divorciaron en 1953."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Madole tenía relación con el príncipe Aly Khan."
+     "titulo": "El poder: herencia y Naciones Unidas",
+     "cuando": "1957 – 1960",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El testamento del Aga Khan III, leído en julio de 1957, saltó a Aly y nombró imán a su hijo Karim, alegando los cambios del mundo, incluidos los descubrimientos atómicos. En 1958 Pakistán lo nombró representante ante la ONU, donde fue vicepresidente de la Asamblea General y presidió el Comité de Observación de la Paz.\n\nMurió el 12 de mayo de 1960 tras un choque en Suresnes, cerca de París. Su fortuna fue casi entera a sus hijos; dejó además legados, como 280 000 dólares a su prometida, Bettina. Sus restos se trasladaron a Siria en 1972."
+      }
+     ]
+    },
+    {
+     "titulo": "La relación con Madole",
+     "cuando": "sin fecha conocida",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que el activista estadounidense James Madole tenía relación con él."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "James Madole (1927-1979) fue un neonazi estadounidense que dirigió el National Renaissance Party y mezcló el nazismo con el ocultismo."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La relación con Madole no aparece ni en los artículos sobre Aly Khan ni en el de Madole leídos hoy: queda sin comprobar."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La relación con Madole no aparece ni en el artículo sobre Aly Khan ni en el de Madole leídos hoy: queda sin comprobar, igual que de qué tipo habría sido."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -135390,22 +136830,27 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Anton Rupert",
       "url": "https://en.wikipedia.org/wiki/Anton_Rupert",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Anton Rupert",
       "url": "https://es.wikipedia.org/wiki/Anton_Rupert",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Anton Rupert",
       "url": "https://es.wikipedia.org/wiki/Anton_Rupert",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Anton Rupert",
       "url": "https://en.wikipedia.org/wiki/Anton_Rupert",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): 1001 Club",
+      "url": "https://en.wikipedia.org/wiki/1001_Club",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -135424,23 +136869,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Empresario, filántropo y conservacionista sudafricano (Graaff-Reinet, 4-10-1916 – Stellenbosch, 18-1-2006), formado en Química en la Universidad de Pretoria, donde luego enseñó."
+     "cuando": "1916 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Anthony Edward Rupert nació en Graaff-Reinet, en la actual provincia sudafricana del Cabo Oriental, el 4 de octubre de 1916. Dejó Medicina por falta de dinero, se licenció en Química en la Universidad de Pretoria y dio clase allí un tiempo. En los años cuarenta perteneció al Broederbond, sociedad secreta afrikáner, que después juzgó absurda y abandonó."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Empezó en 1941 con un negocio de limpieza en seco y, con una inversión mínima y dos socios, a fabricar cigarrillos; de ahí creció el grupo Rembrandt, tabaco y artículos de lujo, del que salió también la sociedad de inversión Remgro, y entró en las listas de Forbes de grandes fortunas. Fue miembro fundador del WWF y presidente de su rama sudafricana, impulsó los parques transfronterizos y fundó en 1997 la Peace Parks Foundation, con Nelson Mandela y el príncipe Bernardo como patrocinadores fundadores."
+     "titulo": "El dinero: tabaco y lujo",
+     "cuando": "1939 – 1999",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fundó en 1939 una tabaquera que pronto llamó Rembrandt, tras un negocio de limpieza en seco, y con dos socios y una inversión de 10 libras fabricó cigarrillos en un garaje. El grupo absorbió intereses en Rothmans, creó en 1988 la suiza Richemont (Cartier, Montblanc) y dio origen a la sociedad de inversión Remgro; en 1999 Rothmans se fusionó con British American Tobacco. Entró en la lista de Forbes de las mayores fortunas. En 1966 la sección del Cabo del gobernante Partido Nacional lo quiso como relevo «moderado» de Verwoerd, dentro del sistema del apartheid."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, creó el Club de los 1001 con el príncipe Bernardo para financiar el WWF."
+     "titulo": "El WWF y el Club de los 1001",
+     "cuando": "1961 – 1973",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue uno de los miembros fundadores del WWF (1961) y presidió su rama sudafricana. La organización no conseguía dinero para sus gastos generales, y Rupert propuso al príncipe Bernardo de los Países Bajos, presidente del WWF Internacional, reunir a mil donantes de 10 000 dólares. En 1970 nació el fondo «The 1001»: Rupert presidió el comité de captación y su ejecutivo de Rothmans Charles de Haes lo puso en marcha, pagado por él; De Haes acabó dirigiendo el WWF hasta 1993. La lista de miembros era confidencial. En la de 1987 había al menos 60 sudafricanos, entre ellos destacados miembros del Broederbond."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien resume que creó el Club de los 1001 junto con el príncipe Bernardo para financiar el WWF."
+      }
+     ]
+    },
+    {
+     "titulo": "Parques de la paz y final",
+     "cuando": "1997 – 2006",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1997 fundó la Peace Parks Foundation para crear parques transfronterizos, con una aportación inicial de la fundación Rupert, y con Nelson Mandela, Bernardo y él mismo como patronos. Murió en Stellenbosch el 18 de enero de 2006, con un patrimonio estimado en 1700 millones de dólares. Su hijo Johann dirige Richemont y Remgro."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El artículo en español liga a Rupert con el fondo «1001» de 1970, sin cita que lo respalde, y el artículo sobre Bernardo atribuye la fundación del 1001 Club al príncipe: las dos mitades constan por separado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La creación del fondo con Bernardo está acreditada. La fuente leída recoge que una investigación sudafricana de los años noventa describió una red de intereses económicos y de inteligencia en torno a la conservación durante el apartheid; no se ha leído que atribuya esas operaciones a Rupert."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -140727,7 +142205,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Carroll Quigley",
       "url": "https://en.wikipedia.org/wiki/Carroll_Quigley",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -140740,6 +142218,61 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "naturaleza": "filosofia",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1910 – 1941",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Carroll Quigley nació en Boston el 9 de noviembre de 1910. Estudió Historia en Harvard, donde obtuvo la licenciatura, el máster y el doctorado, y enseñó en Princeton y en Harvard."
+      }
+     ]
+    },
+    {
+     "titulo": "Profesor en Georgetown",
+     "cuando": "1941 – 1976",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De 1941 a 1976 enseñó en la Escuela de Servicio Exterior de Georgetown; su curso sobre la evolución de las civilizaciones, impartido hasta 1972, tuvo gran peso entre los alumnos. En los años cincuenta asesoró al Departamento de Defensa, a la Marina, a la Smithsonian y a un comité de la Cámara de Representantes sobre astronáutica.\n\nUno de sus alumnos, en 1965, fue Bill Clinton, que en 1991, al lanzar su campaña presidencial, lo citó como una influencia importante."
+      }
+     ]
+    },
+    {
+     "titulo": "La red anglófila y el dinero",
+     "cuando": "1961 – 1966",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Publicó «The Evolution of Civilizations» (1961) y «Tragedy and Hope» (1966). En este último afirmó que existe una red internacional anglófila, los grupos de la Mesa Redonda nacidos en torno a Cecil Rhodes y Alfred Milner, y que a comienzos de los años sesenta se le permitió examinar durante dos años sus papeles. Dijo no tener aversión a ella ni a la mayoría de sus fines; su principal reparo era que quisiera permanecer desconocida.\n\nEn la misma obra trata de un consorcio de dirigentes de bancos centrales que formó el Banco de Pagos Internacionales. El historiador Robert Rotberg reprochó al libro que carece de aparato académico y no cita fuentes."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo presenta como un conocedor que habla desde dentro de un cártel de bancos centrales con agenda propia."
+      }
+     ]
+    },
+    {
+     "titulo": "Cómo se usaron sus libros",
+     "cuando": "1970 – 1977",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "W. Cleon Skousen (1970) y Gary Allen (1971), portavoz de la John Birch Society, se apoyaron en «Tragedy and Hope» para sostener que había una única gran conspiración. Quigley los rechazó: dijo que nunca la había llamado conspiración, que los banqueros internacionales no eran un bloque, que estaban muy divididos y que su poder se redujo mucho entre 1931 y 1940. También negó haber hallado pruebas de que Milner financiara a los bolcheviques.\n\nSe jubiló en junio de 1976 y murió el 3 de enero de 1977 de un infarto."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Su tesis sobre la red de la Mesa Redonda descansa en buena parte en su propio testimonio de haber visto los papeles, y la obra no remite a ellos. La fuente leída no permite comprobar el alcance real de esa influencia. Su «La tradición angloamericana» (The Anglo-American Establishment) se publicó en 1981, después de su muerte."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -142798,7 +144331,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: David Bohm",
       "url": "https://es.wikipedia.org/wiki/David_Bohm",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): David Bohm",
+      "url": "https://en.wikipedia.org/wiki/David_Bohm",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -142810,6 +144348,71 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1917 – 1943",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "David Joseph Bohm nació en Wilkes-Barre (Pensilvania) el 20 de diciembre de 1917, hijo de un comerciante de muebles judío de origen austriaco y de una madre judía lituana. Estudió en Pennsylvania State College y Caltech y se doctoró en Berkeley con J. Robert Oppenheimer. Allí militó en organizaciones comunistas."
+      }
+     ]
+    },
+    {
+     "titulo": "La bomba y el veto",
+     "cuando": "1942 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Oppenheimer quiso llevarlo a Los Álamos, pero el general Leslie Groves le negó la habilitación por sus ideas. Sus cálculos sobre colisiones de partículas sirvieron al Proyecto Manhattan y quedaron clasificados, de modo que no podía acceder a su propio trabajo; Oppenheimer certificó la tesis. Después calculó para los separadores que enriquecieron el uranio de la bomba de Hiroshima."
+      }
+     ]
+    },
+    {
+     "titulo": "Macartismo y exilio",
+     "cuando": "1949 – 1957",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Profesor en Princeton, donde trató de cerca a Einstein, en 1949 fue llamado ante el Comité de Actividades Antiamericanas y se acogió a la Quinta Enmienda para no declarar contra colegas. Fue detenido en 1950 y absuelto en 1951, pero Princeton lo había suspendido y no le renovó el contrato. Marchó a São Paulo; el consulado de EE. UU. le retiró el pasaporte y, al adoptar la nacionalidad brasileña, perdió la estadounidense, que recuperó en 1986. Pasó por Israel y se instaló en el Reino Unido. Abandonó el marxismo tras la represión de Hungría en 1956."
+      }
+     ]
+    },
+    {
+     "titulo": "La física",
+     "cuando": "1951 – 1959",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Publicó «Quantum Theory» (1951) y en 1952 propuso una interpretación causal de la mecánica cuántica con variables ocultas, que reproducía las predicciones habituales y al principio fue en general ignorada. Su trabajo pesó en las desigualdades de John Bell. En 1959 descubrió con Yakir Aharonov el efecto que lleva sus nombres."
+      }
+     ]
+    },
+    {
+     "titulo": "Orden implicado y conciencia",
+     "cuando": "1959 – 1992",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Birkbeck College desarrolló con Basil Hiley la idea de un orden implicado del que las cosas observables serían aspectos semiautónomos, expuesta en «La totalidad y el orden implicado» (1980). Mantuvo un largo intercambio con Jiddu Krishnamurti sobre el pensamiento y la conciencia, visto con recelo por parte de sus colegas, y no descartó de entrada lo paranormal. Murió de un infarto en Londres el 27 de octubre de 1992."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien interpreta el orden implicado como otro nombre de una matriz de información, que identifica con el tiempo."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La interpretación de Bohm reproduce las predicciones de la teoría cuántica habitual, por lo que sigue siendo una interpretación entre varias. En las fuentes leídas no consta que él hablara de una matriz de información ni que la identificara con el tiempo."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -143159,7 +144762,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): David Rockefeller",
       "url": "https://en.wikipedia.org/wiki/David_Rockefeller",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Bologna massacre",
+      "url": "https://en.wikipedia.org/wiki/Bologna_massacre",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -143178,23 +144786,70 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Banquero estadounidense (Nueva York, 12-6-1915 – 20-3-2017), nieto de John D. Rockefeller, fundador de Standard Oil, y último hijo vivo de John D. Rockefeller Jr."
+     "cuando": "1915 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "David Rockefeller nació en Nueva York el 12 de junio de 1915, hijo menor de John D. Rockefeller Jr. y nieto del cofundador de Standard Oil. Se graduó en Harvard, estudió en la London School of Economics con Friedrich Hayek y se doctoró en Economía en Chicago en 1940. En la Segunda Guerra Mundial sirvió en la inteligencia militar en el norte de África y Francia."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "En 1946 entró en el Chase National Bank, ligado a la familia; lo presidió desde 1960, fue presidente y jefe ejecutivo de 1969 a 1980 y siguió como presidente hasta 1981, siendo el mayor accionista individual con un 1,7 %. Con él el banco se expandió por el mundo. Asistió en 1954 a la primera reunión de Bilderberg, impulsó la Comisión Trilateral (1973), presidió el Consejo de Relaciones Exteriores y desde 1978 fue la cabeza de la familia y de su oficina."
+     "titulo": "El banco",
+     "cuando": "1946 – 1981",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1946 entró en el Chase National Bank, ligado a la familia y a la industria petrolera, que presidía su tío Winthrop Aldrich. Fue presidente desde 1960 y presidente y consejero delegado de 1969 a 1980, y dejó la presidencia en 1981; en 1980 era el mayor accionista individual, con un 1,7 %. Extendió el banco por el mundo, incluidas Moscú y China. Su gestión fue criticada por los préstamos problemáticos, y en 1975 la Reserva Federal lo calificó de banco con problemas, antes de recuperarse."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, el atentado de Bolonia fue una falsa bandera financiada por David Rockefeller y la Trilateral; además, Rockefeller, miembro de los Peregrinos, fundador de Bilderberg y de la Trilateral, era accionista de International Resorts."
+     "titulo": "Poder y redes",
+     "cuando": "1949 – 1980",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entró como director en el Consejo de Relaciones Exteriores en 1949, asistió a las reuniones de Bilderberg y, al negarse estas a incluir a Japón, ayudó a fundar la Comisión Trilateral en 1973. Trató a jefes de Estado y a directores de la CIA como Allen Dulles y Richard Helms. En 1979 influyó, con Henry Kissinger y John McCloy, para que Carter admitiera al sah de Irán en Estados Unidos, lo que precipitó la crisis de los rehenes."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores añaden que pertenecía a la sociedad de los Peregrinos, que fundó Bilderberg además de la Trilateral y que tenía acciones de International Resorts."
+      }
+     ]
+    },
+    {
+     "titulo": "El atentado de Bolonia",
+     "cuando": "1980",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La bomba de la estación de Bolonia mató a 85 personas el 2 de agosto de 1980. Fueron condenados varios miembros del grupo neofascista NAR, y los procesos de los años 2020 señalaron a Licio Gelli, jefe de la logia P2, como cerebro."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria lo presenta como una operación de falsa bandera pagada por Rockefeller y la Trilateral."
+      }
+     ]
+    },
+    {
+     "titulo": "Cabeza de familia",
+     "cuando": "1978 – 2017",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al morir sus hermanos quedó como jefe de la familia. Sus críticos lo acusaron toda la vida de promover un orden mundial unificado; en sus memorias respondió que, si el cargo era trabajar por un mundo más integrado, se declaraba culpable con orgullo. Murió el 20 de marzo de 2017 con una fortuna estimada en 3300 millones de dólares."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Constan su presencia en la primera reunión de Bilderberg y su relación con la Trilateral. El atentado de Bolonia, los Peregrinos e International Resorts no aparecen en lo buscado; la acusación sobre Bolonia no tiene respaldo en las fuentes leídas."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída relaciona a Rockefeller ni a la Trilateral con el atentado de Bolonia, ni menciona a los Peregrinos o International Resorts."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -146285,12 +147940,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://it.wikipedia.org/wiki/Elvina_Pallavicini",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (it): Elvina Pallavicini",
       "url": "https://it.wikipedia.org/wiki/Elvina_Pallavicini",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Elvina Pallavicini",
@@ -146314,23 +147969,60 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Aristócrata italiana (Génova, 22-1-1914 – Cortina d'Ampezzo, 29-8-2004), hija del marqués Giacomo Medici del Vascello y de Olga Leumann."
+     "cuando": "1914 – 1940",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Elvina Medici del Vascello nació en Génova el 22 de enero de 1914, hija del marqués Giacomo Medici del Vascello y de Olga Leumann. En 1939 se casó con Guglielmo de Pierre de Bernis de Courtavel, que desde 1937 era príncipe Pallavicini por adopción. El marido, piloto de la aviación militar italiana, fue dado por desaparecido el 1 de agosto de 1940 tras un combate aéreo sobre el Mediterráneo y declarado muerto en 1950. Tuvieron una hija, Maria Camilla."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que los Pallavicini proceden de Irán."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "En 1939 se casó con el príncipe Pallavicini, piloto militar desaparecido en combate en 1940. Durante la ocupación alemana de Roma apoyó a los partisanos monárquicos, lo que le valió la medalla de bronce al valor militar. Desde 1977 encabezó el grupo de la «nobleza negra» romana que respaldó al arzobispo Lefebvre, a quien acogió en su palacio. A comienzos de los años 2000 apoyó en política a Cheney y Rumsfeld."
+     "titulo": "La ocupación de Roma",
+     "cuando": "1943 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Durante la ocupación alemana de Roma apoyó a los partisanos monárquicos, lo que le valió la medalla de bronce al valor militar. También se la recuerda por su mediación entre los monárquicos y los aliados al final de la guerra."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, los Pallavicini proceden de Irán y empujaron a la guerra, y Rumsfeld fue a verla a su palacio antes de la invasión."
+     "titulo": "La «nobleza negra» y Lefebvre",
+     "cuando": "1977",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1977 encabezó un grupo de la «nobleza negra» romana que respaldó al arzobispo Marcel Lefebvre, contrario al Concilio Vaticano II. Lo invitó a dar una conferencia en su palacio Pallavicini-Rospigliosi, junto al Quirinal. Pablo VI intentó frenarla por medio de prelados, de un príncipe Colonna y del exiliado rey Humberto II; se le advirtió en privado de una excomunión. La conferencia se celebró el 6 de junio de 1977 ante unos cuatrocientos invitados, no hubo excomunión y la aristocracia romana quedó más dividida."
+      }
+     ]
+    },
+    {
+     "titulo": "Política estadounidense y muerte",
+     "cuando": "2000 – 2004",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En los primeros años 2000 apoyó las políticas del vicepresidente de Estados Unidos, Dick Cheney, y del secretario de Defensa, Donald Rumsfeld. Murió en Cortina d'Ampezzo el 29 de agosto de 2004."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien va más lejos y sostiene que la familia empujó a la guerra y que Rumsfeld visitó a la princesa en su palacio antes de la invasión."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Consta su apoyo a las políticas de Cheney y Rumsfeld. En los artículos leídos no aparecen el origen iraní de la familia ni la visita de Rumsfeld."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Consta su apoyo a Cheney y Rumsfeld. El artículo leído no menciona un origen iraní de la familia, ni la visita de Rumsfeld, ni que ella influyera en la decisión de ir a la guerra."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -147020,17 +148712,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Erich_Priebke",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Erich Priebke",
       "url": "https://es.wikipedia.org/wiki/Erich_Priebke",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Erich Priebke",
       "url": "https://es.wikipedia.org/wiki/Erich_Priebke",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -147049,23 +148741,80 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Capitán de las SS alemán (Hennigsdorf, 29-7-1913 – Roma, 11-10-2013)."
+     "cuando": "1913 – 1943",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Erich Priebke nació en Hennigsdorf, Prusia, el 29 de julio de 1913. Según contó él, quedó huérfano joven, lo crio un tío y trabajó de camarero en Berlín, Londres y la Riviera italiana. Desde 1936 trabajó como intérprete para las SS y la Gestapo, y desde 1941 estuvo destinado en Roma a las órdenes de Herbert Kappler, del que llegó a ser capitán y principal colaborador."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Fue el principal colaborador de Kappler en la matanza de las Fosas Ardeatinas (24-3-1944, 335 italianos asesinados) en represalia por una bomba partisana. En 1946 escapó del campo de Rímini, obtuvo documentos falsos en Roma y huyó a Argentina, con apoyo de algunos sacerdotes del Tirol del Sur; vivió medio siglo en San Carlos de Bariloche, donde fue un miembro destacado de la comunidad alemana. Descubierto por una televisión estadounidense, fue extraditado a Italia en 1995, condenado en 1998 a cadena perpetua tras varias apelaciones y murió en arresto domiciliario; Roma y el Vaticano rechazaron celebrar sus exequias."
+     "titulo": "Las Fosas Ardeatinas",
+     "cuando": "marzo de 1944",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 23 de marzo de 1944 la resistencia atacó en la Via Rasella a una compañía alemana y causó 33 muertos. La represalia fijada fue de diez italianos por cada alemán. El 24, bajo el mando de Priebke y Karl Hass, 335 personas, entre ellas más de 70 judíos, fueron asesinadas de un tiro en la nuca en grupos de cinco, y las cuevas se volaron. Priebke llevaba la lista, en la que había cinco víctimas de más, y disparó él mismo contra dos hombres."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Priebke vivió en Bariloche, la «capital del Tercer Reich en el exilio»."
+     "titulo": "La huida",
+     "cuando": "1946 – 1948",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1946 escapó de un campo británico en Rímini. Vivió un tiempo en Vipiteno, en Tirol del Sur, donde en 1948 un sacerdote lo volvió a bautizar con el nombre de Otto Pape, y partió a Argentina con documentos falsos. Recibió ayuda de varios sacerdotes. Él mismo dijo que su fuga contó con la red del obispo Alois Hudal."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "También se ha atribuido la fuga a la organización ODESSA, sin prueba citada."
+      }
+     ]
+    },
+    {
+     "titulo": "Bariloche",
+     "cuando": "1948 – 1994",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Vivió unos 46 años libre en San Carlos de Bariloche. Fue camarero, abrió una charcutería, presidió la asociación cultural germano-argentina y viajaba a Europa. En 1991 el libro «El pintor de la Suiza argentina», de Esteban Buch, ya lo nombraba entre los nazis instalados en la ciudad."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha llamado a Bariloche la «capital del Tercer Reich en el exilio»."
+      }
+     ]
+    },
+    {
+     "titulo": "Descubrimiento y extradición",
+     "cuando": "1994 – 1995",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En abril de 1994 un equipo de la cadena estadounidense ABC, con Sam Donaldson, lo abordó en la calle. Otro antiguo nazi del lugar, Reinhard Kopps, lo había señalado. Priebke admitió su papel y alegó que cumplía órdenes. Fue arrestado en mayo. Sus recursos, sobre todo la prescripción del delito, alargaron la extradición hasta que Argentina la concedió a finales de 1995."
+      }
+     ]
+    },
+    {
+     "titulo": "Juicios y muerte",
+     "cuando": "1996 – 2013",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 1 de agosto de 1996 un tribunal militar italiano decidió ponerlo en libertad, lo que provocó protestas; fue detenido de nuevo y el Tribunal de Casación anuló la sentencia. Tras un nuevo juicio y apelaciones, en 1998 fue condenado, junto con Hass, a cadena perpetua, que cumplió en arresto domiciliario. Murió en Roma el 11 de octubre de 2013, con 100 años. La diócesis de Roma prohibió los funerales en sus iglesias, los ofició la tradicionalista Sociedad de San Pío X entre disturbios y fue enterrado en un lugar secreto."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La residencia en Bariloche consta; la expresión sobre la capital en el exilio es del autor y no aparece en el artículo. El descubrimiento televisivo aparece fechado en 1995, y el artículo sobre Reinhard Kopps sitúa el reportaje en mayo de 1994."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha establecido en las fuentes leídas quién organizó en concreto su fuga ni con qué dinero. El nombre de capital del Tercer Reich en el exilio no aparece en los artículos sobre Priebke."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -148076,17 +149825,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Eva Perón",
       "url": "https://es.wikipedia.org/wiki/Eva_Per%C3%B3n",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Eva Perón",
       "url": "https://es.wikipedia.org/wiki/Eva_Per%C3%B3n",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Eva Perón",
       "url": "https://en.wikipedia.org/wiki/Eva_Per%C3%B3n",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Ratlines (World War II aftermath)",
+      "url": "https://en.wikipedia.org/wiki/Ratlines_(World_War_II_aftermath)",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -148104,23 +149858,60 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Actriz y política argentina (Los Toldos, 7-5-1919 – Buenos Aires, 26-7-1952), hija extramatrimonial de Juana Ibarguren y Juan Duarte, con una infancia pobre."
+     "cuando": "1919 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "María Eva Duarte nació en Los Toldos (provincia de Buenos Aires) el 7 de mayo de 1919, hija extramatrimonial de Juana Ibarguren y Juan Duarte, que tenía otra familia legítima, y tuvo una infancia pobre. En 1935 se mudó a Buenos Aires para ser actriz; en 1943 era la actriz de radio mejor pagada del país y cofundó el primer sindicato de trabajadores de radio. Conoció a Juan Domingo Perón en enero de 1944 y se casaron al año siguiente."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Llegó a Buenos Aires en 1935, en 1943 era una de las actrices de radio mejor pagadas y cofundó el sindicato del sector. Conoció a Perón en 1944 y se casaron al año siguiente; primera dama desde 1946, su poder creció con la Fundación Eva Perón, la asistencia social, la defensa de los trabajadores y el voto femenino. En 1947 hizo una gira de 64 días, la mayor parte por Europa, con seis días en Suiza. Su figura sigue dividiendo a los argentinos."
+     "titulo": "Alemania nazi y Argentina: el dinero",
+     "cuando": "1943 – 1946",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En mayo de 1943 Walter Schellenberg, jefe de las SS, pactó en secreto con militares argentinos que no se detendría a nazis y que habría un intercambio de valijas diplomáticas; en junio un golpe militar abrió el camino a Perón. Los nazis pagaban además a funcionarios argentinos. La Wikipedia en inglés recoge además que Otto Skorzeny facilitó la salida de fondos saqueados a las víctimas del Holocausto y que, según se ha informado, los depositó a nombre de Eva, entonces futura esposa de Perón. En 1945 el Departamento de Estado de EE. UU. informó de que las fortunas de jerarcas nazis llegaban a Buenos Aires por valija diplomática."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que el 10 de agosto de 1944, en el hotel Maison Rouge de Estrasburgo, Martin Bormann autorizó la fuga de capitales y que más de 6000 millones de dólares acabaron en Buenos Aires. Cuentan que Bormann se sirvió de Skorzeny para mandar dinero a España y de allí en submarino a Argentina, que llegó a los Perón por medio del Deutsche Bank de Buenos Aires (100 millones de dólares hasta 1955) y que Evita se apropió del oro y lo puso a su nombre; Skorzeny habría viajado entre España y Argentina para recuperarlo."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Bormann aprobó en 1944 en Estrasburgo la fuga de capitales a Buenos Aires; Skorzeny habría movido el dinero a Argentina, donde pasó a los Perón por el Deutsche Bank, y Evita, tras apropiarse del oro, depositó en su gira de 1947 más de 800 millones en Suiza."
+     "titulo": "Primera dama y gira europea",
+     "cuando": "1946 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Perón ganó la presidencia en 1946 y el poder de Eva creció con rapidez: dirigió áreas de Trabajo y Salud, fue intermediaria entre Perón y los sindicatos e impulsó el voto femenino, aprobado como ley el 9 de septiembre de 1947. Ese año hizo la «Gira del Arcoíris», 64 días por ocho países, con España, Italia, el Vaticano, Francia y seis días en Suiza, donde la recibieron con protestas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que en esa gira depositó en Suiza más de 800 millones."
+      }
+     ]
+    },
+    {
+     "titulo": "Poder, muerte y cadáver",
+     "cuando": "1948 – 1955 y después",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Creó la Fundación Eva Perón, de asistencia social, y el Partido Peronista Femenino. En 1951 la CGT la propuso como candidata a la vicepresidencia, pero la enfermedad y la presión militar la obligaron a renunciar. Murió de cáncer de cuello uterino el 26 de julio de 1952, a los 33 años. Tras el golpe que derrocó a Perón en 1955, los militares se apoderaron de su cadáver, que estuvo desaparecido 14 años. Su figura sigue dividiendo a los argentinos."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El artículo en inglés recoge que la oposición antiperonista especuló con que la gira servía para depositar fondos en Suiza y lo cuestiona, porque había formas mucho más discretas de hacerlo. Estrasburgo, Bormann, Skorzeny y el Deutsche Bank no aparecen en los artículos leídos."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La relación entre el dinero nazi y la Argentina de Perón tiene indicios publicados, pero el depósito a nombre de Eva se da solo como algo que se ha informado. La oposición antiperonista especuló con que la gira servía para meter fondos en Suiza; la Wikipedia en inglés lo considera improbable, porque había formas más discretas de hacerlo, y duda de que existiera la cuenta. La reunión de Estrasburgo y las cifras de 6000, 100 y 800 millones no aparecen en las fuentes leídas."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -150888,7 +152679,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Francis Parker Yockey",
       "url": "https://en.wikipedia.org/wiki/Francis_Parker_Yockey",
-      "consultado": "2026-11-02"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Francis Parker Yockey",
@@ -150898,7 +152689,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Francis Parker Yockey",
       "url": "https://en.wikipedia.org/wiki/Francis_Parker_Yockey",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -150912,23 +152703,70 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Abogado y escritor estadounidense (18-9-1917 – 1960), fascista, supremacista blanco y antisemita, católico en su juventud y atraído primero por el marxismo; uno de los primeros negacionistas del Holocausto."
+     "cuando": "1917 – 1941",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nació en Chicago el 18 de septiembre de 1917, el menor de cuatro hermanos de una familia católica de clase media alta; su padre era corredor de bolsa con formación de abogado. Se crio en Michigan, pasó por varias universidades y se graduó en Derecho por Notre Dame en 1941.\n\nAtraído primero por el marxismo, en los años treinta se volvió hacia Hitler y el nazismo y, en la universidad, hacia Spengler. Se unió a grupos pronazis, publicó en la revista antisemita del padre Coughlin y en 1939 habló en un acto de los Silver Shirts."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que su pensamiento bebe sobre todo de Spengler, Carl Schmitt y Haushofer."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "En los años treinta se acercó a grupos pronazis como la Legión de Plata. Trabajó once meses en un tribunal de crímenes de guerra en Alemania, del que fue despedido por ponerse del lado de los nazis. En 1948 publicó «Imperium» como Ulick Varange, obra inspirada en Spengler que pedía un imperio europeo y que elogió Evola; propuso una alianza entre extrema derecha y bloque comunista contra EE. UU. Detenido en 1960 cuando se descubrieron sus pasaportes y partidas falsificadas, apareció muerto en su celda en San Francisco, bajo vigilancia del FBI, junto a una cápsula de cianuro; dejó una nota. Willis Carto difundió su obra."
+     "titulo": "La guerra y Núremberg",
+     "cuando": "1942 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se alistó en 1942 en una unidad de inteligencia del ejército y en noviembre desertó temporalmente; según su biógrafo Kevin Coogan, ayudó en secreto a espías nazis. En 1943 fue licenciado con un diagnóstico de demencia precoz, real o fingida. Entre 1944 y 1945 fue fiscal adjunto en un condado de Michigan.\n\nEn 1946 trabajó en Wiesbaden revisando sentencias de crímenes de guerra para el Departamento de Guerra. Hay indicios de que intentó ayudar a acusados nazis entregando documentos secretos a sus defensores. Fue despedido en noviembre de 1946 por abandono del puesto, cuando se advirtió que se ponía del lado de los nazis."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, fue el principal ideólogo de la internacional fascista; su «Imperium» presentó la caída del Reich como un revés temporal, bajo la influencia de Spengler, Schmitt y Haushofer."
+     "titulo": "«Imperium» y la red neofascista",
+     "cuando": "1948 – 1954",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1948 escribió en Irlanda «Imperium», firmado como Ulick Varange y dedicado a Hitler: rechaza la democracia y la igualdad, culpa a los judíos, niega las cámaras de gas y pide un imperio europeo. Lo respaldaron Otto Remer, Revilo P. Oliver, Julius Evola y Giorgio Almirante, entre otros.\n\nRompió con Oswald Mosley, que no quiso publicar el libro, y fundó el European Liberation Front, que publicó su «Proclamación de Londres» (1949) y se disolvió hacia 1954. Consideraba a Estados Unidos, y no a Rusia, el principal enemigo de Europa."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores lo tienen por el principal teórico de una internacional fascista y leen «Imperium» como la afirmación de que la caída del Reich fue solo un contratiempo pasajero."
+      }
+     ]
+    },
+    {
+     "titulo": "Guerra Fría: los soviéticos y Nasser",
+     "cuando": "1950 – 1959",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Perseguido por el FBI, usó muchos alias. En 1952 presenció en Praga los procesos contra dirigentes comunistas, que interpretó como una ruptura de Rusia con los judíos, y después actuó como correo del servicio secreto checoslovaco; colaboró con la inteligencia del bloque soviético. En 1953 conoció a Nasser en El Cairo, escribió por breve tiempo propaganda antisionista para el Ministerio de Información egipcio y trató allí con nazis exiliados."
+      }
+     ]
+    },
+    {
+     "titulo": "Detención, muerte y legado",
+     "cuando": "1960 en adelante",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1960, al perderse o abrirse su maleta en el aeropuerto de Dallas, se descubrieron pasaportes y partidas de nacimiento falsos, y el FBI lo detuvo en Oakland. Murió poco después en una celda de San Francisco, con una cápsula de cianuro vacía al lado y una nota en la que decía que nunca se sabría quién le había ayudado.\n\nSu último visitante, aparte del abogado, fue Willis Carto, que se convirtió en su principal editor y difusor a través de Liberty Lobby. Influyó en parte de la Nueva Derecha europea y en William L. Pierce."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Constan «Imperium», el seudónimo, la fecha y las tres influencias. El rango de principal ideólogo es una valoración del autor."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Varios datos de su vida son inciertos. No se sabe quién le financiaba ni le ayudó a huir durante años, ni el alcance real de sus contactos soviéticos. El artículo leído fecha su muerte el 17 de junio de 1960 y la versión oficial de esta ficha el 16."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -152544,12 +154382,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Frater Albertus",
       "url": "https://en.wikipedia.org/wiki/Frater_Albertus",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Alchemy Journal vol. 4, n.º 2 (alchemylab.com)",
       "url": "https://www.alchemylab.com/aj4-2.htm",
       "consultado": "2026-12-04"
+     },
+     {
+      "titulo": "Wikipedia (en): Paracelsianism",
+      "url": "https://en.wikipedia.org/wiki/Paracelsianism",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -152560,6 +154403,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1911 – antes de 1960",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Albert Richard Riedel nació en Dresde el 5 de mayo de 1911 y emigró a Estados Unidos. Firmó como «Frater Albertus Spagyricus» y fue una figura influyente entre los alquimistas ocultistas. En 1932 había publicado «Drei Novellen»."
+      }
+     ]
+    },
+    {
+     "titulo": "La escuela de alquimia",
+     "cuando": "1960 – 1984",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1960 publicó «The Alchemist's Handbook» y fundó en Salt Lake City la Paracelsus Research Society, que más tarde se convirtió en el Paracelsus College. El grupo editó boletines y revistas como Essentia, Parachemy y el Alchemical Bulletin. Escribió además, entre otros, «From One to Ten», «Men and Cycles of the Universe» y «The Seven Rays of the QBL». Influyó en el ocultista inglés Israel Regardie."
+      }
+     ]
+    },
+    {
+     "titulo": "La tradición en que se apoya",
+     "cuando": "siglos XVI – XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El nombre «spagyricus» viene de la espagiria, método asociado a Paracelso y sus seguidores: separar una sustancia en sus tres principios (azufre, mercurio y sal), mediante fermentación, destilación y extracción de las cenizas de la planta, y volver a unirlos. Creían que así se mejoraban los remedios y se apartaba lo tóxico."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien emplea una lámina suya para representar una cosmogonía en la que tres principios y cuatro elementos dan lugar a los siete cuerpos celestes."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dejó",
+     "cuando": "1984 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Murió el 14 de julio de 1984. Tras su muerte, el colegio dejó de funcionar en Estados Unidos."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas son muy breves: no dicen cuándo ni por qué emigró, cómo se formó en alquimia ni cómo se financió su escuela. La lámina de los tres principios no se ha podido ver, y no se sabe que su alquimia tenga comprobación experimental."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -153029,7 +154927,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Gamal Abdel Nasser",
       "url": "https://en.wikipedia.org/wiki/Gamal_Abdel_Nasser",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -153048,23 +154946,66 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Militar y estadista egipcio (Alejandría, 15-1-1918 – El Cairo, 28-9-1970), hijo mayor de un empleado de correos; según otras fuentes nació en la provincia de Asiut. Principal líder del panarabismo y del socialismo árabe de su época."
+     "cuando": "1918 – 1948",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nació en Alejandría el 15 de enero de 1918, hijo de un empleado de correos, con una posición muy por debajo de la élite adinerada del país, contra la que creció su descontento. Entró en la Academia Militar gracias a la recomendación del subsecretario de Guerra y combatió como oficial en la guerra árabe-israelí de 1948, donde constató la falta de preparación del ejército egipcio."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Entró como teniente tras la Academia Militar, combatió en la guerra de 1948 y en 1949 fundó con otros oficiales los Oficiales Libres, que en 1952 destronaron a Faruq. Apartó a Naguib y se hizo con el poder. En Bandung (1955) fue la voz árabe principal; cuando las potencias occidentales se negaron a financiar la presa de Asuán nacionalizó el Canal de Suez (1956), lo que provocó el ataque de Reino Unido, Francia e Israel. Quiso fundir socialismo e islam y afirmar el liderazgo egipcio en el mundo árabe. Murió de un ataque al corazón y le sucedió Sadat."
+     "titulo": "Golpe y toma del poder",
+     "cuando": "1949 – 1955",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Organizó los Oficiales Libres, que en 1952 derribaron al rey Faruk con el general Naguib como jefe nominal. Impulsó la reforma agraria, prohibió los partidos en 1953, y en 1954 apartó a Naguib y asumió la jefatura del gobierno. Tras un atentado fallido de un miembro de los Hermanos Musulmanes ese año, desató una gran represión. En Bandung (1955) se presentó como la principal voz árabe y adoptó el neutralismo entre los bloques."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Nasser, «elegido por la CIA», pidió ayuda y Gehlen recomendó a Skorzeny."
+     "titulo": "Armas, presa y canal: seguir el dinero",
+     "cuando": "1955 – 1957",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Como Occidente no le ofrecía armas en condiciones aceptables, firmó con Checoslovaquia un acuerdo de 320 millones de dólares. Cuando británicos y estadounidenses retiraron la financiación de la presa de Asuán, nacionalizó en julio de 1956 la Compañía del Canal de Suez para pagarla con sus ingresos. Reino Unido y Francia, los mayores accionistas, atacaron junto con Israel; la condena de Eisenhower fue decisiva para su retirada. En 1957 ya había nacionalizado los demás activos británicos y franceses."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Nasser fue un hombre elegido por la CIA y que, cuando pidió ayuda, Gehlen le recomendó a Skorzeny."
+      }
+     ]
+    },
+    {
+     "titulo": "Panarabismo y socialismo",
+     "cuando": "1956 – 1966",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Confirmado como presidente en referéndum en junio de 1956 (el artículo lo cuenta como presidente desde 1954), encabezó la República Árabe Unida con Siria desde 1958 hasta la secesión siria de 1961. Desde ese año nacionalizó gran parte de la economía e introdujo salario mínimo, educación y sanidad gratuitas. En 1962 envió tropas a la guerra de Yemen. Gobernó con un sistema de partido único que encarceló a miles de disidentes. Contrató a Johann von Leers, antiguo funcionario nazi, para difundir propaganda antisemita."
+      }
+     ]
+    },
+    {
+     "titulo": "Derrota y muerte",
+     "cuando": "1967 – 1970",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Perdió la guerra de los Seis Días en junio de 1967 y anunció su dimisión, que retiró al día siguiente tras manifestaciones masivas. La Unión Soviética rearmó a Egipto y siguió una guerra de desgaste. Murió de un infarto el 28 de septiembre de 1970; le sucedió Sadat, que abrió la economía al capital privado."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La CIA, Gehlen y Skorzeny no aparecen en los dos artículos leídos sobre Nasser. El artículo en español lo da como presidente desde 1954 y la versión oficial desde 1956."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El artículo leído menciona a un oficial de la CIA, Miles Copeland, con estrecha relación personal con Nasser, pero no dice que la agencia lo eligiera ni nombra a Gehlen o a Skorzeny. Esa versión queda sin comprobar."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -155062,22 +157003,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Giorgio_Almirante",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (it): Giorgio Almirante",
       "url": "https://it.wikipedia.org/wiki/Giorgio_Almirante",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Giorgio Almirante",
       "url": "https://en.wikipedia.org/wiki/Giorgio_Almirante",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (it): Giorgio Almirante",
       "url": "https://it.wikipedia.org/wiki/Giorgio_Almirante",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -155096,23 +157037,66 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Periodista y político italiano (Salsomaggiore Terme, 27-6-1914 – Roma, 22-5-1988), de familia de origen molisano ligada al teatro; estudió para maestro."
+     "cuando": "1914 – 1937",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Giorgio Almirante nació en Salsomaggiore Terme el 27 de junio de 1914, en una familia de origen noble molisano dedicada al teatro y al cine; su padre fue actor y director. Estudió en Turín, empezó como cronista del diario fascista «Il Tevere», militó en los grupos universitarios fascistas de Roma y se licenció en Letras en 1937."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Escribió en el diario fascista «Il Tevere», con Telesio Interlandi como mentor, y de 1938 a 1942 fue secretario de redacción de la revista antisemita «La difesa della razza». Tras la caída del fascismo fue acusado de ordenar fusilamientos de partisanos en 1944, causa cerrada por una amnistía. Fundó el neofascista Movimento Sociale Italiano, que dirigió hasta 1987 con un periodo fuera de la jefatura; la recuperó en 1969 con un giro hacia posiciones más moderadas y cedió el relevo a Gianfranco Fini."
+     "titulo": "Al servicio del régimen",
+     "cuando": "1938 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De 1938 a 1942 fue secretario de redacción de la revista antisemita «La difesa della razza». Combatió como corresponsal de guerra en el norte de África. Tras el armisticio de 1943 se adhirió a la República de Salò y en 1944 fue jefe de gabinete del Ministerio de Cultura Popular. Firmó un bando que amenazaba con la muerte a quienes no se presentaran al ejército. Lo negó cuando «l'Unità» lo publicó en 1971, pero en el pleito aparecieron en 1974 documentos que probaron su autoría. Según varios testimonios, durante la guerra ocultó a la familia de un judío, Emanuele Levi, que luego lo escondió a él."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Almirante llamó a Evola «nuestro Marcuse, solo que mejor»."
+     "titulo": "El MSI",
+     "cuando": "1946 – 1968",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En diciembre de 1946 participó en la fundación del Movimiento Social Italiano (MSI), partido neofascista, que dirigió hasta 1950. Fue diputado desde 1948 hasta su muerte. Desplazado de la jefatura, encabezó corrientes críticas contra la línea moderada de Augusto De Marsanich y Arturo Michelini, con quien acabó pactando en 1965."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores destacan su deuda con el pensador Julius Evola: recuerdan que lo presentó como el equivalente de Marcuse para su campo, y superior a él. El artículo en inglés leído recoge ese elogio."
+      }
+     ]
+    },
+    {
+     "titulo": "La segunda jefatura",
+     "cuando": "1969 – 1988",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Volvió a dirigir el MSI en 1969 con la «política del doble pecho»: imagen de derecha respetable sin abandonar la herencia fascista. Sumó a los monárquicos y en 1972 logró el mejor resultado del partido, un 8,7 % a la Cámara. La Cámara autorizó en 1973 procesarlo por intentar reconstituir el partido fascista, causa que no avanzó. En 1987 cedió la secretaría a Gianfranco Fini y murió en Roma el 22 de mayo de 1988."
+      }
+     ]
+    },
+    {
+     "titulo": "Dinero y violencia",
+     "cuando": "1970 – 1986",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1986 fue enviado a juicio por favorecer a los autores del atentado de Peteano: según las acusaciones, se enviaron 35 000 dólares a Carlo Cicuttini, dirigente del MSI huido a España, para que se operase las cuerdas vocales y no lo identificaran por la voz. El abogado Eno Pascoli fue condenado; Almirante se amparó en la inmunidad y después en una amnistía. Un exdiputado del partido, Giulio Caradonna, afirmó que Licio Gelli, jefe de la logia P2, financió al MSI a petición de Almirante; Gelli declaró que se reunieron y que le negó la ayuda."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El artículo en inglés recoge esa frase atribuida a Almirante, que la tarjeta daba como pendiente de comprobar; no se ha buscado la fuente original de la cita."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha comprobado la fuente original del elogio a Evola. La financiación de Gelli queda en testimonios contrapuestos, y la responsabilidad de Almirante en Peteano no llegó a juzgarse."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -157763,12 +159747,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Hans-Ulrich Rudel",
       "url": "https://es.wikipedia.org/wiki/Hans-Ulrich_Rudel",
-      "consultado": "2026-11-02"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Hans-Ulrich Rudel",
       "url": "https://es.wikipedia.org/wiki/Hans-Ulrich_Rudel",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Hans-Ulrich Rudel",
+      "url": "https://en.wikipedia.org/wiki/Hans-Ulrich_Rudel",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -157786,23 +159775,66 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Piloto militar alemán (Konradswaldau, 2-7-1916 – Rosenheim, 18-12-1982), hijo de un pastor luterano de la Alta Silesia; nacionalsocialista comprometido y nunca arrepentido."
+     "cuando": "1916 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hans-Ulrich Rudel nació el 2 de julio de 1916 en Konradswaldau, en Silesia, hijo de un pastor luterano. Se unió a las Juventudes Hitlerianas en 1933 y entró en la Luftwaffe en 1936."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Voló 2530 misiones en el frente oriental, sobre todo en el bombardero en picado Stuka, y recibió la más alta condecoración alemana. En 1948 emigró a Argentina por las rutas de fuga, con ayuda en Roma, entre otros, del obispo Hudal; cercano a Perón y a Stroessner, fundó la Kameradenwerk, red de ayuda a fugitivos nazis, y protegió a Mengele. Con ayuda de Perón obtuvo contratos lucrativos con militares brasileños, y actuó como asesor y traficante de armas para dictaduras sudamericanas. Volvió a Alemania en 1953, fue candidato del ultraderechista Partido del Imperio y, tras 1955, representó a empresas alemanas desde Paraguay."
+     "titulo": "La guerra",
+     "cuando": "1939 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Piloto de bombardero en picado Stuka, voló 2530 misiones en el frente oriental; se le atribuyen 519 tanques destruidos, cifra sin fuente primaria que la confirme. Perdió una pierna por debajo de la rodilla en 1945 y siguió volando. Fue el único que recibió la versión en oro de la Cruz de Caballero, entregada por Hitler. Se rindió a los estadounidenses, que se negaron a entregarlo a la URSS."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Rudel respaldó a Otto Ernst Remer y dirigió en Argentina una red de ayuda a fugitivos nazis."
+     "titulo": "Argentina y la red de fugitivos",
+     "cuando": "1948 – 1955",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1948 llegó a Argentina por las rutas de fuga, con un pasaporte falso de la Cruz Roja conseguido en Roma con ayuda, entre otros, del obispo Alois Hudal. Nazi sin arrepentimiento y cercano a Perón, fundó el Kameradenwerk, que ayudaba a criminales de guerra huidos y enviaba paquetes y pagaba abogados a presos como Rudolf Hess y Karl Dönitz. Protegió a Josef Mengele y ayudó a instalarlo en Brasil."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo presenta como el responsable en Argentina de una red de auxilio a fugitivos nazis y como apoyo de Otto Ernst Remer, fundador en 1949 del Partido Socialista del Reich, prohibido en 1952."
+      }
+     ]
+    },
+    {
+     "titulo": "Armas y negocios",
+     "cuando": "1953 – 1966",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1953 volvió a Alemania Occidental y encabezó la lista del ultraderechista Partido del Imperio Alemán, sin lograr escaño. Caído Perón en 1955, se instaló en Paraguay. Obtuvo contratos lucrativos con militares brasileños, fue asesor y traficante de armas para dictaduras como la de Stroessner y representó a empresas alemanas como Siemens, Dornier o Salzgitter. La CIA lo vigilaba. Según el historiador Peter Hammerschmidt, a partir de archivos alemanes y estadounidenses, sus contactos ayudaron a Merex, empresa pantalla del servicio de inteligencia alemán, a vender en 1966 material sobrante del ejército a dictadores latinoamericanos, y fundó con Klaus Barbie la sociedad La Estrella."
+      }
+     ]
+    },
+    {
+     "titulo": "Escándalo y final",
+     "cuando": "1976 – 1982",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1976 su presencia en una reunión en una base aérea alemana acabó con el pase a retiro de dos generales que lo defendieron en público. En 1977 fue portavoz de la Unión Popular Alemana, de extrema derecha. Murió en Rosenheim el 18 de diciembre de 1982; en su entierro hubo saludos nazis."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La red de ayuda consta. El apoyo concreto a Remer no aparece en lo buscado. El lugar de nacimiento figura como Konradsdorf en la versión oficial y Konradswaldau en el artículo."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La red de ayuda a fugitivos consta. Ninguna de las fuentes leídas menciona el apoyo a Remer. La versión oficial de la ficha da Konradsdorf como lugar de nacimiento y los artículos, Konradswaldau."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -158457,12 +160489,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Operation_Damocles",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "OU Life: The Nazi Who Became a Mossad Hitman",
       "url": "https://www.ou.org/life/history/the-nazi-who-became-a-mossad-hitman/",
       "consultado": "2026-12-04"
+     },
+     {
+      "titulo": "Wikipedia (en): Otto Skorzeny",
+      "url": "https://en.wikipedia.org/wiki/Otto_Skorzeny",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -158478,6 +160515,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién era",
+     "cuando": "c. 1913 – 1962",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Heinz Krug dirigía en Múnich una empresa que suministraba material militar a Egipto. Era además director de una sociedad pantalla egipcia, que operaba desde Múnich y participaba en la fabricación de misiles en Egipto."
+      }
+     ]
+    },
+    {
+     "titulo": "Los misiles de Nasser",
+     "cuando": "julio – agosto de 1962",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nasser no quería depender de Occidente ni de la Unión Soviética para tener cohetes, y reclutó material y técnicos en Alemania Occidental y Suiza, muchos veteranos del programa de las V-2. Los trabajos se hacían en la llamada Fábrica 333. En julio de 1962 Egipto probó un cohete y después exhibió dos tipos en El Cairo. El Mossad, dirigido por Isser Harel, abrió una campaña contra esos técnicos, la Operación Damocles, con cartas bomba, secuestros y amenazas. El primer ministro israelí, David Ben-Gurión, era reacio a actuar contra ellos."
+      }
+     ]
+    },
+    {
+     "titulo": "La desaparición",
+     "cuando": "septiembre de 1962",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Krug desapareció en septiembre de 1962, con 49 años, y se cree que fue asesinado. Las investigaciones suizas sobre dos agentes del Mossad detenidos después, el israelí Joseph Ben-Gal y el austriaco Otto Joklik, mostraron que habían intervenido en su secuestro."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Las versiones discrepan. Unos autores sostienen que lo mató cerca de Múnich Otto Skorzeny, antiguo jefe de comandos nazi reclutado por el Mossad. Otra reconstrucción afirma que lo secuestró en Múnich un equipo dirigido por el propio Harel y que murió en Israel tras un duro interrogatorio. En 2018 la prensa alemana puso en duda la participación de Skorzeny y señaló que la orden fue de Harel."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después",
+     "cuando": "1962 – 1967",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Siguieron atentados: un paquete enviado al científico Wolfgang Pilz hirió a su secretaria y otro mató a cinco trabajadores egipcios. La detención de los dos agentes en Suiza, por coaccionar a la hija de un experto alemán, provocó un escándalo. En marzo de 1963 Ben-Gurión exigió parar la campaña y Harel dimitió. Las amenazas y la presión diplomática hicieron que los científicos abandonaran Egipto antes de acabar 1963, y en 1967 el programa estaba parado."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha establecido quién mató a Krug, dónde ni cuándo, y no consta que se hallara su cuerpo en lo leído. La intervención de Skorzeny sigue discutida."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -160317,7 +162409,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Hugh_Trevor-Roper",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Hugh Trevor-Roper",
@@ -160332,7 +162424,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Hugh Trevor-Roper",
       "url": "https://en.wikipedia.org/wiki/Hugh_Trevor-Roper",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -160355,23 +162447,60 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Historiador británico (Glanton, 15-1-1914 – Oxford, 26-1-2003), de familia aristocrática, formado en Christ Church, Oxford, donde fue iniciado en una logia masónica universitaria."
+     "cuando": "1914 – 1940",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hugh Trevor-Roper nació en Glanton (Northumberland) el 15 de enero de 1914, hijo de un médico de familia emparentada con la nobleza. Estudió en Charterhouse y en Christ Church, Oxford, donde pasó de los clásicos a la historia y fue iniciado como masón en la logia universitaria Apollo. En 1940 publicó una biografía del arzobispo Laud."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Publicó en 1940 una biografía del arzobispo Laud, trabajó en la inteligencia militar británica durante la Segunda Guerra Mundial y en 1947 publicó «Los últimos días de Hitler». Autoridad en la Edad Moderna y la Alemania nazi, fue catedrático Regius de Historia Moderna en Oxford de 1957 a 1980 y publicó en la revista «Encounter». En 1983 avaló los diarios de Hitler, que resultaron falsos."
+     "titulo": "Inteligencia y los últimos días de Hitler",
+     "cuando": "1940 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la guerra sirvió en el servicio secreto británico, descifrando e interpretando comunicaciones del espionaje militar alemán. En noviembre de 1945 Dick White, jefe de contraespionaje en el sector británico de Berlín, le encargó averiguar cómo murió Hitler y desmentir la propaganda soviética que lo daba por vivo. Con interrogatorios propios y de cientos de agentes británicos, estadounidenses y canadienses, pero sin material soviético, concluyó que había muerto en Berlín. El libro, autorizado por las autoridades británicas, salió en 1947 y fue su mayor éxito comercial."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien señala que investigó la muerte de Hitler con mucha prisa."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, investigó deprisa la muerte de Hitler en su libro de 1947 y escribió en «Encounter» (1960) sobre el círculo de Hartlib, grupo rosacruz del que saldrían el Colegio Invisible, la Royal Society y la masonería inglesa."
+     "titulo": "Guerra Fría y vida académica",
+     "cuando": "1950 – 1980",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1950 asistió en Berlín a la conferencia anticomunista de la que salieron el Congreso por la Libertad de la Cultura, organización pantalla de la CIA, y su revista «Encounter», en la que colaboró a menudo en los años cincuenta y sesenta. Fue catedrático Regius de Historia Moderna en Oxford, criticó la versión oficial del asesinato de Kennedy, recibió en 1979 un título de par vitalicio a propuesta de Margaret Thatcher y en 1980 pasó a dirigir el colegio Peterhouse de Cambridge."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores destacan un artículo suyo de 1960 en «Encounter» sobre el círculo de Samuel Hartlib, que presentan como un grupo rosacruz del que habrían salido el Colegio Invisible, la Royal Society y la masonería inglesa."
+      }
+     ]
+    },
+    {
+     "titulo": "Los falsos diarios de Hitler",
+     "cuando": "1983",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Como consejero independiente de «The Times», avaló los supuestos diarios de Hitler. El «Sunday Times» ya había pagado una suma considerable por publicarlos por entregas, a condición de que fueran auténticos. En dos semanas un análisis forense demostró que eran una falsificación, obra de Konrad Kujau. Explicó que le habían dado garantías falsas sobre su procedencia, el papel y la tinta. Su prestigio quedó muy dañado. Murió en Oxford el 26 de enero de 2003."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Constan el libro de 1947 y sus colaboraciones en «Encounter». El círculo de Hartlib, el Colegio Invisible y su relación con la Royal Society no aparecen en lo buscado; el juicio sobre la rapidez de la investigación es del autor."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El artículo leído confirma sus colaboraciones en «Encounter», pero no menciona el texto sobre Hartlib ni su relación con la Royal Society o la masonería. Que el libro de 1947 se hiciera con excesiva prisa es un juicio que la fuente no recoge."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -160728,12 +162857,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (referencia, sin contrastar)",
       "url": "https://es.wikipedia.org/wiki/Ilya_Prigogine",
-      "consultado": "2026-11-03"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Ilya Prigogine",
       "url": "https://es.wikipedia.org/wiki/Ilya Prigogine",
       "consultado": "2026-11-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Ilya Prigogine",
+      "url": "https://en.wikipedia.org/wiki/Ilya_Prigogine",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -160745,6 +162879,61 @@ window.CRONO = {
    ],
    "citas": [],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Huida y formación",
+     "cuando": "1917 – 1941",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nació en Moscú el 25 de enero de 1917, meses antes de la Revolución de Octubre, en una familia judía. Su padre, químico, era dueño de una fábrica de pinturas; su madre era pianista. Nacionalizada la fábrica, la familia salió de Rusia en 1921, pasó por Lituania y Berlín y acabó en Bruselas, empujada por la mala situación económica y el avance del nazismo.\n\nEmpezó Derecho, lo dejó y estudió a la vez química y física en la Universidad Libre de Bruselas. Se doctoró en química en 1941 con Théophile De Donder."
+      }
+     ]
+    },
+    {
+     "titulo": "Guerra y carrera académica",
+     "cuando": "1940 – 1967",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Bajo la ocupación alemana dio clases clandestinas; la universidad cerró en 1941 en protesta contra los profesores pronazis impuestos. En 1943 fue detenido junto a su futura mujer y liberado tras varias intervenciones, entre ellas la de la reina Isabel.\n\nFue catedrático en Bruselas, director del Instituto Internacional de Solvay desde 1959, profesor en la Universidad de Texas en Austin y vinculado al Instituto Enrico Fermi de Chicago (1961-1966). En 1967 cofundó en Austin un centro de termodinámica y mecánica estadística."
+      }
+     ]
+    },
+    {
+     "titulo": "Estructuras disipativas",
+     "cuando": "1955 – 1977",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mostró que, en sistemas químicos alejados del equilibrio, la entrada y disipación de energía puede hacer surgir estructuras nuevas por reorganización interna: las llamó estructuras disipativas, concepto formulado en 1967. Por sus aportaciones a la termodinámica del no equilibrio recibió el Nobel de Química de 1977. Su trabajo de 1977 sobre autoorganización se consideró relevante para la psicología."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien toma las estructuras disipativas como uno de los dos apoyos de una «psincronología»: la psique sería un sistema abierto y eso ayudaría a entender cómo se forman los trastornos."
+      }
+     ]
+    },
+    {
+     "titulo": "El tiempo y el fin del determinismo",
+     "cuando": "1977 – 2003",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con Isabelle Stengers escribió «La nueva alianza» y «El fin de las certidumbres» (1996), donde sostiene que el determinismo ya no es una creencia científica viable ante la irreversibilidad y la inestabilidad. Defendió que el tiempo es irreversible, no una ilusión, y que precede a nuestro universo.\n\nEn 1989 el rey de Bélgica lo hizo vizconde. Murió en Bruselas el 28 de mayo de 2003."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "En lo leído no aparece ninguna validación de la aplicación de las estructuras disipativas al origen de los trastornos psíquicos. Los artículos tampoco detallan quién financió sus institutos; entre sus publicaciones figuran informes de avance presentados al Departamento de Energía de EE. UU."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -161397,7 +163586,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Yitzhak Shamir",
       "url": "https://en.wikipedia.org/wiki/Yitzhak_Shamir",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Isaac Shamir",
@@ -161407,7 +163596,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Yitzhak Shamir",
       "url": "https://en.wikipedia.org/wiki/Yitzhak_Shamir",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -161426,23 +163615,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Abogado y político israelí (Ruzhany, entonces Imperio ruso, 15-10-1915 – 30-6-2012), nacido como Icchak Jaziernicki; a los 14 años entró en el movimiento sionista revisionista Beitar y estudió Derecho en Varsovia."
+     "cuando": "1915 – 1935",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Isaac Shamir nació como Yitzhak Yezernitsky en Ruzhany, hoy Bielorrusia, en octubre de 1915. De joven entró en Beitar, el movimiento juvenil del sionismo revisionista, estudió Derecho en Varsovia sin terminar y en 1935 emigró a la Palestina del Mandato británico. Sus padres y dos hermanas murieron en el Holocausto."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "En la Palestina del Mandato militó en el Irgún y desde 1940 en Lehi; durante la guerra de 1948, Lehi e Irgún cometieron la matanza de Deir Yassin. Sirvió en el Mossad de 1955 a 1965, donde dirigió la operación Damocles contra los científicos alemanes que trabajaban para Egipto, y dimitió cuando Ben-Gurión ordenó pararla. Diputado desde 1973, presidió la Knéset, fue ministro de Exteriores y primer ministro en 1983-1984 y 1986-1992."
+     "titulo": "Irgún y Lehi",
+     "cuando": "1937 – 1948",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Militó en el Irgún y en la escisión Lehi, que buscó una alianza con la Italia fascista y la Alemania nazi contra los británicos, sin lograrla. Dirigió Lehi desde 1942, tras la muerte de Avraham Stern. Organizó el asesinato del ministro británico Lord Moyne (1944) y años después reconoció haber ordenado matar a su compañero Eliyahu Giladi. En 1948 Lehi e Irgún cometieron la matanza de Deir Yassin, y la dirección de Lehi, con Shamir, autorizó el asesinato del mediador de la ONU, el conde Folke Bernadotte."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Shamir dirigía las operaciones del Mossad en las que participó Skorzeny."
+     "titulo": "El Mosad",
+     "cuando": "1955 – 1965",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sirvió en el Mosad, donde dirigió la operación Damocles, de asesinatos contra científicos alemanes que trabajaban en el programa de misiles de Egipto, mandó una unidad que infiltraba agentes en países hostiles y creó la división de planificación. Dimitió en protesta por la salida del director Isser Harel tras ordenar Ben-Gurión el fin de la operación."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que Shamir dirigía las operaciones del Mosad en las que participó el antiguo oficial de las SS Otto Skorzeny."
+      }
+     ]
+    },
+    {
+     "titulo": "Gobierno",
+     "cuando": "1973 – 1992",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Diputado del Likud desde 1973, presidió la Knéset, fue ministro de Exteriores y primer ministro en 1983-1984 y 1986-1992. Afrontó la primera Intifada, consiguió que Estados Unidos dejara de dar visados de refugiado a los judíos soviéticos, que pasaron a emigrar a Israel, no respondió a los misiles iraquíes de 1991 y acudió a la Conferencia de Madrid. Perdió en 1992 ante Isaac Rabin y murió en Tel Aviv el 30 de junio de 2012."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Consta que dirigió la operación contra los científicos alemanes; los artículos sobre Shamir leídos no nombran a Skorzeny. El lugar de muerte es Tel Aviv en la versión oficial y Herzliya en el artículo en español."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Consta que dirigió la operación contra los científicos alemanes; el artículo leído no menciona a Skorzeny, por lo que su participación a las órdenes de Shamir queda sin confirmar aquí."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -164214,7 +166436,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): James Jesus Angleton",
       "url": "https://en.wikipedia.org/wiki/James_Jesus_Angleton",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): James Jesus Angleton",
@@ -164238,23 +166460,70 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Oficial de inteligencia estadounidense (Boise, 9-12-1917 – 11-5-1987), el mayor de cuatro hermanos, con formación en crítica literaria."
+     "cuando": "1917 – 1942",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nació en Boise (Idaho) el 9 de diciembre de 1917, el mayor de cuatro hermanos, de padre estadounidense y madre mexicana nacionalizada. Su padre compró en 1933 la franquicia italiana de la National Cash Register, presidió la Cámara de Comercio Americana en Italia, pertenecía a la masonería e informaba al Departamento de Estado sobre las actividades fascistas. Angleton creció en Milán, estudió en Inglaterra y en Yale, donde cultivó la crítica literaria, editó revistas de poesía y trató a Ezra Pound y T. S. Eliot."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Sirvió en la OSS en Londres y Roma entre 1943 y 1946; al intentar neutralizar la red clandestina de la Decima MAS logró que su comandante, Borghese, se pasara a la OSS, y él mismo lo llevó en coche de Milán a Roma. En 1947 fue uno de los fundadores de la CIA y en 1954 Allen Dulles lo puso al frente de la contrainteligencia. Convencido por el desertor Golitsyn de que había un topo soviético en la agencia, emprendió una larga búsqueda que se sigue discutiendo si fue una caza de brujas. El director William Colby recortó su poder y acabó apartándolo."
+     "titulo": "La OSS en Londres e Italia",
+     "cuando": "1943 – 1946",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se alistó en 1943 y pasó al contraespionaje de la OSS. En Londres trató a Kim Philby, del MI6. Llegó a Roma en 1944 y en marzo de 1945 dirigía todo el contraespionaje de la OSS en Italia. Al intentar neutralizar la red clandestina de la Decima MAS logró que su comandante, Junio Valerio Borghese, se pasara a la OSS, y él mismo lo llevó en coche de Milán a Roma. Tras la guerra tejió una amplia red de informantes, favoreció a las fuerzas republicanas y a la Democracia Cristiana, y después tuvo un papel principal en las operaciones de la CIA en las elecciones italianas de 1948."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que, tras salvar a Borghese, la CIA lo escogió para ponerlo al frente de Gladio."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Angleton rescató a Borghese, al que la CIA eligió para dirigir Gladio."
+     "titulo": "Jefe de contrainteligencia",
+     "cuando": "1947 – 1973",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue uno de los oficiales fundadores de la CIA en 1947 y desde 1951 llevó el enlace con el Mosad y el Shin Bet. Allen Dulles lo puso al frente de la contrainteligencia en 1954. Controló una red anticomunista en sindicatos extranjeros financiada con fondos encubiertos, fue en 1964 el enlace de la CIA con la Comisión Warren y dirigió la vigilancia interior llamada Operación CHAOS.\n\nPhilby, su amigo, resultó ser un agente soviético. Convencido por el desertor Golitsyn de que había un topo en la agencia, emprendió una larga búsqueda; el desertor Nosenko pasó más de tres años aislado. Sus sospechas frenaron carreras de empleados y alcanzaron a gobernantes como Harold Wilson, Willy Brandt u Olof Palme."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que Kennedy lo destituyó en 1963 como jefe de contrainteligencia en Italia y de la red Gladio en Europa. Choca con lo documentado: siguió al frente de la contrainteligencia más de una década después."
+      }
+     ]
+    },
+    {
+     "titulo": "La caída",
+     "cuando": "1973 – 1975",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El director William Colby recortó su poder y le pidió la dimisión. En diciembre de 1974 el periodista Seymour Hersh destapó el espionaje interior contra opositores a la guerra de Vietnam, y la salida de Angleton se anunció en Nochebuena. Su equipo pasó de 300 a 80 personas. La CIA lo volvió a contratar en secreto y hasta septiembre de 1975 siguió llevando los asuntos operativos."
+      }
+     ]
+    },
+    {
+     "titulo": "Después",
+     "cuando": "1975 – 1987",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Declaró ante la comisión Church, que investigaba el espionaje interior, los planes de asesinato y la muerte de Kennedy. En 1978 fundó un fondo de defensa y presión a favor de los servicios de inteligencia. Murió de cáncer de pulmón en Washington el 11 de mayo de 1987. Un grupo de trabajo de la Cámara de Representantes señaló en 2026 que había dado versiones falsas o engañosas sobre lo que la CIA sabía del asesinato de Kennedy."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El rescate consta. Gladio no aparece en el artículo. El final de su cargo figura como finales de 1974 en la versión oficial y como 1975 en el artículo."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Se sigue discutiendo si la búsqueda del topo fue una caza de brujas o una cautela justificada. Gladio no aparece en el artículo leído, así que ni su relación con esa red ni la de Borghese quedan comprobadas aquí. Tampoco está aclarado qué ocultó sobre el asesinato de Kennedy."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -166291,12 +168560,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/John_F._Kennedy",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): John F. Kennedy",
       "url": "https://es.wikipedia.org/wiki/John_F._Kennedy",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Assassination of John F. Kennedy",
+      "url": "https://en.wikipedia.org/wiki/Assassination_of_John_F._Kennedy",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Joseph P. Kennedy Sr.",
+      "url": "https://en.wikipedia.org/wiki/Joseph_P._Kennedy_Sr.",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -166314,24 +168593,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Político estadounidense del Partido Demócrata (Brookline, 29-5-1917 – Dallas, 22-11-1963), de una familia irlando-estadounidense prominente; su padre, Joseph P. Kennedy, fue un empresario de éxito y líder de esa comunidad. Se graduó en Harvard en 1940."
+     "titulo": "La familia y su dinero",
+     "cuando": "1917 – 1940",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nació en Brookline (Massachusetts) el 29 de mayo de 1917. Sus cuatro abuelos eran hijos de inmigrantes irlandeses; uno fue jefe político de barrio en Boston y el otro congresista y dos veces alcalde de la ciudad.\n\nSu padre, Joseph P. Kennedy, hizo fortuna en la Bolsa, con tácticas que después se consideraron uso de información privilegiada y manipulación, en el cine (formó la RKO), en los inmuebles y en la importación legal de licores. Dirigió la comisión de valores (SEC) y fue embajador en Londres. Dio a sus nueve hijos fondos fiduciarios que les aseguraban la independencia económica. John estudió en Choate y se graduó en Harvard en 1940; su tesis se publicó como «Why England Slept»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que su linaje venía de la nobleza europea. Choca con la genealogía documentada de inmigrantes irlandeses."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Se hizo conocido en la Segunda Guerra Mundial al mando de la lancha PT-109, representó a Massachusetts en la Cámara (1947-1953) y en el Senado, y fue presidente desde 1961, el más joven en ser elegido. Gobernó en plena Guerra Fría: la invasión de Bahía de Cochinos, planeada con la CIA bajo la administración anterior, las relaciones con la URSS y Cuba, la carrera espacial y el tratado de prohibición de pruebas nucleares; en economía relajó la política fiscal y monetaria. Fue asesinado en Dallas; Oswald, detenido, murió a manos de Jack Ruby dos días después."
+     "titulo": "Guerra y ascenso político",
+     "cuando": "1941 – 1960",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mandó la lancha PT-109 en el Pacífico; el rescate de sus hombres tras el hundimiento lo convirtió en héroe de guerra. Fue congresista por Boston (1947-1953) y senador por Massachusetts.\n\nEl dinero y los contactos del padre pesaron: dirigió la publicidad de la campaña de 1946 y financió la del Senado en 1952, en la que logró el apoyo del diario Boston Post prometiendo a su editor un préstamo de 500 000 dólares. Muerto en combate el hermano mayor, el proyecto presidencial de la familia recayó en John."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, venía de la nobleza europea y su asesinato fue un «ritual de inmolación del rey» ordenado desde arriba y ejecutado por mafias."
+     "titulo": "Presidente en la Guerra Fría",
+     "cuando": "1961 – 1963",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue el presidente electo más joven, con 43 años, y el primer católico. En 1961 autorizó la fallida invasión de Bahía de Cochinos y la Operación Mangosta contra Castro; en octubre de 1962 la crisis de los misiles en Cuba rozó la guerra nuclear. Impulsó la carrera espacial, el tratado que limitó las pruebas nucleares y una rebaja de impuestos.\n\nEn Vietnam elevó los militares estadounidenses de 900 a 16 000, aunque en octubre de 1963 ordenó retirar mil antes de fin de año."
+      }
+     ]
+    },
+    {
+     "titulo": "Dallas",
+     "cuando": "22 – 24 de noviembre de 1963",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue asesinado a tiros en un coche descubierto en Dallas. Lee Harvey Oswald, antiguo marine que había desertado a la URSS y vuelto, fue detenido ese día. Dos días después Jack Ruby, dueño de un club nocturno, lo mató ante las cámaras. Le sucedió Lyndon B. Johnson."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien interpreta el magnicidio como un rito de sacrificio del rey, decidido en las alturas del poder y llevado a cabo por las mafias."
+      }
+     ]
+    },
+    {
+     "titulo": "Las investigaciones",
+     "cuando": "1964 – 1979",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Comisión Warren concluyó en 1964 que Oswald actuó solo y Ruby también, sin fijar un móvil. La comisión Rockefeller (1975) no halló pruebas creíbles de implicación de la CIA, y la comisión Church tampoco de una conspiración de la CIA o el FBI, pero criticó que ambos ocultaran información y reveló que la CIA se había aliado con la Mafia para intentar matar a Castro.\n\nEn 1979 el comité de la Cámara de Representantes concluyó que probablemente hubo conspiración, con cuatro de sus doce miembros en contra. Se apoyaba sobre todo en una prueba acústica que después quedó desacreditada."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La Comisión Warren concluyó que Oswald actuó solo y el comité de la Cámara estimó en 1979 que pudo haber una conspiración, sin cerrar quién. En lo leído no hay apoyo para el origen noble ni para la lectura ritual."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha establecido el móvil de Oswald. El comité de 1979 juzgó insuficiente la investigación del FBI sobre los cubanos y sus posibles lazos con Oswald o Ruby, y la autopsia se considera muy deficiente; el cerebro de Kennedy desapareció. En lo leído no hay apoyo para el origen noble ni para la lectura ritual."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -167097,6 +169423,26 @@ window.CRONO = {
       "titulo": "Wikipedia: John Archibald Wheeler",
       "url": "https://es.wikipedia.org/wiki/John_Archibald_Wheeler",
       "consultado": "2026-11-20"
+     },
+     {
+      "titulo": "Wikipedia (en): John Archibald Wheeler",
+      "url": "https://en.wikipedia.org/wiki/John_Archibald_Wheeler",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Zero-point energy",
+      "url": "https://en.wikipedia.org/wiki/Zero-point_energy",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Vacuum energy",
+      "url": "https://en.wikipedia.org/wiki/Vacuum_energy",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Planck units",
+      "url": "https://en.wikipedia.org/wiki/Planck_units",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -167112,6 +169458,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1911 – 1938",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "John Archibald Wheeler nació en Jacksonville (Florida) el 9 de julio de 1911, hijo de bibliotecarios. Se doctoró en Johns Hopkins en 1933, a los 21 años, estudió con Gregory Breit y Niels Bohr, y en 1938 entró en la Universidad de Princeton, donde siguió hasta 1976."
+      }
+     ]
+    },
+    {
+     "titulo": "Fisión y armas nucleares",
+     "cuando": "1939 – 1953",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1939 explicó con Bohr el mecanismo de la fisión. En el Proyecto Manhattan diseñó reactores en Chicago y trabajó con la empresa DuPont en el complejo de plutonio de Hanford; allí identificó que el xenón-135 frenaba la reacción. Su hermano Joe murió en combate en Italia en 1944.\n\nDespués fue, con Edward Teller, el principal defensor civil de la bomba de hidrógeno. Desde 1951 dirigió en Princeton la parte militar del Proyecto Matterhorn. En 1953 perdió en un tren un documento muy secreto sobre la bomba y fue amonestado."
+      }
+     ]
+    },
+    {
+     "titulo": "Gravedad y vacío",
+     "cuando": "1955 – 1976",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Impulsó el renacer de la relatividad general en EE. UU.: estudió los geones, propuso en 1955 que a la escala de Planck el espacio-tiempo fluctúa (la «espuma cuántica»), acuñó «agujero de gusano» en 1957 y popularizó «agujero negro» desde 1967. Dirigió 46 tesis en Princeton, entre ellas las de Richard Feynman, Kip Thorne y Hugh Everett, y firmó con Misner y Thorne el manual «Gravitation» (1973)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien atribuye a Wheeler y Feynman el cálculo de que la energía del punto cero contenida en un centímetro cúbico equivale a 10^94 gramos de materia."
+      }
+     ]
+    },
+    {
+     "titulo": "Texas y la información",
+     "cuando": "1976 – 2008",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De 1976 a 1986 dirigió el Centro de Física Teórica de la Universidad de Texas en Austin. Planteó que los observadores participan en crear la realidad y resumió con «it from bit» que lo físico tiene su origen en respuestas de sí o no, es decir, en información. Murió de neumonía en Hightstown (Nueva Jersey) el 13 de abril de 2008."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída recoge ese cálculo de Wheeler y Feynman. La teoría cuántica de campos sí da para el vacío una cifra enorme, unos 10^113 julios por metro cúbico, pero la cosmología pone como límite unos 10^-9 julios por metro cúbico. Esa discrepancia, la «catástrofe del vacío», sigue sin resolverse, y no hay extracción de energía del vacío demostrada."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -167519,13 +169920,83 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): José Manuel Rodríguez Delgado",
       "url": "https://es.wikipedia.org/wiki/Jos%C3%A9_Manuel_Rodr%C3%ADguez_Delgado",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): José Manuel Rodríguez Delgado",
+      "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Manuel_Rodr%C3%ADguez_Delgado",
+      "consultado": "2026-12-20"
      }
     ]
    },
    "citas": [],
    "conexiones": [],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1915 – 1950",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "José Manuel Rodríguez Delgado nació en Ronda (Málaga) el 8 de agosto de 1915, hijo de un oftalmólogo. La obra de Santiago Ramón y Cajal lo desvió hacia el estudio del cerebro. En la guerra civil sirvió como médico en el bando republicano, y al terminar pasó cinco meses en un campo de concentración antes de poder validar sus títulos. Entre 1942 y 1950 investigó la estimulación eléctrica en animales."
+      }
+     ]
+    },
+    {
+     "titulo": "Yale y el estimociver",
+     "cuando": "1946 – 1964",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1946 obtuvo una beca en la Universidad de Yale y permaneció ligado a ella más de dos décadas; en 1950 entró en el departamento de Fisiología que dirigía John Fulton, pionero de la investigación que inspiró la lobotomía. Delgado la rechazaba y defendía la estimulación eléctrica como alternativa menos destructiva.\n\nDesarrolló el estimociver, un pequeño radiotransmisor conectado a electrodos implantados que estimulaba el cerebro y registraba su actividad a distancia. En un hospital psiquiátrico de Rhode Island implantó electrodos a unos 25 pacientes, sobre todo con esquizofrenia o epilepsia que no respondían a otros tratamientos. Provocó movimientos que el sujeto no podía resistir y estados como ansiedad, euforia o relajación."
+      }
+     ]
+    },
+    {
+     "titulo": "El toro de Córdoba",
+     "cuando": "verano de 1964 – 1965",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la finca La Alamirilla, en Córdoba, detuvo la embestida de un toro que llevaba electrodos en el cerebro pulsando un botón de su emisor, que envió una señal al núcleo caudado. El experimento llegó a la portada de The New York Times y abrió un debate público sobre el control de la mente. Que el animal perdiera la agresividad, como sostuvo Delgado, se ha discutido: se ha argumentado que bloquear el movimiento es más fácil que cambiar la motivación."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien incluye el experimento del toro entre los ensayos de control mental orientados a manejar a las personas mediante implantes."
+      }
+     ]
+    },
+    {
+     "titulo": "Dinero militar y polémica",
+     "cuando": "1969 – 1974",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1969 publicó «El control físico de la mente: hacia una sociedad psicocivilizada», donde especulaba con que actuar sobre el cerebro ayudaría a reducir la violencia. Al destaparse programas de la CIA como MK Ultra se le acusó de colaborar indirectamente, sobre todo porque la Marina y la Fuerza Aérea de EE. UU. habían financiado laboratorios suyos; fue además investigador asociado del Proyecto Pandora, sobre los efectos de las modulaciones electromagnéticas. Él negó haber participado en programas secretos para manipular disidentes y sostuvo que la estimulación no podía crear intenciones ni implantar ideologías."
+      }
+     ]
+    },
+    {
+     "titulo": "España y herencia",
+     "cuando": "1974 – 2011",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con el rechazo creciente en EE. UU. a la psicocirugía, volvió a España a comienzos de los años setenta para participar en la nueva Facultad de Medicina de la Universidad Autónoma de Madrid, y después dirigió la investigación del Centro Ramón y Cajal. Murió en Estados Unidos el 15 de septiembre de 2011. Sus trabajos se consideran precedente de la estimulación cerebral profunda, que hoy se usa contra el párkinson y la epilepsia."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La financiación militar y la participación en Pandora constan en la fuente; no se ha leído ningún documento que pruebe que trabajara para MK Ultra ni que sus técnicas se aplicaran para dominar a personas sanas."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -168532,6 +171003,16 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Juan de Borbón",
       "url": "https://es.wikipedia.org/wiki/Juan_de_Borb%C3%B3n",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (es): Juan de Borbón y Battenberg",
+      "url": "https://es.wikipedia.org/wiki/Juan_de_Borb%C3%B3n_y_Battenberg",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Antonio García-Trevijano",
+      "url": "https://es.wikipedia.org/wiki/Antonio_Garc%C3%ADa-Trevijano",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -168550,23 +171031,80 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Juan de Borbón y Battenberg (La Granja de San Ildefonso, 20-6-1913 – Pamplona, 1-4-1993), conde de Barcelona, tercer hijo varón de Alfonso XIII y Victoria Eugenia."
+     "cuando": "1913 – 1933",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Juan de Borbón y Battenberg nació en La Granja de San Ildefonso el 20 de junio de 1913, tercer hijo varón de Alfonso XIII y Victoria Eugenia. Se formaba en la Escuela Naval cuando la proclamación de la República, en 1931, lo llevó al exilio; siguió en la marina británica y estudió después en Florencia. En 1933, por las renuncias de sus hermanos Alfonso y Jaime, pasó a ser el heredero."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Heredero desde 1933 por las renuncias de sus hermanos mayores y jefe de la casa real desde 1941. En 1936 intentó sumarse al bando sublevado y apoyó al franquismo en sus primeros años; rompió con él en los manifiestos de Lausana y Estoril y cambió de estrategia tras la Ley de Sucesión de 1947. Franco designó sucesor en 1969 a su hijo Juan Carlos. El 14 de mayo de 1977 renunció a sus derechos dinásticos."
+     "titulo": "Guerra civil y apoyo al franquismo",
+     "cuando": "1936 – 1942",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En agosto de 1936 cruzó la frontera con nombre falso para unirse a los sublevados; el general Mola, por medio de Dávila, le hizo volver. Felicitó a Franco por la victoria. En 1941 recibió la jefatura de la casa real y tomó el título de conde de Barcelona. Ese año buscó el apoyo de la Alemania nazi para restaurar la monarquía, sin lograrlo."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, Juan de Borbón era amigo de García-Trevijano."
+     "titulo": "La ruptura",
+     "cuando": "1942 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En noviembre de 1942, con el desembarco aliado en el norte de África, presentó en un periódico suizo la monarquía como alternativa al régimen y como reconciliación. El 19 de marzo de 1945, en el Manifiesto de Lausana, pidió a Franco que cediera el poder; muy pocos monárquicos dejaron sus cargos. En abril de 1947, en el Manifiesto de Estoril, rechazó la Ley de Sucesión, que daba a Franco el poder de elegir sucesor."
+      }
+     ]
+    },
+    {
+     "titulo": "Acercamiento a Franco",
+     "cuando": "1948 – 1968",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Debilitada la opción monárquica, en 1948 se reunió con Franco en el yate Azor y acordaron que Juan Carlos se educaría en España. En los años cincuenta siguió acercándose al régimen; en 1957 aceptó los principios del carlismo tradicionalista, y en 1958 elogió en Lourdes el espíritu del 18 de julio."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "El socialista Indalecio Prieto sostuvo entonces que se había descalificado como monarca constitucional."
+      }
+     ]
+    },
+    {
+     "titulo": "La sucesión y García-Trevijano",
+     "cuando": "1969 – 1974",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En julio de 1969 Franco designó sucesor a Juan Carlos, y padre e hijo quedaron distanciados. Antonio García-Trevijano, republicano declarado, había entrado en el círculo de Estoril de la mano de Rafael Calvo Serer; colaboró con don Juan como hombre de confianza y ayudó a redactar la respuesta a la designación. En 1974 rompió con él cuando don Juan, persuadido por Pedro Sainz Rodríguez y José María Pemán, no hizo en «Le Monde» la declaración de ruptura que habían preparado. Su contenido pasó a la Junta Democrática."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha afirmado que don Juan y García-Trevijano eran amigos. La colaboración política consta; la amistad personal que describe la fuente leída es la de García-Trevijano con Juan Carlos en sus años de cadete."
+      }
+     ]
+    },
+    {
+     "titulo": "Renuncia y final",
+     "cuando": "1975 – 1993",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Juan Carlos fue proclamado rey en noviembre de 1975 según lo dispuesto por Franco. El 14 de mayo de 1977, en la Zarzuela, don Juan renunció a sus derechos dinásticos en favor de su hijo. Conservó el título de conde de Barcelona. Murió en Pamplona el 1 de abril de 1993 y fue enterrado en El Escorial con honores de rey."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El artículo sobre García-Trevijano dice que Rafael Calvo Serer lo introdujo en el círculo de Don Juan en Estoril; la relación consta, la amistad como tal no se ha hallado en lo buscado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No está claro si las cartas de 1969 redactadas con García-Trevijano llegaron a enviarse: se ha publicado que no. La amistad entre ambos es una valoración que lo leído no permite confirmar ni negar."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -173123,17 +175661,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Licio_Gelli",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Licio Gelli",
       "url": "https://es.wikipedia.org/wiki/Licio_Gelli",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Licio Gelli",
       "url": "https://es.wikipedia.org/wiki/Licio_Gelli",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Propaganda Due",
+      "url": "https://en.wikipedia.org/wiki/Propaganda_Due",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -173151,24 +175694,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Empresario y maestro masón italiano (Pistoia, 21-4-1919 – Arezzo, 15-12-2015)."
+     "titulo": "Del fascismo a la posguerra",
+     "cuando": "1919 – 1960",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Licio Gelli nació en Pistoia el 21 de abril de 1919. Expulsado de la escuela por abofetear a un profesor, fue como voluntario fascista a la guerra civil española con los camisas negras; allí murió su hermano. Después hizo de enlace entre el Gobierno italiano y la Alemania nazi y participó en la República Social Italiana. Según Wikipedia en español, tras la guerra trabajó para la CIA en la contención del comunismo, huyó a Argentina y volvió a Italia hacia 1960; en Italia fue vendedor de la colchonera Permaflex y fundó su propia empresa textil e importadora."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Fue camisa negra y combatió con Franco en la guerra civil española; agente de la Italia fascista en la Segunda Guerra Mundial y, según el artículo, de la CIA después. Vivió en Argentina, trabó amistad con Perón y López Rega y ocupó cargos en la tercera presidencia de Perón. Ascendido a maestro masón en 1966 e introducido en la logia Propaganda Due, llegó a dirigirla. En 1981 la investigación por la bancarrota de un financiero sacó a la luz el listado de la P2, con militares, políticos, mafiosos e industriales; estuvo implicado en el escándalo del Banco Ambrosiano. Dejó en testamento grandes propiedades en Argentina, Paraguay, Uruguay y Brasil."
+     "titulo": "La logia P2 y sus redes",
+     "cuando": "1966 – 1980",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1966 ascendió a maestro masón y entró en Propaganda Due (P2), que llegó a dirigir y que siguió funcionando como logia clandestina, ya fuera del Gran Oriente de Italia. En el golpe Borghese de 1970, que fracasó, tenía encomendado detener al presidente Saragat. En Argentina fue asesor de Isabel Perón y de López Rega, obtuvo en 1974 una condecoración y estatus diplomático, y con su socio Umberto Ortolani intermedió negocios de petróleo y armas entre Libia, Italia y Argentina. Facilitó a la editora Rizzoli, dueña del «Corriere della Sera», dinero del banco vaticano que dirigía el arzobispo Marcinkus, y la línea del diario giró a la derecha."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, la P2 dejó al descubierto la relación entre mafia, logias y Vaticano, y no por una filtración: querían que se supiera."
+     "titulo": "El hallazgo de la lista",
+     "cuando": "1981 – 1982",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los fiscales que investigaban la quiebra del imperio de Michele Sindona, banquero ligado a la mafia, registraron en marzo de 1981 la villa de Gelli en Arezzo y hallaron una lista de 962 personas: militares, funcionarios, políticos, empresarios, periodistas y los jefes de los tres servicios secretos, además de Silvio Berlusconi. El Gobierno de Forlani cayó, la logia se disolvió por ley y una comisión parlamentaria presidida por Tina Anselmi la estudió. Luego apareció en una maleta de su hija un «plan de renacimiento democrático» contra el Partido Comunista y los sindicatos, para controlar los medios y cambiar la Constitución.\n\nLa P2 quedó ligada al hundimiento del Banco Ambrosiano, del que era accionista principal el banco vaticano, y a la muerte en Londres de su presidente, Roberto Calvi."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la P2 destapó los vínculos entre mafia, logias y Vaticano, y que no fue por una filtración: se habría querido que se supiera."
+      }
+     ]
+    },
+    {
+     "titulo": "Fugas, juicios y condenas",
+     "cuando": "1982 – 2009",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Detenido en Ginebra en 1982 cuando intentaba retirar decenas de millones de dólares, se fugó en 1983, pasó cuatro años en Sudamérica y se entregó en 1987. Extraditado en 1988 solo por delitos financieros, acabó condenado a 12 años por la quiebra del Ambrosiano, confirmada en 1998; volvió a huir y fue apresado en Cannes, y la policía halló en su villa lingotes de oro por 2 millones de dólares. Fue condenado además por financiar terrorismo de derechas en Toscana y por revelar secretos de Estado. Del asesinato de Calvi se archivó su causa en 2009 por falta de pruebas."
+      }
+     ]
+    },
+    {
+     "titulo": "El final y la herencia",
+     "cuando": "1996 – 2020 y después",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pasó en arresto domiciliario casi todo el tiempo desde 1996. En 2003 dijo que Berlusconi estaba aplicando el plan de la P2. Murió en Arezzo el 15 de diciembre de 2015. Un testamento descubierto después mencionaba grandes propiedades en Argentina, Paraguay, Uruguay y Brasil. En la década de 2020 la justicia de Bolonia lo declaró ideólogo de la matanza de la estación de 1980, que causó 85 muertos."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El listado salió a la luz por una investigación judicial y policial; que se quisiera que se supiera no aparece en lo leído. El artículo le atribuye además implicación en varios asesinatos y atentados que aquí no se dan por comprobados."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La lista salió en un registro ordenado por fiscales que investigaban a Sindona; ninguna fuente leída indica que alguien quisiera que se descubriera. Tampoco se ha podido conocer el contenido de otro archivo reservado de Gelli, con 426 expedientes sobre políticos, empresarios, bancos y clérigos."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -175882,7 +178468,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Mao Zedong",
       "url": "https://es.wikipedia.org/wiki/Mao_Zedong",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Mao Zedong",
+      "url": "https://en.wikipedia.org/wiki/Mao_Zedong",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -175897,23 +178488,66 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Revolucionario, teórico y dictador chino (Shaoshan, 1893 – Pekín, 1976), fundador y máximo dirigente del Partido Comunista de China."
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nació en la aldea de Shaoshan, en Hunan, el 26 de diciembre de 1893. Su padre, un campesino empobrecido que llegó a ser de los más ricos del lugar, era severo y golpeaba a sus hijos; su madre era una devota budista.\n\nEn 1917 se trasladó a Pekín. Su mentor Yang Changji le consiguió un puesto de ayudante de Li Dazhao, bibliotecario de la universidad y uno de los primeros comunistas chinos. Se sintió atraído primero por el anarquismo y después se inclinó hacia el marxismo en el grupo de estudio de Li. En 1919, el movimiento del Cuatro de Mayo, germen del futuro Partido Comunista, lo encontró organizando protestas en Changsha."
+      }
+     ],
+     "cuando": "1893 – 1921"
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Condujo la Larga Marcha en la guerra civil, pactó un frente contra Japón y venció a Chiang Kai-shek; proclamó la República Popular en 1949. Dio al campesinado el papel central, apartándose del modelo soviético. Fue responsable de la gran hambruna de 1959-1961, tras la que fue apartado; recuperó el poder con la Revolución Cultural (1966), con persecuciones masivas y culto a la personalidad."
+     "titulo": "La guerra civil y la guerra contra Japón",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Siguiendo el consejo de Lenin, los comunistas se aliaron con el Kuomintang. En abril de 1927 Chiang Kai-shek rompió la alianza con la matanza de Shanghái y empezó la guerra civil. Cercado en Jiangxi, el Ejército Rojo emprendió en octubre de 1934 la Larga Marcha. En enero de 1935, en Zunyi, Mao pasó a dirigir de hecho el partido y el ejército, en parte porque Stalin apoyó su candidatura.\n\nInstalado en el norte, pactó un segundo frente unido contra Japón, repartió tierras y organizó la alfabetización. Entre 1942 y 1945 consolidó su mando con el Movimiento de Rectificación de Yan'an. Terminada la guerra mundial, Estados Unidos respaldó a Chiang y la Unión Soviética a Mao, con una ayuda militar menor de lo que se creyó. En 1949 los comunistas vencieron y Mao proclamó la República Popular."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Mao tuvo como mentor al jesuita y paleontólogo Teilhard de Chardin."
+      }
+     ],
+     "cuando": "1922 – 1949"
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra afirma que Teilhard de Chardin fue su mentor."
+     "titulo": "El nuevo Estado",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El régimen reunificó China bajo la hegemonía del Partido Comunista. En 1950 envió tropas a la guerra de Corea, donde murieron al menos 180 000 soldados chinos, y sufrió por ello un embargo comercial estadounidense. Incorporó el Tíbet. La Ley del Matrimonio de 1950 prohibió los matrimonios forzados y la poligamia, y las mujeres pudieron tener tierras a su nombre.\n\nEn 1956 la Campaña de las Cien Flores invitó a criticar; meses después el gobierno persiguió a quienes lo habían hecho."
+      }
+     ],
+     "cuando": "1949 – 1957"
+    },
+    {
+     "titulo": "El Gran Salto Adelante y la hambruna",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lanzado en enero de 1958 para industrializar el país, agrupó las granjas en grandes comunas y desvió campesinos a producir acero, en buena parte de muy mala calidad. Se impusieron técnicas agrícolas sin probar, muchas inspiradas en Lysenko. La cosecha de cereal cayó, los cargos locales inflaron las cifras, el Estado requisó sobre una cosecha ficticia y siguió exportando alimentos. Murieron de hambre entre quince y cincuenta y cinco millones de personas.\n\nQuienes le dijeron la verdad fueron tratados como derechistas; el ministro de Defensa, Peng Dehuai, fue cesado. Liu Shaoqi y Deng Xiaoping rescataron la economía disolviendo las comunas e importando cereal de Canadá y Australia, y Mao quedó apartado por un tiempo del poder efectivo. En esos años China rompió además con la Unión Soviética de Jrushchov."
+      }
+     ],
+     "cuando": "1958 – 1962"
+    },
+    {
+     "titulo": "La Revolución Cultural y el final",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mao respondió a Liu y Deng con la Revolución Cultural. Movilizó a miles de jóvenes, los Guardias Rojos, contra los tachados de burgueses y revisionistas; decenas de millones de personas fueron perseguidas, desde altos cargos hasta científicos y escritores, en medio de un intenso culto a su persona. Sus defensores dicen que quería impedir una nueva élite; sus detractores, que buscaba eliminar rivales.\n\nSu sucesor designado, Lin Biao, murió en 1971 cuando huía en avión. En 1972 Nixon visitó China y se abrió el acercamiento a Estados Unidos. Mao murió en Pekín el 9 de septiembre de 1976."
+      }
+     ],
+     "cuando": "1966 – 1976"
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo leído no aparece Teilhard.\n\nPendiente: fechas y lugares en que pudieran haber coincidido."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe en qué se apoya la relación con Teilhard de Chardin: su nombre no aparece en los dos artículos sobre Mao leídos, y no se conocen fechas ni lugares en que se trataran. Las cifras de muertos de la hambruna varían enormemente."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -177596,12 +180230,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Maurice Allais",
       "url": "https://en.wikipedia.org/wiki/Maurice_Allais",
-      "consultado": "2026-12-07"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Robert S. Shankland",
       "url": "https://en.wikipedia.org/wiki/Robert_S._Shankland",
-      "consultado": "2026-12-07"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Allais effect",
+      "url": "https://en.wikipedia.org/wiki/Allais_effect",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Dayton Miller",
+      "url": "https://en.wikipedia.org/wiki/Dayton_Miller",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -177616,6 +180260,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1911 – 1943",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Maurice Allais nació en París el 31 de mayo de 1911. Estudió en la Escuela Politécnica y en la Escuela de Minas. Un viaje a Estados Unidos en 1933, en plena Gran Depresión, lo llevó a la economía; entre 1941 y 1943 escribió su «Traité d'économie pure»."
+      }
+     ]
+    },
+    {
+     "titulo": "El economista",
+     "cuando": "1944 – 1988",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue profesor de la Escuela de Minas desde 1944. Anticipó, escribiendo en francés, resultados que luego se atribuyeron a otros, y en 1953 formuló la paradoja que lleva su nombre sobre las decisiones con riesgo. Asistió a la fundación de la Sociedad Mont Pelerin, pero fue el único que no firmó su declaración, por discrepar sobre el alcance de la propiedad. En 1988 recibió el Nobel de Economía por sus aportaciones a la teoría de los mercados."
+      }
+     ]
+    },
+    {
+     "titulo": "El físico: péndulos y éter",
+     "cuando": "1952 – 2004",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1952 y 1960 experimentó con gravitación y electromagnetismo. Anunció anomalías en un péndulo durante los eclipses de 1954 y 1959 (el «efecto Allais»); las repeticiones han dado resultados dispares. Defendió que el espacio es anisótropo por el movimiento a través de un éter arrastrado en parte por los astros, y rechazó la relatividad.\n\nEl físico Dayton Miller había anunciado en 1925-1926, desde Mount Wilson, una deriva del éter. En 1955 el equipo de Robert Shankland la atribuyó a fluctuaciones estadísticas y a diferencias de temperatura, y Einstein le dio la razón por carta. Allais no aceptó esa refutación y escribió sobre los datos de Miller desde los años noventa."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien destaca que Allais rescató los resultados de Miller y juzgó sin base la refutación de Shankland."
+      }
+     ]
+    },
+    {
+     "titulo": "Contra la globalización",
+     "cuando": "1990 – 2010",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Atacó el libre comercio entre países de salarios muy distintos como causa de paro, defendió un proteccionismo razonado y criticó el Tratado de Maastricht, la moneda única y la Constitución europea. Atribuyó las crisis al crédito descontrolado y a la desregulación. Murió en Saint-Cloud el 9 de octubre de 2010."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La mayoría de los físicos acepta el análisis de Shankland y da la relatividad por probada con mediciones mucho más precisas; la hipótesis del éter de Allais apenas tiene seguidores. El efecto en los péndulos sigue discutido: hay quien dice haberlo observado y no hay explicación aceptada."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -180154,6 +182853,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Nelson Mandela",
       "url": "https://es.wikipedia.org/wiki/Nelson_Mandela",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Nelson Mandela",
+      "url": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -180162,23 +182866,66 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Abogado, activista contra el apartheid y político sudafricano (Mvezo, 18-7-1918 – Johannesburgo, 5-12-2013), de la casa real tembu del pueblo xhosa; estudió Derecho en Fort Hare y Witwatersrand."
+     "cuando": "1918 – 1950",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nelson Rolihlahla Mandela nació en Mvezo el 18 de julio de 1918, en la familia real tembu del pueblo xhosa. Estudió Derecho en Fort Hare y en Witwatersrand y ejerció de abogado en Johannesburgo. Entró en el Congreso Nacional Africano (CNA) en 1943 y en 1944 cofundó su Liga Juvenil. Cuando el gobierno blanco del Partido Nacional implantó el apartheid, se comprometió con el CNA a derribarlo."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Miembro del Congreso Nacional Africano, fundó su Liga Juvenil, destacó en la Campaña del Desafío de 1952 y en 1961 organizó en la clandestinidad una nueva célula del partido y una huelga masiva. Preso desde 1962 hasta 1990, negoció con De Klerk el fin del apartheid y ganó las primeras elecciones por sufragio universal; presidió el país de 1994 a 1999 con la reconciliación como objetivo central. La Carta de la Libertad de 1955 pedía nacionalizar la industria, pero en la transición dejó de lado las nacionalizaciones, tras reunirse con el mundo de los negocios, para no alejar a los inversores; el ala socialista del partido lo criticó."
+     "titulo": "De la protesta a la cárcel",
+     "cuando": "1952 – 1964",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Destacó en la Campaña de Desafío de 1952 y en el Congreso del Pueblo de 1955, cuya Carta de la Libertad pedía un Estado democrático y no racial y la nacionalización de la gran industria. Influido por el marxismo, ingresó en secreto en el Partido Comunista Sudafricano; lo negó en vida, y el partido y el CNA lo confirmaron tras su muerte. En 1961, con los comunistas, cofundó el brazo armado Umkhonto we Sizwe y dirigió una campaña de sabotajes.\n\nLa policía lo detuvo el 5 de agosto de 1962. Años después, el diplomático estadounidense Donald Rickard declaró que la CIA, que temía sus vínculos con los comunistas, había avisado a la policía sudafricana de dónde estaba. En el juicio de Rivonia fue juzgado por sabotaje y conspiración para derribar el gobierno y condenado a cadena perpetua."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, Mandela fue una creación del poder: ante el riesgo de explosión social lo usaron para encauzar a la población y el gran capital siguió en pocas manos."
+     "titulo": "Presión económica y conversaciones desde la cárcel",
+     "cuando": "1982 – 1990",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la isla de Robben pasó en 1982 a la prisión de Pollsmoor. A comienzos de los ochenta crecía la violencia y muchos preveían una guerra civil. Por la presión internacional, varios bancos multinacionales dejaron de invertir en Sudáfrica y la economía se estancó; numerosos bancos y Margaret Thatcher pidieron al presidente Botha que lo liberase para calmar la situación.\n\nEn 1985 Botha le ofreció salir si rechazaba la violencia política y Mandela se negó. Entre 1987 y 1990 se reunió con varios ministros, que le pedían renunciar a la violencia, romper con los comunistas y no exigir el gobierno de la mayoría; rechazó esas condiciones. En 1989 De Klerk sucedió a Botha, convencido de que el apartheid no se podía sostener. En febrero de 1990 legalizó los partidos prohibidos, y el día 11 Mandela quedó libre, después de 27 años de prisión."
+      }
+     ]
+    },
+    {
+     "titulo": "La transición y el dinero",
+     "cuando": "1990 – 1994",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Negoció con el gobierno de De Klerk en medio de una violencia que causó miles de muertos y en 1991 asumió la presidencia del CNA. En 1993 ambos recibieron el Nobel de la Paz. Influido por Thabo Mbeki, empezó a reunirse con grandes empresarios y rebajó su apoyo a las nacionalizaciones por miedo a espantar la inversión extranjera; en el foro de Davos de enero de 1992, delegados comunistas de China y Vietnam le habían animado a aceptar la empresa privada. El ala socialista del CNA lo criticó.\n\nPara la campaña recaudó dinero en Norteamérica, Europa y Asia entre donantes ricos, algunos antiguos apoyos del régimen del apartheid. El 27 de abril de 1994 el CNA ganó con el 63 % de los votos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Mandela fue una figura fabricada desde el poder: ante el peligro de un estallido social en Sudáfrica, habría servido para encauzar a la población mientras el gran capital seguía en manos de unos pocos."
+      }
+     ]
+    },
+    {
+     "titulo": "Presidente",
+     "cuando": "1994 – 1999",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Encabezó un gobierno de coalición amplio, puso la reconciliación racial en el centro y creó la Comisión de la Verdad y la Reconciliación. En economía mantuvo el marco liberal heredado: el programa de reconstrucción se recortó, sin las nacionalizaciones previstas, y en 1996 lo sustituyó la política GEAR, de economía de mercado y apertura a la inversión extranjera, que muchos en el CNA tacharon de neoliberal y ajena a la desigualdad. Subió a la vez el gasto social e impulsó la reforma de la tierra y la sanidad. No quiso un segundo mandato y en 1999 le sucedió Mbeki. Murió el 5 de diciembre de 2013."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El abandono de las nacionalizaciones y la persistencia de la desigualdad (que recoge la versión oficial) son hechos; que fuera una creación del poder es la tesis del autor y no consta en lo leído, que muestra además veintisiete años de cárcel."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que la transición conservó el orden económico y que hubo contactos con el mundo de los negocios está documentado. Que Mandela fuera una creación de ese poder no aparece en las fuentes leídas, que muestran además su militancia comunista, el aviso atribuido a la CIA y 27 años de cárcel."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -181204,12 +183951,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Orson Welles",
       "url": "https://es.wikipedia.org/wiki/Orson_Welles",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Orson Welles",
       "url": "https://es.wikipedia.org/wiki/Orson_Welles",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Orson Welles",
+      "url": "https://en.wikipedia.org/wiki/Orson_Welles",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): The War of the Worlds (1938 radio drama)",
+      "url": "https://en.wikipedia.org/wiki/The_War_of_the_Worlds_(1938_radio_drama)",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -181225,23 +183982,66 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Actor, director, guionista, productor y locutor estadounidense (Kenosha, 6-5-1915 – Los Ángeles, 10-10-1985), hijo de una pianista sufragista de opiniones radicales."
+     "cuando": "1915 – 1935",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "George Orson Welles nació en Kenosha (Wisconsin) el 6 de mayo de 1915. Su padre había hecho fortuna fabricando faros para bicicletas y automóviles y su madre era pianista; ella murió en 1924 y él en 1930. Se formó en la escuela Todd, en Illinois, y en 1931 debutó como actor en el Gate Theatre de Dublín."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Empezó en el teatro en Dublín a los 16 años y de 1936 a 1938 dirigió montajes para el Proyecto de Teatro Federal. En 1938 emitió en la cadena CBS, con su compañía, la adaptación de «La guerra de los mundos», cuyo realismo causó conmoción y le valió un contrato con RKO con libertad creativa, del que salió «Ciudadano Kane» (1941). En 1946, bajo sospecha de comunista, su carrera en Hollywood se estancó y se marchó a Europa, donde actuaba para financiar sus películas."
+     "titulo": "Teatro y radio",
+     "cuando": "1935 – 1938",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dirigió montajes para el Proyecto de Teatro Federal, programa de empleo del New Deal, entre ellos un «Macbeth» con reparto negro en Harlem, y en 1937 fundó con John Houseman la compañía Mercury Theatre. Ganaba mucho dinero como actor de radio y ponía buena parte en sus producciones."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, Welles era francmasón y fue responsable de la emisión de 1938 de «La guerra de los mundos» que causó pánico."
+     "titulo": "«La guerra de los mundos»",
+     "cuando": "30 de octubre de 1938",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la cadena CBS, el Mercury Theatre emitió la novela de H. G. Wells adaptada por Howard Koch, con su primera mitad en forma de boletines de noticias. La cadena advirtió cuatro veces de que era ficción. Parte de los oyentes se asustó y hubo muchas llamadas a la policía, periódicos y emisoras; Welles se disculpó al día siguiente y no hubo sanciones.\n\nEl pánico masivo no está acreditado. Una encuesta telefónica de aquella noche halló que solo un 2 % de los hogares consultados escuchaba el programa, y los historiadores que lo han revisado concluyen que la prensa, que perdía publicidad frente a la radio, lo exageró."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien le atribuye sin matices una emisión que sembró el pánico y lo presenta como francmasón."
+      }
+     ]
+    },
+    {
+     "titulo": "Hollywood y la política",
+     "cuando": "1939 – 1946",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La fama le valió un contrato con el estudio RKO con amplia libertad. Salió de él «Ciudadano Kane» (1941), inspirada en el magnate de la prensa William Randolph Hearst, cuyos periódicos la vetaron y presionaron para que no se estrenara. «El cuarto mandamiento» fue recortada por el estudio contra su voluntad, y Welles perdió el respaldo de RKO tras un cambio de dirección. Apoyó al presidente Roosevelt, encabezó una campaña de bonos de guerra en 1944 e hizo campaña por su reelección."
+      }
+     ]
+    },
+    {
+     "titulo": "Europa y final",
+     "cuando": "1946 – 1985",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1946, bajo sospecha de comunista, su carrera en Hollywood se estancó y se marchó a Europa, donde actuaba en películas ajenas, como «El tercer hombre», para pagar las propias: «Otelo», «El proceso» o «Campanadas a medianoche». Volvió a dirigir en Hollywood «Sed de mal» (1958), que el estudio también reeditó. Murió de un infarto en Los Ángeles el 10 de octubre de 1985."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La emisión y la conmoción constan. En el artículo leído no aparece que fuera masón. La dimensión real del pánico no se ha contrastado con estudios específicos."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La emisión y el susto de parte del público constan; su tamaño sigue discutido y es muy inferior al de la leyenda. En los artículos leídos no aparece que Welles fuera masón."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -181556,17 +184356,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Otto Ernst Remer",
       "url": "https://es.wikipedia.org/wiki/Otto_Ernst_Remer",
-      "consultado": "2026-11-02"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Otto Ernst Remer",
       "url": "https://es.wikipedia.org/wiki/Otto_Ernst_Remer",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Otto Ernst Remer",
       "url": "https://en.wikipedia.org/wiki/Otto_Ernst_Remer",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Socialist Reich Party",
+      "url": "https://en.wikipedia.org/wiki/Socialist_Reich_Party",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -181584,23 +184389,74 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Oficial alemán (Neubrandenburg, 18-8-1912 – Marbella, 4-10-1997), el mayor de seis hermanos de una familia protestante. Nazi convencido y antisemita, según el artículo no llegó a afiliarse al partido."
+     "cuando": "1912 – 1944",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Otto Ernst Remer nació en Neubrandenburg el 18 de agosto de 1912, el mayor de seis hermanos de una familia protestante. Entró en el Ejército en 1932. Combatió en Polonia, los Balcanes y el frente oriental con el regimiento Großdeutschland y en 1943 recibió la Cruz de Caballero y las Hojas de Roble. Nazi convencido y antisemita, según el artículo en español nunca llegó a afiliarse al partido."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Al mando del batallón de guardia de Berlín fue decisivo en el fracaso del golpe del 20 de julio de 1944 contra Hitler. Prisionero hasta 1947, fundó el Partido Socialista del Reich, de extrema derecha, que logró 16 escaños en Baja Sajonia y fue el primer partido ilegalizado por la República Federal (1952). Se exilió en Egipto, donde asesoró a Nasser, y en Siria, donde comerció con armas y tuvo entre sus clientes al FLN argelino. Activo negacionista del Holocausto, en 1994 se fue a España, que no lo extraditó."
+     "titulo": "El 20 de julio",
+     "cuando": "1944 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mandaba en Berlín el batallón de guardia. Tras el atentado contra Hitler recibió orden de detener a Goebbels; este lo puso al teléfono con Hitler, que le mandó aplastar el golpe. Remer obedeció y arrestó a los conjurados, entre ellos Stauffenberg. Esa noche fue ascendido a coronel y en 1945 a general. Mandó después una brigada en Prusia Oriental y las Ardenas y estuvo prisionero de los estadounidenses hasta 1947."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que frenó el complot con ayuda de Otto Skorzeny."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, fundó el SRP en 1949, había frenado con ayuda de Skorzeny el complot de 1944, tras la prohibición huyó a Egipto, asesoró a Nasser y vendió armas desde Damasco al FLN, y lo respaldó Hans-Ulrich Rudel, que dirigió en Argentina una red de ayuda a fugitivos nazis."
+     "titulo": "El Partido Socialista del Reich",
+     "cuando": "1949 – 1952",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El partido, abiertamente neonazi, se fundó el 2 de octubre de 1949 en Hameln; Remer fue uno de los fundadores, junto a Fritz Dorls y Gerhard Krüger (otros artículos dan 1950). Lo respaldó el exoficial de la Luftwaffe Hans-Ulrich Rudel. Negaba el Holocausto y presentaba al Gobierno de Adenauer como un títere estadounidense. Logró 16 escaños en Baja Sajonia y 8 en Bremen. El Tribunal Constitucional lo prohibió el 23 de octubre de 1952."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que el partido recibió dinero soviético, porque la neutralidad que defendía convenía a Moscú; se apoyan, entre otras cosas, en declaraciones atribuidas al propio Remer en 1997."
+      }
+     ]
+    },
+    {
+     "titulo": "Egipto y Siria",
+     "cuando": "Años cincuenta",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Perseguido por la justicia, se ocultó en un chalé de la condesa Faber-Castell, simpatizante del partido, y huyó a Egipto. Allí asesoró a Nasser y trabajó con otros alemanes en el desarrollo de los ejércitos árabes. Pasó después a Siria, donde comerció con armas; el FLN argelino fue uno de sus clientes. El artículo en español añade que dio refugio a nazis huidos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha sostenido que Rudel, respaldo suyo, dirigía desde Argentina una red de ayuda a fugitivos nazis."
+      }
+     ]
+    },
+    {
+     "titulo": "Regreso, negacionismo y España",
+     "cuando": "1980 – 1997",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Volvió a Alemania Occidental en los años ochenta y creó el Movimiento Alemán de Libertad, paraguas de grupos neonazis. De 1991 a 1994 publicó un boletín negacionista, por el que en 1992 fue condenado a 22 meses de cárcel. En 1994, agotados los recursos, huyó a España, que denegó su extradición porque negar el genocidio no era delito. Contó haber intermediado negocios entre empresas alemanas y la OLP, y negó haberle vendido armas. Murió en Marbella el 4 de octubre de 1997."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Constan su papel en 1944, el partido, Egipto, Nasser, Damasco y el FLN. Skorzeny y Rudel no aparecen en los dos artículos leídos sobre Remer. El artículo en español da 1950 como año de fundación y a la vez la liga a las elecciones de 1949."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos leídos no mencionan ninguna ayuda de Skorzeny en 1944 ni describen la red de Rudel en Argentina. El alcance y el origen del dinero soviético del partido no están comprobados con documentos vistos aquí. La cronología de su exilio tampoco cuadra del todo entre las versiones."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -181682,17 +184538,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Otto Skorzeny",
       "url": "https://es.wikipedia.org/wiki/Otto_Skorzeny",
-      "consultado": "2026-11-02"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Otto Skorzeny",
       "url": "https://es.wikipedia.org/wiki/Otto_Skorzeny",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Otto Skorzeny",
       "url": "https://en.wikipedia.org/wiki/Otto_Skorzeny",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -181722,23 +184578,64 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Ingeniero y oficial austríaco de las Waffen-SS (Viena, 12-6-1908 – Madrid, 5-7-1975), de familia de clase media y afiliado al partido nazi austríaco desde 1931; especialista en operaciones especiales."
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nació en Viena el 12 de junio de 1908, en una familia de clase media muy nacionalista. Estudió ingeniería, se batió en duelos estudiantiles, que le dejaron la cicatriz de la cara, e ingresó en el partido nazi austríaco en 1931. En la guerra sirvió en las Waffen-SS en Francia, los Balcanes y Rusia, y pasó después a la inteligencia para formar comandos."
+      }
+     ],
+     "cuando": "1908 – 1942"
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Se hizo famoso al rescatar a Mussolini en 1943 y con la operación Greif en las Ardenas. Absuelto en Dachau en 1947, se fugó de un campo de internamiento el 27 de julio de 1948 con ayuda de antiguos oficiales de las SS disfrazados de policías militares estadounidenses. Vivió en Baviera, Salzburgo y París, reclutando para la Organización Gehlen, y se instaló en la España franquista. En 1953 fue a Egipto, enviado por Gehlen, como asesor militar de Naguib y formó un equipo de antiguos oficiales de las SS y la Wehrmacht; entrenó también a voluntarios árabes y planeó sus incursiones en Israel desde Gaza en 1953-1954 (según el artículo en inglés, Arafat era uno de ellos); también habría asesorado a Perón, lo que se discute. En 1962 lo reclutó el Mossad para informar sobre los científicos alemanes que trabajaban en los cohetes egipcios; se le atribuyen el asesinato de Heinz Krug y una carta bomba, aunque «Der Spiegel» puso en duda en 2018 lo de Krug."
+     "titulo": "Comandos y juicio",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1943 participó en el rescate de Mussolini, que lo hizo famoso, y en 1944 dirigió en las Ardenas la operación Greif, con soldados disfrazados de enemigos. Fue absuelto en el juicio de Dachau y quedó internado para la desnazificación. El 27 de julio de 1948 se fugó con ayuda de antiguos oficiales de las SS vestidos con uniformes estadounidenses."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la fuga contó con la inteligencia de Estados Unidos, y que ya desde agosto de 1944, en Estrasburgo, se había preparado con Bormann una salida de capitales del Reich hacia Argentina que habría dado origen a un «cuarto Reich»; en ese relato, Evita se habría apropiado del dinero y depositado parte en Suiza."
+      }
+     ],
+     "cuando": "1943 – 1948"
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, trabajó para el Reich, Mussolini, la CIA y el Mossad; con Bormann habría montado un cuarto Reich con el oro nazi tras la reunión de Estrasburgo de agosto de 1944, con dinero enviado a Argentina, apropiado por Evita y depositado en parte en Suiza; escapó con ayuda de la inteligencia de EE. UU., reclutó para la Organización Gehlen, asesoró a Naguib, entrenó a árabes y palestinos, entre ellos Arafat, y para el Mossad mató a Krug y envió una carta bomba, en operaciones dirigidas por Isaac Shamir."
+     "titulo": "España, Alemania y Egipto",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Reclutó para la Organización Gehlen, el espionaje alemán ligado a la CIA, y se instaló en la España franquista, donde representó a empresas acereras. Se sospecha que ayudó a escapar a criminales de guerra. En 1953 Gehlen lo envió a Egipto como asesor de Naguib; formó un equipo de antiguos oficiales de las SS y la Wehrmacht, entrenó a voluntarios árabes, Arafat entre ellos según la versión inglesa, y siguió como asesor de Nasser. Se discute que asesorara a Perón."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores lo presentan como pieza de una internacional fascista conectada con las potencias occidentales, que habría llevado a Egipto a miles de nazis a través de Gehlen."
+      }
+     ],
+     "cuando": "1948 – 1961"
+    },
+    {
+     "titulo": "El Mossad y Paladin",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Varias investigaciones israelíes cuentan que el Mossad lo reclutó (las fechas van de 1962 a 1964) para informar sobre los científicos alemanes de los cohetes egipcios. Se le han atribuido la muerte del científico Heinz Krug y una carta bomba que mató a cinco egipcios. En los años sesenta creó cerca de Alicante el grupo Paladin, que armaba y entrenaba guerrilleros; parte de sus hombres fueron reclutados por el Ministerio del Interior español contra ETA. Murió de cáncer en Madrid en julio de 1975, sin renegar del nazismo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha sostenido que las operaciones para el Mossad las dirigía Isaac Shamir y que Paladin trabajó para la red Gladio."
+      }
+     ],
+     "cuando": "1962 – 1975"
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Constan el reclutamiento para la Organización Gehlen, el envío a Egipto como asesor de Naguib, el entrenamiento de árabes y el trabajo para el Mossad; que Arafat estuviera entre ellos no tiene fuente primaria hallada. Krug y la carta bomba figuran como atribuciones, con dudas. Según lo leído, la fuga la ejecutaron antiguos oficiales de las SS con uniforme estadounidense, no consta que fuera obra de la inteligencia de EE. UU. Bormann, Estrasburgo, el oro, Evita como depositaria, Suiza y Shamir no aparecen en lo buscado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La atribución del caso Krug se puso en duda en «Der Spiegel» en 2018. Bormann, Estrasburgo, el oro argentino, Suiza, Shamir y Gladio no se sostienen en los artículos leídos. Las dos versiones difieren en el día de su muerte, 5 o 7 de julio."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -187103,12 +190000,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Reinhard Kopps",
       "url": "https://en.wikipedia.org/wiki/Reinhard_Kopps",
-      "consultado": "2026-11-18"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Reinhard Kopps",
       "url": "https://en.wikipedia.org/wiki/Reinhard_Kopps",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -187127,23 +190024,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Oficial de las SS alemán (29-9-1914 – 11-9-2001), agente de inteligencia especializado en la masonería, afiliado al partido nazi en Hamburgo en 1940."
+     "cuando": "1914 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Reinhard Kopps nació el 29 de septiembre de 1914. Se afilió al partido nazi en Hamburgo en marzo de 1940. Fue agente de inteligencia de las SS, especializado en la masonería, y estuvo destinado en los Balcanes y Hungría. Se cuenta que en octubre de 1944 dio documentación falsa a 25 judíos para librarlos de la deportación a Auschwitz. Los británicos lo detuvieron en Klagenfurt en 1945."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Operó en los Balcanes y Hungría; se cuenta que en 1944 dio documentación falsa a 25 judíos para salvarlos de Auschwitz. Tras la guerra ayudó a nazis a huir a Argentina y acabó huyendo él. Vivió en Bariloche como Juan Maler. En mayo de 1994, sorprendido por un equipo de la cadena ABC, señaló a Erich Priebke, que fue detenido poco después, y se refugió un tiempo en Tierra del Fuego."
+     "titulo": "La ruta de las ratas",
+     "cuando": "1946 – 1948",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Escapó al cabo de un año, compró papeles a nombre de Hans Mahler y fue a Roma. Allí fue el principal ayudante del obispo Alois Hudal en la huida de criminales de guerra a Argentina, con empleo en la biblioteca de los salvatorianos como tapadera. Trabajó con clérigos croatas y húngaros, con Krunoslav Draganović y con la oficina de inmigración argentina de la época de Perón. Por sus manos pasaron los papeles de huida de Erich Priebke."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Kopps vivió en Bariloche junto a Priebke."
+     "titulo": "Bariloche",
+     "cuando": "1948 – 1994",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A mediados de 1948 huyó él mismo a Argentina. Con el nombre de Juan Maler desarrolló propaganda neonazi, trabajó como redactor del periódico «Der Weg» y publicó textos que glorificaban a Hitler. Vivió en San Carlos de Bariloche, donde también residía Priebke."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores destacan que vivía en Bariloche junto a Priebke."
+      }
+     ]
+    },
+    {
+     "titulo": "La delación",
+     "cuando": "1994 – 2001",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Centro Simon Wiesenthal lo localizó y el 6 de mayo de 1994 un equipo de la cadena ABC lo sorprendió en su puerta. Kopps admitió quién era y que había ayudado a escapar a nazis, y señaló a Priebke, partícipe en la matanza de las Fosas Ardeatinas, pidiendo que entrevistaran a los verdaderos criminales. Priebke fue detenido poco después y Kopps se refugió un tiempo en Tierra del Fuego. Murió el 11 de septiembre de 2001."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Los dos vivieron en la misma ciudad; «junto a» no debe entenderse como convivencia, que no consta. La fecha de muerte es el 11 de septiembre de 2001 en la versión oficial y el 12 en el artículo en español sobre Priebke."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los dos vivieron en la misma localidad; no consta que convivieran. El episodio de los 25 judíos figura en la fuente como alegación, sin prueba."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -188030,7 +190960,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Richard_Feynman",
-      "consultado": "2026-11-03"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Nobel Prize",
@@ -188041,6 +190971,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Richard Feynman",
       "url": "https://es.wikipedia.org/wiki/Richard_Feynman",
       "consultado": "2026-11-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Zero-point energy",
+      "url": "https://en.wikipedia.org/wiki/Zero-point_energy",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -188056,6 +190991,71 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1918 – 1942",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Richard Phillips Feynman nació en Queens (Nueva York) el 11 de mayo de 1918, en una familia judía; su padre, nacido en Minsk, era jefe de ventas de uniformes. Tras graduarse en 1939 entró en Princeton, donde se doctoró en 1942 con John Archibald Wheeler como director. La tesis, sobre el principio de mínima acción en la mecánica cuántica, puso las bases de la formulación de integrales de caminos y de sus diagramas."
+      }
+     ]
+    },
+    {
+     "titulo": "El proyecto Manhattan",
+     "cuando": "1941 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1941 trabajó en balística para el arsenal de Frankford. Tras Pearl Harbor lo reclutó Robert Wilson para estudiar cómo producir uranio enriquecido, y en 1943 el equipo de Princeton pasó al laboratorio de Los Álamos, que dirigía Robert Oppenheimer. Presenció la prueba Trinity. El físico Klaus Fuchs, que luego confesó espiar para la Unión Soviética, lo señaló como posible sospechoso, y el FBI reunió un voluminoso expediente sobre él."
+      }
+     ]
+    },
+    {
+     "titulo": "La electrodinámica cuántica",
+     "cuando": "1945 – 1965",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Cornell (1945-1949) atacó el problema de las cantidades infinitas que arruinaban la electrodinámica cuántica, que él y Wheeler ya habían intentado sortear sin éxito. En la conferencia de Pocono de 1948 presentó su método con los diagramas, que desconcertaron al público; Freeman Dyson contribuyó a mostrar que era más fácil de entender que el de otros. En 1965 compartió el Nobel de Física con Julian Schwinger y Shin'ichirō Tomonaga. También trabajó en la superfluidez del helio líquido y en el modelo de partones."
+      }
+     ]
+    },
+    {
+     "titulo": "La energía del vacío",
+     "cuando": "desde 1948",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La teoría cuántica de campos atribuye al vacío una energía de punto cero. Calculada en teoría resulta enorme: implica una constante cosmológica unos 120 órdenes de magnitud por encima de lo que permiten las observaciones. Ese desajuste, el «problema de la constante cosmológica», sigue sin resolver. Algunos efectos atribuidos al vacío, como el de Casimir o el desplazamiento de Lamb, se han medido, y la física rechaza por ahora los intentos de extraer de él energía útil."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien cuenta que Feynman y Wheeler calcularon que la energía del punto cero contenida en un centímetro cúbico supera la masa de todo el universo."
+      }
+     ]
+    },
+    {
+     "titulo": "Caltech y el Challenger",
+     "cuando": "1952 – 1988",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1952 estuvo en el Instituto Tecnológico de California (Caltech). Fue un gran divulgador, con las «Lecciones de física» y varios libros, y uno de los primeros en concebir ordenadores cuánticos. En 1986 formó parte de la comisión Rogers sobre la explosión del transbordador Challenger: en una audiencia televisada mostró que el material de las juntas tóricas perdía elasticidad en agua helada, y chocó varias veces con el presidente de la comisión. Murió de cáncer el 15 de febrero de 1988."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída recoge que Feynman y Wheeler hicieran el cálculo sobre el centímetro cúbico y la masa del universo. Lo que sí consta es que la energía teórica del vacío es desmesurada frente a la observada y que nadie ha explicado todavía la diferencia."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -188696,7 +191696,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Robert Monroe",
       "url": "https://es.wikipedia.org/wiki/Robert_Monroe",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Robert Monroe",
+      "url": "https://en.wikipedia.org/wiki/Robert_Monroe",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -188712,6 +191717,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1915 – 1953",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Robert Allan Monroe nació el 30 de octubre de 1915; la versión inglesa de Wikipedia lo sitúa en Indiana y la española en Virginia. Creció en Kentucky y Ohio, hijo de una médica que no ejercía y de un profesor de lenguas románicas, y estudió en la Universidad Estatal de Ohio. Declarado no apto para el frente por úlceras, trabajó en la Segunda Guerra Mundial en una empresa que diseñó un prototipo de simulador de vuelo y produjo un programa de radio sobre aviación."
+      }
+     ]
+    },
+    {
+     "titulo": "De la radio al sonido y la conciencia",
+     "cuando": "1953 – 1964",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1953 creó RAM Enterprises, que producía programas de radio en cadena, y en 1956 abrió en ella una división para estudiar el efecto de patrones de sonido sobre la conciencia y el aprendizaje durante el sueño. Según su propio relato, desde 1958 sintió vibraciones y parálisis que desembocaron en experiencias fuera del cuerpo."
+      }
+     ]
+    },
+    {
+     "titulo": "Libro, patentes y negocio",
+     "cuando": "1962 – 1985",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La empresa se trasladó a Virginia en 1962 y se dedicó también a emisoras, televisión por cable y casetes. En 1971 publicó «Journeys Out of the Body», que vendió cerca de un millón de ejemplares y popularizó la expresión «experiencia extracorporal»; enseñaba a provocar lo que antes se llamaba viaje astral. En 1975 registró la primera patente de Hemi-Sync, sonidos distintos en cada oído con los que pretendía sincronizar los dos hemisferios. El Instituto Monroe, que ofrece cursos de pago como el programa Gateway, se separó en 1985 como entidad sin ánimo de lucro; la empresa siguió siendo privada y vende los productos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que su técnica enseña paso a paso a realizar un viaje astral."
+      }
+     ]
+    },
+    {
+     "titulo": "El interés del ejército",
+     "cuando": "1978 – 1994",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El ejército de EE. UU. evaluó el instituto en 1978 y envió oficiales a formarse para experiencias fuera del cuerpo, con un nuevo envío en 1983. En 1994 The Wall Street Journal recogió la confirmación de un antiguo director del mando de inteligencia y seguridad del ejército. Monroe murió el 17 de marzo de 1995."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las salidas del cuerpo descansan en testimonios; las fuentes leídas no aportan prueba de que la conciencia abandone el cuerpo. Sobre Hemi-Sync los resultados son dispares: sirvió para reducir parte de un analgésico en cirugía, pero no para sustituir un anestésico."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -195468,7 +198528,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Walter_Rauff",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Deutsche Biographie",
@@ -195488,12 +198548,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Walter Rauff",
       "url": "https://es.wikipedia.org/wiki/Walter_Rauff",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Walter Rauff",
       "url": "https://en.wikipedia.org/wiki/Walter_Rauff",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -195507,24 +198567,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Oficial de las SS alemán (Köthen, 19-6-1906 – Santiago de Chile, 14-5-1984), marino desde 1924, en el partido nazi desde 1937 y en las SS desde 1938, reclutado por Heydrich. Se le responsabiliza de la muerte de hasta 250.000 personas en Europa del Este, en su mayoría judíos."
+     "titulo": "De la Marina a las SS",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nació en Köthen el 19 de junio de 1906. En 1924 ingresó en la Marina, con la que conoció Sudamérica y España. La dejó en 1937, tras un escándalo de adulterio, y Reinhard Heydrich lo acogió en el servicio de seguridad de las SS. Entró en el partido nazi en 1937 y en las SS en 1938."
+      }
+     ],
+     "cuando": "1906 – 1941"
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Capturado en 1945, se fugó del campo de Rímini en 1946 y, según declaró, la ayuda de clérigos lo llevó a Roma, donde lo escondió el obispo Hudal. Trabajó para la inteligencia siria en 1948 y después para la israelí; a finales de 1949 pasó a Sudamérica (Ecuador, según el artículo en inglés) y llegó a Chile en 1958. Entre 1958 y 1962 o 1963 trabajó para el servicio alemán BND, que le pagó 70.000 marcos, con la tapadera de agente de una empresa exportadora. Más tarde colaboró en el aparato de seguridad de la dictadura de Pinochet."
+     "titulo": "Los camiones de gas, Túnez e Italia",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1941 y 1942 dirigió la adaptación de camiones para matar con el gas del escape a judíos, discapacitados, comunistas y otras personas. En 1942-1943 encabezó en Túnez la persecución de los judíos, con trabajos forzados, saqueos y ejecuciones. En 1943 pasó a Milán al frente de la policía política en el noroeste de Italia, y participó en los contactos con la Santa Sede y con el espionaje estadounidense que llevaron a la rendición alemana en Italia. Se le atribuyen de casi 100 000 a 250 000 muertes, según la fuente."
+      }
+     ],
+     "cuando": "1941 – 1945"
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Rauff visitaba a los nazis de Bariloche y después trabajó para la inteligencia israelí."
+     "titulo": "Fuga y servicios secretos",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Capturado en 1945, se fugó del campo de Rímini en 1946 y dijo que un sacerdote lo ayudó a llegar a Roma, donde lo escondió el obispo Alois Hudal. En 1948 asesoró a la inteligencia siria (y, según la versión española, trabajó a la vez para el MI6 británico). En 1949 el servicio israelí le encargó un informe sobre el ejército sirio y en diciembre partió hacia Sudamérica. Vivió en Quito y en 1958 llegó a Chile. De 1958 a 1962 trabajó para el BND, el servicio de Alemania Occidental."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que frecuentaba a los nazis refugiados en Bariloche y que trabajó para la inteligencia israelí después de esa etapa."
+      }
+     ],
+     "cuando": "1945 – 1962"
+    },
+    {
+     "titulo": "Chile: extradición negada y Pinochet",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Detenido en diciembre de 1962 a petición de Alemania Occidental, la Corte Suprema chilena negó en 1963 su extradición porque los delitos habían prescrito. Allende respondió a Simon Wiesenthal que no podía cambiar ese fallo. Con la dictadura participó en la creación del aparato de seguridad interior; distintas fuentes lo vinculan con la DINA y con Colonia Dignidad. Murió en Santiago el 14 de mayo de 1984 y a su funeral acudieron antiguos nazis y simpatizantes."
+      }
+     ],
+     "cuando": "1962 – 1984"
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El trabajo para Israel consta, pero fue en torno a 1948-1949, antes de su etapa sudamericana y no después. Bariloche no aparece en los pasajes buscados. Las fuentes difieren en el final de su empleo en el BND (1962 o 1963)."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El trabajo para Israel consta en 1949, antes de instalarse en Sudamérica, no después. Bariloche no aparece en los artículos leídos. El alcance de su papel en la represión chilena no está del todo establecido."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -195964,13 +199057,73 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): William S. Burroughs",
       "url": "https://es.wikipedia.org/wiki/William_S._Burroughs",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): William S. Burroughs",
+      "url": "https://en.wikipedia.org/wiki/William_S._Burroughs",
+      "consultado": "2026-12-20"
      }
     ]
    },
    "citas": [],
    "conexiones": [],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1914 – 1942",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "William S. Burroughs nació en San Luis (Misuri) el 5 de febrero de 1914. Su abuelo había fundado la empresa de máquinas de sumar Burroughs; sus padres vendieron sus acciones poco antes del crac de 1929. Un tío materno, Ivy Lee, pionero de las relaciones públicas, trabajó después para los Rockefeller. Se graduó en Harvard en 1936 y vivió de una asignación familiar de 200 dólares al mes. Desde niño se interesó por la magia y el ocultismo."
+      }
+     ]
+    },
+    {
+     "titulo": "Adicción y muerte de Joan Vollmer",
+     "cuando": "1943 – 1952",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Nueva York trabó amistad con Allen Ginsberg y Jack Kerouac, núcleo de la generación beat, y se hizo adicto a los opiáceos. En 1951, en México, mató de un disparo a su pareja, Joan Vollmer. Su hermano sobornó a abogados y funcionarios para sacarlo en libertad bajo fianza; huyó a Estados Unidos y fue condenado en ausencia a dos años con suspensión de la pena."
+      }
+     ]
+    },
+    {
+     "titulo": "Tánger, París y el método cut-up",
+     "cuando": "1953 – 1964",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Publicó «Yonqui» en 1953 con seudónimo. En Tánger, sostenido por su familia, escribió lo que sería «El almuerzo desnudo» (1959), objeto de uno de los últimos juicios por obscenidad contra una obra literaria en Estados Unidos. En París aprendió de Brion Gysin el cut-up, que consiste en trocear textos y recombinarlos, y lo aplicó a la trilogía Nova."
+      }
+     ]
+    },
+    {
+     "titulo": "El lenguaje como virus y el control",
+     "cuando": "1960 – 1997",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sostenía que el lenguaje es un virus parásito que aliena al ser humano, y entendía su escritura como una forma de magia para romper el control. Con los cortes decía poder combatir políticamente, adivinar y atravesar las barreras de la conciencia. Influyó en la ciencia ficción ciberpunk y en la magia del caos. Murió en Lawrence (Kansas) el 2 de agosto de 1997."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores lo consideran un antecedente del filósofo Nick Land en la reflexión sobre el control y el lenguaje entendido como virus."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos leídos no mencionan a Land, así que la filiación queda como lectura interpretativa. También se discute cuánto pesó la muerte de Vollmer en que se hiciera escritor."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -201911,12 +205064,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Warburg effect (oncology)",
       "url": "https://en.wikipedia.org/wiki/Warburg_effect_(oncology)",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Efecto Warburg (oncología)",
       "url": "https://es.wikipedia.org/wiki/Efecto_Warburg_(oncolog%C3%ADa)",
       "consultado": "2026-11-25"
+     },
+     {
+      "titulo": "Wikipedia (en): Otto Heinrich Warburg",
+      "url": "https://en.wikipedia.org/wiki/Otto_Heinrich_Warburg",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Wilhelm Reich",
+      "url": "https://en.wikipedia.org/wiki/Wilhelm_Reich",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -201930,34 +205093,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Qué observó Warburg",
-     "nivel": "hecho",
-     "texto": "En una célula normal con oxígeno disponible, la glucosa se degrada hasta piruvato, que entra en la mitocondria y se oxida con el oxígeno como aceptor final de electrones en la cadena respiratoria. El efecto Warburg es la observación de que la mayor parte de las células cancerosas producen su energía sobre todo en el citosol, por glucólisis seguida de fermentación láctica, y lo hacen aunque haya oxígeno de sobra. Las células malignas suelen consumir glucosa unas 200 veces más deprisa que las normales de las que proceden.\n\nOtto Heinrich Warburg, premio Nobel de Fisiología en 1931 por descubrir la naturaleza y el modo de acción de la enzima respiratoria, fue quien lo describió. La ficha recoge que su grupo llegó hacia los años veinte a la conclusión de que la falta de glucosa y de oxígeno en las células tumorales altera su metabolismo; la entrada de Wikipedia en español sitúa su observación sobre la diferencia con las células normales en 1942. No he resuelto esa diferencia de fechas. Con base en lo observado, Warburg planteó que la función de la mitocondria de la célula tumoral estaba alterada y postuló que este cambio de metabolismo es la causa fundamental del cáncer: la llamada hipótesis de Warburg."
+     "titulo": "Quién era Warburg",
+     "cuando": "1883 – 1931",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Otto Heinrich Warburg (1883-1970), fisiólogo alemán, fue oficial de caballería en la Primera Guerra Mundial y trabajó desde 1918 en el Instituto Káiser Guillermo de Berlín-Dahlem. En 1931 dirigía el Instituto de Fisiología Celular, creado el año anterior con una donación de la Fundación Rockefeller, y recibió el Nobel de Fisiología por descubrir la naturaleza y el modo de acción de la enzima respiratoria."
+      }
+     ]
     },
     {
-     "titulo": "Causa o consecuencia",
-     "nivel": "hecho",
-     "texto": "Actualmente se reconoce como causa del cáncer a las mutaciones en los oncogenes y en los genes supresores tumorales. Aun así, la fuente consultada señala que el paradigma metabólico está cobrando fuerza en los últimos años frente a la mutación genómica como origen verdadero: desde esa perspectiva, la inestabilidad genómica sería un derivado de la manera de proceder de las células tumorales y el resto de sus rasgos, epifenómenos secundarios de la alteración metabólica principal y de la fermentación compensatoria.\n\nHay además una paradoja: las células que son anaeróbicas por naturaleza, porque no tienen mitocondrias y dependen solo de la fermentación láctica, como el cristalino, la córnea, partes de la retina y los glóbulos rojos, no desarrollan cáncer. Lo que se ha dado por demostrado sobre el efecto Warburg es, pues, la observación metabólica; que sea la causa del cáncer sigue discutiéndose."
+     "titulo": "La observación y la hipótesis",
+     "cuando": "años veinte",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Warburg y sus colaboradores vieron que las células tumorales captaban mucha más glucosa que los tejidos sanos vecinos y producían lactato incluso con oxígeno: es la «glucólisis aeróbica», que desde los años setenta se llama efecto Warburg. Él propuso que se debía a mitocondrias dañadas y que la causa primera del cáncer era sustituir la respiración por la fermentación del azúcar."
+      }
+     ]
     },
     {
-     "titulo": "Posibles explicaciones del efecto",
-     "nivel": "hecho",
-     "texto": "La fuente propone varias, que no se excluyen. Podría ser simplemente la consecuencia de un daño en las mitocondrias causado por el cáncer; o una adaptación al ambiente pobre en oxígeno que hay dentro del tumor; o el resultado de que los genes cancerosos apaguen las mitocondrias, que desempeñan un papel en el programa de apoptosis que de otro modo acabaría matando a las células cancerosas. También podría estar asociado a la proliferación celular: como la glucólisis aporta la mayor parte de los bloques de construcción que se necesitan para dividirse, se ha propuesto que tanto las células cancerosas como las normales necesitan activar la glucólisis láctica, aun con oxígeno, para proliferar. Otra parte de la alta tasa de glucólisis aeróbica se atribuye a una sobreexpresión de un tipo de hexoquinasa unida a la mitocondria.\n\nEn marzo de 2008, Lewis C. Cantley y colegas de la Escuela de Medicina de Harvard anunciaron haber identificado la enzima responsable: la M2-PK tumoral, una isoforma de la piruvato quinasa que se produce en todas las células que se dividen con rapidez y que permite a las células cancerosas consumir glucosa a un ritmo acelerado. Al inhibir su producción y obligar a la célula a usar otras formas de la enzima, se frenaba su crecimiento. Esa isoenzima normalmente no se encuentra en tejidos sanos, aunque se necesita cuando hay que multiplicarse con mucha rapidez, como al curar heridas o en la formación de la sangre. Los investigadores también reconocieron que la química exacta del metabolismo de la glucosa probablemente varía entre las distintas formas de cáncer."
+     "titulo": "Bajo el nazismo",
+     "cuando": "1933 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De padre de origen judío, se le apartó de la docencia, pero se le dejó investigar; la biografía consultada lo atribuye a su trabajo sobre metabolismo y cáncer, que interesaba a Hitler, y a su expediente militar. En 1941 perdió el puesto unas semanas por criticar al régimen y lo recuperó por orden de la Cancillería."
+      }
+     ]
     },
     {
-     "titulo": "Qué se hace con él: diagnóstico y tratamiento",
-     "nivel": "hecho",
-     "texto": "La alta tasa metabólica de los tumores malignos se usa en la clínica para diagnosticar su presencia y para seguir la respuesta del cáncer al tratamiento. La herramienta es la tomografía por emisión de positrones (PET): se administra 2-18F-2-desoxiglucosa, que es un sustrato de la hexoquinasa y un emisor de positrones, y la imagen muestra dónde hay un consumo metabólico alto.\n\nTambién se han desarrollado muchas sustancias que inhiben la glucólisis y que son foco de atención como posibles anticancerosos, entre ellas la 2-desoxi-D-glucosa (2DG), el 2-bromopiruvato (3BP), la 5-tioglucosa y el ácido dicloroacético (DCA); según la fuente se hacían ensayos clínicos con 2DG y DCA. Un investigador de la Universidad de Alberta teorizó en 2007 que el DCA podría tener beneficios en muchos tipos de cáncer. Un modelo llamado efecto Warburg inverso describe además células que producen energía por glucólisis, pero no las tumorales sino los fibroblastos del estroma. La fuente insiste en que hace falta estudiar más el metabolismo tumoral.\n\nUn matiz de la versión oficial de la ficha: que los tumores consuman más glucosa ha alimentado la idea errónea de que el cáncer se trata reduciendo los azúcares y los hidratos de carbono."
+     "titulo": "La lectura desde Reich",
+     "cuando": "1934 – 1957",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Wilhelm Reich (1897-1957), psicoanalista austriaco, formuló la idea de una energía vital, el «orgón», y desde 1940 construyó acumuladores que presentaba como beneficiosos para enfermos de cáncer. La agencia estadounidense del medicamento los calificó de fraude; condenado por desacato, murió en prisión."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el fallo del metabolismo tumoral, ligado a la fermentación, está rodeado de mucha desinformación, y que Reich lo conocía y vio en el crecimiento caótico del tumor un crecimiento entrópico."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Artur Sala menciona el efecto Warburg como un fallo en el metabolismo de la célula tumoral, ligado a la fermentación, y dice que hay mucha desinformación sobre el tema. Atribuye a Wilhelm Reich el conocimiento de este efecto y sostiene que Reich vio en el crecimiento caótico del tumor un crecimiento entrópico."
+     "titulo": "Lo que se sabe hoy",
+     "cuando": "desde los años setenta",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Estudios posteriores indican que las mitocondrias de las células cancerosas suelen funcionar y que el efecto es una reprogramación, regulada por oncogenes, pérdida de genes supresores y falta de oxígeno; hoy se atribuye el origen del cáncer a mutaciones. Se barajan varias explicaciones: fabricar piezas para dividirse, deshacerse de electrones sobrantes, producir energía más deprisa o acidificar el entorno. El grupo de Lewis Cantley señaló como impulsora la enzima PKM2, propia de las células que se dividen deprisa.\n\nSirve para detectar tumores con la tomografía PET. No justifica «matar de hambre» al cáncer quitando azúcares, y no hay pruebas que respalden tratar con dicloroacetato, según datos de 2017."
+      }
+     ]
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Lo comprobado es la observación metabólica y su uso diagnóstico. Lo abierto es su papel en la causa del cáncer. Hay un enfoque genético, dominante, y un enfoque metabólico que gana fuerza; las fuentes que he leído no dicen que se haya resuelto cuál es el origen y cuál el efecto. Que un autor lo relacione con la idea de Reich de un crecimiento «entrópico» es una lectura propia que esta ficha no valida ni descarta.\n\nLa posición de Nexus es no tomar partido: usar la observación comprobada para lo que sirve, que es el diagnóstico, y tratar la causalidad como tema abierto, sin llenarlo con ninguna teoría. Es una hipótesis de Nexus, no un dato."
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No está resuelto por qué las células tumorales hacen esto ni si de ahí saldrá un fármaco útil. Las fuentes leídas sobre Reich no mencionan a Warburg, así que no consta que Reich conociera su trabajo; la idea de un crecimiento «entrópico» tampoco aparece en ellas."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -204188,7 +207384,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Proceso de Haber",
       "url": "https://es.wikipedia.org/wiki/Proceso_de_Haber",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Haber–Bosch process",
+      "url": "https://en.wikipedia.org/wiki/Haber–Bosch_process",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Nitrogen fixation",
+      "url": "https://en.wikipedia.org/wiki/Nitrogen_fixation",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -204204,6 +207410,61 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "El problema",
+     "cuando": "1784 – 1901",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El nitrógeno es cerca del 78 % del aire, pero la molécula N2 está unida por un triple enlace muy difícil de romper. Cavendish ya lo fijó en 1784 con arcos eléctricos; los rayos lo hacen de forma natural.\n\nBoussingault descubrió la fijación biológica en 1838; Hellriegel y Wilfarth explicaron el papel de las bacterias de las leguminosas entre 1886 y 1888, y en 1901 Beijerinck mostró que Azotobacter chroococcum fija nitrógeno del aire."
+      }
+     ]
+    },
+    {
+     "titulo": "Haber y Bosch: la solución industrial",
+     "cuando": "1903 – 1913",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el siglo XIX creció la demanda de nitratos para abonos e industria, que salían sobre todo de yacimientos de salitre y del guano, y se temía que no bastaran. Antes de Haber hubo otros métodos, como el de Birkeland-Eyde (1903) y el de la cianamida de Frank y Caro, que gastaba mucha electricidad.\n\nFritz Haber, con Robert Le Rossignol, obtuvo amoniaco del aire en el laboratorio en 1909. La empresa BASF compró el proceso y encargó a Carl Bosch llevarlo a escala industrial; Alwin Mittasch halló un catalizador de hierro barato, y la primera fábrica abrió en Oppau en 1913. Haber recibió el Nobel de Química en 1918 y Bosch en 1931."
+      }
+     ]
+    },
+    {
+     "titulo": "Quién ganó poder: guerra y abonos",
+     "cuando": "1914 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la Primera Guerra Mundial los Aliados tenían el salitre de Chile, controlado por empresas británicas, y el bloqueo impedía que llegara a Alemania. El amoniaco sintético le dio el ácido nítrico para los explosivos; se da por casi seguro que sin él habría sido derrotada en cuestión de meses.\n\nDespués sostuvo la agricultura intensiva: cerca de la mitad del nitrógeno del cuerpo humano procede del proceso. En 2018 produjo unos 230 millones de toneladas de amoniaco."
+      }
+     ]
+    },
+    {
+     "titulo": "Cuánta energía cuesta",
+     "cuando": "actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La industria gasta entre el 1 y el 2 % de la energía mundial y entre el 3 y el 5 % del gas natural, sobre todo para obtener el hidrógeno (el artículo en castellano da un 8,27 % de la energía, cifra que no concuerda). A temperatura ambiente la reacción apenas avanza sin ayuda, por eso usa altas presiones, calor y catalizador.\n\nLas bacterias lo logran a temperatura ambiente con la enzima nitrogenasa, pero no gratis: cada molécula de N2 les cuesta 16 moléculas de ATP, la moneda de energía de la célula."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien ve en el nitrógeno el enigma que separa lo orgánico de lo inorgánico. Recuerda que Béchamp se preguntaba de dónde salía el nitrógeno de los mohos nacidos en azúcar sin nitrógeno, y que las bacterias hacen a temperatura ambiente lo que a la industria le cuesta en torno al 2 % de la energía mundial; de ahí deduce que existe una energía del éter."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída relaciona la fijación del nitrógeno con una energía del éter: la diferencia entre bacterias e industria se explica por la enzima, que también consume energía química. Lo que Béchamp observó con los mohos no se ha comprobado hoy."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -211030,10 +214291,70 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Arsphenamine",
       "url": "https://en.wikipedia.org/wiki/Arsphenamine",
-      "consultado": "2026-12-07"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): History of syphilis",
+      "url": "https://en.wikipedia.org/wiki/History_of_syphilis",
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "Antecedentes: la sífilis antes de 1910",
+     "cuando": "1494 – 1909",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El primer brote registrado en Europa fue en Nápoles en 1494-1495, durante la invasión francesa. El tratamiento habitual durante siglos fue el mercurio; en el siglo XVI se usó también el guayaco. En 1905 Fritz Schaudinn y Erich Hoffmann identificaron la bacteria Treponema pallidum en tejidos de enfermos, y al año siguiente llegó la prueba de Wassermann."
+      }
+     ]
+    },
+    {
+     "titulo": "El compuesto 606",
+     "cuando": "1907 – 1910",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el laboratorio de Paul Ehrlich, que probaba cientos de compuestos en busca de una «bala mágica», Alfred Bertheim sintetizó la arsfenamina en 1907 y Sahachiro Hata descubrió en 1909 su efecto contra la sífilis. La farmacéutica Hoechst la vendió desde 1910 como Salvarsán. Era un arsénico orgánico, activo contra la espiroqueta, y se consideró una gran mejora frente al mercurio."
+      }
+     ]
+    },
+    {
+     "titulo": "Toxicidad",
+     "cuando": "1910 – 1912",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El polvo se estropeaba con el aire y había que disolverlo con mucho cuidado antes de inyectarlo. Se le atribuyeron erupciones, daño hepático y riesgo para la vida y los miembros, que se achacaron en parte a una mala manipulación. En 1912 salió el Neosalvarsán, más soluble y algo menos eficaz, que seguía provocando náuseas y vómitos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el Salvarsán, hecho a base de arsénico, mataba a muchísimos pacientes, quizá la mitad.\n\nLa misma lectura niega el contagio: lo que pasaría de una persona a otra por los fluidos sería el arsénico del medicamento, y añade como causa el conflicto emocional de las relaciones forzadas."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después",
+     "cuando": "1913 – años cuarenta",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1913 Hideyo Noguchi halló el treponema en el cerebro de un enfermo con parálisis progresiva, ligando la bacteria a la neurosífilis. Durante un tiempo se trató la sífilis avanzada provocando fiebre con malaria, seguida de arsenicales. Desde los años cuarenta la penicilina, producida en masa desde 1943, sustituyó a los compuestos de arsénico."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La idea de que la sífilis era el arsénico del medicamento choca con las fechas: la enfermedad está descrita desde la década de 1490 y su bacteria se identificó en 1905, antes de que existiera el Salvarsán. Ninguna fuente leída da la cifra de la mitad de pacientes muertos ni una tasa de mortalidad del fármaco."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -211420,7 +214741,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Sistema nervioso",
       "url": "https://es.wikipedia.org/wiki/Sistema_nervioso",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Neuron doctrine",
+      "url": "https://en.wikipedia.org/wiki/Neuron_doctrine",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -211439,6 +214765,65 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "La teoría celular y la excepción nerviosa",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Schleiden (1838) y Schwann (1839) propusieron que los tejidos están hechos de células. El sistema nervioso parecía la excepción: los microscopios y las tinciones no dejaban ver cómo se unían los cuerpos celulares con sus prolongaciones. En 1873 Camillo Golgi inventó una tinción de plata que mostraba las células nerviosas enteras, pero él las interpretó como una red continua."
+      }
+     ],
+     "cuando": "1838 – 1873"
+    },
+    {
+     "titulo": "Cajal y la doctrina de la neurona",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Santiago Ramón y Cajal empezó a usar la tinción de Golgi en 1887 y en 1888 publicó que las células nerviosas del cerebro de las aves no eran continuas. Fue la prueba decisiva de que el sistema nervioso está formado por células separadas; Waldeyer acuñó la palabra «neurona». Golgi y Cajal compartieron el Nobel de 1906 sin dejar de discrepar."
+      }
+     ],
+     "cuando": "1887 – 1906"
+    },
+    {
+     "titulo": "La confirmación y las excepciones",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El microscopio electrónico zanjó la disputa: las neuronas son células distintas que se comunican por sinapsis. Hoy se sabe además que las sinapsis eléctricas, que unen el citoplasma de dos células, son más frecuentes de lo que se creía, y que una misma terminal puede liberar varios neurotransmisores."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien contrapone la señal química de las sinapsis a la continuidad eléctrica que atribuye a una «matriz viviente» del organismo."
+      }
+     ],
+     "cuando": "Desde los años 1950"
+    },
+    {
+     "titulo": "Cómo se divide",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Por su anatomía se divide en central (encéfalo y médula espinal) y periférico (los nervios que lo conectan con el resto del cuerpo). Por su función, en somático, que mueve las acciones voluntarias, y autónomo, que regula las involuntarias y comprende el simpático, el parasimpático y el entérico, situado en la pared del tubo digestivo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores resumen el autónomo como un acelerador, el simpático, y un freno, el parasimpático."
+      }
+     ],
+     "cuando": "Descripción actual"
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha localizado la obra original de la frase sobre el cerebro y la voluntad que suele atribuirse a Cajal."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -212045,6 +215430,16 @@ window.CRONO = {
       "titulo": "Wikipedia: Waldorf education",
       "url": "https://cavac.at/cavacopedia/Waldorf_education",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (en): Waldorf education",
+      "url": "https://en.wikipedia.org/wiki/Waldorf_education",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Rudolf Steiner",
+      "url": "https://en.wikipedia.org/wiki/Rudolf_Steiner",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -212060,6 +215455,57 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Antecedentes",
+     "cuando": "antes de 1919",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dividir el crecimiento en etapas no es exclusivo de Steiner: sus tramos de siete años se parecen, dejando aparte la base espiritual, a teorías anteriores como las de Comenius y Pestalozzi. Rudolf Steiner (1861-1925) entró en el mundo de la teosofía hacia 1900, dirigió su sección alemana desde 1902 y en 1912-1913 rompió con ella para fundar la Sociedad Antroposófica, que defiende la existencia de un mundo espiritual cognoscible."
+      }
+     ]
+    },
+    {
+     "titulo": "Aplicación escolar",
+     "cuando": "1919",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La idea pasó a la práctica en la escuela que abrió en Stuttgart en 1919 para los hijos de los obreros de la fábrica Waldorf-Astoria. La pedagogía Waldorf distingue tres etapas de unos siete años: primera infancia, primaria y secundaria, cada una con sus métodos, para despertar lo físico, lo emocional, lo cognitivo, lo social y lo espiritual del alumno. Antes de los siete se aprende por imitación y juego, y se toma la caída de los dientes de leche como señal de madurez para leer; de los siete a los catorce se cultivan la emoción y la imaginación."
+      }
+     ]
+    },
+    {
+     "titulo": "La versión cósmica",
+     "cuando": "desde 1919",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien explica que cada siete años se produce un cambio importante. Los tres primeros septenios, hasta los 21, corresponderían al cuerpo físico y a los planetas rápidos (Luna, Mercurio y Venus); después vendría el alma, ligada al ciclo del Sol, y más tarde el espíritu, con Marte, Júpiter y Saturno. Se presenta como eje de la pedagogía Waldorf."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que vino después",
+     "cuando": "siglo XX – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las etapas de siete años siguen estructurando las escuelas Waldorf, que son más de 1200 independientes en el mundo. Fuera del misticismo, sus tramos se parecen en líneas generales a los que propuso más tarde Jean Piaget. Las críticas señalan el carácter místico y anticuado de parte de las teorías de Steiner."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas hoy describen las tres etapas escolares, pero no recogen la correspondencia con los planetas ni con el alma y el espíritu, ni presentan prueba de que la vida cambie cada siete años."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
