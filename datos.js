@@ -32880,48 +32880,6 @@ window.CRONO = {
      ]
     },
     {
-     "titulo": "Expulsiones y supresión",
-     "cuando": "1759 – 1814",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Los gobiernos del despotismo ilustrado quisieron acabar con ella por su defensa del papado, su poder financiero y su influencia política; tenía en contra a absolutistas, jansenistas y filósofos franceses. Portugal la expulsó en 1759 por obra del marqués de Pombal; Francia la disolvió en 1763 tras la quiebra del jesuita Lavalette en Martinica; Carlos III la expulsó de los dominios españoles en 1767 y se incautaron sus bienes, aunque no apareció el tesoro en efectivo que se esperaba.\n\nPresionado por Francia, España, Portugal y Nápoles, Clemente XIV la suprimió el 21 de julio de 1773 con el breve «Dominus ac Redemptor»; su general, Lorenzo Ricci, fue encarcelado en Sant'Angelo sin juicio. La Iglesia la restauró en 1814."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Algunos autores leen las expulsiones al revés: la orden habría trabajado para derribar a los monarcas ligados al papado y sustituirlos por repúblicas en manos de la nobleza negra veneciana. Una variante dice que no era una infiltración veneciana, pero que su ideario antiabsolutista coincidía con el modelo angloveneciano en un «matrimonio de conveniencia» del que el jesuita corriente no es consciente. Otra sostiene que formó en sus universidades a los líderes criollos independentistas de Iberoamérica, frente a la tesis hispanista. Se afirma también que ha sido expulsada de todas partes, Rusia incluida."
-      }
-     ]
-    },
-    {
-     "titulo": "Siglos XIX y XX",
-     "cuando": "1814 – 2016",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Tras la restauración volvió a chocar con gobiernos liberales, con la Alemania de Bismarck y con regímenes comunistas. Entre 1965 y 2016 la dirigieron Pedro Arrupe, Peter Hans Kolvenbach y Adolfo Nicolás; en 2016 fue elegido el venezolano Arturo Sosa."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien la acusa de haber tramado en el siglo XIX, con apoyo de banqueros masones, el desmantelamiento de los reinos europeos; de haber montado la revolución soviética contra los Romanov (planteado como hipótesis); de estar en los dos bandos de las guerras mundiales y de haber infiltrado la masonería. Otros añaden que crea guerrillas en América, que usa ideologías como la teología de la liberación según le conviene, que opera desde 1942 con ONG y controla la educación y la UNESCO, y que su cúpula no tiene religión ni ideología convencional."
-      }
-     ]
-    },
-    {
-     "titulo": "Hoy: la orden y el poder",
-     "cuando": "2020 – hoy",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Trabaja en 112 países; con 15 306 miembros en 2020, 11 049 de ellos sacerdotes, es la mayor orden católica. Se dedica a la educación, la investigación, la acción social y las misiones."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Varios autores la describen como el brazo de inteligencia del Vaticano y de la nobleza negra, con el «papa negro» al frente, infiltrada en la banca, el derecho, la educación, los medios y los ejércitos; algunos dicen que el MI6 y la CIA se copiaron de su modelo y que sus exalumnos dominan la CIA, el Pentágono y la Casa Blanca. Se añade que la expulsaron de Irak antes de 2003, que heredó de los templarios el poder de crear dinero y que con ellos estuvo en el origen de la banca veneciana. Una visión dentro de estas tesis sostiene que por encima del general manda otro y que la meta sería llevar al papa a Jerusalén y romper con la nobleza negra. Circula además una frase que la compara con una espada cuya empuñadura está en Roma, atribuida a un magistrado francés sin fuente."
-      }
-     ]
-    },
-    {
      "titulo": "Expulsión de los jesuitas (1767): Antecedentes: una orden rica y molesta",
      "cuando": "1750 – 1764",
      "partes": [
@@ -32932,6 +32890,20 @@ window.CRONO = {
       {
        "nivel": "tesis",
        "texto": "Algunos autores atribuyen la caída de la orden a su explotación económica y a su intromisión política, con ejemplos tomados de Chile, y datan los conflictos desde 1750."
+      }
+     ]
+    },
+    {
+     "titulo": "Expulsiones y supresión",
+     "cuando": "1759 – 1814",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los gobiernos del despotismo ilustrado quisieron acabar con ella por su defensa del papado, su poder financiero y su influencia política; tenía en contra a absolutistas, jansenistas y filósofos franceses. Portugal la expulsó en 1759 por obra del marqués de Pombal; Francia la disolvió en 1763 tras la quiebra del jesuita Lavalette en Martinica; Carlos III la expulsó de los dominios españoles en 1767 y se incautaron sus bienes, aunque no apareció el tesoro en efectivo que se esperaba.\n\nPresionado por Francia, España, Portugal y Nápoles, Clemente XIV la suprimió el 21 de julio de 1773 con el breve «Dominus ac Redemptor»; su general, Lorenzo Ricci, fue encarcelado en Sant'Angelo sin juicio. La Iglesia la restauró en 1814."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores leen las expulsiones al revés: la orden habría trabajado para derribar a los monarcas ligados al papado y sustituirlos por repúblicas en manos de la nobleza negra veneciana. Una variante dice que no era una infiltración veneciana, pero que su ideario antiabsolutista coincidía con el modelo angloveneciano en un «matrimonio de conveniencia» del que el jesuita corriente no es consciente. Otra sostiene que formó en sus universidades a los líderes criollos independentistas de Iberoamérica, frente a la tesis hispanista. Se afirma también que ha sido expulsada de todas partes, Rusia incluida."
       }
      ]
     },
@@ -32976,6 +32948,34 @@ window.CRONO = {
       {
        "nivel": "tesis",
        "texto": "Hay quien sostiene, apoyándose en un libro de John Robison de 1797, que tras la expulsión los jesuitas se reorganizaron con Prusia y Rusia y se infiltraron en la masonería francesa a través de los Illuminati entre 1776 y 1789; incluso entre quienes lo defienden se duda de si fue algo pasajero o duradero. Algunos autores presentan además las expulsiones como simultáneas en 1767 en Portugal, Francia, las Dos Sicilias, Malta, Parma, España y Austria."
+      }
+     ]
+    },
+    {
+     "titulo": "Siglos XIX y XX",
+     "cuando": "1814 – 2016",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la restauración volvió a chocar con gobiernos liberales, con la Alemania de Bismarck y con regímenes comunistas. Entre 1965 y 2016 la dirigieron Pedro Arrupe, Peter Hans Kolvenbach y Adolfo Nicolás; en 2016 fue elegido el venezolano Arturo Sosa."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien la acusa de haber tramado en el siglo XIX, con apoyo de banqueros masones, el desmantelamiento de los reinos europeos; de haber montado la revolución soviética contra los Romanov (planteado como hipótesis); de estar en los dos bandos de las guerras mundiales y de haber infiltrado la masonería. Otros añaden que crea guerrillas en América, que usa ideologías como la teología de la liberación según le conviene, que opera desde 1942 con ONG y controla la educación y la UNESCO, y que su cúpula no tiene religión ni ideología convencional."
+      }
+     ]
+    },
+    {
+     "titulo": "Hoy: la orden y el poder",
+     "cuando": "2020 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Trabaja en 112 países; con 15 306 miembros en 2020, 11 049 de ellos sacerdotes, es la mayor orden católica. Se dedica a la educación, la investigación, la acción social y las misiones."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores la describen como el brazo de inteligencia del Vaticano y de la nobleza negra, con el «papa negro» al frente, infiltrada en la banca, el derecho, la educación, los medios y los ejércitos; algunos dicen que el MI6 y la CIA se copiaron de su modelo y que sus exalumnos dominan la CIA, el Pentágono y la Casa Blanca. Se añade que la expulsaron de Irak antes de 2003, que heredó de los templarios el poder de crear dinero y que con ellos estuvo en el origen de la banca veneciana. Una visión dentro de estas tesis sostiene que por encima del general manda otro y que la meta sería llevar al papa a Jerusalén y romper con la nobleza negra. Circula además una frase que la compara con una espada cuya empuñadura está en Roma, atribuida a un magistrado francés sin fuente."
       }
      ]
     },
@@ -49956,12 +49956,36 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
+     "titulo": "Martín de Azpilcueta: Quién fue",
+     "cuando": "1492 – 1524",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Martín de Azpilcueta y Jaureguízar, el «Doctor Navarro», nació en Barásoain (Reino de Navarra) el 13 de diciembre de 1492, en una familia noble agramontesa de origen baztanés. Era primo segundo de la madre de san Francisco Javier.\n\nEstudió Artes, Filosofía y Teología en Alcalá (1509-1516) y Derecho Canónico en Toulouse, donde obtuvo la cátedra de Cánones en 1518, con 26 años; enseñó también en Cahors. Ordenado sacerdote, volvió a Navarra en 1523 y tomó en Roncesvalles el hábito de canónigo regular de san Agustín."
+      }
+     ]
+    },
+    {
      "titulo": "Antecedentes",
      "cuando": "1517 – 1526",
      "partes": [
       {
        "nivel": "hecho",
        "texto": "En 1517, mercaderes españoles de Amberes consultaron a Francisco de Vitoria, entonces en la Sorbona, si era moralmente lícito comerciar para enriquecerse. Desde ahí Vitoria y otros teólogos se ocuparon de la economía. En el Renacimiento la escolástica estaba en decadencia frente al humanismo, y Salamanca, a partir de Vitoria, renovó el tomismo para reconciliarlo con el nuevo orden social y económico."
+      }
+     ]
+    },
+    {
+     "titulo": "Martín de Azpilcueta: Salamanca y Coímbra",
+     "cuando": "1524 – 1555",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1524 pasó a Salamanca, donde tuvo que doctorarse de nuevo y fue catedrático catorce años. Carlos V le ofreció una plaza en el Consejo Real de Navarra y una canonjía en Pamplona, que rehusó. El emperador le oyó una vez disertar sobre el origen democrático del poder. Entre sus discípulos estuvo Diego de Covarrubias.\n\nEn 1538, por orden del emperador, se trasladó a la nueva Universidad de Coímbra: Juan III de Portugal le dio la cátedra de Prima de Cánones y una renta de 850 ducados anuales. Fue consejero, confesor y consultor de la Inquisición, rechazó un obispado y se jubiló en 1554."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que, según el propio Azpilcueta, profesores de Salamanca debatieron ante Carlos V si era lícito matar al rey. La biografía consultada solo habla de una disertación sobre el origen democrático del poder, de modo que esa versión no coincide con la oficial."
       }
      ]
     },
@@ -50008,44 +50032,6 @@ window.CRONO = {
      ]
     },
     {
-     "titulo": "Qué vino después",
-     "cuando": "1588 – 1954",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Su influjo llegó a otras universidades europeas y a América. La polémica sobre la gracia y el libre albedrío, abierta por la «Concordia» de Molina (1588), enfrentó a dominicos y jesuitas hasta 1607. En el siglo XX el movimiento en torno a Vitoria alimentó el derecho internacional, y Joseph Schumpeter, en su «Historia del análisis económico» (1954), consagró el nombre de escuela de economistas."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien prolonga su influencia, a través de Suárez, hasta Grocio, Gentili, Althusius, Pufendorf y Locke, y en economía hasta John Law, Quesnay, Adam Smith y el Banco de Ámsterdam."
-      }
-     ]
-    },
-    {
-     "titulo": "Martín de Azpilcueta: Quién fue",
-     "cuando": "1492 – 1524",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Martín de Azpilcueta y Jaureguízar, el «Doctor Navarro», nació en Barásoain (Reino de Navarra) el 13 de diciembre de 1492, en una familia noble agramontesa de origen baztanés. Era primo segundo de la madre de san Francisco Javier.\n\nEstudió Artes, Filosofía y Teología en Alcalá (1509-1516) y Derecho Canónico en Toulouse, donde obtuvo la cátedra de Cánones en 1518, con 26 años; enseñó también en Cahors. Ordenado sacerdote, volvió a Navarra en 1523 y tomó en Roncesvalles el hábito de canónigo regular de san Agustín."
-      }
-     ]
-    },
-    {
-     "titulo": "Martín de Azpilcueta: Salamanca y Coímbra",
-     "cuando": "1524 – 1555",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En 1524 pasó a Salamanca, donde tuvo que doctorarse de nuevo y fue catedrático catorce años. Carlos V le ofreció una plaza en el Consejo Real de Navarra y una canonjía en Pamplona, que rehusó. El emperador le oyó una vez disertar sobre el origen democrático del poder. Entre sus discípulos estuvo Diego de Covarrubias.\n\nEn 1538, por orden del emperador, se trasladó a la nueva Universidad de Coímbra: Juan III de Portugal le dio la cátedra de Prima de Cánones y una renta de 850 ducados anuales. Fue consejero, confesor y consultor de la Inquisición, rechazó un obispado y se jubiló en 1554."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sostiene que, según el propio Azpilcueta, profesores de Salamanca debatieron ante Carlos V si era lícito matar al rey. La biografía consultada solo habla de una disertación sobre el origen democrático del poder, de modo que esa versión no coincide con la oficial."
-      }
-     ]
-    },
-    {
      "titulo": "Martín de Azpilcueta: El dinero y la usura",
      "cuando": "1556",
      "partes": [
@@ -50070,6 +50056,20 @@ window.CRONO = {
       {
        "nivel": "tesis",
        "texto": "Hay quien sostiene que fue amigo de Paolo Sarpi y que lo protegió frente a la curia romana."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después",
+     "cuando": "1588 – 1954",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Su influjo llegó a otras universidades europeas y a América. La polémica sobre la gracia y el libre albedrío, abierta por la «Concordia» de Molina (1588), enfrentó a dominicos y jesuitas hasta 1607. En el siglo XX el movimiento en torno a Vitoria alimentó el derecho internacional, y Joseph Schumpeter, en su «Historia del análisis económico» (1954), consagró el nombre de escuela de economistas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien prolonga su influencia, a través de Suárez, hasta Grocio, Gentili, Althusius, Pufendorf y Locke, y en economía hasta John Law, Quesnay, Adam Smith y el Banco de Ámsterdam."
       }
      ]
     },
@@ -64988,6 +64988,40 @@ window.CRONO = {
      ]
     },
     {
+     "titulo": "Conjura de Venecia (1618): Antecedentes: Venecia contra los Habsburgo",
+     "cuando": "1607 – 1617",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras el entredicho papal contra Venecia, levantado en 1607, siguieron años tensos. Los uscocos de Senj, piratas apoyados por la Austria de los Habsburgo, hostigaban el control veneciano del Adriático. La campaña veneciana de 1615 contra ellos llevó a la guerra con Austria, apoyada por España; en la disputa por Monferrato Venecia se alineó con Francia y Saboya. Su comercio en Levante sufría la competencia inglesa y holandesa, y desde 1615 contrataba barcos ingleses y holandeses para la guerra. La guerra de los uscocos terminó con el Tratado de Madrid de 1617, poco después de que la flota del virrey de Nápoles venciera a la veneciana en Ragusa."
+      }
+     ]
+    },
+    {
+     "titulo": "Conjura de Venecia (1618): Qué pasó en mayo de 1618",
+     "cuando": "18 – 19 de mayo de 1618",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 18 de mayo de 1618 un joven hugonote, Balthasar Juven, denunció un complot. Según la versión veneciana, el virrey de Nápoles (duque de Osuna, asistido por Quevedo), el gobernador de Milán (marqués de Villafranca) y el embajador español (marqués de Bedmar) habían usado a mercenarios franceses en Venecia para infiltrar soldados de paisano, sobornar a mercenarios holandeses y abrir paso a un desembarco de la flota napolitana en el Lido, con toma del Palacio Ducal y del Arsenal.\n\nEl Consejo de los Diez actuó enseguida: Jacques Pierre fue arrojado al mar en un saco y Nicolas Regnault y los hermanos Desbouleaux, ahorcados en la Piazzetta; la cifra de ejecutados se ha estimado en unos trescientos. Hubo un intento de asalto popular a la embajada española y Quevedo, según la tradición, huyó disfrazado de mendigo. Osuna y Bedmar quedaron impunes, pero fueron apartados de sus cargos. Ocurrió el día después de la elección del dux Antonio Priuli, que negociaba la paz con Austria."
+      }
+     ]
+    },
+    {
+     "titulo": "Conjura de Venecia (1618): Quién salió ganando",
+     "cuando": "1618 – 1648",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Venecia consiguió la salida de los cargos españoles que consideraba hostiles. Las fuentes españolas acusan a las autoridades venecianas de haber manipulado el caso para comprometerlos. La versión oficial veneciana se debe en buena parte a Paolo Sarpi, que publicó anónimamente un relato que atribuía la conjura a Osuna. Después las relaciones entre ambos estados fueron más cordiales; España se implicó en la guerra de los Treinta Años (1618-1648), en la que Venecia ocupaba una posición clave junto al Camino Español y la Valtelina. El episodio pasó a la propaganda antiespañola."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene, apoyándose en una filóloga que estudió las cartas de Sarpi y documentos del Palacio Ducal, que la conjura fue un montaje de falsa bandera de los servicios secretos venecianos para expulsar del Adriático a las flotas española, genovesa y francesa; se cita una frase atribuida a Sarpi sobre escribir un relato «verdadero y completo» y publicar las cartas de los rebeldes. Otro autor coincide y añade que Venecia ganaba tiempo para preparar la guerra de los Treinta Años y que España no sabía que detrás estaba el capital anglo-veneciano."
+      }
+     ]
+    },
+    {
      "titulo": "El estallido: la defenestración de Praga y la Montaña Blanca",
      "cuando": "1618 – 1624",
      "partes": [
@@ -65036,40 +65070,6 @@ window.CRONO = {
       {
        "nivel": "tesis",
        "texto": "Varios autores coinciden en presentarla como «la primera guerra mundial», con la que nacen los estados nación y empieza el ocaso del imperio español. Una lectura afirma que eliminó a la mitad de la población alemana; las cifras oficiales hablan de un 30 % en el conjunto del Imperio, aunque sí de la mitad de la población masculina y de pérdidas mayores en algunas regiones."
-      }
-     ]
-    },
-    {
-     "titulo": "Conjura de Venecia (1618): Antecedentes: Venecia contra los Habsburgo",
-     "cuando": "1607 – 1617",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Tras el entredicho papal contra Venecia, levantado en 1607, siguieron años tensos. Los uscocos de Senj, piratas apoyados por la Austria de los Habsburgo, hostigaban el control veneciano del Adriático. La campaña veneciana de 1615 contra ellos llevó a la guerra con Austria, apoyada por España; en la disputa por Monferrato Venecia se alineó con Francia y Saboya. Su comercio en Levante sufría la competencia inglesa y holandesa, y desde 1615 contrataba barcos ingleses y holandeses para la guerra. La guerra de los uscocos terminó con el Tratado de Madrid de 1617, poco después de que la flota del virrey de Nápoles venciera a la veneciana en Ragusa."
-      }
-     ]
-    },
-    {
-     "titulo": "Conjura de Venecia (1618): Qué pasó en mayo de 1618",
-     "cuando": "18 – 19 de mayo de 1618",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El 18 de mayo de 1618 un joven hugonote, Balthasar Juven, denunció un complot. Según la versión veneciana, el virrey de Nápoles (duque de Osuna, asistido por Quevedo), el gobernador de Milán (marqués de Villafranca) y el embajador español (marqués de Bedmar) habían usado a mercenarios franceses en Venecia para infiltrar soldados de paisano, sobornar a mercenarios holandeses y abrir paso a un desembarco de la flota napolitana en el Lido, con toma del Palacio Ducal y del Arsenal.\n\nEl Consejo de los Diez actuó enseguida: Jacques Pierre fue arrojado al mar en un saco y Nicolas Regnault y los hermanos Desbouleaux, ahorcados en la Piazzetta; la cifra de ejecutados se ha estimado en unos trescientos. Hubo un intento de asalto popular a la embajada española y Quevedo, según la tradición, huyó disfrazado de mendigo. Osuna y Bedmar quedaron impunes, pero fueron apartados de sus cargos. Ocurrió el día después de la elección del dux Antonio Priuli, que negociaba la paz con Austria."
-      }
-     ]
-    },
-    {
-     "titulo": "Conjura de Venecia (1618): Quién salió ganando",
-     "cuando": "1618 – 1648",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Venecia consiguió la salida de los cargos españoles que consideraba hostiles. Las fuentes españolas acusan a las autoridades venecianas de haber manipulado el caso para comprometerlos. La versión oficial veneciana se debe en buena parte a Paolo Sarpi, que publicó anónimamente un relato que atribuía la conjura a Osuna. Después las relaciones entre ambos estados fueron más cordiales; España se implicó en la guerra de los Treinta Años (1618-1648), en la que Venecia ocupaba una posición clave junto al Camino Español y la Valtelina. El episodio pasó a la propaganda antiespañola."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sostiene, apoyándose en una filóloga que estudió las cartas de Sarpi y documentos del Palacio Ducal, que la conjura fue un montaje de falsa bandera de los servicios secretos venecianos para expulsar del Adriático a las flotas española, genovesa y francesa; se cita una frase atribuida a Sarpi sobre escribir un relato «verdadero y completo» y publicar las cartas de los rebeldes. Otro autor coincide y añade que Venecia ganaba tiempo para preparar la guerra de los Treinta Años y que España no sabía que detrás estaba el capital anglo-veneciano."
       }
      ]
     },
@@ -132803,6 +132803,26 @@ window.CRONO = {
      ]
     },
     {
+     "titulo": "Carlomagno, rey de los francos (768): Quién era y cómo accedió al trono",
+     "nivel": "hecho",
+     "texto": "Carlomagno fue el primogénito de Pipino el Breve (rey desde 751 y muerto el 24 de septiembre de 768) y de Bertrada de Laon. Casi todo lo que se sabe de su vida procede de su biógrafo Eginardo y de su *Vita Karoli Magni*. Tras morir su padre, según la tradición franca, el reino se dividió entre él y su hermano Carlomán: Carlos recibió las regiones exteriores y costeras (Neustria, el oeste de Aquitania y el norte de Austrasia) y Carlomán las interiores (sur de Austrasia, Septimania, este de Aquitania, Borgoña, Provenza y Suabia, junto a Italia). El 9 de octubre, tras el funeral, los dos hermanos fueron coronados por los nobles y ungidos por los obispos: Carlos en Noyon y Carlomán en Soissons."
+    },
+    {
+     "titulo": "Carlomagno, rey de los francos (768): El reinado compartido (768-771)",
+     "nivel": "hecho",
+     "texto": "El primer acontecimiento fue el levantamiento de aquitanos y gascones en 769. Carlomán se negó a participar y volvió a Borgoña, y Carlos marchó hacia Burdeos, estableció campamento en Fronsac y obtuvo la entrega del cabecilla Hunaldo por el duque de Gascuña, Lupo II; los francos sometieron Aquitania por completo. Con su madre mediando, los hermanos mantuvieron una relación tibia. En 770 Carlos firmó un tratado con el duque Tasilón III de Baviera y se casó con una hija del rey lombardo Desiderio (hoy llamada Desiderata) para rodear a su hermano de aliados, pese a la oposición inicial del papa Esteban III. Un año después la repudió y se casó con Hildegarda, una sueva de trece años; Desiderio, furioso, habría pactado con Carlomán, pero este murió el 5 de diciembre de 771 y su viuda Gerberga huyó con sus hijos a la corte lombarda. Carlos quedó como único rey."
+    },
+    {
+     "titulo": "Gobierno, riqueza y renacimiento carolingio",
+     "cuando": "768 – 814",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Carlomagno impulsó un amplio programa de reformas que la historiografía llama renacimiento carolingio. Sustituyó el sistema monetario del sou de oro por la libra de plata carolingia, de 20 sueldos o 240 dineros; dictó el Capitulare de villis (802) para registrar ingresos y gastos, limitó el poder de los condes, impidió que sus hijos heredaran automáticamente el cargo y creó los missi dominici, enviados del rey para vigilar las provincias. Prohibió la usura y en 814 prohibió a los judíos prestar dinero.\n\nEn cultura, multiplicó las escuelas monásticas y los scriptoria, mandó copiar y conservar las obras clásicas latinas, atrajo a la corte a sabios de toda Europa —Alcuino de York, Teodulfo, Eginardo— y fomentó la minúscula carolingia. Él mismo aprendió gramática, retórica, astronomía y aritmética, aunque según Eginardo nunca llegó a saber escribir.\n\nLa contrapartida institucional fue estrecha: el rey tenía el bannum (derecho a mandar), legislaba, juzgaba y dirigía el ejército, pero el imperio dependía de la lealtad de la nobleza y de la Iglesia, y el control efectivo sobre las provincias era limitado por las distancias. En las relaciones con Roma, Carlomagno actuó como juez del papa en el sínodo que absolvió a León III: estableció su supremacía sobre el pontífice, mientras la alianza reforzaba enormemente el prestigio del papado y lo consolidaba como cabeza de la cristiandad."
+      }
+     ]
+    },
+    {
      "titulo": "Las conquistas: Lombardía, Sajonia y la Marca Hispánica",
      "cuando": "772 – 804",
      "partes": [
@@ -132813,22 +132833,17 @@ window.CRONO = {
      ]
     },
     {
+     "titulo": "Carlomagno, rey de los francos (768): Carlos y sus hijos",
+     "nivel": "hecho",
+     "texto": "Durante el primer periodo de paz (780-782) Carlos nombró reyes subordinados a sus hijos menores, ungidos por el papa en 781: Carlomán tomó la Corona de Hierro y el nombre de Pipino como rey de Italia, y Luis fue rey de Aquitania. Los criaron en las costumbres de sus reinos, pero el poder siguió en manos de su padre; en 792 desterró a Pipino el Jorobado por una revuelta. Con sus hijas hizo algo muy discutido: las mantuvo en casa y no les permitió casarse, probablemente para evitar ramas rivales, como la de Tasilón de Baviera, aunque toleró sus relaciones y honró a los hijos que tuvieron; Luis las desterró a conventos al morir su padre."
+    },
+    {
      "titulo": "La coronación imperial de la Navidad de 800",
      "cuando": "799 – 812",
      "partes": [
       {
        "nivel": "hecho",
        "texto": "La alianza con el papado fue una constante: Carlomagno continuó la política de su padre, defendió al papa frente a los lombardos y renovó la donación de territorios al Vaticano. Su padre había entregado al papado el exarcado de Rávena, recuperado a los lombardos, en lugar de devolverlo al emperador bizantino; con ello y con las tierras cercanas a Roma dio origen a los Estados Pontificios y a la Donación de Pipino.\n\nEn 799 el papa León III fue atacado por la nobleza romana, que intentó arrancarle los ojos y la lengua; escapó y se refugió en Paderborn junto a Carlomagno, pidiéndole que restaurara su gobierno. El rey franco fue a Roma en noviembre de 800, presidió una asamblea el 1 de diciembre y el 23 León juró su inocencia. En la misa de Navidad del 25 de diciembre, cuando Carlomagno oraba ante el altar de la basílica de San Pedro, el papa le coronó Imperator Romanorum («emperador de los romanos»). Eginardo dice que no estaba enterado de las intenciones del papa, mientras que muchos historiadores actuales lo dudan porque la corona estaba expuesta en el altar. El propio Carlomagno prefirió después el título de Imperator Romanum gubernans Imperium.\n\nConstantinopla no aceptó de buen grado el gesto: Irene ocupaba el trono bizantino y el papado pretendía transferir a Carlos el cargo imperial. La Iglesia ortodoxa miró con recelo su apoyo a la cláusula Filioque y la preferencia del papa por él frente a la emperatriz Irene. Tras fracasar un proyecto de boda entre ambos, en 812 el emperador bizantino Miguel I Rangabé reconoció a Carlomagno como emperador, pero no como emperador de los romanos."
-      }
-     ]
-    },
-    {
-     "titulo": "Gobierno, riqueza y renacimiento carolingio",
-     "cuando": "768 – 814",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Carlomagno impulsó un amplio programa de reformas que la historiografía llama renacimiento carolingio. Sustituyó el sistema monetario del sou de oro por la libra de plata carolingia, de 20 sueldos o 240 dineros; dictó el Capitulare de villis (802) para registrar ingresos y gastos, limitó el poder de los condes, impidió que sus hijos heredaran automáticamente el cargo y creó los missi dominici, enviados del rey para vigilar las provincias. Prohibió la usura y en 814 prohibió a los judíos prestar dinero.\n\nEn cultura, multiplicó las escuelas monásticas y los scriptoria, mandó copiar y conservar las obras clásicas latinas, atrajo a la corte a sabios de toda Europa —Alcuino de York, Teodulfo, Eginardo— y fomentó la minúscula carolingia. Él mismo aprendió gramática, retórica, astronomía y aritmética, aunque según Eginardo nunca llegó a saber escribir.\n\nLa contrapartida institucional fue estrecha: el rey tenía el bannum (derecho a mandar), legislaba, juzgaba y dirigía el ejército, pero el imperio dependía de la lealtad de la nobleza y de la Iglesia, y el control efectivo sobre las provincias era limitado por las distancias. En las relaciones con Roma, Carlomagno actuó como juez del papa en el sínodo que absolvió a León III: estableció su supremacía sobre el pontífice, mientras la alianza reforzaba enormemente el prestigio del papado y lo consolidaba como cabeza de la cristiandad."
       }
      ]
     },
@@ -132845,21 +132860,6 @@ window.CRONO = {
        "texto": "Hay quien sostiene que las monarquías nacen en época carolingia: caído el imperio de Carlomagno, el Vaticano habría ido nombrando a las familias y cediéndoles el poder. Los artículos consultados sí documentan que el papado intervino en la legitimación real desde antes de Carlomagno —apoyó la destitución de Childerico III y ungió a Pipino—, que coronó emperador a Carlomagno y a Otón el Grande, y que la nobleza eligió reyes regionales tras 888. No aparece, en cambio, que el Vaticano designara por su cuenta a las familias reinantes ni que les cediera el poder tras la caída del imperio: los reyes que siguieron a los carolingios fueron escogidos por la nobleza o se impusieron por la fuerza."
       }
      ]
-    },
-    {
-     "titulo": "Carlomagno, rey de los francos (768): Quién era y cómo accedió al trono",
-     "nivel": "hecho",
-     "texto": "Carlomagno fue el primogénito de Pipino el Breve (rey desde 751 y muerto el 24 de septiembre de 768) y de Bertrada de Laon. Casi todo lo que se sabe de su vida procede de su biógrafo Eginardo y de su *Vita Karoli Magni*. Tras morir su padre, según la tradición franca, el reino se dividió entre él y su hermano Carlomán: Carlos recibió las regiones exteriores y costeras (Neustria, el oeste de Aquitania y el norte de Austrasia) y Carlomán las interiores (sur de Austrasia, Septimania, este de Aquitania, Borgoña, Provenza y Suabia, junto a Italia). El 9 de octubre, tras el funeral, los dos hermanos fueron coronados por los nobles y ungidos por los obispos: Carlos en Noyon y Carlomán en Soissons."
-    },
-    {
-     "titulo": "Carlomagno, rey de los francos (768): El reinado compartido (768-771)",
-     "nivel": "hecho",
-     "texto": "El primer acontecimiento fue el levantamiento de aquitanos y gascones en 769. Carlomán se negó a participar y volvió a Borgoña, y Carlos marchó hacia Burdeos, estableció campamento en Fronsac y obtuvo la entrega del cabecilla Hunaldo por el duque de Gascuña, Lupo II; los francos sometieron Aquitania por completo. Con su madre mediando, los hermanos mantuvieron una relación tibia. En 770 Carlos firmó un tratado con el duque Tasilón III de Baviera y se casó con una hija del rey lombardo Desiderio (hoy llamada Desiderata) para rodear a su hermano de aliados, pese a la oposición inicial del papa Esteban III. Un año después la repudió y se casó con Hildegarda, una sueva de trece años; Desiderio, furioso, habría pactado con Carlomán, pero este murió el 5 de diciembre de 771 y su viuda Gerberga huyó con sus hijos a la corte lombarda. Carlos quedó como único rey."
-    },
-    {
-     "titulo": "Carlomagno, rey de los francos (768): Carlos y sus hijos",
-     "nivel": "hecho",
-     "texto": "Durante el primer periodo de paz (780-782) Carlos nombró reyes subordinados a sus hijos menores, ungidos por el papa en 781: Carlomán tomó la Corona de Hierro y el nombre de Pipino como rey de Italia, y Luis fue rey de Aquitania. Los criaron en las costumbres de sus reinos, pero el poder siguió en manos de su padre; en 792 desterró a Pipino el Jorobado por una revuelta. Con sus hijas hizo algo muy discutido: las mantuvo en casa y no les permitió casarse, probablemente para evitar ramas rivales, como la de Tasilón de Baviera, aunque toleró sus relaciones y honró a los hijos que tuvieron; Luis las desterró a conventos al morir su padre."
     },
     {
      "titulo": "Carlomagno, rey de los francos (768): Qué queda abierto",
