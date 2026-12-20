@@ -9710,6 +9710,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Humberto Delgado",
       "url": "https://es.wikipedia.org/wiki/Humberto_Delgado",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Hemeroteca Municipal de Lisboa: biografía de Humberto Delgado",
+      "url": "https://hemerotecadigital.cm-lisboa.pt/EFEMERIDES/HumbertoDelgado/Biografia.pdf",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -10903,6 +10908,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Atentado contra El Papus",
       "url": "https://es.wikipedia.org/wiki/Atentado_contra_El_Papus",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "El Salto: Cuidado, que viene «El Papus»",
+      "url": "https://www.elsaltodiario.com/medios/revista-papus-cincuenta-aniversario-primer-numero-atentado-bomba-extrema-derecha",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -10945,6 +10955,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (it): Strage di Peteano",
       "url": "https://it.wikipedia.org/wiki/Strage_di_Peteano",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Il Post: La strage di Peteano, 40 anni fa",
+      "url": "https://www.ilpost.it/2012/05/31/strage-di-peteano/",
       "consultado": "2026-12-20"
      }
     ]
@@ -70665,6 +70680,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Incidente de Palomares",
       "url": "https://es.wikipedia.org/wiki/Incidente_de_Palomares",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Consejo de Seguridad Nuclear: Palomares. En el camino de la normalización radiológica",
+      "url": "https://www.csn.es/documents/10182/1008558/Palomares.%20En%20el%20camino%20de%20la%20normalizaci%C3%B3n%20radiol%C3%B3gica",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -108834,6 +108854,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Centro Superior de Información de la Defensa",
       "url": "https://es.wikipedia.org/wiki/Centro_Superior_de_Informaci%C3%B3n_de_la_Defensa",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Gran Enciclopèdia Catalana: Centro Nacional de Inteligencia",
+      "url": "https://www.enciclopedia.cat/EC-GEC-0242098",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -112966,6 +112991,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Sucesos de Montejurra",
       "url": "https://es.wikipedia.org/wiki/Sucesos_de_Montejurra",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Noticias de Navarra: 9 de mayo de 1976, sangre en la niebla",
+      "url": "https://www.noticiasdenavarra.com/politica/2016/05/08/9-mayo-1976-sangre-niebla-2769234.html",
       "consultado": "2026-12-20"
      }
     ]
@@ -178909,6 +178939,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Stefano Delle Chiaie",
       "url": "https://es.wikipedia.org/wiki/Stefano_Delle_Chiaie",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "ANSA: Neo-fascist Stefano Delle Chiaie dead (10-9-2019)",
+      "url": "https://ansa.it/english/news/general_news/2019/09/10/neo-fascist-stefano-delle-chiaie-dead_863627cf-62ed-45f5-81dc-ee69fcd82f68.html",
       "consultado": "2026-12-20"
      }
     ]
