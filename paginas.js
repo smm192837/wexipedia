@@ -1,4 +1,4 @@
-/* Las seis puertas al final del Eje principal y las páginas «Autores» y «España, relato»
+/* La carpeta Anexos (seis secciones) del Eje principal y las páginas «Autores» y «España, relato»
    (20-12-2026, smiguel1). Autores: solo datos de autores/autores.json. España: los relatos por época
    de fichas/epocas-espana.json, seguidos. */
 (function () {
@@ -11,7 +11,7 @@
 
   const css = document.createElement("style");
   css.textContent = `
-.puertas { position: relative; max-width: 1280px; margin: 0 auto; padding: 24px 18px 70px; display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
+.puertas { position: relative; max-width: 900px; margin: 0 auto; padding: 24px 18px 70px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .puerta { display: block; background: var(--hoja); border: 1px solid var(--linea); border-top: 4px solid var(--acento); border-radius: 8px; padding: 16px; color: var(--tinta); text-decoration: none; }
 .puerta:hover { border-color: var(--acento); }
 .puerta[href="#/relatos"] { border-top-color: #9a9a9a; }
@@ -37,10 +37,9 @@
     ["#/relato-espana", "España", "Su historia contada de corrido, época a época."],
     ["#/relatos", "Relatos", "La historia general de corrido, de la Antigüedad a hoy."]
   ];
-  document.head.insertAdjacentHTML("beforeend", `<style>.pie-proyecto { max-width: 820px; margin: 0 auto; padding: 0 18px 60px; font-size: 13px; line-height: 1.6; color: var(--tenue); } .pie-proyecto a { color: var(--acento); }</style>`);
+  document.head.insertAdjacentHTML("beforeend", `<style>.pie-proyecto { max-width: 820px; margin: 0 auto; padding: 0 18px 60px; font-size: 13px; line-height: 1.6; color: var(--tenue); } .pie-proyecto a { color: var(--acento); } .anexos-fila { position: relative; text-align: center; margin: 0; padding: 28px 18px 36px; } .anexos { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--linea); border-radius: 6px; background: var(--bg); padding: 12px 34px; font: 600 15px var(--f-ui); letter-spacing: .08em; color: var(--tinta); text-decoration: none; } .anexos:hover { border-color: var(--acento); }</style>`);
   const escena = document.getElementById("escena");
-  if (escena) escena.insertAdjacentHTML("beforeend", `<nav class="puertas" aria-label="Más secciones">${PUERTAS.map(([h, t, d]) =>
-    `<a class="puerta" href="${h}"><b>${t}</b><span>${d}</span></a>`).join("")}</nav>
+  if (escena) escena.insertAdjacentHTML("beforeend", `<p class="anexos-fila"><a class="anexos" href="#/anexos"><span aria-hidden="true">📁</span> ANEXOS</a></p>
     <footer class="pie-proyecto">
       <p><strong>Sobre el proyecto.</strong> Wexipedia es una cronología que ordena lo que sostienen unos autores elegidos y lo pone al lado de la versión oficial, tomada de fuentes abiertas. Es un trabajo en curso, redactado con ayuda de inteligencia artificial, y puede contener errores.</p>
       <p><strong>Aviso.</strong> Recoger una tesis no es darla por cierta: lo que dice cada autor es suyo y muchas afirmaciones están discutidas o rechazadas. Nada de lo que hay aquí es consejo médico, financiero ni legal.</p>
@@ -102,9 +101,12 @@
         <details class="fuentes-pg"><summary>Fuentes</summary><ul>${(e.relato.fuentes || [e.fuente]).map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titulo)}</a></li>`).join("")}</ul></details></section>`).join("")}
       <p><a href="#/relato-espana">España, un relato →</a></p></div>`;
   }
+  // Carpeta «Anexos» (20-12-2026): un botón al final del eje, sobre el aviso, reúne todas las secciones.
+  const anexos = () => `<div class="pg">${volver}<h1>Anexos</h1></div>
+    <nav class="puertas" aria-label="Anexos">${PUERTAS.map(([h, t, d]) => `<a class="puerta" href="${h}"><b>${t}</b><span>${d}</span></a>`).join("")}</nav>`;
   window.PAGINAS = {
     render(hash, el) {
-      el.innerHTML = hash.startsWith("#/autores") ? autores() : hash.startsWith("#/relatos") ? relatos() : espana();
+      el.innerHTML = hash.startsWith("#/anexos") ? anexos() : hash.startsWith("#/autores") ? autores() : hash.startsWith("#/relatos") ? relatos() : espana();
       el.scrollTop = 0;
       el.querySelectorAll("[data-ep]").forEach(b => b.onclick = () => el.querySelector(`#ep-${b.dataset.ep}`).scrollIntoView({ behavior: "smooth" }));
     }
