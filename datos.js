@@ -41393,14 +41393,19 @@ window.CRONO = {
     "fuente": "oficial",
     "hasta": -399
    },
-   "resumen": "Cultura del antiguo Perú con centro en Chavín de Huántar, en Áncash, cuya influencia artística y religiosa se extendió a otras culturas.",
+   "resumen": "Cultura del antiguo Perú con centro en Chavín de Huántar, en Áncash, cuya influencia artística y religiosa se extendió a otras culturas. Sobre el final hay dos fechas: la Wikipedia en español da 400 a. C. y el Museo Metropolitano de Nueva York, 500 a. C.",
    "segun": [],
    "oficial": {
-    "resumen": "Cultura del antiguo Perú con centro en Chavín de Huántar, en Áncash, cuya influencia artística y religiosa se extendió a otras culturas.",
+    "resumen": "Cultura del antiguo Perú con centro en Chavín de Huántar, en Áncash, cuya influencia artística y religiosa se extendió a otras culturas. Sobre el final hay dos fechas: la Wikipedia en español da 400 a. C. y el Museo Metropolitano de Nueva York, 500 a. C.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Cultura chavín",
       "url": "https://es.wikipedia.org/wiki/Cultura_chav%C3%ADn",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Museo Metropolitano de Nueva York: La cultura chavín",
+      "url": "https://www.metmuseum.org/zh/essays/the-art-of-the-recuay",
       "consultado": "2026-12-20"
      }
     ]
@@ -44675,14 +44680,19 @@ window.CRONO = {
     "fuente": "oficial",
     "hasta": 1736
    },
-   "resumen": "Dinastía que gobernó Irán e hizo del chiismo duodecimano la religión oficial.",
+   "resumen": "Dinastía que gobernó Irán e hizo del chiismo duodecimano la religión oficial. Sobre el final hay dos fechas: la Wikipedia en español da 1736 (y señala 1722 como fin del gobierno principal) y el Museo Metropolitano de Nueva York da 1722.",
    "segun": [],
    "oficial": {
-    "resumen": "Dinastía que gobernó Irán e hizo del chiismo duodecimano la religión oficial.",
+    "resumen": "Dinastía que gobernó Irán e hizo del chiismo duodecimano la religión oficial. Sobre el final hay dos fechas: la Wikipedia en español da 1736 (y señala 1722 como fin del gobierno principal) y el Museo Metropolitano de Nueva York da 1722.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Dinastía safávida",
       "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_saf%C3%A1vida",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Museo Metropolitano de Nueva York: La Persia safávida",
+      "url": "https://www.metmuseum.org/en/essays/silk-textiles-from-safavid-iran-1501-1722",
       "consultado": "2026-12-20"
      }
     ]
@@ -68884,14 +68894,19 @@ window.CRONO = {
     "fuente": "oficial",
     "hasta": 1546
    },
-   "resumen": "Estado de África occidental fundado por Sundiata Keïta, célebre por la riqueza de sus gobernantes, sobre todo Mansa Musa.",
+   "resumen": "Estado de África occidental fundado por Sundiata Keïta, célebre por la riqueza de sus gobernantes, sobre todo Mansa Musa. Sobre las fechas hay desacuerdo: la introducción de la Wikipedia en español da 1235-1546 (su cuadro lateral, 1645) y World History Encyclopedia, 1240-1645.",
    "segun": [],
    "oficial": {
-    "resumen": "Estado de África occidental fundado por Sundiata Keïta, célebre por la riqueza de sus gobernantes, sobre todo Mansa Musa.",
+    "resumen": "Estado de África occidental fundado por Sundiata Keïta, célebre por la riqueza de sus gobernantes, sobre todo Mansa Musa. Sobre las fechas hay desacuerdo: la introducción de la Wikipedia en español da 1235-1546 (su cuadro lateral, 1645) y World History Encyclopedia, 1240-1645.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Imperio de Mali",
       "url": "https://es.wikipedia.org/wiki/Imperio_de_Mali",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "World History Encyclopedia: El imperio de Mali",
+      "url": "https://www.worldhistory.org/Mali_Empire/",
       "consultado": "2026-12-20"
      }
     ]
@@ -69179,14 +69194,19 @@ window.CRONO = {
     "hasta": 375,
     "aprox": true
    },
-   "resumen": "Imperio formado por los yuezhi en Asia central y el norte de la India, donde convivieron varias culturas.",
+   "resumen": "Imperio formado por los yuezhi en Asia central y el norte de la India, donde convivieron varias culturas. Sobre las fechas hay desacuerdo: la Wikipedia en español da los años 30 a 375 y el Museo Metropolitano de Nueva York, del siglo II a. C. al III.",
    "segun": [],
    "oficial": {
-    "resumen": "Imperio formado por los yuezhi en Asia central y el norte de la India, donde convivieron varias culturas.",
+    "resumen": "Imperio formado por los yuezhi en Asia central y el norte de la India, donde convivieron varias culturas. Sobre las fechas hay desacuerdo: la Wikipedia en español da los años 30 a 375 y el Museo Metropolitano de Nueva York, del siglo II a. C. al III.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Imperio kushán",
       "url": "https://es.wikipedia.org/wiki/Imperio_kush%C3%A1n",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Museo Metropolitano de Nueva York: El imperio kushán",
+      "url": "https://www.metmuseum.org/essays/kushan-empire-ca-second-century-b-c-third-century-a-d",
       "consultado": "2026-12-20"
      }
     ]
@@ -101163,14 +101183,19 @@ window.CRONO = {
     "hasta": 1857,
     "aprox": true
    },
-   "resumen": "Reino de África central gobernado por el manicongo, que se extendió desde el Atlántico hacia el interior.",
+   "resumen": "Reino de África central gobernado por el manicongo, que se extendió desde el Atlántico hacia el interior. Sobre el final hay desacuerdo: la Wikipedia en español da la independencia hasta 1857 (la monarquía se abolió en 1914) y el Museo Metropolitano de Nueva York sitúa el derrumbe a mediados del siglo XVIII.",
    "segun": [],
    "oficial": {
-    "resumen": "Reino de África central gobernado por el manicongo, que se extendió desde el Atlántico hacia el interior.",
+    "resumen": "Reino de África central gobernado por el manicongo, que se extendió desde el Atlántico hacia el interior. Sobre el final hay desacuerdo: la Wikipedia en español da la independencia hasta 1857 (la monarquía se abolió en 1914) y el Museo Metropolitano de Nueva York sitúa el derrumbe a mediados del siglo XVIII.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Reino del Congo",
       "url": "https://es.wikipedia.org/wiki/Reino_del_Congo",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Museo Metropolitano de Nueva York: El reino del Congo",
+      "url": "https://www.metmuseum.org/collections/2015-kongo-objects",
       "consultado": "2026-12-20"
      }
     ]
@@ -113905,14 +113930,19 @@ window.CRONO = {
     "hasta": 650,
     "aprox": true
    },
-   "resumen": "Una de las mayores ciudades de Mesoamérica, al noreste de la actual Ciudad de México. Los mexicas la encontraron ya en ruinas y le dieron su nombre.",
+   "resumen": "Una de las mayores ciudades de Mesoamérica, al noreste de la actual Ciudad de México. Los mexicas la encontraron ya en ruinas y le dieron su nombre. Sobre el final hay desacuerdo: la Wikipedia en español lo sitúa hacia 600 o 650 y el Museo Metropolitano de Nueva York alarga la actividad de la ciudad hasta cerca del 800.",
    "segun": [],
    "oficial": {
-    "resumen": "Una de las mayores ciudades de Mesoamérica, al noreste de la actual Ciudad de México. Los mexicas la encontraron ya en ruinas y le dieron su nombre.",
+    "resumen": "Una de las mayores ciudades de Mesoamérica, al noreste de la actual Ciudad de México. Los mexicas la encontraron ya en ruinas y le dieron su nombre. Sobre el final hay desacuerdo: la Wikipedia en español lo sitúa hacia 600 o 650 y el Museo Metropolitano de Nueva York alarga la actividad de la ciudad hasta cerca del 800.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Teotihuacán",
       "url": "https://es.wikipedia.org/wiki/Teotihuac%C3%A1n",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Museo Metropolitano de Nueva York: Teotihuacan",
+      "url": "https://www.metmuseum.org/essays/teotihuacan",
       "consultado": "2026-12-20"
      }
     ]
