@@ -94874,12 +94874,27 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Congress of Vienna",
       "url": "https://en.wikipedia.org/wiki/Congress_of_Vienna",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Treaty of Paris (1814)",
       "url": "https://en.wikipedia.org/wiki/Treaty_of_Paris_(1814)",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Swiss Guard",
+      "url": "https://en.wikipedia.org/wiki/Swiss_Guard",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Capture of Rome",
+      "url": "https://en.wikipedia.org/wiki/Capture_of_Rome",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Black Nobility",
+      "url": "https://en.wikipedia.org/wiki/Black_Nobility",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -94893,24 +94908,75 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El tratado y el congreso",
-     "nivel": "hecho",
-     "texto": "El tratado de París del 30 de mayo de 1814 puso fin a la guerra entre Francia y la Sexta Coalición. El Congreso de Viena, presidido por Metternich, se reunió de septiembre de 1814 a junio de 1815 con representantes de las potencias europeas salvo el Imperio otomano.\n\nBuscaba una paz duradera equilibrando a las grandes potencias y contener los movimientos revolucionarios, liberales y bonapartistas. Las decisiones principales las tomaron las cuatro grandes potencias."
+     "titulo": "La derrota de Napoleón",
+     "cuando": "1814 – 1815",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la caída de Napoleón, las potencias europeas, salvo el Imperio otomano, se reunieron en Viena, en un congreso presidido por el ministro austriaco Metternich. Francia renunció a las conquistas; el objetivo no era solo volver a las fronteras antiguas, sino redimensionar a las grandes potencias para que se equilibraran. Austria, Gran Bretaña, Prusia y Rusia llevaban la voz."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores ven aquí la última fase de una partición del viejo imperio, que se cerraría en el siglo XIX."
+      }
+     ]
     },
     {
      "titulo": "Italia y Suiza",
-     "nivel": "hecho",
-     "texto": "El papa recuperó sus Estados, salvo Aviñón y el Condado Venaissin. El rey de Cerdeña recibió Piamonte, Niza, Saboya y Génova, acabando con la breve república restaurada. Murat conservó al principio Nápoles; su apoyo a Napoleón en los Cien Días devolvió el reino a los Borbones.\n\nSe garantizó la neutralidad de los 22 cantones suizos y se les recomendó con firmeza un pacto federal."
+     "cuando": "1814 – 1815",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El papa recuperó sus Estados, salvo Aviñón y el Condado Venaissin. El rey de Cerdeña recibió Piamonte, Niza, Saboya y Génova, lo que acabó con la breve república genovesa restaurada. Austria se quedó Lombardía y el Véneto, y Nápoles volvió a los Borbones tras los Cien Días. Se garantizó la neutralidad de los 22 cantones suizos y se les recomendó con firmeza un pacto federal."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura sostiene que Italia se fractura, desaparece Génova y nace la Confederación Suiza como Estado del papa, origen de los Estados Pontificios y de la Guardia Suiza."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, la partición final del imperio terminó en el siglo XIX: en 1814 cae Napoleón, Italia se fractura, desaparece la República de Génova y nace la Confederación Suiza como Estado papal, con origen de los Estados Pontificios y la Guardia Suiza; en 1870 Italia se reunifica con los Saboya, y la «nobleza negra» fueron las familias romanas que apoyaron al papa."
+     "titulo": "La Guardia Suiza",
+     "cuando": "1506 – 1800",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Es muy anterior a Viena: el papa Julio II pidió soldados a la Dieta suiza, y la fecha oficial de su fundación es el 22 de enero de 1506. En el saco de Roma de 1527 murieron 147 de sus 189 hombres. Fue disuelta y restablecida varias veces, entre otras en 1800 y tras la ocupación francesa de 1809."
+      }
+     ]
+    },
+    {
+     "titulo": "El fin del poder temporal",
+     "cuando": "1861 – 1871",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Parlamento italiano declaró a Roma capital en 1861, pero la ciudad seguía en manos del papa, con guarnición francesa. La guerra franco-prusiana obligó a retirarla, y el 20 de septiembre de 1870 el ejército del reino de los Saboya entró en Roma. En 1871 pasó a ser capital."
+      }
+     ]
+    },
+    {
+     "titulo": "La nobleza negra",
+     "cuando": "1870 – 1929",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se llamó así a las familias aristocráticas romanas que se pusieron del lado de Pío IX, por cerrar las puertas de sus palacios en señal de duelo: Colonna, Massimo, Orsini, Ruspoli, Borghese, Odescalchi y otras. En 1929, con los tratados de Letrán, recibieron la doble nacionalidad."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La tesis citada identifica como nobleza negra precisamente a las familias romanas que apoyaron al papa."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Coinciden la caída de Napoleón y el fin de Génova. Los Estados Pontificios se restauraron, no nacieron entonces, y de la Confederación Suiza consta una garantía de neutralidad, no una condición de Estado papal.\n\nEn lo leído no se trata la Guardia Suiza ni la nobleza negra."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Constan la caída de Napoleón, el fin de Génova y la nobleza negra tal como se la describe. Los Estados Pontificios se restauraron, no nacieron entonces; la Guardia Suiza es de 1506, y en Viena Suiza obtuvo neutralidad, no la condición de Estado papal."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -127556,7 +127622,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Nathan Mayer Rothschild",
       "url": "https://en.wikipedia.org/wiki/Nathan_Mayer_Rothschild",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Battle of Waterloo",
@@ -127575,34 +127641,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Qué hacía Nathan Rothschild",
-     "nivel": "hecho",
-     "texto": "Desde 1809 comerciaba con oro en lingotes. Desde 1811, en trato con el comisario general John Charles Herries, se encargó de hacer llegar el dinero de las pagas a las tropas de Wellington en Portugal y España y, más tarde, los subsidios británicos a los aliados."
+     "titulo": "El negocio antes de Waterloo",
+     "cuando": "1798 – 1814",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nathan Mayer Rothschild, nacido en Fráncfort, se estableció en Manchester en 1798 y luego en Londres. Desde 1809 comerció con oro en lingotes y desde 1811, en trato con el comisario general Herries, hizo llegar el dinero de las pagas a las tropas de Wellington en Portugal y España y después los subsidios británicos a los aliados. Ahí estuvo su gran salto."
+      }
+     ]
     },
     {
-     "titulo": "Cómo nació la historia",
-     "nivel": "hecho",
-     "texto": "En la década de 1840, en un ambiente de ataques socialistas franceses a los Rothschild y a los «financieros judíos», Mathieu-Dairnvaell publicó en 1846, con seudónimo, un panfleto que contaba que Nathan supo antes que nadie el resultado de Waterloo y especuló para hacerse una fortuna. John Reeves la adornó en 1887 y la repitieron relatos posteriores, como el de Frederic Morton o una película estadounidense de 1934."
+     "titulo": "La noticia",
+     "cuando": "junio de 1815",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El historiador Niall Ferguson admite que los correos de la familia llegaron antes a Londres, pero sostiene que, como había apostado por una campaña larga, las pérdidas superaron lo ganado con los bonos. Brian Cathcart niega que fuera el primero en saberlo y sitúa la primera noticia en el despacho de Wellington, recibido la noche del 21 de junio. Lo de las palomas mensajeras se discute; el archivo Rothschild cree más probable una cadena de correos a caballo."
+      }
+     ]
     },
     {
-     "titulo": "Lo que dicen los historiadores",
-     "nivel": "hecho",
-     "texto": "Niall Ferguson admite que los correos de la familia llegaron antes a Londres, pero sostiene que, como los Rothschild habían apostado por una campaña larga, las pérdidas superaron lo ganado con los bonos. La fortuna creció a lo largo de años, sobre todo por financiar al ejército de Wellington con operaciones de cambio, especulación con bonos y comisiones.\n\nBrian Cathcart niega que Rothschild fuera el primero en Londres en saberlo y sitúa la primera noticia en el despacho de Wellington, recibido la noche del 21 de junio. La explicación de las palomas mensajeras se discute; el archivo Rothschild cree probable que la noticia llegara por correos a caballo."
+     "titulo": "Cómo nació la leyenda",
+     "cuando": "1846 – 1934",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En los años cuarenta, entre ataques socialistas franceses a los Rothschild y a los «financieros judíos», Mathieu-Dairnvaell publicó en 1846, con seudónimo, un panfleto según el cual Nathan supo antes que nadie el resultado y especuló hasta hacerse una fortuna. John Reeves lo adornó en 1887 y lo repitieron relatos posteriores y una película de 1934."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores recogen el episodio como cosa sabida y sitúan en ese momento el control absoluto de la familia sobre Gran Bretaña."
+      }
+     ]
     },
     {
-     "titulo": "Una discrepancia",
-     "nivel": "hecho",
-     "texto": "Ferguson y Cathcart no coinciden sobre quién supo primero la noticia. Los dos rechazan, por caminos distintos, que de ahí saliera el golpe del relato popular."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra cita el episodio como popular y sitúa el control absoluto de Gran Bretaña en «1915», que por contexto es 1815."
+     "titulo": "Seguir el dinero",
+     "cuando": "1818 – 1836",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La fortuna creció durante años con la financiación de los gobiernos: préstamo a Prusia en 1818, liquidez al Banco de Inglaterra en 1825-1826, préstamo en 1835 para indemnizar a los dueños de esclavos y el monopolio del mercurio de Almadén. Al morir, en 1836, su patrimonio equivalía al 0,62 % de la renta nacional británica."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Lectura de trabajo de Nexus: al seguir el dinero, lo documentado es el negocio de financiar la guerra durante años, no una jugada de un día. En lo leído no consta ningún control de la familia sobre Gran Bretaña.\n\nPendientes: los libros de Ferguson y Cathcart."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Lo documentado es un negocio de financiar la guerra y los Estados durante años, con gran peso en la City, no una jugada de un día. Ninguna fuente leída muestra un control de la familia sobre Gran Bretaña."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -132560,6 +132649,11 @@ window.CRONO = {
       "titulo": "Wikipedia (fr): Antoine Béchamp",
       "url": "https://fr.wikipedia.org/wiki/Antoine_B%C3%A9champ",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Wikipedia (en): Antoine Béchamp",
+      "url": "https://en.wikipedia.org/wiki/Antoine_Béchamp",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -132577,34 +132671,61 @@ window.CRONO = {
    "citas": [],
    "detalle": [
     {
-     "titulo": "Formación y cargos",
-     "nivel": "hecho",
-     "texto": "Nació en Bassing (Mosela) el 16 de octubre de 1816, hijo de un molinero. Pasó parte de su infancia en Bucarest con un tío (la Wikipedia en inglés dice de los 7 a los 18 años; la francesa, que partió con 11). Volvió a Francia, trabajó en farmacias y estudió en Estrasburgo, donde abrió la suya. Se doctoró en ciencias en 1853 y en medicina en 1856, año en que pasó a Montpellier como profesor. Allí estuvo hasta 1876, cuando fue el primer decano de la facultad libre (católica) de medicina de Lille."
+     "titulo": "Formación",
+     "cuando": "1816 – 1856",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Antoine Béchamp nació en Bassing (Francia) el 16 de octubre de 1816, hijo de un molinero. Vivió en Bucarest de los 7 a los 18 años con un tío. Estudió en Estrasburgo, donde tuvo farmacia, se doctoró en ciencias (1853) y en medicina (1856) y en 1854 ocupó la cátedra de Química que había tenido Pasteur."
+      }
+     ]
     },
     {
-     "titulo": "El químico de los colorantes",
-     "nivel": "hecho",
-     "texto": "En 1852 mostró que la anilina podía obtenerse sin alcohol, con hierro y ácido acético en lugar de zinc y ácido clorhídrico: la reducción de Béchamp, que abarató la producción industrial. La casa Renard, de Lyon, la aprovechó con su ayuda para fabricar fucsina; según la Wikipedia en francés, el único beneficio que él obtuvo fue una medalla de oro de la Sociedad Industrial de Mulhouse, unos diez años después.\n\nEn 1859 sintetizó el arsanilato de sodio, que llamó atoxil, usado contra enfermedades de la piel y la enfermedad del sueño. Seguía siendo muy tóxico. Cincuenta años más tarde Paul Ehrlich estudió cientos de derivados y, con Hata, llegó en 1909 al Salvarsán."
+     "titulo": "El químico",
+     "cuando": "años 1850",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La reducción de Béchamp abarató la obtención de anilina y permitió a Perkin lanzar la industria de los tintes sintéticos. Sintetizó además el ácido arsanílico, primer fármaco orgánico de arsénico, del que Paul Ehrlich partió después para llegar al Salvarsán."
+      }
+     ]
     },
     {
-     "titulo": "La rivalidad con Pasteur",
-     "nivel": "hecho",
-     "texto": "Empezó por la prioridad en atribuir la fermentación a microorganismos, siguió con la pebrina, enfermedad del gusano de seda, y terminó en la teoría de los gérmenes. En la pebrina, Béchamp consideraba bien establecido que era parasitaria cuando Pasteur todavía lo negaba; Pasteur cambió de opinión en 1867.\n\nBéchamp acusó a Pasteur de plagio. La acusación la mantienen hoy partidarios suyos, apoyados en el libro de Ethel Douglas Hume de los años veinte."
+     "titulo": "Microzimas y Pasteur",
+     "cuando": "1856 – 1886",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Montpellier hasta 1876 y después como decano de la facultad católica de Medicina de Lille, sostuvo que las unidades elementales de la vida eran las microzimas y que las bacterias no invaden un organismo sano: aparecen cuando el terreno se desequilibra. Rivalizó con Pasteur por la fermentación, por la pebrina del gusano de seda y por la teoría de los gérmenes. En Lille su disputa llevó a intentos de incluir su obra en el Índice de libros prohibidos, y se retiró en 1886."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores lo recuerdan como un hombre muy educado que soportó con estoicismo los ataques de Pasteur. Uno toma además su pregunta sobre de dónde sale el nitrógeno de unos mohos criados en azúcar, y el hecho de que las bacterias lo fijen a temperatura ambiente, como indicio de una energía del éter."
+      }
+     ]
     },
     {
-     "titulo": "Final",
-     "nivel": "hecho",
-     "texto": "En Lille su trabajo chocó con las autoridades eclesiásticas y hubo intentos de incluir su obra en el Índice de libros prohibidos. Dejó el cargo (en 1886 según la Wikipedia en inglés; en 1888 según la francesa), tuvo una farmacia y acabó en París, con un pequeño laboratorio en la Sorbona. Murió el 15 de abril de 1908, a los 91 años. Su último libro de teoría es «La sangre y su tercer elemento». Había sido nombrado caballero de la Legión de Honor en 1870."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Artur Sala, era un hombre muy educado que soportó con estoicismo los ataques de Pasteur; le atribuye unos 95 años al morir. Sala toma además la pregunta de Béchamp por el origen del nitrógeno de los mohos como prueba de una energía del éter."
+     "titulo": "Final y herencia",
+     "cuando": "1886 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pasó a París, con un pequeño laboratorio en la Sorbona. Su último libro teórico es «La sangre y su tercer elemento». Murió el 15 de abril de 1908, a los 91 años. La ciencia rechazó la teoría de las microzimas, que conservan grupos de medicina alternativa, los cuales acusan a Pasteur de plagio. Sus ideas sobre el terreno pueden tener relación con la investigación actual del microbioma."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Quienes lo reivindican le atribuyen haber muerto con unos 95 años."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La edad que da Sala no coincide con las fechas de nacimiento y muerte. En lo leído no aparece nada que apoye la lectura del nitrógeno como prueba del éter. Las dos Wikipedias difieren en la edad de la estancia en Bucarest y en el año en que dejó Lille. No se han abierto los libros de Béchamp."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fechas de nacimiento y muerte dan 91 años, no 95. Nada de lo leído apoya que el nitrógeno de los mohos pruebe un éter. No se han abierto los libros de Béchamp."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -167642,7 +167763,8 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Louise of Hesse-Kassel",
-      "url": "https://en.wikipedia.org/wiki/Louise_of_Hesse-Kassel"
+      "url": "https://en.wikipedia.org/wiki/Louise_of_Hesse-Kassel",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -167655,24 +167777,47 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Princesa nacida en Kassel (1817-1898), hija de Guillermo de Hesse-Kassel y de Carlota de Dinamarca, sobrina del rey Cristián VIII; vivió en Dinamarca desde los tres años."
+     "titulo": "Nacimiento",
+     "cuando": "1817 – 1842",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nació en Kassel el 7 de septiembre de 1817, hija de Guillermo de Hesse-Kassel y de Carlota de Dinamarca, y sobrina del rey Cristián VIII. Vivió en Dinamarca desde los tres años. Como la línea masculina danesa se extinguía, tenía derechos al trono."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Casada en 1842 con Cristián de Glücksburg, unió sus derechos al trono danés con los de él; reinaron desde 1863. Sus seis hijos enlazaron con casas europeas: Federico VIII de Dinamarca, Alejandra de Reino Unido, Jorge I de Grecia, María Feodorovna de Rusia, Thyra y Valdemar. Conservadora, creó fundaciones de ayuda, entendidas como reacción al socialismo."
+     "titulo": "La sucesión danesa",
+     "cuando": "1842 – 1863",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se casó en 1842 con Cristián de Glücksburg y unió sus derechos, más fuertes, a los de él. La casa de Augustenburg los disputó, con guerra entre 1848 y 1851. Luisa renunció en favor de su marido, las potencias confirmaron el orden en Londres en 1852 y en 1863 fueron reyes."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, de sus 39 nietos cinco ocupaban al empezar la Gran Guerra los tronos británico, ruso, griego, danés y noruego."
+     "titulo": "La suegra de Europa",
+     "cuando": "1863 – 1898",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "No intervino en asuntos de Estado: se volcó en las bodas de sus hijos, con una política contraria a lo alemán. Federico VIII de Dinamarca, Alejandra (reina del Reino Unido), Jorge I de Grecia, María Feodorovna (emperatriz de Rusia), Thyra y Valdemar enlazaron a la nueva dinastía con media Europa. Conservadora, sostuvo 26 organizaciones benéficas. Murió el 29 de septiembre de 1898."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores destacan que de sus 39 nietos, cinco ocupaban al empezar la Gran Guerra los tronos británico, ruso, griego, danés y noruego."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La red de matrimonios consta. El recuento de nietos y tronos no aparece en lo leído y es comprobable con genealogías."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La red de matrimonios consta. La fuente leída da cuarenta nietos contando a una hija ilegítima de Thyra, compatible con los 39; el recuento de los cinco tronos en 1914 no aparece en ella."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -173868,6 +174013,16 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Otto von Bismarck",
       "url": "https://es.wikipedia.org/wiki/Otto_von_Bismarck",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Otto von Bismarck",
+      "url": "https://en.wikipedia.org/wiki/Otto_von_Bismarck",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Kulturkampf",
+      "url": "https://en.wikipedia.org/wiki/Kulturkampf",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -173881,24 +174036,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Estadista prusiano (Schönhausen, 1815 – 1898), de familia junker; estudió Derecho y administró sus fincas."
+     "titulo": "Junker",
+     "cuando": "1815 – 1847",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Otto von Bismarck nació el 1 de abril de 1815 en Schönhausen, en una familia de terratenientes prusianos. Estudió Derecho en Gotinga y Berlín, dejó pronto la carrera administrativa y gestionó sus fincas. En 1847 entró en la Dieta prusiana como monárquico reaccionario."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Diputado desde 1847, líder conservador contra la revolución de 1848. Jefe del gobierno prusiano desde 1862, reformó el ejército y unificó Alemania con las guerras contra Dinamarca, Austria y Francia; el Imperio se proclamó en Versalles en 1871. Canciller diecinueve años, se enfrentó a los católicos y a la socialdemocracia y tejió alianzas, entre ellas la Triple Alianza."
+     "titulo": "La unificación",
+     "cuando": "1862 – 1871",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Jefe del Gobierno prusiano y ministro de Exteriores desde 1862, en plena disputa con el Parlamento por la reforma del ejército. Llevó a Prusia a tres guerras breves, contra Dinamarca, Austria y Francia. El Imperio se proclamó en enero de 1871 y él fue su primer canciller."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, se le atribuye haber escrito que Marx estaba bajo control del general de los jesuitas."
+     "titulo": "Contra la Iglesia católica",
+     "cuando": "1871 – 1878",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Temía que la infalibilidad papal diera al papa poder político sobre un tercio de sus súbditos y que el Partido de Centro católico se volviera contra el Imperio. Lanzó el Kulturkampf: en 1872 una ley prohibió a los jesuitas, vistos como punta de lanza de Roma, y obispos y muchos curas acabaron presos o desterrados. No venció, y lo abandonó en 1878 porque necesitaba al Centro contra los socialistas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores le atribuyen haber escrito que Marx estaba bajo el control del general de los jesuitas."
+      }
+     ]
+    },
+    {
+     "titulo": "Seguro social, alianzas y caída",
+     "cuando": "1879 – 1898",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Para restar fuerza a los socialistas creó el primer Estado del bienestar, con seguros como el de enfermedad. Aisló a Francia y firmó la Triple Alianza con Austria-Hungría e Italia (1882). Chocó con Guillermo II, que lo forzó a dimitir en 1890. Murió el 30 de julio de 1898."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su combate contra los católicos hace extraña la alianza que sugiere la cita. En lo leído no aparece.\n\nVer la ficha sobre Bismarck y Beckx."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Expulsó a los jesuitas, lo que encaja mal con una sintonía con ellos, aunque no impide que escribiera una frase hostil como la citada. Esa frase no aparece en lo leído y falta localizarla."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
