@@ -3999,6 +3999,20 @@ window.CRONO = {
       "iru-landucci",
       "ibn-asad"
      ]
+    },
+    {
+     "id": "imperio-britanico-saliendo-caverna",
+     "titulo": "El Imperio británico: auge, decadencia y caída (Saliendo de la Caverna)",
+     "tipo": "video",
+     "fecha": "2024-01-25",
+     "duracion": "3 h 44 min",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0",
+     "referencia": "Canal «Saliendo De La Caverna»; con Vicente Miró (no registrado).",
+     "resumen": "Programa de Saliendo de la Caverna sobre el Imperio británico. Según Guerra: el capital y los agentes venecianos (Contarini, Zorzi, Sarpi) pasaron a Inglaterra, provocaron el cisma y gestaron las compañías y la banca, vía Ámsterdam; los jesuitas actúan en los dos bandos y forman a las élites. Vicente Miró, no registrado como autor, defiende causas múltiples y el peso de la psicología anglosajona.",
+     "estado": "procesada",
+     "con": [
+      "pit-saliendo-de-la-caverna"
+     ]
     }
    ]
   },
@@ -4532,6 +4546,20 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw",
      "referencia": "Coloquio del canal «Saliendo de la Caverna» (presentador: Pit) con Jorge Guerra, Jordi Barea, Iru Landucci e Ibn Asad. Fecha sin registrar. Transcripción automática sin marcas de hablante, pegada por SMiguel1 el 18-12-2026; guardada en entrada/saliendo-de-la-caverna__coloquio-ciencia-ocultismo__sin-fecha.txt.",
      "resumen": "Coloquio moderado por Pit sobre ocultismo, ciencia y poder. Según Guerra: Sarpi es el eje de la ciencia moderna y frenó el humanismo de Cusa; los inventos de Galileo fueron manipulados; los jesuitas obedecen a un mando por encima del general y buscan llevar al papa a Jerusalén; la Compañía de las Indias exigía ser masón; Sarpi habría encargado matar a Enrique IV. Los demás invitados no están registrados como autores.",
+     "estado": "procesada",
+     "con": [
+      "jorge-guerra"
+     ]
+    },
+    {
+     "id": "imperio-britanico-saliendo-caverna",
+     "titulo": "El Imperio británico: auge, decadencia y caída (Saliendo de la Caverna)",
+     "tipo": "video",
+     "fecha": "2024-01-25",
+     "duracion": "3 h 44 min",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0",
+     "referencia": "Canal «Saliendo De La Caverna»; con Vicente Miró (no registrado).",
+     "resumen": "Programa de Saliendo de la Caverna sobre el Imperio británico. Según Guerra: el capital y los agentes venecianos (Contarini, Zorzi, Sarpi) pasaron a Inglaterra, provocaron el cisma y gestaron las compañías y la banca, vía Ámsterdam; los jesuitas actúan en los dos bandos y forman a las élites. Vicente Miró, no registrado como autor, defiende causas múltiples y el peso de la psicología anglosajona.",
      "estado": "procesada",
      "con": [
       "jorge-guerra"
@@ -8219,7 +8247,16 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Rama del cristianismo nacida de la Reforma inglesa del siglo XVI, definida por la Biblia, los Treinta y nueve artículos y el Libro de Oración Común, en comunión con el arzobispo de Canterbury.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "jorge-guerra",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "26:16",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=1576s",
+     "resumen": "Según el autor, Gasparo Contarini envió a Francesco Zorzi, que buscó en la Biblia la justificación del divorcio de Enrique VIII; a su juicio el cisma lo provocó el interés veneciano. Añade que De harmonia mundi sembró en Inglaterra las primeras semillas de la masonería. Vicente Miró, en el mismo programa, no ve documentación de que la influencia veneciana fuera decisiva.",
+     "contradice": []
+    }
+   ],
    "oficial": {
     "resumen": "El anglicanismo es la rama del cristianismo surgida de la Reforma anglicana en la Inglaterra del siglo XVI. Puede definirse como la fe, práctica y espíritu de las Iglesias que forman la Comunión anglicana, es decir, las Iglesias en plena comunión con el arzobispo de Canterbury. El núcleo de la fe anglicana está en la Biblia, los Treinta y nueve artículos de la fe cristiana y el Libro de Oración Común, que resumen la enseñanza de la Iglesia de los primeros cinco siglos y rechazan tanto la evolución posterior de la Iglesia católica como las simplificaciones del unitarismo.",
     "fuentes": [
@@ -12634,6 +12671,14 @@ window.CRONO = {
      "resumen": "Lo ve como antecedente de los bancos centrales: unificaba pagos de una ciudad mercantil y en principio solo emitía contra metal; aún no financiaba al Estado como el inglés.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "1:21:07",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=4867s",
+     "resumen": "Según el autor, el modelo veneciano de banca con capital privado pasó primero al Banco de Ámsterdam y de ahí, con la casa de Orange y la Revolución Gloriosa (monarquía parlamentaria), al Banco de Inglaterra.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -13223,6 +13268,14 @@ window.CRONO = {
      "resumen": "Explica que el Banco obtuvo poder para emitir billetes por varias veces su reserva a cambio de deuda pública, creó mercado para esa deuda y la compraba él cuando faltaba demanda.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "1:21:07",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=4867s",
+     "resumen": "Según el autor, el modelo veneciano de banca con capital privado pasó primero al Banco de Ámsterdam y de ahí, con la casa de Orange y la Revolución Gloriosa (monarquía parlamentaria), al Banco de Inglaterra.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -15061,6 +15114,14 @@ window.CRONO = {
      "resumen": "Citando a Carroll Quigley, sostiene que los bancos centrales forman un entramado con agenda propia, ajena a cualquier gobierno.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "2:27:29",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=8849s",
+     "resumen": "Según el autor, los Torlonia, de catolicismo solo de fachada, están detrás de la creación del Banco de Pagos Internacionales (se apoya en una foto).",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -27972,6 +28033,14 @@ window.CRONO = {
      "url": null,
      "resumen": "Dice que los Torlonia están emparentados con los Saboya, impulsores del Estado italiano, y que se casaron con los Borghese, banqueros, que dieron un papa —Pablo V— y cuatro cardenales.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "2:27:29",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=8849s",
+     "resumen": "Según el autor, los Torlonia, de catolicismo solo de fachada, están detrás de la creación del Banco de Pagos Internacionales (se apoya en una foto).",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -29131,6 +29200,42 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "cestui-que-vie-act-1666",
+   "tipo": "hecho",
+   "titulo": "Ley Cestui que Vie (1666)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1666,
+    "fuente": "oficial"
+   },
+   "resumen": "Ley del Parlamento inglés que permite dar por muerta a una persona ausente tras siete años sin señales de vida, para resolver los bienes que dependían de su vida. No es una bula papal.",
+   "segun": [
+    {
+     "autor": "jorge-guerra",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "2:39:29",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=9569s",
+     "resumen": "Según el autor, tras el incendio de Londres, un papa engañado dio en 1666 la «bula Cestui que Vie», que declaraba muertos en el mar a los londinenses; de ella saldría la common law moderna.",
+     "contradice": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Es un Acta del Parlamento de Inglaterra (18 y 19 Car. II, c. 11), no un documento del papa. Resolvía la falta de prueba de la muerte de quienes estaban en el extranjero o desaparecidos y de cuya vida dependían herencias o arriendos: tras siete años sin noticias se presumía la muerte, y la presunción caía si la persona reaparecía. Se ha modificado después.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Cestui que Vie Act 1666 (redirige a Presumption of death)",
+      "url": "https://en.wikipedia.org/wiki/Cestui_que_Vie_Act_1666",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "conexiones": [],
+   "estado": "aprobado",
+   "vista": "politica"
+  },
+  {
    "id": "chatgpt-2022",
    "tipo": "hecho",
    "titulo": "ChatGPT y la inteligencia artificial generativa",
@@ -29965,6 +30070,14 @@ window.CRONO = {
      "ubicacion": "cap. 1, p. 7",
      "url": null,
      "resumen": "Nocera recuerda que Tácito cita Londinium hacia el 60 d. C. como centro de comercio y que, aunque en teoría es uno de los 33 distritos de Gran Londres, la City se gobierna a sí misma, no responde al gobierno y tiene ciudadanía propia («Freedom of the City»).",
+     "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "18:15",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=1095s",
+     "resumen": "Según el autor, Inglaterra estaba endeudada desde el siglo XIV con banqueros venecianos y lombardos, instalados en la City (Lombard Street), y ese capital la empujó a la guerra de los Cien Años.",
      "contradice": []
     }
    ],
@@ -32204,6 +32317,14 @@ window.CRONO = {
      "url": null,
      "resumen": "Según Nocera, la inglesa (1600) y la holandesa (1602) fueron las primeras corporaciones anónimas, formalmente públicas pero con accionistas ocultos tras testaferros, y ambas pertenecían a su corona. Afirma que dependían de los Estados Papales, que el escudo de la inglesa lleva cruces templarias y que usaron el comercio del opio; la holandesa cerró en 1799.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "48:47",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=2927s",
+     "resumen": "Según el autor, las compañías inglesas de Turquía y de Venecia se crearon con capital veneciano, operaban en el Mediterráneo veneciano y fueron las predecesoras de la Compañía de las Indias Orientales.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -33001,6 +33122,49 @@ window.CRONO = {
    ],
    "naturaleza": "logias",
    "vista": "religion"
+  },
+  {
+   "id": "compania-de-levante-1592",
+   "tipo": "hecho",
+   "titulo": "Compañía de Levante (1592)",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1592,
+    "hasta": 1825,
+    "fuente": "oficial"
+   },
+   "fecha_autor": "antes de la Compañía de las Indias Orientales",
+   "resumen": "Compañía privilegiada inglesa para el comercio con el Mediterráneo oriental, nacida en 1592 de la unión de la Compañía de Turquía (1581) y la de Venecia (1583), y disuelta en 1825.",
+   "segun": [
+    {
+     "autor": "jorge-guerra",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "48:47",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=2927s",
+     "resumen": "Según el autor, las compañías inglesas de Turquía y de Venecia se crearon con capital veneciano, operaban en el Mediterráneo veneciano y fueron las predecesoras de la Compañía de las Indias Orientales.",
+     "contradice": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Isabel I aprobó su carta en 1592 al juntar las compañías de Turquía y de Venecia, cuyos privilegios habían caducado. Exportaba paños, estaño y plomo, e importaba seda, algodón, pasas y especias. El Gobierno británico se hizo cargo de ella en 1821 y se disolvió en 1825. La fuente consultada no dice que tuviera capital veneciano ni que fuera predecesora de la Compañía de las Indias Orientales.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Levant Company",
+      "url": "https://en.wikipedia.org/wiki/Levant_Company",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "conexiones": [
+    {
+     "id": "compania-britanica-indias-orientales-1600",
+     "nota": "El autor la presenta como su predecesora."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "economia"
   },
   {
    "id": "compania-de-moscovia-1555",
@@ -54186,6 +54350,14 @@ window.CRONO = {
      "url": null,
      "resumen": "Dice que Antonio Rosmini, sacerdote afín a los jesuitas, inspiró a la Sociedad Fabiana con sus ideas de justicia social.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "2:10:40",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=7840s",
+     "resumen": "Según el autor, el ideólogo del fabianismo fue el sacerdote católico Antonio Rosmini, rodeado y asesorado por jesuitas.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -57663,6 +57835,14 @@ window.CRONO = {
      "resumen": "La cita junto con Fordham como cantera de políticos, ejecutivos y financieros de las grandes multinacionales; asegura que de allí o de Fordham sale Donald Trump.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "1:49:20",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=6560s",
+     "resumen": "Según el autor, los jesuitas formaron a la clase criolla que impulsó las independencias, y hoy forman en sus universidades (Georgetown, Fordham, Boston College) a la élite dirigente.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -63866,6 +64046,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
      "resumen": "Tesis del autor: el apoyo de España y Francia fue una revancha contra Inglaterra por lo que perdían en los virreinatos; el modelo bancario inicial de EE. UU. iba contra los anglovenecianos, que acabaron controlándolo hasta la Reserva Federal.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "1:44:39",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=6279s",
+     "resumen": "Según el autor, siguiendo a Julio González y Rodolfo Terragno, quienes más impulsaron la independencia de las Trece Colonias fueron Francia y después España.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -68655,7 +68843,16 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Dominios, colonias, protectorados y mandatos del Reino de Inglaterra y después del Reino Unido; el imperio más extenso hasta hoy.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "jorge-guerra",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "12:49",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=769s",
+     "resumen": "Según el autor, el primero en inculcar en la corte de Isabel I la idea de expansión más allá de las islas fue John Dee.",
+     "contradice": []
+    }
+   ],
    "oficial": {
     "resumen": "El Imperio británico comprendió los dominios, colonias, protectorados, mandatos y otros territorios gobernados o administrados por el Reino de Inglaterra y su sucesor, el Reino Unido, entre los siglos XVI y XX. Ha sido el imperio de mayor extensión hasta la fecha. Su legado actual es la angloesfera y la Mancomunidad de Naciones.",
     "fuentes": [
@@ -70381,6 +70578,14 @@ window.CRONO = {
      "ubicacion": "1:23:53–1:46:16",
      "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
      "resumen": "Tesis del autor: los jesuitas educaron a los criollos en ideas ilustradas y, tras su expulsión, sus alumnos pasaron a las logias, que rompieron los virreinatos con apoyo británico (dinero, armas, barcos); Hidalgo, Morelos y Túpac Amaru II pedían justicia y no separarse de España. Pit aporta préstamos de la City de 1822-1825 y el plan Maitland.",
+     "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "1:49:20",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=6560s",
+     "resumen": "Según el autor, los jesuitas formaron a la clase criolla que impulsó las independencias, y hoy forman en sus universidades (Georgetown, Fordham, Boston College) a la élite dirigente.",
      "contradice": []
     }
    ],
@@ -89203,6 +89408,14 @@ window.CRONO = {
      "url": null,
      "resumen": "Nocera cuenta que el papa Francisco pidió en enero de 2017 la dimisión del gran maestre Matthew Festing, que la orden es reconocida por 104 países y que en diciembre de 2018 votó a favor del Pacto de Migración de la ONU; interpreta ambos hechos como un intento de alinearla con el globalismo.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "2:58:07",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=10687s",
+     "resumen": "Según el autor, como sospecha, la Orden de Malta fue utilizada desde dentro del Vaticano para transmitir órdenes a bandos opuestos, sobre todo en la Segunda Guerra Mundial.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -103850,6 +104063,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
      "resumen": "Tesis del autor: la Revolución Gloriosa fue obra del Orange de turno, agente veneciano, para dar a Inglaterra un modelo de monarquía parlamentaria afín al sistema veneciano, con banca central privada.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "1:21:07",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=4867s",
+     "resumen": "Según el autor, el modelo veneciano de banca con capital privado pasó primero al Banco de Ámsterdam y de ahí, con la casa de Orange y la Revolución Gloriosa (monarquía parlamentaria), al Banco de Inglaterra.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -106054,6 +106275,14 @@ window.CRONO = {
      "ubicacion": "24:05–24:47",
      "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=1445s",
      "resumen": "Según Ibn Asad, el conocimiento académico sobre la India llega filtrado por la Royal Society y el academicismo europeo.",
+     "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "47:12",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=2832s",
+     "resumen": "Según el autor, en la Royal Society pesó un rosacrucismo alemán alterado hacia el materialismo, traído por gente ligada a Venecia (nombra a Hartlib, Ashmole y Newton).",
      "contradice": []
     }
    ],
@@ -118530,6 +118759,14 @@ window.CRONO = {
      "url": null,
      "resumen": "Señala que Italia no se constituyó definitivamente en república hasta 1946.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "2:44:27",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=9867s",
+     "resumen": "Según el autor, detrás de la unificación italiana estuvieron barcos británicos, la mafia recién creada, que Mazzini habría asumido, y el Imperio británico, que buscaba una república con banca central privada.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -123890,10 +124127,18 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=jPF_VLt3s88&t=1280s",
      "resumen": "En la cena de candidatos a presidente se sienta un jesuita entre ambos; Hillary Clinton habló de un túnel que une Roma y Washington.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "1:42:44",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=6164s",
+     "resumen": "Según el autor, el Distrito de Columbia se creó en una finca llamada Roma, de la familia Carroll, jesuitas con gran influencia sobre George Washington.",
+     "contradice": []
     }
    ],
    "oficial": {
-    "resumen": "El Distrito de Columbia se creó con la Ley de Residencia de 1790. Maryland, fundada en 1634 por el católico Cecil Calvert como refugio para católicos y con jesuitas entre sus primeros colonos, debe su nombre a la reina Enriqueta María, católica; Virginia lo debe a Isabel I, protestante. Las fasces aparecen en símbolos oficiales de EE. UU. El Pentágono tiene cinco lados porque se diseñó en 1941 para un solar irregular de cinco lados (Arlington Farms), y la forma se mantuvo al cambiar de sitio. En la cena benéfica Al Smith, de la archidiócesis de Nueva York, se sentó en 2016 entre los dos candidatos el cardenal Dolan, arzobispo y no jesuita. La idea de un túnel entre Roma y Washington es un bulo anticatólico de los años veinte del que Kennedy se burló en 1958; las fuentes consultadas no recogen que Hillary Clinton hablara de él.",
+    "resumen": "El Distrito de Columbia se creó con la Ley de Residencia de 1790. Maryland, fundada en 1634 por el católico Cecil Calvert como refugio para católicos y con jesuitas entre sus primeros colonos, debe su nombre a la reina Enriqueta María, católica; Virginia lo debe a Isabel I, protestante. Las fasces aparecen en símbolos oficiales de EE. UU. El Pentágono tiene cinco lados porque se diseñó en 1941 para un solar irregular de cinco lados (Arlington Farms), y la forma se mantuvo al cambiar de sitio. En la cena benéfica Al Smith, de la archidiócesis de Nueva York, se sentó en 2016 entre los dos candidatos el cardenal Dolan, arzobispo y no jesuita. La idea de un túnel entre Roma y Washington es un bulo anticatólico de los años veinte del que Kennedy se burló en 1958; las fuentes consultadas no recogen que Hillary Clinton hablara de él. El terreno del Capitolio perteneció a la familia Carroll, en cuyos registros figuraba como «Rome»; la fuente no menciona a los jesuitas. El arzobispo John Carroll sí fue jesuita y fundó Georgetown.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Pope in the White House",
@@ -123949,6 +124194,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Alfred E. Smith Memorial Foundation Dinner",
       "url": "https://en.wikipedia.org/wiki/Alfred_E._Smith_Memorial_Foundation_Dinner",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Capitol Hill",
+      "url": "https://en.wikipedia.org/wiki/Capitol_Hill",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): John Carroll",
+      "url": "https://en.wikipedia.org/wiki/John_Carroll_(archbishop_of_Baltimore)",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -129424,6 +129679,14 @@ window.CRONO = {
      "ubicacion": "P8 (transcripción sin minutos)",
      "url": null,
      "resumen": "Lo presenta como afín a los jesuitas e inspirador de la Sociedad Fabiana.",
+     "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "2:10:40",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=7840s",
+     "resumen": "Según el autor, el ideólogo del fabianismo fue el sacerdote católico Antonio Rosmini, rodeado y asesorado por jesuitas.",
      "contradice": []
     }
    ],
@@ -142065,6 +142328,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=O6Kqwoe0LBQ&t=3523s",
      "resumen": "Según el autor, antes de Sarpi Venecia ya tenía agentes en Inglaterra, como «Sorsi» y John Dee.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "26:16",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=1576s",
+     "resumen": "Según el autor, Gasparo Contarini envió a Francesco Zorzi, que buscó en la Biblia la justificación del divorcio de Enrique VIII; a su juicio el cisma lo provocó el interés veneciano. Añade que De harmonia mundi sembró en Inglaterra las primeras semillas de la masonería. Vicente Miró, en el mismo programa, no ve documentación de que la influencia veneciana fuera decisiva.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -144327,6 +144598,22 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
      "resumen": "Tesis del autor: Contarini, reformista, envió a su tío (nombre dudoso en la transcripción) a Inglaterra para provocar el divorcio de Enrique VIII y Catalina de Aragón, y presentó a Loyola al Papa porque los venecianos veían en la Compañía una forma de encender Europa; la Reforma habría surgido espontánea y Venecia la aprovechó.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "26:16",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=1576s",
+     "resumen": "Según el autor, Gasparo Contarini envió a Francesco Zorzi, que buscó en la Biblia la justificación del divorcio de Enrique VIII; a su juicio el cisma lo provocó el interés veneciano. Añade que De harmonia mundi sembró en Inglaterra las primeras semillas de la masonería. Vicente Miró, en el mismo programa, no ve documentación de que la influencia veneciana fuera decisiva.",
+     "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "1:01:25",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=3685s",
+     "resumen": "Según el autor, Contarini presentó a Ignacio de Loyola al papa y a la vez tuvo relaciones con Lutero, cuya difusión debió mucho a las imprentas venecianas: Venecia atizaba los dos bandos.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -146411,6 +146698,14 @@ window.CRONO = {
      "ubicacion": "P1 (transcripción .txt, sin tiempos)",
      "url": null,
      "resumen": "Afirma que entre los jóvenes inquietos circulaba su mito revolucionario y que propugnaba el modelo republicano de los anglovenecianos.",
+     "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "2:44:27",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=9867s",
+     "resumen": "Según el autor, detrás de la unificación italiana estuvieron barcos británicos, la mafia recién creada, que Mazzini habría asumido, y el Imperio británico, que buscaba una república con banca central privada.",
      "contradice": []
     }
    ],
@@ -155608,6 +155903,14 @@ window.CRONO = {
      "resumen": "El presentador compara a los asesores del poder con Dee y relaciona un emblema de la inteligencia británica con un sello suyo.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "12:49",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=769s",
+     "resumen": "Según el autor, el primero en inculcar en la corte de Isabel I la idea de expansión más allá de las islas fue John Dee.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -167374,6 +167677,14 @@ window.CRONO = {
      "url": null,
      "resumen": "Las guerras napoleónicas habrían sido un plan calculado, y al tomar Italia Napoleón habría actuado como agente de la «nobleza negra», que se benefició y emparentó con los Bonaparte.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "2:50:42",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=10242s",
+     "resumen": "Según el autor, Talleyrand se fijó en el joven Napoleón y ayudó a llevarlo al poder; Napoleón habría sido un títere sin saberlo hasta el exilio.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -169885,6 +170196,14 @@ window.CRONO = {
      "ubicacion": "4:36–5:07; 59:49–1:00:05; 1:00:12–1:00:19; 1:02:36–1:03:19",
      "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=276s",
      "resumen": "Según el autor (voz probable), Sarpi es la figura decisiva de la ciencia moderna, admirada por Bacon, Hobbes y Gibbon; sostiene que no se sabe nada de él hasta pasados los cincuenta años y que la mayoría de sus miles de cartas desapareció.",
+     "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "40:02",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=2402s",
+     "resumen": "Según el autor, Contarini y Sarpi prepararon durante casi un siglo el paso del capital veneciano al norte, porque el descubrimiento de América condenaba a Venecia; del empirismo y el materialismo de Sarpi saldría en parte el Imperio británico.",
      "contradice": []
     }
    ],
