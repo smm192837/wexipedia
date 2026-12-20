@@ -1193,10 +1193,14 @@ window.CRONO = {
    },
    "relato": {
     "parrafos": [
-     "La Antigüedad empieza cuando aparece la escritura, hacia finales del cuarto milenio antes de Cristo, y con ella las ciudades, la ley y el Estado. En lugares y momentos distintos surgen Sumeria, Egipto, el valle del Indo y China, y también las culturas de Mesoamérica y los Andes.",
-     "En el Mediterráneo oriental se forma la tradición judía: {{monarquia-unida-de-israel|la monarquía de Israel}}, {{templo-de-salomon|el templo de Jerusalén}}, {{destruccion-del-primer-templo-587-ac|su destrucción en 587 a. C.}} y el exilio. Grecia aporta la filosofía y la ciencia especulativa, del {{atomismo-griego|atomismo}} a Aristóteles, {{aristoteles-preceptor-de-alejandro-magno|preceptor de Alejandro Magno}}.",
-     "Roma pasa de república a imperio y domina el Mediterráneo, desde {{conquista-romana-de-hispania|Hispania}} hasta Oriente. Bajo su poder nace {{origen-cristianismo|el cristianismo}} y cae {{destruccion-del-segundo-templo-70|el segundo templo}} en el año 70, lo que agranda {{diaspora-judia|la diáspora}}.",
-     "El Imperio sufre {{devaluacion-denario-imperio-romano|la pérdida de valor de su moneda}}, traslada su centro hacia Constantinopla y en {{concilio-nicea-325|Nicea, en 325}}, fija doctrina cristiana en un concilio convocado por el emperador Constantino. En 476 cae el Imperio de Occidente; el de Oriente sigue mil años más."
+     "La Antigüedad empieza cuando aparece la escritura, hacia finales del cuarto milenio antes de Cristo. En el sur de Mesopotamia, {{sumeria|Sumeria}} escribe sobre arcilla en {{escritura-cuneiforme|cuneiforme}}. Sargón reúne las ciudades en {{imperio-acadio|el imperio acadio}} y, siglos después, Hammurabi de Babilonia pone por escrito {{codigo-de-hammurabi|sus leyes}}.",
+     "A orillas del Nilo crece {{antiguo-egipto|Egipto}}, que levanta {{gran-piramide-de-guiza|la Gran Pirámide de Keops}}. Más al este florece {{civilizacion-del-valle-del-indo|la civilización del valle del Indo}}. En China, {{dinastia-shang|los Shang}} graban sus consultas en huesos oraculares y {{dinastia-zhou|los Zhou}} les suceden. Al otro lado del océano, sin contacto conocido con ninguno de ellos, se alza {{caral|Caral}} en la costa del Perú, y más tarde {{cultura-olmeca|los olmecas}} en México y {{cultura-chavin|Chavín}} en los Andes.",
+     "El Próximo Oriente es una sucesión de potencias: {{imperio-hitita|los hititas}} en Anatolia, {{imperio-neoasirio|Asiria}} después, y en la costa las ciudades de {{fenicia|Fenicia}}. Ciro funda {{imperio-aquemenida|el imperio persa}}, donde se extiende {{zoroastrismo|la religión de Zoroastro}}. En ese mismo mundo se forma la tradición judía: {{monarquia-unida-de-israel|la monarquía de Israel}}, {{templo-de-salomon|el templo de Jerusalén}}, {{destruccion-del-primer-templo-587-ac|su destrucción en 587 a. C.}} y el exilio.",
+     "Entre los siglos VI y V a. C. enseñan en la India {{ensenanza-del-buda|el Buda}} y en China {{ensenanza-de-confucio|Confucio}}. Poco después la India se une bajo {{imperio-maurya|los Maurya}}, {{dinastia-qin|los Qin}} hacen de China un imperio y {{dinastia-han|los Han}} lo mantienen cuatro siglos.",
+     "En el Egeo, a {{civilizacion-minoica|la Creta minoica}} y {{civilizacion-micenica|Micenas}} les sigue la Grecia de las ciudades, que se reúne en {{juegos-olimpicos-antiguos|Olimpia}}. Atenas ensaya {{democracia-ateniense|la democracia}}, frena a los persas en {{guerras-medicas|las guerras médicas}} y se desangra contra Esparta en {{guerra-del-peloponeso|la guerra del Peloponeso}}. Grecia aporta la filosofía y la ciencia especulativa, del {{atomismo-griego|atomismo}} a Aristóteles, {{aristoteles-preceptor-de-alejandro-magno|preceptor de Alejandro Magno}}, cuyas {{conquistas-de-alejandro-magno|conquistas}} llevan la cultura griega hasta la India. Alejandría reúne ese saber en {{biblioteca-de-alejandria|su biblioteca}}.",
+     "Roma, todavía {{republica-romana-antigua|república}}, derrota a Cartago en {{guerras-punicas|las guerras púnicas}} y domina el Mediterráneo, desde {{conquista-romana-de-hispania|Hispania}} hasta Oriente. {{augusto-primer-emperador|Augusto}} la convierte en {{imperio-romano|imperio}}. Bajo su poder nace {{origen-cristianismo|el cristianismo}} y cae {{destruccion-del-segundo-templo-70|el segundo templo}} en el año 70, lo que agranda {{diaspora-judia|la diáspora}}.",
+     "Roma no está sola. {{ruta-de-la-seda|La Ruta de la Seda}} une China con el Mediterráneo a través de {{imperio-parto|los partos}}, luego de {{imperio-sasanida|los sasánidas}}, y de {{imperio-kushan|los kushán}}. La India vive la etapa {{imperio-gupta|gupta}}, {{reino-de-axum|Axum}} comercia en el mar Rojo, y en América crecen {{teotihuacan|Teotihuacan}} y {{cultura-nazca|Nazca}}.",
+     "El Imperio sufre {{devaluacion-denario-imperio-romano|la pérdida de valor de su moneda}} y traslada su centro hacia Constantinopla. {{edicto-de-milan-313|En 313}} se reconoce la libertad de culto, en {{concilio-nicea-325|Nicea, en 325}}, un concilio convocado por Constantino fija doctrina, y {{edicto-de-tesalonica-380|en 380}} Teodosio hace oficial el cristianismo. En {{caida-imperio-romano-occidente-476|476 cae el Imperio de Occidente}}; el de Oriente sigue mil años más."
     ],
     "fuentes": [
      {
@@ -1223,10 +1227,230 @@ window.CRONO = {
       "titulo": "Primer Concilio de Nicea — Wikipedia",
       "url": "https://es.wikipedia.org/wiki/Primer_Concilio_de_Nicea",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Sumeria",
+      "url": "https://es.wikipedia.org/wiki/Sumeria",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Escritura cuneiforme",
+      "url": "https://es.wikipedia.org/wiki/Escritura_cuneiforme",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Imperio acadio",
+      "url": "https://es.wikipedia.org/wiki/Imperio_acadio",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Código de Hammurabi",
+      "url": "https://es.wikipedia.org/wiki/C%C3%B3digo_de_Hammurabi",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Antiguo Egipto",
+      "url": "https://es.wikipedia.org/wiki/Antiguo_Egipto",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Gran Pirámide de Guiza",
+      "url": "https://es.wikipedia.org/wiki/Gran_Pir%C3%A1mide_de_Guiza",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Civilización del valle del Indo",
+      "url": "https://es.wikipedia.org/wiki/Civilizaci%C3%B3n_del_valle_del_Indo",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Dinastía Shang",
+      "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Shang",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Dinastía Zhou",
+      "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Zhou",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Confucio",
+      "url": "https://es.wikipedia.org/wiki/Confucio",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Dinastía Qin",
+      "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Qin",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Dinastía Han",
+      "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Han",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Cultura olmeca",
+      "url": "https://es.wikipedia.org/wiki/Cultura_olmeca",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Caral",
+      "url": "https://es.wikipedia.org/wiki/Caral",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Cultura chavín",
+      "url": "https://es.wikipedia.org/wiki/Cultura_chav%C3%ADn",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Hititas",
+      "url": "https://es.wikipedia.org/wiki/Hititas",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Imperio neoasirio",
+      "url": "https://es.wikipedia.org/wiki/Imperio_neoasirio",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Fenicia",
+      "url": "https://es.wikipedia.org/wiki/Fenicia",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Imperio aqueménida",
+      "url": "https://es.wikipedia.org/wiki/Imperio_aquem%C3%A9nida",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Zoroastrismo",
+      "url": "https://es.wikipedia.org/wiki/Zoroastrismo",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Buda Gautama",
+      "url": "https://es.wikipedia.org/wiki/Buda_Gautama",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Imperio Maurya",
+      "url": "https://es.wikipedia.org/wiki/Imperio_Maurya",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Civilización minoica",
+      "url": "https://es.wikipedia.org/wiki/Civilizaci%C3%B3n_minoica",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Civilización micénica",
+      "url": "https://es.wikipedia.org/wiki/Civilizaci%C3%B3n_mic%C3%A9nica",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Juegos Olímpicos en la Antigüedad",
+      "url": "https://es.wikipedia.org/wiki/Juegos_Ol%C3%ADmpicos_en_la_Antig%C3%BCedad",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Democracia ateniense",
+      "url": "https://es.wikipedia.org/wiki/Democracia_ateniense",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Guerras médicas",
+      "url": "https://es.wikipedia.org/wiki/Guerras_m%C3%A9dicas",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Guerra del Peloponeso",
+      "url": "https://es.wikipedia.org/wiki/Guerra_del_Peloponeso",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Alejandro Magno",
+      "url": "https://es.wikipedia.org/wiki/Alejandro_Magno",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): República romana",
+      "url": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_romana",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Guerras púnicas",
+      "url": "https://es.wikipedia.org/wiki/Guerras_p%C3%BAnicas",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Augusto",
+      "url": "https://es.wikipedia.org/wiki/Augusto",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Imperio romano",
+      "url": "https://es.wikipedia.org/wiki/Imperio_romano",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Edicto de Milán",
+      "url": "https://es.wikipedia.org/wiki/Edicto_de_Mil%C3%A1n",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Edicto de Tesalónica",
+      "url": "https://es.wikipedia.org/wiki/Edicto_de_Tesal%C3%B3nica",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Caída del Imperio romano de Occidente",
+      "url": "https://es.wikipedia.org/wiki/Ca%C3%ADda_del_Imperio_romano_de_Occidente",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Ruta de la Seda",
+      "url": "https://es.wikipedia.org/wiki/Ruta_de_la_Seda",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Imperio parto",
+      "url": "https://es.wikipedia.org/wiki/Imperio_parto",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Imperio sasánida",
+      "url": "https://es.wikipedia.org/wiki/Imperio_sas%C3%A1nida",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Imperio kushán",
+      "url": "https://es.wikipedia.org/wiki/Imperio_kush%C3%A1n",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Imperio gupta",
+      "url": "https://es.wikipedia.org/wiki/Imperio_gupta",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Teotihuacán",
+      "url": "https://es.wikipedia.org/wiki/Teotihuac%C3%A1n",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Cultura nazca",
+      "url": "https://es.wikipedia.org/wiki/Cultura_nazca",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Reino de Axum",
+      "url": "https://es.wikipedia.org/wiki/Reino_de_Axum",
+      "consultado": "2026-12-20"
      }
     ]
    },
-   "revisado": "2026-12-20 contrastador",
+   "revisado": "2026-12-20 contrastador (ampliado)",
    "ejemplos": [
     "historia-de-los-hebreos",
     "primer-templo-de-jerusalen",
@@ -7535,6 +7759,38 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "antiguo-egipto",
+   "tipo": "hecho",
+   "titulo": "El antiguo Egipto",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -3149,
+    "texto": "hacia 3150 - 31 a. C.",
+    "fuente": "oficial",
+    "hasta": -30,
+    "aprox": true
+   },
+   "resumen": "Civilización del cauce medio y bajo del Nilo, con más de tres mil años de historia, formada por el Alto y el Bajo Egipto.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Civilización del cauce medio y bajo del Nilo, con más de tres mil años de historia, formada por el Alto y el Bajo Egipto.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Antiguo Egipto",
+      "url": "https://es.wikipedia.org/wiki/Antiguo_Egipto",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "apartheid-en-sudafrica-1948",
    "tipo": "hecho",
    "titulo": "El apartheid en Sudáfrica (1948–1991)",
@@ -11040,6 +11296,42 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "augusto-primer-emperador",
+   "tipo": "hecho",
+   "titulo": "Augusto funda el Imperio romano",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -26,
+    "texto": "27 a. C. - 14",
+    "fuente": "oficial",
+    "hasta": 14
+   },
+   "resumen": "Octaviano fue el primer emperador romano. Su reinado abrió la Pax Romana y el sistema del principado, que duró hasta la crisis del siglo III.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Octaviano fue el primer emperador romano. Su reinado abrió la Pax Romana y el sistema del principado, que duró hasta la crisis del siglo III.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Augusto",
+      "url": "https://es.wikipedia.org/wiki/Augusto",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "republica-romana-antigua",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
   },
   {
    "id": "authentica-habita-1155",
@@ -20408,6 +20700,41 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "caida-imperio-romano-occidente-476",
+   "tipo": "hecho",
+   "titulo": "La caída del Imperio romano de Occidente",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 476,
+    "texto": "476",
+    "fuente": "oficial"
+   },
+   "resumen": "Odoacro depuso a Rómulo Augústulo, último emperador de Occidente, cuyo territorio quedó repartido en reinos germánicos. El de Oriente duró mil años más.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Odoacro depuso a Rómulo Augústulo, último emperador de Occidente, cuyo territorio quedó repartido en reinos germánicos. El de Oriente duró mil años más.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Caída del Imperio romano de Occidente",
+      "url": "https://es.wikipedia.org/wiki/Ca%C3%ADda_del_Imperio_romano_de_Occidente",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "imperio-romano",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "calendario-gregoriano-gregorio-xiii",
    "tipo": "hecho",
    "titulo": "Calendario gregoriano y Universidad de Salamanca",
@@ -21035,6 +21362,38 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "caral",
+   "tipo": "hecho",
+   "titulo": "Caral, la ciudad más antigua de América",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -2999,
+    "texto": "3000-1800 a. C.",
+    "fuente": "oficial",
+    "hasta": -1799,
+    "aprox": true
+   },
+   "resumen": "Ciudad del valle de Supe, al norte de Lima, con edificios monumentales y unos cinco mil años de antigüedad. Se la considera la más antigua de América.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Ciudad del valle de Supe, al norte de Lima, con edificios monumentales y unos cinco mil años de antigüedad. Se la considera la más antigua de América.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Caral",
+      "url": "https://es.wikipedia.org/wiki/Caral",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
   },
   {
    "id": "carbonari",
@@ -28438,6 +28797,102 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "civilizacion-del-valle-del-indo",
+   "tipo": "hecho",
+   "titulo": "La civilización del valle del Indo",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -3299,
+    "texto": "3300-1300 a. C.",
+    "fuente": "oficial",
+    "hasta": -1299,
+    "aprox": true
+   },
+   "resumen": "Civilización de la Edad del Bronce entre el actual Afganistán, Pakistán y el noroeste de la India, con su apogeo entre 2600 y 1900 a. C.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Civilización de la Edad del Bronce entre el actual Afganistán, Pakistán y el noroeste de la India, con su apogeo entre 2600 y 1900 a. C.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Civilización del valle del Indo",
+      "url": "https://es.wikipedia.org/wiki/Civilizaci%C3%B3n_del_valle_del_Indo",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
+   "id": "civilizacion-micenica",
+   "tipo": "hecho",
+   "titulo": "La civilización micénica",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -1699,
+    "texto": "hacia 1700-1050 a. C.",
+    "fuente": "oficial",
+    "hasta": -1049,
+    "aprox": true
+   },
+   "resumen": "Primera civilización avanzada de la Grecia continental, de estados palaciegos como Micenas, Pilos y Tirinto, con escritura propia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Primera civilización avanzada de la Grecia continental, de estados palaciegos como Micenas, Pilos y Tirinto, con escritura propia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Civilización micénica",
+      "url": "https://es.wikipedia.org/wiki/Civilizaci%C3%B3n_mic%C3%A9nica",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
+   "id": "civilizacion-minoica",
+   "tipo": "hecho",
+   "titulo": "La civilización minoica",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -2699,
+    "texto": "Edad del Bronce",
+    "fuente": "oficial",
+    "hasta": -1449,
+    "aprox": true
+   },
+   "resumen": "Primera cultura de la Edad del Cobre y del Bronce en la isla de Creta, parte de las civilizaciones del Egeo anteriores a los griegos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Primera cultura de la Edad del Cobre y del Bronce en la isla de Creta, parte de las civilizaciones del Egeo anteriores a los griegos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Civilización minoica",
+      "url": "https://es.wikipedia.org/wiki/Civilizaci%C3%B3n_minoica",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "civilta-cattolica",
    "tipo": "hecho",
    "titulo": "La Civiltà Cattolica",
@@ -29162,6 +29617,42 @@ window.CRONO = {
    "estado": "aprobado",
    "solo_oficial": true,
    "vista": "ciencia"
+  },
+  {
+   "id": "codigo-de-hammurabi",
+   "tipo": "hecho",
+   "titulo": "El código de Hammurabi",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -1749,
+    "texto": "hacia 1750 a. C.",
+    "fuente": "oficial",
+    "aprox": true
+   },
+   "resumen": "Conjunto de leyes del rey de Babilonia Hammurabi, de los más antiguos y mejor conservados. Unifica códigos anteriores, aplica la ley del talión y trata de penas, familia, propiedad y comercio.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Conjunto de leyes del rey de Babilonia Hammurabi, de los más antiguos y mejor conservados. Unifica códigos anteriores, aplica la ley del talión y trata de penas, familia, propiedad y comercio.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Código de Hammurabi",
+      "url": "https://es.wikipedia.org/wiki/C%C3%B3digo_de_Hammurabi",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "escritura-cuneiforme",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
   },
   {
    "id": "colaboracion-kervran-komaki",
@@ -34284,6 +34775,42 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "conquistas-de-alejandro-magno",
+   "tipo": "hecho",
+   "titulo": "Las conquistas de Alejandro Magno",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": -335,
+    "texto": "336-323 a. C.",
+    "fuente": "oficial",
+    "hasta": -322
+   },
+   "resumen": "El rey de Macedonia dedicó casi todo su reinado a una campaña por Asia y Egipto, y a los treinta años dominaba desde el mar Jónico hasta el noroeste de la India.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El rey de Macedonia dedicó casi todo su reinado a una campaña por Asia y Egipto, y a los treinta años dominaba desde el mar Jónico hasta el noroeste de la India.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Alejandro Magno",
+      "url": "https://es.wikipedia.org/wiki/Alejandro_Magno",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "imperio-aquemenida",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "consejo-de-las-americas-1963",
    "tipo": "hecho",
    "titulo": "Council of the Americas (1963)",
@@ -39195,6 +39722,100 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "cultura-chavin",
+   "tipo": "hecho",
+   "titulo": "La cultura chavín",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": -1199,
+    "texto": "1200-400 a. C.",
+    "fuente": "oficial",
+    "hasta": -399
+   },
+   "resumen": "Cultura del antiguo Perú con centro en Chavín de Huántar, en Áncash, cuya influencia artística y religiosa se extendió a otras culturas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Cultura del antiguo Perú con centro en Chavín de Huántar, en Áncash, cuya influencia artística y religiosa se extendió a otras culturas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Cultura chavín",
+      "url": "https://es.wikipedia.org/wiki/Cultura_chav%C3%ADn",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "religion"
+  },
+  {
+   "id": "cultura-nazca",
+   "tipo": "hecho",
+   "titulo": "La cultura nazca",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1,
+    "texto": "siglos I-VII",
+    "fuente": "oficial",
+    "hasta": 700,
+    "aprox": true
+   },
+   "resumen": "Cultura del antiguo Perú en los valles de Ica, con centro en Cahuachi, conocida por su cerámica de muchos colores y sus textiles.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Cultura del antiguo Perú en los valles de Ica, con centro en Cahuachi, conocida por su cerámica de muchos colores y sus textiles.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Cultura nazca",
+      "url": "https://es.wikipedia.org/wiki/Cultura_nazca",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
+   "id": "cultura-olmeca",
+   "tipo": "hecho",
+   "titulo": "La cultura olmeca",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -1199,
+    "texto": "periodo preclásico (hacia 1200-400 a. C.)",
+    "fuente": "oficial",
+    "hasta": -399,
+    "aprox": true
+   },
+   "resumen": "Civilización del preclásico de Mesoamérica, con su zona central entre Veracruz y Tabasco. El nombre se lo pusieron los arqueólogos del siglo XX.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Civilización del preclásico de Mesoamérica, con su zona central entre Veracruz y Tabasco. El nombre se lo pusieron los arqueólogos del siglo XX.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Cultura olmeca",
+      "url": "https://es.wikipedia.org/wiki/Cultura_olmeca",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "cum-nimis-absurdum-1555",
    "tipo": "hecho",
    "titulo": "Bula Cum nimis absurdum (1555)",
@@ -40215,6 +40836,37 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "democracia-ateniense",
+   "tipo": "hecho",
+   "titulo": "La democracia ateniense",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -507,
+    "texto": "hacia 508-322 a. C.",
+    "fuente": "oficial",
+    "hasta": -321
+   },
+   "resumen": "Sistema político de Atenas desde las reformas de Clístenes hasta que la hegemonía macedonia suprimió sus instituciones. Tiene como antecedente la constitución de Solón.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Sistema político de Atenas desde las reformas de Clístenes hasta que la hegemonía macedonia suprimió sus instituciones. Tiene como antecedente la constitución de Solón.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Democracia ateniense",
+      "url": "https://es.wikipedia.org/wiki/Democracia_ateniense",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "politica"
   },
   {
@@ -42083,6 +42735,141 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "dinastia-han",
+   "tipo": "hecho",
+   "titulo": "La dinastía Han",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -205,
+    "texto": "206 a. C. - 220",
+    "fuente": "oficial",
+    "hasta": 220
+   },
+   "resumen": "Segunda dinastía imperial china, de más de cuatro siglos, vista como una edad de oro. De ella toma nombre la etnia mayoritaria del país.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Segunda dinastía imperial china, de más de cuatro siglos, vista como una edad de oro. De ella toma nombre la etnia mayoritaria del país.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Dinastía Han",
+      "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Han",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "dinastia-qin",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
+   "id": "dinastia-qin",
+   "tipo": "hecho",
+   "titulo": "La dinastía Qin unifica China",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -220,
+    "texto": "221-206 a. C.",
+    "fuente": "oficial",
+    "hasta": -205
+   },
+   "resumen": "Primera dinastía imperial. Con Qin Shi Huang como primer emperador, China quedó unificada tras derrotar a los demás reinos; la dinastía duró solo quince años.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Primera dinastía imperial. Con Qin Shi Huang como primer emperador, China quedó unificada tras derrotar a los demás reinos; la dinastía duró solo quince años.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Dinastía Qin",
+      "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Qin",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "dinastia-zhou",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
+   "id": "dinastia-shang",
+   "tipo": "hecho",
+   "titulo": "La dinastía Shang",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -1599,
+    "texto": "hacia 1600-1046 a. C.",
+    "fuente": "oficial",
+    "hasta": -1045,
+    "aprox": true
+   },
+   "resumen": "Primera dinastía china de existencia documentada, en el valle del río Amarillo. De ella proceden las inscripciones en huesos oraculares, la escritura china más antigua conocida.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Primera dinastía china de existencia documentada, en el valle del río Amarillo. De ella proceden las inscripciones en huesos oraculares, la escritura china más antigua conocida.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Dinastía Shang",
+      "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Shang",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
+   "id": "dinastia-zhou",
+   "tipo": "hecho",
+   "titulo": "La dinastía Zhou",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -1045,
+    "texto": "1046-256 a. C.",
+    "fuente": "oficial",
+    "hasta": -255
+   },
+   "resumen": "Última dinastía de reyes de China antes del imperio. En su tiempo vivieron grandes pensadores como Confucio y empezó la literatura clásica china.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Última dinastía de reyes de China antes del imperio. En su tiempo vivieron grandes pensadores como Confucio y empezó la literatura clásica china.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Dinastía Zhou",
+      "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Zhou",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
   },
   {
    "id": "dinero-digital",
@@ -44283,6 +45070,41 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "edicto-de-milan-313",
+   "tipo": "hecho",
+   "titulo": "El llamado Edicto de Milán",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 313,
+    "texto": "313",
+    "fuente": "oficial"
+   },
+   "resumen": "Acuerdo de Constantino y Licinio que la tradición considera la concesión de libertad religiosa. Varios historiadores advierten que no fue un edicto y que la tolerancia ya existía.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Acuerdo de Constantino y Licinio que la tradición considera la concesión de libertad religiosa. Varios historiadores advierten que no fue un edicto y que la tolerancia ya existía.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Edicto de Milán",
+      "url": "https://es.wikipedia.org/wiki/Edicto_de_Mil%C3%A1n",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "concilio-nicea-325",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "religion"
+  },
+  {
    "id": "edicto-de-nantes-1598",
    "tipo": "hecho",
    "titulo": "El Edicto de Nantes (1598)",
@@ -44411,6 +45233,41 @@ window.CRONO = {
     }
    ],
    "vista": "politica"
+  },
+  {
+   "id": "edicto-de-tesalonica-380",
+   "tipo": "hecho",
+   "titulo": "El Edicto de Tesalónica",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 380,
+    "texto": "27 de febrero de 380",
+    "fuente": "oficial"
+   },
+   "resumen": "El emperador Teodosio hizo del cristianismo niceno la religión oficial del Imperio romano.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El emperador Teodosio hizo del cristianismo niceno la religión oficial del Imperio romano.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Edicto de Tesalónica",
+      "url": "https://es.wikipedia.org/wiki/Edicto_de_Tesal%C3%B3nica",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "edicto-de-milan-313",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "religion"
   },
   {
    "id": "edicto-de-tolerancia-1781",
@@ -46410,6 +47267,73 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "ensenanza-de-confucio",
+   "tipo": "hecho",
+   "titulo": "Confucio y el confucianismo",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": -550,
+    "texto": "551-479 a. C.",
+    "fuente": "oficial",
+    "hasta": -478
+   },
+   "resumen": "Maestro y funcionario del pequeño estado de Lu cuya doctrina se llama confucianismo. El primer imperio la suprimió en favor del legalismo, abandonado a la caída de los Qin.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Maestro y funcionario del pequeño estado de Lu cuya doctrina se llama confucianismo. El primer imperio la suprimió en favor del legalismo, abandonado a la caída de los Qin.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Confucio",
+      "url": "https://es.wikipedia.org/wiki/Confucio",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "dinastia-zhou",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "ensenanza-del-buda",
+   "tipo": "hecho",
+   "titulo": "El Buda y el origen del budismo",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": -562,
+    "texto": "563-483 a. C. (fechas discutidas)",
+    "fuente": "oficial",
+    "hasta": -482,
+    "aprox": true
+   },
+   "resumen": "Siddharta Gautama, príncipe convertido en asceta y maestro, enseñó unos cuarenta años un camino para librarse del sufrimiento. Sobre sus enseñanzas se fundó el budismo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Siddharta Gautama, príncipe convertido en asceta y maestro, enseñó unos cuarenta años un camino para librarse del sufrimiento. Sobre sus enseñanzas se fundó el budismo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Buda Gautama",
+      "url": "https://es.wikipedia.org/wiki/Buda_Gautama",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "religion"
+  },
+  {
    "id": "entente-cordiale-1904",
    "tipo": "hecho",
    "titulo": "La Entente Cordiale (1904)",
@@ -46711,6 +47635,43 @@ window.CRONO = {
     }
    ],
    "vista": "politica"
+  },
+  {
+   "id": "escritura-cuneiforme",
+   "tipo": "hecho",
+   "titulo": "La escritura cuneiforme",
+   "carril": "ciencia-saber",
+   "naturaleza": "saber-ancestral",
+   "temas": [],
+   "fecha": {
+    "desde": -3199,
+    "texto": "finales del IV milenio a. C. - siglo I",
+    "fuente": "oficial",
+    "hasta": 100,
+    "aprox": true
+   },
+   "resumen": "Uno de los sistemas de escritura más antiguos: los sumerios empezaron con pictogramas y durante más de tres milenios sirvió para escribir varias lenguas, entre ellas el sumerio, el acadio y el hitita.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Uno de los sistemas de escritura más antiguos: los sumerios empezaron con pictogramas y durante más de tres milenios sirvió para escribir varias lenguas, entre ellas el sumerio, el acadio y el hitita.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Escritura cuneiforme",
+      "url": "https://es.wikipedia.org/wiki/Escritura_cuneiforme",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "sumeria",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
   },
   {
    "id": "escuela-de-chartres",
@@ -52434,6 +53395,38 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "fenicia",
+   "tipo": "hecho",
+   "titulo": "Fenicia",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -1199,
+    "texto": "I milenio a. C.",
+    "fuente": "oficial",
+    "hasta": -538,
+    "aprox": true
+   },
+   "resumen": "Antigua región de la costa oriental del Mediterráneo, sobre todo el actual Líbano, cuna de la civilización púnica.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Antigua región de la costa oriental del Mediterráneo, sobre todo el actual Líbano, cuna de la civilización púnica.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Fenicia",
+      "url": "https://es.wikipedia.org/wiki/Fenicia",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "festival-altamont-1969",
    "tipo": "hecho",
    "titulo": "Festival de Altamont (diciembre de 1969)",
@@ -56008,6 +57001,42 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "gran-piramide-de-guiza",
+   "tipo": "hecho",
+   "titulo": "La Gran Pirámide de Guiza",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": -2599,
+    "texto": "hacia 2600 a. C.",
+    "fuente": "oficial",
+    "aprox": true
+   },
+   "resumen": "Pirámide mandada construir por el faraón Keops, de la cuarta dinastía. Es la única de las siete maravillas antiguas que sigue en pie y fue el edificio más alto durante unos 3800 años.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Pirámide mandada construir por el faraón Keops, de la cuarta dinastía. Es la única de las siete maravillas antiguas que sigue en pie y fue el edificio más alto durante unos 3800 años.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Gran Pirámide de Guiza",
+      "url": "https://es.wikipedia.org/wiki/Gran_Pir%C3%A1mide_de_Guiza",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "antiguo-egipto",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
   },
   {
    "id": "gran-purga-urss",
@@ -60159,6 +61188,42 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "guerra-del-peloponeso",
+   "tipo": "hecho",
+   "titulo": "La guerra del Peloponeso",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": -430,
+    "texto": "431-404 a. C.",
+    "fuente": "oficial",
+    "hasta": -403
+   },
+   "resumen": "Guerra entre la liga encabezada por Atenas y la encabezada por Esparta, con una primera fase cerrada en 421 por la Paz de Nicias.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Guerra entre la liga encabezada por Atenas y la encabezada por Esparta, con una primera fase cerrada en 421 por la Paz de Nicias.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerra del Peloponeso",
+      "url": "https://es.wikipedia.org/wiki/Guerra_del_Peloponeso",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "democracia-ateniense",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "guerra-del-sonderbund-1847",
    "tipo": "hecho",
    "titulo": "La guerra del Sonderbund en Suiza (1847)",
@@ -62126,6 +63191,42 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "guerras-medicas",
+   "tipo": "hecho",
+   "titulo": "Las guerras médicas",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": -491,
+    "texto": "492-449 a. C.",
+    "fuente": "oficial",
+    "hasta": -448
+   },
+   "resumen": "Conflictos entre el imperio persa y las ciudades griegas, con dos expediciones persas fracasadas contra Grecia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Conflictos entre el imperio persa y las ciudades griegas, con dos expediciones persas fracasadas contra Grecia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerras médicas",
+      "url": "https://es.wikipedia.org/wiki/Guerras_m%C3%A9dicas",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "imperio-aquemenida",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "guerras-napoleonicas",
    "tipo": "hecho",
    "titulo": "Guerras napoleónicas (1803-1815)",
@@ -62199,6 +63300,42 @@ window.CRONO = {
      "texto": "La ficha no tiene autores registrados. Siguiendo la regla de seguir el dinero y el poder, el dato que la fuente subraya es que el Reino Unido instigó y financió las coaliciones. La fuente no dice con qué dinero ni a través de quién: cómo se financió esa guerra, qué papel tuvieron los bancos y la deuda británica, queda como tema abierto, a documentar con fuentes específicas, no como dato. La ficha de la guerra de los Siete Años y la del Tratado de París de 1783 muestran un patrón anterior de guerras pagadas con deuda."
     }
    ],
+   "vista": "politica"
+  },
+  {
+   "id": "guerras-punicas",
+   "tipo": "hecho",
+   "titulo": "Las guerras púnicas",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": -263,
+    "texto": "264-146 a. C.",
+    "fuente": "oficial",
+    "hasta": -145
+   },
+   "resumen": "Tres guerras entre Roma y Cartago por el control del Mediterráneo occidental.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Tres guerras entre Roma y Cartago por el control del Mediterráneo occidental.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerras púnicas",
+      "url": "https://es.wikipedia.org/wiki/Guerras_p%C3%BAnicas",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "republica-romana-antigua",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "politica"
   },
   {
@@ -64982,6 +66119,74 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "imperio-acadio",
+   "tipo": "hecho",
+   "titulo": "El imperio acadio de Sargón",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -2333,
+    "texto": "siglos XXIV-XXII a. C.",
+    "fuente": "oficial",
+    "hasta": -2153,
+    "aprox": true
+   },
+   "resumen": "Reino mesopotámico formado por las conquistas de Sargón de Acad, considerado por varios historiadores el primer imperio de la historia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Reino mesopotámico formado por las conquistas de Sargón de Acad, considerado por varios historiadores el primer imperio de la historia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Imperio acadio",
+      "url": "https://es.wikipedia.org/wiki/Imperio_acadio",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "sumeria",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
+   "id": "imperio-aquemenida",
+   "tipo": "hecho",
+   "titulo": "El imperio persa aqueménida",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -549,
+    "texto": "550-330 a. C.",
+    "fuente": "oficial",
+    "hasta": -329
+   },
+   "resumen": "Primer y más extenso imperio persa, fundado por Ciro el Grande tras independizar Persia y conquistar Media; alcanzó su apogeo con Darío.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Primer y más extenso imperio persa, fundado por Ciro el Grande tras independizar Persia y conquistar Media; alcanzó su apogeo con Darío.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Imperio aqueménida",
+      "url": "https://es.wikipedia.org/wiki/Imperio_aquem%C3%A9nida",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "imperio-austrohungaro-1867",
    "tipo": "hecho",
    "titulo": "Imperio austrohúngaro (1867-1918)",
@@ -65264,6 +66469,206 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "imperio-gupta",
+   "tipo": "hecho",
+   "titulo": "El imperio gupta",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 320,
+    "texto": "320-550",
+    "fuente": "oficial",
+    "hasta": 550
+   },
+   "resumen": "Gran imperio del norte de la India, etapa de paz y florecimiento de las artes, la literatura y la ciencia, en la que el hinduismo tomó sus rasgos principales.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Gran imperio del norte de la India, etapa de paz y florecimiento de las artes, la literatura y la ciencia, en la que el hinduismo tomó sus rasgos principales.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Imperio gupta",
+      "url": "https://es.wikipedia.org/wiki/Imperio_gupta",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
+   "id": "imperio-hitita",
+   "tipo": "hecho",
+   "titulo": "Los hititas",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -1649,
+    "texto": "II milenio a. C.",
+    "fuente": "oficial",
+    "hasta": -1179,
+    "aprox": true
+   },
+   "resumen": "Pueblo de Anatolia, en la actual Turquía, que formó una de las primeras civilizaciones importantes de Asia occidental en la Edad del Bronce, con capital en Hattusa.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Pueblo de Anatolia, en la actual Turquía, que formó una de las primeras civilizaciones importantes de Asia occidental en la Edad del Bronce, con capital en Hattusa.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Hititas",
+      "url": "https://es.wikipedia.org/wiki/Hititas",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
+   "id": "imperio-kushan",
+   "tipo": "hecho",
+   "titulo": "El imperio kushán",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 30,
+    "texto": "siglos I-IV",
+    "fuente": "oficial",
+    "hasta": 375,
+    "aprox": true
+   },
+   "resumen": "Imperio formado por los yuezhi en Asia central y el norte de la India, donde convivieron varias culturas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Imperio formado por los yuezhi en Asia central y el norte de la India, donde convivieron varias culturas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Imperio kushán",
+      "url": "https://es.wikipedia.org/wiki/Imperio_kush%C3%A1n",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
+   "id": "imperio-maurya",
+   "tipo": "hecho",
+   "titulo": "El imperio maurya",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -319,
+    "texto": "320-185 a. C. (probables)",
+    "fuente": "oficial",
+    "hasta": -184,
+    "aprox": true
+   },
+   "resumen": "Primer gran imperio unificado de la India, fundado por Chandragupta Maurya, con capital en Pataliputra.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Primer gran imperio unificado de la India, fundado por Chandragupta Maurya, con capital en Pataliputra.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Imperio Maurya",
+      "url": "https://es.wikipedia.org/wiki/Imperio_Maurya",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "ensenanza-del-buda",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
+   "id": "imperio-neoasirio",
+   "tipo": "hecho",
+   "titulo": "El imperio neoasirio",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": -910,
+    "texto": "911-612 a. C.",
+    "fuente": "oficial",
+    "hasta": -611
+   },
+   "resumen": "Última gran fase de Asiria como estado independiente. Dominó buena parte del antiguo Oriente Próximo y perfeccionó técnicas de gobierno que copiaron imperios posteriores.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Última gran fase de Asiria como estado independiente. Dominó buena parte del antiguo Oriente Próximo y perfeccionó técnicas de gobierno que copiaron imperios posteriores.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Imperio neoasirio",
+      "url": "https://es.wikipedia.org/wiki/Imperio_neoasirio",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
+   "id": "imperio-parto",
+   "tipo": "hecho",
+   "titulo": "El imperio parto",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -246,
+    "texto": "mediados del siglo III a. C. - 224",
+    "fuente": "oficial",
+    "hasta": 224,
+    "aprox": true
+   },
+   "resumen": "Potencia irania fundada por Arsaces, situada en la Ruta de la Seda, que llegó a extenderse desde el Éufrates hasta el este de Irán.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Potencia irania fundada por Arsaces, situada en la Ruta de la Seda, que llegó a extenderse desde el Éufrates hasta el este de Irán.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Imperio parto",
+      "url": "https://es.wikipedia.org/wiki/Imperio_parto",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "ruta-de-la-seda",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "imperio-romano-continua",
    "tipo": "hecho",
    "titulo": "El Imperio romano continúa en el Vaticano",
@@ -65488,6 +66893,78 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "imperio-romano",
+   "tipo": "hecho",
+   "titulo": "El Imperio romano",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -26,
+    "texto": "27 a. C. - 476 (Occidente)",
+    "fuente": "oficial",
+    "hasta": 476
+   },
+   "resumen": "Periodo de gobierno autocrático posterior a la República, que en su apogeo llegó del Atlántico al Caspio y del Sahara al Rin y el Danubio.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Periodo de gobierno autocrático posterior a la República, que en su apogeo llegó del Atlántico al Caspio y del Sahara al Rin y el Danubio.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Imperio romano",
+      "url": "https://es.wikipedia.org/wiki/Imperio_romano",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "augusto-primer-emperador",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
+   "id": "imperio-sasanida",
+   "tipo": "hecho",
+   "titulo": "El imperio sasánida",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 224,
+    "texto": "224-651",
+    "fuente": "oficial",
+    "hasta": 651
+   },
+   "resumen": "Segundo imperio persa, gran rival de Roma y Bizancio, último estado iranio antes de la conquista musulmana.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Segundo imperio persa, gran rival de Roma y Bizancio, último estado iranio antes de la conquista musulmana.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Imperio sasánida",
+      "url": "https://es.wikipedia.org/wiki/Imperio_sas%C3%A1nida",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "imperio-parto",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "politica"
   },
   {
@@ -69854,6 +71331,38 @@ window.CRONO = {
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
+  },
+  {
+   "id": "juegos-olimpicos-antiguos",
+   "tipo": "hecho",
+   "titulo": "Los Juegos Olímpicos antiguos",
+   "carril": "ciencia-saber",
+   "naturaleza": "saber-ancestral",
+   "temas": [],
+   "fecha": {
+    "desde": -775,
+    "texto": "desde 776 a. C.",
+    "fuente": "oficial",
+    "hasta": 393,
+    "aprox": true
+   },
+   "resumen": "Competiciones atléticas entre ciudades griegas celebradas en Olimpia, normalmente cada cuatro años y con una tregua para que pudieran viajar los atletas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Competiciones atléticas entre ciudades griegas celebradas en Olimpia, normalmente cada cuatro años y con una tregua para que pudieran viajar los atletas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Juegos Olímpicos en la Antigüedad",
+      "url": "https://es.wikipedia.org/wiki/Juegos_Ol%C3%ADmpicos_en_la_Antig%C3%BCedad",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
   },
   {
    "id": "juegos-olimpicos-barcelona-1992",
@@ -95789,6 +97298,38 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "reino-de-axum",
+   "tipo": "hecho",
+   "titulo": "El reino de Axum",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1,
+    "texto": "siglos I-VII",
+    "fuente": "oficial",
+    "hasta": 700,
+    "aprox": true
+   },
+   "resumen": "Reino comerciante del noreste de África, enlace entre la India y el Mediterráneo, que adoptó el cristianismo y decayó con la expansión del islam.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Reino comerciante del noreste de África, enlace entre la India y el Mediterráneo, que adoptó el cristianismo y decayó con la expansión del islam.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Reino de Axum",
+      "url": "https://es.wikipedia.org/wiki/Reino_de_Axum",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "reino-de-israel",
    "tipo": "hecho",
    "titulo": "El reino de Israel (norte)",
@@ -96324,6 +97865,37 @@ window.CRONO = {
      "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
     }
    ],
+   "vista": "politica"
+  },
+  {
+   "id": "republica-romana-antigua",
+   "tipo": "hecho",
+   "titulo": "La República romana",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -508,
+    "texto": "509-27 a. C.",
+    "fuente": "oficial",
+    "hasta": -26
+   },
+   "resumen": "Etapa de Roma entre la expulsión del último rey y Augusto, en la que pasó de controlar sus alrededores a dominar el Mediterráneo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Etapa de Roma entre la expulsión del último rey y Augusto, en la que pasó de controlar sus alrededores a dominar el Mediterráneo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): República romana",
+      "url": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_romana",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "politica"
   },
   {
@@ -101283,6 +102855,38 @@ window.CRONO = {
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
+  },
+  {
+   "id": "ruta-de-la-seda",
+   "tipo": "hecho",
+   "titulo": "La Ruta de la Seda",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": -99,
+    "texto": "desde al menos el siglo I a. C.",
+    "fuente": "oficial",
+    "hasta": 1453,
+    "aprox": true
+   },
+   "resumen": "Red de rutas comerciales por tierra y mar abiertas por China, que unía Asia con el Mediterráneo y África oriental. El nombre es del siglo XIX.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Red de rutas comerciales por tierra y mar abiertas por China, que unía Asia con el Mediterráneo y África oriental. El nombre es del siglo XIX.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Ruta de la Seda",
+      "url": "https://es.wikipedia.org/wiki/Ruta_de_la_Seda",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "economia"
   },
   {
    "id": "rutas-de-escape-nazis",
@@ -106679,6 +108283,38 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "sumeria",
+   "tipo": "hecho",
+   "titulo": "Sumeria",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -3499,
+    "texto": "IV-III milenio a. C.",
+    "fuente": "oficial",
+    "hasta": -1999,
+    "aprox": true
+   },
+   "resumen": "Región del sur de Mesopotamia, entre el Tigris y el Éufrates, cuya civilización se considera la más antigua conocida. El origen de sus habitantes es incierto.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Región del sur de Mesopotamia, entre el Tigris y el Éufrates, cuya civilización se considera la más antigua conocida. El origen de sus habitantes es incierto.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Sumeria",
+      "url": "https://es.wikipedia.org/wiki/Sumeria",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "summis-desiderantes-1484",
    "tipo": "hecho",
    "titulo": "Bula Summis desiderantes affectibus (1484)",
@@ -107961,6 +109597,38 @@ window.CRONO = {
     }
    ],
    "vista": "ciencia"
+  },
+  {
+   "id": "teotihuacan",
+   "tipo": "hecho",
+   "titulo": "Teotihuacan",
+   "carril": "religion",
+   "naturaleza": "arquitecturas",
+   "temas": [],
+   "fecha": {
+    "desde": -99,
+    "texto": "hacia 100 a. C. - 650",
+    "fuente": "oficial",
+    "hasta": 650,
+    "aprox": true
+   },
+   "resumen": "Una de las mayores ciudades de Mesoamérica, al noreste de la actual Ciudad de México. Los mexicas la encontraron ya en ruinas y le dieron su nombre.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Una de las mayores ciudades de Mesoamérica, al noreste de la actual Ciudad de México. Los mexicas la encontraron ya en ruinas y le dieron su nombre.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Teotihuacán",
+      "url": "https://es.wikipedia.org/wiki/Teotihuac%C3%A1n",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "religion"
   },
   {
    "id": "tercer-concilio-de-toledo-589",
@@ -118795,6 +120463,37 @@ window.CRONO = {
     }
    ],
    "vista": "economia"
+  },
+  {
+   "id": "zoroastrismo",
+   "tipo": "hecho",
+   "titulo": "El zoroastrismo",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": -999,
+    "texto": "fecha discutida (I milenio a. C. o antes)",
+    "fuente": "oficial",
+    "aprox": true
+   },
+   "resumen": "Religión fundada en las enseñanzas del profeta Zoroastro, derivada del mazdeísmo, que reconoce a Ahura Mazda como único creador.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Religión fundada en las enseñanzas del profeta Zoroastro, derivada del mazdeísmo, que reconoce a Ahura Mazda como único creador.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Zoroastrismo",
+      "url": "https://es.wikipedia.org/wiki/Zoroastrismo",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "religion"
   },
   {
    "id": "abderraman-iii",
