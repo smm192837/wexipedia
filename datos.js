@@ -19771,12 +19771,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Peter Jan Beckx",
       "url": "https://en.wikipedia.org/wiki/Peter_Jan_Beckx",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Kulturkampf",
       "url": "https://en.wikipedia.org/wiki/Kulturkampf",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -19802,24 +19802,69 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién era Beckx",
-     "nivel": "hecho",
-     "texto": "Peter Jan Beckx (1795-1887), jesuita belga de familia pobre, fue capellán de los duques de Anhalt-Köthen, pasó años en Viena y era provincial de Austria cuando la congregación general lo eligió superior de la Compañía el 2 de julio de 1853, con 27 de 51 votos. Gobernó años de expulsiones: España, Nápoles y Sicilia, Alemania, Francia y Roma, desde donde trasladó la curia a Fiesole."
+     "titulo": "Quién era Peter Jan Beckx",
+     "cuando": "1795 – 1853",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Peter Jan Beckx nació el 8 de febrero de 1795 en Zichem (Bélgica), dos meses después de la muerte de su padre y en una familia muy pobre; un hermano y una hermana murieron antes de que él cumpliera un año. Gracias a unos benefactores estudió en Testelt y en la escuela municipal de Aarschot. En 1815 entró en el Seminario Mayor de Malinas para prepararse al sacerdocio, fue ordenado sacerdote el 6 de marzo de 1819 y quedó destinado en Uccle, cerca de Bruselas. Ocho meses después dejó el cargo y entró en la Compañía de Jesús en Hildesheim (Hannover), donde completó sus estudios de Teología y Biblia entre 1823 y 1826."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los duques de Anhalt-Köthen se convirtieron al catolicismo en 1825 y pidieron un capellán jesuita: Beckx fue destinado a Köthen. Allí impartió clases a niños en su propia casa, levantó una pequeña iglesia y organizó actividades espirituales. Tras la muerte del duque en 1830 se instaló en Viena, donde durante años fue el único jesuita de la ciudad. Sus sermones le dieron fama y el general Jan Roothaan le encargó negociar la fundación de colegios jesuitas en Graz, Innsbruck y Linz; también fue enviado a Lombardía, Hungría y Baviera. Enseñó Derecho canónico en el Colegio Romano (1842), fue enviado a Bélgica en 1848, fue rector del teologado jesuita de Lovaina en 1850 y volvió a Viena en 1852 como provincial de Austria y principal negociador de la orden."
+      }
+     ]
     },
     {
-     "titulo": "Bismarck contra la Iglesia y los socialistas",
-     "nivel": "hecho",
-     "texto": "De 1871 a 1876 el parlamento prusiano y el Reichstag, de mayoría liberal, aprobaron 22 leyes dentro del Kulturkampf, sobre todo contra el clero. La ley del 4 de julio de 1872 prohibió a los jesuitas, vistos como emisarios de Roma y punta de lanza del ultramontanismo.\n\nDespués Bismarck volvió su atención hacia el crecimiento de los socialistas, rompió con los liberales para sacar sus leyes antisocialistas y los aranceles, y se acercó a la Iglesia tras la muerte de Pío IX en 1878. La paz de 1887 readmitió las órdenes, menos la jesuita."
+     "titulo": "Superior general de la Compañía de Jesús",
+     "cuando": "1853 – 1887",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Como provincial de Austria asistió a la congregación general convocada en junio de 1853 tras la muerte de Roothaan. El 2 de julio, en la primera votación, fue elegido superior general de la Compañía de Jesús con 27 votos de 51; se eligieron además cuatro asistentes. La congregación expresó su preocupación por los ataques contra los jesuitas y recomendó prudencia y tacto en su defensa."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia inglesa enumera las expulsiones que marcaron esos años: Rusia (1820), España (1854 y 1858), Nápoles y Sicilia (1859), Alemania (1872), Francia y sus colonias (1880) y la propia Roma (1873); durante esta última trasladó la curia general a Fiesole, cerca de Florencia, donde permaneció hasta 1895. Escribió una quincena de cartas a sus compañeros, entre ellas la de 1871 tras la ejecución de varios jesuitas franceses en la Comuna de París. Modernizó el Ratio Studiorum dando más peso a las ciencias y alentó la discusión de filósofos modernos como Kant; en septiembre de 1871 consagró la Compañía al Corazón de Jesús. Bajo su mandato los jesuitas se duplicaron, se abrieron misiones (Cuba, Colombia, Filipinas, Madagascar, Armenia, Australia) y el ultramontanismo se impuso a la corriente liberal del catolicismo. En 1883, con 88 años y enfermo, convocó una congregación general que eligió el 24 de septiembre a Anton Anderledy como vicario general con derechos de sucesión; Beckx conservó el título de superior general, pero cedió de hecho el gobierno. Murió en Roma el 4 de marzo de 1887, con 92 años."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, Bismarck dijo en su diario que Marx estaba bajo el control de Beckx y Marx lo comentó sin negarlo; añade que en la Gaceta del Norte de Alemania Bismarck decía estar «en liga» con Beckx y mantener el movimiento socialista en un estado en que no se podía hacer nada con él."
+     "titulo": "El Kulturkampf y la expulsión de los jesuitas",
+     "cuando": "1871 – 1878",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Kulturkampf fue el conflicto político de siete años (1871–1878) entre la Iglesia católica alemana, encabezada por Pío IX, y el Reino de Prusia, dirigido por el canciller Otto von Bismarck, junto con otros Estados alemanes. Se dirimía el control de la Iglesia sobre la educación y los nombramientos eclesiásticos, y llevaba además un componente antipolaco.\n\nAl unificarse Alemania en 1871, el Imperio tenía 25,5 millones de protestantes (62 % de la población) y 15 millones de católicos (36,5 %). El Partido de Centro se había fundado en 1870 para defender a la Iglesia. Bismarck lo consideraba una fuerza católica y polaca que amenazaba la consolidación del Imperio, y los liberales veían a la Iglesia como una fuerza reaccionaria. El 22 de enero de 1872 el liberal Adalbert Falk sustituyó a Heinrich von Mühler al frente del ministerio prusiano de religión, educación y sanidad y se convirtió en el motor de las leyes."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1871 y 1876 el parlamento prusiano y el Reichstag, ambos con mayorías liberales, aprobaron 22 leyes del Kulturkampf, dirigidas sobre todo contra el clero, los obispos, los sacerdotes y las órdenes religiosas para imponer la supremacía del Estado sobre la Iglesia. El 11 de marzo de 1872 una ley prusiana de inspección escolar quitó a las iglesias la supervisión de la enseñanza primaria. En abril la Santa Sede rechazó a Hohenlohe como embajador alemán y Prusia suspendió sus relaciones con la Santa Sede en diciembre.\n\nEl 4 de julio de 1872 el Imperio alemán promulgó la Ley de los Jesuitas: prohibía a la Compañía de Jesús, a la que se veía como emisaria de Roma y punta de lanza del ultramontanismo, disolvía sus casas y expulsaba a sus miembros. Al año siguiente la prohibición se extendió a los redentoristas, los lazaristas, los Padres del Espíritu Santo y las Damas del Sagrado Corazón. El 20 de septiembre de 1872 los obispos prusianos protestaron en Fulda y el 23 de diciembre el papa denunció las leyes como persecución de la Iglesia. En enero de 1873 el médico y diputado Rudolf Virchow popularizó el nombre «Kulturkampf»."
+      }
+     ]
+    },
+    {
+     "titulo": "Bismarck, los socialistas y la versión del diario",
+     "cuando": "1878 – 1887",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pasado lo más duro del Kulturkampf, Bismarck dirigió su atención a la creciente popularidad de los socialistas y a la cuestión de los aranceles. Para conseguir apoyo a sus leyes antisocialistas y a los aranceles proteccionistas dio la espalda a los liberales y buscó nuevas alianzas. La muerte de Pío IX el 7 de febrero de 1878 abrió la puerta a un acuerdo con la Iglesia: el nuevo papa, León XIII, se mostró pragmático y conciliador. Tras la dimisión de Falk en julio de 1879 y la aceptación vaticana del registro civil de los clérigos en febrero de 1880 llegaron las leyes de mitigación y de paz: en 1880 se reanudaron los pagos del Estado a las diócesis, en 1882 se restablecieron las relaciones diplomáticas de Prusia con el Vaticano y el 26 de abril de 1887 una segunda ley de paz readmitió todas las órdenes religiosas excepto la de los jesuitas. El 23 de mayo de 1887 el papa declaró terminada la lucha."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una versión afirma que el canciller anotó en su diario que Marx respondía al jesuita Beckx, general de la Compañía de Jesús, y que Marx comentó ese extremo sin desmentirlo. La misma versión añade que en la «Gaceta del Norte de Alemania» Bismarck se presentaba como aliado de Beckx y como alguien que mantenía al movimiento socialista en un estado en el que no se podía hacer nada con él."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo leído no hay ninguna declaración así ni relación entre Marx y Beckx. Consta que Bismarck combatió primero a la Iglesia y a los jesuitas y después a los socialistas.\n\nPendientes: localizar el pasaje del diario y el número de la Gaceta que cita el autor; sin ellos no se puede comprobar."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ni el artículo sobre Peter Jan Beckx ni el del Kulturkampf mencionan a Marx, un diario de Bismarck o la «Gaceta del Norte de Alemania». Las fuentes consultadas en la ficha tampoco recogen ninguna declaración de Bismarck que pusiera a Marx bajo el control del general de los jesuitas. Lo comprobado es que Bismarck combatió primero a la Iglesia y a los jesuitas y después a los socialistas. Queda por localizar el pasaje del diario y el número de la Gaceta que permitan verificar la versión."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -20427,7 +20472,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Cremation of Care",
       "url": "https://en.wikipedia.org/wiki/Cremation_of_Care",
-      "consultado": "2026-11-13"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Smith College (FYS): el Bohemian Grove y las teorías de Alex Jones",
@@ -20441,7 +20486,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Bohemian Grove",
       "url": "https://en.wikipedia.org/wiki/Bohemian_Grove",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -20458,29 +20503,81 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El club y el campamento",
-     "nivel": "hecho",
-     "texto": "El Bohemian Club de San Francisco lo fundaron periodistas en 1872 y creció con socios de otros ámbitos. El campamento nació en 1878 como despedida de un socio actor, Henry Edwards, con menos de cien asistentes en el condado de Marin, y se repitió. El club alquiló el terreno actual desde 1893 y lo compró en 1899. Hoy son más de dos semanas a mediados de julio en Monte Rio, con invitados de la política, la empresa y las artes."
+     "titulo": "El Bohemian Club y el nacimiento del campamento",
+     "cuando": "1872 – 1899",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Bohemian Club se fundó en San Francisco en 1872 de la mano de periodistas y pronto amplió su membresía con empresarios prominentes de la ciudad, que aportaron el dinero para comprar terrenos y construir instalaciones; artistas y músicos siguieron formando parte del club y de sus actividades culturales.\n\nEl campamento de verano nació en 1878, seis años después del club. Ese año el actor y socio fundador Henry «Harry» Edwards anunció que se trasladaba a Nueva York, y el 29 de junio de 1878 menos de cien socios se reunieron en los bosques de secuoyas del condado de Marin, cerca de Taylorville (hoy parque estatal Samuel P. Taylor), para despedirlo con comida, bebida y farolillos; pasaron allí la noche. La cita se repitió al año siguiente sin Edwards y se convirtió en el campamento anual, que pasó por varios lugares de Marin y Sonoma. Desde 1893 el club alquiló el emplazamiento actual y en 1899 lo compró a Melvin Cyrus Meeker, dueño de una empresa maderera; después fue adquiriendo tierras alrededor hasta abarcar toda la cuenca."
+      }
+     ]
     },
     {
-     "titulo": "La ceremonia",
-     "nivel": "hecho",
-     "texto": "La «Cremation of Care» es una representación teatral hecha desde 1881 por socios: se quema a «la preocupación» ante la estatua de un búho que oculta equipos eléctricos y de sonido. La grabación de la voz del búho fue durante años la del periodista Walter Cronkite."
+     "titulo": "El bosque privado de Monte Rio y quién entra",
+     "cuando": "1900 – 2019",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Bohemian Grove es un campamento privado de 2.700 acres (1.100 hectáreas) en Monte Rio (California). Cada mes de julio acoge una reunión anual de más de dos semanas a la que asisten invitados y socios de la política, la empresa y las artes. El área principal del campamento abarca 160 acres de secuoyas rojas primigenias de más de mil años, algunas de más de 90 metros de altura. Hacia 2007 había 118 «camps» o campamentos de alojamiento, muchos patrilineales, que sirven de unidad social básica para relaciones personales, empresariales y políticas de largo plazo.\n\nEl club es solo de hombres; los socios pueden llevar invitados a los «Spring Jinks» de junio o a la reunión principal de julio, y a los cuarenta años de membresía se obtiene el estatus de «Old Guard», con asiento reservado en las conferencias diarias. Su lema es «Weaving Spiders Come Not Here», una invitación a dejar fuera los negocios y las preocupaciones ajenas al bosque, aunque en conversaciones privadas a veces se habla de negocios y allí se han tejido relaciones políticas y empresariales. El recinto lo vigila todo el año un equipo privado, reforzado durante los campamentos por la policía local y, cuando hace falta, por agencias federales; en 2019 el condado de Sonoma comunicó al club que dejaría de prestar seguridad policial después de ese año."
+      }
+     ]
     },
     {
-     "titulo": "Episodios documentados",
-     "nivel": "hecho",
-     "texto": "En septiembre de 1942 se celebró allí una reunión de planificación temprana del proyecto Manhattan, con Ernest Lawrence, Robert Oppenheimer y representantes de universidades, industria y ejército. En julio de 2000 Alex Jones entró y grabó la ceremonia a escondidas; la llamó sacrificio ritual, descripción que otras informaciones no apoyan."
+     "titulo": "La «Cremation of Care»: el búho, el lago y el fuego",
+     "cuando": "1881 – 1929",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La «Cremation of Care» es una representación teatral anual escrita, producida e interpretada por socios del Bohemian Club. Se celebró por primera vez en 1881, ideada por James F. Bowman, con George T. Bromley como sumo sacerdote, dentro de las «High Jinks» del primer fin de semana del campamento. En 1893 Joseph D. Redding la amplió con un título, «The Sacrifice in the Forest», en el que el amor fraterno y el cristianismo vencían al paganismo; en 1913 se separó de la obra principal y pasó a abrir el campamento la primera noche, y en 1923 Charles K. Field recibió el encargo de fijar el texto que sirvió de base a las ediciones posteriores.\n\nEn la ceremonia, una barca cruza el lago con la efigie de «Care» —el «Dull Care», la preocupación—, figuras encapuchadas la reciben del barquero, la depositan en un altar y al final la prenden fuego. El sentido declarado es que los socios destierran simbólicamente los cuidados de la conciencia. Todo ocurre ante el Owl Shrine, un búho hueco de hormigón sobre soportes de acero, cubierto de musgo y líquenes para parecer una roca natural, que guarda en su interior equipos eléctricos y de sonido y que desde 1929 sirve de escenario; lo diseñó Haig Patigian. Durante años la voz grabada del búho fue la del periodista Walter Cronkite, y el búho es el símbolo del club desde su fundación, asociado a la sabiduría.\n\nAparte de la ceremonia, cada año se representa un Grove Play en el último fin de semana, escrito y compuesto por socios con unas 300 personas entre coro, reparto, escena y orquesta; el primero fue en 1902 y en 1975 un observador calculaba que costaba entre 20.000 y 30.000 dólares de entonces."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, allí se simulan sacrificios ante un búho que representa a Moloch, y el búho enlaza con los Torlonia, príncipes de Civitella Cesi («civetta» significa búho)."
+     "titulo": "1942: la reunión del proyecto Manhattan",
+     "cuando": "1942 – 1953",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En septiembre de 1942 el bosque acogió una reunión relacionada con la planificación temprana del proyecto Manhattan. Asistieron Ernest Lawrence y J. Robert Oppenheimer, miembros del comité ejecutivo S-1 y representantes de universidades, de la industria y del ejército estadounidense. Oppenheimer no pertenecía entonces al comité S-1, pero él y Lawrence hospedaron la cita, cuyas discusiones contribuyeron al desarrollo de la bomba atómica. El clubhouse del Grove, diseñado por Bernard Maybeck y terminado en 1904, fue el lugar de aquella reunión.\n\nEn julio de 1950 Dwight Eisenhower y Richard Nixon se conocieron en el Cave Man Camp durante un almuerzo organizado por el expresidente Herbert Hoover. Eisenhower, entonces presidente de la Universidad de Columbia e invitado de honor, pronunció unas palabras y luego compartió fogata; Nixon estaba en campaña para el Senado. Los amigos de Hoover eran en su mayoría conservadores de vieja guardia más inclinados a apoyar a Robert A. Taft para las presidenciales de 1952, pero querían escuchar a Eisenhower. En 1953 Hoover fue admitido en la Old Guard: el club llevó ramas de secuoya a un banquete en el Waldorf Astoria de Nueva York y él comparó el honor con su papel de asesor de presidentes."
+      }
+     ]
+    },
+    {
+     "titulo": "Irrupciones, protestas y la acusación de sacrificio",
+     "cuando": "1980 – 2002",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En junio de 1980 el periodista Rick Clogher entró al bosque con ayuda de un empleado y se hizo pasar por trabajador durante dos fines de semana; su reportaje, publicado por Mother Jones en agosto de 1981, fue la primera crónica de revista desde dentro. En julio de 1981 ABC Evening News emitió un reportaje televisivo. En julio de 1989 el periodista Philip Weiss permaneció siete días haciéndose pasar por invitado y publicó «Inside the Bohemian Grove» en Spy en noviembre de 1989. Ante la entrada principal se ha celebrado una «Resurrection of Care», ceremonia que pretende invertir simbólicamente la quema; la protesta la organizó por primera vez en 1980 Mary Moore, preocupada sobre todo porque los socios y sus invitados con intereses corporativos ganaran influencia en el gobierno.\n\nEl 15 de julio de 2000 el presentador de radio Alex Jones y el camarógrafo Mike Hanson entraron en el Grove y grabaron la Cremation of Care con una cámara oculta. Jones llamó a la ceremonia un «sacrificio ritual», caracterización que otros reportajes no respaldan, y montó el documental Dark Secrets: Inside Bohemian Grove; el cineasta Jon Ronson usó el material en un episodio de televisión y comparó el rito con una fiesta universitaria desmadrada. El 19 de enero de 2002 Richard McCaslin entró de noche y provocó varios incendios; lo detuvieron en el lugar con armas, una máscara de calavera y ropa con la inscripción «Phantom Patriot»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien interpreta la ceremonia del bosque como una imitación de sacrificios: el búho que preside el lago haría las veces de Moloch."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura emparenta esa ave con los Torlonia —titulados príncipes de Civitella Cesi— apoyándose en que en italiano el término «civetta» designa al búho."
+      }
+     ]
+    },
+    {
+     "titulo": "Las cuentas: discriminación laboral, tala y salarios",
+     "cuando": "1978 – 2024",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1978 el Departamento de Empleo y Vivienda Justa de California acusó al club de discriminar por negarse a contratar a mujeres. En enero de 1981 un juez administrativo respaldó la práctica, pero la comisión estatal lo revocó y ordenó al club reclutar empleadas; tras pasar por los tribunales, el Tribunal de Apelación de California falló contra el club y el Tribunal Supremo estatal negó la revisión en 1987, de modo que el club tuvo que contratar mujeres para el campamento de verano.\n\nDesde 1984 hubo tala fuera del área central, dentro de las 2.712 acres del club: entre 1984 y 2007 se retiraron unos 11 millones de pies tablares de madera de secuoya y abeto de Douglas. El guardabosques del club, Edward Tunheim, dimitió en 2006 por la presión para talar más, preocupado por el riesgo de incendio. En 2007 el club pidió un permiso de tala no industrial; ecologistas y abogados lo impugnaron, y el 10 de marzo de 2011 el juez René A. Chouteau rechazó el plan aprobado por el Departamento de Bosques y Protección contra Incendios. Según la enciclopedia, el club no tiene entonces permitido talar ninguna de sus tierras.\n\nEn junio de 2023 un grupo de exempleados demandó al Grove por robo de salarios y prácticas laborales ilegales; el club quedó fuera de la causa en enero de 2024 porque un juez consideró que no encajaba en la definición legal de empleador, y en mayo de 2024 se presentó otra demanda."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Hay una quema simbólica ante un búho; la identificación con Moloch y con un sacrificio viene de relatos conspirativos. El nombre del principado y la palabra italiana para búho no prueban relación alguna, y en lo leído no aparecen los Torlonia.\n\nLectura de trabajo de Nexus: lo comprobable y relevante es que un club privado reúne a gente con poder y que allí se trató de un programa de Estado. Pendiente: listas de asistentes y qué se acordó."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Hay una quema simbólica ante un búho, pero la identificación con Moloch y con un sacrificio procede de lecturas conspirativas y otros reportajes no la apoyan. El nombre de Civitella Cesi y la palabra italiana «civetta» no prueban relación alguna con los Torlonia, que no aparecen en los artículos leídos. Queda sin fuente pública quién asistió a cada reunión y qué se acordó: lo comprobado es que un club privado reúne a gente con poder y que en septiembre de 1942 allí se trató de la bomba atómica."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -30930,7 +31027,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): La Civiltà Cattolica",
       "url": "https://en.wikipedia.org/wiki/La_Civilt%C3%A0_Cattolica",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): La Civiltà Cattolica",
+      "url": "https://es.wikipedia.org/wiki/La_Civilt%C3%A0_Cattolica",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (it): La Civiltà Cattolica",
+      "url": "https://it.wikipedia.org/wiki/La_Civilt%C3%A0_Cattolica",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -30959,29 +31066,99 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Fundación",
-     "nivel": "hecho",
-     "texto": "Un grupo de jesuitas la creó en Nápoles en 1850, con Carlo Maria Curci de director y primer número el 6 de abril, contra liberales y masones en plena unificación italiana. La escribieron en italiano; el general Roothaan recelaba de que la Compañía entrara en política."
+     "titulo": "Los jesuitas y la «civilización católica»",
+     "cuando": "1848 – 1850",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Civiltà Cattolica nació en Nápoles en 1850. La fundó el jesuita Carlo Maria Curci con un grupo de religiosos de Nápoles y desterrados del Reino de Cerdeña, entre ellos el padre Antonio Bresciani. El primer número salió el 6 de abril de 1850, dirigido por Curci, y se escribió en italiano, no en latín como habrían preferido los superiores de la orden. La revista se presentó como defensa de la «civilización católica» frente a quienes consideraba sus enemigos, liberales y masones, en plena unificación de Italia; su tono fue polémico y combativo, el propio de la apologética católica del siglo XIX.\n\nEl papa Pío IX dio su apoyo pleno al proyecto y el secretario de Estado, el cardenal Giacomo Antonelli, también lo respaldó. Pío IX siguió de cerca la creación porque desde noviembre de 1848 estaba exiliado de Roma en la fortaleza de Gaeta, en el Reino de Nápoles. El superior general de los jesuitas, Jan Roothaan, fue mucho más cauto: temía que la Compañía se comprometiera en política y saliera perjudicada."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El arranque fue notable: el primer fascículo se imprimió en 4200 ejemplares y necesitó siete ediciones sucesivas. A los cuatro años la tirada llegaba a 13 000, cifra que obligó al impresor a comprar en Inglaterra una máquina rápida en lugar de la prensa manual. Los suscriptores pasaron de 6307 al final del primer trimestre a 11 800, récord para la época, y la publicación llegó a ser la primera de difusión nacional en Italia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien cuenta que nació en Nápoles en 1850, impulsada por jesuitas desterrados junto al pontífice tras los sucesos romanos de 1848, para examinar la política y la sociedad italianas del momento, y la considera un eslabón hacia la creación del Estado italiano."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero y el poder",
-     "nivel": "hecho",
-     "texto": "Pío IX la apoyó, quería un instrumento moderno, y se publicó con fondos papales. La censura napolitana la llevó a Roma ese mismo año y pasó a ser voz oficiosa de la Santa Sede; la Secretaría de Estado revisa y aprueba sus textos."
+     "titulo": "Roma, el dinero papal y la censura",
+     "cuando": "1850 – 1875",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La policía del Reino de las Dos Sicilias censuró la revista y la redacción se trasladó a Roma ese mismo año, a pocos meses de la fundación. Allí salió en fascículos quincenales de 128 páginas y se presentó cada vez más como intérprete fiel del pensamiento y las directrices de la Santa Sede; la Wikipedia inglesa dice que, al instalarse en Roma, se convirtió en voz no oficial del Vaticano. El periódico se publicaba con fondos papales por orden de Pío IX. La Secretaría de Estado examinaba los borradores y daba el visto bueno definitivo: es la única revista que se revisaba así antes de publicarse. El director era recibido el lunes anterior a la publicación para comentar las observaciones. Esa revisión no la convertía, según la versión italiana, en órgano oficial ni oficioso: solo garantizaba que lo publicado no chocaba con los criterios vaticanos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El respaldo papal convivía con márgenes de autonomía. El escritor católico E. E. Y. Hales sostenía que no era un órgano oficial del Gobierno pontificio, que el Papa expresó a menudo su disgusto por lo que publicaba y que Curci y sus colaboradores tenían ideas propias. La influencia del pontífice se vio cuando Pío IX lo destituyó en 1875. El 12 de febrero de 1866, un breve apostólico de Pío IX creó el Colegio de Escritores de la revista; hasta 1933 las firmas de los artículos fueron anónimas y desde ese año aparecieron firmadas.\n\nLa ofensiva católica provocó respuesta laica: en Turín se fundó en 1852 la revista Il Cimento, activa hasta 1856, desde la que el filósofo Bertrando Spaventa y el historiador de la literatura Francesco De Sanctis intentaron refutar los artículos de la publicación jesuita."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene, a partir de una publicación del Morning Chronicle de 1851, que la revista dedicó a Mazzini una semblanza muy elogiosa: rechazaba la acusación de asesinato y se dolía de que malgastara sus talentos en una causa equivocada. Ese retrato habría molestado al Gobierno romano y a su vicario general."
+      }
+     ]
     },
     {
-     "titulo": "Su papel",
-     "nivel": "hecho",
-     "texto": "Intervino en la preparación del Syllabus (1864), combatió el liberalismo y el modernismo y durante décadas fue una de las revistas católicas más influyentes y la más abiertamente antisemita: publicó propaganda antijudía mucho antes del fascismo, incluida la calumnia del crimen ritual, pese a que papas la habían condenado."
+     "titulo": "El Syllabus, el Vaticano I y el tomismo",
+     "cuando": "1864 – 1900",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la segunda mitad del siglo XIX la revista intervino en los grandes debates de la Iglesia y de Italia. Tuvo un papel importante en la preparación del Syllabus de errores, publicado por Pío IX en 1864 junto con la encíclica Quanta Cura, y en el Concilio Vaticano I (1869-1870). Impulsó también la restauración de la filosofía tomista, que se culminó durante el pontificado de León XIII (1878-1903); entre sus primeros redactores estuvo Matteo Liberatore, a quien León XIII pidió esbozar la encíclica Rerum novarum. La revista mantuvo además una postura anti-evolucionista y fue a menudo la principal fuente del pensamiento vaticano sobre la cuestión, pues no había declaraciones directas; la apertura en 1998 de los archivos de la Congregación para la Doctrina de la Fe mostró que en puntos cruciales la posición vaticana fue menos dogmática de lo que la revista sugería.\n\nCuando las tropas italianas entraron en Roma en 1870 la publicación se suspendió; la redacción se trasladó a Florencia y la sede no regresó definitivamente a Roma hasta más tarde: la Wikipedia inglesa fija el regreso en 1876 y la italiana en 1887. En esos años la revista combatió al liberalismo político y al modernismo."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra cuenta su nacimiento entre jesuitas exiliados, una biografía de Mazzini sorprendentemente favorable según el Morning Chronicle de 1851, y sostiene que, con los Protocolos, inoculó el veneno que corrompía Europa antes de la guerra."
+     "titulo": "El antisemitismo y la Europa de la Gran Guerra",
+     "cuando": "1881 – 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde finales del siglo XIX la revista fue una de las más influyentes entre las católicas y, según Hannah Arendt, una de las más abiertamente antisemitas del mundo: difundió propaganda antijudía mucho antes de que Italia fuera fascista. Entre febrero de 1881 y diciembre de 1882 publicó una serie de artículos que reavivaban la calumnia del asesinato ritual de niños cristianos, pese a seis condenas papales de esa leyenda. En 1890 sacó tres extensos artículos sobre la «cuestión judía» en Europa, luego reunidos en un folleto de 90 páginas muy difundido; según la Wikipedia inglesa, allí se presentaba a los judíos como «una raza depravada» y «enemiga de la humanidad», y se pedía anular las leyes que les daban igualdad política y civil. En 1914 volvió a acusarles de beber sangre en el contexto del asesinato ritual, y el periódico nazi Der Stürmer reprodujo después ampliamente esos textos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura añade que esa publicación jesuita y los Protocolos de los Sabios de Sion habrían extendido por Europa, antes del conflicto de 1914, el veneno moral que la tenía corrompida."
+      }
+     ]
+    },
+    {
+     "titulo": "Bajo el fascismo, la guerra y el Concilio",
+     "cuando": "1922 – 1965",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En los años veinte y treinta la revista promovió la formación de una clase dirigente católica y mantuvo esa orientación durante el fascismo. En 1936 el padre Antonio Messineo trató la licitud de las anexiones coloniales en plena conquista italiana de Etiopía; en 1937 publicó la carta de los obispos españoles favorable al movimiento de Franco que el Osservatore Romano había silenciado. En 1938 reprodujo las leyes raciales italianas y, aunque el padre Enrico Rosa advirtió contra el antisemitismo fascista en un artículo y rechazó acusaciones sobre la campaña de 1890, la revista comentó favorablemente el Manifiesto de la Raza fascista, tratando de marcar diferencias con el nazi. El jesuita Giovanni Sale sostuvo más tarde que la revista fue la única italiana que ya en agosto de 1938 se opuso a la legislación racial; otros historiadores no comparten esa valoración."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En la posguerra la revista advirtió contra el comunismo en Italia y en Europa oriental. Artículos de Riccardo Lombardi llamaron a los católicos a organizarse frente a la izquierda en las elecciones de 1948. Hubo disputas internas sobre alianzas: el director Giacomo Martegani prefería un eje de derecha y creó con el obispo Roberto Ronca el movimiento Civiltà Italica, pero se impuso la línea de Antonio Messineo y Salvatore Lener, afín a la estrategia de Alcide De Gasperi. Entre 1962 y 1965 la revista informó ampliamente sobre el Concilio Vaticano II, en el que algunos de sus escritores fueron peritos, y después adoptó un tono conciliador de diálogo con el mundo moderno."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su antisemitismo está documentado. La biografía de Mazzini no aparece en los pasajes leídos. Un historiador católico, Hales, sostiene que no era órgano oficial."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La noticia de la biografía favorable de Mazzini no se ha podido verificar: solo se conoce por una cita del Morning Chronicle de 1851 que no se ha localizado, y la ficha la marca como atribución dudosa."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna de las tres wikipedias leídas menciona los Protocolos de los Sabios de Sion ni atribuye a la revista el papel de haber inoculado el veneno de Europa; esa afirmación queda sin respaldo documental en lo leído."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "El carácter oficial u oficioso sigue siendo discutido: la ficha la llama oficiosa; Hales decía que no era órgano oficial; la Wikipedia italiana afirma que la revisión de la Secretaría de Estado no la convierte en órgano oficial ni oficioso."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La fecha del regreso definitivo a Roma no se aclara: 1876 en la Wikipedia inglesa y 1887 en la italiana. El juicio sobre su actitud ante el fascismo y los totalitarismos también divide a los historiadores."
+      }
+     ]
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -42650,12 +42827,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Henry Charlton Bastian",
       "url": "https://en.wikipedia.org/wiki/Henry_Charlton_Bastian",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Spontaneous generation",
       "url": "https://en.wikipedia.org/wiki/Spontaneous_generation",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): John Tyndall",
@@ -42665,7 +42842,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): X Club",
       "url": "https://en.wikipedia.org/wiki/X_Club",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Hektoen International: John Tyndall (J. M. S. Pearce)",
@@ -42696,54 +42873,97 @@ window.CRONO = {
    "citas": [],
    "detalle": [
     {
-     "titulo": "De dónde venía la cuestión",
-     "nivel": "hecho",
-     "texto": "En 1668 Francesco Redi mostró que los gusanos de la carne no aparecían si las moscas no podían alcanzarla. En 1745 John Needham vio enturbiarse caldos hervidos y sellados, y Lazzaro Spallanzani, en 1768, no obtuvo crecimiento al hervirlos ya cerrados y con parte del aire fuera, lo que dejaba la duda de si el aire era necesario. En 1837 Cagniard de la Tour y Schwann describieron la levadura como ser vivo que se reproduce.\n\nA finales de la década de 1850 Louis Pasteur usó matraces de cuello de cisne, abiertos al aire pero que retenían el polvo, y los caldos hervidos no criaban nada hasta que se inclinaban. En 1862 la Academia de Ciencias francesa convocó un premio sobre el asunto. Hubo objeciones minoritarias que no siempre eran infundadas: los experimentos eran mucho más difíciles de lo que cuentan los relatos populares."
+     "titulo": "Antecedentes: dos siglos de experimentos sobre la vida",
+     "cuando": "1668 – 1862",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Durante dos milenios la generación espontánea se aceptó ampliamente: Aristóteles la había sistematizado y se creía que ciertas formas, como las pulgas, podían nacer del polvo, o los gusanos de la carne muerta. En 1668 Francesco Redi puso carne en recipientes abiertos, cerrados y parcialmente cubiertos; con una gasa fina vio que los gusanos no aparecían sobre la carne, aunque sí sobre el paño, lo que apoyaba que procedían de progenitores. Su trabajo tuvo mucha influencia. Hacia 1729 Pier Antonio Micheli observó que los hongos que crecían sobre rodajas de melón a partir de esporas eran del mismo tipo que las esporas de origen, y concluyó que no nacían solos.\n\nEn 1745 John Needham observó que caldos hervidos y sellados al instante se enturbiaban y lo interpretó como prueba de generación espontánea. Lazzaro Spallanzani repitió y modificó sus experimentos en 1768: hirvió los caldos en recipientes cerrados con parte del aire extraído y no vio crecimiento, pero quedó la duda de si el aire era necesario. En 1837 Charles Cagniard de la Tour y Theodor Schwann describieron de forma independiente la levadura de la fermentación alcohólica y observaron al microscopio cómo sus células se dividían; sin levadura no había fermentación, lo que apuntaba a microorganismos del aire. Aun así, la idea siguió teniendo partidarios.\n\nEn la década de 1850 Louis Pasteur hirvió caldo en matraces de cuello de cisne: la curva dejaba pasar el aire pero atrapaba las partículas, y el caldo no se alteraba hasta que se inclinaba el matraz. En 1862 la Academia de Ciencias francesa creó un premio para quien aclarara experimentalmente la cuestión y nombró un jurado. Pasteur y otros llamaron biogénesis a lo contrario de la generación espontánea: la idea de que la vida solo procede de vida. Las objeciones minoritarias persistieron y no siempre eran irrazonables: los experimentos eran mucho más difíciles de lo que sugieren los relatos divulgativos."
+      }
+     ]
     },
     {
-     "titulo": "Quién era Bastian",
-     "nivel": "hecho",
-     "texto": "Henry Charlton Bastian (Truro, 1837 – 1915) fue médico y neurólogo, doctor en 1866, miembro de la Royal Society desde 1868 y profesor de anatomía patológica en University College de Londres desde 1867. Creía haber visto al microscopio aparecer organismos a partir de materia sin vida y a partir de otra materia orgánica, y por ello discutía la teoría de los gérmenes. Publicó, entre otros, «The Beginnings of Life» (1872)."
+     "titulo": "Henry Charlton Bastian, el médico que decía ver nacer vida",
+     "cuando": "1837 – 1872",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Henry Charlton Bastian nació el 26 de abril de 1837 en Truro (Cornualles) y murió el 17 de noviembre de 1915 en Chesham Bois (Buckinghamshire). Fue fisiólogo y neurólogo inglés. Se graduó en la Universidad de Londres en 1861, se doctoró en Medicina en 1866, ingresó en la Royal Society en 1868 y en el Royal College of Physicians en 1870. En 1867 fue nombrado catedrático de patología y médico ayudante en la facultad de medicina del University College de Londres; después pasó a catedrático de medicina clínica. En 1868 entró como médico ayudante en el National Hospital for the Paralysed and Epileptic, del que fue médico titular desde 1887 hasta su jubilación en 1912.\n\nBastian sostenía la doctrina de la arqueobiosis y creía haber visto al microscopio cómo organismos vivos nacían de materia sin vida; por eso discutió la teoría de los gérmenes. Defendió también la «heterogénesis», según la cual seres vivos ya existentes engendraban formas completamente distintas. Acuñó el término biogénesis. Entre sus obras están The Modes of Origin of Lowest Organisms (1871), The Beginnings of Life (1872), Evolution and the Origin of Life (1874), Studies in Heterogenesis (1903) y The Origin of Life (1911). Su crítica a la teoría de los gérmenes se ha relacionado con la lentitud con que esa teoría se impuso en Reino Unido."
+      }
+     ]
     },
     {
-     "titulo": "Una disputa entre darwinistas, según Strick",
-     "nivel": "tesis",
-     "texto": "El historiador James Strick sostiene que Bastian era uno de los jóvenes evolucionistas más dotados de los años sesenta, apadrinado por Huxley: para él, como para muchos, la evolución exigía un origen natural de los primeros seres. Le apoyaban Richard Owen y Alfred Russel Wallace, y Darwin siguió sus experimentos con interés, aunque él y Huxley querían evitar las viejas asociaciones de la generación espontánea con el materialismo y el radicalismo político.\n\nEn septiembre de 1870, ante la Asociación Británica para el Avance de la Ciencia, Huxley se desmarcó: la vida habría surgido de la materia inerte, pero a lo largo de millones de años y en las condiciones de un pasado remoto; los experimentos que pretendían verlo hoy, entre ellos los de Bastian, estaban mal hechos."
+     "titulo": "Una disputa entre darwinistas y el nombre de las cosas",
+     "cuando": "años 1860 – 1870",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "El historiador de la ciencia James Strick sostiene que Bastian era uno de los evolucionistas jóvenes más dotados de los años sesenta y que contaba con el padrinazgo de Huxley. Para Bastian, como para muchos, la evolución exigía que los primeros seres vivos tuvieran un origen natural. Lo respaldaban Richard Owen y Alfred Russel Wallace, y Darwin siguió con interés sus experimentos; sin embargo, Darwin y Huxley querían evitar que la vieja discusión sobre la generación espontánea se asociara al materialismo y al radicalismo político."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "El mismo historiador señala que en septiembre de 1870 Huxley se desmarcó de Bastian ante la Asociación Británica para el Avance de la Ciencia. Huxley admitía que la vida pudo surgir de materia inerte, pero a lo largo de millones de años y en las condiciones remotas de la Tierra primitiva; los experimentos que aspiraban a observarlo en el presente, entre ellos los de Bastian, estaban mal hechos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1870 Bastian empleó «biogénesis» para la formación de vida a partir de materia sin vida. Poco después Huxley propuso «abiogénesis» para ese mismo proceso y reservó «biogénesis» para la vida que procede de otra vida, el sentido que se ha mantenido."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien considera este episodio el eco que la disputa entre Béchamp y Pasteur tuvo en la época victoriana: coloca a Bastian enfrente de Darwin y de Tyndall, lo tiene por un asunto poco divulgado y le dedica una segunda obra."
+      }
+     ]
     },
     {
-     "titulo": "Las palabras en disputa",
-     "nivel": "hecho",
-     "texto": "En 1870 Bastian usó «biogénesis» para la formación de vida a partir de materia sin vida. Poco después Huxley propuso para eso «abiogénesis» y se quedó con «biogénesis» para la vida que procede de otra vida, que es el sentido que ha perdurado."
+     "titulo": "El X Club y el poder dentro de la Royal Society",
+     "cuando": "1864 – 1885",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El X Club lo formaban nueve hombres que se reunían a cenar en Londres desde el 3 de noviembre de 1864; Huxley fue su impulsor. Defendían la selección natural y el liberalismo académico, y tenían como objetivo reformar la Royal Society para profesionalizar la ciencia. Sus miembros ocuparon posiciones de mando: entre 1870 y 1878 Hooker, Spottiswoode y Huxley coincidieron en cargos de la Royal Society y entre 1873 y 1885 se sucedieron en su presidencia; además, cinco de ellos presidieron la Asociación Británica para el Avance de la Ciencia entre 1868 y 1881. Hubo quien los vio como un grupo de presión científica: Richard Owen les reprochó demasiada influencia, y las actas informales muestran que discutían nombramientos, pensiones y medallas. Huxley insistía en que el club solo existía para que no se perdieran las amistades."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Strick sostiene que la Royal Society de los años setenta, dominada por el X Club, fue hostil a Bastian y favorable a Tyndall, y que los artículos de uno y otro recibieron distinto trato al publicarse."
+      }
+     ]
     },
     {
      "titulo": "Médicos contra físicos",
-     "nivel": "tesis",
-     "texto": "Según Strick, muchos médicos científicos seguían la teoría zimótica de Liebig, en la que los gérmenes eran a lo sumo un producto de la enfermedad, y planteaban objeciones serias: si el germen es la enfermedad, ¿por qué en una epidemia no enferman todos? Hasta que la inmunología no dio respuestas, esas dudas pesaron. También circulaban teorías de unidades vivas menores y el pleomorfismo de Nägeli, que dejaban sitio a la generación espontánea.\n\nTyndall, convertido pronto a una versión muy simple de la teoría de los gérmenes, acusó a Bastian de descuido y añadió comentarios ofensivos contra los médicos. Se abrió una brecha entre médicos y científicos no médicos que duró lo que el debate, de 1870 a 1878."
+     "cuando": "1870 – 1878",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El pulso entre Bastian y Tyndall se extendió de 1870 a 1878."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Según Strick, muchos médicos de formación científica seguían la teoría zimótica de Liebig, para la que los gérmenes eran a lo sumo producto de la enfermedad, y planteaban objeciones serias: si el microbio causa la enfermedad, ¿por qué no caen todos enfermos durante una epidemia? Hasta que la inmunología dio respuestas, esas dudas pesaron. Circulaban además teorías de unidades vivas menores y el pleomorfismo de Nägeli, que dejaban espacio a la generación espontánea.\n\nTyndall adoptó enseguida una lectura muy simplificada de la teoría de los gérmenes; reprochó a Bastian falta de rigor y lanzó insultos contra los médicos. La brecha entre los médicos y los científicos ajenos a la medicina se mantuvo durante todo el enfrentamiento, entre 1870 y 1878."
+      }
+     ]
     },
     {
-     "titulo": "Las esporas",
-     "nivel": "hecho",
-     "texto": "En 1875 Tyndall obtuvo aire sin partículas en una caja con las paredes untadas de glicerina y vio que los caldos hervidos se conservaban meses en ella. En 1876 no logró repetirlo siempre: algunos se pudrían. Halló esporas bacterianas resistentes al calor, llegadas con el heno que había en el laboratorio, apoyándose en trabajos de Ferdinand Cohn, y en 1877 describió cómo destruirlas con calentamientos sucesivos."
-    },
-    {
-     "titulo": "El X Club",
-     "nivel": "hecho",
-     "texto": "Tyndall y Huxley pertenecían al X Club, nueve científicos que cenaban juntos cada mes desde noviembre de 1864 hasta 1893, defendían a Darwin y una ciencia libre de tutela religiosa, y querían reformar la Royal Society. Entre 1873 y 1885 tres de sus miembros, Hooker, Spottiswoode y Huxley, se sucedieron en la presidencia de esa sociedad. Ya entonces se les acusó de tener demasiada influencia; Huxley sostenía que el club solo servía para no perder la amistad."
-    },
-    {
-     "titulo": "El poder, según Strick",
-     "nivel": "tesis",
-     "texto": "Strick sostiene que la Royal Society de los años setenta, dominada por el X Club, fue hostil a Bastian y favorable a Tyndall, y que los artículos de uno y otro recibieron un trato desigual al publicarse. Las esporas suelen presentarse como la prueba decisiva, pero en parte se ve así a posteriori: Tyndall tuvo que contradecir algunos de sus experimentos de 1875-1876 para defender el hallazgo, sus aliados lo pasaron por alto y pocos partidarios de Bastian quedaron convencidos.\n\nSu conclusión es que los experimentos por sí solos no decidían el resultado y que el declive de la generación espontánea debió tanto a la derrota de una facción darwinista frente a otra, y a cambios teóricos y técnicos, como a cualquier experimento."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Artur Sala, el episodio es el eco victoriano de Béchamp contra Pasteur, con Bastian frente a Darwin y Tyndall, y es poco conocido."
+     "titulo": "Las esporas que aguantaban el calor",
+     "cuando": "1875 – 1877",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1875 John Tyndall consiguió aire libre de partículas en una caja con las paredes untadas de glicerina y comprobó que los caldos hervidos se conservaban meses. En 1876 no siempre lo reproducía: algunos caldos se pudrían. Buscó la causa y encontró esporas bacterianas resistentes al calor que llegaban con el heno del laboratorio, apoyándose en trabajos de Ferdinand Cohn. En 1877 describió cómo destruirlas mediante calentamientos sucesivos, la esterilización fraccionada. Las esporas resistentes al calor explicaron parte de los resultados anómalos. La versión inglesa del artículo sobre la generación espontánea señala que algunos tipos de esporas sobreviven a la ebullición y que el autoclave se generalizó después de estos trabajos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Strick advierte de que las esporas suelen presentarse como la prueba decisiva, aunque en parte esa lectura es posterior. Tyndall tuvo que contradecir algunos de sus propios experimentos de 1875 y 1876 para defender el hallazgo; sus aliados no se lo reprocharon y pocos partidarios de Bastian quedaron convencidos.\n\nSu conclusión es que los experimentos por sí solos no decidieron el resultado: el declive de la generación espontánea no se explica solo por ellos, sino también por la derrota de una facción darwinista frente a otra y por cambios teóricos y técnicos."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Hay dos lecturas en lo leído. J. M. S. Pearce presenta las esporas como la explicación que desarmó a los críticos de Pasteur; Strick, como un argumento que pesó junto con el control de las instituciones. No se excluyen: las esporas explican fallos reales y el trato desigual, si se confirma, explica cómo se zanjó. Sala coloca a Darwin enfrente de Bastian; lo que cuenta Strick lo matiza: Darwin siguió sus experimentos con interés y dudó sobre el asunto hasta cerca de 1877, aunque quería evitar ciertas asociaciones.\n\nEn lo leído no aparece quién financiaba a cada bando. Faltan por leer «Sparks of Life» y los archivos de la Royal Society sobre los artículos de ambos. Es una lectura de trabajo de Nexus, no un dato."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "En lo leído conviven dos explicaciones. J. M. S. Pearce presenta las esporas como el hallazgo que desarmó a los críticos de Pasteur; Strick las ve como un argumento que contó junto con el control de las instituciones. No se excluyen: las esporas explican fallos reales y un trato institucional desigual, si se confirma, explicaría cómo se cerró el debate. La lectura que coloca a Darwin enfrente de Bastian queda matizada por Strick: Darwin siguió con interés los experimentos de Bastian y dudó del asunto hasta cerca de 1877, aunque quería evitar ciertas asociaciones.\n\nNo aparece en lo leído quién financiaba a cada bando. Faltaría consultar «Sparks of Life» y los archivos de la Royal Society sobre los artículos de ambos. Es una hipótesis de trabajo, no un dato."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -72170,7 +72390,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Papal infallibility",
       "url": "https://en.wikipedia.org/wiki/Papal_infallibility",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Infalibilidad papal",
+      "url": "https://es.wikipedia.org/wiki/Infalibilidad_papal",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): First Vatican Council",
+      "url": "https://en.wikipedia.org/wiki/First_Vatican_Council",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -72184,34 +72414,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "La idea, según sus defensores, estaba en la teología medieval y era mayoritaria en la Contrarreforma; se apoya en la primacía de Pedro. En el propio concilio hubo padres y teólogos contrarios al dogma o a definirlo."
+     "titulo": "La primacía de Pedro y una doctrina aún no definida",
+     "cuando": "siglos II – 1868",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La infalibilidad pontificia es, según la Iglesia católica, un efecto de la asistencia especial de Dios al papa cuando se propone definir como divinamente revelada una doctrina de fe o de moral. Se apoya en la primacía del papa: la autoridad del Romano Pontífice como intérprete supremo de lo que la Iglesia cree. Esa primacía se enseñó en concilios como Constantinopla IV (siglo IX), Lyon II (siglo XIII) y Florencia (siglo XV); este último definió que el Romano Pontífice es sucesor de Pedro, verdadero Vicario de Cristo, cabeza de toda la Iglesia y Padre y maestro de todos los cristianos, con plena potestad para apacentar, regir y gobernar la Iglesia universal.\n\nLa palabra «infalibilidad» apareció en la literatura teológica a mediados del siglo XIV, en un tratado de Guido Terrena sobre la disputa entre los franciscanos y Juan XXII. La inerrancia de la Iglesia al definir cuestiones de fe y moral ya se sostenía en el siglo II, en escritos de Ireneo y Tertuliano. En el siglo XVII, el cardenal Roberto Belarmino afirmó en De Romano Pontífice que el papa es juez supremo en las disputas sobre fe y moral. Sus defensores dicen que la idea estaba en la teología medieval y era opinión mayoritaria en la Contrarreforma.\n\nSin embargo, antes de 1870 creer en la infalibilidad papal no era una exigencia definida de la fe católica. Hubo católicos que la negaron, como el sacerdote francés François-Philippe Mesenguy (1677-1763), cuyo catecismo la rechazaba, y el alemán Felix Blau (1754-1798), profesor en Maguncia. En 1829 el teólogo Delahogue explicaba que los ultramontanos atribuían la infalibilidad al obispo de Roma cuando habla ex cathedra, mientras los galicanos lo negaban; en 1830 Berrington y Kirk afirmaban que las definiciones papales, desprovistas de concilio general o de aceptación eclesial, no obligaban a nadie bajo pena de herejía a un asentimiento interior. En 1854 Pío IX ya había definido el dogma de la Inmaculada Concepción."
+      }
+     ]
     },
     {
-     "titulo": "Qué se definió",
-     "nivel": "hecho",
-     "texto": "El 18 de julio de 1870 la constitución Pastor aeternus del Vaticano I declaró infalibles las definiciones ex cathedra en fe y moral. No significa que el papa no pueda pecar ni equivocarse en lo demás. El Vaticano II la ratificó."
+     "titulo": "El concilio: convocatoria, bandos y votaciones",
+     "cuando": "1868 – julio de 1870",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pío IX convocó el Concilio Vaticano I el 29 de junio de 1868, bajo la creciente amenaza del Reino de Italia sobre los Estados Pontificios. Se abrió el 8 de diciembre de 1869 y quedó interrumpido tras la toma de Roma por Italia (20 de septiembre de 1870); el 20 de octubre Pío IX lo prorrogó indefinidamente mediante la bula Postquam Dei munere. Además de definir la primacía e infalibilidad del obispo de Roma, el concilio condenó en Dei Filius el racionalismo, el anarquismo, el comunismo, el socialismo, el liberalismo, el materialismo, el modernismo, el naturalismo, el panteísmo y el laicismo. Ya en 1864 Pío IX había consultado a los cardenales residentes en Roma sobre la conveniencia de un concilio; la mayoría se mostró favorable. Se enviaron invitaciones a ortodoxos, protestantes y otros no católicos, pero ninguna fue aceptada.\n\nEn febrero de 1869, un artículo de La Civiltà Cattolica, revista de los jesuitas, reveló que el concilio se ocuparía de la infalibilidad. La propuesta despertó facciones en toda Europa; algunos italianos llegaron a proponer un concilio rival en Nápoles. Entre los obispos había tres posturas: los partidarios decididos de definir el dogma, cuyo núcleo dirigían Henry Edward Manning e Ignatius von Senestrey; una mayoría más interesada en reforzar la autoridad papal que en la definición en sí, y una minoría, en torno al 10 %, contraria por motivos eclesiásticos y prácticos. Esta última temía alejar a católicos, dificultar la unión con los no católicos y provocar la injerencia de los gobiernos; en ella había la mayoría de los obispos alemanes y austrohúngaros, casi la mitad de los estadounidenses, un tercio de los franceses, la mayoría de los caldeos y melquitas y algunos armenios. Solo unos pocos dudaban de la doctrina misma. En septiembre de 1869, catorce de los veintidós obispos alemanes reunidos en Fulda pidieron al papa que no la definiera por la controversia del momento.\n\nDurante el concilio circuló una multitud de folletos y artículos de prensa contra lo que se veía como un intento de Pío IX de proclamarse infalible. El cardenal Filippo Maria Guidi, arzobispo de Bolonia, propuso que se dijera que el papa está asistido por el consejo de los obispos, manifestación de la tradición de las Iglesias; Pío IX rechazó su postura y respondió: «Yo soy la tradición». El 13 de julio de 1870 se votó la sección sobre la infalibilidad: 451 padres dieron un placet sin reservas, 88 un non placet y 62 un placet iuxta modum, con enmienda; según la versión española, 50 no se presentaron a la votación. Tras conocerse el resultado, unos sesenta miembros de la oposición abandonaron Roma para no asociarse a la aprobación. La votación final, el 18 de julio, fue abrumadoramente favorable; solo dos obispos, Aloisio Riccio y Edward Fitzgerald, votaron en contra."
+      }
+     ]
     },
     {
-     "titulo": "Uso",
-     "nivel": "hecho",
-     "texto": "Se discute si se ejerce rara vez y de forma explícita o a menudo. El ejemplo claro es la definición de la Asunción por Pío XII en 1950."
+     "titulo": "Pastor aeternus: qué se definió exactamente",
+     "cuando": "18 de julio de 1870",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 18 de julio de 1870 Pío IX promulgó la constitución dogmática Pastor aeternus, aprobada por el concilio. En su capítulo cuarto se declara dogma divinamente revelado que el Romano Pontífice, cuando habla ex cathedra —esto es, cuando en ejercicio de su oficio de pastor y doctor de todos los cristianos, en virtud de su suprema autoridad apostólica, define una doctrina sobre fe o costumbres que debe sostener toda la Iglesia—, goza por la asistencia divina prometida a Pedro de la infalibilidad que Cristo quiso para su Iglesia al definir la fe y la moral. Por eso esas definiciones son irreformables por sí mismas y no por el consentimiento de la Iglesia. El capítulo tercero afirma que el papa tiene potestad plena y suprema de jurisdicción sobre toda la Iglesia.\n\nLa condición de ex cathedra exige tres cosas: que el papa se pronuncie sobre una cuestión de fe o moral; que hable como pastor y maestro supremo de todos los fieles, no como persona privada ni dirigido solo a un grupo; y que presente su declaración como acto definitivo, que no podrá cambiarse. El dogma no equivale a impecabilidad ni a inerrabilidad personal: el papa puede equivocarse en sus opiniones privadas, pecar y estar tentado. La infalibilidad cubre solo las definiciones solemnes. El concilio no permitió definir doctrinas nuevas: lo definido debe ser conforme a la Sagrada Escritura y a la tradición apostólica. A las declaraciones ex cathedra se debe asentimiento; a las demás, un respeto debido.\n\nEl Concilio Vaticano II reafirmó esta doctrina en la constitución Lumen gentium, que sigue la definición del Vaticano I."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el poder",
-     "nivel": "hipotesis",
-     "texto": "Coincide en el tiempo con la pérdida del poder temporal: la autoridad espiritual se concentra cuando el territorio desaparece. Es una observación de Nexus, no una causa demostrada."
+     "titulo": "El poder en juego: Roma, la Compañía de Jesús y la pérdida del territorio",
+     "cuando": "1870 – 1871",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La definición llegó en un momento crítico para el papado. El 18 de julio de 1870, día de la votación final, faltaban dos meses para que las tropas italianas entraran en Roma y pusieran fin a los últimos restos del poder temporal. Francia declaró la guerra a Prusia; al avanzar las fuerzas prusianas y alemanas del sur, las tropas francesas que protegían el dominio papal en Roma se retiraron, e Italia ocupó la ciudad el 20 de septiembre de 1870. Pío IX se consideró prisionero en el Vaticano. El concilio ya no se reanudó. Algunos obispos propusieron continuar en Malinas (Bélgica), pero no se volvió a convocar. La reacción de varias potencias a las consecuencias políticas del dogma fue rápida: el Imperio austriaco anuló el concordato de 1855, en Prusia se desencadenó el Kulturkampf y la Francia de la Tercera República acabó rompiendo el concordato de 1801 en 1905."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Una observación de trabajo, no una causa demostrada: la autoridad espiritual se concentró en el momento en que desaparecía el territorio. La coincidencia cronológica es visible; convertirla en explicación causal es una hipótesis."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sitúa en 1870 el momento en que los jesuitas habrían culminado su dominio sobre el Vaticano: al proclamarse infalible el pontífice, la Compañía de Jesús habría completado su control."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra fija en 1870 el final de la toma de control del Vaticano por la Compañía."
+     "titulo": "Después de 1870: cisma, críticas y uso del dogma",
+     "cuando": "1871 – 1950",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La oposición más conocida fue la del teólogo Ignaz von Döllinger, que no aceptó la definición y fue excomulgado el 17 de abril de 1871 por el arzobispo de Múnich y Freising, Gregor von Scherr. A su alrededor se formó un grupo de sacerdotes y laicos que daría lugar a la Iglesia veterocatólica. El artículo sobre el concilio precisa que Döllinger no se incorporó formalmente a la nueva Iglesia, surgida sobre todo entre católicos de habla alemana; el primer obispo del nuevo grupo, Joseph H. Reinkens, fue consagrado en Alemania por el obispo jansenista de Utrecht Johannes Heykamp. En 1889 los veterocatólicos europeos se unieron en la Unión de Utrecht. Ninguno de los obispos que se habían opuesto a definir el dogma por inoportuno se negó a aceptarlo después.\n\nEn Gran Bretaña, el primer ministro William Ewart Gladstone atacó el concilio y publicó un panfleto en el que describió a la Iglesia católica como «una monarquía asiática». El canciller alemán Otto von Bismarck temía que la infalibilidad sirviera de instrumento para controlar a los católicos alemanes. En la Francia republicana, el auge del ultramontanismo llevó al Estado a endurecer su política hasta revocar el concordato en 1905 y separar Iglesia y Estado.\n\nEl uso posterior del dogma ha sido discutido. Un papa invoca la infalibilidad cuando proclama un dogma; el de la Asunción de la Virgen María, proclamado por Pío XII el 1 de noviembre de 1950, es el único definido después de 1870, aunque hubo consultas con los obispos. La Inmaculada Concepción de 1854 suele considerarse también una declaración ex cathedra. El teólogo Hans Küng publicó en 1970 «¿Infalible? Una pregunta», en el que negaba que la infalibilidad papal se dedujera de las Escrituras y la explicaba por factores históricos: el deseo de estabilidad tras la Revolución Francesa, la industrialización, el liberalismo y el socialismo, la defensa de los Estados Pontificios frente a la unificación italiana y el interés de Pío IX. La Santa Sede le retiró en 1979 la licencia para enseñar teología católica, aunque no lo excomulgó."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo leído no hay base para una toma de control jesuita."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ningún artículo de los leídos hoy da base a la idea de una toma de control del Vaticano por los jesuitas. Consta que la revista jesuita La Civiltà Cattolica anunció en febrero de 1869 que la infalibilidad estaba en la agenda y que el concilio fue convocado en plena ofensiva italiana contra los Estados Pontificios; de ahí no se sigue que la Compañía dirigiera la definición. Tampoco las fuentes leídas detallan quién financió la campaña a favor del dogma ni cuánto costó el concilio.\n\nLos recuentos de la votación final no coinciden del todo. El artículo inglés sobre el concilio da 533 votos a favor y 2 en contra; el artículo inglés sobre la infalibilidad y un pasaje del español dan 433 a favor y 2 en contra, y el español habla en ese pasaje de 435 padres presentes. El mismo artículo español había dado antes 533 a favor, 2 en contra y 55 que no votaron. Conviene cotejarlo con las actas.\n\nHay además lecturas historiográficas enfrentadas sobre si la definición fue una demanda extendida o una maniobra orquestada. El artículo inglés recoge la tesis del sacerdote August Bernhard Hasler, para quien la aprobación se preparó cuidadosamente y hubo una oposición mucho mayor de la que admitieron los infalibilistas, y la crítica de Mark E. Powell, que considera a Hasler un polemista que exagera. La coincidencia entre la definición y la pérdida del poder temporal es un hecho; hacer de ella la causa, o de la Compañía de Jesús la promotora, está sin demostrar en lo leído. El uso efectivo del dogma —si se ejerce rara vez o a menudo— también se discute."
+      }
+     ]
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -74267,7 +74534,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Istituto Massimiliano Massimo",
       "url": "https://it.wikipedia.org/wiki/Istituto_Massimiliano_Massimo",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Massimiliano Massimo Institute",
+      "url": "https://en.wikipedia.org/wiki/Massimiliano_Massimo_Institute",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Mario Draghi",
+      "url": "https://en.wikipedia.org/wiki/Mario_Draghi",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -74286,6 +74563,65 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Los orígenes: Ignacio de Loyola y el Colegio Romano",
+     "cuando": "1551 – 1773",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Instituto Massimiliano Massimo es una escuela católica de la Compañía de Jesús en Roma, inspirada en los principios pedagógicos de Ignacio de Loyola. Sus orígenes están en la pequeña escuela de gramática, humanidades y doctrina cristiana —abierta a todos— que Ignacio fundó en 1551 en la via Nuova Capitolina, después via dell'Aracoeli. El 28 de octubre de 1584 el papa Gregorio XIII mandó construir un centro mayor, el Colegio Romano, donde se redactó con la colaboración de otros colegios jesuitas el Ratio Studiorum. Los jesuitas dirigieron el Colegio Romano hasta 1773, año en que la Compañía de Jesús fue suprimida."
+      }
+     ]
+    },
+    {
+     "titulo": "Supresión, restauración y refundación en el Palazzo Peretti",
+     "cuando": "1773 – 1879",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la restauración de la orden en 1814 por el papa Pío VII, en 1870 el Gobierno italiano confiscó el edificio del Colegio Romano y lo destinó a sede del liceo clásico Ennio Quirino Visconti; docentes y alumnos pasaron al vecino Palazzo Borromeo. En 1873 el padre Massimiliano Massimo heredó el Palazzo Peretti y en 1879 lo puso a disposición de la Compañía de Jesús para refundar la escuela y continuar la labor del Colegio Romano en la enseñanza secundaria. La ficha data la fundación en 1873 y dice que el centro se llama así por «el príncipe Massimiliano Massimo, que cedió el terreno»; la voz italiana lo llama «padre Massimiliano Massimo» y sitúa en 1873 la herencia y en 1879 la cesión del palacio."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien añade que Ferdinando Massimo ocupó la presidencia honoraria y que la llamada nobleza negra recurre a los jesuitas para espiar en Roma."
+      }
+     ]
+    },
+    {
+     "titulo": "El traslado al EUR y la apertura a las alumnas",
+     "cuando": "1960 – 1987",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1960, por el aumento de la población escolar, el instituto se trasladó desde las Terme, cerca de la Estación Termini, a la zona del EUR, donde sigue; la nueva sede se inauguró oficialmente el 8 de diciembre de 1960. La voz inglesa lo presenta como uno de los colegios más prestigiosos y exclusivos de Roma, con más de diez mil antiguos alumnos y uno de los registros de exalumnos más notables de Italia. En 1973 el instituto admitió a su primera estudiante y en 1987 todas las clases se hicieron mixtas."
+      }
+     ]
+    },
+    {
+     "titulo": "Los alumnos: Mario Draghi y la educación jesuita",
+     "cuando": "siglo XX – 2024",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mario Draghi estudió en el Instituto Massimiliano Massimo, donde fue compañero de clase de Luca Cordero di Montezemolo, futuro presidente de Ferrari; de Gianni De Gennaro, futuro prefecto y alto funcionario, y del presentador Giancarlo Magalli. Se graduó con matrícula de honor en Economía en la Sapienza en 1970, y se le describe como católico de educación jesuita y devoto de san Ignacio de Loyola. El instituto acogió la Lega Missionaria Studenti, movimiento ignaciano de formación espiritual de los estudiantes de secundaria, y su asociación de exalumnos concede cada año un premio a la trayectoria profesional, cultural o social de un antiguo alumno o de un profesor.\n\nEn el atrio se conservan dos antiguos mapamundis de madera del siglo XVII en vitrinas climatizadas; en el vestíbulo del auditorio hay frescos procedentes del Istituto Massimo alle Terme con reformas urbanísticas y el escudo de la familia Massimo, y en el pasillo de los liceos funciona un museo de minerales, instrumentos científicos antiguos —con reproducciones de los del padre jesuita Angelo Secchi— y una suerte de cámara de maravillas. En 2024 se inauguró el Palamassimo, instalación deportiva polivalente."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra lectura ve en Mario Draghi a un exalumno de este centro jesuita y sostiene que los Massimo se habrían valido del colegio para gobernar una parcela de la Compañía."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La versión oficial de la ficha subraya que el instituto, como centro educativo de la Compañía de Jesús, no tiene función política, y que no consta que la familia Massimo lo dirija ni que haya dirigido una «facción» de la orden. En las voces enciclopédicas leídas no aparecen Ferdinando Massimo, la nobleza negra ni el espionaje en Roma, y el paso de Draghi por el instituto solo se confirma en su propia biografía. El vínculo entre el apellido del fundador y un supuesto control familiar queda sin fuente comprobada."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -78385,22 +78721,32 @@ window.CRONO = {
      {
       "titulo": "Cornell Law: 28 U.S.C. § 3002 (definiciones)",
       "url": "https://www.law.cornell.edu/uscode/text/28/3002",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: District of Columbia Organic Act of 1871",
       "url": "https://en.wikipedia.org/wiki/District_of_Columbia_Organic_Act_of_1871",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Ley Orgánica del Distrito de Columbia de 1871",
       "url": "https://en.wikipedia.org/wiki/District_of_Columbia_Organic_Act_of_1871",
-      "consultado": "2026-11-25"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Britannica: Washington D. C., gobierno",
       "url": "https://www.britannica.com/place/Washington-DC/Government",
       "consultado": "2026-11-25"
+     },
+     {
+      "titulo": "Wikipedia (en): Alexander Robey Shepherd",
+      "url": "https://en.wikipedia.org/wiki/Alexander_Robey_Shepherd",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): District of Columbia Organic Act of 1801",
+      "url": "https://en.wikipedia.org/wiki/District_of_Columbia_Organic_Act_of_1801",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -78414,34 +78760,71 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "El problema que resolvía",
-     "nivel": "hecho",
-     "texto": "La ley orgánica de 1801 dejó en el distrito un condado y gobiernos municipales separados. Tras la guerra civil la población creció un 75 % hasta casi 132.000 habitantes en 1870; había calles de tierra y faltaba saneamiento, y algunos congresistas propusieron llevar la capital al oeste, a lo que el presidente Grant se negó."
+     "titulo": "Un distrito federal con varios gobiernos",
+     "cuando": "1790 – 1870",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Ley de Residencia de 1790 creó un distrito federal destinado a ser la capital de Estados Unidos, con tierras cedidas por Maryland y Virginia. En él había ya dos asentamientos grandes: el puerto de Georgetown (Maryland) y la ciudad de Alexandria (Virginia); en 1791 se fundó al este de Georgetown una nueva capital bautizada en honor a George Washington. La Ley Orgánica de 1801 organizó el territorio en dos condados: el de Washington, al norte y este del Potomac, y el de Alexandria, al oeste y sur. Dejó intactas las cartas de Georgetown y Alexandria, mantuvo la legislación de Maryland y Virginia y creó el circuito judicial del Distrito. En la práctica, el condado de Washington se gobernaba por un tribunal de entre siete y once jueces de paz nombrados por el presidente, mientras las ciudades de Washington, Georgetown y Alexandria conservaban gobiernos municipales propios. En 1846 el condado de Alexandria fue devuelto a Virginia. Los vecinos del distrito dejaron de ser residentes de Maryland o Virginia y no pudieron votar a miembros del Congreso; solo desde la Enmienda 23 de 1961 votan en elecciones presidenciales, y su delegado en la Cámara no tiene voto en la votación final.\n\nTras la Guerra Civil, el distrito creció con rapidez: la población aumentó un 75 % hasta casi 132.000 habitantes en 1870, y el condado de Washington más que duplicó la suya. Los gobiernos locales no daban abasto; las calles seguían siendo de tierra y faltaba saneamiento básico. Algunos legisladores propusieron trasladar la capital más al oeste, pero el presidente Ulysses S. Grant se negó a considerarlo. La situación financiera de Washington era desastrosa: el alcalde Sayles J. Bowen llegó a sufrir el embargo de sus muebles para pagar deudas de la ciudad, y demócratas y republicanos coincidieron en que hacía falta un cambio drástico."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo la ley",
-     "nivel": "hecho",
-     "texto": "Revocó las cartas de Washington y Georgetown y las unió con el condado en un gobierno territorial: gobernador y consejo de once nombrados, una asamblea elegida de 22 miembros y una junta de obras públicas. No creó una ciudad nueva."
+     "titulo": "La Ley Orgánica de 1871: un solo gobierno territorial",
+     "cuando": "1871",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Congreso aprobó la Ley Orgánica de 1871, que revocó las cartas individuales de Washington y Georgetown y las unió con el condado de Washington en un gobierno territorial único para todo el Distrito de Columbia. Creó un gobernador y un consejo de once miembros nombrados por el presidente, una asamblea elegida de 22 miembros y una junta de obras públicas encargada de modernizar la ciudad. La ley no creó una ciudad ni un gobierno municipal nuevos: dispuso que la parte del distrito dentro de los límites de la ciudad de Washington siguiera llamándose así. El sello del Distrito luce la fecha de 1871, año en que se incorporó su gobierno. Fue la primera norma que dio al distrito federal un gobierno municipal único.\n\nLa ley también dotó al gobernador de la facultad de emitir bonos de construcción, con disgusto de los propietarios blancos; Shepherd la sometió a referendo y obtuvo el respaldo, sobre todo de los votantes negros. El reparto de poder real fue menos claro. El presidente Grant nombró gobernador a su amigo el financiero Henry D. Cooke, para evitar que la disputa entre Shepherd y el coronel Jason A. Magruder por el puesto dividiera a la ciudad; Cooke era en secreto aliado político de Shepherd. Este quedó como vicepresidente de la Junta de Obras Públicas, un organismo de cinco miembros independiente del gobierno territorial que respondía directamente ante el Congreso. Como Cooke apenas acudía a las reuniones, Shepherd las presidía de hecho y decidía sin consultar a los demás."
+      }
+     ]
     },
     {
-     "titulo": "Cómo acabó",
-     "nivel": "hecho",
-     "texto": "El gobernador Alexander Shepherd, nombrado en 1873, modernizó la ciudad gastando el triple de lo presupuestado y la dejó en quiebra. En 1874 el Congreso sustituyó el gobierno territorial por tres comisionados nombrados; el gobierno directo del Congreso duró hasta la ley de autonomía de 1973."
+     "titulo": "Shepherd y la maquinaria de las obras públicas",
+     "cuando": "1871 – 1873",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Alexander Robey Shepherd, «Boss Shepherd», había nacido en el suroeste de Washington el 30 de enero de 1835. Dejó la escuela a los 13 años, trabajó como ayudante de plomero y llegó a dueño de una empresa de fontanería; invirtió sus beneficios en promoción inmobiliaria y se hizo rico y socialmente influyente. Republicano temprano, miembro de los consejos de la ciudad de Washington entre 1861 y 1871, defendió la emancipación de los esclavos y después el sufragio de los liberados; Frederick Douglass agradeció públicamente su trato a la población negra. Él y sus aliados impulsaron la abolición de los gobiernos electos de Washington y Georgetown y de los jueces de paz del condado para sustituirlos por un gobierno territorial unificado, y lograron atraer apoyos populares a la idea. En 1871 convenció al Congreso de aprobar la ley que la hizo posible.\n\nAl frente de la Junta de Obras Públicas, Shepherd desplegó una obra pública masiva: rellenó el antiguo canal de Washington, pavimentó 157 millas de calles y aceras, instaló 123 millas de alcantarillado, 39 millas de gasoductos y 30 millas de tuberías de agua, plantó 60.000 árboles, implantó los primeros tranvías tirados por caballos, colocó farolas e hizo reajustar las vías férreas a las nuevas rasantes. En 1872 ordenó derribar el mercado Northern Liberties; murieron un carnicero y un niño. En septiembre de 1873, tras renunciar Cooke, el presidente Grant nombró gobernador a Shepherd. Como gobernador integró las escuelas públicas, apoyó el voto de las mujeres y pidió representación del Distrito en el Congreso y una aportación federal, pero su mandato estuvo marcado por la falta de ingresos para pagar las obras."
+      }
+     ]
     },
     {
-     "titulo": "La frase «corporación federal»",
-     "nivel": "hecho",
-     "texto": "El apartado 15 de 28 U.S.C. § 3002 dice que «United States» significa una corporación federal, una agencia u otra entidad de Estados Unidos, o un organismo instrumental suyo. La sección empieza limitando las definiciones a ese capítulo, y se añadió en 1990, no en 1871.\n\nEl artículo sobre la ley atribuye la tesis de que convirtió al país en una empresa a un malentendido de la expresión «corporación municipal», forma jurídica de la mayoría de ciudades y condados. La usa el movimiento de los «ciudadanos soberanos» y la retomaron seguidores de QAnon."
+     "titulo": "Seguir el dinero: presupuesto desbordado, auditoría y quiebra",
+     "cuando": "1873 – 1874",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El coste de las obras se disparó. Shepherd lo había estimado en 6,25 millones de dólares, pero en 1874, en pleno pánico financiero de 1873, la cifra había llegado a 9 millones. Los residentes reunieron 1.200 firmas para pedir una auditoría al Congreso; el examen descubrió que la ciudad estaba en descubierto por 13 millones y el Congreso declaró la quiebra en su nombre. Se investigó a Shepherd por manejo irregular de fondos y se concluyó que el proyecto y su financiación se habían llevado a extremos absurdos. Había subido los impuestos hasta tal punto que algunos ciudadanos tuvieron que vender propiedades para pagarlos. La nivelación de calles se hizo de modo que algunos jardines delanteros quedaron hasta 15 pies más bajos que la puerta y otras casas acabaron en zanjas con la calle a la altura del segundo piso. El Congreso comprobó además que Shepherd había favorecido barrios y zonas donde él o sus amigos políticos tenían intereses financieros. Ninguna de sus actuaciones fue declarada ilegal.\n\nEn 1874 el Congreso sustituyó el gobierno territorial por una junta de tres comisionados nombrados. El gobierno directo del Congreso se mantuvo hasta la Ley de Autonomía del Distrito de 1973. Grant propuso a Shepherd para la primera junta de comisionados, pero el Senado rechazó su nombramiento el mismo día. Las obras, sin embargo, modernizaron la ciudad lo bastante para que nunca más se hablara en serio de trasladar la capital, y alimentaron un auge inmobiliario de décadas: llegaron estadounidenses ricos a construir grandes mansiones. Shepherd siguió en Washington dos años más como magnate inmobiliario; en 1876 se declaró en quiebra personal y se trasladó con su familia a Batopilas (México), donde hizo fortuna con la minería de plata. Murió allí el 12 de septiembre de 1902 por complicaciones de una cirugía de apéndice y fue enterrado en el cementerio de Rock Creek."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, la ley creó un gobierno «incorporado» y con ella EE. UU. pasó a ser una corporación, con derechos convertidos en privilegios; habría mediado un trato con banqueros como los Rothschild de Londres, y marcaría el origen del «gobierno en la sombra». Se apoya en la definición de 28 U.S.C. § 3002."
+     "titulo": "La tesis de la «corporación» y lo que dice la ley",
+     "cuando": "1871 – 2021",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una interpretación defiende que la norma aprobada por el Congreso en 1871 dio al Distrito de Columbia un gobierno de tipo «incorporado» y que, a partir de ahí, la Unión Americana se transformó en una empresa: los derechos habrían quedado convertidos en privilegios. Esta corriente empareja ese cambio con la carta constitutiva del Imperio Germánico, que atribuye al respaldo vaticano, y lo señala como arranque del llamado «gobierno en la sombra». Para apoyarlo invoca el modo en que el título 28 del Código de los Estados Unidos define «United States» en su sección 3002."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Esa misma interpretación recuerda que ya la ley orgánica de 1801 había delimitado el Distrito y que, según su versión, en 1871 el Congreso llegó a un acuerdo económico con banqueros de Londres, entre ellos los Rothschild, para instituir un régimen aparte: un Estado-ciudad de diez millas por lado, con enseña propia y «Lex Fori». Bajo ese relato, el texto constitucional habría dejado de nombrarse «para los Estados Unidos» y habría pasado a ser «de los Estados Unidos»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El artículo de Wikipedia sobre la ley señala que esta es la base de varias afirmaciones del movimiento de «ciudadanos soberanos», según las cuales la ley convirtió al Distrito, y por tanto a todo Estados Unidos, en una corporación empresarial. El artículo lo atribuye a un malentendido del término «corporación municipal» que emplea la ley: una corporación es cualquier grupo autorizado para actuar jurídicamente como una sola entidad; en este caso, un distrito incorporado y organizado de Estados Unidos. La mayoría de las ciudades y condados estadounidenses son corporaciones municipales. Años después, partidarios de QAnon retomaron la idea para sostener falsamente que Donald Trump juraría como 19.º presidente de los «Estados Unidos originales» el 4 de marzo de 2021.\n\nLa definición legal que se cita como apoyo es el apartado 15 de 28 U.S.C. § 3002. El texto oficial de Cornell muestra que las definiciones se aplican «a este capítulo», el 176, dedicado al cobro de deudas federales, y que el apartado 15 dice que «United States» significa una corporación federal, una agencia, departamento, comisión, junta u otra entidad de Estados Unidos, o un instrumento suyo. La ley que añadió esas definiciones es de 1990, no de 1871."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La definición que cita existe, pero rige para un capítulo sobre cobro de deudas federales y es de 119 años después. En lo leído no consta ningún acuerdo con los Rothschild.\n\nPendiente: el texto de la ley de 1871 y las cuentas de la quiebra de Shepherd, que es donde se puede seguir el dinero."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La definición de 28 U.S.C. § 3002 existe y es de 1990, y rige solo para un capítulo sobre cobro de deudas federales; no sirve para probar lo que ocurrió en 1871. Ninguna de las fuentes leídas menciona un acuerdo con los Rothschild ni una ciudad-Estado de diez millas con bandera propia y «Lex Fori». El artículo sobre la ley califica la idea de que Estados Unidos se convirtió en corporación de malentendido de «corporación municipal», y el artículo sobre Shepherd no alude a esa teoría.\n\nQuedan datos por confirmar. La ficha fecha en 1875 el gobierno permanente que, según los artículos consultados, se estableció en 1874. El artículo sobre Shepherd describe una legislatura única de once miembros designados por el presidente, mientras el dedicado a la ley y la ficha hablan de un consejo de once nombrados y una asamblea elegida de veintidós. Las cifras del gasto también difieren: la ficha y el artículo sobre la ley dicen que se gastó tres veces lo presupuestado; el artículo sobre Shepherd da 6,25 millones estimados y 9 millones de coste en 1874. Falta cotejar el texto de la ley y las cuentas de la quiebra, que es donde puede seguirse el dinero."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -95682,17 +96065,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Pébrine",
       "url": "https://en.wikipedia.org/wiki/P%C3%A9brine",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (fr): Pébrine",
       "url": "https://fr.wikipedia.org/wiki/P%C3%A9brine",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Louis Pasteur",
       "url": "https://en.wikipedia.org/wiki/Louis_Pasteur",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): E. Douglas Hume",
@@ -95711,39 +96094,71 @@ window.CRONO = {
    "citas": [],
    "detalle": [
     {
-     "titulo": "La enfermedad",
-     "nivel": "hecho",
-     "texto": "La pebrina toma su nombre de las manchas oscuras, como granos de pimienta, de los gusanos enfermos, que no logran hilar el capullo. La causan parásitos microsporidios, sobre todo Nosema bombycis, nombrado en 1857 por Nägeli. Infecta los huevos: una mariposa portadora puede no mostrar señales y toda su descendencia muere en estado de larva. A mediados del siglo XIX arrasó las crías de gusano de seda.\n\nGuérin-Méneville había señalado el organismo en 1849, confundiéndolo con otra enfermedad, la muscardina. Lo estudiaron después Cornalia, Leydig, Balbiani, Béchamp y Pasteur; las partículas que se veían se llamaban corpúsculos de Cornalia."
+     "titulo": "Qué era la pebrina y cuánto daño hacía",
+     "cuando": "1849 – 1865",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La pebrina, llamada también gattine, es una enfermedad del gusano de seda causada por parásitos microsporidios, principalmente Nosema bombycis y en menor medida especies de Vairimorpha, Pleistophora y Thelohania. Nosema bombycis recibió su nombre en 1857 de Karl Wilhelm von Nägeli. La Wikipedia francesa dice que Guérin-Méneville lo había señalado por primera vez en 1849, antes de que se identificara la pebrina, y que creyó erróneamente que los gusanos que observaba estaban afectados de muscardina. Después de identificarse la enfermedad, Cornalia, Franz Leydig, Balbiani, Béchamp y Pasteur estudiaron más a fondo el agente microbiano, los «corpúsculos» o «corpúsculos de Cornalia».\n\nA simple vista, la pebrina se caracteriza por manchas de color marrón oscuro en el cuerpo de la larva o chenilla y en el adulto, la mariposa. Esos puntos negros parecidos a granos de pimienta le dieron el nombre (pebre es pimienta en provenzal). La larva infectada no puede enrollar las fibras de seda para construir su capullo.\n\nLos parásitos infectan los huevos y pasan así a la generación siguiente. Nosema bombycis llega a través del alimento que comen los gusanos y mata a todos los que nacen de huevos infectados. Si el gusano lo adquiere en estado larvario, se convierte en mariposa sin signos externos visibles; pero la mariposa portadora lo transmite a los huevos y todos los gusanos que nacen de ellos mueren en estado larvario. Por eso es importante descartar los huevos de las mariposas infectadas revisando el líquido corporal de la mariposa al microscopio.\n\nLa enfermedad diezmó las crías de gusano de seda a mediados del siglo XIX. La Wikipedia francesa recuerda que, después de la enfermedad de la patata, la de la vid y la de los árboles frutales, vino la del gusano de seda, llamada gattina en Italia, que perturbó enormemente la fabricación y el comercio de la seda. La Wikipedia en inglés precisa que desde 1853 la pebrina y la flacidez infectaban grandes cantidades de gusanos en el sur de Francia y que hacia 1865 causaban enormes pérdidas a los criadores. A principios del siglo XIX, Agostino Bassi había demostrado que la muscardina la causaba un hongo que infectaba a los gusanos de seda."
+      }
+     ]
     },
     {
-     "titulo": "El encargo a Pasteur",
-     "nivel": "hecho",
-     "texto": "En 1865 Jean-Baptiste Dumas, químico, senador y antiguo ministro de Agricultura y Comercio, pidió a Pasteur que estudiara la plaga. Hizo cinco estancias largas en Alès entre junio de 1865 y 1869. Empezó creyendo que la pebrina y la flacidez, otra enfermedad del gusano, eran la misma; no las distinguió hasta 1867."
+     "titulo": "El encargo: Dumas envía a Pasteur a Alès",
+     "cuando": "1865 – 1870",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1865 Jean-Baptiste Dumas, químico, senador y antiguo ministro de Agricultura y Comercio, pidió a Pasteur que estudiara una nueva enfermedad que diezmaba las explotaciones de gusano de seda del sur de Francia y de Europa, la pebrina. La ficha precisa que Dumas era su maestro. Pasteur aceptó e hizo cinco estancias largas en Alès entre el 7 de junio de 1865 y 1869; trabajó cinco años, hasta 1870. La Wikipedia en inglés describe la pebrina, en lo macroscópico, por manchas negras, y en lo microscópico, por los «corpúsculos de Cornalia». La ficha añade, citando a Fabre, que al empezar Pasteur no había tenido nunca un capullo en la mano."
+      }
+     ]
     },
     {
-     "titulo": "¿Era un parásito?",
-     "nivel": "hecho",
-     "texto": "Pasteur comenzó negando la naturaleza parasitaria de la pebrina, que varios estudiosos, en especial Béchamp, daban por establecida; ni siquiera una nota de Balbiani de agosto de 1866 le hizo cambiar de inmediato, y no lo hizo hasta 1867. El artículo inglés sobre la pebrina atribuye a Béchamp haber sido el primero en reconocer la causa."
+     "titulo": "Los errores iniciales y la prioridad de Béchamp",
+     "cuando": "1865 – 1867",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al llegar a Alès, Pasteur se familiarizó con la pebrina y con otra enfermedad anterior, la flacidez. Cometió el error de creer que ambas eran la misma y que casi todas las enfermedades entonces conocidas del gusano de seda eran idénticas entre sí y a la pebrina; solo en sendas cartas a Dumas del 30 de abril y el 21 de mayo de 1867 distinguió por primera vez las dos.\n\nCometió otro error: empezó negando la naturaleza parasitaria o microbiana de la pebrina, que varios estudiosos, en especial Antoine Béchamp, daban por bien establecida. Tampoco pareció cambiar de inmediato por una nota que Balbiani publicó el 27 de agosto de 1866, aunque al principio la acogió con buenos ojos; la fuente inglesa dice que cambiaría de opinión en el transcurso de 1867. El artículo inglés sobre la pebrina atribuye a Béchamp haber sido el primero en reconocer la causa de la enfermedad.\n\nLa Wikipedia en inglés sobre Pasteur añade que Béchamp se consideraba a sí mismo el primero en haber mostrado el papel de los microorganismos en la fermentación, que ambos mantuvieron durante toda su vida una disputa por la prioridad que se extendió a varios campos y que Béchamp propuso la teoría incorrecta de las microzimas. Según K. L. Manchester, citado en ese artículo, antiviviseccionistas y partidarios de la medicina alternativa promovieron a Béchamp y afirmaron injustificadamente que Pasteur lo había plagiado. La ficha recoge que el historiador Gerald Geison, crítico con Pasteur en otros asuntos, escribió que el libro de Ethel Douglas Hume sí muestra que Pasteur trató muy mal a Béchamp, pero que no le convence de que lo plagió en ningún sentido relevante."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Los historiadores Ferreira y Martins, citados en la ficha, sostienen que Béchamp fue el primero en defender que la pebrina era un parásito, que Pasteur lo negó durante meses y después cambió de idea sin reconocérselo, y que la creosota recomendada por Béchamp nunca llegó a confirmarse como remedio ni a generalizarse."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una exposición atribuye a Béchamp el hallazgo de que el mal brotaba de un crecimiento alterado de las propias microzimas y la propuesta de tratarlo con creosota; según esa versión, los escasos criadores que lo escucharon mantuvieron su producción, en tanto que Pasteur, sin haber visto jamás un gusano de seda, se quedó con el reconocimiento."
+      }
+     ]
     },
     {
-     "titulo": "El remedio y su alcance",
-     "nivel": "hecho",
-     "texto": "Aun antes de entender la causa, Pasteur difundió un método de selección: triturar una muestra de crisálidas, buscar los corpúsculos al microscopio y destinar a reproducción solo las partidas con muy pocas infectadas. Se parecía a uno propuesto unos años antes por Osimo, cuyas pruebas no habían sido concluyentes. Con él frenó la pebrina y salvó buena parte de la sericultura de las Cevenas.\n\nLa flacidez siguió. En 1878 Pasteur lo admitió y lo atribuyó a que los criadores no seguían sus consejos; en 1884 Balbiani reconoció que el método práctico había remediado la pebrina, aunque el avance de la otra enfermedad lo contrarrestaba. La sericultura francesa no quedó a salvo."
+     "titulo": "El método de selección de las semillas",
+     "cuando": "1865 – 1870",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Aun sin entender la causa, Pasteur difundió un método eficaz para frenar los contagios: se elegía una muestra de crisálidas, se trituraba y se buscaban los corpúsculos en el material triturado; si la proporción de pupas con corpúsculos era muy baja, la partida se consideraba buena para la reproducción. Este sistema de selección de las «semillas» (los huevos) se parecía a uno que Osimo había propuesto unos años antes, aunque sus ensayos no habían sido concluyentes. Con este método Pasteur frenó la pebrina y salvó buena parte de la industria de la seda de las Cevenas.\n\nLa Wikipedia en inglés describe además otro procedimiento asociado: después de que las mariposas pusieran los huevos, se trituraban las mariposas, se examinaba la papilla al microscopio y, si aparecían corpúsculos, se destruían los huevos. La misma fuente dice que Pasteur mostró que la enfermedad era hereditaria."
+      }
+     ]
     },
     {
-     "titulo": "Lo que se escribió sobre el mérito",
-     "nivel": "hecho",
-     "texto": "La disputa alimentó la acusación de plagio contra Pasteur. El historiador Gerald Geison, crítico con Pasteur en otros asuntos, escribió que el libro de Ethel Douglas Hume sí muestra que Pasteur trató muy mal a Béchamp, pero que no le convence de que lo plagiara en ningún sentido relevante."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Artur Sala, Béchamp descubrió que la enfermedad venía de un desarrollo anómalo de las microzimas y propuso combatirla con creosota; los pocos sederos que le hicieron caso siguieron produciendo, y Pasteur, que no había visto nunca un gusano de seda, se llevó el mérito."
+     "titulo": "La flacidez resiste: un triunfo parcial",
+     "cuando": "1878 – 1884",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1878, en el Congreso internacional serícola, Pasteur admitió que «si la pebrina está vencida, la flacidez sigue haciendo estragos» y atribuyó su persistencia a que los criadores no habían seguido sus consejos. En 1884 Balbiani, que despreciaba el valor teórico de los trabajos de Pasteur sobre las enfermedades del gusano de seda, reconoció que su método práctico había remediado los estragos de la pebrina, pero añadió que el resultado tendía a quedar contrarrestado por el desarrollo de la flacidez, menos conocida y más difícil de prevenir. La Wikipedia francesa resume que los trabajos de Pasteur permitieron frenar la pebrina, pero no triunfaron sobre la flacidez; la sericultura francesa no quedó a salvo.\n\nSegún la Wikipedia en inglés, Pasteur concluyó que la flacidez la causaban bacterias, mientras que hoy se cree que la causa principal son virus. Su propagación podía ser accidental o hereditaria; la higiene podía prevenir la accidental, y para evitar la hereditaria se usaban para poner los huevos mariposas cuyas cavidades digestivas no contenían los microorganismos causantes."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Hay una tensión que conviene mirar: lo que las fuentes reconocen a Béchamp es haber visto antes que la causa era un parásito; la explicación que Sala le atribuye es un desarrollo anómalo de las propias microzimas. Son causas distintas, una que llega de fuera y otra que nace dentro.\n\nPara resolverlo habría que leer las comunicaciones de Béchamp de 1865 a 1867 y ver qué escribió en cada fecha. Los artículos leídos hoy no hablan de la creosota. Es una hipótesis de trabajo de Nexus, no un dato."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Hay una tensión que conviene mirar: lo que las fuentes reconocen a Béchamp es haber visto antes que la causa era un parásito; la explicación que la tesis de la ficha le atribuye es un desarrollo anómalo de las propias microzimas. Son causas distintas, una que llega de fuera y otra que nace dentro. Para resolverlo habría que leer las comunicaciones de Béchamp de 1865 a 1867 y ver qué escribió en cada fecha.\n\nLos artículos de Wikipedia leídos hoy no mencionan la creosota ni que los sederos que siguieron a Béchamp siguieran produciendo, de modo que esa parte de la tesis no se ha podido confirmar. Tampoco dicen cuánto cobró Pasteur ni si el encargo tuvo remuneración. Sobre la afirmación de que no había visto nunca un gusano de seda, la ficha solo recoge de Fabre que al empezar no había tenido nunca un capullo en la mano.\n\nHay además una discrepancia de fechas dentro del artículo inglés sobre Pasteur: un resumen dice que en sus tres primeros años creyó que los corpúsculos eran un síntoma y que en 1870 concluyó que eran la causa, mientras que el apartado sobre la enfermedad del gusano de seda sitúa su cambio de opinión sobre la naturaleza parasitaria en el transcurso de 1867, como hace la ficha."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -105526,12 +105941,27 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Nature",
       "url": "https://es.wikipedia.org/wiki/Nature",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Época victoriana",
       "url": "https://es.wikipedia.org/wiki/%C3%89poca_victoriana",
       "consultado": "2026-11-24"
+     },
+     {
+      "titulo": "Wikipedia (en): Nature (journal)",
+      "url": "https://en.wikipedia.org/wiki/Nature_(journal)",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Norman Lockyer",
+      "url": "https://en.wikipedia.org/wiki/Norman_Lockyer",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): X Club",
+      "url": "https://en.wikipedia.org/wiki/X_Club",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -105547,6 +105977,75 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Antes de Nature: la ciencia en revistas",
+     "cuando": "1850 – 1869",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el siglo XIX, el avance de la ciencia se registraba sobre todo en revistas escritas en alemán, francés e inglés; en la segunda mitad de la centuria, Reino Unido vivía una gran transformación tecnológica e industrial. Los más respetados eran los de la Royal Society, que habían publicado obras de Newton, Faraday o Darwin, y el número de revistas de divulgación científica se duplicó entre los años cincuenta y sesenta. Sus editores las concebían como «órganos de la ciencia», un puente entre el público y el mundo científico.\n\nNature no fue la primera. Antes hubo Recreative Science (1859), Popular Science Review (1862), The Reader (1863), Quarterly Journal of Science (1864) y Scientific Opinion (1868), entre otras. Todas acabaron fracasando: The Reader cerró en 1867, Recreative Science dejó de publicarse en 1871, Popular Science Review aguantó veinte años hasta 1881, Quarterly Journal cesó en 1885 y Scientific Opinion duró apenas dos años, hasta junio de 1870. La más parecida a Nature por dirección y formato era The Reader, que mezclaba ciencia, literatura y arte para llegar más allá de la comunidad científica."
+      }
+     ]
+    },
+    {
+     "titulo": "La fundación: Lockyer, Macmillan y el primer número",
+     "cuando": "1869",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Joseph Norman Lockyer nació en Rugby el 17 de mayo de 1836 y murió el 16 de agosto de 1920. Científico y astrónomo inglés, se interesó de niño por la ciencia gracias a su padre, pionero del telégrafo eléctrico; tras una educación convencional y viajes por Suiza y Francia, trabajó varios años como funcionario en la Oficina de Guerra. Se instaló en Wimbledon tras casarse con Winifred James y fue un astrónomo amateur muy activo, fascinado por el Sol. En 1868, al observar una línea amarilla en el espectro del Sol, propuso que correspondía a un elemento desconocido, que llamó helio; compartió el crédito con el francés Pierre Janssen. En 1885 fue el primer catedrático de física astronómica del Royal College of Science, hoy Imperial College, y permaneció al frente de Nature hasta poco antes de morir.\n\nPoco después de que cerrara The Reader, del que había sido editor, Lockyer decidió crear una revista científica nueva. La llamó Nature por un verso de William Wordsworth («To the solid ground of nature trusts the Mind that builds for aye»). El editor Alexander Macmillan fue su primer propietario y quien la publicó; la revista salió en otoño de 1869, con periodicidad semanal, y su primer número apareció el 4 de noviembre. Nació como un foro público para las novedades científicas y como una publicación accesible a lectores cultos. Su declaración de intenciones original pedía, en primer lugar, poner ante el público los grandes resultados del trabajo y del descubrimiento científico y reclamar más presencia de la ciencia en la educación y en la vida diaria; en segundo lugar, ayudar a los científicos dándoles información temprana y un espacio para discutir sus cuestiones."
+      }
+     ]
+    },
+    {
+     "titulo": "El X Club, el respaldo financiero y las lecturas del propósito",
+     "cuando": "1869 – 1893",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El X Club era un club de cena de nueve hombres que apoyaban la teoría de la selección natural y el liberalismo académico en la Inglaterra victoriana. Lo inició Thomas Henry Huxley, que convocó la primera cena el 3 de noviembre de 1864; se reunieron en Londres una vez al mes, salvo en julio, agosto y septiembre, desde noviembre de 1864 hasta marzo de 1893. Entre sus miembros estaban George Busk, Edward Frankland, Thomas Archer Hirst, Joseph Dalton Hooker, Thomas Henry Huxley, John Lubbock, Herbert Spencer, William Spottiswoode y John Tyndall, unidos por una «devoción a la ciencia, pura y libre, sin trabas religiosas». Querían reformar la Royal Society y profesionalizar la práctica científica. Entre 1870 y 1878, Hooker, Spottiswoode y Huxley coincidieron en cargos de la Royal Society, y entre 1873 y 1885 se sucedieron en su presidencia; cinco miembros del club presidieron además la Asociación Británica para el Avance de la Ciencia entre 1868 y 1881.\n\nMuchos de los primeros números de Nature se nutrieron de artículos de miembros del X Club, defensores entusiastas de la teoría de Darwin. Para la historiadora Janet Browne, la revista estuvo concebida y criada, más que ninguna otra de su época, para servir a un propósito polémico. El editor John Maddox, que dirigió Nature entre 1966 y 1973 y entre 1980 y 1995, recordaba que el respaldo económico de la familia Macmillan durante los primeros años permitió que el proyecto floreciera y se desarrollara con más libertad que las revistas anteriores. La ficha añade que miembros del X Club apoyaron la publicación, aunque Lockyer no dejó que el círculo de Darwin dominara sus debates."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien ve en Nature y National Geographic instrumentos creados para lavar la reputación del supremacismo en la época victoriana y para mostrar la naturaleza como un torneo en el que vence el más apto."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra lectura más radical sostiene que el problema arranca en la ciencia de la época victoriana, hacia 1850: la familia Rothschild habría adquirido esas dos publicaciones para propagar una idea de la vida funcional al mercado libre y a un proyecto de dominación del mundo."
+      }
+     ]
+    },
+    {
+     "titulo": "De Lockyer a la era digital: expansión, premios y propiedad",
+     "cuando": "1919 – 2015",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lockyer fue sustituido en 1919 por Richard Gregory, que consolidó la presencia internacional de Nature. En 1970 se abrió la oficina de Washington; le siguieron Nueva York (1985), Tokio y Múnich (1987), París (1989), San Francisco (2001), Boston (2004) y Hong Kong (2005). En 1971, bajo John Maddox, la revista se dividió en tres: Nature Physical Sciences, Nature New Biology y Nature; en 1974 volvió a ser una sola. En los años ochenta lanzó más de diez publicaciones nuevas y en 1996 estrenó su sitio web; en 1999 el Nature Publishing Group inició la serie Nature Reviews. En 2008 respaldó por primera vez a un candidato presidencial de EE. UU., Barack Obama. En octubre de 2012 lanzó una edición en árabe en asociación con King Abdulaziz City for Science and Technology, con unos diez mil suscriptores. En diciembre de 2014 anunció enlaces de lectura gratuita para suscriptores y medios seleccionados mediante ReadCube, un sistema financiado por la filial de Macmillan Digital Science. En enero de 2015 se anunció su fusión con Springer Science+Business Media, y en mayo de 2015 Nature quedó bajo Springer Nature, la unión de Springer con Nature Publishing Group, Palgrave Macmillan y Macmillan Education, del grupo Holtzbrinck.\n\nEntre sus trabajos destacados figuran la estructura de doble hélice del ADN (Watson y Crick, 1953), el primer planeta extrasolar, 51 Pegasi b (Mayor y Queloz, 1995), los púlsares, el agujero de ozono, la clonación de la oveja Dolly o el genoma humano. En 2007 recibió, junto con Science, el Premio Príncipe de Asturias de Comunicación y Humanidades."
+      }
+     ]
+    },
+    {
+     "titulo": "Hoy: impacto, revisión por pares y crisis",
+     "cuando": "2015 – 2024",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nature se presenta como una de las revistas científicas más prestigiosas del mundo. Para la mayoría de los científicos, publicar en ella es una marca de prestigio: según Science, los trabajos empíricos suelen recibir muchas citas y eso favorece ascensos, financiación y atención de los medios; la competencia con Science es muy fuerte. La revista rechaza en torno al 95 % de los artículos que recibe para revisión por pares; la versión inglesa dice que se acepta menos del 8 % de los trabajos enviados y que la mayoría se rechaza sin revisión externa. Su factor de impacto aparece con cifras distintas según la fuente y el año: 41,456 según Journal Citation Reports, 49,962 en 2022 según SCI Journal y 50,5 para 2022 según Journal Citation Reports en la versión inglesa. En septiembre de 2022 ocupaba el primer puesto entre las revistas en inglés en Google Scholar, con un índice h de 444, y en 2012 decía tener unos tres millones de lectores únicos al mes.\n\nLa revista también ha tenido escándalos y correcciones. En 2003 retiró cinco artículos del físico Jan Hendrik Schön, publicados entre 2000 y 2001, por datos falsificados; en 2024 retiró un artículo de 2002 sobre células madre, el más citado de los retirados hasta entonces. En 1988 publicó un trabajo de Jacques Benveniste sobre la «memoria del agua» que suscitó polémica y cuya replicación refutó el resultado. Estudios sobre calidad metodológica han señalado que algunas revistas de alto prestigio, Nature incluida, publican estructuras significativamente deficientes y que la fiabilidad global de la investigación puede decaer al subir el rango de la revista. En 2020 se disculpó por su cobertura inicial de la covid-19 y respaldó a Joe Biden; el filósofo de la ciencia Byron Hyde criticó esos pronunciamientos políticos por el daño a la confianza pública."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las dos lecturas sobre el propósito de Nature no están confirmadas por los artículos consultados. Ninguno menciona a la familia Rothschild ni una compra de la revista: el primer propietario y editor fue Alexander Macmillan y desde 2015 la publicación depende de Springer Nature. Tampoco hay datos en lo leído sobre cuánto dinero ganó o perdió la revista en sus primeros años ni sobre el montante del respaldo de los Macmillan. Que la revista naciera en la época victoriana, en un país en plena transformación industrial y científica, es un dato; deducir de ahí una campaña coordinada de supremacismo o una compra por banqueros es una interpretación. Las cifras de factor de impacto y de rechazo también varían entre versiones y conviene fijar su año."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -121206,12 +121705,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Unión Internacional de Telecomunicaciones",
       "url": "https://es.wikipedia.org/wiki/Uni%C3%B3n_Internacional_de_Telecomunicaciones",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): International Telecommunication Union",
       "url": "https://en.wikipedia.org/wiki/International_Telecommunication_Union",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -121225,24 +121724,67 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Por qué se creó",
-     "nivel": "hecho",
-     "texto": "El telégrafo cambió las comunicaciones. Entre 1849 y 1865 hubo acuerdos bilaterales y regionales, y se vio que hacía falta un convenio general para normalizar equipos, instrucciones de operación, tarifas y contabilidad. El gobierno francés reunió en París, del 1 de marzo al 17 de mayo de 1865, a veinte Estados europeos, y allí se firmó el convenio y nació la Unión Telegráfica Internacional."
+     "titulo": "El telégrafo y la necesidad de un convenio",
+     "cuando": "1849 – 1865",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El telégrafo cambió la comunicación a distancia. Entre 1849 y 1865 los Estados de Europa occidental firmaron acuerdos bilaterales y regionales para estandarizar el servicio, pero hacía falta un convenio general que normalizara los equipos, las instrucciones de operación y las tarifas y la contabilidad internacionales.\n\nEntre el 1 de marzo y el 17 de mayo de 1865, el Gobierno francés reunió en París a delegaciones de veinte Estados europeos en la primera Conferencia Telegráfica Internacional. El 17 de mayo se firmó el Convenio Telegráfico Internacional y nació la Unión Telegráfica Internacional, germen de la actual UIT. La edición inglesa la presenta como la primera organización internacional formal y permanente y como el primer organismo internacional de normalización; sus principios básicos incluían el código Morse como alfabeto telegráfico internacional, el secreto de la correspondencia y el derecho de cualquiera a usar la telegrafía internacional."
+      }
+     ]
     },
     {
-     "titulo": "Ampliación y paso a la ONU",
-     "nivel": "hecho",
-     "texto": "En 1906 una conferencia en Berlín creó la Unión Radiotelegráfica, cuya secretaría asumió la oficina telegráfica. En 1932 las dos se fusionaron como Unión Internacional de Telecomunicaciones. El acuerdo con la ONU del 15 de noviembre de 1947, en vigor desde 1949, la hizo agencia especializada. Es la agencia más antigua de la ONU."
+     "titulo": "De la telegrafía a la radio",
+     "cuando": "1906 – 1932",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1906, la primera Convención Radiotelegráfica Internacional, celebrada en Berlín con representantes de 29 naciones, creó la Unión Radiotelegráfica Internacional. La oficina de la Unión Telegráfica Internacional quedó también como administradora central de la nueva conferencia.\n\nDel 3 de septiembre al 10 de diciembre de 1932 se celebró en Madrid una conferencia conjunta de las dos uniones. Ambas se fusionaron en una sola entidad, la Unión Internacional de Telecomunicaciones, y los convenios telegráfico y radiotelegráfico se refundieron en un Convenio Internacional de Telecomunicaciones que abarcaba telegrafía, telefonía y radio."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Giuseppe Nocera destaca que el sistema de Naciones Unidas la incorporó en 1947 y cuenta que conocer su alcance, tras estudiar telecomunicaciones, fue una de sus mayores decepciones."
+     "titulo": "La entrada en el sistema de la ONU",
+     "cuando": "1947 – 1949",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 15 de noviembre de 1947, la UIT y la recién creada Organización de las Naciones Unidas firmaron un acuerdo por el que la UIT pasaba a ser la agencia especializada del sistema de la ONU para las telecomunicaciones mundiales. El acuerdo entró en vigor el 1 de enero de 1949. La edición inglesa la considera la agencia más antigua de la ONU y recuerda que su origen es anterior en décadas a la propia organización. La sede está en Ginebra (Suiza)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lee ese paso como la clave de todo el asunto: una unión nacida en 1865 y con sede en Ginebra que quedó incorporada al sistema de la ONU en 1947. Quien mantiene esa lectura confiesa que conocer el alcance real de la organización, después de haber estudiado telecomunicaciones, fue una de las mayores decepciones de su vida."
+      }
+     ]
+    },
+    {
+     "titulo": "La disputa por el control de internet",
+     "cuando": "noviembre – diciembre de 2012",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En diciembre de 2012 la UIT organizó en Dubái la Conferencia Mundial de Telecomunicaciones Internacionales (WCIT-12), una conferencia de nivel de tratado para revisar el Reglamento de Telecomunicaciones Internacionales, incluida la tarificación internacional. Según los críticos, las propuestas en discusión pretendían someter a la UIT la seguridad, el fraude, la contabilidad del tráfico, los nombres de dominio y las direcciones IP —materias que hasta entonces gestionaban sobre todo ICANN, los registros regionales de Internet y los marcos nacionales—, permitir a los gobiernos bloquear o restringir información difundida por Internet, exigir la identificación de quienes envían y reciben información y hasta cortar la red si la consideraban interferencia en asuntos internos o divulgación de información sensible.\n\nParticiparon ministros de telecomunicaciones de 193 países; la participación activa quedó restringida a los Estados miembros, aunque la sociedad civil y la industria podían aconsejar u observar, lo que la Electronic Frontier Foundation criticó. Google calificó el proceso como una amenaza para una internet libre y abierta. El Parlamento Europeo aprobó el 22 de noviembre de 2012 una resolución en la que sostenía que la UIT no era el organismo adecuado para asumir autoridad regulatoria sobre Internet; la Cámara de Representantes de Estados Unidos hizo lo propio por 397 votos a 0 el 5 de diciembre.\n\nEl 14 de diciembre, 89 de los 152 países firmaron la versión enmendada del Reglamento. No lo firmaron Estados Unidos, Japón, Canadá, Francia, Alemania, Nueva Zelanda, India ni el Reino Unido. El jefe de la delegación estadounidense, Terry Kramer, dijo que no podían apoyar un tratado que no respaldaba el modelo de gobernanza multipartícipe; pese a las ausencias, la UIT anunció un «nuevo tratado global de telecomunicaciones acordado en Dubái»."
+      }
+     ]
+    },
+    {
+     "titulo": "Quién decide hoy",
+     "cuando": "2022 – 2024",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Conferencia de Plenipotenciarios es el órgano supremo de la UIT: está formada por todos los Estados miembros, se reúne cada cuatro años y fija las políticas, la orientación y las actividades de la Unión, además de elegir a los miembros de los demás órganos. Entre conferencias gobierna el Consejo, de 48 miembros, que se reúne una vez al año. El Secretariado se ocupa de la planificación administrativa y presupuestaria, de supervisar el cumplimiento de la normativa y de publicar los resultados, y lo encabeza un secretario general elegido por la Conferencia de Plenipotenciarios para un mandato de cuatro años.\n\nEl 29 de septiembre de 2022, en la Conferencia de Plenipotenciarios de Bucarest, Doreen Bogdan-Martin fue elegida secretaria general con 139 votos de 172 frente a Rashid Ismailov; es la primera mujer que dirige la UIT. La organización tiene 194 Estados miembros —el último en incorporarse fue Palaos, el 19 de septiembre de 2024— y cerca de 900 miembros de sector: empresas, fabricantes, medios, centros de investigación y organismos internacionales y regionales que no votan pero pueden influir en las decisiones. La edición española da cifras algo distintas: 193 países y unas 700 entidades privadas. La UIT se estructura en tres sectores: radiocomunicaciones (UIT-R), normalización (UIT-T) y desarrollo (UIT-D)."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La incorporación fue un acuerdo entre la unión y la ONU. La valoración del autor es personal y la ficha no recoge qué hechos concretos la apoyan.\n\nPendiente: quién decide hoy en sus órganos y quién la financia."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas permiten saber quién vota y quién elige a los responsables, pero no detallan de dónde sale el dinero de la UIT ni cuánto pesa cada contribuyente en su presupuesto: queda abierto quién la financia y en qué proporción. Tampoco cuantifican cuánto influyen las casi 900 entidades privadas en las decisiones que los Estados votan.\n\nLa decepción personal de quien estudió telecomunicaciones es una valoración subjetiva; la ficha no recoge qué hechos concretos la apoyan. Lo que sí consta es el acuerdo de 1947 entre la unión y la ONU. Ninguna fuente leída demuestra que la incorporación respondiera a otra cosa que a ese acuerdo ni detalla el alcance real que tanto impresionó a quien la estudió."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -126240,18 +126782,103 @@ window.CRONO = {
      {
       "titulo": "Vin Mariani (Wikipedia en español)",
       "url": "https://es.wikipedia.org/wiki/Vin_Mariani",
-      "consultado": "2026-11-18"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Angelo Mariani and the use of coca leaf in Vin Mariani (Victoria and Albert Museum)",
       "url": "https://collections.vam.ac.uk/item/O312185/angelo-mariani-and-the-use-plaquette-mouchon-louis-eugene/angelo-mariani-and-the-use-plaquette-mouchon-louis-eug%C3%A8ne/angelo-mariani-and-the-use-plaquette-mouchon-louis-eug%C3%A8ne/angelo-mariani-and-the-use-plaquette-mouchon-louis-eug%C3%A8ne/",
       "consultado": "2026-11-18"
+     },
+     {
+      "titulo": "Wikipedia (en): Vin Mariani",
+      "url": "https://en.wikipedia.org/wiki/Vin_Mariani",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Angelo Mariani (chemist)",
+      "url": "https://en.wikipedia.org/wiki/Angelo_Mariani_(chemist)",
+      "consultado": "2026-12-20"
      }
     ]
    },
    "citas": [],
    "conexiones": [],
    "estado": "borrador",
+   "detalle": [
+    {
+     "titulo": "Quién fue Angelo Mariani",
+     "cuando": "1838 – 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Angelo Mariani, nacido Ange-François Mariani, nació el 17 de diciembre de 1838 en Pero-Casevecchie (Alta Córcega) y murió el 1 de abril de 1914. Procedía de una familia de sanitarios acomodados y trabajó como técnico de farmacia y empresario. Importó toneladas de hojas de coca y usó su extracto en numerosos productos; fue su vino de coca el que lo hizo rico y famoso."
+      }
+     ]
+    },
+    {
+     "titulo": "La coca y el vino: el origen",
+     "cuando": "1860 – 1863",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Vin Mariani era una bebida de vino de Burdeos con extractos de hoja de coca. La Wikipedia en español sitúa su creación en 1863 por Angelo Mariani y la dice inspirada en el «elixir de coca Lorini», creado en 1860. La Wikipedia en inglés explica que a Mariani le interesó la coca y su potencial médico y económico después de leer un trabajo de Paolo Mantegazza sobre los efectos de esa planta, y que entre 1863 y 1868 empezó a comercializar un vino de coca llamado Vin Tonique Mariani (à la Coca du Pérou), hecho con vino de Burdeos y hojas de coca."
+      }
+     ]
+    },
+    {
+     "titulo": "La fórmula: vino, coca y cocaína",
+     "cuando": "1863 – 1868",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El alcohol del vino actuaba como disolvente y extraía la cocaína de las hojas. La bebida contenía al principio 6 mg de cocaína por onza líquida (211,2 mg/L), y la que se exportaba, 7,2 mg por onza (253,4 mg/L), para competir con el mayor contenido de cocaína de bebidas similares que se vendían en Estados Unidos.\n\nLa Wikipedia en español describe que la mezcla de alcohol etílico y cocaína estimulaba el sistema nervioso central de forma parecida a la cocaína sola, pero que el efecto se veía potenciado por un compuesto que se generaba en el hígado, el etilencoca."
+      }
+     ]
+    },
+    {
+     "titulo": "La publicidad, los testimonios y los papas",
+     "cuando": "1863 – 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mariani vendió el tónico como remedio para numerosas dolencias y lo presentó como estimulante de la energía, el apetito y el ánimo, además de como potenciador del rendimiento para artistas y deportistas. Sus anuncios aseguraban que restauraba la salud, la fuerza, la energía y la vitalidad.\n\nBuscó el respaldo de familias reales, políticos, escritores y artistas europeos y, según decía, llegó a reunir más de cuatro mil testimonios, que reimprimió en periódicos y revistas como publicidad. Entre quienes lo elogiaron o lo bebieron figuran el escritor Émile Zola, el compositor Charles Gounod, las actrices Sarah Bernhardt y Adelina Patti, el inventor Thomas Edison, el expresidente estadounidense Ulysses S. Grant y el primer ministro francés Jules Méline, que lo tomaba pese a ser contrario al alcohol.\n\nLos papas León XIII y, más tarde, Pío X lo bebieron. León XIII apareció en un cartel que lo recomendaba y concedió a Mariani una medalla de oro del Vaticano por haberlo creado."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura divulgativa sobre los orígenes ocultistas de la medicina moderna se fija en el Vin Mariani como vino con coca de 1863 y recuerda que varios pontífices estaban entre quienes lo bebían; lo señala como ejemplo de cómo un producto comercial se revistió de autoridad sanitaria y religiosa."
+      }
+     ]
+    },
+    {
+     "titulo": "De inspiración a la Coca-Cola",
+     "cuando": "1885 – 1886",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia en inglés dice que el Vin Mariani fue aparentemente una inspiración para la bebida de vino con coca que John S. Pemberton lanzó en 1885, Pemberton's French Wine Coca. La receta era muy parecida, hojas de coca incluidas, y solo se diferenciaba por la nuez de cola africana, que aportaba cafeína. Ese mismo año, cuando Atlanta y el condado de Fulton aprobaron una ley de prohibición, Pemberton respondió con una versión carbonatada y sin alcohol que llamó Coca-Cola, por sus ingredientes estimulantes: hojas de coca y nueces de cola. El artículo sobre Angelo Mariani añade que la French Wine Coca se relanzó en 1886 como Coca-Cola."
+      }
+     ]
+    },
+    {
+     "titulo": "El final del producto y su relanzamiento",
+     "cuando": "1914 – 2014",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mariani no transmitió su receta a las generaciones siguientes de su familia, y el Vin Mariani dejó de producirse tras su muerte en 1914. En 2014 lo relanzó Christophe Mariani, sin parentesco con él, según la Wikipedia en inglés."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas no dan cifras de ventas ni del patrimonio que acumuló Mariani: solo dicen que el vino de coca lo hizo rico y famoso. Tampoco explican cuánto pesó el respaldo de los papas en las ventas ni si los testimonios se pagaron. La relación con la Coca-Cola se presenta como una posible inspiración, no como una receta cuya copia esté demostrada."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -128712,12 +129339,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): X Club",
       "url": "https://es.wikipedia.org/wiki/X_Club",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Época victoriana",
       "url": "https://es.wikipedia.org/wiki/%C3%89poca_victoriana",
       "consultado": "2026-11-24"
+     },
+     {
+      "titulo": "Wikipedia (en): X Club",
+      "url": "https://en.wikipedia.org/wiki/X_Club",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Nature (journal)",
+      "url": "https://en.wikipedia.org/wiki/Nature_(journal)",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -128745,6 +129382,71 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Antecedentes: ciencia y religión en disputa",
+     "cuando": "1859 – 1864",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia en inglés describe que el X Club nació en un periodo de conflicto entre ciencia y religión en la Inglaterra victoriana. La publicación en 1859 de «El origen de las especies», de Charles Darwin, desató un vendaval de argumentos: la élite científica de aficionados acomodados y naturalistas clericales, junto a la Iglesia de Inglaterra, atacó la teoría, pues desde principios de siglo veía el evolucionismo como un ataque al orden social aristocrático y divino. Las ideas de Darwin fueron acogidas por teólogos liberales y por una nueva generación de científicos profesionales asalariados; quienes luego formarían el X Club respaldaron a Darwin y vieron su obra como un avance en la libertad frente a la injerencia clerical. Sus miembros tuvieron un papel notable en proponer a Darwin para la medalla Copley en 1864.\n\nEn 1860 se publicó «Essays and Reviews», una colección de anglicanos liberales que analizaba la Biblia como cualquier otra obra literaria. La red del X Club la apoyó, Lubbock buscó una alianza entre teólogos liberales anglicanos y científicos, y dos de aquellos teólogos fueron condenados por herejía; aunque el Gobierno revocó la sentencia en apelación, Samuel Wilberforce y otros organizaron peticiones y una reacción contra la evolución. En 1862 el obispo John William Colenso publicó un análisis crítico de los cinco primeros libros del Antiguo Testamento, y la red del X Club lo respaldó. En 1863 surgió una grieta por la teoría de la raza: la Anthropological Society of London, que rechazaba el darwinismo, sostenía que la esclavitud era defendible según la teoría de la evolución; los que serían miembros del X Club se alinearon con la Ethnological Society of London, que denunciaba la esclavitud y defendía el liberalismo académico. Lubbock, Huxley y Busk intentaron limitar las contribuciones de la Anthropological Society a la British Association for the Advancement of Science. Así, en 1864 el grupo combatía por unir a la comunidad científica londinense en torno al liberalismo académico."
+      }
+     ]
+    },
+    {
+     "titulo": "La fundación: la cena del 3 de noviembre de 1864",
+     "cuando": "1864 – 1865",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1864 Thomas Henry Huxley escribió a Joseph Dalton Hooker que temía que él y su red de amigos se distanciaran y propuso crear un club para mantener los lazos; Hooker aceptó. Huxley insistió siempre en que el único propósito era la sociabilidad, pero otros miembros, sobre todo Thomas Archer Hirst, afirmaron que había otras intenciones; en su descripción de la primera reunión, Hirst escribió que los unía una «devoción por la ciencia, pura y libre, sin trabas de dogmas religiosos». La Wikipedia en inglés señala como objetivo clave reformar la Royal Society para profesionalizar la práctica de la ciencia.\n\nLa primera cena fue el 3 de noviembre de 1864 en el St. George's Hotel de Albemarle Street, en el centro de Londres. A ella asistieron ocho miembros; William Spottiswoode se sumó en la segunda reunión, en diciembre de 1864, y completó los nueve: George Busk, Edward Frankland, Thomas Archer Hirst, Joseph Dalton Hooker, Thomas Henry Huxley, John Lubbock, Herbert Spencer, William Spottiswoode y John Tyndall. Charles Darwin no fue miembro. Los nueve ya se conocían, compartían origen de clase media, creencias teológicas parecidas e interés por la historia natural, el naturalismo y el pensamiento libre de influencia religiosa; todos eran de mediana edad salvo Lubbock, que tenía 30 años, y todos vivían en Londres salvo él. Se invitó a entrar a William Benjamin Carpenter y a William Fergusson, que declinaron, y se decidió no admitir a nadie más.\n\nEl nombre «X Club» se eligió en mayo de 1865 porque, según Spencer, no comprometía a nada; se lo había sugerido la señora Busk. La noche de la primera reunión se acordó reunirse el primer jueves de cada mes, salvo en julio, agosto y septiembre, a las seis de la tarde, para terminar antes de las reuniones de la Royal Society. Las cenas se celebraron en el St. George's Hotel, luego en el Almond's Hotel de Clifford Street y, tras 1886, en el Athenaeum Club."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una exposición dibuja el X Club como un cenáculo de élite integrado por los economistas más eminentes de su tiempo, entre ellos Spencer y Malthus, con ideas eugenistas; según esa versión, Darwin habría sido un miembro indispensable y Tyndall figuraría igualmente en el grupo."
+      }
+     ]
+    },
+    {
+     "titulo": "El poder del club en la ciencia",
+     "cuando": "1864 – 1893",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1864 y 1893 el club y sus miembros alcanzaron gran notoriedad y una influencia sobre el pensamiento científico comparable, según la Wikipedia en inglés, a la de la Scientific Lazzaroni en Estados Unidos y la Society of Arcueil en Francia. Entre 1870 y 1878, Hooker, Spottiswoode y Huxley ocuparon cargos a la vez en la Royal Society; entre 1873 y 1885 presidieron esa institución de forma consecutiva. Spottiswoode fue tesorero de la Royal Society entre 1870 y 1878 y Huxley fue elegido secretario principal en 1872; Frankland fue secretario de Asuntos Exteriores entre 1895 y 1899 y Hirst sirvió tres veces en el Consejo entre 1864 y 1882.\n\nFuera de la Royal Society, cinco miembros del club presidieron la British Association for the Advancement of Science entre 1868 y 1881; Hirst presidió la London Mathematical Society entre 1872 y 1874; Busk fue examinador y llegó a presidente del Royal College of Surgeons, y Frankland presidió la Chemical Society entre 1871 y 1873. Entre los nueve hubo tres medallas Copley, cinco medallas reales, dos medallas Darwin, una Rumford, una Lyell y una Wollaston, además de dieciocho doctorados honorarios, dos caballeros, un consejero privado y un juez de paz.\n\nMuchos contemporáneos vieron el club como una facción científica, y algunos, como Richard Owen, lo acusaron de tener demasiada influencia en la configuración del panorama científico de la Inglaterra de finales del siglo XIX. Huxley contó que oyó a dos socios del Athenaeum Club decir: «Bueno, gobiernan los asuntos científicos y, la verdad, en conjunto no lo hacen mal». Las notas informales de las primeras reuniones confirman en parte esas preocupaciones: se discutía a menudo sobre la nominación de miembros para cargos de grandes sociedades y sobre la negociación de pensiones y medallas. En 1876 el club votó incluso apoyar colectivamente la candidatura de Lubbock al Parlamento. Huxley, en cambio, siempre sostuvo que el propósito era juntar a amigos que de otro modo se habrían distanciado y que la distinción posterior de todos sus miembros fue coincidencia."
+      }
+     ]
+    },
+    {
+     "titulo": "El club y la revista Nature",
+     "cuando": "1869 – 1870",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nature fue fundada en el otoño de 1869 por Norman Lockyer y Alexander Macmillan como foro público para las innovaciones científicas. La Wikipedia en inglés cuenta que muchos de sus primeros números se nutrieron de artículos de miembros del X Club, científicos de ideas liberales, progresistas y algo controvertidas para la época, y que Janet Browne ha propuesto que Nature, más que cualquier otra revista científica del periodo, se concibió, nació y creció para servir a un propósito polémico. Añade que quizá esa liberalidad científica hizo que durara más que sus predecesoras."
+      }
+     ]
+    },
+    {
+     "titulo": "Enfermedad, riñas y disolución",
+     "cuando": "1883 – 1893",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hacia 1880 los miembros ocupaban puestos prominentes y el club era muy apreciado, pero empezó a desintegrarse. En 1883 murió Spottiswoode de fiebre tifoidea y, según Spencer, solo dos de los ocho restantes tenían buena salud. La asistencia disminuyó; en 1885 Frankland y Lubbock propusieron elegir nuevos miembros, y la propuesta no prosperó. En 1889 Huxley y Spencer riñeron por la nacionalización de la tierra y dejaron de hablarse. Los miembros envejecían y algunos se mudaron fuera de Londres; ante la escasa asistencia se habló de terminar. La última reunión se celebró sin ceremonia en marzo de 1893 y solo asistieron Frankland y Hooker."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas hoy no describen el X Club como un club de economistas ni mencionan ideas eugenistas entre sus fines. La lista de los nueve miembros que da la Wikipedia en inglés incluye a Tyndall y a Spencer, pero no a Malthus ni a Darwin. Malthus había muerto en 1834, treinta años antes de la fundación, y Darwin no fue miembro del club. Spencer figura como uno de los científicos del grupo, no como economista, y Tyndall, científico del grupo, sí perteneció.\n\nTampoco hay actas formales: la propuesta de noviembre de 1885 de llevar notas oficiales fue rechazada por contravenir la única regla, la de no tener reglas. Lo que se sabe de las reuniones descansa en notas informales y recuerdos, y sigue discutiéndose si el club fue solo un círculo de amigos o un grupo coordinado para gobernar la ciencia; Huxley defendía lo primero y Hirst y otros indicios apuntan a lo segundo."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -128937,7 +129639,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Abraham Flexner",
       "url": "https://es.wikipedia.org/wiki/Abraham_Flexner",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Abraham Flexner",
+      "url": "https://en.wikipedia.org/wiki/Abraham_Flexner",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Flexner Report",
+      "url": "https://en.wikipedia.org/wiki/Flexner_Report",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -128949,6 +129661,81 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Raíces, formación y escuela experimental",
+     "cuando": "1866 – 1905",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Abraham Flexner nació en Louisville (Kentucky) el 13 de noviembre de 1866. Era el sexto de nueve hijos de inmigrantes judíos originarios de Alemania y el primero de la familia en terminar la enseñanza secundaria y acceder a la universidad. Estudió clásicas en la Universidad Johns Hopkins y se graduó en 1886, con diecinueve años y solo dos de estudios. En 1905 amplió estudios de psicología en Harvard y en Berlín, sin completar un título superior.\n\nTenía tres hermanos varones —Jacob, Bernard y Simon— y una hermana, Rachel. Simon Flexner llegó a ser patólogo, bacteriólogo e investigador médico del Instituto Rockefeller para la Investigación Médica entre 1901 y 1935; Abraham había ayudado a financiar sus estudios de Medicina en Johns Hopkins y los de su hermana en Bryn Mawr.\n\nTras graduarse en 1886 regresó a Louisville, donde enseñó clásicas cuatro años antes de abrir su propia escuela preparatoria, conocida como Mr. Flexner's School. Allí aplicó ideas poco ortodoxas: no daba notas tradicionales, no imponía un plan de estudios estándar ni exámenes y no llevaba expediente académico; prefería grupos pequeños y el desarrollo individual. Sus alumnos empezaron a ser admitidos en colleges de prestigio y el método llamó la atención. En 1896 se casó con Anne Laziere Crawford, antigua alumna de su escuela, maestra y luego dramaturga y autora de libros infantiles; el éxito de una obra teatral suya financió los estudios en Harvard y el año europeo. Tuvieron dos hijas, Jean y Eleanor."
+      }
+     ]
+    },
+    {
+     "titulo": "Del libro crítico al encargo de la Fundación Carnegie",
+     "cuando": "1904 – 1910",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1904 la Asociación Médica Estadounidense creó el Consejo de Educación Médica para reformar la enseñanza de la medicina. En 1908, a fin de acelerar la eliminación de las escuelas que no alcanzaban sus estándares, el Consejo contrató con la Fundación Carnegie para el Avance de la Enseñanza un estudio del panorama estadounidense. El presidente de la Fundación, Henry Pritchett, buscaba a alguien para dirigir una serie de estudios sobre las profesiones y eligió a Flexner, que no era médico, científico ni docente de medicina, sino educador y escritor.\n\nSu libro The American College: A Criticism (1908) era una impugnación de la enseñanza superior estadounidense en la que atacaba, sobre todo, la clase magistral como método y lamentaba que la investigación hubiera acaparado recursos y atención de los colleges. A Pritchett le interesaron su capacidad de redacción y su rechazo de la educación tradicional; lo incorporó al personal de investigación de la Fundación Carnegie en 1908. La edición española cuenta que Flexner creyó que lo confundían con su hermano Simon, porque él no era médico, y que Pritchett le respondió que precisamente buscaba a un educador y no a un médico.\n\nFlexner visitó las 155 escuelas de Medicina entonces en funcionamiento en Estados Unidos y Canadá. Su informe se publicó en 1910 como boletín número cuatro de la Fundación Carnegie, con el título Medical Education in the United States and Canada."
+      }
+     ]
+    },
+    {
+     "titulo": "El diagnóstico: demasiadas escuelas y demasiados médicos",
+     "cuando": "1910",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Informe Flexner describía un panorama muy desigual. Muchas facultades eran escuelas comerciales propiedad de uno o varios médicos, sin vinculación universitaria, sostenidas con las matrículas y con títulos en dos años de estudio en los que el laboratorio y la disección podían ser opcionales; pocos profesores tenían dedicación completa y la regulación pública era mínima.\n\nTomando como modelo la Escuela de Medicina de Johns Hopkins, Flexner propuso reducir de 155 a 31 el número de centros y de médicos mal formados; exigir al menos diploma de secundaria y dos años de estudios universitarios de ciencias antes de ingresar; alargar la carrera a cuatro años; vincular las escuelas a las universidades; darles laboratorios y profesorado a tiempo completo; someter la enseñanza clínica a las facultades; aumentar la financiación y fortalecer el control estatal del ejercicio.\n\nEl informe se pronunció también sobre quién debía estudiar Medicina. Defendió cerrar cinco de las siete facultades para estudiantes afroamericanos —solo Howard y Meharry siguieron abiertas— y sostuvo que los médicos negros debían atender sobre todo a pacientes negros y desempeñar tareas sanitarias subordinadas, además de justificar su formación por la protección de los blancos frente a enfermedades. Sobre las mujeres escribió que no parecía faltarles oportunidad y sí inclinación. La Asociación de Colegios Médicos de Estados Unidos retiró en 2020 su nombre del premio que había creado en su honor por esas escrituras racistas y sexistas."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que cambió y a quién perjudicó",
+     "cuando": "1910 – 1935",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El informe tuvo gran repercusión en la prensa. Catorce facultades de Chicago fueron descritas con dureza, mientras Johns Hopkins, Harvard, Michigan, Wake Forest, McGill, Toronto y Western Reserve recibieron elogios. Entre 1910 y 1935 más de la mitad de las escuelas de Medicina estadounidenses se fusionaron o cerraron: en 1904 había 160 centros que expedían títulos de Medicina con más de 28.000 estudiantes; en 1920 quedaban 85 con 13.800; en 1935, 66, de los cuales 57 estaban integrados en universidades. Las facultades de medicina alternativa —homeopatía, electroterapia, medicina ecléctica, naturopatía— fueron cerradas o forzadas a cambiar sus planes de estudio. En Canadá solo la Western University fue considerada insuficiente y ninguna cerró.\n\nEl resultado fue una medicina más científica y mejor pagada, pero también más excluyente: se redujeron mucho las oportunidades de las mujeres y de los médicos negros, y varias universidades volvieron a admitir exclusivamente a varones para ajustarse a una matrícula más pequeña. Algunas escuelas despidieron a profesores veteranos como parte de su renovación. En 1920, el 92 % de las facultades exigía ya dos o más años de universidad a sus aspirantes."
+      }
+     ]
+    },
+    {
+     "titulo": "Quién pagó y el Instituto de Estudios Avanzados",
+     "cuando": "1912 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Flexner permaneció dos años más en la Fundación Carnegie asesorando a las escuelas. En 1912 publicó Medical Education in Europe. Poco después pasó a la General Education Board, fundación privada creada con el respaldo del magnate John D. Rockefeller. La edición española data su entrada en 1913 y la inglesa en 1912; ambas convienen en que fue secretario del organismo. Desde allí impulsó programas filantrópicos de financiación de facultades de Medicina y consiguió que otros ricos donaran grandes sumas. Con la ayuda de la Junta fundó en 1917 la Lincoln School, escuela experimental abierta en cooperación con la facultad de Teachers College de la Universidad de Columbia. La edición española dice que permaneció en la Junta hasta 1928; la inglesa acota su servicio a 1912-1925.\n\nEn 1930 los hermanos Louis Bamberger y Caroline Bamberger Fuld, dueños de unos grandes almacenes vendidos a Macy's, querían crear una escuela de Medicina en Newark que diera preferencia a solicitantes judíos para combatir la discriminación que sufrían. Flexner les explicó las exigencias de un hospital universitario y en junio de 1930 los convenció de financiar en su lugar un Instituto de Estudios Avanzados. El centro se creó en Princeton, se sostiene con donaciones privadas y carece de estudios de grado; su principio era la búsqueda del conocimiento por sí mismo. Flexner lo dirigió entre 1930 y 1939 y logró atraer a matemáticos y científicos europeos amenazados por el nazismo: Kurt Gödel, John von Neumann, Hermann Weyl y Albert Einstein, que llegó en 1933."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura lo presenta como hombre de confianza de los designios filantrópicos de Rockefeller y Carnegie, y recuerda que era hermano de Simon Flexner."
+      }
+     ]
+    },
+    {
+     "titulo": "Los últimos años y la memoria",
+     "cuando": "1939 – 2020",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Flexner se jubiló al frente del Instituto en 1939. Publicó su autobiografía, I Remember, en 1940; murió en Falls Church (Virginia) el 21 de septiembre de 1959, a los 92 años, y está enterrado en el cementerio de Cave Hill, en Louisville.\n\nSu figura quedó ligada al Informe Flexner. La Asociación Estadounidense de Colegios Médicos creó con su nombre un premio anual de educación médica que retiró en 2020 por sus escritos racistas y sexistas; el premio homólogo de la Universidad de Kentucky también fue renombrado, y Louisville bautizó en 1978 una calle del distrito hospitalario como Abraham Flexner Way. La valoración del informe sigue dividida: se le reconoce haber elevado la calidad y la base científica de la medicina y se le critica por haber cerrado escuelas que atendían a pobres, mujeres y negros. Thomas N. Bonner defendió que el propio Flexner trabajó para salvar las dos facultades negras que graduaban a más médicos afroamericanos."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas documentan el encargo de la Fundación Carnegie y el trabajo posterior en la General Education Board sostenida por Rockefeller, pero no llaman «agente» a Flexner ni describen un mandato secreto; si la palabra quiere decir algo más que esos vínculos institucionales, no queda aclarado. Tampoco permiten medir cuánto pesaron los intereses de la Asociación Médica Estadounidense o de los financiadores en las recomendaciones concretas del informe.\n\nHay discrepancias menores entre las dos ediciones sobre su etapa en la General Education Board: la inglesa la fecha entre 1912 y 1925; la española, entre 1913 y 1928. El resto de las fechas centrales coincide."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -130305,7 +131092,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Albert Abraham Michelson",
       "url": "https://es.wikipedia.org/wiki/Albert_Abraham_Michelson",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Michelson–Morley experiment",
+      "url": "https://en.wikipedia.org/wiki/Michelson–Morley_experiment",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -130320,6 +131112,87 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Niñez, formación y primer experimento",
+     "cuando": "1852 – 1881",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Albert Abraham Michelson nació el 19 de diciembre de 1852 en Strzelno, entonces Prusia y hoy Polonia, hijo de un comerciante judío. En 1854 la familia se trasladó a Murphys, California. Estudió en la Lincoln Grammar School de San Francisco, se graduó en 1869 en la Boys High School y la familia se mudó después a Virginia City, Nevada.\n\nA los diecisiete años ingresó en la Academia Naval de los Estados Unidos, en Annapolis, recomendado por Ulysses S. Grant. Se graduó como oficial en 1873 y entre 1875 y 1879 fue instructor de física y química en la Academia."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1879 fue destinado a la Oficina del Almanaque Náutico, en Washington, donde trabajó con el astrónomo Simon Newcomb. Ya en Annapolis había realizado en 1877 su primer experimento sobre la velocidad de la luz como demostración de clase.\n\nCon financiación de su suegro y siguiendo la recomendación de Newcomb, estudió física en Berlín, Heidelberg, el Collège de France y la École polytechnique. Dejó la Armada en 1881."
+      }
+     ]
+    },
+    {
+     "titulo": "El interferómetro y el experimento de 1887",
+     "cuando": "1881 – 1887",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1881 Michelson usó un prototipo de interferómetro para estudiar el movimiento de la Tierra respecto al éter. En 1882 aceptó una cátedra de Física en la Case School of Applied Science de Cleveland, donde diseñó un interferómetro mejorado, y la mantuvo hasta 1889.\n\nEn 1885 comenzó a colaborar con Edward W. Morley, profesor de Química de la Western Reserve University, con quien se propuso confirmar el experimento de Fizeau, mejorar la medición de 1881 y fijar la longitud de onda de la luz como patrón de longitud. En 1886 ambos dieron por confirmado el coeficiente de arrastre de Fresnel. La Wikipedia inglesa recoge que Michelson sufrió una crisis de salud mental en septiembre de 1885, de la que se repuso el mes siguiente."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El experimento de 1887 se hizo entre abril y julio en el sótano de la residencia Adelbert de la Western Reserve University. La luz se reflejaba repetidamente por los brazos hasta recorrer 11 metros, y el aparato, montado sobre un bloque de arenisca, flotaba en una cubeta de mercurio para poder girar. Esperaban un desplazamiento de unas 0,4 franjas; el máximo observado fue de 0,02 y la media mucho menor que 0,01. El resultado fue negativo: no hallaron diferencia apreciable entre la velocidad de la luz en distintas direcciones.\n\nDesde los modelos del éter de la época, el resultado parecía refutar el éter estacionario con arrastre parcial y confirmar el arrastre completo. El artículo inglés señala que Michelson nunca aceptó del todo el resultado y que la prueba pasó a ser conocida como el experimento fallido más famoso de la historia. Michelson y Morley abandonaron la búsqueda del viento de éter y pasaron a usar su técnica para fijar la longitud de onda de la luz como patrón de medida."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el experimento de 1887 se limitó a desmontar la idea de un éter quieto y que de él salió fijada la velocidad de la luz en 300.000 kilómetros por segundo."
+      }
+     ]
+    },
+    {
+     "titulo": "El Nobel y la cátedra de Chicago",
+     "cuando": "1890 – 1927",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1890 pasó a la Clark University de Worcester y en 1893 fue jefe del Departamento de Física de la nueva Universidad de Chicago, donde permaneció hasta su jubilación en 1929. En 1907 se convirtió en el primer estadounidense que obtuvo el Premio Nobel de Física, «por el trabajo sobre instrumentos ópticos de precisión y las investigaciones espectroscópicas y metrológicas realizadas con su ayuda».\n\nTambién recibió el Premio Rumford en 1888, la Medalla Matteucci en 1904, la Medalla Copley en 1907 y la Medalla Franklin en 1923, entre otras distinciones. Presidió la Sociedad Estadounidense de Física en 1900, la Asociación Estadounidense para el Avance de la Ciencia en 1910–1911 y la Academia Nacional de Ciencias entre 1923 y 1927."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1918 regresó a la Armada para servir durante la Primera Guerra Mundial. En 1925 ocupó cátedras distinguidas en la Universidad de Chicago, a las que renunció para incorporarse al Observatorio de Monte Wilson, en Pasadena.\n\nSe había casado en 1877 con Margaret McLean Hemingway, con quien tuvo tres hijos; tras divorciarse, se casó en 1899 con Edna Stanton, con quien tuvo tres hijas."
+      }
+     ]
+    },
+    {
+     "titulo": "La velocidad de la luz: de 1906 a 1926",
+     "cuando": "1906 – 1926",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1906, E. B. Rosa y N. E. Dorsey, del National Bureau of Standards, obtuvieron con un método eléctrico un valor de 299.781 ± 10 km/s. A partir de 1920 Michelson planeó una medición desde el Observatorio de Monte Wilson a lo largo de una línea de casi 22 millas hasta Lookout Mountain. En 1922 el Coast and Geodetic Survey comenzó dos años de mediciones de la línea de tierra con cintas de acero invar; determinada la longitud en 1924, las mediciones de luz se hicieron durante los dos años siguientes y dieron un valor publicado de 299.796 ± 4 km/s."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia española señala que la medición se vio perjudicada por el humo de incendios forestales, que desenfocaba la imagen del espejo, y por la posible descolocación de los puntos de referencia a causa del terremoto de Santa Bárbara del 29 de junio de 1925. El mismo artículo recuerda que Michelson construyó un interferómetro para medir la longitud del metro con gran precisión a partir de las longitudes de onda de una línea espectral de un gas estable."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años y medición póstuma",
+     "cuando": "1929 – 1935",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Michelson se jubiló en 1929. En 1930 inició con Francis G. Pease y Fred Pearson una medición dentro de un tubo de vacío de 1,6 km en Pasadena, California. Murió el 9 de mayo de 1931 en Pasadena cuando solo se habían hecho 36 de las 233 series de mediciones previstas. El experimento continuó pese a los problemas de inestabilidad geológica y condensación, y el valor de 299.774 ± 11 km/s se publicó póstumamente en 1935."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El resultado nulo de 1887 se presenta como una de las primeras pruebas fuertes contra ciertas teorías del éter y como un antecedente de la relatividad especial. La Wikipedia española recoge que Einstein reconoció ese trabajo como base de la teoría de la relatividad; la inglesa añade que los historiadores discuten cuánto influyó realmente en él.\n\nQueda por confirmar la atribución de la cifra de 300.000 km/s al experimento: ni el artículo inglés ni el español la relacionan con él, y la ficha oficial dice que Michelson midió la velocidad de la luz con gran precisión, sin ligarla a 1887. El artículo inglés sí describe el resultado como prueba contra el éter estacionario."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -134495,7 +135368,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Arthur Conan Doyle",
       "url": "https://es.wikipedia.org/wiki/Arthur_Conan_Doyle",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Arthur Conan Doyle",
+      "url": "https://en.wikipedia.org/wiki/Arthur_Conan_Doyle",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -134507,6 +135385,71 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Infancia, medicina y primeros pasos",
+     "cuando": "1859 – 1887",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Arthur Ignatius Conan Doyle nació el 22 de mayo de 1859 en Edimburgo, hijo de Charles Altamont Doyle y Mary Foley, de familia católica irlandesa. El alcoholismo del padre dispersó la familia en 1864; con ayuda de unos tíos estudió en colegios jesuitas de Inglaterra y de Austria. Aunque se crió católico, después rechazó esa fe y se hizo agnóstico.\n\nEn 1876 ingresó en Medicina en la Universidad de Edimburgo y se graduó en 1881. Allí conoció al médico forense Joseph Bell, que le inspiraría a Sherlock Holmes. En 1880 fue cirujano en un ballenero y después médico de un barco en la costa de África Occidental. En 1879 publicó su primer relato, «The Mystery of the Sasassa Valley». En 1882 abrió consultorio propio en Portsmouth, con poco éxito, y en 1885 se casó con Louisa Hawkins. Mientras esperaba pacientes escribió «A Study in Scarlet», la primera novela de Holmes, que Ward Lock aceptó en noviembre de 1886. En 1887, en Southsea, influido por el mayor general Alfred Wilks Drayson, empezó a investigar fenómenos psíquicos, asistió a una veintena de sesiones y escribió a la revista espiritualista «Light» declarándose espiritualista."
+      }
+     ]
+    },
+    {
+     "titulo": "Sherlock Holmes: éxito, derechos y regreso",
+     "cuando": "1887 – 1903",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ward Lock le pagó 25 libras por todos los derechos de «A Study in Scarlet», publicada en 1887. Holmes se inspiraba en Joseph Bell. En 1890 apareció «The Sign of the Four» y desde 1891 las historias breves se publicaron en «The Strand Magazine»; Doyle se convirtió en uno de los autores más famosos y mejor pagados de su tiempo. Le molestaba que el personaje le quitara tiempo para sus novelas históricas: en noviembre de 1891 escribió a su madre que pensaba matar a Holmes y, tras subir su precio para disuadir a los editores, comprobó que seguían pagándolo.\n\nEn diciembre de 1893, en «The Final Problem», hizo caer a Holmes y al profesor Moriarty por las cataratas de Reichenbach. Las protestas del público lo obligaron a recuperar al personaje: en 1901 con «The Hound of the Baskervilles» y en 1903 con «The Adventure of the Empty House», donde se explica que solo había muerto Moriarty. La producción holmesiana acabaría sumando cuatro novelas y 56 relatos breves, el último de 1927. Doyle escribió además novelas históricas, la serie del profesor Challenger —«El mundo perdido» (1912)— y los relatos del brigadier Gerard."
+      }
+     ]
+    },
+    {
+     "titulo": "Política, justicia y la Gran Guerra",
+     "cuando": "1900 – 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Durante la segunda guerra bóer fue médico voluntario en el hospital de campaña de Bloemfontein, entre marzo y junio de 1900. Escribió «The Great Boer War» y «The War in South Africa: Its Cause and Conduct», que defendía la causa británica; atribuyó a este último su nombramiento de caballero por Eduardo VII en 1902. Se presentó dos veces al Parlamento como liberal unionista, en 1900 y 1906, y perdió ambas.\n\nInvestigó por su cuenta dos casos cerrados que acabaron con dos condenados exonerados. En el de George Edalji (1906) combatió una condena injusta, y su esfuerzo contribuyó en parte a la creación del Tribunal de Apelación Penal en 1907. En el de Oscar Slater pagó la mayor parte de los costes de la apelación que prosperó en 1928. También hizo campaña por la reforma del Estado Libre del Congo, con su panfleto «The Crime of the Congo» (1909), y defendió la vacunación obligatoria.\n\nAl estallar la Primera Guerra Mundial, con 55 años, intentó alistarse como soldado raso y lo rechazaron; ayudó en la propaganda y en el apoyo a voluntarios civiles. En 1914 figuró entre los 53 escritores británicos que firmaron la «Declaración de los Autores», que justificaba la entrada del Reino Unido en la guerra. Su hijo Kingsley, herido en el Somme en 1916, murió de neumonía el 28 de octubre de 1918."
+      }
+     ]
+    },
+    {
+     "titulo": "El espiritismo militante y sus polémicas",
+     "cuando": "1916 – 1926",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1916, en plena guerra, lo que tomaba por poderes psíquicos de la niñera de sus hijos, Lily Loder Symonds, y la mortalidad de la contienda lo llevaron a presentarse públicamente como espiritualista y a predicar una «Nueva Revelación» de Dios para consolar a los deudos. Publicó «The New Revelation» (1918) y «The Vital Message» (1919).\n\nSu fe no cedió ante las pruebas en contra. Defendió las fotos de las hadas de Cottingley en «The Coming of the Fairies» (1922), que décadas después se demostraron falsas; creyó que el mago Harry Houdini tenía poderes sobrenaturales, aunque este le explicaba que todo era ilusión, y su amistad acabó en ruptura pública; defendió al fotógrafo de espíritus William Hope y llevó a 84 miembros de la Sociedad de Investigación Psíquica a dimitir en protesta. En 1920 debatió en el Queen's Hall de Londres con el escéptico Joseph McCabe, que publicó después un folleto para refutar sus argumentos. En 1926 publicó en dos volúmenes «The History of Spiritualism» y puso la piedra fundacional de un templo espiritualista en Camden: de las 600 libras que costó, aportó 500.\n\nLa versión española dice que la muerte de Kingsley le hizo estrechar su vínculo con los círculos del espiritismo; la inglesa precisa que Doyle ya se presentaba públicamente como espiritualista en 1916 y que Kingsley murió en 1918, sostiene que quienes atribuyen su giro a esa muerte se equivocan, y añade que las muertes de la guerra reforzaron su convicción."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo pone como ejemplo de escritor que aseguraba haber visto a su propio personaje, Sherlock Holmes, y recuerda que terminó en el espiritismo."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años y muerte",
+     "cuando": "1927 – 1930",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1927 concedió una entrevista filmada en la que habló de Sherlock Holmes y del espiritismo; ese año apareció el último de sus 56 relatos breves de Holmes. En 1928 viajó con su familia a Sudáfrica, Rodesia, Mozambique y Kenia para propagar el espiritismo, viaje que recogió en «Our African Winter»; en 1929 siguió dando conferencias por Holanda, Dinamarca, Suecia y Noruega hasta quedar agotado.\n\nEl 7 de julio de 1930 fue hallado en el vestíbulo de Windlesham Manor, su casa de Crowborough (Sussex), agarrado al pecho; murió de un ataque al corazón a los 71 años. Fue enterrado el 11 de julio en el jardín de rosas de Windlesham y más tarde trasladado junto a su esposa al cementerio de la iglesia de Minstead, en New Forest (Hampshire). Se consideraba espiritualista y no cristiano."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguno de los dos artículos de Wikipedia consultados dice que Doyle viera a Sherlock Holmes; confirman su inclinación al espiritismo y que habló de ambos asuntos, pero la afirmación sobre la aparición del personaje solo consta como tesis. Tampoco se ha podido comprobar si llegó a decir que lo veía o si era una manera de hablar. Las fechas de su giro espiritualista no son del todo coincidentes entre las ediciones: la española lo enlaza con la muerte de Kingsley y la inglesa señala que ya era público en 1916."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -138562,7 +139505,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Cecil Rhodes",
       "url": "https://es.wikipedia.org/wiki/Cecil_Rhodes",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Cecil Rhodes",
+      "url": "https://en.wikipedia.org/wiki/Cecil_Rhodes",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Rhodes Trust (redirige a Rhodes House)",
+      "url": "https://en.wikipedia.org/wiki/Rhodes_Trust",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -138579,24 +139532,79 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Empresario minero y político británico (1853-1902), hijo de un vicario, enviado a Sudáfrica a los 17 años por salud."
+     "titulo": "Origen, Oxford y primer testamento",
+     "cuando": "1853 – 1881",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cecil John Rhodes nació el 5 de julio de 1853 en Bishop's Stortford (Hertfordshire, Inglaterra), hijo del reverendo Francis William Rhodes, vicario de la Iglesia de Inglaterra, y de Louisa Peacock. Era el cuarto varón y el sexto hijo del matrimonio. A los dieciséis años su padre lo sacó de la escuela y poco después la familia lo envió a Natal (Sudáfrica) con la esperanza de que el clima mejorara su delicada salud. Llegó a Durban el 1 de septiembre de 1870 y vivió con dinero prestado por su tía y madrina Sophia.\n\nEn Kimberley entró en el negocio de los diamantes en 1871, con dieciocho años. En 1873 se matriculó en el Oriel College de Oxford, pero solo cursó un trimestre antes de volver a Sudáfrica por la muerte de su madre y sus problemas de salud; regresó a Oxford en 1876. Allí le influyó el discurso de John Ruskin sobre el deber imperial británico. En junio de 1877, siendo estudiante, se hizo masón en la Apollo University Lodge y siguió siéndolo hasta su muerte.\n\nEse mismo año, antes de amasar su fortuna, redactó un testamento en el que imaginaba una sociedad secreta destinada a extender el dominio británico por el mundo, incluida la recuperación de Estados Unidos como parte del Imperio británico. Su biógrafo lo califica de «fantasía de gran alcance». En 1881 entró en el Parlamento de la Colonia del Cabo por Barkly West, con 27 años."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Entró en los diamantes en Kimberley y en dos décadas casi dominó el mercado mundial; fundó la De Beers. Diputado desde 1881 y primer ministro del Cabo (1890-1896), expropió tierras a africanos y endureció los requisitos de voto para excluir a los negros. Su Compañía Británica de Sudáfrica colonizó los territorios llamados Rodesia. Dimitió tras la incursión de Jameson. Supremacista blanco e imperialista, creó las becas Rhodes."
+     "titulo": "Los diamantes: De Beers y la financiación de los Rothschild",
+     "cuando": "1880 – 1890",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En abril de 1880 Rhodes y su socio Charles Rudd fundaron la De Beers Mining Company con 200.000 libras de capital; la Wikipedia española añade que en 1885 controlaba más del 50 % de las concesiones de Kimberley. El 13 de marzo de 1888, tras fusionar varias explotaciones, Rhodes y Rudd crearon De Beers Consolidated Mines con financiación de N. M. Rothschild & Sons: con 200.000 libras de capital, la compañía poseía el mayor interés en la mina y Rhodes fue su secretario y presidente.\n\nCon financiación de N. M. Rothschild & Sons, Rhodes y su hermano fueron comprando las explotaciones menores de Kimberley, y en 1890 su monopolio sobre el suministro mundial de diamantes quedó sellado con un acuerdo estratégico con el Diamond Syndicate de Londres para mantener altos los precios."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una versión afirma que el único caso del que tiene noticia en que los Rothschild trabajaran al servicio de otra persona es el de Rhodes, y que después fueron los Rothschild los que pusieron a trabajar a su servicio a los Rockefeller."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, dejó su fortuna para continuar un imperio británico y estadounidense, de donde surgen la Mesa Redonda y los Peregrinos; fue el único que tuvo a los Rothschild trabajando para él, y estos pusieron después a trabajar a los Rockefeller."
+     "titulo": "Primer ministro del Cabo: tierra, voto y Rodesia",
+     "cuando": "1888 – 1896",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Rhodes fue primer ministro de la Colonia del Cabo de 1890 a 1896. En esos años impulsó leyes para expulsar a los africanos negros de sus tierras y abrir paso al desarrollo industrial. La Franchise and Ballot Act de 1892 subió el requisito de propiedad para votar de 25 a 75 libras, lo que redujo drásticamente el número de negros capacitados para votar, y la Glen Grey Act de 1894 limitó la tierra que podían poseer legalmente. Rhodes sostenía que al africano había que tratarlo como a un niño y negarle el voto, y que convenía hacerle ver que en el futuro nueve décimas partes de ellos tendrían que vivir del trabajo manual."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1888 Rhodes obtuvo del rey ndebele Lobengula la concesión Rudd, que llevó a la creación en 1889 de la Compañía Británica de Sudáfrica (BSAC), con carta de la Corona para gobernar, policiar y hacer tratados y concesiones desde el Limpopo hasta los grandes lagos de África central. La compañía colonizó los territorios que en 1895 recibieron el nombre de Rodesia (hoy Zimbabue y Zambia). Rhodes usó su fortuna y la de socios como Alfred Beit para financiar la expansión, y su «factor imperial» —pagar la administración de los territorios del norte y colaborar con los representantes británicos— servía a la vez a sus negocios y a los intereses de Gran Bretaña frente a portugueses, alemanes y bóeres."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1895 Rhodes apoyó la incursión de Jameson, un ataque no autorizado contra la República de Transvaal de Paul Kruger, con el beneplácito tácito del secretario de Estado para las Colonias Joseph Chamberlain. El fracaso de la incursión le obligó a dimitir como primer ministro del Cabo en 1896, aunque siguió como director gerente de la BSAC hasta junio de ese año y volvió a su consejo en 1898. La incursión contribuyó al estallido de la segunda guerra bóer."
+      }
+     ]
+    },
+    {
+     "titulo": "Matabelelandia, la guerra bóer y la muerte",
+     "cuando": "1896 – 1902",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras dimitir se trasladó a Matabelelandia, donde se nombró coronel de una columna irregular durante la segunda guerra Matabele; el artículo inglés le atribuye instrucciones de dureza extrema contra los ndebele, como ordenar a un oficial que matara a todos los que pudiera. Entre agosto y octubre de 1896 se entrevistó con los jefes ndebele y les convenció de que depusieran las armas.\n\nDurante la segunda guerra bóer, Rhodes se trasladó a Kimberley al comenzar el sitio de la ciudad y su compañía aportó agua, refrigeración, fortificaciones, un tren blindado, proyectiles y un cañón, el Long Cecil; también presionó al Gobierno británico para que acudiera al rescate. Murió el 26 de marzo de 1902 en su casa de Muizenberg, cerca de Ciudad del Cabo, a los 48 años, de un fallo cardiaco. Un tren fúnebre llevó el cuerpo desde el Cabo hasta Rodesia, deteniéndose en las estaciones para que la gente le rindiera homenaje. Fue enterrado, según su voluntad, en Malindidzimu, en los montes Matobo (actual Zimbabue), junto a Leander Starr Jameson y 34 soldados británicos muertos en la patrulla Shangani."
+      }
+     ]
+    },
+    {
+     "titulo": "El testamento final, las becas y la tesis del imperio WASP",
+     "cuando": "1899 – 1902",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En su testamento definitivo, de julio de 1899, con el dinero ya ganado, Rhodes dispuso la creación de las becas Rhodes para que estudiantes varones de territorios bajo dominio británico o que lo habían estado, y de Alemania, cursaran estudios en su antigua universidad, Oxford. El artículo inglés cita entre sus fines formar líderes con espíritu público y buenas cualidades y «hacer imposible la guerra» fomentando la amistad entre las grandes potencias, y subraya que el testamento estipulaba que las becas se concedieran sin distinción de raza. Las becas se financian con su patrimonio y las administra el Rhodes Trust, establecido en 1902 conforme a su testamento y a leyes posteriores; es una fundación educativa que sostiene a becarios de catorce circunscripciones y concede becas de hasta tres años desde 1903.\n\nTambién dejó una gran zona de la ladera de Table Mountain; parte de esa propiedad pasó a la Universidad de Ciudad del Cabo, otra parte al Jardín Botánico Nacional de Kirstenbosch y mucho quedó sin urbanizar como zona de conservación. En 2002 el Rhodes Trust creó con Nelson Mandela la beca Mandela Rhodes."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que Rhodes dejó su fortuna para que otros continuaran un imperio «WASP», británico y estadounidense, y que de ese legado surgieron la Mesa Redonda y luego una sociedad secreta, los Peregrinos."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El proyecto imperial y las becas constan. En lo leído no aparecen la Mesa Redonda, los Peregrinos ni los Rothschild.\n\nLectura de trabajo de Nexus: la financiación de la De Beers es el punto donde comprobar la tesis."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las voces consultadas confirman que la banca de los Rothschild financió a Rhodes en De Beers, pero no dicen que los Rothschild trabajaran a sus órdenes; la ficha oficial ya advertía de que esa tesis se discute. Ninguna de las fuentes leídas menciona a los Rockefeller, la Mesa Redonda ni los Peregrinos en relación con Rhodes o su testamento, ni confirma que su fortuna se destinara a un imperio «WASP». La sociedad secreta figura solo como deseo en su testamento de 1877, antes de acumular su riqueza, y el propio artículo recuerda que el testamento final se centró en las becas.\n\nHay discrepancias entre las fuentes: la Wikipedia española da 1854 como año de nacimiento en la introducción y 1853 en el cuerpo, y 1887 en la introducción y 1880 en el cuerpo para la creación de De Beers; la inglesa y la ficha oficial dan 1853, y la inglesa fecha De Beers Consolidated Mines en 1888."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -138795,7 +139803,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Charles Joseph Bonaparte",
       "url": "https://en.wikipedia.org/wiki/Charles_Joseph_Bonaparte",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Charles Joseph Bonaparte",
+      "url": "https://es.wikipedia.org/wiki/Charles_Joseph_Bonaparte",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -138813,24 +139826,69 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Abogado estadounidense (Baltimore, 1851-1921), nieto de Jérôme Bonaparte, hermano de Napoleón I, y de Elizabeth Patterson. La rama americana no usó títulos."
+     "titulo": "Un Bonaparte de Baltimore",
+     "cuando": "1851 – 1871",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Charles Joseph Bonaparte nació en Baltimore (Maryland) el 9 de junio de 1851. Era hijo de Jérôme («Bo») Napoleon Bonaparte (1805-1870) y de Susan May Williams (1812-1881), y nieto de Jérôme Bonaparte, rey de Westfalia, el hermano menor del emperador Napoleón I; su abuela fue Elizabeth Patterson Bonaparte. Por esa línea era sobrino nieto de Napoleón. La familia estadounidense nunca usó títulos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1871 se graduó en el Harvard College, donde fue presidente fundador de la Signet Society; siguió en la Harvard Law School y ejerció la abogacía en Baltimore. Allí se hizo conocido en los movimientos de reforma municipal y nacional, defendió el derecho al voto de los residentes negros y fue uno de los fundadores, y en algún momento presidente, de la Liga Municipal Nacional."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Graduado en Harvard, ejerció en Baltimore y destacó en los movimientos de reforma municipal y nacional; fundó la Reform League de Baltimore (1885), presidió la Liga Municipal Nacional y defendió el voto de los negros. Con Theodore Roosevelt fue secretario de Marina y fiscal general, cargo en el que creó el Bureau of Investigation, origen del FBI."
+     "titulo": "Reformador municipal y federal",
+     "cuando": "1875 – 1904",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1875 se casó con Ellen Channing Day, con quien no tuvo hijos. En 1885 fundó la Reform League de Baltimore, que en las elecciones municipales de 1895 arrasó: apartó a los políticos de la maquinaria demócrata en barrios donde el partido era mayoritario y gobernó brevemente con eficacia. Fue miembro de la Junta de Comisionados de Indios entre 1902 y 1904 y presidió en 1904 la Liga Nacional de Reforma del Servicio Civil; también fue patrono de la Universidad Católica de América y en 1899 pronunció el discurso inaugural de la primera promoción del College of Notre Dame of Maryland.\n\nEn 1903 recibió la medalla Laetare de la Universidad de Notre Dame. En las presidenciales de 1904 fue uno de los candidatos republicanos a elector presidencial en Maryland; con un resultado inusual, fue el único republicano elegido, y se ha conjeturado que su reputación influyó en ello."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, un Bonaparte estadounidense, al que llama sobrino de Napoleón, fue fiscal general y ayudó a fundar el FBI."
+     "titulo": "De la Marina a la Fiscalía General",
+     "cuando": "1905 – 1909",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1905 el presidente Theodore Roosevelt lo nombró secretario de la Marina. En 1906 pasó a la Fiscalía General (Attorney General), cargo que ocupó hasta el final del mandato de Roosevelt. Se distinguió por los pleitos contra los trust: inició el que deshizo el monopolio de la American Tobacco Company y se le conoció como «Charlie, the Crook Chaser» («Charlie, el cazador de delincuentes»)."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1908 creó en el Departamento de Justicia una Oficina de Investigación (Bureau of Investigation), germen del FBI. La ficha oficial precisa que el 26 de julio de 1908 firmó la nota que organizó un cuerpo regular de agentes especiales y que, desde 1909, el cuerpo se llamó Bureau of Investigation."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una versión divulgativa lo presenta como un Bonaparte de Estados Unidos, «sobrino de Napoleón», que llegó a fiscal general y cooperó en la fundación del FBI."
+      }
+     ]
+    },
+    {
+     "titulo": "Los últimos años y el legado",
+     "cuando": "1910 – 1921",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1912 apoyó al tercer partido de Roosevelt, el Bull Moose. Vivió en su finca Bella Vista, en las afueras de Baltimore, donde se negó a instalar luz eléctrica y telégrafo y siguió desplazándose en coche de caballos. Murió allí el 28 de junio de 1921, a los 70 años, de corea, entonces llamada «baile de San Vito», y fue enterrado en el cementerio Loudon Park de Baltimore. Su principal legado institucional es la Oficina que se convirtió en el FBI."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El cargo y la fundación constan. El parentesco es de sobrino nieto, no de sobrino."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El parentesco está claro en las fuentes: era nieto de Jérôme Bonaparte y, por tanto, sobrino nieto de Napoleón, no sobrino. Llamarlo sobrino es una simplificación incorrecta que la ficha ya advertía; no se ha encontrado en lo leído de dónde procede esa etiqueta."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La fecha exacta de la nota que creó el cuerpo de agentes, el 26 de julio de 1908, solo consta en la ficha oficial y en las fuentes que esta cita; las wikipedias leídas se limitan a decir 1908. Tampoco detallan el presupuesto inicial de la Oficina ni cuántos agentes tenía al nacer."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -140722,7 +141780,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Dayton Miller",
       "url": "https://en.wikipedia.org/wiki/Dayton_Miller",
-      "consultado": "2026-11-15"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Michelson–Morley experiment",
+      "url": "https://en.wikipedia.org/wiki/Michelson%E2%80%93Morley_experiment",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -140741,6 +141804,65 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Formación, cátedra y primeros trabajos",
+     "cuando": "1866 – 1900",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dayton Clarence Miller nació el 13 de marzo de 1866 en Ohio, hijo de Charles Webster Dewey y Vienna Pomeroy Miller. Se graduó en la Universidad Baldwin en 1886 y se doctoró en astronomía en Princeton en 1890 bajo la dirección de Charles A. Young. Pasó toda su carrera docente en la Case School of Applied Science de Cleveland (Ohio), como jefe del departamento de Física desde 1893 hasta su jubilación en 1936.\n\nTras el descubrimiento de los rayos X por Wilhelm Röntgen en 1895, Miller usó tubos de rayos catódicos fabricados por William Crookes para obtener algunas de las primeras imágenes fotográficas de objetos ocultos, entre ellas la de una bala alojada en un miembro humano. Era además un consumado flautista aficionado y perteneció a la Academia Estadounidense de Artes y Ciencias y a la Sociedad Filosófica Estadounidense."
+      }
+     ]
+    },
+    {
+     "titulo": "El interferómetro, Morley y el primer resultado nulo",
+     "cuando": "1900 – 1924",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1900 Miller comenzó a trabajar con Edward Morley en la detección de una deriva del éter. Partieron del tipo de aparato del experimento de Michelson y Morley y en 1904 publicaron otro resultado nulo; los estudios de Morley y Miller entre 1902 y 1904 también dieron resultados negativos dentro de los márgenes de error. Años después, aquellos resultados se citarían en apoyo de la relatividad de Einstein.\n\nMiller era partidario de la teoría del éter y del espacio absoluto y contrario a la relatividad de Einstein. Después de 1904 siguió perfeccionando la técnica, con millones de mediciones, y llegó a construir el interferómetro más sensible de su tiempo. Su aparato creció hasta unos 32 metros de brazos efectivos y lo probó en varios lugares, incluido lo alto del monte Wilson; para evitar que las paredes bloquearan el supuesto viento de éter usó una caseta de paredes finas, sobre todo de lona.\n\nEn 1908 su interés por la acústica lo llevó a desarrollar el phonodeik, una máquina para registrar fotográficamente las ondas sonoras que empleó para comparar las formas de onda de flautas de distintos materiales. Durante la Primera Guerra Mundial trabajó, a petición del Gobierno, en las características de las ondas de presión de los cañones grandes."
+      }
+     ]
+    },
+    {
+     "titulo": "Presidencias y la búsqueda del viento de éter en Mount Wilson",
+     "cuando": "1921 – 1933",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En los años veinte Miller ocupó la secretaría, la vicepresidencia y la presidencia de la Sociedad Estadounidense de Física, fue presidente de la División de Ciencias Físicas del Consejo Nacional de Investigaciones y miembro fundador de la Sociedad Acústica de América, que presidió entre 1931 y 1933. La Academia Nacional de Ciencias lo eligió en 1921 y formó parte del Consejo Nacional de Investigaciones entre 1927 y 1930.\n\nEn 1925 y 1926 Miller realizó en el observatorio de Mount Wilson (California) extensas mediciones de la deriva del éter con su interferómetro. Acumuló más de 326.000 giros del aparato con 16 lecturas cada uno, más de 5,2 millones de mediciones. Con luz blanca y brazos de 32 metros creyó ver un desplazamiento de 0,12 ± 0,01 franjas, incompatible con cero, con una fase que apuntaba hacia la constelación del Dorado. El análisis de la amplitud sugería un arrastre del éter; el de la fase, que el Sistema Solar se desplazaba hacia el Dorado a 227 km/s. Miller presentó todo ello como indicio positivo de una deriva, con una magnitud de unos 9 km/s (alrededor de un tercio de la velocidad de la Tierra alrededor del Sol).\n\nEl efecto era diminuto y mucho menor de lo que predecía un éter estacionario: para encajar con sus datos había que suponer que el éter era arrastrado con la Tierra mucho más de lo que admitían las teorías al uso, algo incompatible con otros fenómenos como la aberración estelar. Otros experimentos veían desplazamientos de unas 0,01 franjas, y el efecto mayor que Miller creyó medir no se reprodujo en ninguna parte; ni siquiera sus propias mediciones de 1904 con Morley, que dieron una deriva de 0,015."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una versión lo sitúa al frente de las sociedades estadounidenses de astronomía y de acústica, y le atribuye varios ensayos con interferómetro hechos en 1925 y 1926 para medir la corriente de éter; añade que en 1927 sus resultados se habrían dado por descartados."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra lectura lo coloca al mando de la sociedad de acústica y asegura que invirtió cerca de quince años en idear un interferómetro que no tuviera ninguna fuente de error, antes de pasar a medir."
+      }
+     ]
+    },
+    {
+     "titulo": "Críticas y revisión",
+     "cuando": "1927 – 2006",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En los años veinte otros experimentos, con interferometría y con técnicas distintas, dieron también resultado nulo. Georg Joos repitió el ensayo con un interferómetro de 21 metros y obtuvo una magnitud cincuenta veces menor; Miller atribuyó la diferencia a que Joos trabajaba a poca altitud y bajo techo, pero en su resumen final admitió que sus propios resultados no variaban entre Cleveland y Mount Wilson, lo que debilitaba el argumento del arrastre del éter. Einstein sugirió que la altitud y la temperatura podían explicar el efecto, y Miller respondió que había tenido en cuenta la temperatura y que su señal seguía el tiempo sideral, no el ciclo solar. El artículo sobre el experimento de Michelson–Morley señala que Miller ignoró críticas que mostraban la inconsistencia de sus datos y la refutación del experimento de Hammar, y que sus hallazgos se discutieron en una reunión recogida en 1928, donde se convino en que hacían falta más pruebas.\n\nEn 1955 Robert S. Shankland, S. W. McCuskey, F. C. Leone y G. Kuerti reanalizaron sus mediciones y concluyeron que la señal era espuria, debida en parte a fluctuaciones estadísticas y sobre todo a errores sistemáticos por temperaturas locales mal controladas, pues la sala del aparato estaba deliberadamente abierta a la intemperie. No hallaron señal estadísticamente significativa de éter. En 2006, Roberts volvió a tratar los datos originales con técnicas modernas y consideró que los aparentes efectos periódicos podían surgir de la primitiva reducción de datos y eran estadísticamente insignificantes. Las precisiones actuales han descartado los resultados de Miller, que nadie ha reproducido."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas no confirman que Miller presidiera una sociedad astronómica estadounidense: lo hacen secretario, vicepresidente y presidente de la Sociedad Estadounidense de Física en los años veinte, y presidente de la Sociedad Acústica de América entre 1931 y 1933. Tampoco fechan en 1927 el descarte de sus resultados: los demás experimentos nulos se fueron acumulando a lo largo de los años veinte, su informe se discutió en una reunión de 1928 y la revisión decisiva es de 1955.\n\nNo consta que pasara quince años diseñando un interferómetro «sin fuentes de error»: los artículos dicen que siguió perfeccionando la técnica después de 1904 y que llegó a construir el aparato de 32 metros, pero no detallan ese plazo ni que el diseño eliminara todos los errores; de hecho, las críticas posteriores se centraron en los gradientes térmicos. Las fuentes lo presentan como partidario del éter y del espacio absoluto y contrario a la relatividad, y señalan que siguió defendiendo sus resultados."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -146141,7 +147263,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Ferdinand Foch",
       "url": "https://es.wikipedia.org/wiki/Ferdinand_Foch",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Georgetown University: Foch, doctorado honorario y espada de oro (1921)",
@@ -146152,6 +147274,16 @@ window.CRONO = {
       "titulo": "The New York Times, 7-11-1921: Foch, miembro de los Caballeros de Colón",
       "url": "https://www.nytimes.com/1921/11/07/archives/foch-made-member-of-k-o-c-order-marshal-their-guest-on-the-last.html",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): Ferdinand Foch",
+      "url": "https://en.wikipedia.org/wiki/Ferdinand_Foch",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (fr): Ferdinand Foch",
+      "url": "https://fr.wikipedia.org/wiki/Ferdinand_Foch",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -146190,24 +147322,119 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Mariscal francés (Tarbes, 1851 – París, 1929), de familia católica de clase media; educado en colegios jesuitas de Tarbes, Rodez y Metz."
+     "titulo": "Tarbes: familia católica y colegios jesuitas",
+     "cuando": "1851 – 1873",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ferdinand Jean Marie Foch nació el 2 de octubre de 1851 en Tarbes (Altos Pirineos), sexto de los siete hijos de una familia católica burguesa; su padre, Bertrand Jules Napoleón Foch, era recaudador de impuestos, y su madre, Marie Sophie Jacqueline Dupré, era profundamente religiosa. Estudió en Tarbes, Gourdan-Polignan, Rodez y Lyon, y cursó enseñanza en los colegios jesuitas Saint-Michel de Saint-Étienne y Saint-Clément de Metz. Su hermano menor, Germain Foch (1854-1929), se hizo jesuita; las wikipedias inglesa y francesa sugieren que aquello pudo frenar su ascenso militar en una República anticlerical."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Cuando estalló la guerra franco-prusiana, en 1870, se alistó con 19 años en el 4.º Regimiento de Infantería, que no combatió. Tras la derrota francesa aprobó los exámenes de acceso a las grandes escuelas científicas e ingresó en la École Polytechnique en noviembre de 1871; después estudió en la Escuela de Aplicación de Artillería e Ingeniería y salió de ella en 1873 como oficial de artillería, destinado como teniente al 24.º Regimiento de Artillería de Tarbes."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una semblanza destaca que nació en una familia católica del suroeste de Francia, que estudió en Tarbes y en los colegios jesuitas de Saint-Étienne y Metz, y que su hermano Germain profesó en la Compañía de Jesús."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Politécnico y artillero, profesor y director de la Escuela de Guerra, autor de Des principes de la guerre. En 1914 destacó en el Marne; dirigió el grupo de ejércitos del norte en 1915-1916 con muchas bajas. En marzo de 1918 recibió el mando supremo aliado, coordinó los ejércitos hasta la victoria y presidió el armisticio de Compiègne. Se le atribuye haber llamado a Versalles un armisticio de veinte años."
+     "titulo": "Profesor, teórico y oficial de artillería",
+     "cuando": "1873 – 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1876 completó su formación de oficial de artillería montada en la escuela de caballería de Saumur y ascendió a capitán en 1878. En 1883 se casó con Julie Bienvenüe. Estudió en la Escuela Superior de Guerra en 1885 y fue profesor de historia militar, estrategia y táctica general entre 1895 y 1901; llegó a coronel en 1903 y a general de brigada en 1907. En 1913 recibió el mando del XX Cuerpo de Ejército en Nancy.\n\nComo docente se convirtió en el gran teórico francés de la ofensiva. Sus cursos, reunidos en Des Principes de la Guerre (1903) y De la Conduite de la Guerre (1904), insistían en la voluntad de vencer como primera condición de la victoria y en la iniciativa ofensiva, sin renunciar a la prudencia táctica: advertía que la temeridad en el ataque podía causar pérdidas prohibitivas. Discípulo de Napoleón y lector de Clausewitz, influyó en Joffre cuando este preparó el Plan XVII de 1913. Pero sus ideas, deformadas por contemporáneos y discípulos, se asociaron a la «ofensiva a ultranza» que dominó los círculos militares antes de 1914; cuando los libros de Foch se citaron para justificar las ofensivas desastrosas que llevaron al ejército francés al borde del motín de 1917, su reputación quedó dañada."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra detalla su formación jesuita y su hermano jesuita, lo ve agresivo hasta la imprudencia en 1914-1916, y cuenta condecoraciones de los Caballeros de Colón y de Georgetown en 1921 y un discurso atribuyendo su éxito a los jesuitas."
+     "titulo": "La Gran Guerra: el Marne, las ofensivas y la destitución",
+     "cuando": "1914 – 1917",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al estallar la Primera Guerra Mundial mandaba el XX Cuerpo de Ejército, integrado en el Segundo Ejército de Castelnau. En agosto de 1914 avanzó hacia la línea Sarrebourg-Morhange y sufrió fuertes pérdidas en la batalla de las Fronteras; tras la derrota del XV Cuerpo a su derecha tuvo que retirarse, cubrió la retirada hacia Nancy y contraatacó para impedir el cruce del río Meurthe. En esos combates murió su único hijo, Germain, oficial de 24 años, aunque la muerte no se le confirmó hasta febrero de 1915."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Poco después recibió el mando del IX Ejército para la primera batalla del Marne, con Maxime Weygand como jefe de Estado Mayor. Su sector resistió los ataques alemanes y sostuvo el pivote del frente; se le atribuye la frase «Mi centro cede, mi derecha retrocede: la situación es excelente, ataco», aunque la Wikipedia inglesa señala que hay poca evidencia de que el mensaje se enviara. El 4 de octubre de 1914 fue nombrado comandante en jefe adjunto de la zona norte, a cargo de coordinar los ejércitos franceses del norte y la relación con los británicos durante la carrera hacia el mar; coordinó la defensa en la primera batalla de Ypres. Los británicos lo consideraron valioso: Sir John French dijo que era «el mejor general del mundo», mientras que el teniente general William Robertson lo tenía por un charlatán.\n\nEn 1915, al frente del Grupo de Ejércitos del Norte, dirigió la ofensiva de Artois, y en 1916 la participación francesa en el Somme. Fue muy criticado por su táctica y las enormes bajas —la Wikipedia francesa cifra 192 000 muertos y heridos franceses en Artois y 204 253 pérdidas francesas en el Somme—; en diciembre de 1916 Joffre lo destituyó del mando del grupo de ejércitos del Norte y lo envió a Italia. En enero de 1917 recibió provisionalmente el Grupo de Ejércitos del Este y en mayo, al sustituir Pétain a Nivelle, fue nombrado jefe del Estado Mayor general del Ejército."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otro juicio lo retrata como un comandante arrojado hasta la temeridad durante las campañas de 1914 a 1916."
+      }
+     ]
+    },
+    {
+     "titulo": "El generalísimo y el armisticio",
+     "cuando": "1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la primavera de 1918, ante la gran ofensiva alemana, la coordinación aliada se hundía. El 26 de marzo, en la conferencia de Doullens, los gobiernos francés y británico encargaron a Foch coordinar la acción de todos los ejércitos aliados en el frente occidental; el 3 de abril, en Beauvais, recibió la dirección estratégica de las operaciones y el 14 de abril, el título oficial de general en jefe de los ejércitos aliados en Francia. En mayo sus poderes se extendieron al frente italiano."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Foch detuvo la ofensiva alemana —incluido el ataque sorpresa del Chemin des Dames el 27 de mayo— y lanzó la contraofensiva. El 18 de julio de 1918, en la segunda batalla del Marne, los tanques de Mangin atacaron en el bosque de Villers-Cotterêts; los alemanes, sorprendidos, retrocedieron y ya no pararon. En agosto fue elevado a mariscal de Francia y, junto a Haig, planeó la ofensiva final que se abrió el 26 de septiembre y derrumbó a Alemania. El 11 de noviembre de 1918 aceptó la petición de armisticio alemán de manos del delegado Matthias Erzberger, en un vagón de ferrocarril en el claro de Rethondes (Compiègne); se firmó a las 5:45 y entró en vigor a las 11 de la mañana. Foch se negó a decretar un alto el fuego inmediato entre ambos momentos, lo que según la Wikipedia inglesa causó unos 11 000 heridos o muertos más. Ese mismo día fue elegido para la Academia de Ciencias y diez días después para la Academia Francesa."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra semblanza cuenta que a finales de marzo de 1918 recibió el mando de todas las fuerzas aliadas frente a la ofensiva alemana de primavera."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma añade que contuvo el ataque alemán, desencadenó la contraofensiva que inclinó la victoria y acogió la solicitud de armisticio de Alemania."
+      }
+     ]
+    },
+    {
+     "titulo": "Versalles, honores y muerte",
+     "cuando": "1919 – 1929",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la Conferencia de Paz de París (1919), Foch defendió que el Rin fuera la frontera militar occidental de Alemania y que se ocupara o separara la Renania de forma permanente para impedir una nueva invasión. Lloyd George y Wilson se opusieron y solo aceptaron una ocupación militar aliada de quince años, que Foch consideró insuficiente. Juzgó el Tratado de Versalles una «capitulación» y una «traición», demasiado blando con Alemania. Se le atribuye la frase «Esto no es la paz, esto es un armisticio por veinte años»; la Wikipedia inglesa la llama famosa pero apócrifa y cuenta que fue Winston Churchill quien se la atribuyó, mientras las wikipedias francesa y española la recogen como declaración suya."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Después fue ascendido a mariscal de campo británico (1919) y a mariscal de Polonia (1923) por sus consejos en la guerra polaco-soviética de 1920. En 1919 presidió el Consejo Superior de la Guerra francés y se retiró del Ejército en 1923, tras 53 años de servicio. En 1921 fue recibido como miembro de los Caballeros de Colón; la Wikipedia inglesa precisa que, por voto especial de la Junta, se convirtió en su caballero un millón. Ese año recorrió Estados Unidos: el 1 de noviembre participó en Kansas City en la colocación de la primera piedra del Liberty Memorial, pronunció conferencias y recibió doctorados honoríficos de universidades estadounidenses. La ficha oficial añade que Georgetown le concedió un doctorado honorario en Derecho Canónico y Civil, con una espada de oro regalada por los colegios jesuitas de Estados Unidos.\n\nFoch murió en París el 20 de marzo de 1929, a los 77 años, de un síncope cardiaco fulminante. Se le hicieron funerales de Estado y fue enterrado en Los Inválidos, junto a Napoleón; en 1937 sus restos se trasladaron a un monumento fúnebre de Paul Landowski bajo la cúpula. El lugar del armisticio se convirtió en memorial nacional con una estatua suya, la única pieza que los alemanes dejaron intacta en 1940. Ese año Hitler recibió a los delegados franceses en el mismo vagón y salió de él con desprecio, imitando el gesto que se había atribuido a Foch en 1918."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura añade que consideraba Versalles demasiado indulgente y que, al firmarse el tratado, habría pronunciado la sentencia del armisticio de veinte años."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra semblanza sostiene que en 1921 los Caballeros de Colón le rindieron honores, que recibió la «Espada Dorada de Ignacio de Loyola» y que se le concedió un doctorado honorario en Georgetown."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma añade que en un discurso allí explicó su triunfo por la educación recibida de los jesuitas de Saint-Clément y por su lema «Dios y el país»."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La educación jesuita y el mando de 1918 constan. En lo leído no aparecen los honores de 1921 ni el discurso; la versión oficial de la ficha recoge los honores."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La paternidad de la frase sobre el armisticio de veinte años no es segura: la ficha la da por verificada, pero la Wikipedia inglesa la califica de apócrifa y la atribuye a Winston Churchill, mientras las versiones francesa y española la recogen como declaración de Foch."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "El texto exacto del discurso de Georgetown de 1921 —en el que habría atribuido su éxito a los jesuitas de Saint-Clément y a su lema «Dios y el país»— no se ha localizado; la ficha marca la cita como dudosa. Los honores de 1921 constan en la ficha oficial: miembro de los Caballeros de Colón, doctorado honorario en Derecho Canónico y Civil en Georgetown y una espada de oro regalada por los colegios jesuitas estadounidenses; las wikipedias leídas solo confirman el nombramiento en los Caballeros de Colón."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La denominación «Espada Dorada de Ignacio de Loyola» no aparece en las fuentes leídas hoy; la ficha oficial habla simplemente de una espada de oro. Tampoco constan en las wikipedias leídas el discurso ni el doctorado de Georgetown."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La fecha exacta del título de generalísimo varía: el encargo de coordinar fue el 26 de marzo de 1918 y el título oficial el 14 de abril según la Wikipedia francesa. Los historiadores siguen discutiendo su talla militar y su responsabilidad en las ofensivas sangrientas; la frase del Marne es atribuida y hay poca evidencia de que el mensaje se enviara."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -148006,7 +149233,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Francisco Fernando de Austria",
       "url": "https://es.wikipedia.org/wiki/Francisco_Fernando_de_Austria",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Atentado de Sarajevo",
+      "url": "https://es.wikipedia.org/wiki/Atentado_de_Sarajevo",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -148024,24 +149256,113 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Archiduque austriaco (Graz, 1863 – Sarajevo, 1914), sobrino del emperador Francisco José; heredó de Francisco V de Módena una de las mayores fortunas de Austria."
+     "titulo": "Nacimiento, fortuna y carrera militar",
+     "cuando": "1863 – 1896",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Francisco Fernando nació en Graz el 18 de diciembre de 1863, hijo mayor del archiduque Carlos Luis de Austria, hermano del emperador Francisco José, y de su segunda esposa, María Anunciada de las Dos Sicilias. Cuando tenía doce años murió su primo Francisco V de Módena, que lo nombró heredero a condición de añadir el apellido De Este; con ello se convirtió en uno de los hombres más ricos de Austria.\n\nRecibió la educación estricta de un archiduque. En 1877 entró en el ejército y en 1899 era general de caballería; en 1902 recibió el rango honorario de almirante. Fue un gran cazador y viajero: en sus diarios anotó unas 300 000 piezas de caza, unas 5000 de ellas ciervos, y entre 1892 y 1893 circunvaló el mundo; en 1913 visitó Inglaterra."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1889 murió el príncipe heredero Rodolfo en Mayerling y el padre de Francisco Fernando pasó a ser el primero en la sucesión. Desde 1896, tras la muerte de su padre, Francisco Fernando fue el heredero del trono austrohúngaro."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Militar y viajero; tras las muertes del príncipe Rodolfo y de su padre quedó como heredero. Se casó en 1900 con Sofía Chotek en matrimonio morganático, sin derechos para sus hijos, contra la corte. Visitó Inglaterra en 1913. Su asesinato desencadenó la declaración de guerra a Serbia y la Primera Guerra Mundial."
+     "titulo": "El matrimonio morganático con Sofía Chotek",
+     "cuando": "1894 – 1909",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hacia 1894 Francisco Fernando conoció en un baile en Praga a la condesa Sofía Chotek, dama de compañía de la archiduquesa Isabel. La relación se mantuvo en secreto más de dos años. Para casarse con un Habsburgo hacía falta pertenecer a una dinastía reinante o que hubiera reinado en Europa; los Chotek no cumplían el requisito. Francisco Fernando rechazó casarse con otra persona y el papa León XIII, el zar Nicolás II y el emperador Guillermo II intercedieron ante Francisco José en favor del enlace.\n\nEn 1899 el emperador accedió con dos condiciones: el matrimonio sería morganático y los hijos no tendrían derechos sucesorios; Sofía no compartiría rango, título, precedencia ni privilegios. La boda se celebró el 1 de julio de 1900 en Reichstadt (hoy Zákupy, Bohemia). No asistieron Francisco José ni ningún archiduque; sólo la madrastra del novio y sus dos hijas. Después Sofía recibió el título de princesa y en 1909 el de duquesa de Hohenberg, con tratamiento de Alteza, aunque seguía por detrás de las archiduquesas en el ceremonial. El matrimonio tuvo tres hijos; en 1914 Sofía esperaba un cuarto."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra dice que su asesinato fue el pistoletazo de salida de la guerra, el 28 de junio de 1914, tras salir ileso de un primer atentado con bombas."
+     "titulo": "El heredero reformista y su influencia militar",
+     "cuando": "1896 – 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Como sucesor, Francisco Fernando se mostró partidario de reformar el Estado casi en una federación. Temía que la dinastía no sobreviviera sin reformas políticas y militares y dudaba de que el imperio resistiera una guerra mayor antes de que él accediera al trono. Usó su influencia con el emperador para mantener una política exterior pacífica, como cuando evitó la participación austrohúngara en las guerras de los Balcanes de 1912 y 1913. El artículo sobre el atentado recoge la descripción del historiador A. J. P. Taylor: un defensor de unos Estados Unidos de la Gran Austria, proyecto federalista que crearía estados eslavos semiautónomos bajo una tercera corona. El irredentismo serbio lo veía como una amenaza y, según el mismo artículo, Princip declaró en el juicio que una de sus motivaciones era impedir sus reformas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Su peso militar creció al margen de un mando concreto: una cancillería militar propia, dirigida por Alexander Brosch von Aarenau y con hasta dieciséis empleados, producía y recibía documentos sobre asuntos castrenses. En 1907 logró la retirada del general Friedrich von Beck-Rzikowsky como jefe del Estado Mayor; su sucesor, Franz Conrad von Hötzendorf, fue elección personal suya. En 1913, como presunto heredero, fue nombrado inspector general de todas las fuerzas armadas austrohúngaras, cargo con el mando supremo en tiempo de guerra."
+      }
+     ]
+    },
+    {
+     "titulo": "Sarajevo, junio de 1914: los conspiradores",
+     "cuando": "mayo – 27 de junio de 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1913 el emperador Francisco José encargó a su sobrino y heredero que asistiera a las maniobras militares que se celebrarían en Bosnia en junio de 1914. Tras la inspección, el archiduque pensaba visitar Sarajevo con su esposa para inaugurar las nuevas instalaciones del museo público. Según su hijo mayor, Maximiliano, Sofía lo acompañó porque temía por su seguridad. La visita coincidía con el 28 de junio, fecha del decimocuarto aniversario de la boda y festividad de San Vito (Vidovdan), que recordaba la batalla de Kosovo de 1389."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El atentado fue obra de un grupo de jóvenes bosnios del movimiento irredentista Joven Bosnia, entre ellos Gavrilo Princip, autor material de los disparos. Danilo Ilić, que había sido maestro y empleado de banca en Sarajevo, dirigía la organización local y reclutó a varios, mientras que el ideólogo Vladimir Gaćinović alentaba el tiranicidio. El artículo afirma que al frente de los conspiradores militares estaban Dragutin Dimitrijević, «Apis», jefe del espionaje serbio, su mano derecha Vojislav Tankosić y el espía Rade Malobabić: Tankosić armó y entrenó a los ejecutores y Malobabić les facilitó las rutas clandestinas de Serbia a Bosnia."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Princip, Trifko Grabež y Nedeljko Čabrinović testificaron en el juicio de Sarajevo que Tankosić les entregó, directamente o por medio de Milan Ciganović, seis granadas, cuatro pistolas semiautomáticas Browning, munición, dinero, cápsulas de cianuro y un mapa con la posición de la guardia. Tankosić lo confirmó después al periodista e historiador Luciano Magrini. Los tres salieron de Belgrado el 28 de mayo, cruzaron la frontera bosnia a comienzos de junio por rutas clandestinas y llegaron a Sarajevo el 4 de junio. Ilić distribuyó las armas a los conspiradores el 27 de junio y el 28 por la mañana colocó a seis integrantes del grupo a lo largo del recorrido de la comitiva."
+      }
+     ]
+    },
+    {
+     "titulo": "El atentado: de la bomba a los disparos",
+     "cuando": "28 de junio de 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La comitiva salió en tren de Ilidža hacia Sarajevo, donde la recibió con gran pompa el gobernador Oskar Potiorek. A las 10:10, Nedeljko Čabrinović lanzó una bomba contra el coche del archiduque, pero rebotó en la capota, cayó a la calle y estalló bajo el vehículo siguiente: hirió a veinte personas. Čabrinović se tragó una cápsula de cianuro y saltó al río Miljacka, pero vomitó el veneno, que estaba descompuesto, y el río sólo tenía doce centímetros de profundidad; fue detenido. Francisco Fernando y Sofía salieron ilesos. En el ayuntamiento, el archiduque protestó con irritación por el ataque, aunque después se calmó y agradeció a los sarajevitas su alegría por el fracaso del atentado."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los archiduques cancelaron el resto de la agenda para visitar a los heridos en el hospital. El gobernador Potiorek ordenó al coche seguir recto por los embarcaderos hasta el hospital, pero olvidó avisar al conductor, Leopold Lojka, que giró equivocadamente por la calle Francisco José. Al maniobrar cerca del puente Latino el motor se paró y Princip, que estaba cerca, disparó dos tiros con una pistola FN modelo 1910 a unos cinco metros. Una bala alcanzó al archiduque en la yugular y otra a Sofía en el abdomen. Sofía murió antes de llegar a la residencia del gobernador y Francisco Fernando unos diez minutos después. Princip fue detenido; en el juicio dijo que no pretendía matar a Sofía sino a Potiorek. Los esposos fueron enterrados en el panteón familiar del palacio de Artstetten, en la Baja Austria."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien destaca que aquel 28 de junio de 1914 en Sarajevo el archiduque salió con vida del primer ataque, el de las bombas."
+      }
+     ]
+    },
+    {
+     "titulo": "La crisis de julio y la guerra mundial",
+     "cuando": "28 de junio – 28 de julio de 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El asesinato conmocionó a Europa y suscitó simpatía hacia la posición austriaca. Dos días después Austria-Hungría y Alemania exigieron a Serbia la apertura de una investigación. Tras asegurarse de que Alemania respetaría su alianza militar y de convencer al escéptico conde Tisza, Viena envió a Serbia una carta con exigencias y un ultimátum de cuarenta y ocho horas. Serbia aceptó parcialmente: rechazó el preámbulo y los artículos 7 y 9. Austria-Hungría rompió relaciones y el 28 de julio de 1914 declaró la guerra a Serbia. Por la alianza franco-rusa, Rusia y Francia movilizaron a sus ejércitos y pronto las potencias europeas se alinearon en la Primera Guerra Mundial."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En las horas siguientes hubo pogromos antiserbios en Sarajevo y otras localidades austrohúngaras. El juicio de Sarajevo se celebró del 12 al 23 de octubre de 1914 y el veredicto se dictó el 28. Princip no pudo ser condenado a muerte por tener menos de veinte años; la pena máxima aplicable era de veinte años de cárcel y murió de tuberculosis en prisión el 28 de abril de 1918. Apis y otros oficiales fueron juzgados en Salónica en 1917 y ejecutados; el Tribunal Supremo de Serbia los absolvió en 1953."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Para una lectura, la muerte del heredero austrohúngaro marcó el comienzo efectivo de la Primera Guerra Mundial."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La secuencia general consta. Ver la ficha del atentado de Sarajevo."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La responsabilidad del atentado no está completamente esclarecida. El artículo sobre Sarajevo recoge indicios no probados sobre la participación de autoridades serbias y también casualidades y graves negligencias de seguridad austrohúngaras. Distingue entre la Mano Negra y la inteligencia militar serbia como posibles responsables: la organización secreta actuaba entonces, según varios autores, al servicio del coronel Apis. Apis confesó haber encargado a Malobabić organizar el asesinato, pero su confesión y las transcripciones del juicio de Salónica fueron eliminadas; el agregado militar ruso Victor Artamanov negó la financiación rusa que Apis había alegado. El gobierno serbio negó conocer la trama, aunque el primer ministro Pašić fue informado y hubo avisos a Austria-Hungría que no se tomaron en serio."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Sobre el dinero y los medios, las armas y el efectivo que recibieron los ejecutores procedían, según los testimonios, del mayor Tankosić; la acusación de que Rusia financió el atentado se apoya en la confesión de Apis y fue negada por Artamanov, sin prueba concluyente en lo leído."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Tampoco está cerrado el móvil: Princip dijo que quería impedir las reformas de Francisco Fernando, pero también declaró que su intención era matar a Potiorek y no a Sofía. Lo que el archiduque habría hecho de llegar al trono es una hipótesis histórica, no un hecho comprobado."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -150843,7 +152164,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Georges Lakhovsky",
       "url": "https://en.wikipedia.org/wiki/Georges_Lakhovsky",
-      "consultado": "2026-12-07"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (fr): Georges Lakhovsky",
+      "url": "https://fr.wikipedia.org/wiki/Georges_Lakhovsky",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -150854,6 +152180,71 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Origen y formación inciertos",
+     "cuando": "1869 – 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Georges Lakhovsky (Georgei Lakhovsky) fue un ingeniero, autor e inventor ruso-francés. La Wikipedia inglesa lo da por nacido el 17 de septiembre de 1869 y muerto el 31 de agosto de 1942 en Nueva York; la francesa, en cambio, dice que probablemente nació el 17 de septiembre de 1870 en Illia, región de Minsk (hoy Bielorrusia), y admite que pudo ser en 1869. Su formación también es incierta: según la francesa, habría obtenido un título de ingeniero en Odesa y habría estudiado medicina en París, pero lo único seguro es que nunca fue médico.\n\nLa ficha oficial lo presenta como ingeniero ruso-francés y le atribuye la invención del oscilador de ondas múltiples. No consta en las fuentes leídas cuándo llegó a Francia."
+      }
+     ]
+    },
+    {
+     "titulo": "La célula como circuito oscilante y la huella de d'Arsonval",
+     "cuando": "Años 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lakhovsky sostuvo que las células emiten y absorben radiaciones electromagnéticas a frecuencias precisas y que la salud depende de la calidad de sus vibraciones. Imaginó que podía reforzarlas aplicando campos electromagnéticos ajustados a determinadas frecuencias, lo que abriría la puerta a tratamientos terapéuticos.\n\nDespués de la Primera Guerra Mundial contactó con Arsène d'Arsonval, que había desarrollado un procedimiento terapéutico eléctrico. En 1923, en la Salpêtrière de París, desarrolló un método propio a partir de las ideas de d'Arsonval sobre los campos electromagnéticos de alta frecuencia. En 1924 probó con plantas infectadas por la bacteria Agrobacterium tumefaciens un campo electromagnético de una sola frecuencia, 150 MHz, generado con un «Radio Cellulo Oscillateur» de su invención. En 1929 publicó «Le Secret de la vie», prologado por d'Arsonval."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una exposición divulgativa le reconoce haber aclarado el modo en que las investigaciones de d'Arsonval operaban sobre el cuerpo, y aconseja la lectura de «El secreto de la vida»."
+      }
+     ]
+    },
+    {
+     "titulo": "Los ensayos con enfermos de cáncer",
+     "cuando": "1925 – 1931",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Invitado en 1925 al servicio del profesor Antonin Gosset en la Salpêtrière, Lakhovsky ensayó su método hasta 1931 con enfermos considerados incurables. La Wikipedia francesa afirma que su estado general mejoraba y que los tumores de varios cánceres inoperables desaparecieron casi por completo; añade que Gosset, presionado por colegas influyentes, renunció a presentar los resultados ante la Academia de Medicina. El mismo artículo lo sitúa en 1931 trabajando en «Le Calvaire», donde se enviaba a enfermos sin esperanza de curación. Lakhovsky también hizo pruebas en otros hospitales de París, como el Val-de-Grâce y el Saint-Louis."
+      }
+     ]
+    },
+    {
+     "titulo": "El oscilador de ondas múltiples (OLOM)",
+     "cuando": "1930 – 1932",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hacia 1930 inventó el «Oscillateur à Longueurs d'Onde Multiples OLOM», que presentó como un aparato capaz de emitir simultáneamente distintas longitudes de onda para que alguna de ellas, o de sus armónicos, produjera el efecto deseado. Lo patentó en Francia en mayo de 1931, con una adición en febrero de 1932, y también en Estados Unidos.\n\nSegún la Wikipedia francesa, se trataba de un emisor de ondas cortas de frecuencia variable; la parte radiante estaba formada por anillos abiertos concéntricos de distintos diámetros, aislados entre sí y alimentados por alta frecuencia. La inglesa describe el circuito como anillos concéntricos que forman antenas dipolo eléctricas con huecos capacitivos opuestos a 180°, alimentados con impulsos de alta tensión y alta frecuencia procedentes de una bobina de Tesla con entrehierro o de Oudin. El aparato debía generar un espectro ancho de baja amplitud, desde 1 Hz hasta 300 GHz, con muy poca potencia en cada frecuencia."
+      }
+     ]
+    },
+    {
+     "titulo": "Críticas, herencia y últimos años",
+     "cuando": "1931 – 1942",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las teorías de Lakhovsky fueron denigradas por científicos como el químico Auguste Lumière. La Wikipedia francesa recoge también la valoración de la Association française pour l'information scientifique, según la cual el paranormal y las teorías vitalistas le deben mucho y le atribuye una visión vibratoria del universo, el llamado «equilibrio cosmo-telúrico». Sus principios e investigaciones inspiraron después los trabajos de Antoine Priore.\n\nEn 1939 publicó «La civilisation et la folie raciste», una toma de posición contra la ideología nacionalsocialista. Ante el avance de las tropas alemanas emigró a Estados Unidos: dejó Lisboa el 23 de noviembre de 1940 en el transatlántico Nyassa y llegó a Nueva York el 4 de diciembre. Murió en Nueva York el 31 de agosto de 1942 a consecuencia de un accidente de tráfico, según la Wikipedia francesa. La ficha oficial califica su oscilador de tratamiento controvertido y sin eficacia demostrada."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La eficacia terapéutica del oscilador no está demostrada: la ficha lo describe como tratamiento controvertido y sin eficacia probada, y la Wikipedia inglesa lo trata como un invento médico controvertido. La francesa se limita a recoger las mejorías que el propio Lakhovsky divulgó y no menciona ensayos controlados. Tampoco están firmes su lugar y año de nacimiento —la inglesa da 1869; la francesa, 1870 o 1869— ni su formación: el título de ingeniero en Odesa y los estudios de medicina en París son conjeturas. Lo que sí recogen las fuentes es su relación con d'Arsonval: contactó con él tras la guerra, partió de sus ideas y él le prologó el libro. No se ha leído una fuente independiente que confirme los resultados clínicos ni la explicación de cómo actuaban en el cuerpo los trabajos de d'Arsonval."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -152492,7 +153883,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Guillermo II de Alemania",
       "url": "https://es.wikipedia.org/wiki/Guillermo_II_de_Alemania",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): German Naval Laws",
+      "url": "https://en.wikipedia.org/wiki/German_Naval_Laws",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -152514,24 +153910,97 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Último emperador alemán y rey de Prusia (Berlín, 1859 – Doorn, 1941), nieto mayor de la reina Victoria y primo de Jorge V y de la zarina."
+     "titulo": "Un príncipe entre Berlín y Londres",
+     "cuando": "1859 – 1888",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Guillermo nació en Berlín el 27 de enero de 1859, hijo mayor del príncipe Federico de Prusia y de Victoria, hija mayor de la reina Victoria del Reino Unido. Un parto difícil le dejó una deformidad visible en el brazo izquierdo, que ocultó durante toda su vida con uniformes militares y poses estudiadas. Era nieto mayor de la reina Victoria y primo hermano del rey Jorge V y de la zarina Alejandra Fiódorovna.\n\nEn 1881 se casó con la princesa Augusta Victoria de Schleswig-Holstein, con la que tuvo seis hijos y una hija. En 1888 murieron su abuelo Guillermo I y su padre Federico, que reinó solo noventa y nueve días. El 15 de junio de ese año, el año de los tres emperadores, Guillermo II subió al trono alemán y prusiano."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Reinó de 1888 a 1918. Destituyó a Bismarck en 1890, impulsó una política mundial asertiva y una flota de acorazados que rivalizara con la británica, cuyo coste provocó crisis financieras. Sus declaraciones causaron escándalos. Amigo de Francisco Fernando; en la guerra fue apartado por el mando militar. Abdicó y murió exiliado."
+     "titulo": "El «nuevo curso»: Bismarck y la política exterior",
+     "cuando": "1888 – 1909",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Guillermo II despidió a Otto von Bismarck como canciller el 20 de marzo de 1890. El choque surgió porque Bismarck quería aprobar una ley antisocialista de gran alcance y el nuevo emperador no estaba dispuesto a iniciar su reinado con una represión masiva de los trabajadores. Le sucedieron Leo von Caprivi (1890–1894), Chlodwig zu Hohenlohe-Schillingsfürst (1894–1900) y Bernhard von Bülow (1900–1909). El emperador quería gobernar y administrar personalmente, desconfiaba de un nuevo Bismarck y, una vez retirado el viejo canciller, su crítica quedó sin influencia real.\n\nEn 1890 no se renovó el Tratado de Reaseguro con Rusia, una decisión atribuida sobre todo a Caprivi y a Friedrich von Holstein, aunque el emperador respaldó a su canciller. La política exterior fue en gran medida obra de Caprivi y de Bülow, y los historiadores siguen discutiendo cuánta influencia real tuvo el propio Guillermo II."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Sus declaraciones públicas le costaron escándalos: el telegrama en que felicitó al presidente bóer Paul Kruger por repeler la incursión de Jameson, que indisponía a la opinión británica; el discurso de julio de 1900 a las tropas enviadas contra la rebelión de los bóxers, en el que les pedía emular a los hunos; y sobre todo la entrevista publicada por el Daily Telegraph en 1908, con afirmaciones desafortunadas sobre política internacional que provocaron llamadas a su abdicación en la prensa. El asunto lo obligó a moderar sus discursos, le causó una grave depresión clínica y llevó a la dimisión de Bülow, sustituido en 1909 por el burócrata Theobald von Bethmann Hollweg."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien identifica la Alemania de 1914 con la persona de su emperador y la incluye entre las cuatro potencias imperiales que entonces se repartían Europa. Esa lectura subraya el peso de Guillermo II en el mapa europeo anterior a la guerra."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra presenta el imperio alemán de 1914 como uno de los cuatro que se repartían Europa."
+     "titulo": "La flota de alta mar: leyes, presupuestos y rivalidad",
+     "cuando": "1897 – 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Una armada poderosa fue el proyecto principal de Guillermo II, que admiraba a la Royal Navy desde niño. En 1897 nombró comandante general de la Oficina Naval del Reich a Alfred von Tirpitz, partidario de una gran flota de acorazados concentrada en el mar del Norte. La «teoría del riesgo» de Tirpitz pretendía que Alemania pudiera causar a la flota británica pérdidas tan graves que Londres se mostrara más acomodaticio con las ambiciones alemanas. Con el apoyo del emperador se aprobaron leyes navales en 1898, 1900, 1906, 1908 y 1912.\n\nLa primera, presentada a finales de 1897 y aprobada el 26 de marzo de 1898, fijó los buques que debían construirse y un techo de gasto; según el artículo inglés, se topó con la oposición de conservadores y socialdemócratas, contrarios al dispendio. La segunda, aprobada el 14 de junio de 1900, duplicó de 19 a 38 los acorazados previstos para un plazo de diecisiete años. Las leyes fijaban por adelantado cuántos barcos construir, daban continuidad al programa y evitaban discutir cada navío por separado, pero seguían pasando por el Reichstag, que aprobó los presupuestos navales sucesivos de 1897 y 1900. El artículo inglés explica las leyes de 1906, 1908 y 1912 por el aprovechamiento de momentos de crisis: la conferencia de Algeciras, la sensación de cerco y la retirada alemana en Agadir."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El rearme alemán provocó una carrera con Gran Bretaña. Londres abandonó su aislamiento y firmó la Alianza Anglojaponesa (1902), la Entente Cordiale con Francia (1904) y un acuerdo con Rusia (1907), lo que confirmó el temor alemán al cerco. En Alemania, según el artículo español, la expansión naval causó severas crisis financieras hacia 1914. En paralelo, Guillermo II buscó alianzas con Austria-Hungría y el Imperio otomano, se opuso a que Marruecos pasara a ser colonia francesa —lo que dio lugar a las crisis marroquíes de 1905 y 1911— y se proyectó el ferrocarril Berlín-Bagdad."
+      }
+     ]
+    },
+    {
+     "titulo": "Sarajevo y la crisis de julio",
+     "cuando": "28 de junio – 1 de agosto de 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Guillermo II era amigo íntimo del archiduque Francisco Fernando y quedó profundamente conmocionado por su asesinato en Sarajevo el 28 de junio de 1914. Ofreció apoyo a Austria-Hungría para desmantelar la Mano Negra y sancionó el uso de la fuerza contra Serbia. El canciller alemán Theobald von Bethmann Hollweg empujó a Austria a declarar la guerra a Serbia con un apoyo incondicional que irritó al emperador. Persuadido por su corte, Guillermo se marchó de crucero por el mar Báltico el 6 de julio y regresó a Berlín el 28 de julio; intentó seguir la crisis por telegramas. Intercambió mensajes con el zar Nicolás II, pero sus gestiones no evitaron que Rusia movilizara sus tropas en defensa de Serbia. El 1 de agosto de 1914 Alemania declaró la guerra a Rusia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que no está demostrado que Guillermo II quisiera desatar activamente la guerra mundial: deseaba un imperio fuerte y próspero en paz, e intentó preservarla con los telegramas al zar y con una lectura optimista del ultimátum austriaco. La misma fuente considera infundada la etiqueta de «Guerra del Káiser» y recuerda que otros estudios discuten la influencia real del emperador en la política exterior."
+      }
+     ]
+    },
+    {
+     "titulo": "El emperador sin poder: guerra, revolución y abdicación",
+     "cuando": "1914 – 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con el estallido de la guerra, la cúpula militar fue apartando a Guillermo II por considerar disruptivas sus intervenciones. En 1916 el Imperio se había convertido en una dictadura militar de facto en manos de Paul von Hindenburg y Erich Ludendorff; al káiser le permitían celebrar cenas y animar a las tropas. Aun así, conservó la autoridad formal para los nombramientos: en septiembre de 1914 aceptó sustituir a Helmut von Moltke por Erich von Falkenhayn, y en 1917 aceptó como canciller a Georg Michaelis, propuesto por Ludendorff. Hasta enero de 1917 se opuso firmemente a la guerra submarina sin restricciones. Fue también partidario de la inactividad de la flota después de la batalla de Jutlandia en 1916.\n\nA mediados de 1918 era imposible ganar la guerra. El apoyo al káiser se derrumbó en el ejército, el gobierno y la opinión pública, y el presidente Woodrow Wilson dejó claro que no podía participar en las negociaciones de paz. El motín de Wilhelmshaven y la Revolución de Noviembre precipitaron el final. El 9 de noviembre de 1918 el canciller Max von Baden anunció la abdicación de Guillermo como emperador y rey de Prusia; ese mismo día Max von Baden dimitió y Friedrich Ebert quedó como hombre fuerte. Guillermo II solo aceptó cuando el general Wilhelm Groener le transmitió que el ejército se retiraría bajo Hindenburg pero no lucharía por devolverle el trono. La madrugada del 10 de noviembre cruzó la frontera en tren hacia los Países Bajos. El 28 de noviembre de 1918 abdicó formalmente, poniendo fin a más de quinientos años de gobierno de los Hohenzollern."
+      }
+     ]
+    },
+    {
+     "titulo": "Doorn: memoria, fortuna y el ascenso de Hitler",
+     "cuando": "1918 – 1941",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El artículo 227 del Tratado de Versalles (1919) pedía la persecución de Guillermo II por una ofensa suprema contra la moral internacional y la santidad de los tratados, pero la reina Guillermina de los Países Bajos se negó a extraditarlo pese a las peticiones aliadas. Se instaló primero en Amerongen y luego en Doorn, donde compró un pequeño castillo. En 1922 publicó el primer volumen de sus memorias, en las que se declaraba no culpable de la Gran Guerra y defendía su política exterior.\n\nEn los años treinta esperaba que el triunfo nazi restaurara la monarquía con su nieto como káiser. Su segunda esposa, Herminia, pidió ayuda al gobierno nazi, pero Hitler lo despreciaba y no quería ceder poder; los jerarcas y las masas nacionalsocialistas rechazaban el retorno de los Hohenzollern. Guillermo se indignó con la Noche de los Cuchillos Largos, pero tras la victoria de Polonia en septiembre de 1939 aseguró a Hitler por escrito el «apoyo leal» de su casa y en mayo de 1940 lo felicitó por la conquista de los Países Bajos. Murió de una embolia pulmonar en Doorn el 4 de junio de 1941, a los 82 años; sus restos quedaron en un mausoleo que él mismo había diseñado en la finca."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La fuente española dedica un apartado al antisemitismo del emperador y recoge el debate historiográfico. Lamar Cecil documenta prejuicios antisemitas ya en 1888; Isabel V. Hull recuerda que en 1901 conoció a Houston Stewart Chamberlain, racista pangermanista y precursor de la doctrina nazi, cuyas ideas le fascinaron; John Röhl llega a llamarlo «precursor de Adolf Hitler». Christopher Clark lo matiza: el emperador tuvo amistad con judíos ricos de la élite, los llamados Kaiserjuden, y ennobleció a siete judíos durante su reinado, frente a los dos que ennoblecieron sus dos antecesores entre 1871 y 1888."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El peso de Alemania entre las potencias es compatible con lo leído. Pendiente: quién financió la expansión naval."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Sobre la financiación del rearme naval, las fuentes leídas describen las cinco leyes, los buques autorizados, el paso por el Reichstag y el coste fiscal general hacia 1914, pero no detallan qué impuestos, bancos o empresas cargaron con el gasto ni cuánto costó cada programa. Queda abierto quién pagó exactamente la expansión naval."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Tampoco está resuelto el alcance real de su poder: la Wikipedia en español afirma que su influencia en la política exterior sigue siendo motivo de debate y que, tras Bismarck, las decisiones fueron en gran medida obra de sus cancilleres y funcionarios. Su responsabilidad personal en el estallido de la guerra y el peso de su antisemitismo son igualmente discutidos por los historiadores que la propia fuente cita."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -152764,7 +154233,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: H. G. Wells",
       "url": "https://es.wikipedia.org/wiki/H._G._Wells",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): H. G. Wells",
+      "url": "https://en.wikipedia.org/wiki/H._G._Wells",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): The New World Order (Wells book)",
+      "url": "https://en.wikipedia.org/wiki/The_New_World_Order_(Wells_book)",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -152791,24 +154270,71 @@ window.CRONO = {
    "naturaleza": "ideales-sociales",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Escritor británico (Bromley, 1866 – Londres, 1946), de familia de clase media baja empobrecida."
+     "titulo": "Infancia, formación y despertar intelectual",
+     "cuando": "1866 – 1890",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Herbert George Wells nació el 21 de septiembre de 1866 en Atlas House, en Bromley (Kent), en una familia de clase media-baja empobrecida. Era hijo de Joseph Wells, tendero y jugador profesional de críquet, y de Sarah Neal, antigua criada; el negocio familiar de artículos deportivos y loza no prosperaba. La edición española escribe 1867 en la entradilla, pero su propia biografía y la edición inglesa dan 1866.\n\nTras una infancia con trabajos de aprendiz, en 1884 obtuvo una beca para estudiar biología en el Real Colegio de Ciencias de Londres, donde tuvo como maestro a Thomas Henry Huxley. Suspendió el examen de geología en 1887 y perdió la beca; en 1890 se graduó en zoología por el programa externo de la Universidad de Londres. En esa etapa entró en contacto con las ideas socialistas de la recién formada Sociedad Fabiana y con las conferencias gratuitas de William Morris, y figuró entre los fundadores de la revista Science School Journal, donde publicó el germen de La máquina del tiempo con el título The Chronic Argonauts."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Padre de la ciencia ficción moderna: La máquina del tiempo, La isla del doctor Moreau, El hombre invisible, La guerra de los mundos. Fue crítico social y futurista de visión progresista global, izquierdista toda su vida, miembro breve de la Sociedad Fabiana y cuatro veces candidato al Nobel."
+     "titulo": "Los romances científicos, la fama y la eugenesia",
+     "cuando": "1895 – 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Wells escribió más de cuarenta novelas y decenas de relatos. En 1895 apareció La máquina del tiempo, su primera novela y un éxito inmediato; después llegaron La isla del doctor Moreau (1896), El hombre invisible (1897), La guerra de los mundos (1898), Los primeros hombres en la luna (1901), La guerra en el aire (1907), Cuando el dormido despierte (1910) y The World Set Free (1914), donde describió por primera vez bombas atómicas. Alternó esos «romances científicos» con novelas de costumbres sociales como Kipps (1905), Tono-Bungay (1909) y La historia del señor Polly (1910), que retrataban la vida de la clase media baja.\n\nEn La isla del doctor Moreau, un náufrago llega a la isla del doctor Moreau, un científico que fabrica seres híbridos de hombre y animal mediante vivisección; la edición inglesa la llama la primera representación literaria del «uplift» y señala entre sus temas el dolor, la crueldad, la responsabilidad moral y la identidad humana. En la biografía inglesa figura que Wells fue un socialista declarado desde joven, con una concepción darwiniana de la ética, y que durante gran parte de su vida adulta defendió apasionadamente la eugenesia y la eutanasia involuntaria, incluida la «esterilización del fracaso» como condición para el socialismo; hacia 1940 había retractado en gran medida esa postura."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Wells pudo anticiparse a la modificación genética y al transhumanismo, y propone como botón de muestra La isla del doctor Moreau (1896)."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra lo señala como fabiano y autor de The New World Order (1940), con planes de gobierno socialista mundial y una declaración de derechos que inspiró la de la ONU; ve en sus novelas un adelanto de la modificación genética."
+     "titulo": "Fabianismo y política",
+     "cuando": "1903 – 1933",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Wells fue socialista de tendencia progresista y partidario de un orden mundial. La ficha sitúa su pertenencia a la Sociedad Fabiana entre 1903 y 1908; la edición española dice que su paso fue breve y que acabó distanciándose por diferencias con otros miembros, como Bernard Shaw, mientras que la inglesa le atribuye militancia fabiana sin fechas y lo sitúa como candidato laborista por la Universidad de Londres en 1922 y 1923. La Sociedad Fabiana buscaba instaurar el socialismo de forma pacífica.\n\nEn 1920 publicó, con la colaboración de Julian Huxley, su Outline of History, y en 1922 apareció La conspiración abierta. En 1933, The Shape of Things to Come anticipó una guerra mundial que él situaba en enero de 1940 y que estalló en septiembre de 1939."
+      }
+     ]
+    },
+    {
+     "titulo": "The New World Order: el plan de 1940",
+     "cuando": "1939 – 1940",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Segunda Guerra Mundial llevó a Wells a escribir The New World Order, aparecido en enero de 1940 en Londres (Secker & Warburg) y en Nueva York (Alfred A. Knopf). Empezó a publicarse por entregas en The Fortnightly Review en noviembre de 1939 y se reeditó en 1942 junto con The Fate of Homo Sapiens. Le preocupaba que los aliados no tuvieran unos objetivos de guerra claros y que el conflicto sirviera solo para mantener el equilibrio de poder anterior.\n\nEl libro propone un funcionalismo internacional y afirma que haría falta un gobierno mundial socialista y planificado científicamente para defender los derechos humanos. Wells distinguía su proyecto del comunismo soviético, al que reprochaba no respetar la libertad individual, y sostenía que la era de las naciones había quedado obsoleta. Su revolución combinaba «socialismo mundial» planificado, insistencia en la ley y los derechos del hombre, y plena libertad de expresión, crítica y publicación. Incluía una declaración propia de diez derechos: a la alimentación, a la educación, a un trabajo retribuido, al intercambio, a la protección jurídica, a la libre circulación, a no ser encarcelado injustamente, a no ser difamado, a no ser torturado y a estar sujeto a las leyes universales de derechos humanos.\n\nLa acogida fue mixta: se elogió su imaginación y se criticó la falta de detalle técnico y su énfasis colectivista. T. S. Eliot lo comparó con Churchill y le atribuyó una cierta cercanía a la desesperación; el sacerdote William Inge lo juzgó utópico e irrealizable y habló de un «colectivismo fabiano»; el politólogo Charles E. Merriam lo consideró digno de examen. El libro contenía un proyecto de declaración de derechos que fue precursor de la Declaración Sankey de los Derechos del Hombre (1940); según el artículo dedicado a la obra, esas propuestas quedaron superadas por la Declaración Universal de Derechos Humanos de la ONU (1947-1948)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra lectura destaca su condición de fabiano y autor de The New World Order (1940), donde ve un proyecto de gobierno mundial socialista con una carta de derechos que habría servido de inspiración a la de la ONU."
+      }
+     ]
+    },
+    {
+     "titulo": "Derechos humanos, muerte y legado",
+     "cuando": "1940 – 1948",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La edición inglesa de su biografía considera The Rights of Man (1940) su escrito más influyente sobre igualdad y derechos humanos y le atribuye haber preparado el terreno de la Declaración Universal de Derechos Humanos que la ONU adoptó en 1948, poco después de su muerte. Wells murió en Londres el 13 de agosto de 1946. Fue diabético y en 1934 cofundó la Asociación Diabética, hoy Diabetes UK. Fue propuesto cuatro veces para el Premio Nobel de Literatura, en 1921, 1932, 1935 y 1946, y su influencia se reconoció después en la ciencia ficción y en los estudios del futuro."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La militancia fabiana y la visión global constan. En lo leído no aparecen el libro de 1940 ni su relación con la declaración de la ONU; la versión oficial recoge el primero.\n\nEl año de nacimiento aparece como 1867 en un pasaje de la fuente y como 1866 en otro."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que The New World Order inspirara la declaración de derechos de la ONU es una lectura, no un hecho establecido en lo leído: el artículo sobre el libro dice que sus propuestas fueron adelantadas por la Declaración Universal, y la semblanza inglesa atribuye esa influencia más bien a The Rights of Man (1940). Las fuentes leídas no reproducen el contenido de esa otra obra ni el texto de la Declaración Sankey que permita medir el parecido.\n\nQue Wells fuera precursor de la modificación genética y del transhumanismo es asimismo una interpretación: las fuentes describen La isla del doctor Moreau como una historia de híbridos creados por vivisección y mencionan sus ideas eugenésicas, pero no usan esos términos ni documentan una relación directa con el debate posterior. El desacuerdo sobre el año de nacimiento se resuelve por mayoría a favor de 1866."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -157856,6 +159382,16 @@ window.CRONO = {
       "titulo": "Encyclopedia.com: Pavlov, Ivan",
       "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/pavlov-ivan",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (es): Iván Pávlov",
+      "url": "https://es.wikipedia.org/wiki/Iv%C3%A1n_P%C3%A1vlov",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Ivan Pavlov",
+      "url": "https://en.wikipedia.org/wiki/Ivan_Pavlov",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -157871,6 +159407,87 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "De Riazán a la fisiología",
+     "cuando": "1849 – 1886",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Iván Petróvich Pávlov nació en Riazán el 26 de septiembre de 1849 (14 de septiembre del calendario juliano), el primero de diez hijos de un sacerdote de la Iglesia ortodoxa rusa y de un ama de casa. Pasó por la escuela eclesiástica y el seminario de su ciudad; sin terminar la carrera religiosa, en 1870 se matriculó en la facultad de física y matemáticas de la Universidad de San Petersburgo para estudiar ciencias naturales. En su cuarto año, un trabajo sobre la fisiología de los nervios del páncreas le dio un premio universitario, y en 1875 obtuvo el título de candidato en ciencias naturales."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Se pasó a la Academia Imperial de Cirugía Médica de San Petersburgo, donde fue ayudante de su antiguo profesor Elias von Cyon y luego asistente de laboratorio de Konstantín Ustimóvich. En 1878 el clínico Serguéi Botkin lo llevó a su laboratorio de fisiología y en 1879 se graduó con medalla de oro. En 1883 presentó su tesis doctoral, sobre los nervios centrífugos del corazón, y amplió estudios en Alemania entre 1884 y 1886 con Carl Ludwig y Heidenhain."
+      }
+     ]
+    },
+    {
+     "titulo": "La digestión y el Premio Nobel",
+     "cuando": "1890 – 1904",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1890 obtuvo la cátedra de Farmacología de la Academia Médica Militar, que ocupó cinco años. En 1891 fue llamado al Instituto de Medicina Experimental de San Petersburgo para organizar y dirigir su Departamento de Fisiología; en 1895 asumió también la cátedra de Fisiología de la Academia Médica Militar, que dirigió durante tres décadas. Bajo su dirección, el instituto se convirtió en uno de los centros de investigación fisiológica más importantes del mundo.\n\nSu trabajo se centró en las glándulas digestivas. Para estudiarlas a largo plazo mantuvo vivos y sanos a los perros, con fístulas y cánulas que permitían recoger jugos digestivos de distintas partes del tubo digestivo, en lugar de la vivisección aguda que mataba al animal. Fruto de unos doce años de investigación, publicó en 1897 The Work of the Digestive Glands. En 1904 recibió el Premio Nobel de Fisiología o Medicina «en reconocimiento de su trabajo sobre la fisiología de la digestión»; fue el primer ruso en obtener un Nobel. Había sido propuesto desde 1901 y no lo ganó antes porque las candidaturas anteriores no se referían a un descubrimiento concreto."
+      }
+     ]
+    },
+    {
+     "titulo": "El perro, el sonido y la campana",
+     "cuando": "1901 – 1903",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al estudiar la digestión, Pávlov notó que los perros no solo salivaban ante la comida: también lo hacían al verla u olerla y ante la simple presencia de la persona que solía alimentarlos. Desde 1901 investigó, junto a su ayudante Iván Filíppovich Tolochínov, esas conexiones aprendidas entre un estímulo y una respuesta. En el montaje descrito por la Wikipedia española se colocaba al perro con un arnés en una sala aislada, con una fístula en el carrillo conectada a una cánula de vidrio, y se medía la saliva recogida en un recipiente graduado. Se hacía sonar un metrónomo a cien golpes por minuto poco antes de ofrecer comida, y se repetía la asociación durante semanas con el animal hambriento; al final, el sonido solo ya provocaba salivación."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Pávlov llamó al fenómeno «reflejo condicional», aunque la traducción inglesa lo convirtió en «reflejo condicionado». Tolochínov lo había bautizado «reflejo a distancia» y presentó los primeros resultados en el Congreso de Ciencias Naturales de Helsinki en 1903; ese mismo año Pávlov expuso en el 14.º Congreso Médico Internacional de Madrid el trabajo titulado The Experimental Psychology and Psychopathology of Animals. En Estados Unidos Edwin Burket Twitmyer había observado algo parecido y publicó sus resultados en 1902, un año antes que Pávlov.\n\nLa Wikipedia inglesa precisa que en sus escritos Pávlov registró estímulos muy variados —campanas, bocinas, metrónomos, diapasones, descargas eléctricas, silbatos y señales visuales—, y que la imagen del perro que salivaba siempre ante una campana es una creencia popular muy extendida."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien explica el condicionamiento clásico con los perros de Pávlov: al oír una campana salivaban porque la relacionaban con la comida."
+      }
+     ]
+    },
+    {
+     "titulo": "Ciencia bajo el poder soviético",
+     "cuando": "1917 – 1934",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La guerra civil y la llegada de los bolcheviques no interrumpieron sus investigaciones. Pávlov no simpatizaba con el régimen comunista y no lo ocultó, pero no sufrió represalias: fue muy considerado por el Gobierno soviético, que lo colmó de dinero para su laboratorio y de honores. Tras la Revolución de Octubre fue nombrado director de los laboratorios de fisiología del Instituto de Medicina Experimental de la Academia de Ciencias de la URSS. En 1923 declaró que no sacrificaría ni la pata trasera de una rana por el experimento social que organizaba el régimen; en 1927 escribió a Stalin para protestar por el trato dado a los intelectuales y decir que le avergonzaba ser ruso. Tras el asesinato de Serguéi Kírov, en 1934, pidió en varias cartas a Viacheslav Molótov que reconsiderase casos de personas que conocía."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En la década de 1930 anunció que la función del lenguaje humano resulta de una cadena de reflejos condicionados que contienen palabras. También en esos años su actitud hacia el Gobierno se suavizó: sin respaldar del todo su política, elogió el apoyo oficial a las instituciones científicas. Las reuniones de laboratorio de los miércoles, que comenzó en 1921 y mantuvo hasta su muerte, fueron tribuna de sus opiniones, también sobre psicología."
+      }
+     ]
+    },
+    {
+     "titulo": "El final y el legado",
+     "cuando": "1935 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En agosto de 1935 la Unión Soviética celebró en Moscú y Leningrado el Congreso Mundial de Fisiología, con más de novecientos científicos. Pávlov fue presentado como el fisiólogo más importante del mundo y cerró las jornadas con unas palabras en las que decía: «Mi vida entera se compone de experimentos; nuestro Gobierno también experimenta, solo que a más alto nivel». Murió el 27 de febrero de 1936, a los 86 años, de neumonía doble. Lúcido hasta el final, pidió a un alumno que anotara las circunstancias de su muerte para dejar testimonio de esa fase terminal. Tuvo un gran funeral; su despacho y su laboratorio se conservaron como museo y sus restos reposan en el cementerio de Vólkovo, en San Petersburgo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Su obra influyó en la psicología y el estudio de la conducta: en Rusia sobre investigadores como Lúriya, Leóntiev, Vygotski, Béjterev y Shaunyán, y fuera, a través de John B. Watson y B. F. Skinner, en el conductismo y la psicología comparada. Los principios del condicionamiento clásico se han usado en terapia de conducta, en aulas y en la desensibilización sistemática de fobias. En 1925 él mismo fundó el Instituto de Fisiología de la Academia de Ciencias de Rusia, que recibió su nombre tras su muerte; también se bautizaron en su honor el asteroide 1007 Pawlowia y un cráter lunar."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El uso de la campana sigue sin resolverse. La Wikipedia española afirma que el estímulo era un metrónomo a cien golpes por minuto y que la campana es una creencia popular; la inglesa añade que en sus escritos aparecen campanas junto a muchos otros estímulos, que en 1994 A. Charles Catania dudó de que Pávlov hubiera usado la campana alguna vez, que Littman atribuyó esa imagen a contemporáneos como Béjterev y Watson y que Roger K. Thomas halló tres referencias adicionales al uso de la campana que rebatían esa duda; Littman consideró convincente el recuerdo de Catania. Las fuentes leídas hoy no permiten cerrar la discrepancia."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -161290,7 +162907,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): John Jacob Astor IV",
       "url": "https://en.wikipedia.org/wiki/John_Jacob_Astor_IV",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Snopes: el Titanic y la Reserva Federal",
@@ -161305,7 +162922,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Titanic conspiracy theories",
       "url": "https://en.wikipedia.org/wiki/Titanic_conspiracy_theories",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "PolitiFact: el hundimiento fue un accidente (26-1-2023)",
@@ -161328,29 +162945,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Fortuna y actividades",
-     "nivel": "hecho",
-     "texto": "Hijo de William Backhouse Astor, heredó una de las grandes fortunas inmobiliarias. En 1897 levantó el Astoria, unido al Waldorf de su primo. Fue teniente coronel en la guerra con España, para la que pagó una batería de artillería, escribió y ayudó a desarrollar una turbina."
+     "titulo": "Quién fue: los Astor y su formación",
+     "cuando": "1864 – 1894",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "John Jacob Astor IV nació el 13 de julio de 1864 en la finca Ferncliff, en Rhinebeck (Nueva York). Era el hijo menor y único varón de William Backhouse Astor Jr., empresario, coleccionista y criador de caballos de carreras, y de Caroline Webster «Lina» Schermerhorn, socialite neoyorquina de origen neerlandés. Era bisnieto del comerciante de pieles John Jacob Astor, cuya fortuna hizo de los Astor una de las familias más ricas de Estados Unidos, y su abuelo paterno, William Backhouse Astor Sr., fue un destacado hombre de negocios inmobiliarios.\n\nEstudió en la St. Paul's School de Concord (Nuevo Hampshire) y después en Harvard College. Le llamaban «Jack» y un periódico se burló de él con el apodo «Jack Ass-tor». En 1894 publicó «A Journey in Other Worlds», una novela de ciencia ficción sobre la vida en el año 2000 en Saturno y Júpiter. Como las generaciones anteriores de su familia, ganó millones con el negocio inmobiliario. El 17 de febrero de 1891 se casó con la socialité Ava Lowle Willing, con quien tuvo dos hijos, William Vincent (1891-1959) y Ava Alice Muriel (1902-1956)."
+      }
+     ]
     },
     {
-     "titulo": "En el Titanic",
-     "nivel": "hecho",
-     "texto": "Volvía con su segunda mujer, Madeleine, embarazada. La ayudó a subir al bote 4, no se le dejó acompañarla y murió. Su hijo nació cuatro meses después."
+     "titulo": "El hotel Astoria y la guerra con España",
+     "cuando": "1894 – 1898",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1894 y 1896 fue coronel en el estado mayor del gobernador de Nueva York, Levi P. Morton. En 1897 construyó en Nueva York el hotel Astoria, que se unió al Waldorf de su primo y rival William Waldorf Astor; el conjunto se conoció como Waldorf-Astoria.\n\nAl estallar en 1898 la guerra hispano-estadounidense, Astor financió de su bolsillo una unidad de artillería voluntaria, la «Astor Battery», que sirvió en Filipinas. En mayo de 1898 fue nombrado teniente coronel de los Voluntarios de EE. UU. y sirvió en el estado mayor del general William Shafter en Cuba, en la campaña de Santiago. Recibió un ascenso temporal a coronel por sus servicios y fue licenciado en noviembre de 1898. También cedió su yate Nourmahal al Gobierno y apareció en dos películas de actualidades de la época; después de la guerra se le llamó a menudo «Coronel Astor»."
+      }
+     ]
     },
     {
-     "titulo": "La Reserva Federal",
-     "nivel": "hecho",
-     "texto": "Según Snopes, el New York Times recogió en 1911 que era partidario de la idea; Lead Stories y la Wikipedia sostienen que no consta lo que pensaba."
+     "titulo": "Negocios, inventos y segundo matrimonio",
+     "cuando": "1898 – 1911",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Astor patentó varios inventos: un freno de bicicleta en 1898, un «desintegrador vibratorio» para producir gas a partir de turba y un mejorador neumático de carreteras, y ayudó a desarrollar un motor de turbina. En 1899 anunció una estructura comercial en la Quinta Avenida que acabó siendo un hotel: el St. Regis, que abrió el 4 de septiembre de 1904.\n\nSe divorció de Ava Willing en noviembre de 1909. El 9 de septiembre de 1911, a los 47 años, se casó con la socialite Madeleine Talmage Force, de 18, en el salón de baile de la madre de él en Beechwood, en Newport; la diferencia de edad provocó polémica y su hijo Vincent, del primer matrimonio, fue su padrino de boda. La pareja pasó una larga luna de miel por Europa y Egipto para esperar a que amainara el escándalo, acompañada en parte por Margaret Brown. Madeleine quedó embarazada y, como querían que el hijo naciera en Estados Unidos, embarcaron en el Titanic en Cherburgo (Francia) a través del vapor SS Nomadic, en primera clase. Eran los pasajeros más ricos del barco. Los acompañaban el ayuda de cámara Victor Robbins, la doncella Rosalie Bidois, la enfermera Caroline Louise Endres y su perro, un terrier Airedale llamado Kitty."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Nocera lo cuenta entre los opositores a la Reserva Federal."
+     "titulo": "El Titanic: el hundimiento y la muerte",
+     "cuando": "14 – 22 de abril de 1912",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Titanic chocó con un iceberg el 14 de abril de 1912 y se hundió a las 2:20 de la madrugada del día 15. Según los testimonios recogidos por la Wikipedia en inglés, Astor preguntó al capitán Edward J. Smith por su mujer, que no se encontraba bien; el capitán le aconsejó despertarla porque podrían tener que subir a los botes.\n\nEn la cubierta A, Astor ayudó a su mujer, a su doncella y a su enfermera a subir al bote salvavidas número 4. Preguntó si podía acompañarla porque estaba en estado delicado, y el segundo oficial Charles Lightoller le contestó que los hombres no podían embarcar hasta que estuvieran todas las mujeres y los niños. Astor no protestó: besó a su mujer y le dijo que iría en otro bote. El bote 4 se botó hacia la 1:55. Madeleine, su doncella y su enfermera sobrevivieron; Astor, su ayuda de cámara Victor Robbins, su perro Kitty y el escritor Jacques Futrelle murieron.\n\nEl barco cablero Mackay-Bennett recuperó su cuerpo el 22 de abril; lo identificaron por las iniciales J.J.A. en la etiqueta de la chaqueta. Entre sus efectos había un reloj de bolsillo de oro. Fue enterrado en el cementerio de Trinity Church, en Manhattan."
+      }
+     ]
+    },
+    {
+     "titulo": "Después: la herencia y el hijo póstumo",
+     "cuando": "abril – agosto de 1912",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia en inglés cifra en unos 87 millones de dólares su fortuna al morir (equivalentes a unos 3.000 millones de 2026), lo que lo convertía en el pasajero más rico del Titanic y en una de las personas más ricas del mundo. De un patrimonio estimado en 85 millones, dejó 69 millones a su hijo Vincent, incluida la finca Ferncliff y el yate Noma. A Madeleine le dejó 100.000 dólares libres y un fondo fiduciario de 5 millones cuyos ingresos percibiría, además del uso de la mansión de la Quinta Avenida 840 y de Beechwood con sus muebles, el coche de lujo que eligiera y cinco caballos, mientras no volviera a casarse. Su hija Ava recibió un fondo de 10 millones, y John Jacob VI heredaría otros 3 millones al cumplir los 21 años.\n\nCuatro meses después del naufragio, el 14 de agosto de 1912, Madeleine dio a luz a John Jacob «Jakey» Astor VI. El reloj de oro hallado en el cuerpo lo reclamó Vincent, que lo llevó el resto de su vida; en abril de 2024 se subastó por 1.175.000 libras."
+      }
+     ]
+    },
+    {
+     "titulo": "La Reserva Federal: la acusación y lo que se sabe",
+     "cuando": "1912 – 2017",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Una de las versiones conspirativas sobre el naufragio sostiene que el banquero J. P. Morgan hundió deliberadamente el Titanic para eliminar a varios millonarios que se oponían a la Reserva Federal, entre ellos John Jacob Astor IV, Benjamin Guggenheim e Isidor Straus. La Wikipedia en inglés advierte de que no se ha encontrado prueba alguna de esa oposición: Astor y Guggenheim nunca hablaron en público del asunto y Straus se pronunció a favor de la idea de un banco central. La teoría ganó fuerza a finales de 2017, aunque la fuente inglesa la rastrea hasta 2002, en el libro «The Secret Terrorists», de Bill Hughes, donde forma parte de una supuesta conspiración jesuita para crear un banco central estadounidense. Los especialistas en el Titanic la han refutado.\n\nLa misma fuente describe el poder de Morgan: fue dueño de International Mercantile Marine, empresa que controlaba la White Star Line, propietaria del Titanic; había ayudado a crear General Electric, U.S. Steel e International Harvester; se le atribuía haber salvado casi en solitario el sistema bancario estadounidense durante el pánico de 1907, y tuvo mano en la creación de la Reserva Federal. Había asistido a la botadura del Titanic en 1911 y había reservado un camarote para el viaje inaugural, pero canceló el pasaje por una enfermedad; su cancelación es uno de los argumentos de los conspirativos y ha sido explicada de otras formas por los expertos.\n\nSobre la postura de Astor, la ficha resume que Snopes recogió que el New York Times publicó en 1911 que era partidario de la idea de un banco central, mientras que Lead Stories y la Wikipedia sostienen que no consta lo que pensaba; no se ha hallado que se opusiera."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una exposición incluye a Astor en el trío de adversarios de la Reserva Federal que perdieron la vida en el Titanic."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "No se ha abierto la noticia de 1911 que lo daría como partidario, así que su postura queda sin resolver."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe con certeza cómo murió Astor. La Wikipedia en inglés recoge versiones contradictorias sobre el estado de su cuerpo y sobre si pudo ser alcanzado por una chimenea al caer o si se ahogó; son testimonios que no permiten cerrar la cuestión.\n\nSobre la Reserva Federal, ninguna fuente leída hoy prueba que Astor fuera partidario ni opositor del proyecto. La noticia de 1911 que lo habría presentado como partidario no se ha abierto directamente, y la condición de «opositor» muerto por esa causa pertenece a una teoría conspirativa que la Wikipedia en inglés da por refutada."
+      }
+     ]
     }
    ],
    "vista": "economia"
@@ -165345,12 +167010,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Karl Haushofer",
       "url": "https://es.wikipedia.org/wiki/Karl_Haushofer",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (de): Karl Haushofer",
       "url": "https://de.wikipedia.org/wiki/Karl_Haushofer",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Karl Haushofer",
+      "url": "https://en.wikipedia.org/wiki/Karl_Haushofer",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -165368,24 +167038,81 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Militar y geógrafo alemán (Múnich, 1869 – Pähl, 1946), de familia de artistas y académicos; casado con Martha Mayer-Doss, de ascendencia judía."
+     "titulo": "Familia, formación castrense y Japón",
+     "cuando": "1869 – 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Karl Ernst Haushofer nació en Múnich el 27 de agosto de 1869, hijo mayor de Max Haushofer Jr., catedrático de Economía Política, y de Adele Fraas, y nieto del pintor de paisajes Max Haushofer Sr. Su madre murió en 1872 y lo crió su abuela paterna. En 1887 ingresó como voluntario en el 1.º Regimiento de Artillería de Campaña «Príncipe Regente Luitpold» del Ejército bávaro; en 1889 fue ascendido a segundo teniente y cursó la Escuela de Artillería e Ingeniería y la Academia de Guerra de Baviera. En 1896 se casó con Martha Mayer-Doss (1877–1946), hija de un fabricante de tabaco de Mannheim que se había convertido del judaísmo al catolicismo en 1882. Tuvieron dos hijos: Albrecht (1903–1945) y Heinz (1906–1988).\n\nTras completar estudios y destinos militares, fue elegido para una misión de inspección en Japón. Salió de Génova en octubre de 1908, llegó a Tokio en febrero de 1909 y permaneció en el país hasta junio de 1910, recorriendo también Manchuria y Corea. Lo acompañó su esposa, que llevó un diario y le ayudó en la preparación y redacción de sus trabajos. Haushofer estudió el Ejército japonés como observador y se doctoró en 1913 con una tesis sobre Japón; ese año publicó el libro «Dai Nihon»."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Oficial de artillería y de Estado Mayor, enviado a Japón en 1908; combatió en la Primera Guerra Mundial y desde 1919 se dedicó a la geopolítica, de la que fue el gran difusor en Alemania, con su revista de 1924 y la Academia Alemana (1925). Trató a Rudolf Hess, alumno suyo, que lo protegió; aportó ideas como el espacio vital. En 1939 dejó la enseñanza ya crítico, tras 1941 lo vigiló la Gestapo, su hijo Albrecht fue asesinado por la SS en 1945 y él pasó un mes preso en Dachau."
+     "titulo": "La Gran Guerra y el giro a la geopolítica",
+     "cuando": "1914 – 1924",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al estallar la Primera Guerra Mundial era oficial de Estado Mayor del 7.º Regimiento de Artillería de Campaña «Príncipe Regente Luitpold». Luchó en Lorena y Francia, fue ascendido a teniente coronel en 1914 y condecorado con la Cruz de Hierro de segunda clase; mandó el 9.º Regimiento de Artillería de Campaña de Reserva en Polonia, Alsacia y Rumanía, y desde abril de 1917 fue coronel y comandante de artillería de la 30.ª División de Reserva en Lorena. Tras el armisticio se retiró en 1919 con el grado de general de división.\n\nEn 1919 se habilitó como docente de Geografía en la Universidad de Múnich y en 1921 obtuvo una cátedra honoraria. En 1919, a través de un antiguo compañero de frente, conoció a Rudolf Hess, que fue su alumno y ocasionalmente su asistente y con quien mantuvo una relación amistosa. Cuando Hess y Adolf Hitler estuvieron presos en Landsberg tras el fallido putsch de 1923, Haushofer visitó a Hess varias veces y entró en contacto con Hitler. La Wikipedia alemana dice que no se puede probar una relación más estrecha con Hitler; la inglesa afirma que fue maestro de política y filosofía de ambos y cita al historiador Holger Herwig, según el cual Hitler absorbió como una esponja seca lo que Haushofer le ofrecía.\n\nEn 1924 fue cofundador y coeditor de la «Zeitschrift für Geopolitik» y participó como orador revisionista en una protesta en Múnich contra el Tratado de Versalles, donde reclamó «espacio vital» para los alemanes."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, el nuevo orden europeo de Hitler seguía su geopolítica de controlar Eurasia, y Haushofer influyó en Yockey."
+     "titulo": "El teórico del espacio vital y la Academia Alemana",
+     "cuando": "1925 – 1932",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1925 publicó «Geopolitik des Pazifischen Ozeans», donde atribuyó a Japón un papel estratégico de vanguardia en Asia y discutió las opciones de una alianza entre Berlín, Moscú y Tokio. Ese año fue uno de los fundadores de la Academia Alemana (Deutsche Akademie), que presidiría entre 1934 y 1937. En agosto de 1925 estrenó su programa radiofónico mensual «Der weltpolitische Monatsbericht», que se mantuvo hasta septiembre de 1931 y volvió a emitirse, ya como emisión del Reich, desde junio de 1933.\n\nSu pensamiento se apoyaba en la geopolítica que reclamaba para sí la herencia de Friedrich Ratzel y en el concepto de «espacio vital» (Lebensraum), tomado de la biología y aplicado a las relaciones de poder entre grandes y pequeños Estados. La Wikipedia inglesa sostiene que Haushofer acuñó el uso político del término y que su geopolítica concebía el Estado como un organismo moldeado por su geografía e historia. Aunque él insistía en el espacio sobre la raza y en el determinismo ambiental antes que racial, escribió comentarios antisemitas y manifestó lealtad a Hitler. En 1927 dirigió la tesis de Heinrich Gattineau."
+      }
+     ]
+    },
+    {
+     "titulo": "El nazismo: protección de Hess y servicios al régimen",
+     "cuando": "1933 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A comienzos de 1933 recibió el título y rango de catedrático ordinario en la Universidad de Múnich, pero su plan de crear una cátedra de geopolítica fracasó por el rechazo del ministro bávaro de Cultura, Hans Schemm. En marzo, una denuncia por tenencia ilegal de armas provocó un registro policial en su casa. Fue miembro fundador de la Academia de Derecho Alemán de Hans Frank y entre 1934 y 1937 presidió la Academia Alemana.\n\nLas leyes raciales nazis clasificaron a Martha como «medio judía» y a sus hijos como «cuarterones de judío». Rudolf Hess, ya lugarteniente de Hitler, le dio una carta de protección que lo resguardaba en cierta medida de registros y persecución directa. En 1935 fue miembro de la junta directiva de la Sociedad Germano-Inglesa (Deutsch-Englische Gesellschaft), y entre 1938 y 1941 estuvo al frente del Volksbund für das Deutschtum im Ausland. Aunque nunca perteneció al NSDAP, las autoridades lo trataban oficialmente como camarada del partido.\n\nSirvió de intermediario entre Alemania y Japón, aprovechó su red de contactos japoneses y, desde 1934, se relacionó con el asesor de política exterior Joachim von Ribbentrop; le proporcionó información y contactos para estudiar opciones de alianza, y su hijo Albrecht trabajó para el despacho de Ribbentrop. Se le considera partícipe de la gestación del Pacto Antikomintern entre Alemania y Japón (1936). En 1938 intentó advertir a Hitler en privado contra nuevas actuaciones militares tras el Acuerdo de Múnich y proponerle alianzas en Asia; Hitler cortó bruscamente la conversación. A partir de entonces sus actividades geopolíticas se vieron más limitadas; en febrero de 1939 dejó la docencia, ya crítico con el nacionalsocialismo."
+      }
+     ]
+    },
+    {
+     "titulo": "Guerra, cárcel y suicidio",
+     "cuando": "1941 – 1946",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El vuelo de Rudolf Hess a Gran Bretaña el 10 de mayo de 1941 le hizo perder toda su influencia y lo puso en el punto de mira de la Gestapo. Él y su hijo Albrecht fueron detenidos e interrogados como posibles conocedores; algunos interrogatorios los dirigió el jefe del SD, Reinhard Heydrich. La guerra sumió a Haushofer en una depresión; se retiró al Hartschimmelhof y su última publicación, «Das Reich. Großdeutsches Werden im Abendland», apareció en 1943.\n\nAlbrecht fue detenido el 7 de diciembre de 1944 por su implicación en los preparativos del atentado del 20 de julio contra Hitler y la SS lo asesinó en la noche del 22 al 23 de abril de 1945 fuera de la cárcel. Heinz, el otro hijo, también estuvo preso temporalmente. Karl Haushofer fue detenido el 28 de julio de 1944 y pasó un mes en Dachau. Al salir estaba gravemente quebrantado y sufrió un infarto en 1945. A comienzos de 1946, en el proceso de Núremberg contra los principales criminales de guerra, se lo confrontó con Hess, que dijo no conocerlo.\n\nEn la noche del 10 al 11 de marzo de 1946, Karl y Martha Haushofer se suicidaron con arsénico en un lugar apartado de su finca Hartschimmelhof, en Pähl, junto al Ammersee. En una declaración dirigida a su hijo Heinz y a su abogado, Karl explicó el suicidio por la «pena incurable» ante la suerte del país y del pueblo a los que decía haber dedicado en vano su trabajo, y por la muerte prematura de Albrecht, en quien veía el heredero de su obra. Fueron enterrados en el cementerio privado de la finca. La ficha oficial fecha su muerte el 10 de marzo; la Wikipedia española, el 13."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el proyecto hitleriano de reordenar Europa se inspiraba en las ideas geopolíticas de Haushofer, cuyo objetivo era dominar Eurasia."
+      }
+     ]
+    },
+    {
+     "titulo": "La disputa por su influencia y la memoria",
+     "cuando": "1946 – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La valoración de Haushofer ha estado disputada. El jesuita Bruno Hipler lo llamó «maestro ideológico de Hitler y padre espiritual de la ideología nazi», mientras que Frank Ebeling sostuvo lo contrario: que los nacionalsocialistas habían abusado de su geopolítica. El politólogo Hans-Adolf Jacobsen, en su biografía, juzga que Haushofer mantuvo demasiado tiempo su lealtad a los poderosos del Tercer Reich, pero que su influencia sobre el pensamiento de Hitler se sobrestima, porque no hacía falta la geopolítica para lanzarlo a la agresión; Nils Hoffmann coincide en que fueron las ideas de raza, más que las de espacio, las que marcaron a Hitler. La Wikipedia alemana concluye que su papel como padre intelectual del expansionismo se sobrevaloró, sobre todo en los años cincuenta y sesenta, y que su carrera dependió en gran parte de sus redes y del apoyo de su esposa.\n\nLa Wikipedia inglesa recoge pareceres más favorables a su influencia: Ian Kershaw escribió que probablemente fue mayor de lo que Haushofer estuvo dispuesto a reconocer después, y Joachim C. Fest que sus aportaciones a la ideología de Hitler fueron importantes, aunque la versión de Hitler fue distinta. La mayoría coincide en que al menos les dio legitimidad intelectual y un vocabulario político para justificar la guerra y el terror. Tras la guerra, Haushofer negó haber enseñado a Hitler y haber colaborado en «Mein Kampf»; la inglesa recoge como rumores no probados las acusaciones de pertenencia secreta a la sociedad Thule, de haber creado una sociedad Vril o de haber sido discípulo de Gurdjieff. Su obra fue retomada después por el geopolítico ruso Aleksandr Dugin."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien añade que sus planteamientos dejaron huella en Yockey."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su influencia a través de Hess consta. En lo leído no aparece Yockey.\n\nLa entrada en español lo pone además entre los fundadores del Partido Obrero Alemán y de la sociedad Thule; la alemana, leída en los pasajes sobre Hess, solo cuenta que conoció a Hess en 1919. No se da por bueno sin fuente mejor."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La Wikipedia española lo cuenta entre los fundadores del Partido Obrero Alemán y de la sociedad Thule, y añade que tras la guerra los aliados le embargaron la pensión y el título de profesor honorario, que eso agravó su situación y lo empujó al suicidio, y que una hipótesis atribuye su muerte y la de su esposa a agentes del MI6. También afirma que salió absuelto en los Juicios de Núremberg; la inglesa solo relata que fue interrogado por Edmund A. Walsh, quien recomendó su procesamiento. La alemana y la inglesa no mencionan el embargo ni la hipótesis del MI6; la alemana dice que conoció a Hess en 1919 y que fue tratado como camarada del partido sin ser miembro del NSDAP, y la inglesa recoge las acusaciones sobre Thule y Vril como rumores no probados y afirma que nunca perteneció al partido.\n\nTampoco está claro el alcance de su influencia sobre Hitler: la alemana la cree sobrestimada y la inglesa recoge que Kershaw la consideraba mayor de lo que admitía. La relación con Yockey no aparece en los pasajes leídos: en la Wikipedia inglesa su apellido solo figura en la bibliografía, como parte del título de un libro de Kevin Coogan, y las voces española y alemana no lo mencionan. La fecha de la muerte varía: 10 de marzo para la ficha, la alemana y la inglesa; 13 de marzo para la española."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -166152,7 +167879,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Lenin",
       "url": "https://es.wikipedia.org/wiki/Lenin",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Vladimir Lenin",
+      "url": "https://en.wikipedia.org/wiki/Vladimir_Lenin",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Lenin's Testament",
+      "url": "https://en.wikipedia.org/wiki/Lenin%27s_Testament",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -166174,24 +167911,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Revolucionario ruso (Simbirsk, 1870 – Gorki, 1924), hijo de un inspector escolar que alcanzó la nobleza hereditaria."
+     "titulo": "De Simbirsk a la ruptura bolchevique",
+     "cuando": "1870 – 1903",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Vladímir Ilich Uliánov, conocido como Lenin, nació en Simbirsk el 10 de abril (calendario juliano) o 22 de abril (gregoriano) de 1870 y murió en Gorki el 21 de enero de 1924. Fue político, revolucionario, teórico político y filósofo comunista ruso. Era el cuarto hijo de Iliá Nikoláievich Uliánov y María Aleksándrovna Blank. Su padre, liberal y partidario de las reformas del zar Alejandro II, era inspector escolar de la provincia, un cargo alto de la burocracia imperial al que correspondía el tratamiento de «su excelencia» y que lo equiparaba a la pequeña nobleza; en 1874 alcanzó la nobleza hereditaria. Según la versión inglesa, el padre procedía de una familia de antiguos siervos, se había formado en la Universidad de Kazán y llegó a director de escuelas primarias de la provincia; supervisó la creación de más de 450 escuelas.\n\nEn 1887 su hermano mayor Aleksandr fue ejecutado por participar en una conspiración para atentar contra el zar Alejandro III. Lenin terminó el bachillerato con medalla de oro y se matriculó en Derecho en la Universidad de Kazán. Militó desde joven en la izquierda revolucionaria; durante sus estudios fue detenido y desterrado tres años en Siberia, y después huyó a varios países de Europa occidental. En 1903 tuvo un papel clave en la escisión del Partido Obrero Socialdemócrata de Rusia (POSDR): se erigió en líder de la facción bolchevique frente a la menchevique, dirigida por Yuli Mártov. Regresó brevemente a Rusia con la Revolución de 1905 y, al estallar la Primera Guerra Mundial en 1914, hizo campaña para convertir la guerra en una revolución del proletariado."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Detenido y desterrado, se exilió en Europa; en 1903 encabezó a los bolcheviques. Durante la guerra quiso convertirla en revolución; volvió a Rusia en 1917 atravesando Alemania, cuyo gobierno ya financiaba actividades bolcheviques y facilitó el paso. Dirigió la Revolución de Octubre, presidió el gobierno, entregó al Estado o a los trabajadores tierras y propiedades y firmó Brest-Litovsk. Enfermo desde 1922, perdió el poder efectivo."
+     "titulo": "Financiar la revolución y cruzar Alemania en 1917",
+     "cuando": "1905 – abril de 1917",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La financiación fue un problema constante. La versión inglesa cuenta que, como las cuotas de militantes y las donaciones de unos pocos simpatizantes ricos no bastaban, Lenin respaldó la idea de robar oficinas de correos, estaciones de ferrocarril, trenes y bancos. Bajo la dirección de Leonid Krasin, un grupo de bolcheviques cometió esos asaltos; el más conocido fue el del Banco Estatal en Tiflis en junio de 1907, ejecutado por un grupo que dirigía Iósif Stalin. Cuando Lenin huyó a Suiza intentó cambiar los billetes robados en Tiflis, que tenían números de serie identificables. La versión española añade que Máximo Gorki se convirtió en un sostén económico importante de los bolcheviques.\n\nTras la Revolución de Febrero de 1917, Lenin estaba en Zúrich y quiso volver cuanto antes a Rusia. La mayoría de los pasos estaban bloqueados por la guerra. Según la versión española, el Gobierno alemán, que ya financiaba las actividades bolcheviques, aceptó de inmediato facilitar el tránsito, mientras el Gobierno Provisional ruso desconfiaba y su ministro de Exteriores, Pável Miliukov, se oponía por la postura derrotista de Lenin. El socialista suizo Fritz Platten negoció con el embajador alemán el viaje de treinta y dos emigrados a través de Alemania hasta Suecia y de allí a Finlandia. Lenin partió el 27 de marzo juliano (9 de abril gregoriano) y llegó a la estación de Finlandia de Petrogrado la noche del 3 de abril juliano (16 de abril gregoriano). La versión inglesa precisa que el llamado tren «sellado» no estaba realmente sellado, sino que era extraterritorial: los pasajeros podían bajar, por ejemplo para dormir en Fráncfort, y el itinerario fue Zúrich-Sassnitz, ferri a Trelleborg, Haparanda-Tornio, Helsinki y Petrogrado.\n\nAl llegar, Lenin presentó las Tesis de abril: rechazo a la guerra imperialista y al Gobierno Provisional, poder para los sóviets, república soviética y no parlamentaria, y paso de la tierra y los bancos al control popular. La versión inglesa subraya que el Gobierno alemán aceptó facilitar el viaje porque los bolcheviques, opuestos a la guerra, podían causar problemas al enemigo ruso; la española recuerda que el Gobierno alemán ya financiaba sus actividades, extremo que el pasaje inglés consultado no repite."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, readmitió a los jesuitas en 1922, fue uno de los bolcheviques masones y no veía a Stalin capacitado para gobernar."
+     "titulo": "En el poder: la tierra, los bancos y Brest-Litovsk",
+     "cuando": "octubre de 1917 – 1922",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lenin fue el principal dirigente bolchevique de la Revolución de Octubre de 1917 y presidió el Consejo de Comisarios del Pueblo (Sovnarkom). Su gobierno transfirió al Estado o a los trabajadores el control de propiedades y tierras de la aristocracia, la antigua corona y los terratenientes. En noviembre de 1917 decretó el control obrero de las empresas, requisó el oro del país y nacionalizó los bancos; en diciembre creó el Consejo Supremo de Economía Nacional. A comienzos de 1918 canceló las deudas exteriores y se negó a pagar intereses, y en abril nacionalizó el comercio exterior. La versión inglesa añade que la guerra civil y el comunismo de guerra llevaron a la nacionalización de la industria y a la requisición forzosa de la producción agrícola.\n\nFrente a la amenaza alemana, Lenin defendió una paz inmediata. El Tratado de Brest-Litovsk se firmó el 3 de marzo de 1918 y Rusia perdió el 26 % de la población del antiguo imperio, el 37 % de la superficie de cosecha agrícola, el 28 % de su industria, el 26 % de sus vías férreas y tres cuartas partes de sus depósitos de carbón y hierro, que pasaron a control alemán. El tratado fue muy impopular y varios bolcheviques y socialrevolucionarios de izquierda dimitieron del Sovnarkom. El 27 de agosto de 1918 Rusia firmó con Alemania un tratado complementario por el que renunciaba a Estonia y Livonia y se comprometía a pagar seis mil millones de marcos en reparaciones, con cláusulas secretas que preveían acción militar alemana contra los aliados en suelo ruso. El tratado quedó anulado tras la derrota de las Potencias Centrales. La represión interna también fue parte del poder bolchevique: la versión española menciona el Terror Rojo y, en 1922, amenazas al clero ortodoxo y la deportación de intelectuales; la inglesa recuerda la requisa forzosa de objetos valiosos de las instituciones religiosas en 1922."
+      }
+     ]
+    },
+    {
+     "titulo": "Las lecturas sobre jesuitas y masones",
+     "cuando": "1922",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1922 la política religiosa del Gobierno soviético fue dura. Según la versión inglesa, en febrero el Sovnarkom ordenó apropiarse por la fuerza de los objetos valiosos de las instituciones religiosas y venderlos; el patriarca Tikhon se opuso a la venta de los usados en la Eucaristía, muchos clérigos resistieron y hubo violencia. La versión española añade que ese año Lenin amenazó al clero ortodoxo y deportó a intelectuales."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura afirma que en 1922 Lenin permitió de nuevo la presencia de los jesuitas en Rusia y lo cuenta entre los bolcheviques que pertenecían a la masonería."
+      }
+     ]
+    },
+    {
+     "titulo": "1922–1924: enfermedad, testamento y sucesión",
+     "cuando": "1922 – 1924",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La salud de Lenin se deterioró gravemente desde 1921. El 25 de mayo de 1922 sufrió un primer infarto cerebral que lo dejó paralizado del lado derecho y le privó temporalmente del habla y de la escritura; el 15 de diciembre de 1922 un nuevo ataque lo dejó en silla de ruedas y sin capacidad de escribir, y el 9 de marzo de 1923 un tercero le hizo perder el habla. Murió en Gorki el 21 de enero de 1924.\n\nEntre el 23 de diciembre de 1922 y el 4 de enero de 1923 dictó una serie de notas conocidas como el Testamento de Lenin, que debían leerse en el congreso del partido. Allí criticaba a varios dirigentes, entre otros a Trotski y a Stalin. De Stalin, secretario general desde abril de 1922, escribió que tenía una autoridad ilimitada concentrada en sus manos y dudaba de que siempre supiera usarla con suficiente prudencia; un añadido posterior propuso destituirlo de la secretaría. De Trotski decía que era quizá el más capaz del Comité Central, pero demasiado seguro de sí mismo y atraído por la administración. Las notas advirtieron del riesgo de una escisión entre ambos.\n\nSegún la versión española, Stalin obtuvo una orden del Comité Central para restringir las visitas y la correspondencia de Lenin y prohibir que se le transmitieran noticias políticas. El contenido completo se conoció en 1924 entre los delegados del XIII Congreso, que rechazaron la dimisión de Stalin; en Occidente lo dio a conocer antes Trotski, y en la URSS solo se hizo completamente público en febrero de 1956, cuando Nikita Jrushchov lo citó en su discurso secreto ante el XX Congreso del PCUS. La versión inglesa añade que Stalin había consolidado poder colocando a sus partidarios en cargos y cultivando su imagen de sucesor; el testamento no tuvo el efecto que Lenin esperaba."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que Lenin juzgaba a Stalin incapaz de dirigir el país."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo leído constan la financiación alemana y las notas finales de Lenin; no aparecen jesuitas ni masonería.\n\nPendiente: leer el testamento sobre Stalin y fuentes sobre los jesuitas en 1922."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos leídos hoy no mencionan que Lenin readmitiera a los jesuitas en 1922 ni que perteneciera a la masonería. La versión inglesa ni siquiera recoge en el pasaje consultado la financiación alemana que afirma la española: habla solo del permiso de tránsito. Tampoco hay en lo leído una cifra de cuánto dinero recibieron los bolcheviques de Alemania ni del apoyo de Gorki.\n\nSobre el testamento, algunos historiadores dudan de su autoría. Stephen Kotkin sostuvo que las pruebas de que lo dictara Lenin son débiles y que pudo redactarlo su esposa, Nadezhda Krúpskaya; otros, como Richard Pipes, rechazaron esa tesis, y Mark Edele la calificó de poco sólida. Valentín Sájarov defendió que fue una falsificación de su entorno. Otros historiadores lo aceptan como auténtico. Queda abierto, por tanto, el alcance exacto de estas disputas y hasta dónde llegó la influencia del dinero alemán."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -166833,12 +168617,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Leopoldo_Torlonia",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (it): Leopoldo Torlonia",
       "url": "https://it.wikipedia.org/wiki/Leopoldo_Torlonia",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Senado de la República Italiana: ficha del senador Leopoldo Torlonia",
@@ -166849,6 +168633,16 @@ window.CRONO = {
       "titulo": "Treccani: Torlonia, Leopoldo, duca",
       "url": "https://www.treccani.it/enciclopedia/torlonia-leopoldo-duca/",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (it): Scandalo della Banca Romana",
+      "url": "https://it.wikipedia.org/wiki/Scandalo_della_Banca_Romana",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Banca Romana scandal",
+      "url": "https://en.wikipedia.org/wiki/Banca_Romana_scandal",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -166866,24 +168660,65 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Político italiano (Roma, 1853 – Frascati, 1918), de la familia Torlonia, hijo de Giulio Torlonia, duque de Poli y Guadagnolo, y de Teresa Chigi Albani."
+     "titulo": "Quién fue: familia, título y primeros pasos",
+     "cuando": "1853 – 1882",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Leopoldo Torlonia nació en Roma el 25 de julio de 1853 y murió en Frascati el 23 de octubre de 1918. Fue hijo de Giulio Torlonia, segundo duque de Poli y Guadagnolo, y de Teresa Chigi Albani Della Rovere, y tercer duque de Poli y Guadagnolo.\n\nLa ficha oficial lo da por hermano de Marino Torlonia y tío de Alessandro Torlonia, quinto príncipe de Civitella-Cesi; la Wikipedia inglesa repite que fue hermano de Marino, cuarto príncipe de Civitella-Cesi, y tío de Alessandro, yerno del rey Alfonso XIII de España. La Wikipedia italiana, en cambio, llama a Leopoldo sobrino de Marino Torlonia."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Recién licenciado, en 1877 entró en el consejo municipal de Roma y al año siguiente formó parte de la junta municipal en la administración de Emanuele Ruspoli. La Wikipedia italiana lo sitúa en 1877 como diputado de la derecha y añade que abandonó esa posición al ser nombrado alcalde en funciones de Roma en mayo de 1882."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Entró en el ayuntamiento de Roma en 1877, recién licenciado, y ese año fue diputado de la derecha. Actuó como alcalde desde mayo de 1882 y lo fue formalmente desde 1887. Por visitar al cardenal vicario para felicitar al papa León XIII, Crispi hizo que el rey lo destituyera a finales de 1887. Estuvo implicado en el escándalo de la Banca Romana."
+     "titulo": "Alcalde de Roma: de la alcaldía en funciones a la destitución",
+     "cuando": "1882 – 1887",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue alcalde en funciones desde mayo de 1882. La Wikipedia italiana señala que durante su administración se comenzó a usar el actual escudo de Roma. El 7 de mayo de 1887 asumió formalmente como alcalde; la Wikipedia inglesa, en cambio, lo da como alcalde de Roma de mayo de 1882 a mayo de 1887.\n\nComo alcalde visitó al cardenal vicario Lucido Maria Parocchi para transmitir al papa León XIII los saludos por su jubileo sacerdotal, los cincuenta años de sacerdocio. El presidente del Consejo, Francesco Crispi, enfadado por el gesto, obtuvo del rey Umberto I su destitución el 31 de diciembre de 1887.\n\nEn lo personal, se casó en 1885 con una ciudadana griega y en 1886 con Eleonora Monroy."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, fue político y caballero de Malta y estuvo implicado en el escándalo de la Banca Romana."
+     "titulo": "El escándalo de la Banca Romana",
+     "cuando": "1889 – 1894",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Banca Romana, fundada en 1833, era uno de los seis bancos autorizados en Italia para emitir billetes desde 1874. Su gobernador desde 1881, Bernardo Tanlongo, creó una amplia red de relaciones entre aristócratas, empresarios, masones, clérigos jesuitas, altos funcionarios e industriales, incluida la familia real, y concedió préstamos para tapar secretos. Las irregularidades venían de antes: ya en 1887 cinco bancos emisores habían superado el límite legal de circulación, y un informe de inspección de 1889 fue suprimido por los gobiernos de Francesco Crispi y Giovanni Giolitti."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El escándalo estalló en enero de 1893 por la quiebra de la Banca Romana. El informe parlamentario examinaba la gestión financiera, calificada de enteramente personal, del gobernador Tanlongo y de sus colaboradores directos, el cajero jefe Lazzaroni y el jefe de censura, el «príncipe Torlonia»; los tres prestaban dinero de los clientes a personas influyentes y, cuando escaseaba, mandaban fabricar billetes. La voz italiana sobre el escándalo cuenta que Tanlongo, Lazzaroni y Torlonia fueron detenidos el 19 de enero de 1893 y llevados a la cárcel romana de Regina Coeli. La voz italiana sobre Leopoldo Torlonia afirma, sin dar más detalles, que estuvo implicado en el escándalo. En el proceso, iniciado en 1894, todos los imputados fueron absueltos; Tanlongo y sus socios, por falta de pruebas. El escándalo contribuyó a la caída del gobierno de Giolitti y a la creación del Banco de Italia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien describe a Leopoldo Torlonia como político y caballero de la Orden de Malta y sostiene que estuvo implicado en el escándalo de la Banca Romana."
+      }
+     ]
+    },
+    {
+     "titulo": "Último matrimonio y muerte",
+     "cuando": "1892 – 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1892 se casó por tercera vez, con Amalia Colonna di Stigliano. Murió en Frascati el 23 de octubre de 1918."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La implicación en el escándalo la afirma también la fuente leída, sin detallarla. La Orden de Malta no aparece.\n\nContrastada la fecha: la ficha del Senado italiano lo da como alcalde en funciones desde mayo de 1882 y como alcalde del 7 de mayo al 31 de diciembre de 1887."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El artículo italiano sobre el escándalo habla de un «príncipe Torlonia» como jefe de censura del banco, sin nombre de pila, y el artículo biográfico sobre Leopoldo afirma su implicación sin detallar cuál fue su papel; la identificación entre ambos no queda cerrada en lo leído. La pertenencia a la Orden de Malta no aparece en ninguna de las fuentes consultadas.\n\nLas fechas del cargo tampoco coinciden del todo: la ficha oficial y la Wikipedia italiana dan el 7 de mayo de 1887 como inicio formal y el 31 de diciembre de 1887 como fin, mientras la Wikipedia inglesa dice que fue alcalde de mayo de 1882 a mayo de 1887."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -167773,7 +169608,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Louis Brandeis",
       "url": "https://es.wikipedia.org/wiki/Louis_Brandeis",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Louis Brandeis",
+      "url": "https://en.wikipedia.org/wiki/Louis_Brandeis",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Declaración Balfour",
+      "url": "https://es.wikipedia.org/wiki/Declaraci%C3%B3n_Balfour",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -167795,24 +169640,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Jurista estadounidense (Louisville, 1856 – 1941), de padres judíos emigrados de Bohemia; se graduó en Harvard a los veinte años."
+     "titulo": "Origen, Harvard y Boston",
+     "cuando": "1856 – 1890",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Louis Dembitz Brandeis nació el 13 de noviembre de 1856 en Louisville (Kentucky), hijo de judíos emigrados de Bohemia. Se matriculó en la Escuela de Derecho de Harvard y se graduó a los veinte años con el promedio más alto de la historia de la universidad.\n\nSe estableció en Boston, donde se hizo conocido por ocuparse de causas sociales. En 1890 contribuyó a desarrollar el «derecho a la privacidad» con un artículo en la Harvard Law Review; el jurista Roscoe Pound lo elogió por haber añadido «un capítulo a nuestro Derecho»."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Abogado de causas públicas en Boston, combatió monopolios ferroviarios, ayudó a crear la Reserva Federal y a idear la Comisión de Comercio, y en El dinero de otras personas propuso frenar a los grandes bancos. Magistrado del Tribunal Supremo (1916-1939). Desde 1914 presidió el comité sionista provisional y puso dinero propio en la causa."
+     "titulo": "El abogado del pueblo frente a los grandes bancos",
+     "cuando": "1890 – 1916",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Brandeis ganó fama como «abogado del pueblo»: aceptaba casos sin cobrar honorarios para poder plantear cuestiones de fondo. Combatió los monopolios ferroviarios, defendió leyes laborales y sociales, ayudó a crear el Sistema de la Reserva Federal y fue uno de los arquitectos de la Comisión Federal de Comercio. En el caso Muller v. Oregon (1908) presentó el «escrito de Brandeis», con más de cien páginas de informes médicos y sociales para justificar la limitación de la jornada de las mujeres; la Corte Suprema lo aceptó.\n\nEn 1914 publicó «El dinero de otras personas», donde proponía cómo frenar el poder de los grandes bancos y de los grupos financieros, a los que consideraba perjudiciales para los valores y la cultura estadounidenses. Fue asesor de Woodrow Wilson desde 1912 y su principal consejero económico hasta 1916; sus argumentos fueron decisivos en la Ley de la Reserva Federal de diciembre de 1913."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, los Rothschild, mediante su agente Brandeis, enviaron a Londres una delegación con promesa de apoyo estadounidense a cambio de tierras palestinas."
+     "titulo": "Sionismo: dinero propio y la Declaración Balfour",
+     "cuando": "1912 – 1917",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Brandeis se acercó al sionismo en 1912, cerca ya de los sesenta años, y se convirtió en un dirigente destacado. Al estallar la Gran Guerra, la Organización Sionista Mundial quedó paralizada; el 20 de agosto de 1914 se creó en Nueva York el Comité Ejecutivo Provisional para Asuntos Sionistas Generales, que Brandeis presidió entre 1914 y 1918. Puso tiempo, energía y dinero propio, y sufragó la Oficina Sionista de Nueva Inglaterra. En 1915 defendió ante rabinos reformistas que el hogar nacional judío en Palestina era una solución al antisemitismo en Europa y Rusia y que el sionismo no era incompatible con el patriotismo estadounidense.\n\nEl 2 de noviembre de 1917 el Gobierno británico hizo pública la Declaración Balfour: una carta del ministro de Exteriores, Arthur James Balfour, a lord Walter Rothschild, dirigente de la comunidad judía británica, para su transmisión a la Federación Sionista. Prometía apoyo al «establecimiento en Palestina de un hogar nacional para el pueblo judío», con salvaguarda de los derechos de las comunidades no judías. El texto lo aprobó el Gabinete de Guerra el 31 de octubre. Su contexto era la guerra: el Gobierno británico esperaba ganar propaganda entre los judíos de Rusia y Estados Unidos. El presidente Wilson dio su visto bueno a la publicación el 6 de octubre, y durante la misión de Balfour en Estados Unidos (abril y mayo de 1917) este trató el sionismo con Brandeis, asesor de Wilson y líder sionista. El artículo sobre Brandeis afirma que este influyó en la administración Wilson en las negociaciones previas a la Declaración.\n\nEn la historia de la Declaración aparecen otros Rothschild: el barón Edmond de Rothschild, de la rama francesa, había financiado las primeras colonias agrícolas judías en Palestina desde la década de 1880; su hijo James y su círculo facilitaron a Jaim Weizmann el acceso a la rama inglesa de la familia en 1914."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que los Rothschild se sirvieron de Brandeis como agente para enviar desde Estados Unidos una delegación a Londres, con la promesa de un apoyo estadounidense que se canjeaba por tierras palestinas."
+      }
+     ]
+    },
+    {
+     "titulo": "Tribunal Supremo: la difícil confirmación de 1916",
+     "cuando": "1916 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 28 de enero de 1916, Wilson lo propuso como juez asociado de la Corte Suprema de Estados Unidos. Su candidatura fue combatida con dureza por republicanos conservadores y por sectores de la profesión jurídica; fue el primer judío propuesto para el tribunal. El Comité Judicial del Senado celebró por primera vez en su historia audiencias públicas sobre un nominado y pasaron cuatro meses hasta la votación. El Senado lo confirmó el 1 de junio de 1916 por 47 votos a 22 y juró el cargo el 5 de junio.\n\nPermaneció en la Corte veintitrés años. Se le recuerda por sus opiniones en defensa de la libertad de expresión y del derecho a la intimidad, y por disentir a menudo, junto a Oliver Wendell Holmes Jr., de una mayoría conservadora. Se retiró el 13 de febrero de 1939."
+      }
+     ]
+    },
+    {
+     "titulo": "Sionismo después de la guerra, últimos años y muerte",
+     "cuando": "1919 – 1941",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En julio de 1919 Brandeis visitó Palestina. Ese mismo año rompió con Jaim Weizmann, líder del sionismo europeo; en 1921 los candidatos de Weizmann derrotaron a los suyos por el control de la Organización Sionista de América y Brandeis dimitió con sus colaboradores más cercanos. Siguió, no obstante, con su filantropía en favor de los judíos de Palestina y a finales de los años treinta apoyó la inmigración a Palestina para ayudar a los judíos europeos a escapar del genocidio. En 1937 se fundó Ein Hashofet («el pozo del juez»), el primer kibutz promovido por estadounidenses en Palestina y bautizado en su honor.\n\nBrandeis murió el 5 de octubre de 1941 a los 84 años. Está enterrado junto a su esposa bajo el pórtico de la Escuela de Derecho Louis D. Brandeis de la Universidad de Louisville; sus papeles profesionales se conservan en la biblioteca de esa facultad."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su dirección sionista consta. En lo leído aparece como crítico de la concentración bancaria, no como agente, y no consta la delegación."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El sionismo de Brandeis, su amistad con Wilson y su intervención en las gestiones previas a la Declaración Balfour están documentados. Ninguna de las fuentes leídas describe, en cambio, una delegación enviada por los Rothschild desde Estados Unidos a Londres para canjear apoyo estadounidense por tierras palestinas, ni presenta a Brandeis como agente de esa familia. La Declaración Balfour fue una promesa del Gobierno británico, no de Estados Unidos, y la carta se dirigió a Walter Rothschild. No se sabe si hubo conversaciones reservadas que estas fuentes no recogen."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -169325,7 +171213,18 @@ window.CRONO = {
      },
      {
       "titulo": "Wikipedia: Mahatma Gandhi",
-      "url": "https://es.wikipedia.org/wiki/Mahatma_Gandhi"
+      "url": "https://es.wikipedia.org/wiki/Mahatma_Gandhi",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Mahatma Gandhi",
+      "url": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Partition of India",
+      "url": "https://en.wikipedia.org/wiki/Partition_of_India",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -169333,24 +171232,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Abogado y dirigente indio (Porbandar, 1869 – Delhi, 1948), de casta comerciante, hijo de un primer ministro de un pequeño estado principesco."
+     "titulo": "Infancia, estudios y primeros años",
+     "cuando": "1869 – 1892",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mohandas Karamchand Gandhi nació el 2 de octubre de 1869 en Porbandar, ciudad costera del pequeño estado principesco de Kathiawar (hoy Gujarat). Pertenecía a la casta vaisia, de comerciantes; su padre, Karamchand Gandhi, era el diwan o primer ministro de Porbandar, y su madre se llamaba Putlibai. Se casó a los trece años con Kasturba Makharji, de su misma edad y casta, y tuvieron cuatro hijos.\n\nEstudió Derecho en el University College de Londres y fue llamado a la abogacía a los 22 años. De vuelta en la India no consiguió establecerse como abogado en Bombay: la profesión estaba saturada y él no destacaba en los tribunales. Pasó a Rajkot, donde se ganaba la vida preparando peticiones de litigantes."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "En Sudáfrica desde 1893 organizó a la comunidad india contra la discriminación. De vuelta en 1915, encabezó desde 1919 el movimiento nacionalista con desobediencia civil no violenta, huelgas de hambre y la marcha de la sal. Encarcelado varias veces, pidió la independencia en Londres (1931), chocó con Nehru y rechazó la separación de Pakistán. Fue asesinado en 1948."
+     "titulo": "Sudáfrica: el laboratorio de la no violencia",
+     "cuando": "1893 – 1915",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En abril de 1893 aceptó un contrato con una compañía india en Natal y llegó a Sudáfrica a los 23 años para representar a un comerciante en un pleito. Poco después lo echaron del tren en Pietermaritzburg por negarse a abandonar la primera clase; también sufrió golpes y otras humillaciones raciales. Decidió quedarse y hacer frente a la discriminación: en 1894 fundó el Congreso Indio de Natal y encabezó la protesta contra un proyecto de ley que negaba el voto a los indios, sin lograr frenarlo pero sí darle visibilidad.\n\nOrganizó a la comunidad india en una fuerza política y en 1897, al desembarcar en Durban, una turba de blancos lo atacó; se negó a presentar cargos. Durante la guerra anglo-bóer alistó a unos 1.100 indios como camilleros voluntarios y recibió la Medalla de Sudáfrica de la reina. En 1906 el Gobierno de Transvaal impuso a indios y chinos el registro obligatorio y la huella digital. Ante la protesta de Johannesburgo, Gandhi adoptó por primera vez el método del satyagraha, la desobediencia no violenta, que mantuvo durante siete años: miles de indios fueron encarcelados, azotados o fusilados, y él mismo fue a prisión varias veces. Regresó definitivamente a la India en 1915."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, fue un agente del imperio británico cuyo pacifismo sirvió para apagar un estallido social y para que el imperio se quedara con las riquezas de Pakistán."
+     "titulo": "Al frente del Congreso: la desobediencia civil y la sal",
+     "cuando": "1915 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De vuelta en 1915, Gandhi siguió el consejo de Gopal Krishna Gokhale y se dedicó a la vida pública y a recorrer la India. En 1919 advirtió al virrey de que la Ley Rowlatt provocaría desobediencia civil; el Gobierno británico lo ignoró, estallaron disturbios y la matanza de Amritsar indignó al subcontinente. Gandhi pidió protestas pacíficas. En 1921 asumió la dirección del Congreso Nacional Indio y amplió la no violencia al boicot de productos e instituciones británicas; en 1922 fue detenido, juzgado por sedición y condenado a seis años de prisión, de los que salió en 1924.\n\nEn marzo de 1930 lanzó la Marcha de la Sal: del 12 de marzo al 6 de abril recorrió con sus voluntarios 388 kilómetros desde Ahmedabad hasta Dandi, Gujarat, para fabricar sal y quebrantar el monopolio británico. Fue detenido el 5 de mayo; la protesta prevista en las salinas de Dharasana siguió sin él y fue reprimida con dureza, y Gran Bretaña llegó a encarcelar al menos a 60.000 personas. En marzo de 1931 firmó con el virrey lord Irwin el pacto que intercambiaba la liberación de los presos políticos por la suspensión de la desobediencia civil. Gandhi acudió a la Conferencia de la Mesa Redonda de Londres como único representante del Congreso y reclamó la independencia; la conferencia, centrada en los príncipes y las minorías, le defraudó. La Wikipedia española añade que se inclinó por la derecha del Congreso y que tuvo conflictos con su discípulo Nehru. Con el nuevo virrey lord Willingdon fue detenido de nuevo."
+      }
+     ]
+    },
+    {
+     "titulo": "Quit India y la cárcel",
+     "cuando": "1939 – 1944",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al estallar la Segunda Guerra Mundial, el Gobierno británico declaró la guerra en nombre de la India sin consultar a los representantes indios; los ministerios provinciales del Congreso dimitieron y Gandhi dijo que la India no podía apoyar una guerra por la libertad democrática mientras esa libertad se le negaba. En 1942 intensificó la campaña con el movimiento Quit India: en un discurso en Bombay pidió a los británicos que abandonaran el país y a los indios que actuaran con no violencia y con la consigna de hacer o morir.\n\nLos británicos detuvieron a Gandhi y al comité de trabajo del Congreso en Bombay el 9 de agosto de 1942. Permaneció dos años en el palacio del Aga Khan, en Pune. Allí murieron su secretario Mahadev Desai, a los seis días de la detención, y su esposa Kasturba, en febrero de 1944. Gandhi fue liberado el 6 de mayo de 1944 por su delicado estado de salud. La represión del movimiento fue dura: la Wikipedia inglesa afirma que más de mil miembros del movimiento murieron y la española habla de miles de muertos o heridos y de cientos de miles de detenidos."
+      }
+     ]
+    },
+    {
+     "titulo": "La partición y la acusación de ser agente británico",
+     "cuando": "1944 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gandhi se opuso a la partición del subcontinente por líneas religiosas. La Liga Musulmana, dirigida por Muhammad Ali Jinnah, exigía un Estado musulmán separado; en septiembre de 1944 Jinnah rechazó la propuesta de Gandhi de convivencia y se reafirmó en la partición. El 16 de agosto de 1946 la Liga convocó el Día de Acción Directa, que desencadenó graves disturbios en Calcuta y una espiral de violencia entre hindúes y musulmanes.\n\nEl primer ministro británico Clement Attlee nombró virrey a lord Mountbatten con el encargo de culminar la independencia antes de junio de 1948 y la instrucción de evitar la partición. La tensión comunal lo llevó a concluir que la partición era necesaria para acelerar la transferencia de poder. El 3 de junio de 1947 anunció su plan: las asambleas de Punjab y Bengala votarían la división y se trazó la frontera con una comisión presidida por Cyril Radcliffe. El Congress Working Committee lo aceptó ese mismo día. Patel lo aprobó y convenció a Nehru; la Wikipedia inglesa recoge que Gandhi quedó aislado por ambos y guardó un día de silencio. Gandhi participó en las negociaciones finales, pero, según Stanley Wolpert, nunca aprobó ni aceptó el plan. La ficha oficial afirma que no lo aceptó cuando Mountbatten se lo planteó; la Wikipedia española dice que Patel fue el encargado de lograr su consentimiento.\n\nEl 14 de agosto de 1947 nació el dominio de Pakistán, con Jinnah como gobernador general; a medianoche del 14 al 15 nació el de la India, con Nehru como primer ministro y Mountbatten como gobernador general hasta junio de 1948. La partición desplazó entre 12 y 20 millones de personas y provocó una violencia masiva. Gandhi pasó el día de la independencia ayunando e hilando en Calcuta, sin celebrar, para pedir paz."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Gandhi servía a los intereses británicos: su mensaje de no violencia habría ayudado a enfriar una revuelta social en la India y a que Londres se apropiara de los recursos de Pakistán."
+      }
+     ]
+    },
+    {
+     "titulo": "El asesinato y el juicio",
+     "cuando": "1948 – 1949",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 30 de enero de 1948, a las 17:17, cuando Gandhi cruzaba el jardín de Birla House, en Nueva Delhi, camino de una reunión de oración, Nathuram Godse, nacionalista hindú vinculado a la Hindu Mahasabha y al RSS, le disparó tres balas al pecho a quemarropa. Algunas versiones dicen que murió en el acto; otras, que lo llevaron a una habitación y murió unos treinta minutos después. La Wikipedia española explica que Godse y otros radicales lo acusaban de debilitar al nuevo Gobierno con su insistencia en que se pagara a Pakistán el dinero prometido.\n\nGodse no huyó; varios cómplices fueron detenidos. El juicio comenzó el 27 de mayo de 1948 y duró ocho meses; el juez Atma Charan dictó sentencia el 10 de febrero de 1949. La acusación presentó 149 testigos y la defensa ninguno. Todos los acusados salvo uno fueron declarados culpables; ocho por conspiración de asesinato. Nathuram Godse y Narayan Apte fueron condenados a la horca y ejecutados el 15 de noviembre de 1949; otros seis, entre ellos Gopal Godse, recibieron cadena perpetua. Vinayak Damodar Savarkar fue absuelto por falta de pruebas."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Lo leído describe a un opositor encarcelado por las autoridades británicas y contrario a la partición. No aparece nada que lo presente como agente.\n\nEvaluar el efecto de la no violencia sobre el poder británico es una discusión distinta de la de sus intenciones."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna de las fuentes leídas aporta algo que sostenga que Gandhi fuera agente del imperio británico. Al contrario, las fuentes consultadas lo describen como dirigente del movimiento independentista, varias veces encarcelado por los británicos, promotor de Quit India y opuesto a la partición; Churchill lo atacó públicamente como «abogado sedicioso» y trató de aislarlo. La voz inglesa sobre la partición menciona que el tesoro central se repartió entre los dos dominios, pero no dice que el imperio se quedara con las riquezas de Pakistán ni da cifras de ese expolio. Que el pacifismo de Gandhi pudiera frenar o no la agitación social es una discusión distinta de la de sus intenciones, y ninguna fuente leída lo presenta como agente.\n\nQuedan además discrepancias sobre la partición: la ficha y la Wikipedia inglesa (citando a Wolpert) dicen que Gandhi no aprobó el plan; la española afirma que Patel fue el encargado de obtener su consentimiento, y la inglesa sobre la partición recoge que Gandhi respondió a Mountbatten «¿Acaso alguna vez me he opuesto a usted?». El alcance de su influencia en las masas y el efecto real de sus ayunos no se cuantifican en las fuentes leídas."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -170367,7 +172319,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Mario Roso de Luna",
       "url": "https://es.wikipedia.org/wiki/Mario_Roso_de_Luna",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -170381,6 +172333,61 @@ window.CRONO = {
    "estado": "aprobado",
    "pais": [
     "espana"
+   ],
+   "detalle": [
+    {
+     "titulo": "Orígenes y formación",
+     "cuando": "1872 – 1899",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mario Raimundo Antonio Roso de Luna nació en Logrosán (Cáceres) el 15 de marzo de 1872. Su padre, José Roso y Bober, era ingeniero y trabajó en minas de fosfato; su madre, Jacinta de Luna, y dos hermanas de esta, Amalia y Constanza, se ocuparon de su educación. Su abuelo Julián de Luna era un rico propietario de minas de fosfato en Cáceres y autor de una obra pionera de economía política.\n\nRecibió una educación brillante y a los trece años se fue a Madrid para estudiar Derecho. Entre 1897 y 1899 viajó por el centro de Europa. Antes ya era conocido por sus descubrimientos arqueológicos en Extremadura, citados por Marcelino Menéndez y Pelayo."
+      }
+     ]
+    },
+    {
+     "titulo": "Abogado, astrónomo y ateneísta",
+     "cuando": "1893 – 1931",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 5 de julio de 1893, como astrónomo, avistó en la constelación del Auriga un cometa que desde entonces lleva su nombre. Tuvo amistad con Juan Muñoz Chaves, senador por Cáceres y su abogado, y trato estrecho con su discípulo, el matemático Francisco Vera Fernández de Córdoba. Fue miembro activo del Ateneo de Madrid y se definía a sí mismo como teósofo y ateneísta. Se le conoce como «el mago rojo de Logrosán».\n\nColaboró habitualmente en periódicos como El Globo, El Liberal, La Libertad o La Voz de Extremadura; en revistas como La Esfera, Nuevo Mundo, Nuestro Tiempo, El Telégrafo Español, El Álbum Ibero-Americano, La Ciudad Lineal, Revista de Extremadura, Alma Extremeña, Revista del Ateneo de Madrid y el Boletín de la Real Academia de la Historia, y en publicaciones teosóficas de Madrid, Barcelona, Sevilla, Valencia, Tarrasa y del extranjero, entre ellas Sophia, El Loto Blanco, Zanoni, La Luz del porvenir, Lumen, La Verdad (Buenos Aires), La Cruz Astral (Chile), Virya (Costa Rica) e Isis (Lisboa)."
+      }
+     ]
+    },
+    {
+     "titulo": "La teosofía aplicada a todo: Blavatsky, las maravillas y Hesperia",
+     "cuando": "1897 – 1925",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Roso de Luna tradujo al castellano las obras de Helena Petrovna Blavatsky y escribió una larga serie de libros propios agrupados en la «Biblioteca de las Maravillas». Aplicó la doctrina teosófica a la musicología (Beethoven, teósofo; Wagner, mitólogo y ocultista), a Las mil y una noches (El velo de Isis), a los mitos precolombinos (La ciencia hierática de los mayas) y al folclore español (El libro que mata a la Muerte). También colaboró en la recogida de romances y tradiciones populares extremeñas y fundó la revista teosófica Hesperia, editada en Madrid entre noviembre de 1921 y febrero-marzo de 1925.\n\nSu obra ocupa doce tomos en la edición de las obras completas que Esteban Cortijo publicó en 2003, y Cortijo le dedicó además una tesis sobre su vida y su obra (1991, publicada en 2002)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura afirma que con Roso de Luna arraigó en España la renovación de lo esotérico."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte, entierro civil y memoria",
+     "cuando": "1931 – 2003",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Roso de Luna murió en Madrid el 8 de noviembre de 1931 y fue enterrado en el cementerio civil. Ha quedado noticia, quizá legendaria, de que en su lecho de muerte dijo a sus allegados que ningún hombre es indispensable y que continuaran y superaran su obra.\n\nSu memoria quedó en el callejero: el Ayuntamiento de Madrid dio su nombre tras la muerte a la calle en la que pasó sus últimos años, aunque con la llegada del franquismo se volvió a la denominación anterior, calle del Buen Suceso. Llevan su nombre el instituto de su pueblo natal, en Logrosán, calles de Cáceres, Mérida, Badajoz, Don Benito y Miajadas, y una residencia universitaria anexa a la Facultad de Empresariales y Turismo en Cáceres."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La afirmación de que el renacimiento esotérico español llega con Roso de Luna es una valoración de esa lectura, no un dato comprobado: la enciclopedia lo presenta como teósofo activo, traductor de Blavatsky y divulgador, sin decir que iniciara el movimiento. La frase de su lecho de muerte está recogida como posiblemente legendaria, y no se ha comprobado el alcance real de su influencia más allá de los libros, revistas y calles que llevan su nombre."
+      }
+     ]
+    }
    ],
    "vista": "religion"
   },
@@ -171457,12 +173464,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (referencia, sin contrastar)",
       "url": "https://es.wikipedia.org/wiki/Max_Planck",
-      "consultado": "2026-11-03"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Logon: «No hay materia en sí» (cita con signatura del Archivo de la Sociedad Max Planck, Abt. Va, Rep. 11 Planck, Nr. 1797)",
       "url": "https://logon.media/logon_article/there-is-no-matter-in-itself-some-thoughts-about-biological-transmutation-part-1/",
       "consultado": "2026-11-13"
+     },
+     {
+      "titulo": "Wikipedia (en): Max Planck",
+      "url": "https://en.wikipedia.org/wiki/Max_Planck",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -171484,33 +173496,76 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Origen y formación",
-     "nivel": "hecho",
-     "texto": "Nació en Kiel el 23 de abril de 1858 en una familia de académicos: bisabuelo y abuelo teólogos en Gotinga y padre profesor de derecho en Kiel y Múnich. Estudió en el Maximiliansgymnasium de Múnich y desde 1874 física en la Universidad de Múnich; pasó por Berlín, con Helmholtz y Kirchhoff, y leyó por su cuenta a Clausius. Su tesis (1879) trató del segundo principio de la termodinámica."
+     "cuando": "1858 – 1879",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Max Karl Ernst Ludwig Planck nació el 23 de abril de 1858 en Kiel, en una familia académica: su bisabuelo y su abuelo habían sido profesores de teología en Gotinga y su padre, profesor de Derecho en Kiel y Múnich. Pasó allí sus primeros seis años y luego se trasladó con su familia a Múnich, donde estudió en el Maximilians-Gymnasium. En 1874/75 se matriculó en Física en la Universidad de Múnich; el curso 1877/78 lo estudió en Berlín con Hermann von Helmholtz y Gustav Kirchhoff, y amplió por su cuenta la obra de Rudolf Clausius. En 1879 presentó su tesis doctoral sobre el segundo principio de la termodinámica."
+      }
+     ]
     },
     {
-     "titulo": "Carrera",
-     "nivel": "hecho",
-     "texto": "Profesor en Múnich (1880-1885), Kiel (1885-1889) y la Universidad de Berlín (1889-1927), donde ocupó la cátedra de física teórica. Presidió la Sociedad Alemana de Física (1905-1909) y la Sociedad Kaiser Wilhelm (1930-1937)."
+     "titulo": "De Múnich a Berlín: la cátedra y los cuantos",
+     "cuando": "1880 – 1900",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1880 se habilitó y comenzó a enseñar en Múnich; en abril de 1885 fue nombrado profesor asociado de Física teórica en Kiel y en 1889 sucedió a Kirchhoff en la Universidad de Berlín, donde fue catedrático desde 1892. Por su iniciativa, las sociedades locales de física se fusionaron en 1898 en la Deutsche Physikalische Gesellschaft, que presidió entre 1905 y 1909.\n\nPara explicar la radiación del cuerpo negro, que no encajaba con las leyes de Wien y Rayleigh-Jeans, propuso en 1900 una ley espectral que se ajustaba a todas las longitudes de onda. El 14 de diciembre de 1900 expuso ante la Sociedad Alemana de Física la constante que lleva su nombre (h ≈ 6,626 × 10⁻³⁴ J·s): la radiación no se emite ni se absorbe de forma continua, sino en paquetes o cuantos. Según el artículo en inglés, al principio consideró la cuantización un supuesto «puramente formal»; hoy se ve como el nacimiento de la física cuántica."
+      }
+     ]
     },
     {
-     "titulo": "Los cuantos",
-     "nivel": "hecho",
-     "texto": "En 1900 dio una ley de la radiación del cuerpo negro que concilia las de Wien y Rayleigh-Jeans; el 14 de diciembre de ese año presentó la constante que lleva su nombre (h ≈ 6,626 × 10⁻³⁴ J·s): la energía se emite en paquetes, los cuantos. Recibió el Nobel de Física de 1918. Reconoció pronto el valor de Einstein (1905), aunque al principio rechazó el cuanto de luz; en 1911 organizó con Nernst la primera Conferencia Solvay."
+     "titulo": "Los cuantos, Einstein y la Gran Guerra",
+     "cuando": "1901 – 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1905 Planck reconoció pronto la importancia de los trabajos de Albert Einstein sobre la relatividad, aunque al principio rechazó la hipótesis del cuanto de luz. En 1911 organizó con Walther Nernst la primera Conferencia Solvay en Bruselas; allí Einstein lo convenció y nació entre ambos una amistad. En 1914, como decano, impulsó el nombramiento de Einstein en Berlín. En 1918 recibió el Premio Nobel de Física por su papel en el avance de la física con el descubrimiento de la teoría cuántica.\n\nAl estallar la Primera Guerra Mundial compartió el entusiasmo nacionalista y firmó el «Manifiesto de los 93 intelectuales», propaganda de guerra; en 1915, tras reunirse con Hendrik Lorentz, revocó partes del manifiesto y en 1916 firmó una declaración contra el anexionismo alemán. Su hijo mayor, Karl, murió en la batalla de Verdún el 26 de mayo de 1916."
+      }
+     ]
     },
     {
-     "titulo": "Época nazi",
-     "nivel": "hecho",
-     "texto": "En mayo de 1933 se reunió con Hitler para pedir que los científicos judíos siguieran trabajando, sin éxito. Dejó sus cargos oficiales en 1938. En febrero de 1944 un bombardeo destruyó su casa de Berlín-Grunewald con su biblioteca. Su hijo Erwin fue ejecutado en Plötzensee en 1945 por su implicación en el complot del 20 de julio de 1944."
+     "titulo": "Entre guerras: la Sociedad Kaiser Wilhelm y el pulso con el nazismo",
+     "cuando": "1919 – 1938",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Terminada la guerra, Planck fue la máxima autoridad de la física alemana. En octubre de 1920 creó con Fritz Haber la Notgemeinschaft der Deutschen Wissenschaft para financiar la investigación; buena parte del dinero se recaudaba en el extranjero. Fue miembro del Partido Popular Alemán de Gustav Stresemann y discrepó del sufragio universal. En 1930 asumió la presidencia de la Sociedad Kaiser Wilhelm (KWG): el artículo en inglés dice que su mandato terminó en 1936, presionado por los nazis para no presentarse a la reelección, mientras el español lo prolonga hasta 1937.\n\nTras la llegada de los nazis en 1933, muchos colegas judíos fueron expulsados y cientos de científicos emigraron. Planck intentó sostener la ciencia alemana dentro del régimen: ayudó a su sobrino Hermann Kranold a emigrar a Londres y en mayo de 1933 pidió a Hitler que dejara trabajar a los científicos judíos. Hitler le respondió que no tenía nada contra los judíos, solo contra los comunistas, y la gestión fracasó. La KWG evitó el choque abierto con el régimen, salvo por el químico Fritz Haber: tras su muerte en el exilio en 1934, Planck organizó una reunión en su memoria y logró que algunos científicos judíos siguieran trabajando en institutos de la sociedad. En 1938 dimitió de la presidencia de la Academia Prusiana cuando esta perdió su independencia."
+      }
+     ]
     },
     {
-     "titulo": "Fe y muerte",
-     "nivel": "hecho",
-     "texto": "Fue luterano toda su vida y defendió (por ejemplo en «Wissenschaft und Glaube», 1930) que ciencia y religión coinciden en un orden racional del cosmos. Murió en Gotinga el 4 de octubre de 1947 de un infarto y allí está enterrado. La Sociedad Kaiser Wilhelm pasó a llamarse Sociedad Max Planck."
+     "titulo": "Fe, ciencia y la materia",
+     "cuando": "1930 – 1944",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Planck fue miembro de la Iglesia luterana toda su vida. En «Ciencia y fe» (Wissenschaft und Glaube, 1930) escribió que la dedicación a la ciencia es un acto de fe en la existencia de un orden racional del mundo. En «Religión y ciencia natural» (1937) defendió que religión y ciencia no se excluyen, se complementan, y en «Sentido y límites de la ciencia natural» (1941) sostuvo que coinciden en afirmar un orden cósmico racional. El historiador de la ciencia John L. Heilbron lo calificó de deísta y señaló que, al final de su vida, Planck se declaraba profundamente religioso pero no creía en un Dios personal, y menos cristiano.\n\nEl artículo en inglés le atribuye una declaración de 1944 según la cual la materia no existe como tal: nace y subsiste por una fuerza que hace vibrar las partículas del átomo y mantiene unido el sistema; detrás de esa fuerza habría un espíritu consciente e inteligente, «matriz de toda la materia»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura afirma que Planck, padre de la teoría cuántica, sostuvo que la materia como tal no existe y que tras la fuerza que la mantiene hay una mente consciente, matriz de toda la materia; en esa interpretación, ya hablaba de una matriz de información."
+      }
+     ]
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La fuente da dos días distintos de enero de 1945 para la ejecución de Erwin y no deja clara la fecha del cambio de nombre de la Sociedad; no se fijan. Tampoco confirma que la visita a Hitler tuviera que ver con Fritz Haber. Falta segunda fuente."
+     "titulo": "Guerra, pérdidas y muerte",
+     "cuando": "1944 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En febrero de 1944 un bombardeo destruyó su casa de Berlín-Grunewald y con ella su biblioteca, con miles de volúmenes y manuscritos. Su hijo Erwin, detenido tras el atentado contra Hitler del 20 de julio de 1944, fue condenado a muerte en octubre y ejecutado en la prisión de Plötzensee en enero de 1945. Max Planck murió en Gotinga el 4 de octubre de 1947 y fue enterrado en el Stadtfriedhof de la ciudad. La Sociedad Kaiser Wilhelm pasó a llamarse Sociedad Max Planck en su honor; el artículo en inglés fecha el cambio en 1948."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes no fijan la fecha de la ejecución de Erwin: el artículo español da el 3 de enero de 1945 en un pasaje y el 23 de enero en otros dos, y el inglés se queda con el 23. Tampoco coinciden del todo sobre el cambio de nombre de la sociedad: el inglés lo fecha en 1948 y el español dice que ocurrió tras la muerte de Planck.\n\nNo se ha podido confirmar que la entrevista con Hitler de mayo de 1933 estuviera dedicada monográficamente a Fritz Haber; el texto inglés menciona su caso como la excepción en que la KWG chocó con el régimen y pasa luego a la entrevista, sin afirmar que fuera ese el motivo. Sobre la cita de la materia, la ficha la da por verificada con la signatura del Archivo de la Sociedad Max Planck (Abt. Va, Rep. 11 Planck, Nr. 1797) y la sitúa en la conferencia «Das Wesen der Materie» (Florencia, 1944); el texto original no se ha consultado directamente y el artículo inglés se limita a atribuirle la declaración en 1944. La ficha oficial la considera una reflexión filosófica y religiosa de sus últimos años, no un resultado de la física, y la lectura que ve en ella una «matriz de información» es una interpretación, no un hallazgo experimental."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -171551,7 +173606,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Max_Warburg",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Neue Deutsche Biographie: Warburg, Max (en el Consejo General del Reichsbank de 1924 a 1933)",
@@ -171571,12 +173626,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Antony C. Sutton (críticas a su trilogía)",
       "url": "https://en.wikipedia.org/wiki/Antony_C._Sutton",
-      "consultado": "2026-11-13"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Jewish Virtual Library: Warburg",
       "url": "https://www.jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0020_0_20614.html",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (de): Max Warburg",
+      "url": "https://de.wikipedia.org/wiki/Max_Warburg",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -171598,24 +173658,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Banquero alemán (1867-1946) de la familia Warburg de Hamburgo; hijo del director del banco familiar y de Charlotte Oppenheim. Hermano de Aby, Paul, Felix y Fritz."
+     "titulo": "Familia, formación y banca hamburguesa",
+     "cuando": "1867 – 1909",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Max Moritz Warburg nació en Hamburgo el 5 de junio de 1867 y murió en Nueva York el 26 de diciembre de 1946. Era hijo de Moritz M. Warburg, socio de la banca familiar M. M. Warburg & Co., y de Charlotte Oppenheim, de otra conocida familia banquera judía alemana. Entre sus hermanos estuvieron Aby, historiador del arte; Paul, que tendría un papel central en la creación de la Reserva Federal de EE. UU.; Felix, socio de Kuhn, Loeb & Co., y Fritz, también banquero.\n\nCursó sus estudios secundarios en el Johanneum de Hamburgo y se formó como banquero en Fráncfort, Ámsterdam, París y Londres. En 1888 hizo un año de voluntario militar en Múnich; después pasó por la Banque Impériale Ottomane de París y por la Sorbona (1890) y por N. M. Rothschild & Sons de Londres (1891-1892). En 1893 regresó a Hamburgo y entró como socio en M. M. Warburg & Co.; dos años después también lo sería su hermano Paul.\n\nEn 1899 se casó con Alice Magnus (1873–1960), con quien tuvo cuatro hijas y un hijo, Eric (1900–1990). Max Warburg cultivó una amistad estrecha con Albert Ballin, director de la naviera HAPAG: en 1908 ambos fundaron la Cuxhavener Hochseefischerei AG y, desde 1910, Warburg fue consejero de vigilancia de HAPAG. También fue consejero de los astilleros Blohm & Voss a propuesta de Ballin."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Se formó en Fráncfort, Ámsterdam, París y Londres y dirigió M. M. Warburg de 1910 a 1938; asesoró a Guillermo II antes de la guerra. Intentó aguantar en Alemania bajo el nazismo, estuvo en el Reichsbank con Schacht, tuvo que desprenderse del banco por la arianización y emigró a Estados Unidos en 1938."
+     "titulo": "La dirección de M. M. Warburg & Co. y la Gran Guerra",
+     "cuando": "1910 – 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1910 asumió la dirección de M. M. Warburg & Co., que mantuvo hasta 1938. Bajo su gestión el balance de la entidad se quintuplicó y la plantilla se duplicó. Fue miembro de la Bürgerschaft de Hamburgo entre 1903 y 1919, formó parte de la Cámara de Comercio y del directorio de la Bolsa de valores, y fue asesor financiero del káiser Guillermo II desde 1903. En junio de 1914 fundó con el político británico lord Milner el Anglo-German Bank, dedicado a inversiones en Marruecos, con el visto bueno de los gobiernos alemán y británico.\n\nAl estallar la Primera Guerra Mundial rechazó el ofrecimiento de ser embajador alemán en Washington. En 1915 fue nombrado miembro del consejo asesor de la Oficina de Abastecimiento de Guerra (Kriegsernährungsamt). Junto con Albert Ballin fue uno de los promotores de la Zentral-Einkaufsgesellschaft; desde M. M. Warburg & Co. organizó importaciones, facilitó divisas y realizó anticipos. Esas actividades vinculadas al abastecimiento le valieron críticas de sionistas estadounidenses como Louis Brandeis, que no comprendían el patriotismo alemán de aquellos banqueros judíos."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, de una familia al servicio de los Borghese, financió el complejo militar nazi."
+     "titulo": "Versalles, Reichsbank e IG Farben",
+     "cuando": "1919 – 1932",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1919, tras la guerra, el ministro del Reich, conde Rantzau, lo designó como uno de los seis delegados principales para las negociaciones de paz de Versalles. Rechazó el puesto y acudió como experto; propuso que Carl Melchior, socio del banco desde 1917, representara los intereses económicos y financieros alemanes. Warburg y Melchior dejaron la delegación porque consideraban inaceptables las obligaciones de reparaciones e instaron al Gobierno del Reich a no firmar el tratado. Su actuación le granjeó después ataques antisemitas y lo llevó a rechazar ofrecimientos para ser ministro. En los años veinte, Melchior fue asesor de la delegación alemana en las conferencias de reparaciones de Bruselas (1920), París (1921), Londres (1921) y Génova (1922).\n\nEn 1920 impulsó, junto con Paul von Mendelssohn-Bartholdy, la Deutsche Warentreuhand AG, pensada para facilitar créditos y comercio exterior; en 1922 promovió en Hamburgo el Übersee-Club. Desde 1924 fue miembro del Consejo General del Reichsbank, donde permaneció hasta su disolución en otoño de 1933, según la ficha oficial; la Wikipedia alemana dice que lo abandonó después de 1933 por su origen judío. En 1925, cuando se creó IG Farben, entró en su consejo de vigilancia; la ficha fecha su salida en 1932 y la Wikipedia alemana en 1931. En 1932 tenía asientos en veinte consejos de vigilancia; aún en 1933 figuraba en catorce y en 1935 en doce. Fue también consejero del Hypothekenbank in Hamburg (1923-1937), de Norddeutscher Lloyd y de HAPAG."
+      }
+     ]
+    },
+    {
+     "titulo": "La persecución nazi y la arianización",
+     "cuando": "1933 – 1938",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la toma del poder por los nazis, Warburg tuvo que abandonar el Consejo General del Reichsbank por su origen judío. A mediados de 1933 también fue expulsado del consejo de vigilancia de HAPAG. En 1938, invocando las leyes raciales de Núremberg, le retiraron la membresía vitalicia honoraria del Verein für Hamburgische Geschichte, que tenía desde 1921.\n\nDesde 1933 su peso entre los judíos alemanes fue en aumento: entre 1935 y 1938 presidió el Hilfsverein der deutschen Juden y fue miembro del consejo de la Reichsvertretung der deutschen Juden. Se esforzó por ampliar las posibilidades de emigración, sobre todo en el plano financiero, y mantuvo contactos con personalidades del Estado nazi. Su banco fue socio de la Paltreu y de la Alltreu, entidades que facilitaban condiciones favorables para transferir divisas al exterior. Según la Wikipedia alemana, hasta 1938, con la ayuda de la asociación, el banco y sus empleados, pudieron emigrar más de 75.000 judíos alemanes, y las transferencias permitieron salvar al menos parte de sus bienes.\n\nEn mayo de 1938 dejó la dirección del banco. Ante los 200 empleados que quedaban, pronunció un discurso de despedida que terminó deseando éxito a su trabajo «para bendición de la ciudad hanseática de Hamburgo y de Alemania». La ficha oficial dice que en 1938 tuvo que vender la entidad por la arianización; la Wikipedia inglesa lo relaciona con el marco de las leyes de Núremberg de 1935. En agosto de 1938 marchó a Estados Unidos y ya no volvió."
+      }
+     ]
+    },
+    {
+     "titulo": "Guerra, exilio, muerte y memoria",
+     "cuando": "1939 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al estallar la Segunda Guerra Mundial, en 1939, fue confiscada la participación silenciosa que la familia Warburg conservaba en el banco. El 27 de octubre de 1941, por orden del Gobierno del Reich, la entidad tuvo que pasar a llamarse Brinckmann, Wirtz & Co. Max Warburg murió en Nueva York el 26 de diciembre de 1946. Terminada la guerra, los socios de M. M. Warburg & Co. recuperaron sus patrimonios congelados. En 1947 se dio el nombre de Warburgstraße a una calle de Hamburgo-Rotherbaum. Su hijo Eric, banquero y oficial condecorado del Ejército estadounidense, fundó después la Atlantik-Brücke y el American Council on Germany."
+      }
+     ]
+    },
+    {
+     "titulo": "Las acusaciones de financiación nazi y de servicio a los Borghese",
+     "cuando": "1976 – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El escritor británico-estadounidense Antony C. Sutton (1925–2002), economista y profesor en la Universidad Estatal de California, publicó en 1976 «Wall Street and the Rise of Hitler», tercer volumen de su trilogía sobre la banca y la política estadounidenses. En ella sostenía que la gran banca de Wall Street contribuyó de forma decisiva al ascenso de Hitler y de Roosevelt. La ficha oficial de Wexipedia atribuye a Sutton la tesis de que Max Warburg financió a los nazis.\n\nLa Wikipedia inglesa recoge las críticas académicas a esa trilogía: el investigador Virgil D. Medlin encontró numerosos errores de hecho en «Wall Street and the Bolshevik Revolution» y afirmó que Sutton repetía acusaciones sin fundamento y extraía conclusiones injustificadas de fuentes dudosas; Howard Dickman, del Manhattan Institute for Policy Research, calificó «Wall Street and FDR» de «débil espécimen de historia conspirativa»; T. Hunt Tooley lo situó como el más importante de los escritores conservadores y libertarios que desde los años sesenta retomaron el tema de los banqueros."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien coloca a Max Warburg en un linaje que servía a los Borghese y lo señala como financiador de la maquinaria militar hitleriana. De manera más amplia, otra versión acusa al conjunto de los Warburg de sufragar al nazismo."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Fue perseguido como judío y perdió el banco. En lo leído no consta financiación al aparato militar nazi más allá de su puesto en el Reichsbank, ni relación con los Borghese.\n\nContrastado: la Neue Deutsche Biographie y la Jewish Virtual Library fechan su entrada en el Consejo General del Reichsbank en 1924, y la primera añade que siguió hasta su disolución en otoño de 1933. El «desde 1933» de una fuente leída antes queda aislado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ni la Wikipedia inglesa ni la alemana mencionan a Antony Sutton, a los Borghese ni una financiación de Max Warburg al complejo militar nazi. Sí documentan su paso por el Reichsbank, su asiento en el consejo de vigilancia de IG Farben y sus cargos en HAPAG y otras empresas, pero las fuentes leídas no convierten esos vínculos institucionales en prueba de financiación al rearme. La ficha oficial subraya que los libros de Sutton han sido criticados por historiadores académicos.\n\nHay además discrepancias de fecha: la Wikipedia inglesa dice que sirvió en el Reichsbank «desde 1933», mientras que la ficha y la Wikipedia alemana lo sitúan desde 1924; la alemana dice que estuvo en el consejo de IG Farben hasta 1931 y la ficha hasta 1932. El nombre Borghese no aparece en las biografías consultadas: la afirmación sobre una familia al servicio de esa casa queda sin respaldo en lo leído."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -178063,17 +180176,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Pietro Gasparri",
       "url": "https://it.wikipedia.org/wiki/Pietro_Gasparri",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Pactos de Letrán",
       "url": "https://es.wikipedia.org/wiki/Pactos_de_Letr%C3%A1n",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Pietro Gasparri",
       "url": "https://en.wikipedia.org/wiki/Pietro_Gasparri",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -178098,29 +180211,81 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en 1852 en una aldea de los Apeninos, canonista, diplomático y cardenal; secretario de Estado de Benedicto XV y Pío XI. Murió en 1934."
+     "titulo": "Origen, formación y sacerdocio",
+     "cuando": "1852 – 1877",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pietro Gasparri nació el 5 de mayo de 1852 en Capovallazza di Ussita, una aldea de los Apeninos que entonces pertenecía a los Estados Pontificios y hoy a la provincia de Macerata. Era hijo de Bernardino Gasparri y Giovanna Silj (la Wikipedia inglesa escribe Sili) y el menor de una familia numerosa; la italiana la describe de pequeños propietarios y la inglesa, de pastores.\n\nEntró en el seminario menor de Nepi bajo la dirección de su tío materno, monseñor Pietro Silj, arcipreste de la catedral y vicario general de la diócesis. Allí permaneció hasta 1870 y luego pasó al seminario pontificio romano. Estudió teología en el Pontificio Ateneo de Sant'Apollinare y se graduó en Filosofía, Teología e in utroque iure, es decir, en Derecho civil y canónico. Fue ordenado sacerdote en Roma el 31 de marzo de 1877."
+      }
+     ]
     },
     {
-     "titulo": "Obra",
-     "nivel": "hecho",
-     "texto": "Dirigió la codificación del Código de Derecho Canónico de 1917, vigente hasta 1983, y trabajó en concordatos con varios Estados."
+     "titulo": "De profesor en París a la diplomacia vaticana",
+     "cuando": "1877 – 1907",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras ordenarse fue secretario personal del cardenal Teodolfo Mertel. Enseñó Historia eclesiástica y Teología en el Seminario Romano y Derecho canónico en el Ateneo Urbaniano de Propaganda Fide. La Wikipedia inglesa lo sitúa después al frente del departamento de Derecho Canónico de la Universidad Católica de París, donde fue profesor entre 1880 y 1898; trabajó en las parroquias de esa ciudad con los inmigrantes italianos y fue colaborador del arzobispo. En 1896 fue nombrado miembro de la comisión pontificia que examinaba la validez de las ordenaciones de la Iglesia anglicana.\n\nEl 2 de enero de 1898 León XIII lo nombró arzobispo titular de Cesarea de Palestina y delegado apostólico en Perú, Ecuador y Bolivia. Fue consagrado obispo por el cardenal François Richard. En 1901 fue secretario de la Congregación para los Asuntos Eclesiásticos Extraordinarios y en 1904, secretario de la comisión para la codificación del Derecho canónico. El 16 de diciembre de 1907 Pío X lo creó cardenal con el título de San Bernardo alle Terme."
+      }
+     ]
     },
     {
-     "titulo": "Letrán",
-     "nivel": "hecho",
-     "texto": "Firmó por la Santa Sede los pactos de 1929, con compensación económica por 1870 y peso de la Iglesia en la enseñanza."
+     "titulo": "La codificación del Derecho Canónico",
+     "cuando": "1904 – 1917",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Poco después de ser elegido papa, Pío X preguntó a Gasparri cuánto tardaría en codificar el Derecho canónico. Respondió que, con personal suficiente, veinticinco años, y el papa le contestó: «Hazlo». Gasparri fue llamado a Roma en 1904 como secretario de la comisión y pasó los trece años siguientes encerrado en ese trabajo, en el que le ayudaron Giacomo della Chiesa, futuro Benedicto XV, y Eugenio Pacelli, futuro Pío XII.\n\nEl resultado fue el Código de Derecho Canónico de 1917, promulgado por Benedicto XV el 27 de mayo de 1917 y vigente hasta 1983. El 18 de octubre de 1917 el papa lo nombró primer presidente de la Pontificia Comisión para la Interpretación Auténtica del Código. Desde 1929 presidió también la comisión para la codificación del Derecho canónico de las Iglesias orientales."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra habla de un encuentro secreto en el que se ofreció apoyo a Mussolini a cambio de suprimir la masonería y otros adversarios."
+     "titulo": "Secretario de Estado de Benedicto XV y de Pío XI",
+     "cuando": "1914 – 1930",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la muerte del cardenal Domenico Ferrata en el otoño de 1914, Benedicto XV lo nombró secretario de Estado; según la Wikipedia inglesa, el nombramiento fue el 13 de octubre de 1914. Entre 1914 y 1918 fue prefecto del Palacio Apostólico y fue camerlengo de la Santa Iglesia romana desde diciembre de 1916 hasta su muerte. En el cónclave de 1922, que eligió a Pío XI, Gasparri era el candidato de los moderados y se le consideró posible papa de compromiso. El nuevo papa lo confirmó en todos sus cargos y en 1925 le añadió el de prefecto de la Congregación para los Asuntos Eclesiásticos Extraordinarios."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Bajo su dirección la Santa Sede concluyó un número récord de acuerdos diplomáticos con gobiernos europeos, muchos de ellos Estados nuevos surgidos de la Primera Guerra Mundial: Baviera (29 de marzo de 1924), Francia (10 de febrero de 1925), Polonia (10 de febrero de 1925), Checoslovaquia (17 de diciembre de 1927) y Portugal (15 de abril de 1928).\n\nHacia 1928 sufría una enfermedad cardiaca y diabetes, dormía mal y, aunque Pío XI le instaba a descansar, se negó a ausentarse por miedo a ser sustituido. Presentó la dimisión como secretario de Estado y, tras varias semanas, el papa se la aceptó el 7 de octubre de 1930."
+      }
+     ]
+    },
+    {
+     "titulo": "La versión del encuentro secreto de 1925",
+     "cuando": "1925",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una versión sostiene que el acercamiento entre el Vaticano y Mussolini llevó a un encuentro secreto con el cardenal Gasparri. En esa reunión, según la misma versión, la Santa Sede habría prometido su respaldo y su disposición a negociar a cambio de que se suprimieran la masonería y los demás adversarios de la Iglesia, a los que esa lectura agrupa bajo el rótulo de organizaciones del bando «angloveneciano»."
+      }
+     ]
+    },
+    {
+     "titulo": "Los Pactos de Letrán y los últimos años",
+     "cuando": "1929 – 1934",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 11 de febrero de 1929 Gasparri suscribió con Benito Mussolini los Pactos de Letrán, que pusieron fin al litigio entre la Santa Sede y el Estado italiano abierto en 1870 con la toma de Porta Pia y el final del poder temporal de los papas. Eran tres acuerdos: un tratado que reconocía la independencia y soberanía de la Santa Sede y creaba el Estado de la Ciudad del Vaticano; un concordato sobre las relaciones civiles y religiosas, resumido en el lema «Iglesia libre en Estado libre»; y una convención financiera que compensaba a la Santa Sede por las pérdidas de 1870 y reconocía la extraterritorialidad y exenciones fiscales a palacios, basílicas e institutos eclesiásticos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El concordato declaraba a la Iglesia católica religión oficial del Estado italiano y le daba presencia en la enseñanza: la religión católica podía imponerse en las escuelas estatales, el crucifijo volvió a las aulas y tribunales y se favoreció a las escuelas confesionales. A cambio, el papa se comprometió a comunicar al Gobierno los candidatos a obispos, los obispos debían jurar lealtad al Estado antes de tomar posesión y se prohibió al clero intervenir en política; solo se reconocieron efectos civiles al matrimonio católico y se eximió al clero del servicio militar. Los pactos estuvieron plenamente vigentes hasta el 3 de junio de 1985: la reforma de 1984 suprimió la condición de Italia como Estado católico y la obligación de enseñar religión católica.\n\nEl negociador principal del Vaticano por cuenta de Gasparri fue el abogado romano Francesco Pacelli, hermano de Eugenio Pacelli. El día de la firma, Gasparri vio antes a Pío XI para que aprobara el texto definitivo y salió de la audiencia llorando tras recibir la bendición. La Wikipedia italiana añade que estaba convencido de que la Providencia había colocado a Mussolini donde estaba.\n\nEn 1930 publicó el «Catechismus Catholicus», en 1933 fue nombrado Académico de Italia y murió en Roma el 18 de noviembre de 1934. Fue enterrado en el cementerio de Ussita; la tumba se derrumbó por los terremotos de 2016 y su cuerpo pasó provisionalmente a la cripta de la catedral de Camerino."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En los pasajes leídos no aparece ese encuentro de 1925 ni ese trato."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguno de los artículos leídos hoy (Pietro Gasparri en italiano e inglés y Pactos de Letrán en español) menciona un encuentro secreto de 1925 entre Gasparri y Mussolini ni una promesa vaticana de apoyo a cambio de suprimir la masonería. La ficha oficial ya señalaba que ese encuentro no consta. Queda pendiente comprobar de dónde procede esa versión."
+      }
+     ]
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -178190,17 +180355,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Pietro Tacchi Venturi",
       "url": "https://it.wikipedia.org/wiki/Pietro_Tacchi_Venturi",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Pietro Tacchi Venturi",
       "url": "https://es.wikipedia.org/wiki/Pietro_Tacchi_Venturi",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Pietro Tacchi Venturi",
       "url": "https://en.wikipedia.org/wiki/Pietro_Tacchi_Venturi",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -178237,29 +180402,121 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en 1861 en San Severino Marche, hijo de un abogado de la Rota, entró en la Compañía en 1878; historiador de los jesuitas en Italia y rector del Gesù desde 1918."
+     "titulo": "Quién fue: jesuita, historiador y superior",
+     "cuando": "1861 – 1921",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pietro Tacchi Venturi nació en San Severino Marche en 1861, hijo de un abogado de la Rota romana, y murió en Roma en 1956. Entró en la Compañía de Jesús el 12 de noviembre de 1878; estudió filosofía en la Pontificia Universidad Gregoriana y se licenció en letras en la Universidad de Roma en 1891. Fue ordenado sacerdote en 1892. Se ganó prestigio como historiador: por encargo del general Luis Martín escribió una historia de los jesuitas en Italia, cuyo primer volumen apareció en 1910, y editó escritos inéditos de Matteo Ricci en dos volúmenes (1911 y 1913). Fue secretario general de la Compañía de Jesús de 1914 a 1921 y desde 1918 rector de la iglesia del Gesù, cargo que mantuvo hasta 1940."
+      }
+     ]
     },
     {
-     "titulo": "El enlace",
-     "nivel": "hecho",
-     "texto": "Conocía a Mussolini desde 1922, logró que cediera al Vaticano la biblioteca Chigi y medió en la negociación de Letrán. Fue el intermediario oficioso entre el Palazzo Venezia y el Vaticano y confesor y consejero del dictador."
+     "titulo": "El enlace con Mussolini: la biblioteca Chigi y Letrán",
+     "cuando": "1922 – 1929",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mussolini conocía a Tacchi Venturi desde 1922, antes de llegar al poder, y le tenía estima y confianza. El papa Pío XI le encargó negociar con el gobierno fascista la compra de la biblioteca Chigi; Tacchi Venturi convenció a Mussolini de que la donara gratuitamente al Vaticano. El Vaticano llevaba intentando adquirirla desde Benedicto XV, sin fondos suficientes. La donación de Mussolini abrió el proceso de reconciliación entre Italia y la Santa Sede, deterioradas desde la toma de Roma en 1870. Tacchi Venturi, junto con Galeazzo Ciano, actuó como intermediario oficioso pero con autoridad entre el Palazzo Venezia y el Vaticano; en 1923 bautizó a tres hijos de Mussolini."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Fue uno de los negociadores de los Pactos Lateranenses de 1929, que cerraron la cuestión romana y reconocieron la soberanía de la Ciudad del Vaticano. El artículo italiano lo presenta como origen de las negociaciones; nominalmente figuraban como negociador principal Francesco Pacelli, con Tacchi Venturi como intermediario con Mussolini en la fase final, y también Francesco Borgongini Duca y Gianinni Barone. El New York Times lo describió como «el principal negociador, que permanece en la sombra y es casi desconocido», y lo llamó «el mensajero personal de Mussolini ante el Vaticano». En 1932 recibió la Orden de los Santos Mauricio y Lázaro por su papel en el tratado. El artículo italiano clasifica sus ideas políticas como una suerte de clericofascismo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una semblanza lo describe como el hombre que durante casi dos décadas tuvo acceso directo al despacho de Mussolini, hasta el punto de llamarlo «el Rasputín de Mussolini», y señala que los círculos vaticanos casi no lo relacionan con el dictador. Recuerda además que ejerció la secretaría general de la Compañía de Jesús entre 1914 y 1921."
+      }
+     ]
     },
     {
-     "titulo": "Judíos y antisemitismo",
-     "nivel": "hecho",
-     "texto": "La Wikipedia en inglés lo describe como considerado antisemita; la ficha de las leyes raciales recoge 44 cartas suyas a Mussolini por casos concretos."
+     "titulo": "Acción Católica, Etiopía y reconocimiento",
+     "cuando": "1931 – 1936",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1931 negoció el final de la disputa entre Pío XI y Mussolini por la Acción Católica: tuvo veinte audiencias con el papa, entre ellas una inusual de una hora durante sus vacaciones, y trece con el Duce. El acuerdo permitió reabrir unas 15 000 organizaciones católicas, pero las encuadró en la Opera Nazionale Balilla, las limitó al nivel diocesano, las privó de dirección nacional y puso a sus sacerdotes asistentes como capellanes de los Balilla. Tacchi Venturi estuvo presente en la reunión final entre Pío XI y Mussolini, la única audiencia que el papa concedió al dictador (11 de febrero de 1932). Don Luigi Sturzo le atribuyó el fin del pleito."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Durante la guerra de Etiopía (1935–1936) actuó como enviado del papa y se reunió cuatro veces con Mussolini para buscar una solución pacífica. Intervino también por asuntos menores: el racionamiento de los alimentos, la moralidad de los espectáculos públicos y la mejora del régimen carcelario de presos antifascistas, entre ellos Alcide De Gasperi, que salió en 1929 y trabajó después como bibliotecario en el Vaticano. Pío XI pensó en crearlo cardenal por sus servicios, pero lo descartó; el artículo italiano especula con no disgustar al Reino Unido, con la oposición del general de los jesuitas Ledóchowski o con la conveniencia de que siguiera como sacerdote en misiones reservadas."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra lo llama el «Rasputín de Mussolini», destaca su acceso durante casi veinte años y que intercedió por judíos sin denunciar la legislación nazi."
+     "titulo": "Las leyes raciales: reservas, exenciones y límites",
+     "cuando": "1937 – 1944",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mussolini lo mantuvo informado de la preparación de las leyes raciales fascistas de 1938. Tacchi Venturi expresó reservas por sus efectos sobre los católicos, tanto por los matrimonios mixtos como por los judíos convertidos al catolicismo, y en particular intentó evitar la prohibición de matrimonios entre «arios» y «no arios». Sus intentos de mitigar las leyes dieron escaso fruto; entonces pidió a Mussolini exenciones para casos individuales, tanto de judíos convertidos al cristianismo como de judíos que profesaban el judaísmo. Según la Wikipedia italiana, siguió siendo representante oficial ante la Dirección de Policía y el Consejo Superior de Demografía y Raza."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La edición inglesa lo presenta como un jesuita e historiador tenido por antisemita y como teórico de la conspiración de una «plutocracia judeomasónica» que, a su juicio, amenazaba a la Iglesia católica; sostiene que abogaba por poner bajo vigilancia policial a todos los banqueros judíos italianos y que en septiembre de 1926 entregó a Mussolini un panfleto, Sionismo y catolicismo, en el que se acusaba a los judíos de querer destruir la sociedad y dominar el mundo. La misma edición dice que usó su influencia en unas pocas ocasiones para salvar a judíos convertidos del Holocausto, entre ellos convertidos croatas bajo el régimen ustacha, y la italiana cita un episodio de Michael Phayer en ese sentido."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En agosto de 1943, cuando el mariscal Pietro Badoglio meditaba derogar por completo las leyes raciales, Tacchi Venturi se reunió con el ministro del Interior, Umberto Ricci, y, según Daniel Goldhagen, pidió que solo se abolieran las disposiciones que afectaban a los judíos convertidos al catolicismo. En su informe al cardenal secretario de Estado Luigi Maglione escribió que se había atenido a los puntos que se le indicaban y que se guardó de pedir la abrogación total de una ley que, según los principios de la Iglesia católica, tenía disposiciones que abolir pero también otras que merecían confirmarse. Las leyes raciales fueron abrogadas el 20 de enero de 1944."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Tras la razzia de Roma, la deportación de los judíos romanos, la Wikipedia italiana atribuye a Goldhagen que Tacchi Venturi recomendó a la Secretaría de Estado una protesta «simbólica y por tanto de fachada» por su suerte; la inglesa lo formula como una investigación simbólica y por tanto ficticia, y le atribuye el razonamiento de que un gesto así, aunque no lograra el efecto deseado, aumentaría la veneración y gratitud hacia el papa."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se le atribuyen cuarenta y cuatro misivas a Mussolini en las que recomendaba a personas judías o le advertía de casos que, a su juicio, no debían entrar en la legislación racial."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra lectura asegura que nunca tildó de injustas las leyes nazis; en cambio, insistió en la exención de los judíos respecto de la legislación racial y empleó buena parte de su tiempo en mediar por ellos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se cuenta asimismo que dirigió a Eugenio Pacelli una carta en marzo de 1937 para darle cuenta de lo que Mussolini le había concedido."
+      }
+     ]
+    },
+    {
+     "titulo": "Pío XII y la guerra: mediaciones fallidas",
+     "cuando": "1939 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la elección de Pío XII en 1939 se anunció que don Francesco Tomasetti, procurador general de los salesianos, sustituiría a Tacchi Venturi como mensajero no oficial entre el papa y Mussolini, tras una pugna sorda por el nombramiento del secretario de Estado. Tacchi Venturi conservó, sin embargo, el cargo de representante oficial ante la Dirección de Policía y el Consejo Superior de Demografía y Raza, y siguió siendo muy influyente por su ascendiente sobre el dictador."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En vísperas de la Segunda Guerra Mundial convenció a Mussolini de que aprobara el plan de Pío XII de mediar entre las cinco potencias (Alemania e Italia frente al Reino Unido, Francia y Polonia). Por medio de Tacchi Venturi, el papa comunicó al gobierno italiano su desacuerdo con el intento de Londres y París de acercarse a la Unión Soviética. En el verano de 1939 lo envió a Bruselas para negociar y fue protagonista de las gestiones; según la edición inglesa, el plan de Mussolini para la crisis de Danzig ofrecía a Polonia que el Estado libre se reintegrara a Alemania a cambio de negociaciones aduaneras, además de conversaciones germano-polacas sobre el corredor y las minorías. El cardenal Domenico Tardini lo criticó por favorecer a Alemania; aun así, el nuncio Filippo Cortesi lo presentó a Jan Szembek el 31 de agosto y Varsovia lo rechazó. Las gestiones fracasaron."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte y valoración",
+     "cuando": "1945 – 1956",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la caída y muerte de Mussolini en 1945, Tacchi Venturi, ya octogenario, careció de papeles relevantes y volvió a la historia; según la edición inglesa murió «prácticamente olvidado». Murió en Roma en 1956, a los 95 años; la española añade que quedó ciego hacia los 90 y que fue enterrado en la sepultura de la Compañía en el cementerio de Campo Verano. Su archivo se conserva en el Archivo Romano de la Compañía de Jesús."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El acceso consta. Que intercediera por casos y fuera antisemita no se excluyen; el alcance de cada cosa requiere los archivos. El artículo de Brill no se pudo abrir."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las ediciones no coinciden en las fechas exactas. La italiana da el nacimiento el 18 de marzo de 1861 y la muerte el 19 de marzo de 1956; la inglesa abre con el 19 de marzo de 1956, pero en el apartado de su muerte dice el 18 de marzo de 1956. La española da el nacimiento el 12 de agosto de 1861, la muerte el 18 de marzo de 1956 en la entradilla y el 18 de agosto de 1956 en el cuerpo. La ficha solo fija 1861 y 1956. La discrepancia no se ha podido resolver con lo leído."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La edición inglesa afirma que fue confesor personal de Mussolini y consejero suyo en asuntos religiosos; la italiana reconoce que se le señaló como confesor y consejero, pero asegura que nunca desempeñó esos cargos. No hay forma de resolverlo con las tres ediciones."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "El alcance de su intercesión no se puede medir con los artículos leídos: no mencionan las cuarenta y cuatro cartas ni la carta de marzo de 1937 a Pacelli, de modo que esas atribuciones quedan como tesis no verificadas. Sí documentan reservas y peticiones de exención en 1938 y, en 1943, una gestión limitada a los judíos convertidos; la edición inglesa lo califica además de antisemita. Ambas cosas pueden coexistir. La etiqueta de «Rasputín de Mussolini» es una caracterización, no un cargo comprobado, y la afirmación de que el entorno vaticano apenas lo vinculaba con el dictador no aparece respaldada por las ediciones leídas, que lo presentan como pieza clave y discreta de esa relación."
+      }
+     ]
     }
    ],
    "naturaleza": "logias",
@@ -178441,17 +180698,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Pío XI",
       "url": "https://es.wikipedia.org/wiki/P%C3%ADo_XI",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Pactos de Letrán",
       "url": "https://es.wikipedia.org/wiki/Pactos_de_Letr%C3%A1n",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Lateran Treaty",
       "url": "https://en.wikipedia.org/wiki/Lateran_Treaty",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (es): Pietro Tacchi Venturi",
+      "url": "https://es.wikipedia.org/wiki/Pietro_Tacchi_Venturi",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -178480,34 +180742,81 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Achille Ratti (Desio, 1857 - Vaticano, 1939), papa desde 1922 y primer soberano de la Ciudad del Vaticano."
+     "titulo": "De Desio a la cátedra de Pedro",
+     "cuando": "1857 – 1922",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Achille Ratti nació el 31 de mayo de 1857 en Desio (Italia), cuarto de cinco hijos. Fue ordenado sacerdote en diciembre de 1879 y en 1882 había obtenido tres doctorados: teología, derecho canónico y filosofía. Fue profesor en Milán, prefecto de la Biblioteca Ambrosiana (1907-1911), viceprefecto de la Biblioteca Vaticana en 1912 y prefecto en 1914. En 1919 fue nombrado arzobispo titular y nuncio en Polonia; en 1921 pasó a ser arzobispo de Milán y cardenal.\n\nEl 6 de febrero de 1922 fue elegido papa en el cónclave que siguió a la muerte de Benedicto XV. Fue coronado tres días después; fue la primera coronación papal celebrada en público desde que Pío IX proclamara en 1870 la «cautividad» de la Iglesia."
+      }
+     ]
     },
     {
-     "titulo": "Fascismo",
-     "nivel": "hecho",
-     "texto": "Firmó con Mussolini el acuerdo de 1929 y lo llamó hombre de la Providencia; en las elecciones de 1929 se animó a los católicos a votar a los fascistas, tras la ilegalización del Partido Popular en 1926."
+     "titulo": "La cuestión romana y los Pactos de Letrán",
+     "cuando": "1922 – 1929",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde la ocupación italiana de los Estados Pontificios en 1870, la Santa Sede carecía de soberanía territorial efectiva: era la «cuestión romana». Pío XI la resolvió con el Gobierno de Benito Mussolini. Las conversaciones tuvieron un cauce informal en el jesuita Pietro Tacchi Venturi, a quien el papa encargó interceder ante Mussolini para que donara la biblioteca Chigi; la cesión abrió las comunicaciones oficiosas. En 1923 el jesuita bautizó a tres hijos de Mussolini.\n\nEl 11 de febrero de 1929 el cardenal secretario de Estado Pietro Gasparri firmó los Pactos de Letrán en nombre de Pío XI, y Mussolini en nombre del rey Víctor Manuel III. Eran tres acuerdos: un tratado que creaba la Ciudad del Vaticano, un concordato y una convención financiera. El concordato hizo de la religión católica la única reconocida en Italia, reconoció efectos civiles al matrimonio canónico y aseguró la enseñanza religiosa; a cambio, el papa se comprometió a que los obispos juraran lealtad al Estado y a que el clero no participara en política."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra versión atribuye la firma de los Pactos de Letrán, el 11 de febrero de 1929, a Pío XI y Mussolini: la Iglesia reconocía a Italia y esta, a la Ciudad del Vaticano."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Letrán indemnizó a la Santa Sede por los territorios perdidos en 1870 y dio al catolicismo estatus único en Italia. En Quadragesimo anno criticó la codicia de las finanzas internacionales y el comunismo."
+     "titulo": "Letrán: lo que ganó la Iglesia y el pulso con Mussolini",
+     "cuando": "1929 – 1932",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los Pactos reconocieron la soberanía de la Ciudad del Vaticano y la capacidad de la Santa Sede de establecer relaciones diplomáticas, dieron al catolicismo el estatus de religión oficial con poder en la escuela y exenciones para el clero, y una indemnización por los territorios perdidos en 1870. Pío XI calificó a Mussolini de «hombre de la Providencia» y, en las elecciones de marzo de 1929, se animó a los católicos a votar a los fascistas, después de que el Partido Popular Italiano hubiera sido declarado ilegal en 1926.\n\nLa concordia duró poco. El 13 de mayo de 1929 Mussolini proclamó en el Parlamento la supremacía del Estado sobre la Iglesia; las medidas contra la Acción Católica y el monopolio estatal de la educación llevaron a Pío XI a publicar «Divini illius Magistri» (31 de diciembre de 1929). En mayo de 1931 Mussolini disolvió las asociaciones juveniles de Acción Católica y el papa denunció el totalitarismo pagano del fascismo en «Non abbiamo bisogno» (29 de junio de 1931). Las negociaciones sobre la Acción Católica se cerraron en septiembre de 1931; en enero de 1932 el papa concedió a Mussolini la Orden de la Espuela de Oro y el Duce visitó oficialmente el Vaticano."
+      }
+     ]
     },
     {
-     "titulo": "Alemania",
-     "nivel": "hecho",
-     "texto": "Firmó concordatos, también con la Alemania nazi, y en 1937 denunció sus incumplimientos en Mit brennender Sorge."
+     "titulo": "Doctrina social, concordatos y Alemania",
+     "cuando": "1931 – 1937",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1931 publicó «Quadragesimo anno», por el 40.º aniversario de «Rerum novarum». Criticó allí la avaricia capitalista de las finanzas internacionales, los peligros del socialismo y del comunismo ateo y las cuestiones de justicia social. Firmó un número récord de concordatos —veintitrés convenios—, entre ellos el Reichskonkordat con la Alemania nazi del 20 de julio de 1933. En marzo de 1937, con «Mit brennender Sorge», denunció el incumplimiento nazi del concordato y la pretensión de encerrar a Dios en los límites de una raza; también en marzo publicó «Divini Redemptoris», contra el comunismo ateo.\n\nEn octubre de 1935 Italia invadió Etiopía sin declaración formal de guerra. Pío XI desaprobaba la iniciativa y temía el acercamiento de Italia a Alemania, pero renunció a condenarla públicamente; el historiador John Pollard interpreta que ese silencio dañó la credibilidad del papado como Estado neutral."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra resume la firma de Letrán y dice que sus archivos, abiertos en 2006, muestran otro Tacchi Venturi."
+     "titulo": "Los últimos años y la muerte",
+     "cuando": "1937 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el verano de 1938 Pío XI preparaba otra encíclica, «Humani generis unitas», contra el antisemitismo nazi y los racismos, encomendada al jesuita estadounidense John LaFarge con ayuda de otros dos jesuitas. No llegó a publicarse por su enfermedad y su muerte; una versión provisional apareció en 1995 y el borrador se descubrió en 2001, después de que Juan Pablo II desclasificara documentos secretos de su pontificado.\n\nEl 25 de noviembre de 1938 sufrió dos ataques cardíacos; tenía problemas respiratorios. Murió a las 5:31 del 10 de febrero de 1939, a causa de un tercer ataque cardíaco. Algunos creyeron que lo habían asesinado porque su médico personal, Francesco Petacci, era padre de Clara Petacci, amante de Mussolini; el cardenal Eugène Tisserant escribió en su diario que el papa había sido asesinado, versión que Carlo Confalonieri negó con firmeza."
+      }
+     ]
+    },
+    {
+     "titulo": "Los archivos abiertos y la revisión de Tacchi Venturi",
+     "cuando": "2006 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La ficha oficial sitúa en 2006, ya bajo Benedicto XVI, la apertura a los investigadores de los archivos del pontificado de Pío XI. La entrada de Wikipedia sobre Tacchi Venturi lo presenta como un jesuita e historiador (1861-1956) que fue intermediario informal entre Pío XI y Pío XII y Mussolini: gestionó la donación de la biblioteca Chigi, bautizó a tres hijos del Duce, participó en las negociaciones que llevaron a Letrán y a principios de los años treinta logró el acuerdo sobre la Acción Católica. En 1935 el papa pensó en hacerlo cardenal, pero lo descartó por su cercanía a Mussolini y por la posible oposición de potencias extranjeras."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que los papeles del archivo vaticano del pontificado de Pío XI, hechos públicos en septiembre de 2006, retratan a Tacchi Venturi bajo una luz muy diferente."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El balance entre acuerdo y resistencia frente a fascismo y nazismo sigue debatido."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El juicio sobre el pontificado sigue discutido: la ficha lo dejaba abierto entre el acuerdo y la resistencia frente al fascismo y el nazismo, y las fuentes leídas muestran gestos de ambos tipos. Los artículos de Wikipedia consultados no detallan qué papeles se abrieron en 2006 ni qué dicen sobre Tacchi Venturi, así que la afirmación de que esos documentos cambian su imagen queda como tesis sin contraste aquí. El relato de que Pío XI firmó personalmente los Pactos tampoco se sostiene: los textos consultados atribuyen la firma a Gasparri en su nombre. La sospecha de asesinato no pasa de rumor no probado."
+      }
+     ]
     }
    ],
    "naturaleza": "logias",
@@ -182153,6 +184462,16 @@ window.CRONO = {
       "titulo": "Encyclopedia.com: Steiner, Rudolf",
       "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/steiner-rudolf",
       "consultado": "2026-11-18"
+     },
+     {
+      "titulo": "Wikipedia (es): Rudolf Steiner",
+      "url": "https://es.wikipedia.org/wiki/Rudolf_Steiner",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Rudolf Steiner",
+      "url": "https://en.wikipedia.org/wiki/Rudolf_Steiner",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -182202,34 +184521,141 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en 1861 en Kraljevec, entonces Austria, filósofo y estudioso de Goethe, desarrolló la antroposofía como «ciencia del espíritu» con núcleo centrado en Cristo."
+     "titulo": "Niñez, estudios y formación filosófica",
+     "cuando": "1861 – 1900",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Rudolf Steiner nació en Donji Kraljevec, entonces Imperio austrohúngaro y hoy Croacia, el 25 o el 27 de febrero de 1861; era hijo de un empleado ferroviario y de una antigua trabajadora doméstica. Entre 1879 y 1883 estudió matemáticas, física y filosofía en la Escuela Técnica de Viena. En 1882 un profesor, Karl Julius Schröer, lo recomendó para editar las obras científicas de Goethe en la edición de Joseph Kürschner; en 1888 fue invitado a trabajar en el archivo de Goethe de Weimar, donde permaneció hasta 1896. En 1891 se doctoró en Filosofía en la Universidad de Rostock con una tesis sobre el concepto del yo de Fichte. En 1894 publicó La filosofía de la libertad y en 1897 se trasladó a Berlín, donde dirigió la revista Magazin für Literatur."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En su autobiografía cuenta que a los 21 años, en el tren entre su pueblo y Viena, conoció a un sencillo herborista, Felix Kogutski, que le habló del mundo espiritual como alguien que lo había experimentado, y que éste lo presentó a una persona a la que sólo llamó «maestro» y que lo orientó hacia la filosofía de Fichte. A finales de siglo su trayectoria dio un giro esotérico: en 1899 publicó en su revista un artículo sobre el carácter esotérico del cuento de Goethe «La serpiente verde y la blanca azucena», que le abrió las puertas de los círculos teosóficos."
+      }
+     ]
     },
     {
-     "titulo": "Etapas",
-     "nivel": "hecho",
-     "texto": "Dirigió desde 1902 la sección alemana teosófica, fundó la revista Luzifer y en 1912-1913 creó la antroposofía. Murió en Dornach el 30 de marzo de 1925."
+     "titulo": "De la teosofía a la antroposofía",
+     "cuando": "1899 – 1913",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El artículo de 1899 le valió una invitación del conde y la condesa Brockdorff para hablar ante teósofos sobre Nietzsche. Steiner siguió dando conferencias y en 1902 se convirtió en secretario general de la recién creada sección alemana de la Sociedad Teosófica, sin afiliarse nunca formalmente a ella. En 1904 Annie Besant lo nombró dirigente de la Sociedad Esotérica en Alemania y Austria. Bajo su guía la sección alemana creció y él dio conferencias por buena parte de Europa. Desde 1900 habló de los detalles del mundo espiritual; en 1904 publicó Teosofía y Cómo alcanzar el conocimiento de los mundos superiores, y en 1910 La ciencia oculta."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Steiner llamó a su enfoque «ciencia espiritual». Sostenía que el cosmos está permeado de procesos y seres espirituales y que la reencarnación y el karma son temas centrales; situaba a Cristo en el centro de la evolución humana, con ideas que se apartaban del cristianismo convencional. El artículo inglés resume que su doctrina tiene raíces en el idealismo alemán y en la teosofía, con influencias del gnosticismo cristiano."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1912-1913 se produjo la ruptura formal con la Sociedad Teosófica: Steiner rechazó públicamente que Annie Besant y C. W. Leadbeater proclamaran a Jiddu Krishnamurti vehículo de un nuevo maestro mundial y reencarnación de Cristo. Él y la mayoría de los miembros de la sección alemana se separaron y formaron la Sociedad Antroposófica."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Según esta lectura, su huella en el pensamiento esotérico de los dos últimos siglos no tiene parangón: lo sitúa como el referente más influyente de ese ámbito en ciento cincuenta o doscientos años. El retrato que se propone es equilibrado, sin ocultar sus sombras."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Su biografía se reparte en tres tramos: uno filosófico, marcado por su trabajo sobre Goethe y su polémica con Kant; otro teosófico, de unos once años a partir de 1902; y un tercero antroposófico, ligado a la sociedad establecida en Dornach. Las conferencias de 1919 en adelante las considera la cantera de la biodinámica y de la medicina antroposófica."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien ve en Steiner a un compilador y ordenador de materiales ajenos —Goethe, Schiller, Hahnemann, los alquimistas y los espagiristas— más que a un inventor. Quien defiende esta lectura declara estar fuera de la Sociedad Antroposófica y rechaza los dogmatismos."
+      }
+     ]
     },
     {
-     "titulo": "Legado práctico",
-     "nivel": "hecho",
-     "texto": "En 1919 fundó en Stuttgart la escuela para hijos de obreros de la fábrica Waldorf-Astoria; de él parten también medicina y agricultura antroposóficas."
+     "titulo": "El Goetheanum y la antroposofía aplicada",
+     "cuando": "1913 – 1924",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1913 comenzó en Dornach (Suiza) la construcción del primer Goetheanum, teatro y centro organizativo de la Sociedad Antroposófica. Lo diseñó Steiner y lo levantaron en buena parte voluntarios llegados de toda Europa; él se trasladó a Dornach ese año y vivió allí hasta su muerte. En la Nochevieja de 1922-1923 el edificio, de madera, ardió; los informes policiales de la época consideraron probable el incendio provocado. Steiner diseñó enseguida un segundo Goetheanum de cemento, acabado en 1928, tres años después de su muerte. En la Navidad de 1923 fundó la Escuela de Ciencia Espiritual."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1919, Emil Molt lo invitó a dar conferencias a los trabajadores de su fábrica de cigarrillos Waldorf-Astoria en Stuttgart; de esas charlas nació la primera escuela Waldorf. Ese mismo año el Goetheanum acogió el estreno de una producción completa del Fausto de Goethe. Después de la guerra su actividad práctica se disparó: en 1921 médicos y farmacéuticos crearon bajo su guía la empresa farmacéutica Weleda, y por entonces la doctora Ita Wegman fundó en Arlesheim la primera clínica médica antroposófica. En 1924 un grupo de agricultores preocupados por el futuro de la agricultura le pidió ayuda; Steiner respondió con una serie de lecciones que dieron origen a la agricultura biodinámica. Junto con Marie von Sievers, con quien se casó en 1914, desarrolló la euritmia, un arte de movimiento."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Su obra es enorme: la Wikipedia en español habla de unos cuarenta volúmenes de escritos y más de trescientos de conferencias, con más de 6000 conferencias; diseñó diecisiete edificios, entre ellos los dos Goetheanum, y escribió cuatro dramas misterio entre 1909 y 1913. Su escultura El representante de la humanidad (1922), de nueve metros de alto, fue un proyecto conjunto con Edith Maryon."
+      }
+     ]
     },
     {
-     "titulo": "Política",
-     "nivel": "hecho",
-     "texto": "Tras la Primera Guerra Mundial propuso la triformación social y, en la disputa por la Alta Silesia, una independencia provisional que le valió acusaciones de traidor."
+     "titulo": "Política y sociedad: triformación y Alta Silesia",
+     "cuando": "1917 – 1923",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la Primera Guerra Mundial Steiner fue un conferenciante muy activo en cuestiones sociales. Propuso un «orden social triformado»: libertad en la vida cultural, igualdad de derechos en la política y cooperación fraterna y voluntaria, no coercitiva, en la económica, con las tres esferas suficientemente independientes para corregirse entre sí. No lo veía como una utopía realizable de un día, sino como un proceso gradual. Su libro Hacia una renovación social vendió decenas de miles de ejemplares y una petición con sus ideas fue firmada, entre otros, por Hermann Hesse."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En el conflicto por la Alta Silesia, reclamada por Polonia y Alemania, propuso que se le concediera al menos una independencia provisional; por ello se le acusó públicamente de traidor a Alemania. La edición inglesa precisa que la acusación nació de un malentendido: Steiner no pretendía que los alemanes se abstuvieran en el referéndum y pensaba que la independencia mantendría la región en la órbita alemana. Los nacionalistas lo atacaron: Dietrich Eckart sugirió en 1919 que era judío y en 1921 Hitler lo atacó en el Völkischer Beobachter; en 1922 un acto suyo en Múnich fue interrumpido con bombas fétidas y gente que se abalanzó al escenario, y Steiner salió ileso por una puerta trasera. Tras el Putsch de Múnich de 1923 abandonó su residencia en Berlín."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Artur Sala lo considera la figura más influyente del esoterismo moderno, que sistematizó un legado previo; sitúa su muerte en 1924."
+     "titulo": "Enfermedad y muerte: los últimos años",
+     "cuando": "1923 – 1925",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1923 mostró signos crecientes de fragilidad y enfermedad, pero siguió dando dos, tres o cuatro conferencias diarias y viajando. Su última conferencia fue en septiembre de 1924; en sus últimos meses trabajó en su autobiografía, El curso de mi vida (1924-1925). Murió en Dornach el 30 de marzo de 1925."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay una lectura que retrasa su fallecimiento a 1924, doce meses antes de la fecha que dan la ficha y las enciclopedias, y que lo hace llegar a 2026 con 102 años."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se le calculan cerca de cinco mil conferencias repartidas por varios países."
+      }
+     ]
+    },
+    {
+     "titulo": "Balance: influencia, ciencia y controversias",
+     "cuando": "1900 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia en español califica muchas de sus ideas de pseudocientíficas y lo describe como partidario de la pseudohistoria. El crítico Olav Hammer, aun siendo muy crítico con los movimientos esotéricos, lo llamó «quizás el portavoz más sofisticado histórica y filosóficamente de la tradición esotérica». Su influencia alcanzó a escritores y artistas como Saul Bellow, Vasili Kandinski, Joseph Beuys, Mijaíl Chéjov, Selma Lagerlöf, Albert Schweitzer, Andréi Tarkovski y Bruno Walter."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El trato de Steiner a la raza y la etnia es discutido. Helmut Zander concluye que interpretar la antroposofía como racista depende de los intereses de cada lector; sus comentarios sobre la raza son incoherentes, con jerarquías propias de su época, y al mismo tiempo afirmó que la individualidad está por encima de toda adscripción racial o étnica. En 1919 financió y prologó el libro de Karl Heise Die Entente-Freimaurerei und der Weltkrieg, que sostenía que la Primera Guerra Mundial era fruto de una conspiración de masones y judíos y que luego fue recibido con entusiasmo por el Partido Nazi. Steiner criticó a antisemitas prominentes y promovió la asimilación completa de los judíos en sus países. Algunos dirigentes nazis lo atacaron y otros, como Rudolf Hess, simpatizaron con la antroposofía; las SS impulsaron la agricultura biodinámica."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Quien lo comenta admite las duras objeciones recibidas por sus relatos sobre civilizaciones pretéritas, como Atlántida y Lemuria, y la acusación de haber divulgado ideas «contrainiciáticas», pero se abstiene de tomar partido."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "De un libro de terapia natural, citado indirectamente, procede la especie de que Steiner tomó parte en la busca de la piedra filosofal."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Murió en 1925. Sus afirmaciones clarividentes y sus aplicaciones no tienen el aval de la ciencia."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La fecha de nacimiento oscila entre el 25 y el 27 de febrero de 1861 en las dos ediciones de Wikipedia. Las afirmaciones de Steiner sobre su clarividencia y su «investigación espiritual» no tienen aval de la ciencia; la propia enciclopedia recoge las objeciones de pseudociencia y de cientifismo. La eficacia de la medicina antroposófica o de la biodinámica no se ha examinado aquí con fuentes independientes."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguno de los artículos leídos menciona que Steiner buscara la piedra filosofal; la especie procede de un libro de terapia natural citado de segunda mano y queda sin comprobar."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "El recuento de conferencias varía según la fuente: la ficha oficial y la Wikipedia en español dan más de 6000; la inglesa habla de unos cuarenta volúmenes de escritos y otros tantos cientos de conferencias; una lectura manejada rebaja la cifra a casi cinco mil. La fecha de muerte aceptada por la ficha y las dos enciclopedias es el 30 de marzo de 1925, frente a 1924 en esa misma lectura."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "No se detalla en lo leído quién sufragó el Goetheanum ni las escuelas y empresas antroposóficas; sólo consta que el primer Goetheanum se construyó en buena parte con trabajo voluntario."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -183328,7 +185754,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (referencia, sin contrastar)",
       "url": "https://es.wikipedia.org/wiki/Sigmund_Freud",
-      "consultado": "2026-11-03"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "«Sigmund Freud», Encyclopaedia Britannica",
@@ -183365,6 +185791,85 @@ window.CRONO = {
    "estado": "aprobado",
    "alias": [
     "psicoanalisis-freud"
+   ],
+   "detalle": [
+    {
+     "titulo": "Origen, medicina y nacimiento del psicoanálisis",
+     "cuando": "1856 – 1900",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sigmund Freud nació el 6 de mayo de 1856 en Freiberg, Moravia (hoy Příbor, República Checa), en una familia judía; su familia se trasladó a Viena en 1860. En 1873 ingresó en la Universidad de Viena para estudiar Medicina y se graduó en 1881. Entre 1876 y 1882 fue ayudante de E. Brücke en el Instituto de Fisiología; después trabajó en el Hospital General de Viena y en 1885 obtuvo una beca para estudiar en París con el neurólogo Jean-Martin Charcot, donde conoció las investigaciones sobre la histeria y la hipnosis.\n\nDe vuelta a Viena, en 1886 se casó con Martha Bernays y abrió un consultorio especializado en trastornos nerviosos. Empleó la hipnosis y el método catártico que le había transmitido Josef Breuer; después abandonó ambos en favor de la asociación libre, que desarrolló entre 1895 y 1900. De esa etapa surgió el psicoanálisis, fundado hacia 1896 según el artículo sobre la disciplina, y su obra más influyente, «La interpretación de los sueños», publicada en 1899."
+      }
+     ]
+    },
+    {
+     "titulo": "La teoría: inconsciente, pulsiones y Edipo",
+     "cuando": "1900 – 1923",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Freud postuló una mente dividida en capas: consciente, preconsciente e inconsciente. Los pensamientos y sentimientos dolorosos pueden ser reprimidos y volver disfrazados en sueños, lapsus, actos fallidos o síntomas. Más tarde propuso una segunda tópica con tres instancias: el ello, el yo y el superyó. La libido recorre fases —oral, anal, fálica, de latencia y genital— y en la fálica sitúa el complejo de Edipo.\n\nEn «Tres ensayos sobre teoría sexual» desarrolló la sexualidad infantil, tesis que chocó con la sociedad vienesa de su tiempo. En «Más allá del principio de placer» (1920) añadió la pulsión de muerte, Tánatos, junto a la pulsión de vida, Eros. El artículo sobre el psicoanálisis subraya que el inconsciente, la sexualidad, el complejo de Edipo, la represión y la resistencia son los pilares que Freud exigía aceptar para llamarse psicoanalista."
+      }
+     ]
+    },
+    {
+     "titulo": "La escuela psicoanalítica y las primeras rupturas",
+     "cuando": "1902 – 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1902 recibió el nombramiento imperial como profesor extraordinario. Ese mismo año empezó a reunirse en casa de Freud, cada miércoles, un grupo de médicos vieneses —Max Kahane, Rudolf Reitler, Alfred Adler y Wilhelm Stekel—, núcleo de la Sociedad Psicoanalítica Vienesa, creada en 1908. En 1910 se fundó la Asociación Psicoanalítica Internacional.\n\nEn octubre de 1911 Alfred Adler y seis de sus partidarios se dieron de baja de la asociación vienesa: Adler discrepaba de la importancia que Freud daba al factor sexual, sustituyó la libido por el instinto de poder y creó la psicología individual. Carl Gustav Jung protagonizó en 1914 una escisión más grave: discrepaba sobre el origen y destino sexual de la libido, la interpretación de los sueños y el concepto de inconsciente; creó la psicología analítica."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura crítica presenta a Freud como un dogmático, casi un hombre de fe: habría acabado mal con todo el que pensara distinto, y la primera «secta psicoanalítica» habría llegado a poner etiquetas diagnósticas a los disidentes."
+      }
+     ]
+    },
+    {
+     "titulo": "La técnica: asociación libre, transferencia y límites",
+     "cuando": "1914 – 1937",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La regla fundamental del psicoanálisis es la asociación libre: el paciente dice sin censura todo lo que se le ocurre. El analista escucha con atención flotante, mantiene neutralidad y abstinencia, e interpreta las resistencias y la transferencia. En «Recordar, repetir y reelaborar» (1914) Freud añadió la reelaboración de las resistencias; en 1937, en «Análisis terminable e interminable» y «Construcciones en el análisis», describió con menos entusiasmo los alcances y límites de su método."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una objeción concede que el psicoanálisis reconoce el subconsciente, pero niega que su herramienta sirva: el trabajo racional en estado ordinario de conciencia puede tardar diez años en resolver lo que la regresión resolvería en unas pocas sesiones. Frente a la escucha analítica se sitúa así la regresión como vía más corta."
+      }
+     ]
+    },
+    {
+     "titulo": "Enfermedad, exilio y muerte",
+     "cuando": "1923 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1923 se le diagnosticó un cáncer de paladar, probablemente por su adicción a los puros; fue operado hasta 33 veces y siguió trabajando. En 1938, tras la anexión de Austria por la Alemania nazi, fue considerado enemigo del Reich; sus libros fueron quemados y él y su familia sufrieron acoso. Gracias a la intervención de Marie Bonaparte y Ernest Jones pudo exiliarse en Londres; cuatro de sus hermanas quedaron en Viena y murieron en campos de concentración. Murió el 23 de septiembre de 1939 en Londres, después de que su médico le administrara morfina para aliviar el dolor del cáncer."
+      }
+     ]
+    },
+    {
+     "titulo": "El debate sobre su ciencia y su eficacia",
+     "cuando": "1939 – actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las teorías de Freud fueron polémicas en vida y siguen siéndolo. Unos lo consideran un científico que descubrió parte del funcionamiento psíquico; otros, un filósofo que replanteó la naturaleza humana pero cuyas teorías fallan como ciencia. Karl Popper le reprochó que sus postulados no cumplían el requisito de falsabilidad; Adolf Grünbaum sostuvo que podían contrastarse y que resultaban falsos; Mario Bunge lo clasificó entre las pseudociencias. También se ha criticado el complejo de Edipo por su presunta universalidad, tras trabajos como los de Bronislaw Malinowski.\n\nSobre la eficacia, los detractores citan estudios que sitúan al psicoanálisis por debajo de la media y sin superar al placebo, mientras otras investigaciones defienden mejoras con terapias psicoanalíticas y psicodinámicas, sobre todo de larga duración. El artículo recuerda además daños: la tesis de la «madre nevera» culpó a las madres del autismo, algo después refutado. La propia Asociación Psicoanalítica Internacional reconoció en 1999 que los estudios no permiten demostrar de forma inequívoca la eficacia frente a otras terapias."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos leídos documentan las rupturas con Adler y Jung y el celo de Freud por definir quién era psicoanalista, pero no mencionan que se pusieran etiquetas diagnósticas a los disidentes ni permiten medir el alcance de esa práctica: queda como afirmación crítica. Tampoco hay en ellos datos sobre la comparación entre la terapia analítica y la regresión hipnótica, ni sobre los «diez años» frente a «pocas sesiones»; es una objeción que se recoge como tesis. El estatus científico del psicoanálisis y la eficacia de sus tratamientos siguen abiertos en la bibliografía."
+      }
+     ]
+    }
    ],
    "vista": "ciencia"
   },
@@ -183696,7 +186201,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Sofía Chotek",
       "url": "https://es.wikipedia.org/wiki/Sof%C3%ADa_Chotek",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Sophie, Duchess of Hohenberg",
+      "url": "https://en.wikipedia.org/wiki/Sophie,_Duchess_of_Hohenberg",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Assassination of Archduke Franz Ferdinand",
+      "url": "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -183714,24 +186229,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Aristócrata de la nobleza bohemia (Stuttgart, 1868 – Sarajevo, 1914), dama de compañía de la archiduquesa Isabel."
+     "titulo": "Una aristócrata bohemia entre Stuttgart y Praga",
+     "cuando": "1868 – 1889",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sofía Chotek von Chotkowa nació en Stuttgart el 1 de marzo de 1868, en el seno de una familia de la nobleza bohemia. Fue hija del conde Bohuslav Chotek, embajador austríaco ante las cortes de Stuttgart, San Petersburgo y Bruselas, y de la condesa Guillermina Kinsky. Pasó su juventud con sus hermanos en el antiguo castillo de Velké Březno, propiedad de su padre. La Wikipedia española la llama cuarta hija del matrimonio; la inglesa, quinta hija y cuarta mujer.\n\nHuérfana de padre y madre, fue dama de compañía de la archiduquesa Isabel, esposa del archiduque Federico de Austria, cabeza de la rama bohemia de los Habsburgo-Lorena. Según la Wikipedia española conoció a Francisco Fernando en un baile en Praga en 1888; la inglesa dice que no se sabe dónde se conocieron y que pudo ser en un baile de Praga hacia 1894."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Conoció a Francisco Fernando en 1888 y mantuvieron la relación en secreto; la corte se opuso por no ser de casa reinante. El emperador aceptó un matrimonio morganático (1900) sin derechos sucesorios para sus hijos; fue duquesa de Hohenberg. El 28 de junio de 1914, tras una granada fallida, Gavrilo Princip los mató a tiros."
+     "titulo": "El noviazgo secreto y el matrimonio morganático",
+     "cuando": "1888 – 1900",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La relación con Francisco Fernando, heredero presuntivo del trono austrohúngaro desde la muerte de su primo el príncipe heredero Rodolfo (1889) y de su padre (1896), se mantuvo en secreto. La archiduquesa Isabel descubrió un medallón con la fotografía de Sofía que el archiduque había perdido en una pista de tenis y la despidió, lo que provocó un escándalo. El emperador Francisco José le dijo a su sobrino que no podía casarse con ella porque, según el estatuto familiar, su esposa debía pertenecer a una casa soberana o exsoberana de Europa; los Chotek eran condes del Sacro Imperio desde 1745, pero no tenían rango dinástico. Francisco Fernando se negó a renunciar a ella.\n\nEn 1899, presionado por la familia —en especial por la archiduquesa María Teresa, madrastra del archiduque—, el emperador consintió. El 28 de junio de 1900, ante los archiduques, ministros y dignatarios reunidos en el Hofburgo, Francisco Fernando firmó el documento por el que declaraba a Sofía su esposa morganática y renunciaba a que sus descendientes tuvieran derechos dinásticos. A la ceremonia, celebrada el 1 de julio de 1900 en Reichstadt (hoy Zákupy), en Bohemia, no asistieron el emperador ni los archiduques; solo estuvieron la madrastra y sus dos hijas. Al casarse recibió el título de princesa de Hohenberg con tratamiento de Alteza Serenísima."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, salió ilesa con su marido del primer atentado y murió con él en el segundo, cuando el coche se detuvo."
+     "titulo": "La duquesa de Hohenberg y el protocolo de la corte",
+     "cuando": "1900 – 1913",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El matrimonio tuvo tres hijos: Sofía (1901–1990), Maximiliano (1902–1962), duque de Hohenberg, y Ernesto (1904–1954). La Wikipedia inglesa añade un cuarto hijo varón que nació muerto en 1908.\n\nDurante los catorce años de matrimonio, Sofía nunca compartió el rango, el título ni la precedencia de su marido. Las archiduquesas, princesas y condesas de Austria y Hungría tenían prioridad sobre ella; su posición en la corte era humillante, agravada por el rigor con que el gran maestre de la corte Alfredo, segundo príncipe de Montenuovo, aplicaba el protocolo, según la Wikipedia inglesa por su propio origen morganático. Muchas cortes reales europeas se negaron a recibir a la pareja. Una excepción fueron Jorge V y la reina María, que los acogieron en el castillo de Windsor del 17 al 21 de noviembre de 1913.\n\nLa Wikipedia inglesa data en 1909 su elevación de princesa a duquesa de Hohenberg, con tratamiento de Alteza; la española sitúa en 1905 la concesión del título de duquesa."
+      }
+     ]
+    },
+    {
+     "titulo": "Sarajevo: el viaje y el primer atentado",
+     "cuando": "28 de junio de 1914 (mañana)",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1914 el general Oskar Potiorek, gobernador de Bosnia y Herzegovina, invitó a Francisco Fernando a presenciar unas maniobras militares en Sarajevo. La visita incluía el 28 de junio, tercer y último día, una revisión de tropas y una visita a la ciudad para inaugurar un museo. Como el archiduque acudía en calidad de jefe militar y no de personaje real, pudo ir acompañado por Sofía, algo excepcional por su rango inferior. La fecha coincidía con el decimocuarto aniversario de la renuncia de 1900. La Wikipedia española dice que fue un regalo de aniversario; la inglesa, citando al hijo mayor, que lo acompañó por temor por su seguridad. Francisco Fernando sabía que el viaje era peligroso.\n\nLa seguridad era escasa: el general Michael von Appel propuso que las tropas flanquearan el recorrido, pero se le dijo que ofendería a los ciudadanos leales; solo unos sesenta policías estaban de servicio. Seis jóvenes conspiradores del movimiento Joven Bosnia, coordinados por Danilo Ilić, se apostaron a lo largo del itinerario. El grupo contaba con el apoyo de la Mano Negra, sociedad nacionalista serbia; según la Wikipedia inglesa, el jefe de la inteligencia militar serbia Dragutin Dimitrijević (Apis) y el mayor Vojislav Tankosić respaldaron la operación. Tankosić les dio seis granadas, cuatro pistolas Browning FN modelo 1910, munición, dinero, píldoras de suicidio y entrenamiento.\n\nA las 10:10, cuando el coche del archiduque pasaba junto a la central de policía, Nedeljko Čabrinović lanzó una granada que rebotó y estalló bajo el vehículo siguiente. Eric von Merizzi y el conde Boos-Waldeck resultaron heridos graves y varios espectadores fueron alcanzados por la metralla. Čabrinović se tomó cianuro y saltó al río Miljacka, pero sobrevivió y fue detenido. La comitiva aceleró hacia el Ayuntamiento. Los conspiradores apostados más adelante, entre ellos Gavrilo Princip, no dispararon al pasar los coches a toda velocidad."
+      }
+     ]
+    },
+    {
+     "titulo": "El segundo ataque y la muerte",
+     "cuando": "28 de junio de 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras el recibimiento en el Ayuntamiento, Francisco Fernando insistió en visitar a los heridos en el hospital. Sofía se negó a quedarse atrás: según la versión que recoge la Wikipedia inglesa, dijo que mientras el archiduque se mostrara en público ese día no lo dejaría. El gobernador Potiorek decidió que la comitiva tomara directamente la avenida Appel para evitar el centro, pero no comunicó el cambio a los conductores. El coche del archiduque siguió a los dos primeros y giró a la derecha en el puente Latino, hacia la calle Francisco José. Potiorek advirtió al conductor Leopold Lojka de que iba mal; este frenó y, al intentar meter marcha atrás, caló el motor junto a Gavrilo Princip.\n\nPrincip subió al estribo y disparó dos veces a corta distancia. Francisco Fernando recibió el impacto en el cuello y Sofía en el abdomen. Ella llegó ya sin vida a la residencia del gobernador; él murió unos diez minutos después, antes de las 11:30. Según la Wikipedia inglesa, Princip declaró en el juicio que su intención era matar a Potiorek, falló el blanco y alcanzó a Sofía."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien evoca a la cónyuge de Francisco Fernando acompañándolo en su desplazamiento a Sarajevo, del que ambos salieron indemnes tras el primer ataque. La misma versión añade que el automóvil se detuvo y que en ese segundo ataque ella perdió la vida junto al archiduque."
+      }
+     ]
+    },
+    {
+     "titulo": "Funeral, crisis de julio y proceso",
+     "cuando": "julio – octubre de 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los cuerpos viajaron a Trieste en el acorazado SMS Viribus Unitis y de allí a Viena en tren especial. El jefe de la casa imperial, el príncipe Alfredo de Montenuovo, organizó un funeral reducido: la mayoría de las casas reales extranjeras fueron expresamente desinvitadas y los tres hijos de la pareja quedaron fuera de las pocas ceremonias públicas. Tras una breve misa en el Hofburgo, fueron enterrados juntos, como él había pedido, en la cripta del castillo de Artstetten, porque a Sofía se le prohibía el enterramiento en la cripta Imperial. El castillo alberga hoy un museo en su memoria.\n\nEl 23 de julio de 1914 Austria-Hungría entregó a Serbia un ultimátum de cuarenta y ocho horas. Serbia aceptó unas exigencias y rechazó o matizó otras; Austria-Hungría rompió relaciones y le declaró la guerra el 28 de julio. La movilización rusa desencadenó la austrohúngara y la alemana, y en pocos días las grandes potencias, salvo Italia, estaban en guerra.\n\nEn octubre de 1914 se celebró en Sarajevo el proceso contra los conspiradores y la red que les había facilitado armas y paso: veinticinco personas fueron acusadas. Gavrilo Princip fue declarado culpable de asesinato y alta traición; por ser menor de edad se libró de la pena de muerte y fue condenado a veinte años de prisión. Otros cuatro atacantes recibieron condenas de cárcel y cinco acusados mayores fueron sentenciados a la horca. En 1917, en Salónica, un tribunal serbio juzgó a miembros de la Mano Negra por alta traición, cargos que después se consideraron en gran parte fabricados; la organización fue disuelta y tres de sus dirigentes ejecutados."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La secuencia coincide con lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las versiones difieren en detalles: la española fecha el primer encuentro en 1888; la inglesa lo da por incierto y lo sitúa hacia 1894. La española concede el título de duquesa en 1905 y la inglesa en 1909. La española dice que los disparos mortales se produjeron «al doblar una esquina», mientras que la inglesa describe la parada y el retroceso del coche junto a Princip. La coincidencia de fondo es firme: Sofía salió ilesa del atentado de la granada y murió tiroteada junto a su marido el 28 de junio de 1914."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -184799,7 +187367,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Theodor Herzl",
       "url": "https://es.wikipedia.org/wiki/Theodor_Herzl",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Theodor Herzl",
+      "url": "https://en.wikipedia.org/wiki/Theodor_Herzl",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -184824,24 +187397,119 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Periodista, escritor y doctor en Derecho (Budapest, 1860 – 1904), de familia judía acomodada, liberal y laica."
+     "titulo": "Infancia, formación y asimilación",
+     "cuando": "1860 – 1895",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Theodor Herzl nació el 2 de mayo de 1860 en Pest, entonces parte del Reino de Hungría, en una familia judía germanoparlante y acomodada; su padre era un hombre de negocios próspero y su madre, Jeanette Diamant. Creció en un ambiente liberal y laico y estudió Derecho en la Universidad de Viena entre 1878 y 1884, año en que se doctoró. Tras un breve paso por la abogacía en Viena y Salzburgo se dedicó al periodismo y a la literatura; en 1891 asumió la corresponsalía en París del influyente diario liberal Neue Freie Presse, que mantuvo hasta 1895."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En su juventud fue un judío asimilado y sus primeros escritos no trataban de la vida judía. La experiencia del antisemitismo, como corresponsal en París, le llevó a replantearse la asimilación. El artículo español considera el caso Dreyfus (1894), en el que un capitán judío fue condenado injustamente por traición, el punto de inflexión; Herzl dijo que presenciar el proceso y las manifestaciones antisemitas lo convirtió en sionista. Rechazó entonces sus primeras ideas de emancipación y asimilación y llegó a la conclusión de que los judíos debían retirarse de Europa y crear su propio Estado. En junio de 1895 escribió en su diario que había comprendido la inutilidad de combatir el antisemitismo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien parte de que era un judío asimilado y añade que los judíos descendían de los jázaros, un pueblo que a su juicio carecía de religión vivida y de lengua o cultura compartidas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos estudiosos modernos, citados por la Wikipedia en inglés, ponen en duda que el caso Dreyfus tuviera sobre él el peso que después dijo: lo mencionó poco en sus escritos anteriores y en ellos recordó otros gritos de la multitud. Atribuyen más influencia a la irrupción del demagogo antisemita Karl Lueger en Viena en 1895. El propio Herzl había afirmado que el caso lo hizo sionista; otros llegan a llamar mito a esa influencia."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Corresponsal en París del Neue Freie Presse (1891-1895), pasó del ideal de asimilación al de un Estado propio. Escribió El Estado judío, no logró atraer a Hirsch ni a Rothschild y buscó que el sultán cediera parte de Siria a cambio de ayuda financiera. En 1897 fundó el periódico Die Welt con gasto propio y presidió el congreso de Basilea hasta su muerte."
+     "titulo": "El Estado judío: dinero, soberanía y diplomacia",
+     "cuando": "1895 – 1896",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre finales de 1895 y febrero de 1896 Herzl escribió Der Judenstaat (El Estado judío), publicado el 14 de febrero de 1896 en Leipzig y Viena. Sostenía que la cuestión judía era nacional y política, no sólo religiosa ni social, y que la solución era un Estado judío independiente y soberano para los judíos del mundo. Prefería Palestina, su «casa histórica», como puesto avanzado de Europa frente a Asia; el artículo inglés señala que por entonces también contemplaba Argentina. El libro no fue bien recibido entre los judíos liberales y asimilacionistas, que lo veían como una quimera, ni en las sinagogas, donde se consideró contrario a las enseñanzas religiosas; sí entusiasmó a sectores populares judíos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Al principio fracasó en captar a los judíos más acaudalados e influyentes, como el barón Hirsch y el barón Rothschild. El artículo inglés precisa que la correspondencia con Maurice de Hirsch, muerto en 1896, no llevó a nada, y que el barón Albert Rothschild no se interesó por el plan; Edmond James de Rothschild ya financiaba por su cuenta colonias judías en la Palestina otomana y recibió en 1895 un escrito de sesenta y cinco páginas. Herzl no ocultó su desprecio hacia los banqueros y su autoridad social."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En abril de 1896 viajó a Constantinopla para intentar convencer al sultán Abdul Hamid II de que le cediera parte de la Siria otomana a cambio de apoyo financiero. El artículo inglés añade que ofreció que los judíos pagaran la deuda exterior turca y ayudaran a sanear las finanzas del imperio a cambio de Palestina. No obtuvo audiencia directa con el sultán, aunque sí se reunió con el gran visir Halil Rifat Pashá. El mismo artículo cuenta que a mediados de la década de 1890 se había ofrecido a mejorar la imagen del sultán en Europa y a sostener las finanzas otomanas a cambio de asentamiento judío en Palestina, propuesta que Bernard Lazare criticó con dureza. En 1901 volvió a ver al sultán y le ofreció consolidar la deuda turca; éste se limitó a prometer protección para los judíos que buscaran refugio en su imperio."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que Herzl confió a su diario que el agravamiento del sufrimiento de los judíos convenía a sus planes."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, era un judío asimilado y los judíos eran jázaros sin religión ni cultura común; le atribuye la idea de que empeorar el sufrimiento judío serviría a sus planes."
+     "titulo": "El líder sionista: Die Welt, Basilea y la diplomacia",
+     "cuando": "1897 – 1901",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1897 fundó en Viena, con considerables gastos personales, Die Welt, el primer órgano sionista oficial. Ese mismo año organizó en el Stadtcasino de Basilea el Primer Congreso Sionista, fue elegido presidente y conservó el cargo hasta su muerte. El congreso adoptó el himno Hatikva y una bandera y organizó la compra de tierras. Su oficina central quedó en Viena."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1898 desplegó una intensa actividad diplomática. Fue recibido varias veces por el emperador alemán Guillermo II, una de ellas en Jerusalén: se entrevistaron en Mikveh Israel el 29 de octubre de 1898 y de nuevo en Jerusalén el 2 de noviembre. También buscó sin éxito el apoyo del sultán otomano y asistió a la Conferencia de Paz de La Haya de 1899. En 1902 publicó Altneuland, novela utópica en la que imaginaba un Estado judío moderno, próspero y democrático, con igualdad de derechos para los no judíos y sin prever conflicto con los árabes."
+      }
+     ]
+    },
+    {
+     "titulo": "Tierra, refugiados y fracasos diplomáticos",
+     "cuando": "1899 – 1904",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1899 el alcalde de Jerusalén, Yousef Al-Khalidi, escribió al rabino jefe de Francia, Zadok Kahn, para pedir que los sionistas dejaran Palestina en paz; según varios estudiosos, anticipó que el sionismo podía despertar el nacionalismo árabe. Herzl le respondió el 19 de marzo de 1899 que la inmigración judía beneficiaría también a los árabes y al Imperio otomano; preguntó retóricamente quién pensaría en expulsarlos y añadió que, si el sultán no lo aceptaba, buscarían otro lugar."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1902 y 1903 declaró ante la Real Comisión Británica sobre la inmigración extranjera, lo que lo puso en contacto con el gobierno británico, en especial con el secretario de Colonias Joseph Chamberlain. A través de él negoció con el gobierno egipcio un fuero para asentar judíos en Al Arish, en el Sinaí, proyecto que el cónsul general lord Cromer consideró impracticable y bloqueó. En 1903 visitó San Petersburgo y fue recibido por el ministro de Finanzas Sergei Witte y el ministro del Interior Viacheslav Plehve; allí presentó propuestas para mejorar la situación de los judíos rusos. Ese año buscó el apoyo del papa Pío X, que se mostró respetuoso pero no respaldó el sionismo; en enero de 1904 fue recibido por él."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1903, tras el pogromo de Kishinev, Joseph Chamberlain propuso una colonia judía en la actual Kenia, conocida como proyecto Uganda. Herzl lo presentó al Sexto Congreso Sionista en Basilea en agosto de 1903; la mayoría (295 síes, 178 noes y 98 abstenciones) aceptó estudiarla, pero la oposición fue fuerte, sobre todo de la delegación rusa, que abandonó la sala. Herzl no vivió para ver cómo el Séptimo Congreso, en 1905, rechazaba la oferta británica y reafirmaba Palestina como hogar."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El artículo inglés reproduce una anotación de su diario de 1895 en la que, cuando aún pensaba en Palestina y en Argentina, preveía expropiar suavemente las propiedades privadas de las tierras que se le asignaran y trasladar discretamente a la población sin recursos al otro lado de la frontera, dándole empleo en los países de tránsito y negándoselo en el propio."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Sobre esas ideas hay discrepancia entre historiadores. Benny Morris sostiene que el planteamiento de inmigración y compra de territorios de Herzl hacía inevitable el conflicto con los colonos judíos y la población del territorio, predominantemente árabe, que solo podía ver en ello desposesión y desplazamiento. Efraim Karsh replica que la cita de los diarios omite frases y descontextualiza el sentido: según él, Herzl no menciona en ese párrafo ni a los árabes ni a Palestina y sus previsiones de entonces apuntaban más a Sudamérica, en concreto Argentina."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte, entierro y memoria",
+     "cuando": "1904 – 1949",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Herzl murió el 3 de julio de 1904 en Edlach, en Reichenau an der Rax (Baja Austria), a los 44 años, por una dolencia cardíaca que se le había diagnosticado ese año. Su testamento pedía un entierro sencillo, sin discursos ni flores, y ser sepultado junto a su padre hasta que el pueblo judío lo llevara a Israel. Fue enterrado en el cementerio de Döbling, en Viena; en 1949 sus restos se trasladaron al Monte Herzl, en Jerusalén. La Declaración de Independencia de Israel lo menciona y se le conoce como «padre espiritual del Estado judío»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Su figura es la de fundador del sionismo político, pero no fue el primer teórico o activista: rabinos y estudiosos como Yehuda Bibas, Zvi Hirsch Kalischer y Yehuda Hay Alkalai promovieron ideas protosionistas antes que él. En su juventud había sido un judío asimilado; el movimiento que creó y presidió hasta su muerte convirtió el proyecto de un Estado judío en una causa política internacional."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Consta su asimilación previa. Lo de los jázaros choca con la versión oficial de la ficha del movimiento sionista. La cita sobre el sufrimiento se discute: según Efraim Karsh, la lectura que hace Benny Morris de los diarios omite frases; lo leído trata de la compra de tierras, y esa frase concreta no aparece.\n\nLa negativa inicial de Rothschild contradice que el proyecto partiera de la familia."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La cita que se le atribuye sobre la conveniencia de que empeorara el sufrimiento judío está calificada de dudosa en la propia ficha: no se ha localizado en sus diarios completos y circula como cita apócrifa en propaganda antisemita. Los dos artículos de Wikipedia leídos hoy no la recogen. Las palabras de diario que sí citan son otras: la inutilidad de combatir el antisemitismo y, en 1895, el propósito de expropiar tierras y alejar discretamente a la población pobre del territorio que se eligiera."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Que los judíos fueran jázaros sin religión, idioma ni cultura compartidos es una afirmación de una lectura recogida en la ficha; ninguno de los artículos leídos la respalda. El español describe a Herzl como judío asimilado de familia judía germanoparlante y recuerda que el sionismo tenía precedentes en rabinos anteriores; el inglés sitúa a sus antepasados paternos en Zimony (hoy Zemun, Serbia) y a su padre emigrado a Bohemia, sin mención a los jázaros. La idea no se ha podido comprobar aquí."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "El peso exacto del caso Dreyfus en su giro y el alcance social del proyecto de compra de tierras y desplazamiento de población siguen siendo objeto de interpretaciones encontradas. Las dos entradas de Wikipedia resumen debates historiográficos y no permiten zanjarlos."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -187145,7 +189813,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (referencia, sin contrastar)",
       "url": "https://en.wikipedia.org/wiki/Walter_Russell",
-      "consultado": "2026-11-03"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -187161,6 +189829,71 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue: Boston, arte y matrimonio",
+     "cuando": "1871 – 1894",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Walter Bowman Russell nació en Boston el 19 de mayo de 1871, hijo de inmigrantes de Nueva Escocia, y murió el 19 de mayo de 1963. Dejó la escuela a los nueve años para ponerse a trabajar y luego pagó por su cuenta sus estudios en la Massachusetts Normal Art School; interrumpió el cuarto año para pasar tres meses en la Académie Julian de París. De joven se ganó la vida como organista de iglesia, profesor de música y director de un trío en un hotel.\n\nEn 1894, antes de dejar Boston, se casó con Helen Andrews. El viaje de novios los llevó a París, donde él cursó un segundo período en la Académie Julian, y ese mismo año se establecieron en Nueva York. Tuvieron dos hijas, Helen y Louise."
+      }
+     ]
+    },
+    {
+     "titulo": "El pintor de éxito y el promotor inmobiliario",
+     "cuando": "1894 – 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Nueva York su ascenso fue inmediato. A los veintinueve años atrajo la atención general con su pintura alegórica The Might of Ages (1900), que representó a Estados Unidos en la exposición internacional de Turín y obtuvo varios premios. En 1902 entró en el Authors Club y hacia 1903 había publicado tres libros para niños.\n\nComo constructor levantó apartamentos cooperativos por valor de 30 millones de dólares y se le atribuye haber convertido la propiedad cooperativa en un principio económicamente sólido y viable. Su obra más celebrada es el Hotel des Artistes, en el West 67th Street de Manhattan, diseñado por el arquitecto George Mort Pollard; al norte desarrolló el 44 West 77th Street en 1907 e intervino en el arranque del Alwyn Court, aunque se retiró antes de terminarlo."
+      }
+     ]
+    },
+    {
+     "titulo": "Escultura, la IBM y la Society of Arts and Sciences",
+     "cuando": "1927 – 1943",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A los cincuenta y seis años se pasó a la escultura y modeló bustos de Thomas Edison, Mark Twain, el general MacArthur, John Philip Sousa, Charles Goodyear y George Gershwin, entre otros. Ganó los encargos del monumento a Mark Twain (1934) y del Monumento a las Cuatro Libertades de Franklin D. Roosevelt (1943). En 1927 fue elegido presidente de la Society of Arts and Sciences y estuvo siete años al frente; la sociedad concedía medallas de oro muy apreciadas y su presidencia produjo muchos artículos en el New York Times.\n\nEn los años treinta Thomas J. Watson, presidente de IBM, lo contrató como conferenciante motivacional para los empleados de la compañía, y estuvo doce años ligado a IBM. Al acercarse la Segunda Guerra Mundial se instaló solo en un estudio de la última planta del Carnegie Hall, mientras supervisaba la fundición de las Cuatro Libertades; por entonces le molestaban los comentarios sobre su «egocentrismo y autobombo»."
+      }
+     ]
+    },
+    {
+     "titulo": "La «iluminación» de 1921 y la cosmología propia",
+     "cuando": "1921 – 1953",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Russell afirmó haber vivido una experiencia transformadora y reveladora en mayo de 1921, que describió en el capítulo «The Story of My Illumining» de la edición de 1950 de su curso por correspondencia. Para explicar la «iluminación cósmica» tomó prestada la terminología de Richard Maurice Bucke, autor en 1901 de Cosmic Consciousness. En 1926 registró un gráfico periódico de los elementos en forma de espiral.\n\nPublicó The Universal One (1926) y The Russell Genero-Radiative Concept (1930), defendió sus ideas en las páginas del New York Times entre 1930 y 1931, y siguió con The Secret of Light (1947) y The Divine Iliad (1949). En A New Concept of the Universe (1953) escribió que el «error cardinal de la ciencia» consistía en dejar fuera de la Creación al Creador; describía a Dios como una luz magnética blanca, invisible, inmóvil, indivisible y sin condiciones, y sostenía que se puede probar por métodos de laboratorio. Según la enciclopedia, sus ideas sobre la ciencia no atrajeron apenas la atención de los científicos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura lo coloca sobre todo en el terreno del arte, no en el de la ciencia. Cuenta que pasó varios días asaltado por visiones que fue fijando en bocetos y que terminó por deducir que lo real procede de un par de remolinos que giran en direcciones contrarias, de modo que la materia aparece allí donde ambos se cruzan. Ese sería el punto de partida de la «ciencia russelliana»."
+      }
+     ]
+    },
+    {
+     "titulo": "Swannanoa, Lao Russell y la Universidad de Ciencia y Filosofía",
+     "cuando": "1948 – 1963",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1948, a los setenta y siete años, se divorció de Helen y se casó, entre cierta polémica, con Daisy Stebbing, una inmigrante inglesa de cuarenta y cuatro años, antigua modelo y mujer de negocios, que tomó el nombre de Lao. Desde Reno emprendieron un viaje en coche por el país en busca de un lugar para su obra y su museo. Encontraron Swannanoa, la hacienda abandonada de un magnate del ferrocarril en la montaña, en la frontera de los condados de Augusta y Nelson (Virginia), y la arrendaron por cincuenta años. Allí instalaron el museo y la Walter Russell Foundation.\n\nEn 1957 el Estado de Virginia concedió la carta a la University of Science and Philosophy, una escuela por correspondencia. Las pruebas nucleares en la atmósfera les llevaron a publicar Atomic Suicide? (1957), donde advertían de graves consecuencias para el planeta y la humanidad si la radiactividad se explotaba como combustible mundial. Russell murió en 1963 y Lao en 1988."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La experiencia de 1921 solo consta en el relato del propio Russell, y las fuentes consultadas no ofrecen ninguna comprobación independiente de las imágenes reveladas, de los dos vórtices ni de la materia que surgiría al superponerse. Tampoco hay en lo leído una refutación detallada de su obra: la enciclopedia se limita a señalar que sus ideas no atrajeron apenas la atención de los científicos."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -187778,12 +190511,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: William Garner Sutherland",
       "url": "https://en.wikipedia.org/wiki/William_Garner_Sutherland",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Craniosacral therapy",
       "url": "https://en.wikipedia.org/wiki/Craniosacral_therapy",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -187795,6 +190528,71 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue: discípulo de Still y médico osteópata",
+     "cuando": "1873 – 1900",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "William Garner Sutherland (1873–1954) fue un médico osteópata estadounidense, figura importante de la osteopatía en su país y discípulo de Andrew Taylor Still. Se graduó en 1900 en la American School of Osteopathy, hoy A.T. Still University. Reconoció a Still como creador de toda la osteopatía, incluido el enfoque craneal, y varias de sus técnicas manuales siguen practicándose hoy por osteópatas."
+      }
+     ]
+    },
+    {
+     "titulo": "El «concepto craneal» y la respiración primaria",
+     "cuando": "años treinta",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La osteopatía craneal fue formulada en los años treinta por Sutherland. Al observar un cráneo desarticulado le llamó la atención que las suturas de los huesos temporales con los parietales fueran «a bisel, como las agallas de un pez», lo que le pareció indicio de movilidad articular para un mecanismo respiratorio. Fue el primer médico osteópata que concibió el enfoque craneal y lo enseñó de forma sistemática, y la primera persona que afirmó percibir un cambio rítmico de forma en los huesos del cráneo. Más tarde hizo extensivo ese movimiento a todos los tejidos del organismo como agente del cambio en los tejidos disfuncionales, y lo llamó «respiración primaria» del cuerpo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura atribuye a Sutherland haberse dado cuenta de que los huesos craneales no se sueldan entre sí y de que el líquido cefalorraquídeo va del cráneo al sacro y vuelve, empujado por el «Aliento de Vida»; la terapia craneosacral habría salido de ahí."
+      }
+     ]
+    },
+    {
+     "titulo": "Escritos, discípulos y difusión",
+     "cuando": "1930 – 1954",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre sus escritos están The Cranial Bowl, Contributions of Thought y Teachings in the Science of Osteopathy. Su esposa, Adah, escribió la biografía With Thinking Fingers, centrada en su exploración del concepto craneal, y uno de sus alumnos, Harold Magoun, escribió Osteopathy in the Cranial Field, el texto principal de su escuela. Sus enseñanzas se difundieron por Estados Unidos a través de la Osteopathic Cranial Academy, la Sutherland Cranial Teaching Foundation y el Osteopathic Center for Children and Families, y desde allí a Australia y Nueva Zelanda, el Reino Unido, Europa central y oriental y Japón. La osteopatía craneal es el origen de la terapia craneosacral, entendida como las técnicas craneales practicadas por quienes no son osteópatas."
+      }
+     ]
+    },
+    {
+     "titulo": "De la osteopatía craneal a la terapia craneosacral",
+     "cuando": "1975 – 1983",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La terapia craneosacral (craniosacral therapy) fue creada por John Upledger como rama de la osteopatía craneal. Entre 1975 y 1983 Upledger y el neurofisiólogo e histólogo Ernest W. Retzlaff trabajaron como investigadores clínicos y profesores en la Universidad Estatal de Míchigan, donde reunieron un equipo para estudiar el supuesto pulso y la teoría de Sutherland sobre el movimiento de los huesos del cráneo. Revisiones independientes de esos estudios concluyeron después que no aportaban pruebas sólidas de la eficacia de la terapia ni de la existencia del movimiento craneal propuesto.\n\nLos osteópatas craneales actuales consideran en gran medida que ambas prácticas son la misma, aunque la craneal se ha enseñado a no osteópatas con el nombre de terapia craneosacral. Upledger, en cambio, sostenía que las semejanzas entre ambas acababan en que las dos actúan sobre cráneo, sacro y coxis."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dice la ciencia",
+     "cuando": "1990 – 2019",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La terapia craneosacral se presenta como una medicina alternativa que usaría un tacto suave para percibir movimientos rítmicos de los huesos del cráneo que, según la evidencia científica, no existen, y para «ajustar» articulaciones inmóviles del cráneo con fin terapéutico. La enciclopedia la califica de pseudociencia y de charlatanería, basada en errores fundamentales sobre la anatomía y la fisiología del cráneo humano, y señala que la investigación médica no ha hallado pruebas significativas de que la terapia craneosacral o la osteopatía craneal aporten beneficio alguno a la salud; manipular los huesos del cráneo puede ser dañino, sobre todo en niños y bebés. La American Cancer Society recomienda no usarla en menores de dos años y advierte de que la evidencia disponible no respalda que ayude contra el cáncer ni contra otra enfermedad; en 2018 constaban al menos dos muertes por manipulación espinal con esta terapia.\n\nLos practicantes no logran identificar el supuesto pulso craneosacral y distintos practicantes dan resultados diferentes para el mismo paciente. La revisión sistemática de Edzard Ernst en octubre de 2012 concluyó que la idea de que la terapia produjera algo más que efectos inespecíficos no se basaba en ensayos rigurosos, y calificó de «lamentablemente pobre» la calidad de cinco de los seis ensayos revisados. Una revisión de 2019 halló indicios limitados de alivio hasta seis meses en dolor crónico, pero la Oficina de Ciencia y Sociedad de la Universidad McGill la impugnó por la baja calidad metodológica de los estudios. Ernst escribió que en 2005 una fundación del entonces príncipe Carlos incluyó la terapia craneosacral en un folleto de terapias alternativas populares, pero admitía que carecía de regulación, de un programa de formación definido y de supervisión profesional."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La ciencia no respalda que los huesos del cráneo adulto se muevan de forma terapéutica ni que exista el pulso que la terapia dice percibir. No se ha comprobado si Sutherland llegó a sus ideas a partir de la traducción inglesa de 1882 de los escritos de Swedenborg sobre fisiología del cerebro: la enciclopedia lo recoge solo como conjetura. Tampoco consta en lo leído que él hablara de un «Aliento de Vida» que moviera el líquido cefalorraquídeo: las fuentes describen una «respiración primaria» y atribuyen el ritmo a la presión del líquido cefalorraquídeo o a la arterial."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -188048,7 +190846,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): William Randolph Hearst",
       "url": "https://es.wikipedia.org/wiki/William_Randolph_Hearst",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): William Randolph Hearst",
+      "url": "https://en.wikipedia.org/wiki/William_Randolph_Hearst",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -188069,24 +190872,97 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Magnate de la prensa estadounidense (San Francisco, 1863 – 1951), hijo de un millonario de las minas que fue senador."
+     "titulo": "Quién fue: hijo de un millonario de las minas",
+     "cuando": "1863 – 1895",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "William Randolph Hearst nació en San Francisco el 29 de abril de 1863 y murió en Beverly Hills el 14 de agosto de 1951. Era hijo de George Hearst, ingeniero de minas millonario y dueño de minas de oro y otros minerales, y de Phoebe Apperson Hearst, mucho más joven que su marido y originaria de un pequeño pueblo de Misuri. El padre entró en política: fue senador de Estados Unidos, nombrado brevemente en 1886 y elegido ese mismo año, y ocupó el escaño desde 1887 hasta su muerte en 1891.\n\nHearst estudió en la St. Paul's School de Concord (Nuevo Hampshire) y entró en Harvard en 1885, donde fue miembro de clubes y de la revista satírica Harvard Lampoon antes de ser expulsado. En 1887 se hizo cargo de la dirección del San Francisco Examiner, el periódico de su padre, que este había adquirido en 1880 como pago de una deuda de juego."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Levantó un imperio de 28 periódicos, revistas y radios, que usó como instrumento político y de negocio, con prensa amarilla: empujó a la guerra de 1898 y combatió la Revolución mexicana, donde tenía enormes propiedades. Apoyó a Roosevelt en 1932-1934, se volvió aislacionista y, tras la llegada de Hitler, ordenó cobertura favorable y publicó artículos de dirigentes nazis."
+     "titulo": "El imperio, la prensa amarilla y la política",
+     "cuando": "1895 – 1928",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1895, con el apoyo financiero de su madre viuda, Hearst compró el entonces decadente New York Morning Journal y contrató a escritores como Stephen Crane y Julian Hawthorne. Le declaró la guerra de circulación a Joseph Pulitzer, dueño del New York World, y le arrebató al caricaturista Richard F. Outcault y a todo el equipo dominical. Su receta de titulares llamativos, sucesos y campañas populistas, en competencia con Pulitzer, se conoció como prensa amarilla.\n\nHacia mediados de los años veinte poseía 28 periódicos, entre ellos Los Angeles Examiner, Boston American, Chicago Examiner, Detroit Times, Seattle Post-Intelligencer y su buque insignia, el San Francisco Examiner. También tenía revistas como Cosmopolitan, Good Housekeeping, Town and Country y Harper's Bazaar, la agencia King Features Syndicate, la agencia de noticias International News Service, la emisora WINS, una productora de cine y grandes propiedades inmobiliarias en Nueva York, California y México, además de intereses madereros y mineros heredados de su padre. La Wikipedia en inglés sitúa el máximo de ingresos del imperio hacia 1928.\n\nEn política, fue elegido demócrata a la Cámara de Representantes en 1902 y 1904 y sirvió entre 1903 y 1907. Fracasó en su intento de lograr la nominación demócrata a la presidencia en 1904, en dos candidaturas a la alcaldía de Nueva York (1905 y 1909) y en la de gobernador de Nueva York (1906). En 1928 sus periódicos respaldaron a Herbert Hoover.\n\nLa Wikipedia en español atribuye su campaña contra la Revolución mexicana, primero para sostener a Porfirio Díaz y luego a Victoriano Huerta, a la defensa de sus inmensas propiedades y haciendas en México. El historiador mexicano Fernando Carmona de la Peña afirma que llegó a disponer de tres millones de hectáreas en el país y que era en Chihuahua donde más tenía."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura de trabajo ve en esas propiedades mexicanas un caso claro de interés económico detrás de la línea editorial."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, se declaró proalemán en 1920, se implicó en America First en 1932 buscando inversores como Morgan o Rockefeller, inventó el desastre del Maine como falsa bandera y publicó artículos de Hitler, según Quigley."
+     "titulo": "Cuba, el Maine y la guerra de 1898",
+     "cuando": "1895 – 1898",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia en inglés sitúa en 1895 el arranque de la cobertura de la revolución cubana. El Morning Journal superó con frecuencia el millón de ejemplares diarios tras el hundimiento del Maine y la entrada de Estados Unidos en la guerra hispano-estadounidense, llamada por algunos «la guerra del Journal». Grandes titulares atribuyeron al sabotaje la destrucción del Maine sin prueba alguna, lo que avivó la indignación contra España entre sus lectores.\n\nLa misma fuente precisa que la cruzada contra el dominio español en Cuba respondió a ambiciones políticas y empresariales, aunque reconoce reportajes valiosos sobre el conflicto. Recuerda que es un mito la supuesta respuesta a Frederic Remington («usted ponga las imágenes y yo pondré la guerra»), de la que no hay evidencia contemporánea. Añade que ni Hearst ni la prensa amarilla causaron directamente la guerra: inflamaron la opinión en Nueva York, sobre todo de un público obrero local, mientras que la indignación nacional vino de las pruebas de lo que hacía España en Cuba; el Congreso declaró la guerra porque la opinión estaba horrorizada por la sangre y porque dirigentes como McKinley entendieron que España había perdido el control de la isla. Hearst viajó a Cuba con periodistas del Journal y el general rebelde Calixto García le regaló una bandera cubana acribillada a balazos en agradecimiento."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra lectura sostiene que la voladura del Maine fue un montaje de bandera falsa que Hearst hizo llegar a la opinión pública, y que de ahí salió la pérdida española de Cuba."
+      }
+     ]
+    },
+    {
+     "titulo": "La Gran Depresión y el giro político",
+     "cuando": "1929 – 1936",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La crisis de 1929 y la sobreextensión del imperio le costaron el control de sus propiedades. Los ingresos habían tocado techo hacia 1928; cuando llegó el hundimiento, los periódicos fueron los más castigados y su política conservadora, cada vez más alejada de la de sus lectores, empeoró las cosas. Tras negársele vender otra ronda de bonos, la Hearst Corporation afrontó en 1937 una reorganización ordenada por los tribunales; Hearst quedó reducido a empleado bajo la dirección de un gestor externo y se liquidaron periódicos y propiedades.\n\nEn 1932 intentó bloquear la nominación de Franklin D. Roosevelt y promovió la candidatura rival del presidente de la Cámara, John Nance Garner, texano cuyo lema era «America First». Con el control de las delegaciones de California y Texas, su influencia bastó para que Roosevelt lo tomara de compañero de fórmula. Hearst lo apoyó esperando un gobierno conservador y rompió con él en la primavera de 1935, cuando Roosevelt vetó una ley de bonificaciones para veteranos e intentó entrar en el Tribunal Mundial. Sus diarios llegaron a 20 millones de lectores a mediados de los años treinta y en 1936 respaldaron al republicano Alf Landon. En 1935 ordenó además republicar testimonios sobre la hambruna ucraniana de 1932-1933 para atacar la política soviética de Roosevelt."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra lectura sitúa a Hearst en 1920 mostrando sin disimulo su afinidad con Alemania, lo coloca en 1932 dentro de la corriente America First y le atribuye la búsqueda de respaldo financiero en las fortunas de Morgan, Astor, Rockefeller y Whitney."
+      }
+     ]
+    },
+    {
+     "titulo": "Hearst y la Alemania nazi",
+     "cuando": "1933 – 1941",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la llegada de Hitler al poder, la Wikipedia en inglés dice que Hearst se convirtió en partidario del Partido Nazi, ordenó a sus periodistas publicar coberturas favorables a la Alemania nazi, despidió a quienes se negaban y permitió que líderes nazis como Hermann Göring, Alfred Rosenberg y el propio Hitler firmaran columnas sin réplica, junto a Mussolini y otros dictadores. En 1934, después de consultar con dirigentes judíos, viajó a Berlín para entrevistar a Hitler.\n\nLa misma fuente matiza que desde 1938 denunció el trato de Hitler a los judíos. Después de la Noche de los Cristales Rotos (9 y 10 de noviembre de 1938), la prensa de Hearst, como todos los grandes diarios estadounidenses, culpó a Hitler y a los nazis y publicó editoriales que condenaban la brutalidad contra el pueblo judío. Aun así, tras la invasión nazi de la Unión Soviética, en su columna del 23 de junio de 1941 llamó a Hitler «salvador de Europa» y lamentó que no se hubiera mantenido la cooperación británica con él contra el comunismo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "El historiador Rodney Carlisle discrepa de la etiqueta de pronazi: sostiene que Hearst condenaba las prácticas internas del nazismo, pero aceptaba como legítimas las demandas alemanas de revisión de fronteras y admitió más posiciones y propaganda alemanas que otros editores."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "En otra exposición, varios de los diarios de Hearst habrían dado cabida a textos firmados por Hitler, extremo que esa versión respalda con Carroll Quigley y su obra «Tragedia y esperanza»."
+      }
+     ]
+    },
+    {
+     "titulo": "El final y el legado",
+     "cuando": "1941 – 1951",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Segunda Guerra Mundial le devolvió circulación e ingresos publicitarios, pero su gran época había terminado. Murió en Beverly Hills el 14 de agosto de 1951. La Hearst Corporation sigue existiendo como un gran conglomerado privado de medios con sede en Nueva York.\n\nSu vida fue la principal inspiración de «Ciudadano Kane», de Orson Welles. Según la Wikipedia en español, Hearst intentó impedir su estreno, lo que perjudicó su resultado en taquilla; la película ganó un Óscar y con el tiempo quedó considerada una obra maestra."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La simpatía nazi de los años treinta y la campaña sobre el Maine constan; que el hundimiento fuera una operación propia no. En lo leído no aparecen America First ni esos inversores.\n\nLectura de trabajo de Nexus: sus propiedades en México son un caso claro de interés económico detrás de la línea editorial."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas hoy no confirman varios extremos de la lectura de la ficha. No aparece una declaración abiertamente proalemana en 1920: la Wikipedia en inglés dice que tras 1918 adoptó posturas conservadoras y una política exterior aislacionista, y que sus diarios no respaldaron a ningún candidato en 1920. Tampoco consta que en 1932 se implicara en America First: ese año aparece el lema «America First» como divisa de John Nance Garner, y la cabecera «AMERICA FIRST» en los periódicos de Hearst se sitúa en los años treinta, sin fecha concreta. De Morgan, Astor, Rockefeller y Whitney no figura ningún papel de inversores en los artículos leídos; John D. Rockefeller Jr. solo aparece comprando plata antigua por 100.000 dólares en la liquidación de 1938-1939."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Sobre el Maine, las fuentes confirman los titulares que culparon al sabotaje sin pruebas, pero no que la explosión fuera inventada ni un ataque de falsa bandera, ni que Hearst fuera la causa directa de la derrota española en Cuba. La publicación de columnas de Hitler y otros dirigentes nazis sí está documentada; la atribución del dato a Carroll Quigley y a «Tragedia y esperanza» no se ha podido comprobar con lo leído. Que las propiedades mexicanas expliquen por sí solas su línea editorial es una interpretación de trabajo: la fuente española afirma que la campaña se debió a esas propiedades, pero no mide cuánto pesaron."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -192517,12 +195393,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Darwinismo social",
       "url": "https://es.wikipedia.org/wiki/Darwinismo_social",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Embryo Project: Eugenics Record Office (1910-1939)",
       "url": "https://embryo.asu.edu/pages/eugenics-record-office-cold-spring-harbor-laboratory-1910-1939",
       "consultado": "2026-12-08"
+     },
+     {
+      "titulo": "Wikipedia (en): Social Darwinism",
+      "url": "https://en.wikipedia.org/wiki/Social_Darwinism",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Herbert Spencer",
+      "url": "https://en.wikipedia.org/wiki/Herbert_Spencer",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -192546,6 +195432,107 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "De Malthus a Spencer: la evolución antes de Darwin",
+     "cuando": "1798 – 1864",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El darwinismo social es el nombre de un conjunto heterogéneo de corrientes pseudocientíficas que trasladaron a la sociedad, la economía y la política conceptos de la evolución biológica, en particular la selección natural y la «supervivencia del más apto». Se asocia sobre todo con Herbert Spencer y con reinterpretaciones posteriores de la teoría evolutiva. Sus usos han servido para describir o justificar la competencia entre individuos, grupos, naciones o razas, y se le vincula con la eugenesia, el racismo científico y el imperialismo. Su influencia decayó tras la Primera Guerra Mundial y quedó ampliamente desacreditado después de la Segunda."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Thomas Malthus había sostenido en su Ensayo sobre el principio de la población (1798) que la población crece más rápido que los recursos, de modo que la pobreza, el hambre y la enfermedad actúan como frenos, y sugirió que la caridad podía agravar los problemas sociales. Sus ideas influyeron en Darwin y en Spencer. La historiografía precisa que Malthus escribió décadas antes de la teoría de la selección natural y que no puede considerarse estrictamente un darwinista social."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Herbert Spencer (1820-1903), filósofo y polímata inglés, publicó su primer libro, Social Statics, en 1851, mientras trabajaba de redactor adjunto en la revista librecambista The Economist (1848-1853). Su pensamiento evolutivo es anterior a El origen de las especies: Progress: Its Law and Cause (1857) y los primeros volúmenes de su sistema, como First Principles. En 1864 acuñó en Principles of Biology la expresión «supervivencia del más apto» después de leer a Darwin, pero su evolución debía más a Lamarck y a Comte que a la selección natural, y sostenía la herencia de los caracteres adquiridos. En The Social Organism (1860) comparó la sociedad con un organismo vivo. Sus libros se vendieron masivamente: desde 1869 vivió de los beneficios de sus obras y de sus colaboraciones periodísticas, y se calcula que en vida vendió más de un millón de ejemplares."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que el darwinismo social fue, antes que una ciencia, una doctrina económica de supremacía racial del imperio victoriano, anterior a la obra científica de Darwin. En su versión más radical, esa lectura añade que la teoría de Darwin habría servido para presentar la naturaleza como un mercado libre y disfrazar ideas de supremacía, en la línea de la eugenesia. Esta corriente se dice seguidora de Máximo Sandín."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra variante de esa lectura sostiene que Inglaterra, ya potencia económica en el siglo XIX, produjo una ciencia a la medida de su hegemonía: el darwinismo científico habría llegado nueve años después del darwinismo social y económico, y de aquel ambiente positivista habría nacido la eugenesia."
+      }
+     ]
+    },
+    {
+     "titulo": "Darwin y Galton: la teoría y su aplicación",
+     "cuando": "1859 – 1903",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Charles Darwin publicó El origen de las especies en 1859. Su relación con el darwinismo social es objeto de debate: algunas de sus páginas pueden leerse contra el individualismo agresivo y su temprana oposición a la esclavitud contradecía muchas de las afirmaciones de los darwinistas sociales sobre los pobres y los pueblos indígenas; en otras, en cambio, parecen favorecerlo. Él mismo hizo sitio a los instintos sociales, la simpatía y los sentimientos morales como producto de la evolución, y la mayoría de los estudiosos sostiene que el darwinismo social no es consecuencia necesaria de la biología evolutiva."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Francis Galton, primo de Darwin, desarrolló desde 1865 una teoría según la cual las capacidades mentales se heredan como los rasgos físicos. Sostuvo que las instituciones sociales permitían reproducirse más a los considerados inferiores y defendió que la reproducción de los más aptos debía ser consciente, lo que dio origen a la eugenesia. La historiografía lo incluye entre las figuras asociadas al darwinismo social, aunque su interés principal fue la herencia, la medición de capacidades y la eugenesia, no la selección natural. Ni Galton ni Darwin abogaron por políticas eugenésicas de restricción de la natalidad, según la Wikipedia inglesa."
+      }
+     ]
+    },
+    {
+     "titulo": "El nombre, el imperio y el dinero",
+     "cuando": "1877 – 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El término «darwinismo social» apareció por primera vez en 1877, en un artículo del economista irlandés Joseph Fisher sobre la historia de la tenencia de tierras en Irlanda, publicado en Transactions of the Royal Historical Society. Fisher lo usó para criticar la interpretación de las leyes Brehon que atribuía a los antiguos irlandeses una «tenencia» de la tierra ya evolucionada. A finales del siglo XIX el término adquirió una dimensión política y polémica y se empleó tanto para describir como para criticar la aplicación de ideas evolucionistas a la sociedad."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En la época del nuevo imperialismo, desde los años setenta, el darwinismo social sirvió para explicar y justificar la expansión colonial de las potencias europeas y la desaparición de los pueblos considerados más débiles; el sociólogo Benjamin Kidd lo formuló así en Social Evolution (1894). También se usó para legitimar el orden social dentro de los países. Se ha sostenido que la lógica de los capitanes de la industria estadounidenses, como John D. Rockefeller y Andrew Carnegie, debía mucho al darwinismo social. Rockefeller llegó a decir que el crecimiento de un gran negocio era «simplemente la supervivencia del más apto», ley de la naturaleza y de Dios."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El economista William Graham Sumner defendió en su panfleto de 1883 What Social Classes Owe to Each Other que las clases no se deben nada y que ayudar a los incompetentes acabaría multiplicando a los débiles. Sin embargo, la mayoría de los empresarios de la época rechazó esas implicaciones antipaternalistas: dieron millones para escuelas, universidades, hospitales, institutos de arte y parques. Andrew Carnegie, admirador de Spencer, fue el principal filántropo mundial entre 1890 y 1920 y un opositor del imperialismo. Otros autores señalan que los magnates apenas apoyaron las ideas del darwinismo social."
+      }
+     ]
+    },
+    {
+     "titulo": "Crisis, nazismo y descrédito",
+     "cuando": "1900 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El prestigio de Spencer cayó en picado después de 1900; en 1937 Talcott Parsons preguntaba «¿Quién lee hoy a Spencer?». El darwinismo social perdió influencia tras la Primera Guerra Mundial y quedó ampliamente desacreditado al terminar la Segunda, en parte por su asociación con el nazismo y el racismo científico, y en parte porque sus supuestos biológicos no tenían respaldo. En la Alemania nazi se ha señalado el peso de las ideas socialdarwinistas en la ideología del régimen, incluida la justificación de la guerra y de la eutanasia involuntaria de enfermos y discapacitados (Aktion T4); también se ha estudiado su influencia en los Jóvenes Turcos y en la violencia contra los armenios."
+      }
+     ]
+    },
+    {
+     "titulo": "La historiografía: ¿categoría o mito?",
+     "cuando": "1944 – 2004",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1944 el historiador estadounidense Richard Hofstadter relanzó el término en Social Darwinism in American Thought, dentro del esfuerzo ideológico contra el fascismo, para designar una ideología conservadora vinculada al trabajo duro, el orden social, la desigualdad y el racismo. Antes de él, según Eric Foner, el término se usaba rara vez; Hofstadter lo convirtió en abreviatura habitual de un complejo de ideas de finales del siglo XIX. En 1979 Robert C. Bannister propuso que el «darwinismo social» era en gran medida un mito historiográfico construido a posteriori, que agrupaba corrientes diversas e incluía ideas reformistas y progresistas. Michael R. Hodgson lo respaldó en parte: hasta los años cuarenta el uso académico era escaso y sobre todo crítico con las ideologías imperialistas o raciales."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El debate sigue abierto. Mike Hawkins distinguió entre una visión general de la sociedad inspirada en la evolución y las interpretaciones ideológicas que de ella se derivan; otros autores señalan que el término se usó sobre todo como categoría crítica. Richard Weikart, en cambio, sostiene que Darwin y Spencer extrapolaron sus teorías biológicas al terreno social y económico y que esas ideas influyeron en ideologías del siglo XX como el nazismo. En sentido contrario, Ernst Mayr consideró «darwinismo social» un nombre inapropiado y prefirió «spencerismo social», porque las teorías de Spencer precedieron a las de Darwin y contradecían la selección natural. La historiografía actual ve el término como una etiqueta retrospectiva aplicada a un conjunto heterogéneo de corrientes."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna de las wikipedias leídas confirma que Darwin construyera su teoría para justificar el libre mercado; la relación entre su obra y el darwinismo social se presenta como indirecta y discutida. Que la etiqueta designe una doctrina unificada tampoco se sostiene hoy: agrupa corrientes muy diversas y a menudo incompatibles."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Sigue discutiéndose cuánto debe el darwinismo social a Spencer y cuánto a Darwin, y si figuras como Malthus o Galton deben incluirse en el mismo saco; sus propuestas originales difieren entre sí. La ficha oficial cuenta ocho años entre Social Statics (1851) y El origen de las especies (1859); la afirmación de que el darwinismo científico llegó exactamente nueve años después del social es una lectura de parte que no encaja con esas fechas."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La ficha oficial menciona la financiación de la Eugenics Record Office por Mary Harriman, John D. Rockefeller y la Carnegie Institution, pero ninguna de las wikipedias leídas hoy trata ese punto; no se ha podido confirmar aquí."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -197858,17 +200845,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Antoine Béchamp",
       "url": "https://en.wikipedia.org/wiki/Antoine_B%C3%A9champ",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Antoine Béchamp",
       "url": "https://es.wikipedia.org/wiki/Antoine_B%C3%A9champ",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (fr): Antoine Béchamp",
       "url": "https://fr.wikipedia.org/wiki/Antoine_B%C3%A9champ",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Louis Pasteur",
@@ -197895,34 +200882,77 @@ window.CRONO = {
    "citas": [],
    "detalle": [
     {
+     "titulo": "Béchamp antes de las microzimas",
+     "cuando": "1816 – 1859",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pierre Jacques Antoine Béchamp nació en Bassing (Mosela) el 15 o 16 de octubre de 1816 —la edición francesa da el 15; las española e inglesa, el 16—, hijo de un molinero. Vivió en Bucarest de los siete a los dieciocho años y se formó en Estrasburgo, donde se doctoró en Ciencias en 1853 y en Medicina en 1856 y regentó una farmacia. En 1854 obtuvo la cátedra de Química de la Universidad de Estrasburgo, que antes había ocupado Louis Pasteur; en 1856 pasó a la Universidad de Montpellier.\n\nSus investigaciones químicas le dieron prestigio fuera de la microbiología. Desarrolló la reducción de Béchamp, un método barato para producir anilina que facilitó a William Henry Perkin la industria de los colorantes sintéticos, y en 1859 sintetizó el arsanilato de sodio, el primer medicamento orgánico arsenical, que él llamó atoxil. La edición francesa precisa que de la explotación industrial de su método para fabricar fucsina solo obtuvo, años después, una medalla de oro de la Sociedad Industrial de Mulhouse. Del atoxil derivaría Paul Ehrlich, con Sahachiro Hata, el Salvarsan en 1909."
+      }
+     ]
+    },
+    {
      "titulo": "De la fermentación a las microzimas",
-     "nivel": "hecho",
-     "texto": "En 1855 Antoine Béchamp experimentó con disoluciones de azúcar de caña y concluyó que el agua causaba su transformación. En 1858 cambió de conclusión: la fermentación dependía del crecimiento de mohos, que necesitaban aire. Se consideró el primero en mostrar el papel de los microorganismos; Pasteur trabajaba en lo mismo desde 1857 y la disputa por la prioridad duró toda su vida.\n\nEl nombre «microzymas» («pequeñas enzimas») aparece hacia 1866-1867. Los libros principales sobre ellas son «La teoría del microzima y la teoría celular» (1870), «Les microzymas» (1883) y «La sangre y su tercer elemento» (1886)."
+     "cuando": "1855 – 1867",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1855 Béchamp experimentó con disoluciones de azúcar de caña y creyó que era el agua la que las transformaba. En 1858 cambió de conclusión: la fermentación dependía del desarrollo de mohos, que necesitaban aire. Por entonces se le consideró el primero en mostrar el papel de los microorganismos en ese proceso; Pasteur trabajaba en lo mismo desde 1857, y la disputa por la prioridad duró toda la vida de Béchamp. En una memoria de 1858 sostuvo que la inversión del azúcar de caña sin levadura no se debía al simple contacto con el agua, sino a los mohos, y comparó su acción con la de la diastasa.\n\nEl nombre «microzymas» —«pequeñas enzimas»— aparece en sus comunicaciones a la Academia de Ciencias hacia 1866-1867. La exposición completa de su teoría está en Les Microzymas (1883); antes habían aparecido La teoría del microzima y la teoría celular (1870) y después La sangre y su tercer elemento (1886)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura defiende que ya en 1858 Béchamp halló que el agente de la fermentación no era la célula sino una partícula menor, bautizada microzima. Según esa misma lectura, tales partículas actuarían como ladrillos de las células, descomponiéndose y recomponiéndose conforme al medio, de tal modo que la célula no sería la unidad mínima de la vida."
+      }
+     ]
     },
     {
-     "titulo": "Qué eran, según Béchamp",
-     "nivel": "hecho",
-     "texto": "Béchamp sostuvo que las granulaciones que veía en los líquidos del cuerpo eran las unidades elementales de la vida. Producirían enzimas, formarían células y, en condiciones favorables, evolucionarían a bacterias, que seguirían viviendo después de morir la célula de la que salieron. Afirmaba además que la materia orgánica protegida de los gérmenes del aire se altera y fermenta porque lleva dentro los agentes de esa alteración.\n\nDe ahí se oponía a la teoría celular, porque la célula no sería la unidad mínima, y a la teoría de los gérmenes: negaba que una bacteria invadiera un animal sano, y atribuía la enfermedad a las condiciones que desestabilizan las microzimas propias. El artículo francés sitúa esta tesis dentro de la generación espontánea, porque el organismo sería quien crea las bacterias."
+     "titulo": "Qué eran y qué explicaban las microzimas",
+     "cuando": "1870 – 1886",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Béchamp sostuvo que las granulaciones que observaba en los líquidos biológicos eran las unidades elementales de la vida. Las llamó microzymas y les atribuyó la producción de enzimas y la formación de células; en condiciones favorables podrían evolucionar a bacterias, que seguirían viviendo después de morir la célula de la que salieron. Sostenía además que la materia orgánica protegida de los gérmenes del aire se altera y fermenta porque lleva dentro los agentes de su alteración.\n\nDe ahí su doble oposición a la teoría celular y a la teoría de los gérmenes: si las microzimas eran la unidad mínima, la célula no lo era; y si las bacterias brotaban del propio organismo, negaba que una bacteria invadiera a un animal sano y atribuía la enfermedad a condiciones desfavorables del huésped y del ambiente que desestabilizaban sus propias microzimas y descomponían el tejido. El artículo francés inscribe esa tesis en la generación espontánea, porque sería el organismo quien crea las bacterias. La edición inglesa añade que, aunque la ciencia actual rechaza las granulaciones como unidades vivas, el interés de Béchamp por la influencia del «terreno» en la enfermedad conecta con investigaciones emergentes sobre el microbioma."
+      }
+     ]
     },
     {
-     "titulo": "La «zimasa» y Buchner",
-     "nivel": "hecho",
-     "texto": "El químico alemán Buchner mostró en 1897 la fermentación alcohólica sin levadura viva con un extracto que llamó zimasa. El artículo español presenta a Béchamp como descubridor de la zimasa que Buchner aisló treinta años después, y algunos autores, como Philippe Decourt y Milton Wainwright, concluyen o parecen concluir que Buchner se llevó una gloria ajena.\n\nEl francés lo discute: lo que Béchamp llamó zimasa era la invertasa, que desdobla el azúcar de caña, y el propio Béchamp escribió que podía dejarla con azúcar cuanto tiempo se quisiera sin que se formara alcohol."
+     "titulo": "Recepción, pleito con Pasteur y muerte",
+     "cuando": "1876 – 1908",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las tesis de Béchamp fueron siempre muy minoritarias entre los científicos. En 1876 fue nombrado primer decano de la facultad libre de Medicina de Lille, donde sus trabajos chocaron con la hostilidad de las autoridades eclesiásticas; a partir de 1881 sus enfrentamientos con Pasteur —sobre la prioridad en la fermentación, luego sobre la pebrina de los gusanos de seda y por fin sobre la teoría microbiana de la enfermedad— le obligaron a dejar el puesto en 1888, según la edición francesa; la inglesa y la española dicen que se retiró en 1886. Su hijo Joseph también participó en sus investigaciones.\n\nBéchamp acusó a Pasteur de plagio; sus defensores posteriores acusan también a la Academia de Ciencias francesa de haberlo silenciado y se apoyan en obras como Béchamp o Pasteur, de Ethel Douglas Hume (1920). Después de dejar Lille regentó brevemente una farmacia con su hijo y se instaló en París, donde Charles Friedel le facilitó un pequeño laboratorio en la Sorbona que utilizó hasta 1899. Murió en París el 15 de abril de 1908, a los 91 años; su obra se había apagado y dominaba la versión de Pasteur. El obituario del British Medical Journal recordó que su nombre estaba asociado a viejas controversias sobre prioridades que no aprovechaba recordar. Para K. L. Manchester, la acusación de plagio contra Pasteur es injustificada."
+      }
+     ]
     },
     {
-     "titulo": "Cómo se recibieron",
-     "nivel": "hecho",
-     "texto": "Las tesis fueron siempre muy minoritarias y la biología actual no reconoce las microzimas. Jules Tissot, profesor de fisiología en el Museo de Historia Natural de París, creyó confirmarlas con fotografías de células. Fundó en 1948 la liga «Santé et Liberté», que en 1954 se fusionó con una asociación de padres de víctimas de la vacunación en una liga contra la vacunación obligatoria; la liga cambió de nombre en 1964 y se escindió en 1992.\n\nHoy las mantienen pequeños grupos de medicina alternativa, de microscopía en campo oscuro y de oposición a las vacunas. Algunos acusan a Pasteur de plagiar y silenciar a Béchamp; K. L. Manchester considera injustificada la acusación de plagio. El propio Béchamp la formuló en vida."
+     "titulo": "La zimasa y el pleito con Buchner",
+     "cuando": "1897 – 1984",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1897 el químico alemán Buchner mostró que podía producir fermentación alcohólica sin levadura viva mediante un extracto enzimático que llamó zimasa; según la edición francesa, lo logró con ayuda de kieselgur y una prensa hidráulica. La edición española presenta a Béchamp como descubridor de la zimasa que Buchner aisló treinta años después, y autores como Philippe Decourt y Milton Wainwright concluyen o parecen concluir que Buchner se apropió de una gloria ajena.\n\nEl artículo francés discute esa acusación. Lo que Béchamp llamó zimasa era la invertasa, la enzima que desdobla la sacarosa, y él mismo escribió que podía dejarla en contacto con el azúcar todo el tiempo que quisiera sin que se formara alcohol. La zimasa de Buchner es otro complejo enzimático; el mismo nombre designó, pues, cosas distintas, y Buchner consiguió lo que Béchamp no había logrado."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Artur Sala, en 1858 Béchamp descubrió que la fermentación la produce una partícula más pequeña que la célula, la microzima; esas partículas serían los ladrillos de las células, capaces de deshacerse y rehacerse según el entorno, y la célula no sería la unidad mínima de la vida."
+     "titulo": "De Tissot a las ligas antivacunas",
+     "cuando": "1948 – 1992",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El fisiólogo Jules Tissot (1870-1950), profesor del Museo Nacional de Historia Natural de París, creyó confirmar las microzimas con fotografías de alta precisión de células vegetales y animales. Fundó en 1948 la liga «Santé et Liberté», que en 1954 se fusionó con una asociación de padres de víctimas de la vacunación para dar la Liga Nacional contra la Obligación de las Vacunaciones. La liga cambió de nombre en 1964 —pasó a llamarse Liga Nacional por la Libertad de las Vacunaciones— y sufrió una escisión en 1992, con la creación de la Asociación Libertad Información Salud.\n\nEl movimiento reunió a partidarios de la medicina natural, el ayuno, el vegetarianismo y la pedagogía Freinet, y el artículo francés subraya que esas teorías sirvieron para legitimar a posteriori un rechazo cultural a la vacuna, no que lo originaran. La biología actual no reconoce las microzimas; las mantienen pequeños grupos de medicina alternativa, de microscopía de campo oscuro y de oposición a las vacunas, algunos de ellos defensores de teorías alternativas del cáncer."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La fecha de 1858 que da Sala coincide con el cambio de conclusión de Béchamp sobre los mohos; el nombre de microzima es posterior según lo leído. Que hubiera granulaciones visibles al microscopio no prueba lo que Béchamp les atribuía.\n\nPara zanjar lo de la zimasa habría que leer la memoria original de Béchamp. Es una hipótesis de trabajo de Nexus, no un dato."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que Béchamp descubriera en 1858 que la fermentación la produce una microzima es una atribución que no encaja del todo con las fuentes: la ficha y los artículos sitúan en 1858 su cambio de idea sobre los mohos, retrasan el nombre de «microzymas» hasta 1866-1867 y la exposición completa hasta 1883, después de la primera formulación de 1870. Que se vean granulaciones al microscopio no prueba que fueran unidades elementales de la vida ni que formaran células y bacterias; la biología moderna rechaza esa interpretación.\n\nPara zanjar si Buchner se apropió del mérito de Béchamp habría que leer la memoria original de Béchamp sobre la zimasa: las fuentes resumidas apuntan a que ambos llamaron zimasa a cosas diferentes (invertasa frente al complejo que fermenta el azúcar en alcohol). La acusación de plagio contra Pasteur queda también como disputa histórica; el artículo inglés recoge que se apoya en obras posteriores, como la de Ethel Douglas Hume (1920), y que autores como Manchester la consideran injustificada."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
