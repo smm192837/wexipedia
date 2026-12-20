@@ -4577,6 +4577,24 @@ window.CRONO = {
      "referencia": "Canal «Saliendo De La Caverna».",
      "resumen": "Pit, en solitario, sobre Gladio en España, siguiendo sobre todo a Grimaldos y a Ganser. Según Pit: la CIA controló la inteligencia española; neofascistas italianos se refugiaron en España y actuaron en Montejurra, El Papus y Atocha; hubo un campo de entrenamiento en Gran Canaria; Carrero era el enlace con la red; y la Transición se hizo a condición de mantener bases y entrar en la OTAN. Admite que mucho es especulación.",
      "estado": "procesada"
+    },
+    {
+     "id": "gladio-en-espana-2-saliendo-caverna",
+     "titulo": "GLADIO en España: CIA, militares y la tutela de la transición (parte 2)",
+     "tipo": "video",
+     "duracion": "14 min",
+     "referencia": "Canal «Saliendo De La Caverna».",
+     "resumen": "Pit sostiene que la CIA tuteló la Transición: Walters tanteó a Franco, el Opus Dei sostuvo a Juan Carlos, el SECED preparó las operaciones Lucero, Diana y Tránsito, el 23-F fue una operación encubierta y el Sáhara se cedió por interés de EE. UU.",
+     "estado": "procesada"
+    },
+    {
+     "id": "gladio-en-espana-3-saliendo-caverna",
+     "titulo": "GLADIO en España: la socialdemocra-CIA (parte 3)",
+     "tipo": "video",
+     "duracion": "34 min",
+     "referencia": "Canal «Saliendo De La Caverna».",
+     "resumen": "Pit sostiene que el sistema de partidos se diseñó desde fuera: CIA y socialdemocracia alemana levantaron el PSOE de González en Suresnes, Alianza Popular nació como derecha atlantista y las élites del franquismo cambiaron política por negocios.",
+     "estado": "procesada"
     }
    ]
   },
@@ -9578,6 +9596,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=1980s",
      "contradice": [],
      "resumen": "Según Pit, Carrero era el enlace con la CIA y con Gladio y el obstáculo entre Franco y Juan Carlos, por lo que su muerte no le parece casual."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-2-saliendo-caverna",
+     "ubicacion": "4:39",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, Carrero, a quien sitúa en el Opus Dei, no se opuso a que la inteligencia de EE. UU. interviniera en la creación de los servicios españoles."
     }
    ],
    "oficial": {
@@ -35662,6 +35688,89 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "congreso-de-suresnes-1974",
+   "tipo": "hecho",
+   "titulo": "El congreso de Suresnes del PSOE (1974)",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1974,
+    "texto": "11 a 13 de octubre de 1974",
+    "fuente": "oficial"
+   },
+   "resumen": "El PSOE elige secretario general a Felipe González en Francia.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-3-saliendo-caverna",
+     "ubicacion": "16:24",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, fue la refundación del PSOE bajo control de la CIA y de la socialdemocracia alemana, rompiendo con la línea de Llopis."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-3-saliendo-caverna",
+     "ubicacion": "18:21",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, el régimen dio pasaportes para asistir y estaba al tanto a través del SECED."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-3-saliendo-caverna",
+     "ubicacion": "25:00",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, después entró dinero de Alemania y EE. UU. al sector de González y no al de Llopis."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-3-saliendo-caverna",
+     "ubicacion": "32:31",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, la socialdemocracia alemana y sindicatos de EE. UU. financiaron después a UGT para restar fuerza a CCOO."
+    }
+   ],
+   "oficial": {
+    "resumen": "Último congreso del PSOE en el exilio, en Suresnes, del 11 al 13 de octubre de 1974. El sector del interior desplazó al de Rodolfo Llopis, que formó el PSOE «histórico», y Felipe González, «Isidoro», fue elegido secretario general. El apoyo del SPD y de la Fundación Friedrich Ebert al PSOE en esos años está documentado; en lo consultado no aparece que la CIA controlara el congreso ni que hubiera escolta del SECED.",
+    "fuentes": [
+     {
+      "titulo": "La Moncloa: biografía de Felipe González",
+      "url": "https://www.lamoncloa.gob.es/presidente/presidentes/paginas/gonzalezmarquez_bio.aspx",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Contemporary European History: la Fundación Friedrich Ebert y los socialistas españoles (A. Muñoz Sánchez)",
+      "url": "https://www.cambridge.org/core/product/91D1ED6CEACB870D4896665F1AE1BECC",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "felipe-gonzalez",
+     "nota": "Elegido secretario general."
+    },
+    {
+     "id": "seced-cesid-servicios-secretos-1972",
+     "nota": "Según Pit."
+    },
+    {
+     "id": "internacional-socialista-1951",
+     "nota": "Socialdemocracia europea."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
+  },
+  {
    "id": "congreso-de-viena-1814",
    "tipo": "hecho",
    "titulo": "El Congreso de Viena (1814-1815)",
@@ -38134,7 +38243,16 @@ window.CRONO = {
     "texto": "6 de diciembre de 1978"
    },
    "resumen": "Norma suprema que culminó la transición a la democracia en España tras la muerte de Franco.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-3-saliendo-caverna",
+     "ubicacion": "1:27",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, con ella se asentó un sistema de partidos diseñado como en el resto de la Europa de la OTAN."
+    }
+   ],
    "oficial": {
     "resumen": "Las Cortes la aprobaron el 31 de octubre de 1978, se ratificó en referéndum el 6 de diciembre, la sancionó Juan Carlos I el 27 y entró en vigor el 29. Define un Estado social y democrático de derecho, con soberanía nacional y monarquía parlamentaria.",
     "fuentes": [
@@ -38170,7 +38288,6 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
-   "solo_oficial": true,
    "detalle": [
     {
      "titulo": "Transición",
@@ -48654,7 +48771,16 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Primeras elecciones libres desde 1936: gana la UCD de Suárez.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-3-saliendo-caverna",
+     "ubicacion": "1:27",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, el sistema de partidos español siguió el diseño de la OTAN: dos grandes opciones moderadas y sin extremos."
+    }
+   ],
    "oficial": {
     "resumen": "Elecciones del 15 de junio de 1977, convocadas por Adolfo Suárez, las primeras libres desde febrero de 1936 y tras la dictadura. Ganó la Unión de Centro Democrático de Suárez, a pocos escaños de la mayoría absoluta; el PSOE de Felipe González quedó segundo con casi 120 escaños; el PCE de Carrillo, tercero con 20, y la Alianza Popular de Fraga sacó 16. Esas Cortes aprobaron la Constitución de 1978.",
     "fuentes": [
@@ -48690,7 +48816,6 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
-   "solo_oficial": true,
    "detalle": [
     {
      "titulo": "Qué queda abierto",
@@ -58901,7 +59026,24 @@ window.CRONO = {
     "texto": "23 de febrero de 1981"
    },
    "resumen": "Golpe de Estado fallido de algunos mandos militares españoles, con el asalto al Congreso.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-2-saliendo-caverna",
+     "ubicacion": "7:48",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, el 23-F quiso aprovechar la investidura para crear un vacío de poder y activar un plan militar llamado Operación Diana."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-2-saliendo-caverna",
+     "ubicacion": "10:08",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, fue una operación encubierta en la que participaron personas ligadas a la CIA."
+    }
+   ],
    "oficial": {
     "resumen": "El 23 de febrero de 1981 guardias civiles al mando del teniente coronel Antonio Tejero asaltaron el Congreso durante la investidura de Leopoldo Calvo-Sotelo y secuestraron a diputados y gobierno. En Valencia, el capitán general Milans del Bosch sacó tropas y carros a la calle. De madrugada intervino el rey Juan Carlos I y el golpe fracasó.",
     "fuentes": [
@@ -58933,7 +59075,6 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
-   "solo_oficial": true,
    "detalle": [
     {
      "titulo": "En Valencia",
@@ -79902,6 +80043,69 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "marcha-verde-1975",
+   "tipo": "hecho",
+   "titulo": "La Marcha Verde y la entrega del Sáhara (1975)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1975,
+    "texto": "6 a 14 de noviembre de 1975",
+    "fuente": "oficial"
+   },
+   "resumen": "Marruecos marcha sobre el Sáhara español y España cede su administración.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-2-saliendo-caverna",
+     "ubicacion": "12:10",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, EE. UU. aprovechó la debilidad de España para favorecer a Marruecos como contrapeso, sin arriesgar sus bases."
+    }
+   ],
+   "oficial": {
+    "resumen": "Hasán II lanzó la Marcha Verde el 6 de noviembre de 1975, con Franco moribundo. Por el acuerdo tripartito de Madrid, del 14 de noviembre, España dejó la administración del Sáhara Occidental a Marruecos y Mauritania, sin que eso transfiriera la soberanía. El peso de Kissinger y de EE. UU. en la operación se discute.",
+    "fuentes": [
+     {
+      "titulo": "El Orden Mundial: firma del acuerdo tripartito de Madrid",
+      "url": "https://elordenmundial.com/hoy-en-la-historia/14-noviembre/14-de-noviembre-de-1975-firma-del-acuerdo-tripartito-de-madrid/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Público: la Marcha Verde",
+      "url": "https://www.publico.es/internacional/marcha-verde-historia-pacto-secreto-espana-marruecos.html",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "francisco-franco",
+     "nota": "En su agonía."
+    },
+    {
+     "id": "juan-carlos-i",
+     "nota": "Jefe del Estado en funciones."
+    },
+    {
+     "id": "henry-kissinger",
+     "nota": "Papel discutido."
+    },
+    {
+     "id": "pactos-de-madrid-1953",
+     "nota": "Las bases."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
+  },
+  {
    "id": "marianne-simbolo-republica",
    "tipo": "hecho",
    "titulo": "Marianne, símbolo de la República Francesa",
@@ -88898,6 +89102,81 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "operaciones-lucero-diana-transito",
+   "tipo": "hecho",
+   "titulo": "Los planes para la muerte de Franco: Lucero, Diana y Tránsito",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1974,
+    "texto": "1974-1975",
+    "fuente": "oficial"
+   },
+   "resumen": "Planes de los servicios de información y del Ejército para el relevo en la jefatura del Estado.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-2-saliendo-caverna",
+     "ubicacion": "6:57",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, la Operación Lucero se hizo bajo auspicio estadounidense para que nada se descontrolase al morir Franco."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-2-saliendo-caverna",
+     "ubicacion": "7:48",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, la Operación Diana preveía un vacío de poder y ponía límites para que los militares no se quedaran con el mando."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-2-saliendo-caverna",
+     "ubicacion": "9:32",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, la operación Tránsito (Alborada para la Casa del Rey) fijaba lo que Juan Carlos, los periodistas y algunos políticos debían decir en las primeras semanas."
+    }
+   ],
+   "oficial": {
+    "resumen": "La Operación Lucero fue un plan de contingencia del SECED para los primeros días sin Franco: Arias Navarro lo encargó en enero de 1974, ya muerto Carrero, y se ocupaba del entierro y de evitar un vacío de poder. En lo consultado no aparece que se hiciera bajo tutela estadounidense, ni nada sobre las operaciones Diana y Tránsito (o Alborada), que quedan sin comprobar.",
+    "fuentes": [
+     {
+      "titulo": "Público: el entierro de Franco, todo atado",
+      "url": "https://www.publico.es/politica/asi-entierro-franco-valle-caidos-atado-bien-atado.html",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "El Independiente: los servicios secretos y el entierro de Franco",
+      "url": "https://www.elindependiente.com/politica/2018/09/16/servicios-secretos-franco-valle-caidos/",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "seced-cesid-servicios-secretos-1972",
+     "nota": "Autor de Lucero."
+    },
+    {
+     "id": "francisco-franco",
+     "nota": "Su muerte."
+    },
+    {
+     "id": "juan-carlos-i",
+     "nota": "El relevo."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
+  },
+  {
    "id": "opus-dei",
    "tipo": "hecho",
    "titulo": "Opus Dei",
@@ -88953,6 +89232,30 @@ window.CRONO = {
      "resumen": "Cuenta que el Opus Dei intentó captarlo y sostiene que estas organizaciones sirven de cantera de élites y de tráfico de influencias hacia la administración y las empresas.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-2-saliendo-caverna",
+     "ubicacion": "3:02",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, el Opus Dei sostuvo la candidatura de Juan Carlos, hizo de intermediario con EE. UU. y sus tecnócratas controlaron la Transición."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-3-saliendo-caverna",
+     "ubicacion": "10:45",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, Fraga era muy próximo a la Obra."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-3-saliendo-caverna",
+     "ubicacion": "13:52",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, los tecnócratas de la Obra pasaron de ministros a empresarios de la democracia y siguieron mandando en la sombra."
     }
    ],
    "oficial": {
@@ -93415,7 +93718,16 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Partido comunista, clave en la oposición al franquismo; legalizado en 1977.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-3-saliendo-caverna",
+     "ubicacion": "2:31",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, el PCE siguió en los últimos años del franquismo una evolución muy trazada, hasta desobedecer a Moscú."
+    }
+   ],
    "oficial": {
     "resumen": "Partido comunista formado el 14 de noviembre de 1921 por la unión del Partido Comunista Español y el Partido Comunista Obrero Español. Destacó por su oposición clandestina al franquismo; fue legalizado el 9 de abril de 1977, tras la Ley para la Reforma Política del Gobierno de Suárez, y fue uno de los artífices de la Transición. Desde 1986 forma parte de Izquierda Unida.",
     "fuentes": [
@@ -93460,7 +93772,6 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
-   "solo_oficial": true,
    "detalle": [
     {
      "titulo": "Qué queda abierto",
@@ -104021,7 +104332,16 @@ window.CRONO = {
     "texto": "25 de abril de 1974"
    },
    "resumen": "Golpe militar en Portugal que acabó con la dictadura del Estado Nuevo y abrió el paso a la democracia.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-3-saliendo-caverna",
+     "ubicacion": "3:11",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, EE. UU. tuvo que actuar para reconducir Portugal y temía que la revolución se repitiera en España."
+    }
+   ],
    "oficial": {
     "resumen": "El 25 de abril de 1974 el Movimiento de las Fuerzas Armadas derribó la dictadura nacida del golpe militar de 1926 y organizada desde 1933 como Estado Nuevo. Un año después hubo las primeras elecciones libres y antes de acabar 1975 se había concedido la independencia a la mayor parte de las colonias.",
     "fuentes": [
@@ -104055,7 +104375,6 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
-   "solo_oficial": true,
    "detalle": [
     {
      "titulo": "Las colonias",
@@ -108840,6 +109159,22 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=1835s",
      "contradice": [],
      "resumen": "Señala que en 1990 se encargó al propio CESID investigar si España estuvo en Gladio."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-2-saliendo-caverna",
+     "ubicacion": "5:52",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit (parte 2), nació meses después de la visita de Walters y sus líneas de acción se fijaron con EE. UU.; lo considera una grave pérdida de soberanía."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-3-saliendo-caverna",
+     "ubicacion": "18:21",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, sus agentes escoltaron a Felipe González hasta el congreso de Suresnes."
     }
    ],
    "oficial": {
@@ -126325,6 +126660,22 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=1802s",
      "contradice": [],
      "resumen": "Según Pit, se resistió a entrar en la OTAN y por eso se volvieron contra él el rey, el ejército, la banca y la Iglesia."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-2-saliendo-caverna",
+     "ubicacion": "0:56",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, la transición que presidió Suárez estuvo tutelada por la CIA para que EE. UU. no perdiera sus bases."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-3-saliendo-caverna",
+     "ubicacion": "14:47",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, en el plan de la Transición tenía fecha de caducidad, pero el apoyo popular a UCD no estaba previsto."
     }
    ],
    "oficial": {
@@ -127807,6 +128158,80 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "alfonso-armada",
+   "tipo": "persona",
+   "titulo": "Alfonso Armada",
+   "carril": "politica-economia",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1920,
+    "hasta": 2013,
+    "fuente": "oficial"
+   },
+   "resumen": "General, preceptor de Juan Carlos I y condenado por el 23-F.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-2-saliendo-caverna",
+     "ubicacion": "3:02",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, fue el general monárquico que el Opus Dei puso junto a Juan Carlos."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-2-saliendo-caverna",
+     "ubicacion": "9:32",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, participó en la operación que guionizó las primeras semanas del reinado."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-2-saliendo-caverna",
+     "ubicacion": "10:08",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, era uno de los hombres ligados a la CIA en el 23-F, que considera una operación encubierta."
+    }
+   ],
+   "oficial": {
+    "resumen": "Alfonso Armada y Comyn (Madrid, 1920 – 2013) fue preceptor de Juan Carlos desde 1954, jefe de su secretaría y secretario general de la Casa del Rey hasta 1977. Por el 23-F el Tribunal Supremo le impuso en 1983 treinta años de prisión; fue indultado en diciembre de 1988. La biografía consultada no menciona ninguna relación con el Opus Dei.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Alfonso Armada",
+      "url": "https://es.wikipedia.org/wiki/Alfonso_Armada",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Alfonso Armada",
+      "url": "https://en.wikipedia.org/wiki/Alfonso_Armada",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "juan-carlos-i",
+     "nota": "Su preceptor."
+    },
+    {
+     "id": "golpe-del-23-f-1981",
+     "nota": "Condenado."
+    },
+    {
+     "id": "opus-dei",
+     "nota": "Vínculo que sostiene Pit."
+    }
+   ],
+   "estado": "aprobado",
    "vista": "politica"
   },
   {
@@ -141329,7 +141754,40 @@ window.CRONO = {
     "hasta": null
    },
    "resumen": "Presidente del Gobierno de 1982 a 1996, el mandato democrático más largo.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-3-saliendo-caverna",
+     "ubicacion": "16:24",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, con el nombre de Isidoro ascendió en Suresnes gracias a la inteligencia estadounidense."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-3-saliendo-caverna",
+     "ubicacion": "18:21",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, agentes del SECED lo escoltaron en coche hasta Suresnes."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-3-saliendo-caverna",
+     "ubicacion": "23:44",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, detenido en Sevilla, fue liberado sin cargos por orden superior."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-3-saliendo-caverna",
+     "ubicacion": "25:00",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, el SPD de Willy Brandt lo impulsó con dinero y la prensa lo lanzó como figura pública."
+    }
+   ],
    "oficial": {
     "resumen": "Felipe González (Sevilla, 5-3-1942), abogado y político, fue secretario general del PSOE de 1974 a 1997 y presidente del Gobierno de 1982 a 1996, el mandato más largo de un jefe de Gobierno democrático en España. Su etapa incluye la entrada en la CEE, el referéndum de la OTAN, la reconversión industrial, 1992 y, al final, los escándalos de corrupción y el caso GAL.",
     "fuentes": [
@@ -141377,7 +141835,6 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
-   "solo_oficial": true,
    "detalle": [
     {
      "titulo": "Ascenso",
@@ -143950,6 +144407,22 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=HuhndZUq20Q&t=6866s",
      "resumen": "Según el autor, Franco, que debía su victoria a Hitler y Mussolini, convirtió España en bastión del espionaje alemán y protegió a Skorzeny.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-2-saliendo-caverna",
+     "ubicacion": "1:34",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, a Walters le aseguró en 1971 que lo tenía todo atado, y le interesaba dejar un país estable y asegurar a los suyos."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-3-saliendo-caverna",
+     "ubicacion": "13:52",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, las familias enriquecidas con su régimen dejaron la primera fila a cambio de seguir haciendo negocios."
     }
    ],
    "oficial": {
@@ -157783,7 +158256,16 @@ window.CRONO = {
     "hasta": null
    },
    "resumen": "Presidente del Gobierno de 1996 a 2004 con el Partido Popular.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-3-saliendo-caverna",
+     "ubicacion": "12:55",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, su derecha atlantista viene de una Alianza Popular creada para servir a los intereses de EE. UU."
+    }
+   ],
    "oficial": {
     "resumen": "José María Aznar (Madrid, 25-2-1953) fue presidente del Gobierno de 1996 a 2004 y presidente del Partido Popular de 1990 a 2004. Inspector de Hacienda, fue presidente de Castilla y León (1987-1989) y jefe de la oposición; sufrió un atentado de ETA en 1995. En 1996 gobernó con el apoyo de CiU (Pacto del Majestic), PNV y Coalición Canaria.",
     "fuentes": [
@@ -157815,7 +158297,6 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
-   "solo_oficial": true,
    "detalle": [
     {
      "titulo": "Origen",
@@ -158253,6 +158734,38 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=PKmCzXCZrFM&t=749s",
      "resumen": "Pasó parte de su infancia en el palacio Torlonia de Roma, donde vivían su tía la infanta Beatriz y Alessandro Torlonia.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-2-saliendo-caverna",
+     "ubicacion": "2:24",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, EE. UU. lo eligió porque era fácil de controlar (por el dinero y las mujeres) y sabía que solo reinaría siendo sumiso."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-2-saliendo-caverna",
+     "ubicacion": "3:02",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, el Opus Dei presionó a Franco para nombrarlo sucesor y colocó a su lado a Armada."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-2-saliendo-caverna",
+     "ubicacion": "9:32",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, sus primeras semanas como rey estaban planificadas al detalle, discursos incluidos."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-3-saliendo-caverna",
+     "ubicacion": "8:02",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, los medios cerraron el paso a toda derecha que no fuera monárquica: el rey era la piedra angular del sistema."
     }
    ],
    "oficial": {
@@ -164661,6 +165174,72 @@ window.CRONO = {
      "texto": "Su muerte en Montauban y la persecución en el exilio no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
+   "vista": "politica"
+  },
+  {
+   "id": "manuel-fraga",
+   "tipo": "persona",
+   "titulo": "Manuel Fraga",
+   "carril": "politica-economia",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1922,
+    "hasta": 2012,
+    "fuente": "oficial"
+   },
+   "resumen": "Ministro de Franco y fundador de Alianza Popular.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-3-saliendo-caverna",
+     "ubicacion": "10:45",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, sabía que solo con apoyo de EE. UU. podía triunfar una derecha en España; lo presenta como muy próximo al Opus Dei."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-3-saliendo-caverna",
+     "ubicacion": "12:55",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, Alianza Popular se creó para servir a los intereses del aparato de inteligencia de EE. UU."
+    }
+   ],
+   "oficial": {
+    "resumen": "Manuel Fraga Iribarne (Villalba, 1922 – Madrid, 2012) fue ministro de Información y Turismo de 1962 a 1969, fundó Alianza Popular en la Transición, fue ponente de la Constitución de 1978 y refundó el partido como Partido Popular en 1989. Cayó en 1969 en el choque abierto por el caso Matesa; las fuentes consultadas no confirman que fuera próximo al Opus Dei.",
+    "fuentes": [
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Manuel Fraga",
+      "url": "https://dbe.rah.es/biografias/9843/manuel-fraga-iribarne",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Manuel Fraga",
+      "url": "https://en.wikipedia.org/wiki/Manuel_Fraga",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "incidente-de-palomares-1966",
+     "nota": "Era ministro."
+    },
+    {
+     "id": "jose-maria-aznar",
+     "nota": "Su sucesor en el partido."
+    },
+    {
+     "id": "constitucion-espanola-de-1978",
+     "nota": "Ponente."
+    }
+   ],
+   "estado": "aprobado",
    "vista": "politica"
   },
   {
@@ -177812,6 +178391,77 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "santiago-carrillo",
+   "tipo": "persona",
+   "titulo": "Santiago Carrillo",
+   "carril": "politica-economia",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1915,
+    "hasta": 2012,
+    "fuente": "oficial"
+   },
+   "resumen": "Secretario general del Partido Comunista de España (1960-1982).",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-3-saliendo-caverna",
+     "ubicacion": "2:31",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, con él el PCE llegó a desobedecer las órdenes de Moscú."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-3-saliendo-caverna",
+     "ubicacion": "8:51",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, los servicios secretos de Franco lo trajeron del exilio por medio del jesuita José María de Llanos."
+    }
+   ],
+   "oficial": {
+    "resumen": "Santiago Carrillo (Gijón, 1915 – Madrid, 2012) dirigió el PCE y lo llevó al eurocomunismo. Volvió a España de forma clandestina en 1976, fue detenido y liberado, y el PCE se legalizó el 9 de abril de 1977. Las fuentes consultadas no dicen que lo trajeran los servicios secretos; el jesuita Llanos estuvo cerca de CCOO y del PCE.",
+    "fuentes": [
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Santiago Carrillo",
+      "url": "https://dbe.rah.es/biografias/10917/santiago-carrillo-solares",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Santiago Carrillo",
+      "url": "https://en.wikipedia.org/wiki/Santiago_Carrillo",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): José María de Llanos",
+      "url": "https://dbe.rah.es/biografias/12178/jose-maria-de-llanos-pastor",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "partido-comunista-de-espana",
+     "nota": "Su secretario general."
+    },
+    {
+     "id": "adolfo-suarez",
+     "nota": "Negocia la legalización."
+    },
+    {
+     "id": "elecciones-generales-1977",
+     "nota": "Candidato."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
+  },
+  {
    "id": "santorio-santorio",
    "tipo": "persona",
    "titulo": "Santorio Santorio",
@@ -180869,6 +181519,80 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "vernon-walters",
+   "tipo": "persona",
+   "titulo": "Vernon Walters",
+   "carril": "politica-economia",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1917,
+    "hasta": 2002,
+    "fuente": "oficial"
+   },
+   "resumen": "General y diplomático estadounidense, subdirector de la CIA (1972-1976).",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-2-saliendo-caverna",
+     "ubicacion": "1:34",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, en 1971 tanteó a Franco sobre su sucesión: EE. UU. quería un hombre fuerte, controlable y con apoyo militar."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-2-saliendo-caverna",
+     "ubicacion": "4:39",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, coordinó con Carrero la información sobre lo que pasaría al morir Franco."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-3-saliendo-caverna",
+     "ubicacion": "3:11",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, expresó a Franco su preocupación por Portugal, y Franco le quitó importancia."
+    }
+   ],
+   "oficial": {
+    "resumen": "Vernon A. Walters (Nueva York, 1917 – Florida, 2002) fue agregado militar en París, subdirector de la CIA de 1972 a 1976 (director en funciones unas semanas en 1973, no director) y embajador en la ONU. Nixon lo envió a sondear a Franco sobre el futuro de España; el encuentro se fecha en febrero de 1971 y lo que se sabe de la respuesta viene sobre todo de sus recuerdos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Vernon A. Walters",
+      "url": "https://en.wikipedia.org/wiki/Vernon_A._Walters",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Office of the Historian: FRUS 1969-76, vol. XLI, d304",
+      "url": "https://history.state.gov/historicaldocuments/frus1969-76v41/d304",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "francisco-franco",
+     "nota": "Se entrevista con él."
+    },
+    {
+     "id": "juan-carlos-i",
+     "nota": "Sucesión."
+    },
+    {
+     "id": "seced-cesid-servicios-secretos-1972",
+     "nota": "Según Pit."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
   },
   {
    "id": "victor-manuel-ii",
