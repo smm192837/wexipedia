@@ -6011,6 +6011,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): UNHCR",
       "url": "https://en.wikipedia.org/wiki/UNHCR",
       "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "Wikipedia (en): United Nations High Commissioner for Refugees",
+      "url": "https://en.wikipedia.org/wiki/United_Nations_High_Commissioner_for_Refugees",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -6025,23 +6030,72 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "La Sociedad de Naciones nombró en 1922 a Fridtjof Nansen alto comisionado para los refugiados; de 1943 a 1949 actuó la agencia de socorro de los aliados, y después una organización internacional para los refugiados."
+     "cuando": "1921 – 1949",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Sociedad de Naciones creó en 1921 un alto comisionado para los refugiados y nombró a Fridtjof Nansen. En 1938 lo sustituyó otro alto comisionado. Tras la Segunda Guerra Mundial actuaron la agencia de socorro de los aliados (UNRRA, 1944) y, desde 1946, la Organización Internacional para los Refugiados."
+      }
+     ]
     },
     {
-     "titulo": "Creación y tarea",
-     "nivel": "hecho",
-     "texto": "La Asamblea General aprobó su estatuto el 14 de diciembre de 1950 y empezó el 1 de enero de 1951, con el encargo de reasentar a más de un millón de europeos sin hogar. Protege a refugiados y desplazados y busca soluciones; sede en Ginebra y más de 250 delegaciones."
+     "titulo": "Creación y primer encargo",
+     "cuando": "1949 – 1951",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Asamblea General acordó crear la oficina en diciembre de 1949 y aprobó su estatuto en 1950 (resolución 428). Empezó en enero de 1951 con un mandato previsto para tres años, porque muchos Estados no querían un organismo permanente. En 1951 se adoptó además la Convención sobre los Refugiados, centrada al principio en los europeos desplazados por la guerra. Tiene su sede en Ginebra."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Giuseppe Nocera lo cita, junto a la organización de migraciones, como el organismo de la ONU que controla lo referente a refugiados."
+     "titulo": "De Europa al mundo",
+     "cuando": "1956 – 1999",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Intervino en la crisis de Hungría de 1956, con los refugiados chinos en Hong Kong y con los argelinos huidos a Marruecos y Túnez. El Protocolo de 1967 quitó los límites de fecha y lugar de la convención. La descolonización africana llevó a finales de los sesenta dos tercios de su presupuesto a África. Recibió el Nobel de la Paz en 1954 y 1981."
+      }
+     ]
+    },
+    {
+     "titulo": "Dinero",
+     "cuando": "1951 – 2025",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El presupuesto anual pasó de 300 000 dólares en 1951 a 8600 millones en 2019. La mayor parte son aportaciones voluntarias de Estados; los principales donantes, Estados Unidos, la Unión Europea y Alemania. Según Reuters, Estados Unidos aportó en 2024 más de 2000 millones, cerca del 40 % de las donaciones. Los recortes de 2025 obligaron a suprimir unos 3500 puestos."
+      }
+     ]
+    },
+    {
+     "titulo": "Fallos",
+     "cuando": "2002 – 2003",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Un informe conjunto del ACNUR y Save the Children destapó la explotación sexual de niños refugiados en Liberia, Guinea y Sierra Leona por cooperantes y fuerzas de paz. El alto comisionado Ruud Lubbers fue criticado por negar y restar gravedad a lo hallado. La ONU aprobó en 2003 medidas contra estos abusos."
+      }
+     ]
+    },
+    {
+     "titulo": "Lectura crítica",
+     "cuando": "2021 – 2026",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Se sostiene que este organismo, junto con la organización de las migraciones, es la pieza de la ONU que controla todo lo relativo a los refugiados."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su origen responde a una crisis concreta de posguerra. La versión oficial trata como lectura de Nocera que sea una pieza de control, y en lo leído no se apoya."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Nació de una crisis concreta de posguerra y depende del dinero de unos pocos donantes. Que sea una pieza de control no se apoya en lo leído; un estudio de 2021 citado en el artículo apreció poco sesgo hacia los donantes en el reparto de fondos."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -8288,7 +8342,7 @@ window.CRONO = {
      {
       "titulo": "Teilhard Association (RU): Teilhard the Jesuit and Huxley the agnostic",
       "url": "https://www.teilhard.org.uk/?p=1260",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Introducción de J. Huxley a «The Phenomenon of Man» (1959)",
@@ -8304,6 +8358,16 @@ window.CRONO = {
       "titulo": "Encyclopedia.com: Teilhard de Chardin, Pierre",
       "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/teilhard-de-chardin-pierre",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): Julian Huxley",
+      "url": "https://en.wikipedia.org/wiki/Julian_Huxley",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Pierre Teilhard de Chardin",
+      "url": "https://en.wikipedia.org/wiki/Pierre_Teilhard_de_Chardin",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -8319,6 +8383,55 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Los dos hombres",
+     "cuando": "1881 – 1944",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pierre Teilhard de Chardin era un jesuita francés y paleontólogo. Julian Huxley (1887-1975), biólogo evolucionista británico, fue figura de la síntesis moderna de la evolución, secretario de la Sociedad Zoológica de Londres y defensor de la eugenesia. Los dos creían en la evolución, pero la interpretaban de forma distinta: Teilhard era cristiano y Huxley ateo."
+      }
+     ]
+    },
+    {
+     "titulo": "Cartas y encuentro",
+     "cuando": "hacia 1944 – 1955",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Empezaron a escribirse hacia 1944 y se conocieron en 1946, el año en que Huxley pasó a ser el primer director general de la UNESCO. Se admiraban, con diferencias en algunos puntos, y la amistad duró hasta la muerte de Teilhard en 1955. Huxley lo recordó como un hombre admirable del que estaba agradecido de haber sido colega y amigo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se cita una carta de Teilhard sobre un libro de Huxley cuyas ideas, según decía, coincidían con las suyas salvo en la cuestión de Dios."
+      }
+     ]
+    },
+    {
+     "titulo": "El prólogo y las reacciones",
+     "cuando": "1955 – 1959",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Huxley, que creía que la jerarquía católica y jesuita había tratado injustamente a Teilhard, ayudó a darlo a conocer al público de habla inglesa y prologó «El fenómeno humano» (edición inglesa de 1959), aunque admitía no poder seguirlo hasta el final. Sus amigos racionalistas lo atacaron con dureza por ello. El paleontólogo George Gaylord Simpson, amigo de Teilhard, rechazó su teoría y no entendía el apoyo público de Huxley."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se afirma además que Teilhard escribió un libro en homenaje a Thomas H. Huxley, abuelo de Julian, y que este correspondió prologando su obra principal."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La correspondencia, el encuentro y el prólogo están documentados. No se ha comprobado la carta sobre el libro de Huxley ni el homenaje a Thomas Huxley. Ninguna fuente leída muestra que la amistad tuviera un plan común más allá del interés por la evolución humana."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -15332,12 +15445,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Banco Mundial",
       "url": "https://es.wikipedia.org/wiki/Banco_Mundial",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Conferencia de Bretton Woods",
       "url": "https://es.wikipedia.org/wiki/Conferencia_de_Bretton_Woods",
       "consultado": "2026-11-25"
+     },
+     {
+      "titulo": "Wikipedia (en): World Bank",
+      "url": "https://en.wikipedia.org/wiki/World_Bank",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Eugene Meyer (financier)",
+      "url": "https://en.wikipedia.org/wiki/Eugene_Meyer_(financier)",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -15351,19 +15474,61 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Cómo nació y qué es",
-     "nivel": "hecho",
-     "texto": "El Banco Mundial es una organización multinacional especializada en finanzas y asistencia, con sede en Washington D. C. y 189 países miembros. Su propósito declarado es reducir la pobreza con préstamos de bajo interés, créditos sin intereses y apoyo económico a las naciones en desarrollo. Se creó en julio de 1944 como parte de los acuerdos de Bretton Woods, con el nombre de Banco Internacional de Reconstrucción y Fomento (BIRF), hoy parte del Grupo del Banco Mundial.\n\nSu misión original, según la conferencia, era acelerar la reconstrucción de la posguerra, ayudar a la estabilidad política y fomentar la paz, mediante programas de reconstrucción y desarrollo."
+     "titulo": "Creación en Bretton Woods",
+     "cuando": "julio de 1944",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Banco Mundial se concibió en la conferencia de Bretton Woods (1 al 22 de julio de 1944), junto con el Fondo Monetario Internacional. Aunque había muchos países, Estados Unidos y el Reino Unido dominaron las negociaciones. Su primera pieza, el Banco Internacional de Reconstrucción y Fomento, nació para ayudar a reconstruir la Europa de posguerra, y se creó formalmente en 1945. La sede se fijó en Washington: el secretario del Tesoro Fred Vinson descartó Nueva York para que las instituciones no quedaran marcadas como cosa de las finanzas internacionales."
+      }
+     ]
     },
     {
-     "titulo": "En el conjunto de Bretton Woods",
-     "nivel": "hecho",
-     "texto": "Los acuerdos de Bretton Woods proponían tres organismos: el FMI para el sistema monetario, el Banco Mundial para la reconstrucción y el desarrollo, y una Organización Internacional de Comercio que no llegó a existir porque el Senado de Estados Unidos no ratificó su carta, de La Habana en 1948; la OMC la sustituyó en 1995 como sucesora del GATT. La ficha de la conferencia da el contexto completo, incluida la disputa por el Banco de Pagos Internacionales."
+     "titulo": "Primeros presidentes y primer préstamo",
+     "cuando": "1946 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El primer presidente, de junio a diciembre de 1946, fue Eugene Meyer, banquero e inversor que se había hecho millonario en Wall Street, había presidido la Reserva Federal (1930-1933), comprado el Washington Post en 1933 y lo editaba desde entonces. El primer préstamo fue para Francia en 1947, bajo la presidencia de John McCloy: 250 millones de dólares, la mitad de lo pedido, con condiciones estrictas y vigilancia del uso del dinero; Francia fue preferida a Polonia y Chile."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se destaca como dato significativo que una misma persona pasara de gobernar la Reserva Federal y comprar un gran periódico de Washington a presidir el Banco Mundial."
+      }
+     ]
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La ficha no tiene autores registrados. Los hechos son el origen, la sede y la misión declarada. Qué resultados han tenido sus préstamos, a quién han beneficiado y qué condiciones han impuesto son cuestiones abiertas que esta ficha no documenta con fuente; quedan como tema abierto, no como dato."
+     "titulo": "Quién manda y de dónde sale el dinero",
+     "cuando": "1945 en adelante",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cada institución del grupo pertenece a los Estados miembros y los votos son proporcionales al capital suscrito. Estados Unidos es el mayor accionista, con alrededor del 16 % de los votos, lo que le da capacidad de veto, y por acuerdo tácito con Europa el presidente ha sido siempre un candidato estadounidense. La mayor parte del dinero que presta no viene de las cuotas, sino de bonos que vende en los mercados, respaldados en último término por los gobiernos."
+      }
+     ]
+    },
+    {
+     "titulo": "De la reconstrucción al ajuste",
+     "cuando": "1968 – años 1990",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con Robert McNamara, presidente desde 1968, el banco se orientó a la pobreza y captó capital en el mercado mundial de bonos; la deuda de los países en desarrollo creció con rapidez. En los años ochenta prestó para atender esa deuda a cambio de programas de ajuste estructural, a los que un informe de UNICEF atribuyó un deterioro de la salud, la nutrición y la educación de millones de niños. En los noventa impulsó con el FMI el llamado Consenso de Washington: desregulación, liberalización y privatización."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Sus críticos sostienen que lo dirigen unos pocos países ricos y que las condiciones de sus préstamos reflejan los intereses de esas potencias."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Está documentado quién tiene los votos y qué condiciones se han criticado. El balance de sus préstamos, a quién han beneficiado más y cuánto de la crisis de deuda se le puede atribuir sigue discutido; las fuentes leídas no lo cierran."
+      }
+     ]
     }
    ],
    "vista": "economia"
@@ -19946,7 +20111,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Wilhelm Reich",
       "url": "https://en.wikipedia.org/wiki/Wilhelm_Reich",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Orgone",
@@ -19988,39 +20153,61 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
+     "titulo": "Antecedentes: los biones",
+     "cuando": "1934 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1934 y 1939, en Oslo, Wilhelm Reich hizo sus experimentos con «biones», vesículas que obtenía de hierba, arena, hierro y tejido animal hervidos y calentados. El patólogo Leiv Kreyberg examinó una preparación y concluyó que las bacterias eran estafilococos corrientes llegados por el aire; el bacteriólogo Theodor Thjøtta opinó lo mismo. La prensa noruega hizo campaña contra Reich y en 1939 se marchó a Estados Unidos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una reseña de la obra del historiador James Strick sostiene que Reich había teorizado que el cáncer nacía dentro del cuerpo, a partir de biones de materia en desintegración, mucho antes de mirar tejido canceroso al microscopio."
+      }
+     ]
+    },
+    {
+     "titulo": "Del orgón a los enfermos",
+     "cuando": "1939 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Nueva York dijo haber descubierto una energía cósmica, el orgón. Desde 1940 construyó acumuladores, cajas de Faraday modificadas, y los probó en ratones con cáncer y después en personas, sin licencia para ejercer la medicina. En julio de 1941 escribió a sus seguidores que el orgón destruía tumores. El padre de una niña enferma lo denunció ante la Asociación Médica Americana."
+      }
+     ]
+    },
+    {
      "titulo": "El libro",
-     "nivel": "hecho",
-     "texto": "«La biopatía del cáncer» apareció en 1948 como segundo volumen de «El descubrimiento del orgón», cuyo primero era «La función del orgasmo». Hay traducción inglesa de 1973 y la alemana se titula «Der Krebs» (1974). Aquí no se ha leído el libro: lo que sigue viene de resúmenes de terceros."
+     "cuando": "1948",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "«La biopatía del cáncer» apareció en 1948 como segundo volumen de «El descubrimiento del orgón». Allí escribió que había encontrado «bacilos T» (de «Tod», muerte), menores, rojos y en forma de lanceta, en tejido canceroso en descomposición de un hospital, y que inyectados en ratones causaban inflamación y cáncer. Aquí no se ha leído el libro, solo resúmenes."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Según esa obra, cuando la energía orgónica disminuye en las células por la edad o una lesión, estas sufren una «degeneración biónica»; aparecen los bacilos T y su crecimiento desbordado causa la muerte. Hay quien la describe como una recopilación de artículos que destaca el crecimiento caótico de las células tumorales, comparable a un proceso entrópico, que conoce el efecto Warburg y que observa que las partículas diminutas podían actuar contra los tumores."
+      }
+     ]
     },
     {
-     "titulo": "Qué sostenía Reich",
-     "nivel": "tesis",
-     "texto": "Reich decía ver dos clases de biones: unos azules, que llamó PA, y otros menores, rojos y en forma de lanceta, los bacilos T (de «Tod», muerte). Escribió que había encontrado bacilos T en tejido canceroso en descomposición de un hospital y que, inyectados en ratones, causaban inflamación y cáncer.\n\nSu explicación era que, cuando la energía orgónica disminuye en las células por la edad o una lesión, estas se descomponen en biones; empiezan a formarse bacilos T y la muerte llega por su crecimiento desbordado. Para Reich, la falta o el bloqueo de orgón estaba en la raíz de muchas enfermedades, y del cáncer sobre todo."
-    },
-    {
-     "titulo": "Cómo llegó a la idea, según Strick",
-     "nivel": "tesis",
-     "texto": "Según la reseña de Matei Iagher sobre el libro de James Strick, Reich había teorizado que el cáncer era una enfermedad nacida dentro del cuerpo, a partir de biones de materia orgánica en desintegración, mucho antes de mirar tejido canceroso al microscopio. Después ideó experimentos para comprobarlo, algunos frustrados por su ruptura con uno de los principales especialistas en cáncer de Oslo."
-    },
-    {
-     "titulo": "De la teoría a los enfermos",
-     "nivel": "hecho",
-     "texto": "En Estados Unidos, Reich construyó desde 1940 acumuladores de orgón y los probó en ratones con cáncer. En julio de 1941 escribió a sus seguidores que el orgón destruía tumores. Sin licencia para ejercer la medicina en el país, empezó a probar las cajas en personas con cáncer y con esquizofrenia; el padre de una niña de ocho años enferma lo denunció ante la Asociación Médica Americana. La agencia de alimentos y medicamentos investigó desde 1947 las propiedades curativas que se atribuían al aparato, y en 1954 un juez prohibió su envío entre estados."
-    },
-    {
-     "titulo": "Qué dice la medicina",
-     "nivel": "hecho",
-     "texto": "No hay apoyo empírico para el orgón en medicina ni en física, y la comunidad científica lo considera pseudociencia. El orgón y su acumulador figuran en la lista de tratamientos del cáncer no probados o refutados de la Wikipedia, que recoge el juicio de Quackwatch: quienes han investigado las ideas de Reich no han hallado prueba alguna de que esa energía exista."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Artur Sala, el libro reúne artículos sobre el cáncer; en él Reich destaca el crecimiento caótico de las células tumorales, comparable a un crecimiento entrópico, conoce el efecto Warburg y observa que las diminutas partículas podían actuar contra los tejidos tumorales."
+     "titulo": "La justicia",
+     "cuando": "1947 – 1957",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1947, tras unos artículos de la periodista Mildred Brady, la agencia de alimentos y medicamentos (FDA) lo investigó y calificó el asunto de fraude de primera magnitud. Un juez prohibió enviar acumuladores y publicaciones entre estados; Reich fue condenado en 1956 a dos años por desacato, se destruyeron más de seis toneladas de sus publicaciones por orden judicial y murió en prisión en 1957."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo leído no consta que nadie reprodujera que los bacilos T causan cáncer. Inyectar a un ratón un preparado que puede llevar bacterias y ver inflamación o enfermedad no separa la causa sin controles que aquí no se conocen.\n\nQue Reich citara el efecto Warburg, como dice Sala, no se ha comprobado; y aun si lo citó, un hecho metabólico establecido no confirma la teoría del orgón. Faltan por leer el libro, incluido el capítulo II (donde está el experimento XX). Es una lectura de trabajo de Nexus, no un dato."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La comunidad científica considera pseudociencia la teoría del orgón. En lo leído no consta que nadie reprodujera que los bacilos T causan cáncer, ni se ha comprobado qué dice el libro sobre el efecto Warburg; aunque lo citara, eso no probaría el orgón."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -21203,7 +21390,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Bombardeo de Dresde",
       "url": "https://es.wikipedia.org/wiki/Bombardeo_de_Dresde",
-      "consultado": "2026-11-25"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Bombing of Dresden",
@@ -21213,65 +21400,67 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Winston Churchill",
       "url": "https://en.wikipedia.org/wiki/Winston_Churchill",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-20"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Qué fue y cuándo",
-     "nivel": "hecho",
-     "texto": "El bombardeo de Dresde fue una serie de ataques aéreos aliados sobre la ciudad alemana entre el 13 y el 15 de febrero de 1945, en los últimos meses de la Segunda Guerra Mundial. La RAF británica atacó de noche, en dos oleadas, y la aviación estadounidense de día, el 14 y el 15. La ciudad volvió a ser bombardeada el 2 de marzo y el 17 de abril de 1945.\n\nEl centro histórico ardió casi por completo en una tormenta de fuego. Las cifras de muertos fueron durante décadas un campo de batalla político; la comisión de historiadores encargada por el Ayuntamiento en 2005 concluyó en 2010 que fueron entre 18.000 y 25.000, con un mínimo documentado de 22.700."
+     "titulo": "La ciudad y la decisión",
+     "cuando": "1944 – febrero de 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dresde tenía 642.143 habitantes al empezar la guerra y en la primavera de 1944 era, con Breslau, de las últimas grandes ciudades alemanas sin bombardear. Era un centro industrial y de comunicaciones: un informe del alto mando del ejército alemán enumeraba 127 fábricas y talleres que lo abastecían, y en ellos se usó mano de obra forzada. En febrero de 1945 estaba además atestada con unos 200.000 refugiados que huían del avance soviético y miles de heridos.\n\nLos aliados buscaban un golpe decisivo. En enero la inteligencia británica reabrió la operación Thunderclap, archivada en agosto de 1944, y en Yalta (4-11 de febrero), a petición soviética, se acordaron ataques en el este para cortar comunicaciones y traslados de tropas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Churchill, primer ministro, impulsó en enero la campaña de bombardeo de zonas contra las ciudades del este para acortar la guerra: preguntó al ministro del Aire, Archibald Sinclair, qué planes había, y el encargo pasó al Estado Mayor del Aire y a Arthur Harris, jefe del Mando de Bombarderos. En lo leído no aparece una orden suya que nombre Dresde. Fue secretario de Estado para las Colonias, con responsabilidad sobre Palestina, en 1921-1922, no en 1945; entonces apoyó la inmigración judía como partidario del sionismo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura muy dura sostiene que Churchill ordenó el ataque incendiario contra una ciudad llena de civiles y sin interés estratégico cuando la guerra casi había acabado, con más de 100.000 muertos, y que por eso la versión oficial de la guerra la escribió un criminal supremacista y genocida. Añade, como agravante, su paso por la secretaría de las Colonias cuando muchos sionistas emigraban a Palestina al amparo de la Declaración Balfour."
+      }
+     ]
     },
     {
-     "titulo": "Por qué se eligió Dresde",
-     "nivel": "hecho",
-     "texto": "A principios de 1945 los aliados buscaban un golpe decisivo: los soviéticos habían llegado al Óder y preparaban el asalto a Berlín, y millones de refugiados huían del este hacia Alemania central. La RAF reabrió en enero la operación Thunderclap, que se había archivado en agosto de 1944, y Dresde, con Berlín, Chemnitz y Leipzig, quedó como objetivo de primer orden.\n\nEn la Conferencia de Yalta (4-11 de febrero), a petición soviética, se acordaron nuevos ataques aéreos en la zona oriental para cortar un nudo de comunicaciones y un centro productivo en la retaguardia del frente del Este, impedir la reubicación de tropas y evitar contraataques que frenasen el avance del Ejército Rojo."
+     "titulo": "Los ataques",
+     "cuando": "13 – 15 de febrero de 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La noche del 13, una primera oleada de 254 Lancaster marcó e incendió el centro; hacia la 01:23 llegó una segunda de 529 aparatos, que lanzó unas 650.000 bombas incendiarias sobre una ciudad ya en llamas. Los incendios se unieron en una tormenta de fuego. El 14 atacaron 316 B-17 estadounidenses y el 15 otros 211, con mala visibilidad y radar; parte de las bombas se dispersó. Ardieron el centro histórico y monumentos como la Frauenkirche, la Ópera Semper y el Zwinger. Hubo nuevos ataques el 2 de marzo y el 17 de abril. Buena parte de la producción quedó paralizada: en marzo solo seis fábricas podían seguir trabajando."
+      }
+     ]
     },
     {
-     "titulo": "La ciudad",
-     "nivel": "hecho",
-     "texto": "Dresde tenía 642.143 habitantes al empezar la guerra y era la séptima ciudad del país. En la primavera de 1944 era, con Breslau, la última gran ciudad alemana sin bombardeos: según la RAF, el área urbana más grande que aún no había sufrido las bombas. En febrero de 1945 estaba atestada con unos 200.000 refugiados y miles de soldados heridos.\n\nEra el tercer nudo ferroviario del Reich, con talleres de la Deutsche Reichsbahn, y albergaba 127 fábricas y talleres medianos o grandes que abastecían al ejército, según un informe del alto mando alemán; la USAF contaba al menos 110 empresas como «objetivo militar legítimo». Las zonas industriales de la periferia, sin embargo, no fueron bombardeadas: la mayor parte de la capacidad industrial quedó fuera del ataque."
+     "titulo": "La propaganda y las cifras",
+     "cuando": "febrero de 1945 – 2010",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 16 de febrero el ministerio de Goebbels publicó que Dresde no tenía industria militar y el 25 habló de 200.000 muertos, sin ningún recuento. La campaña caló en países neutrales y llegó a la Cámara de los Comunes. Durante la Guerra Fría la RDA sostuvo que no había ningún objetivo militar, y desde finales de los años noventa la extrema derecha usa la conmemoración y habla de un «holocausto» de las bombas. Una comisión de historiadores encargada por la ciudad fijó entre 18.000 y 25.000 muertos, con un mínimo documentado de 22.700 (2010)."
+      }
+     ]
     },
     {
-     "titulo": "La noche del 13 al 14",
-     "nivel": "hecho",
-     "texto": "La primera oleada despegó a las 17:20 del 13 de febrero: 254 Lancasters con 500 toneladas de explosivo y 375 de incendiario, guiados por pathfinders que marcaron el estadio Heinz-Steyer. A las 22:03 se iluminó el centro con bengalas de magnesio —los «árboles de Navidad»— y a las 22:14 cayó la primera bomba. En ocho minutos la RAF incendió unas tres cuartas partes de la Altstadt.\n\nA la 01:05 sonaron otra vez las alarmas y a la 01:23 llegó la segunda oleada, 529 Lancasters, que lanzaron 650.000 bombas incendiarias —1.500 toneladas— sobre una ciudad ya en llamas: el incendio se veía a 100 kilómetros y la columna de humo llegaba a 4.600 metros. Las dos oleadas, separadas por tres horas, buscaban que la segunda matase a los equipos de rescate. Los incendios se unieron en una tormenta de fuego que fundió el vidrio y el metal y succionó a personas y objetos."
+     "titulo": "El debate sobre su sentido",
+     "cuando": "1945 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ya en 1945 un despacho de Associated Press habló de bombardeo de terror y hubo malestar en el Reino Unido. El 28 de marzo Churchill se distanció por escrito: seguir destruyendo zonas residenciales iba contra los intereses británicos de posguerra; Harris respondió defendiendo su campaña. El historiador Max Hastings sostiene que hacia febrero de 1945 atacar ciudades alemanas ya casi no influía en el resultado. Unos ven un objetivo militar legítimo y otros un ataque contra civiles, e incluso un crimen de guerra, aunque entonces no había leyes específicas sobre la guerra aérea."
+      }
+     ]
     },
     {
-     "titulo": "El día 14 y el 15",
-     "nivel": "hecho",
-     "texto": "El 14 de febrero, de 12:17 a 12:31, 316 B-17 estadounidenses lanzaron 1.800 bombas explosivas y 136.800 incendiarias usando el radar H2X, con poca precisión: algunas naves bombardearon Brux, Pilsen y Praga, que recibió 153 toneladas. El 15 de febrero, entre 11:51 y 12:10, otros 211 B-17 lanzaron 460 toneladas.\n\nLa Frauenkirche, que había ardido, se desplomó a las 10:15 del 15 de febrero. También se destruyeron la Ópera Semper, el Palacio de Dresde, la Sophienkirche y el Zwinger. La ciudad volvió a ser atacada el 2 de marzo y el 17 de abril de 1945; este último ataque inutilizó definitivamente el tráfico ferroviario."
-    },
-    {
-     "titulo": "El balance material",
-     "nivel": "hecho",
-     "texto": "La Altstadt ardió casi entera y barrios como Seevorstadt, Johannstadt y el este de Südvorstadt quedaron en gran parte destrozados. De 222.000 viviendas, entre 60.000 y 75.000 quedaron totalmente destruidas hasta mayo de 1945, 18.000 gravemente dañadas y 81.000 con daños menores. El 70 % del tejido industrial quedó destruido, aunque los ataques nocturnos no apuntaban a las fábricas.\n\nLa circulación quedó paralizada: el 75 % de las catenarias destruidas, 1.100 cráteres contabilizados y todos los puentes sobre el Elba afectados. Solo seis fábricas de la ciudad podían seguir produciendo en marzo. El centro llegó a tener 4.000 habitantes."
-    },
-    {
-     "titulo": "Las víctimas y la guerra de cifras",
-     "nivel": "hecho",
-     "texto": "Las primeras cifras fueron propaganda: se habló de 100.000, 200.000, 275.000, 350.000-400.000 o incluso 500.000 muertos. El primer documento oficial con números concretos, un informe policial del 22 de marzo de 1945, daba 18.375 muertos, 2.212 heridos graves y 13.718 leves, y estimaba el total en «unos 25.000». El Tagesbefehl 47 citaba 20.204 cadáveres recuperados.\n\nDurante años circuló una versión de ese informe con un cero de más en todas las cifras; el original apareció en 1966 en el Archivo de Coblenza, y David Irving, que lo había usado, reconoció el error. En 2005 el Ayuntamiento encargó una comisión independiente a Rolf-Dieter Müller. En 2008-2010 concluyó que las víctimas fueron entre 18.000 y 25.000, con un mínimo documentado de 22.700 tras el hallazgo de nuevos papeles. La comisión descartó que hubiera cuerpos volatilizados: ni en febrero de 1945 se alcanzó la temperatura para hacer desaparecer un cadáver."
-    },
-    {
-     "titulo": "La propaganda de Goebbels",
-     "nivel": "hecho",
-     "texto": "El régimen nazi explotó el ataque. El 16 de febrero el Ministerio de Propaganda publicó que Dresde no tenía industria militar y era una ciudad cultural, y el 25 de febrero un panfleto con fotos de dos niños abrasados titulado «Dresde - Masacre de refugiados» afirmaba que habían muerto 200.000 personas. Frederick Taylor sostiene que el ministerio filtró a la prensa neutral extractos del informe oficial con un cero de más, 202.040.\n\nLa campaña funcionó: el parlamentario laborista Richard Stokes citó en la Cámara de los Comunes información de la agencia alemana de prensa y contribuyó al cambio de opinión británico sobre los bombardeos de ciudades. La manipulación de las cifras está, según Taylor, en el origen de parte de la indignación posterior."
-    },
-    {
-     "titulo": "Churchill y la orden",
-     "nivel": "hecho",
-     "texto": "El 25 de enero de 1945 Churchill preguntó al ministro del Aire, Archibald Sinclair, qué planes había contra Berlín y otras ciudades del este. El Estado Mayor del Aire propuso un gran ataque a Berlín y ataques a Dresde, Leipzig y Chemnitz. Churchill no quedó satisfecho con la respuesta y el día 26 exigió un plan; Sinclair se dirigió al Estado Mayor, que pidió a Arthur Harris, jefe del Mando de Bombarderos, atacar esas ciudades cuando el tiempo lo permitiera."
-    },
-    {
-     "titulo": "El debate",
-     "nivel": "hecho",
-     "texto": "La discusión sigue abierta entre quienes ven un objetivo militar legítimo —nudo ferroviario, industria de guerra, apoyo a la ofensiva soviética— y quienes lo consideran un bombardeo de terror contra civiles. En el Reino Unido la destrucción de Dresde fue la primera vez que la población cuestionó seriamente los métodos aliados; una nota de Associated Press habló de «bombardeos de terror» y el asunto llegó al Parlamento.\n\nChurchill se distanció de los area bombings: en el telegrama que envió a los jefes del Estado Mayor el 28 de marzo de 1945 dijo que seguir destruyendo zonas residenciales era contrario a los intereses británicos de posguerra. El mariscal de la RAF Arthur Harris le contestó defendiendo el bombardeo de ciudades."
-    },
-    {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Queda abierta la cifra exacta de muertos: la horquilla académica es 18.000-25.000, pero el registro civil de la época se perdió y las cifras de refugiados y soldados son imprecisas. También sigue el debate sobre la intención: cuánto pesó el objetivo militar y cuánto la voluntad de quebrar la moral, y qué sabían los mandos aliados de la presencia de refugiados.\n\nPara seguir el dinero y el poder harían falta los papeles de la RAF y del VIII Comando sobre la selección de blancos, las actas de Yalta y la correspondencia entre Churchill y Harris, que esta ficha resume de segunda mano. Tampoco se ha leído la bibliografía citada (Taylor, Hastings, Müller)."
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La horquilla académica de muertos es 18.000-25.000; la cifra de más de 100.000 no la sostiene la investigación. Sigue discutido cuánto pesó el objetivo militar y cuánto la voluntad de quebrar la moral. No se ha leído la bibliografía citada (Taylor, Hastings, Müller) ni los documentos de selección de blancos."
+      }
+     ]
     }
    ],
    "citas": [],
@@ -21316,7 +21505,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Bombardeos atómicos de Hiroshima y Nagasaki",
       "url": "https://es.wikipedia.org/wiki/Bombardeos_at%C3%B3micos_de_Hiroshima_y_Nagasaki",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Departamento de Energía de EE. UU. (OSTI), Manhattan Project: The Atomic Bombing of Hiroshima",
@@ -21340,14 +21529,67 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Las cifras",
-     "nivel": "hecho",
-     "texto": "Se estima que a finales de 1945 habían muerto 166.000 personas en Hiroshima y 80.000 en Nagasaki, alrededor de la mitad en los días de los bombardeos. Antes se había bombardeado intensamente otras 67 ciudades."
+     "titulo": "El Proyecto Manhattan",
+     "cuando": "1941 – julio de 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Estados Unidos, con ayuda del Reino Unido y Canadá, desarrolló en secreto las primeras bombas atómicas en el Proyecto Manhattan, con Robert Oppenheimer al frente de la investigación y el general Leslie Groves como director militar. La primera prueba, Trinity, fue el 16 de julio de 1945 en Nuevo México. Un comité de objetivos propuso en mayo ciudades poco dañadas por los bombardeos convencionales, donde el efecto se apreciaría mejor; Kioto se salvó por el secretario de Guerra, Henry Stimson."
+      }
+     ]
     },
     {
-     "titulo": "Hiroshima",
-     "nivel": "hecho",
-     "texto": "La ciudad tenía casi 300.000 civiles y unos 43.000 soldados. La bomba de uranio, de unos 15 kilotones, estalló sobre ella hacia las 8:15."
+     "titulo": "Potsdam y la decisión",
+     "cuando": "julio de 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Truman decidió usar las bombas con el objetivo declarado de terminar pronto la guerra. El 26 de julio la Declaración de Potsdam exigió la rendición bajo amenaza de destrucción, sin mencionar el arma atómica; el 28 el Gobierno japonés la rechazó."
+      }
+     ]
+    },
+    {
+     "titulo": "Hiroshima y Nagasaki",
+     "cuando": "6 – 9 de agosto de 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 6 de agosto a las 8:15 el B-29 Enola Gay lanzó sobre Hiroshima una bomba de uranio, de unos 16 kilotones; no hubo aviso de ataque nuclear. Murieron al instante unas 70.000 u 80.000 personas y cayó después una lluvia negra radiactiva. El 9 de agosto, el mismo día en que la Unión Soviética atacó en Manchuria, una bomba de plutonio cayó sobre Nagasaki porque Kokura, el objetivo principal, estaba nublada; murieron de inmediato entre 35.000 y 40.000. A finales de 1945 las estimaciones altas suman 166.000 muertos en Hiroshima y 80.000 en Nagasaki; para Hiroshima otras van de 90.000 a 140.000. La gran mayoría eran civiles."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura muy minoritaria considera bastante plausible que las bombas existieran pero no fueran de naturaleza nuclear, sin proponer qué otro mecanismo habría actuado."
+      }
+     ]
+    },
+    {
+     "titulo": "Rendición y secuelas",
+     "cuando": "agosto de 1945 en adelante",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Japón anunció la rendición el 15 de agosto y la firmó el 2 de septiembre; el país fue ocupado bajo mando estadounidense. Se registraron después leucemias y cánceres atribuidos a la radiación; una comisión creada por orden de Truman estudió a los supervivientes, los hibakusha, que además sufrieron rechazo social."
+      }
+     ]
+    },
+    {
+     "titulo": "El debate sobre la necesidad",
+     "cuando": "1945 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los historiadores discuten si las bombas eran necesarias. Unos alegan la resistencia japonesa y el coste de una invasión; otros, que Japón estaba ya a punto de rendirse, que la negativa a garantizar al emperador alargó la guerra o que pesó la relación con la Unión Soviética."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El carácter nuclear de las dos bombas está documentado por la prueba previa, los efectos de la radiación y los estudios de los supervivientes; lo leído no da ningún apoyo a la idea contraria. Queda abierto cuánto contribuyeron las bombas a la rendición frente a la entrada soviética en la guerra, y el número exacto de muertos."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -21506,35 +21748,82 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Bank for International Settlements",
       "url": "https://en.wikipedia.org/wiki/Bank_for_International_Settlements",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Emil Puhl",
+      "url": "https://en.wikipedia.org/wiki/Emil_Puhl",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Hjalmar Schacht",
+      "url": "https://en.wikipedia.org/wiki/Hjalmar_Schacht",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Walther Funk",
+      "url": "https://en.wikipedia.org/wiki/Walther_Funk",
+      "consultado": "2026-12-20"
      }
     ]
    },
    "detalle": [
     {
      "titulo": "El banco en la guerra",
-     "nivel": "hecho",
-     "texto": "El Reichsbank y los bancos centrales de países ocupados llegaron a tener el 67,4 % de las acciones con voto, y Emil Puhl, del Reichsbank, lo llamó su única verdadera sucursal exterior. El consejo no se reunía, pero las juntas anuales siguieron con votos por delegación."
+     "cuando": "1939 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al empezar la guerra el consejo del Banco de Pagos Internacionales acordó seguir abierto, sin reuniones y con neutralidad, bajo la presidencia del estadounidense Thomas McKittrick (1940-1946); las juntas anuales continuaron con voto por delegación. En su punto máximo, el Reichsbank y los bancos centrales de países ocupados reunieron el 67,4 % de las acciones con voto, y Emil Puhl, del Reichsbank, llegó a llamarlo su única verdadera sucursal exterior. El negocio se hundió y los intereses que pagaba Alemania, desde 1940 en oro, parte de él fruto del saqueo, acabaron siendo el 82 % de sus ingresos."
+      }
+     ]
     },
     {
      "titulo": "La liquidación que no fue",
-     "nivel": "hecho",
-     "texto": "Bretton Woods (1944) recomendó liquidarlo. El gobierno británico suspendió la disolución y la decisión se revocó oficialmente en 1948."
+     "cuando": "1944 – 1948",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La conferencia de Bretton Woods (1944) recomendó liquidarlo. El gobernador del banco central belga, Maurice Frère, lo defendió con empeño; en abril de 1945 el presidente Truman retiró a Estados Unidos del plan, el Gobierno británico suspendió la disolución y en 1948 la decisión se revocó oficialmente."
+      }
+     ]
     },
     {
-     "titulo": "Posguerra",
-     "nivel": "hecho",
-     "texto": "Tuvo que rehacer reputación y negocio: en 1946 registró pérdidas por primera vez y se centró más en Europa."
+     "titulo": "Los juicios",
+     "cuando": "1945 – 1949",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Puhl, vicepresidente del Reichsbank y director del BPI, fue condenado por crímenes de guerra a cinco años en el juicio de los Ministerios de Núremberg y salió en diciembre de 1949. Walther Funk, presidente del Reichsbank, fue condenado a cadena perpetua en el juicio principal. Hjalmar Schacht, que había representado al Reichsbank en la fundación del banco, fue juzgado por conspiración y crímenes contra la paz y absuelto en 1946."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha sostenido que cinco directores del banco, Schacht entre ellos, fueron acusados de crímenes de guerra."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "La ficha recoge en la versión oficial la cifra de directores juzgados, no confirmada."
+     "titulo": "La posguerra",
+     "cuando": "1946 – 1958",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El consejo volvió a reunirse en Basilea en diciembre de 1946. El banco tuvo que rehacer reputación y negocio: en 1946 registró las primeras pérdidas de su historia, se centró más en Europa y de 1950 a 1958 fue el agente de la Unión Europea de Pagos, que ayudó a recuperar la convertibilidad de las monedas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Alemania perdió la guerra pero ganó la paz económica en gran parte gracias al BPI, que dio contactos y legitimidad al Reichsbank y a los bancos que lo sucedieron."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La continuidad del banco pese a la recomendación está documentada. Es el dato central sobre quién lo sostuvo.\n\nPendiente: quién defendió la revocación y por qué."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La cifra de cinco directores juzgados no se ha confirmado en ninguna fuente leída, y Schacht no fue acusado de crímenes de guerra en sentido estricto. La continuidad formal del banco está documentada; cuánto pesó en la recuperación económica alemana no lo establece ninguna fuente leída."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -42868,7 +43157,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Fourth Reich",
       "url": "https://en.wikipedia.org/wiki/Fourth_Reich",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Otto Skorzeny",
+      "url": "https://en.wikipedia.org/wiki/Otto_Skorzeny",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -42890,23 +43184,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "El término",
-     "nivel": "hecho",
-     "texto": "Es el sucesor hipotético de la Alemania nazi. «Tercer Reich» lo acuñó Moeller van den Bruck en 1923, tras el Sacro Imperio y el Imperio de 1871. «Cuarto» se usa para una supuesta supervivencia, por ejemplo en Sudamérica, o para el renacer que imaginan neonazis; también como descalificación política y por teóricos de la conspiración. Emigrantes judíos llamaron así, con ironía, a su barrio de Nueva York."
+     "cuando": "1923 en adelante",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Arthur Moeller van den Bruck acuñó «Tercer Reich» en 1923, contando como primero el Sacro Imperio y como segundo el Imperio de 1871. «Cuarto Reich» designa un sucesor hipotético de la Alemania nazi: su supuesta supervivencia, por ejemplo en Sudamérica, o el renacer que imaginan los neonazis. También se usa como descalificación política, contra la derecha populista o contra el peso de Alemania en la Unión Europea, y en teorías conspirativas. Emigrantes judíos llamaron así, con ironía, a su barrio de Nueva York."
+      }
+     ]
     },
     {
-     "titulo": "Fugitivos",
-     "nivel": "hecho",
-     "texto": "Hasta 10.000 nazis habrían escapado a Sudamérica, donde algunos grupos quisieron fundar un Cuarto Reich; según lo leído, Skorzeny facilitó el traslado de botín a Argentina."
+     "titulo": "Fugitivos y redes",
+     "cuando": "1945 – años cincuenta",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hasta 10.000 nazis habrían escapado a Sudamérica, donde algunos grupos quisieron fundar un Cuarto Reich. Otto Skorzeny, el comando que liberó a Mussolini en 1943, se fugó en 1948 de un campo de internamiento y se instaló en la España de Franco; según lo leído facilitó el traslado de botín nazi a Argentina, y corrió el rumor de que organizó una red de huida de antiguos SS. Hay además constancia de colaboración del ejército estadounidense y la CIA con nazis como Reinhard Gehlen y Wernher von Braun."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano lo presenta como la forma final del proyecto de la nobleza negra."
+     "titulo": "Skorzeny después de la guerra",
+     "cuando": "1953 – 1975",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1953 fue a Egipto como asesor militar, enviado por Gehlen, que entonces trabajaba indirectamente para la CIA. Varios investigadores sostienen que hacia 1963-1964 colaboró con el Mosad contra el programa de cohetes egipcio. En los años sesenta creó el grupo Paladín para armar y adiestrar guerrillas. Murió en Madrid en 1975 sin renegar del nazismo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que sirvió al Reich, a Mussolini, a la CIA y al Mosad, y que con Martin Bormann habría trabajado por un cuarto Reich con el oro nazi, la operación «Vuelo del Águila» y una red que formó una internacional fascista conectada con las potencias occidentales."
+      }
+     ]
+    },
+    {
+     "titulo": "El imperio tecnocrático como tesis",
+     "cuando": "hoy",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Se sostiene también que el Tercer Reich fue la versión más avanzada del sueño de la llamada nobleza negra y que el nuevo orden mundial sería la última: un imperio tecnocrático, en el que ya se habría entrado, que cuajará al disolverse las democracias liberales. En esta lectura Hitler y su régimen habrían servido de chivo expiatorio del mundo posterior."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Hubo redes de fugitivos y aspiraciones neonazis. En lo leído no consta ningún Estado ni organización con ese nombre que gobierne."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las huidas y algunas colaboraciones con servicios secretos están documentadas. Ninguna fuente leída recoge un Estado, organización o plan unificado llamado Cuarto Reich, ni el papel de Bormann o la operación citada, ni el imperio tecnocrático como continuación del nazismo."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -44326,6 +44653,16 @@ window.CRONO = {
       "titulo": "«Universal Declaration of Human Rights» y «History of the Declaration», Naciones Unidas",
       "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (en): Universal Declaration of Human Rights",
+      "url": "https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Sankey Declaration",
+      "url": "https://en.wikipedia.org/wiki/Sankey_Declaration",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -44338,34 +44675,65 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Redacción",
-     "nivel": "hecho",
-     "texto": "La comisión creó un comité de redacción de ocho miembros, con Eleanor Roosevelt, René Cassin, Charles Malik, Peng Chun Chang, Hernán Santa Cruz y representantes soviético y británico, entre otros."
+     "titulo": "Antecedentes",
+     "cuando": "1940",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1940 el diario «Daily Herald» y el National Peace Council crearon un comité presidido por el juez y político laborista John Sankey. Su miembro más activo, H. G. Wells, escribió el borrador de la «declaración Sankey» de derechos del hombre, con once derechos, que tuvo mucha difusión y después cayó en el olvido."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que ese texto de Wells fue la base de la Declaración Universal."
+      }
+     ]
     },
     {
-     "titulo": "Aprobación",
-     "nivel": "hecho",
-     "texto": "La Asamblea General la adoptó en París el 10 de diciembre de 1948, resolución 217 A (III), con 30 artículos. Se abstuvieron los países del Este, Arabia Saudí y Sudáfrica; la abstención sudafricana protegía el apartheid."
+     "titulo": "La redacción",
+     "cuando": "1946 – 1948",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En junio de 1946 el Consejo Económico y Social creó la Comisión de Derechos Humanos, de 18 miembros. El canadiense John Humphrey preparó el esquema, el francés René Cassin el primer borrador, Peng Chun Chang fue vicepresidente, Charles Malik relator y Eleanor Roosevelt presidió. La comisión aprobó el proyecto el 18 de junio de 1948 por doce votos y cuatro abstenciones, y la Tercera Comisión de la Asamblea lo debatió en 81 reuniones, con 168 propuestas de enmienda."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores afirman que la ONU forjó estos derechos por medio de socialistas fabianos, de la esposa de un presidente de EE. UU. y del hermano de Aldous Huxley, y la cuentan entre las obras de organismos fundados en gran parte por fabianos."
+      }
+     ]
     },
     {
-     "titulo": "Alcance",
-     "nivel": "hecho",
-     "texto": "Sin consenso para un tratado obligatorio, quedó como ideal orientador. Unas tres décadas después entraron en vigor los pactos internacionales que sí obligan, y hoy hay nueve tratados básicos."
+     "titulo": "La aprobación",
+     "cuando": "10 de diciembre de 1948",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Asamblea General la adoptó en París como resolución 217: 48 votos a favor, ninguno en contra, ocho abstenciones y dos países que no votaron. Tiene 30 artículos. Sudáfrica se abstuvo para proteger el apartheid y Arabia Saudí sobre todo por el derecho a cambiar de religión y otro artículo relacionado; también se abstuvieron países del bloque soviético, que reclamaba más peso a los derechos sociales."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "La ficha recoge en «Según los autores» las tesis sobre fabianos y Huxley."
-    },
-    {
-     "titulo": "Quién la redactó y cómo se aprobó",
-     "nivel": "hecho",
-     "texto": "La proclamó la Asamblea General reunida en París el 10 de diciembre de 1948, resolución 217 A (III); está traducida a más de 500 lenguas. La redactaron representantes de todas las regiones: la Comisión de Derechos Humanos tenía 18 miembros; Eleanor Roosevelt presidió el comité de redacción, René Cassin compuso el primer borrador, Charles Malik fue relator, Peng Chun Chang vicepresidente y John Humphrey preparó el esqueleto del texto. Se aprobó con ocho abstenciones y ningún voto en contra, con más de 50 Estados en la redacción final. Tiene 30 artículos; Hansa Mehta es reconocida por cambiar «todos los hombres» por «todos los seres humanos». Inspiró más de 80 tratados y declaraciones; los que obligan jurídicamente son los tratados: el Pacto de Derechos Civiles y Políticos y el de Derechos Económicos, Sociales y Culturales se adoptaron en 1966 y entraron en vigor en 1976, y con la Declaración forman la Carta Internacional de Derechos Humanos."
+     "titulo": "Qué obliga y qué no",
+     "cuando": "1966 – 1976",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Como declaración no es vinculante, aunque muchos consideran que varias de sus disposiciones forman parte del derecho consuetudinario. Los pactos de derechos civiles y políticos y de derechos económicos, sociales y culturales, adoptados en 1966 y en vigor desde 1976, sí obligan a quienes los ratifican y forman con ella la Carta Internacional de Derechos Humanos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha sostenido que estos derechos son una trampa: quien los concede puede quitarlos, y un derecho, como el de la vivienda, no obliga a nadie a cumplirlo."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El grupo redactor era plural. En los pasajes leídos no aparece Julian Huxley en el comité."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída hoy atribuye a Julian Huxley un papel en la redacción ni presenta la declaración de Wells como base del texto de 1948."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -48824,6 +49192,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Manual diagnóstico y estadístico de los trastornos mentales",
       "url": "https://es.wikipedia.org/wiki/Manual_diagn%C3%B3stico_y_estad%C3%ADstico_de_los_trastornos_mentales",
       "consultado": "2026-11-24"
+     },
+     {
+      "titulo": "Wikipedia (en): Diagnostic and Statistical Manual of Mental Disorders",
+      "url": "https://en.wikipedia.org/wiki/Diagnostic_and_Statistical_Manual_of_Mental_Disorders",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -48839,6 +49212,71 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Antecedentes",
+     "cuando": "1840 – 1949",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La clasificación estadounidense de los trastornos mentales nació de la necesidad de hacer estadísticas en el censo y en los hospitales. En 1917 la asociación de psiquiatras, entonces llamada de otro modo, publicó una guía para asilos con 22 diagnósticos, y en 1945 el Ejército elaboró la suya, conocida como Medical 203."
+      }
+     ]
+    },
+    {
+     "titulo": "El primer manual",
+     "cuando": "1950 – 1952",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Asociación Estadounidense de Psiquiatría adaptó la nomenclatura militar para unificar usos dispersos. Se aprobó en 1951 y se publicó en 1952, con 130 páginas y 106 trastornos. Incluía la homosexualidad entre los trastornos de personalidad."
+      }
+     ]
+    },
+    {
+     "titulo": "Las revisiones",
+     "cuando": "1968 – 1987",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El DSM-II (1968) listaba 182 trastornos. Tras protestas de activistas homosexuales desde 1970 y una votación, la homosexualidad salió del manual en 1973-1974. El DSM-III (1980), dirigido por Robert Spitzer, llegó a 265 categorías con criterios definidos y se difundió por todo el mundo; la revisión de 1987 subió a 292."
+      }
+     ]
+    },
+    {
+     "titulo": "Seguir el dinero",
+     "cuando": "1989 – 2013",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El manual lo usan clínicos, reguladores de fármacos, aseguradoras, farmacéuticas y tribunales. Se ha informado de que cerca de la mitad de quienes definieron los trastornos del DSM-IV (1994) tuvo relaciones económicas con la industria farmacéutica entre 1989 y 2004, y de que en torno al 69 % de los psiquiatras del DSM-5 (2013) las tenía. Según The New York Times (2012), el DSM-IV había reportado a la asociación más de 100 millones de dólares."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se sostiene que el manual dicta a los psicólogos qué trastornos existen y con qué fármacos tratarlos, que las farmacéuticas pesan mucho en su redacción y que no les interesa que un trastorno se resuelva en dos sesiones de regresión hipnótica."
+      }
+     ]
+    },
+    {
+     "titulo": "Las críticas",
+     "cuando": "2013 – 2022",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La última edición, DSM-5-TR, es de marzo de 2022. Se discuten la fiabilidad y validez de muchos diagnósticos, las fronteras arbitrarias entre enfermedad y normalidad, el sesgo cultural y la medicalización del sufrimiento. La propia asociación reconoce baja concordancia entre evaluadores en trastornos como la depresión mayor. Otros autores responden que el aumento de diagnósticos refleja sobre todo mayor precisión."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los vínculos económicos de sus redactores están documentados; que determinen diagnósticos concretos no se ha demostrado en lo leído. No se ha visto que el manual recete fármacos, ni nada que respalde que la regresión hipnótica resuelva trastornos."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -55963,7 +56401,7 @@ window.CRONO = {
      {
       "titulo": "Roger M. Wilcox, «Experiment XX» (página personal escéptica, 2002)",
       "url": "http://www.rogermwilcox.com/Reich/experiment_xx.html",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -55985,29 +56423,47 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Qué es el número y cuándo empezó",
-     "nivel": "hecho",
-     "texto": "El nombre indica que fue el vigésimo de la larga serie de experimentos con biones. Reich lo empezó en diciembre de 1944 en Orgonon, su laboratorio de Rangeley (Maine), y lo describió en «La biopatía del cáncer» (capítulo II, apartado 6). Aquí se conoce a través de la crítica de Roger M. Wilcox, que cita ese texto; el libro no se ha leído."
+     "titulo": "Qué es y cuándo empezó",
+     "cuando": "diciembre de 1944",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El nombre indica que fue el vigésimo de la larga serie de experimentos de Wilhelm Reich con «biones». Lo empezó en diciembre de 1944 en Orgonon, su laboratorio de Rangeley (Maine), y lo describió en «La biopatía del cáncer» (capítulo II, apartado 6). La teoría del orgón se considera pseudociencia. Aquí se conoce por la crítica de Roger M. Wilcox, que cita ese texto."
+      }
+     ]
     },
     {
      "titulo": "Lo que contó Reich",
-     "nivel": "tesis",
-     "texto": "Según el relato de Reich que cita Wilcox, se tamizaba tierra de jardín, se hervía una hora (o se metía media hora en autoclave a 120 °C) y se filtraba, lo que daba un líquido transparente pero amarillento: el «agua de biones de tierra». Reich quería estudiar su fluorescencia tras dejar ampollas selladas en distintas condiciones: en el laboratorio, en un acumulador pequeño, en la sala de rayos X, al aire libre y enterradas.\n\nTres semanas después, las ampollas que habían quedado fuera y se habían congelado mostraban copos al descongelarse. Examinados a 3.000 aumentos, Reich describió biones que se contraían y expandían, y dijo haber repetido el resultado filtrando y congelando agua transparente. Concluyó que la energía orgónica libre en el agua puede organizarse en materia viva, y escribió que meses después los copos se desarrollaron en protozoos que se multiplicaban."
+     "cuando": "1944 – 1945",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Según el texto de Reich que se cita, se tamizaba tierra de jardín, se hervía una hora o se metía media hora en autoclave y se filtraba, lo que daba un líquido transparente pero amarillento. Se dejaron ampollas selladas en el laboratorio, en un pequeño acumulador, en la sala de rayos X, al aire libre y enterradas. Tres semanas después, las que se habían congelado fuera mostraban copos al descongelarse; con 3.000 aumentos Reich describió biones que se contraían y expandían, dijo haber repetido el resultado y concluyó que la energía orgónica libre en el agua puede organizarse en materia viva. Escribió que meses más tarde los copos dieron protozoos que se multiplicaban."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra lectura presenta el preparado número 20 como prueba de que las partículas diminutas se acumulaban con más fuerza en un punto según su potencial orgónico y podían actuar contra tejidos tumorales, y ve en la energía orgónica, capaz de crear orden desde el caos, la causa de los seres vivos."
+      }
+     ]
     },
     {
-     "titulo": "Las objeciones de un crítico",
-     "nivel": "tesis",
-     "texto": "Wilcox (página personal, 2002) sostiene que el color amarillo prueba que el agua llevaba sustancias disueltas o partículas demasiado finas para verse, que Reich no indicó qué filtro usó y que los copos se formaron con ese material al congelarse, no de la nada. Añade que un microscopio óptico no gana detalle por encima de unos 1.400 aumentos, de modo que el pulso visto a 3.000 pudo ser un artefacto; que los copos no mostraban división ni alimentación, y que los protozoos serían contaminación."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Artur Sala, en el preparado número 20, de finales de 1944, Reich comprobó que las partículas se acumulaban con más fuerza en un punto según su potencial orgónico y que podían actuar contra tejidos tumorales; para el autor, la energía orgónica, capaz de crear orden desde el caos, es la responsable de los seres vivos."
+     "titulo": "Las objeciones",
+     "cuando": "2002",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "El crítico sostiene que el color amarillo indica que el agua llevaba sustancias disueltas o partículas demasiado finas para verse, que no se indicó qué filtro se usó y que los copos salieron de ese material al congelarse. Añade que un microscopio óptico no gana detalle por encima de unos 1.400 aumentos, así que el movimiento visto a 3.000 pudo ser un artefacto; que los copos no mostraban división ni alimentación, y que los protozoos serían contaminación."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La fecha de arranque coincide en las dos versiones. El contenido no del todo: Wilcox describe copos que aparecen en agua congelada; Sala habla de acumulación según el potencial orgónico y de efecto sobre tumores. Pueden ser partes distintas del mismo experimento o una diferencia de lectura; solo el capítulo original lo aclara.\n\nLas fuentes accesibles son partidarias de Reich o la de un crítico particular; no se ha encontrado un estudio académico independiente sobre este experimento. En la búsqueda aparecen referencias a réplicas en círculos afines a Reich, no leídas. Es una lectura de trabajo de Nexus, no un dato."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La fecha de arranque coincide en las dos versiones, el contenido no del todo: el pasaje citado habla de copos en agua congelada y no de acumulación según el potencial orgónico ni de tumores. Pueden ser partes distintas del experimento o una diferencia de lectura; solo el capítulo original, que no se ha leído, lo aclararía. No se ha leído ningún estudio académico independiente sobre este experimento."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -57681,12 +58137,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Food and Agriculture Organization",
       "url": "https://en.wikipedia.org/wiki/Food_and_Agriculture_Organization",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Organización de las Naciones Unidas para la Alimentación y la Agricultura",
       "url": "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_de_las_Naciones_Unidas_para_la_Alimentaci%C3%B3n_y_la_Agricultura",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "FAO Members Gateway: presupuesto 2016-2017",
@@ -57711,23 +58167,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "A comienzos del siglo XX surgió la idea de un organismo agrario internacional; una conferencia en Roma (1905) creó el Instituto Internacional de Agricultura. En 1943 Roosevelt convocó una conferencia que abrió el camino."
+     "cuando": "1905 – 1943",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La idea de un organismo internacional para la alimentación y la agricultura surgió entre finales del siglo XIX y comienzos del XX, impulsada sobre todo por el activista estadounidense de origen polaco David Lubin. Una conferencia en Roma, en 1905, llevó al rey Víctor Manuel III a crear el Instituto Internacional de Agricultura. En 1943 el presidente Roosevelt convocó en Hot Springs (Virginia) una conferencia sobre alimentación y agricultura con representantes de 44 gobiernos."
+      }
+     ]
     },
     {
-     "titulo": "Qué es",
-     "nivel": "hecho",
-     "texto": "Agencia especializada de la ONU contra el hambre: foro donde los países negocian en pie de igualdad, fuente de información y apoyo a la agricultura, la pesca y los bosques. En 2013 tenía 197 miembros, incluida la Unión Europea."
+     "titulo": "La fundación",
+     "cuando": "1945 – 1951",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La FAO se fundó en Quebec el 16 de octubre de 1945. Su primer director general fue John Boyd Orr, que recibió el Nobel de la Paz en 1949. El Instituto de Roma se disolvió en 1948 y sus funciones pasaron a la nueva agencia, cuya sede se trasladó de Washington a Roma en 1951.\n\nSe define como un foro donde los países negocian en pie de igualdad, una fuente de información y un apoyo técnico a la agricultura, la pesca y los bosques. Junto con la Organización Mundial de la Salud creó en 1963 la comisión del Codex Alimentarius, que fija normas sobre alimentos."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Giuseppe Nocera dice que buena parte de su financiación procede de donaciones voluntarias."
+     "titulo": "Seguir el dinero",
+     "cuando": "2015 – 2019",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El presupuesto ordinario lo pagan los miembros con cuotas que fija la Conferencia de la FAO. Aparte están las aportaciones voluntarias de miembros y otros socios: se esperaba que rondaran los 1600 millones de dólares en 2016-2017. El presupuesto total previsto para 2018-2019 era de 1005,6 millones. Muchos programas se pagan con fondos fiduciarios de países donantes; en las escuelas de campo para agricultores, por ejemplo, los principales fueron Australia, Países Bajos, Noruega y Suiza."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la mayor parte del dinero de la FAO, en torno al 61 %, llega como donaciones voluntarias, y pone como ejemplo una de 300 000 euros que la semillera Euroseeds hizo en 2015. La misma lectura añade que las grandes empresas de alimentación se reúnen con la FAO desde 2010 para asegurar su futuro."
+      }
+     ]
+    },
+    {
+     "titulo": "Las críticas",
+     "cuando": "1974 – 2020s",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La insatisfacción con la FAO fue una de las razones de que en 1974 se crearan el Consejo Mundial de la Alimentación y el Fondo Internacional de Desarrollo Agrícola. En 2004, más de 650 organizaciones firmaron una carta contra un informe suyo favorable a la biotecnología agrícola y la acusaron de ponerse del lado de esa industria. En 2007 una evaluación externa independiente encontró una crisis financiera y de programas y una burocracia pesada y costosa, lo que abrió una reforma.\n\nUna investigación de la televisión pública alemana ARD sostiene que, desde que el chino Qu Dongyu la dirige (2019), la agencia se ha adaptado a intereses de China, entre ellos la entrega de pesticidas prohibidos en Europa, en su mayoría de la empresa china Syngenta."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Constan las aportaciones voluntarias y la donación de 2015. El 61 % que da el autor se acerca al 62 % previsto para 2016-2017, pero no se ha identificado de qué periodo sale. Que los donantes busquen contratos no tiene apoyo en lo leído.\n\nPendiente al seguir el dinero: la lista de donantes y para qué se destina cada fondo."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha identificado de qué periodo sale el 61 % de donaciones; la versión oficial da un 62 % previsto de aportaciones voluntarias para 2016-2017. Ninguna fuente leída muestra que los donantes consigan contratos a cambio, ni recoge las reuniones con empresas desde 2010. Falta la lista de donantes y el destino de cada fondo."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -69977,12 +70466,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Muerte de Adolf Hitler",
       "url": "https://es.wikipedia.org/wiki/Muerte_de_Adolf_Hitler",
-      "consultado": "2026-11-02"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Conspiracy theories about Adolf Hitler's death",
       "url": "https://en.wikipedia.org/wiki/Conspiracy_theories_about_Adolf_Hitler's_death",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Grey Wolf: The Escape of Adolf Hitler",
+      "url": "https://en.wikipedia.org/wiki/Grey_Wolf:_The_Escape_of_Adolf_Hitler",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -70012,23 +70506,74 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Lo establecido",
-     "nivel": "hecho",
-     "texto": "El hecho aceptado es que Hitler se suicidó en el búnker de Berlín el 30 de abril de 1945. Los historiadores y expertos consideran refutadas las teorías de huida por la prueba dental, en especial los dientes de un fragmento de mandíbula, lo único de su cuerpo confirmado, y por testimonios."
+     "cuando": "abril de 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hitler se suicidó en el búnker de Berlín el 30 de abril de 1945. Los historiadores dan por refutadas las historias de huida por la prueba dental, en especial los dientes de un fragmento de mandíbula, lo único de su cuerpo confirmado, y por testimonios de testigos."
+      }
+     ]
     },
     {
      "titulo": "De dónde salen las dudas",
-     "nivel": "hecho",
-     "texto": "Proceden en gran parte de una campaña de desinformación soviética. Ya antes hubo fuentes dudosas sobre dobles. El FBI y la CIA investigaron avisos y una fotografía sin darlos por ciertos; la desclasificación de esos archivos y el hallazgo de que un cráneo del archivo soviético era de mujer alimentaron las teorías."
+     "cuando": "junio – octubre de 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La primera vez que se presentó al público que Hitler había escapado fue en la rueda de prensa del mariscal Zhúkov del 9 de junio de 1945, por orden de Stalin. En julio, en Potsdam, Stalin dijo que vivía en España o en Argentina. En octubre, el diario France-Soir recogió que Otto Abetz, embajador nazi ante el régimen de Vichy, negaba su muerte. Ese mes de junio, el 68 % de los estadounidenses encuestados creía que seguía vivo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien da importancia a una frase atribuida a Dönitz en 1943, según la cual la flota submarina había preparado para el Führer un refugio inexpugnable en otra parte del mundo, tal como la recoge un libro sobre los perseguidores de nazis. No se ha localizado su fuente primaria. También se señala como origen de los rumores un submarino alemán que se rindió en julio de 1945."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "La ficha recoge en «Según los autores» las versiones sobre la huida."
+     "titulo": "Las investigaciones",
+     "cuando": "1945 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En noviembre de 1945 Dick White, jefe de contrainteligencia en el sector británico de Berlín, encargó el caso al historiador Hugh Trevor-Roper para rebatir a los soviéticos; concluyó que Hitler y Eva Braun se habían suicidado, y lo publicó como libro en 1947. El FBI y la CIA recogieron avisos de apariciones en Europa y América y una supuesta fotografía, sin darlos por ciertos. El historiador Richard Evans señala que el FBI estaba obligado a anotar esas denuncias por descabelladas que fueran."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores destacan que un expediente del FBI de 1945 reúne cartas, artículos y testimonios de que Hitler vivía, incluido un informante alemán según el cual las SS lo creían escondido. Otros informes hablan de su llegada en submarino a Argentina y de su refugio en el hotel Eden de La Falda, de los Eichhorn, donantes del partido nazi (1945), o de un pueblo alemán en Brasil donde lo habrían visto (1947). También se sostiene que Trevor-Roper investigó con prisas."
+      }
+     ]
+    },
+    {
+     "titulo": "La versión argentina",
+     "cuando": "1945 – 1962",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Un documental y un libro de 2011, «Lobo gris», desarrollan la huida: Hitler habría llegado a Argentina, vivido en la estancia San Ramón, cerca de Bariloche, y luego en una casa de Inalco, junto al lago Nahuel Huapi; Eva Braun se habría marchado hacia 1954 a Neuquén con una hija, y él habría muerto en febrero de 1962, con el Gobierno de Perón como protector y Bormann como organizador. Otra variante sitúa su muerte a mediados de los años sesenta."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los historiadores rechazan esa versión. Guy Walters afirma que no tiene ninguna base, y Richard Evans objeta que la historia de la hija es un testimonio de segunda mano sin corroborar y que el libro se apoya en una obra argentina de 1987 cuyo autor admitió haber incluido invenciones."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que reavivó el caso",
+     "cuando": "1946 – 2018",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los soviéticos encontraron en 1946 un fragmento de cráneo que atribuyeron a Hitler; un análisis de ADN divulgado en 2009 mostró que era de una mujer. La desclasificación de archivos estadounidenses alimentó también las teorías. En 2017 un equipo dirigido por el forense francés Philippe Charlier volvió a confirmar los dientes, comparándolos con una radiografía de 1944."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El cráneo mal atribuido es cierto, pero no es la pieza que prueba la muerte. Investigar un rumor no es confirmarlo."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El cráneo mal atribuido es cierto, pero no es la pieza que prueba la muerte. Que un servicio investigue un rumor no lo confirma. Ninguna fuente leída aporta una prueba verificable de que Hitler saliera de Berlín."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -70532,12 +71077,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: IATA",
       "url": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Internacional_de_Transporte_A%C3%A9reo",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): International Air Transport Association",
       "url": "https://en.wikipedia.org/wiki/International_Air_Transport_Association",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -70551,29 +71096,57 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Creación",
-     "nivel": "hecho",
-     "texto": "Se formó en abril de 1945 en La Habana, heredera de una asociación de 1919 creada en La Haya, con 57 aerolíneas de 31 países. Su primer trabajo fue sobre todo técnico y aportó a la nueva organización de aviación civil."
+     "titulo": "Antecedentes",
+     "cuando": "1919 – 1944",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La asociación anterior, la International Air Traffic Association, se creó en La Haya en 1919. En 1944 la Convención de Chicago fijó las reglas de la aviación civil internacional, pero los Estados no se pusieron de acuerdo sobre la regulación económica de las aerolíneas ni sobre quién volaba dónde, que quedó en manos de acuerdos entre países."
+      }
+     ]
     },
     {
-     "titulo": "Precios",
-     "nivel": "hecho",
-     "texto": "El convenio de Chicago no acordó la regulación económica; según Warren Koffler, la asociación nació para llenar ese vacío y dar a las aerolíneas un mecanismo de fijación de precios, y desde finales de los años cuarenta celebró conferencias de tarifas. Se la ha descrito como un cártel."
+     "titulo": "La fundación",
+     "cuando": "abril de 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La IATA se formó en La Habana como sucesora de aquella asociación, con 57 aerolíneas de 31 países, sobre todo europeas y norteamericanas. Es una asociación de empresas. Sus primeros trabajos fueron en gran parte técnicos y alimentaron a la recién creada Organización de Aviación Civil Internacional (OACI)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien la coloca dentro de una cadena de dependencia de la ONU: fija los códigos de vuelo de la tarjeta de embarque y, aunque en teoría no es parte del sistema de la ONU, respondería ante otro organismo que a su vez depende de una comisión económica de Naciones Unidas."
+      }
+     ]
+    },
+    {
+     "titulo": "Seguir el dinero: las tarifas",
+     "cuando": "1947 – 2006",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Según Warren Koffler, nació para llenar el vacío de Chicago y dar a las aerolíneas un mecanismo de fijación de precios. La primera conferencia de tráfico, en Río de Janeiro en 1947, aprobó unas 400 resoluciones, cerca de la mitad sobre una estructura uniforme de tarifas. Funcionó como un cártel con respaldo oficial: muchos gobiernos exigían sus tarifas en los acuerdos aéreos, muchas aerolíneas eran públicas y Estados Unidos la eximió de sus leyes antimonopolio. De 1956 a 1975 puso además un tope del 7 % a la comisión de las agencias de viajes.\n\nLa competencia de los vuelos chárter y las rebajas ilegales de sus propios miembros erosionaron el sistema, y a finales de los setenta aerolíneas grandes como Pan Am dejaron la asociación. En 2006 el Departamento de Justicia de Estados Unidos retiró la inmunidad antimonopolio a sus conferencias de tarifas."
+      }
+     ]
     },
     {
      "titulo": "Hoy",
-     "nivel": "hecho",
-     "texto": "Asociación comercial con sede en Montreal, más de 370 aerolíneas de más de 120 países y en torno al 85 % del tráfico mundial."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Giuseppe Nocera la sitúa en una cadena de dependencia bajo la ONU."
+     "cuando": "2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tiene sede en Montreal, representa a más de 370 aerolíneas de más de 120 países y en torno al 85 % del tráfico aéreo mundial. Fija normas operativas, códigos de aerolíneas y la auditoría de seguridad IOSA."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Es una asociación de empresas, no un organismo de la ONU. El dato fuerte para seguir el dinero es el de la fijación de tarifas."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída sitúa a la IATA bajo la dependencia de la ONU ni confirma la cadena de organismos que describe esa tesis. No se ha consultado cuánto ingresa hoy ni quién pesa más en sus decisiones."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -75092,7 +75665,8 @@ window.CRONO = {
      },
      {
       "titulo": "Wikipedia: Tavistock Institute",
-      "url": "https://en.wikipedia.org/wiki/Tavistock_Institute"
+      "url": "https://en.wikipedia.org/wiki/Tavistock_Institute",
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Sesame Workshop",
@@ -75101,7 +75675,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Instituto Tavistock",
       "url": "https://es.wikipedia.org/wiki/Instituto_Tavistock",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -75116,6 +75690,65 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Antecedentes: la guerra",
+     "cuando": "1939 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El personal de la Clínica Tavistock de Londres tuvo un papel clave en la psiquiatría del ejército británico durante la Segunda Guerra Mundial: creó las juntas de selección de oficiales (War Office Selection Boards) y las unidades de reasentamiento de soldados, y trabajó también en guerra psicológica."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que, mientras Londres era bombardeada, se estudiaba a la población para averiguar su punto de quiebra."
+      }
+     ]
+    },
+    {
+     "titulo": "La fundación",
+     "cuando": "1946 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El grupo quería seguir investigando sobre grupos y organizaciones. La clínica iba a integrarse en el Servicio Nacional de Salud, donde esas consultorías no serían posibles, así que en septiembre de 1947 se constituyó aparte el Instituto Tavistock de Relaciones Humanas. Una subvención importante de la Fundación Rockefeller lo hizo posible. Entre los fundadores estaban John Rawlings Rees, Wilfred Bion, Elliott Jaques y Henry Dicks, con Tommy Wilson como presidente. Publica la revista «Human Relations»."
+      }
+     ]
+    },
+    {
+     "titulo": "Seguir el dinero: empresas y gobiernos",
+     "cuando": "1950 – 1979",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Vivió de becas, contratos y cursos. En los años cincuenta y sesenta hizo proyectos para Unilever, Shell, Bayer, Glacier Metals y la Junta Nacional del Carbón, además de estudios de consumo sobre productos como el Bovril o el café. De su trabajo sobre personas y tecnología salió el enfoque sociotécnico. En los sesenta y setenta estudió hospitales. Rees presidió la Federación Mundial de Salud Mental y Ronald Hargreaves fue subdirector de la OMS."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que se le atribuye",
+     "cuando": "2006 – 2021",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Varios libros de teorías conspirativas, como los de John Coleman y Daniel Estulin, le atribuyen ingeniería social de masas, incluido el fenómeno de los Beatles. El instituto trabaja hoy para organismos públicos británicos, la sanidad, la Comisión Europea y entidades privadas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores afirman que, financiado por Rockefeller, tortura psicológicamente a quien destapa la corrupción y actúa en redes sociales, medios alternativos y foros; que la fuerza aérea de EE. UU. y la agencia militar DARPA ejecutan programas secretos en internet basados en sus investigaciones, con programas capaces de leer el cerebro, y que Anonymous y QAnon serían operaciones de inteligencia. También se le sitúa detrás del programa infantil «Barrio Sésamo»."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Están comprobados el origen militar de sus métodos y la subvención de Rockefeller. Ninguna fuente leída hoy apoya las torturas, los programas secretos en internet, el papel en «Barrio Sésamo» ni el estudio del punto de quiebra durante los bombardeos."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -75221,12 +75854,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Internacional Socialista",
       "url": "https://es.wikipedia.org/wiki/Internacional_Socialista",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Socialist International",
       "url": "https://en.wikipedia.org/wiki/Socialist_International",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Socialist International: Frankfurt, congreso fundacional",
@@ -75241,12 +75874,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Internacional Socialista",
       "url": "https://es.wikipedia.org/wiki/Internacional_Socialista",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Socialist International",
       "url": "https://en.wikipedia.org/wiki/Socialist_International",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Parties represented at the founding Congress of the Socialist International - Socialist International",
@@ -75266,23 +75899,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Su raíz es la Segunda Internacional, creada en 1889, refundada en 1923 como Internacional Obrera y Socialista, disuelta en 1940 y reconstruida tras la guerra."
+     "cuando": "1864 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Primera Internacional nació en Londres en 1864 y la Segunda en París en 1889. En 1923 se reunificó parte del socialismo en la Internacional Obrera y Socialista, activa hasta 1940. Tras la guerra, varias conferencias prepararon su reconstrucción con un comité de enlace."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "El congreso fundacional se celebró en Fráncfort del 30 de junio al 3 de julio de 1951, con partidos socialistas y socialdemócratas, varios de ellos en el exilio. Willy Brandt la presidió desde el congreso de Ginebra de 1976 y se abrió más a América Latina, región que antes veía como zona de influencia de EE. UU. Un cisma en 2013 dio lugar a la Alianza Progresista; hoy reúne más de un centenar de partidos y organizaciones."
+     "titulo": "La refundación",
+     "cuando": "1951",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El congreso fundacional se celebró en Fráncfort del 30 de junio al 3 de julio de 1951. Su declaración criticaba a la vez el capitalismo sin control y el comunismo soviético, al que llamaba nuevo imperialismo."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, muchos partidos de América Latina y Europa pertenecen a ella, tiene estatus consultivo de categoría 1 en la ONU y vínculos con regímenes como el de los Castro."
+     "titulo": "Apertura al mundo y a Latinoamérica",
+     "cuando": "1954 – 1989",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al principio veía Latinoamérica como zona de influencia de Estados Unidos y no denunció el golpe de Guatemala de 1954. El golpe de Chile de 1973 cambió su actitud, y desde el congreso de Ginebra de 1976 sumó partidos de fuera de Europa. En los ochenta apoyó mayoritariamente al sandinismo nicaragüense y mantuvo conversaciones sobre desarme con Washington y Moscú."
+      }
+     ]
+    },
+    {
+     "titulo": "Partidos incómodos y ruptura",
+     "cuando": "2011 – 2022",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 2011 expulsó a los partidos gobernantes de Túnez y Egipto tras sus revueltas y al Frente Popular de Costa de Marfil. En 2013 el SPD alemán y otros fundaron la Alianza Progresista, alegando que la IS era antidemocrática y anticuada y admitía movimientos no democráticos. En 2022 expulsó a un partido ruso que apoyó la invasión de Ucrania. Hoy reúne 132 partidos y organizaciones y la preside Pedro Sánchez."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha señalado que muchos partidos de Latinoamérica y Europa pertenecen a ella, que tiene estatus consultivo de categoría 1 en la ONU y que mantiene vínculos con regímenes como el de los Castro."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La fundación y el estatus consultivo constan. Los lazos con tiranías son interpretación del autor; en lo leído no aparecen los Castro."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La fundación consta, y también que tuvo en sus filas partidos de gobiernos autoritarios. En los artículos leídos no aparece un vínculo con los Castro ni se menciona el estatus consultivo."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -83232,18 +83898,68 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Hospitalism",
       "url": "https://en.wikipedia.org/wiki/Hospitalism",
-      "consultado": "2026-11-12"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Hospitalismo",
       "url": "https://es.wikipedia.org/wiki/Hospitalismo",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): René Spitz",
+      "url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Spitz",
+      "consultado": "2026-12-20"
      }
     ]
    },
    "conexiones": [],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Antecedentes",
+     "cuando": "1897 – años treinta",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "«Hospitalismo» es anterior a Spitz: en 1897 el médico Floyd Crandall usó la palabra para los bebés de instituciones que perdían peso, enfermaban y morían, y lo achacaba a falta de higiene, alimento, aire, ejercicio y contacto personal. A comienzos del siglo XX se intentó frenar la mortalidad con higiene y aislamiento: las enfermeras sustituían a las madres, que no solían poder visitar a sus hijos más de una vez por semana.\n\nEn los años treinta, investigaciones del Instituto Psicológico de Viena concluyeron que el entorno influía en el desarrollo y que los bebés necesitaban contacto con la madre."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que observó Spitz",
+     "cuando": "1945 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "René Spitz (1887-1974), psicoanalista nacido en Viena y emigrado a Estados Unidos en 1939, publicó en 1945 su estudio sobre el hospitalismo. Comparó bebés de una inclusa y de una guardería de una prisión de mujeres con niños criados en familia. Los de la prisión tenían juguetes, así que concluyó que el deterioro de los institucionalizados se debía sobre todo a la privación afectiva y social, no a la falta de estímulos materiales: aun con comida, higiene y atención médica enfermaban y morían más. Lo filmó en «Grief: A Peril in Infancy» (1947).\n\nLlamó depresión anaclítica a la privación parcial: si el niño recuperaba a la persona querida en tres a cinco meses, se reponía pronto."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien cuenta que tras la Segunda Guerra Mundial muchos huérfanos morían aun bien alimentados hasta que se les dio calor humano día y noche, y lo toma como prueba de que el amor es un lenguaje que nos conecta y de que la crianza debe basarse en el apego. Quien lo expone advierte que no es su especialidad."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después",
+     "cuando": "1951",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La idea influyó en el psicoanalista británico John Bowlby, que en 1951 publicó por encargo de la Organización Mundial de la Salud el informe «Maternal Care and Mental Health»: el niño necesita una relación afectuosa y continua con la madre para evitar daños permanentes. Es la base de la teoría de la privación materna y del apego."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas no coinciden en el lugar de los estudios: una habla de una inclusa en México y una guardería penitenciaria en Nueva York, y otra de orfanatos de Sudamérica. No se ha leído el estudio original ni se han revisado las críticas a su método. Tampoco se ha encontrado en lo leído un caso en que dar afecto «día y noche» frenara las muertes de huérfanos de la posguerra."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -85351,6 +86067,11 @@ window.CRONO = {
       "titulo": "The Orwell Foundation: Nineteen Eighty-Four",
       "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/books-by-orwell/nineteen-eighty-four/",
       "consultado": "2026-12-04"
+     },
+     {
+      "titulo": "Wikipedia (en): Nineteen Eighty-Four",
+      "url": "https://en.wikipedia.org/wiki/Nineteen_Eighty-Four",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -85369,24 +86090,61 @@ window.CRONO = {
    "naturaleza": "ideales-sociales",
    "detalle": [
     {
-     "titulo": "La novela",
-     "nivel": "hecho",
-     "texto": "George Orwell la escribió entre 1947 y 1948 y la publicó el 8 de junio de 1949. Popularizó el Gran Hermano, la habitación 101, la policía del pensamiento y la neolengua, que reduce el vocabulario para que lo no nombrable no pueda pensarse."
+     "titulo": "Antecedentes",
+     "cuando": "1936 – 1946",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Orwell explicó en 1946 que desde la guerra civil española escribía contra el totalitarismo y a favor del socialismo democrático. Dijo haber concebido la novela en 1943 o 1944, pensando en el reparto del mundo en zonas de influencia tras la conferencia de Teherán. Leyó «Nosotros», de Zamiatin, y tomó ideas de Burnham, Koestler y otros. El Ministerio de la Verdad se inspira en el servicio exterior de la BBC, controlado por el Ministerio de Información en la guerra."
+      }
+     ]
     },
     {
-     "titulo": "Argumento e influencia",
-     "nivel": "hecho",
-     "texto": "En un Londres totalitario, Winston Smith y Julia intentan escapar de un sistema que prohíbe la intimidad y el libre pensamiento. Orwell se inspiró en Nosotros (1924), de Zamiatin. Es de los libros más influyentes del siglo XX y «orwelliano» designa la vigilancia y la manipulación de la información."
+     "titulo": "La escritura",
+     "cuando": "1946 – 1948",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La escribió en buena parte en la isla escocesa de Jura, enfermo de tuberculosis; terminó el primer borrador en noviembre de 1947. El editor Fredric Warburg prefirió el título «1984» a «El último hombre de Europa»."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "La ficha recoge en «Según los autores» las tesis sobre ella."
+     "titulo": "La publicación",
+     "cuando": "8 de junio de 1949",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La publicó Secker & Warburg en Londres y días después Harcourt en Estados Unidos; hacia 1970 se habían vendido más de 8 millones de ejemplares allí. Popularizó el Gran Hermano, la policía del pensamiento, la neolengua y el adjetivo «orwelliano»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores afirman que Orwell hablaba como teórico de un grupo radical."
+      }
+     ]
+    },
+    {
+     "titulo": "Cómo se leyó",
+     "cuando": "1949 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Muchos críticos estadounidenses la leyeron como juicio sobre el laborismo de Attlee o sobre Stalin. El «socialismo inglés» del libro es, comparado con los ensayos de Orwell, una perversión del socialismo que él defendía. Ha sido prohibida o impugnada en distintos lugares."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la novela aparece hoy en la llamada «programación predictiva», la idea de que la ficción prepara al público para planes futuros."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Que muchos vean paralelismos actuales es un juicio, no una prueba de que la novela describiera un plan."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída indica que la novela describa un plan; los parecidos con el presente son un juicio, no una prueba."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -87671,6 +88429,11 @@ window.CRONO = {
       "titulo": "Wikipedia (it): Movimento Sociale Italiano",
       "url": "https://it.wikipedia.org/wiki/Movimento_Sociale_Italiano",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Italian Social Movement",
+      "url": "https://en.wikipedia.org/wiki/Italian_Social_Movement",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -87699,29 +88462,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
+     "titulo": "Antecedentes",
+     "cuando": "1943 – 1946",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El partido tomó nombre e ideas de la República Social Italiana, el Estado títere de la Alemania nazi que Mussolini encabezó en el norte desde 1943. En noviembre de 1946 Giorgio Almirante y otros veteranos de aquella república crearon un movimiento previo."
+      }
+     ]
+    },
+    {
      "titulo": "Fundación",
-     "nivel": "hecho",
-     "texto": "Partido neofascista fundado el 26 de diciembre de 1946 por antiguos miembros de la República Social, como Almirante y Romualdi, y del régimen. Desde 1947 usó la llama tricolor."
+     "cuando": "1946 – 1950",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El MSI se fundó en Roma el 26 de diciembre de 1946 al unirse varios grupos pequeños, con Almirante de primer jefe. Quería revivir el fascismo, atacar la democracia italiana y combatir el comunismo, con discreción por las limitaciones de la Constitución y los acuerdos con los aliados. Lo financiaron empresarios y terratenientes que temían una toma del poder comunista. En 1948 logró siete diputados y un senador. En 1950 Almirante, contrario a la OTAN, fue sustituido por De Marsanich."
+      }
+     ]
     },
     {
-     "titulo": "Línea",
-     "nivel": "hecho",
-     "texto": "Nacido en oposición al sistema democrático para mantener viva la idea fascista, no condenó el régimen pero decía no querer restaurarlo: «no renegar, no restaurar», lema de De Marsanich."
+     "titulo": "Referente de la extrema derecha europea",
+     "cuando": "1950 – 1960",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo considera la principal organización de extrema derecha europea hasta los años ochenta y sitúa como su inspirador a Evola, con su nihilismo activo y su ética guerrera; Almirante lo habría comparado con Marcuse, «solo que mejor», frase cuyo original no se ha localizado. La relación entre Evola y Almirante no fue siempre buena.\n\nSe añade que por iniciativa del partido nació en 1951 el Movimiento Social Europeo, inspirado en la idea de Mosley de una Europa nación, y el más radical Nuevo Orden Europeo, con la Falange y el Partido Socialista del Reich, lo que se lee como el regreso del nuevo orden anunciado por Hitler."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El MSI fue la referencia principal de la extrema derecha europea desde la posguerra hasta finales de los ochenta. Por iniciativa suya surgió el Movimiento Social Europeo, tras conferencias en Roma (1950) y Malmö (1951). Junio Valerio Borghese figura como presidente del partido a comienzos de los cincuenta."
+      }
+     ]
     },
     {
-     "titulo": "Final",
-     "nivel": "hecho",
-     "texto": "Tras la propuesta de Fisichella (1992) de una alianza de derecha, se disolvió el 27 de enero de 1995 en Alianza Nacional; una parte formó con Rauti el Fiamma Tricolore."
+     "titulo": "Entre el Parlamento y la violencia",
+     "cuando": "1954 – 1987",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Michelini (1954-1969) buscó integrarlo en el sistema; el MSI llegó a ser el cuarto partido y dio apoyo a gobiernos de la Democracia Cristiana. En 1960 fue el único sostén del gabinete Tambroni, hubo disturbios antifascistas en Génova y otras ciudades y el Gobierno cayó. Los radicales se escindieron, entre ellos Rauti, que creó Ordine Nuovo.\n\nAlmirante volvió en 1969, sumó a los monárquicos en 1972 y llegó ese año a casi el 9 % de los votos. El partido apoyó actos violentos de sus jóvenes y tuvo contacto con sectores del terrorismo neofascista de los años de plomo."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "La ficha recoge en «Según los autores» las tesis sobre el partido."
+     "titulo": "El final",
+     "cuando": "1987 – 1995",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gianfranco Fini sucedió a Almirante en 1987. La corrupción destapada a principios de los noventa hundió a los grandes partidos y no tocó al MSI, que había estado fuera del poder. En 1995 se disolvió en Alianza Nacional; una minoría con Rauti formó la Llama Tricolor. De Alianza Nacional, a través de una fusión y una escisión posteriores, procede el actual Hermanos de Italia."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La continuidad con el fascismo la declaraba el propio partido. La versión oficial recoge la presidencia honoraria de Borghese."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fechas de la presidencia de Borghese no coinciden entre fuentes: 1951-1953 en la versión oficial y 1952-1954 en la leída hoy. Ninguna fuente leída trata del Nuevo Orden Europeo ni confirma que Evola fuera el inspirador del partido."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -89604,12 +90405,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Otto Skorzeny",
       "url": "https://en.wikipedia.org/wiki/Otto_Skorzeny",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Johann von Leers",
       "url": "https://en.wikipedia.org/wiki/Johann_von_Leers",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Alois Brunner",
+      "url": "https://en.wikipedia.org/wiki/Alois_Brunner",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -89631,23 +90437,60 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Tras la derrota alemana, antiguos nazis buscaron refugio en países dispuestos a aprovechar su experiencia militar y de propaganda."
+     "cuando": "1945 – 1952",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la derrota alemana, antiguos nazis buscaron refugio. Johann von Leers, propagandista antisemita del ministerio de Goebbels, pasó por Italia y en 1950 llegó a Argentina. Otto Skorzeny, jefe de comandos de las SS, escapó de un internamiento en 1948 y mantuvo contacto con Reinhard Gehlen. En 1952 Mohamed Naguib tomó el poder en Egipto."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "En 1953 Skorzeny fue a Egipto, enviado por Gehlen según el artículo, como asesor militar de Naguib, y formó un equipo de antiguos oficiales de las SS y la Wehrmacht para instruir al ejército; planeó además incursiones de árabes entrenados desde Gaza en 1953-1954; según el artículo en inglés, Arafat era uno de ellos. Johann von Leers, propagandista nazi, llegó desde Argentina, se convirtió al islam como Omar Amin y asesoró al departamento de información con Naguib y Nasser."
+     "titulo": "Asesores militares",
+     "cuando": "1953 – 1954",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1953 Gehlen, que trabajaba ya indirectamente para la CIA, envió a Skorzeny como asesor militar de Naguib. Skorzeny reunió a antiguos oficiales de las SS y la Wehrmacht, entre ellos los generales Fahrmbacher y Munzel y los jefes de la Gestapo Gleim y Daemling. Instruyó además a voluntarios árabes para acciones en el canal de Suez y en Israel desde Gaza; según el artículo en inglés, uno de ellos fue Yasir Arafat. Siguió después como asesor de Nasser."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha escrito que el joven régimen acogió a miles de nazis, que Nasser, al que se describe como elegido por la CIA, pidió ayuda y Gehlen recomendó a Skorzeny, y que el equipo sirvió más tarde también a Gadafi."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, El Cairo acogió a miles de nazis, Nasser, «elegido por la CIA», pidió ayuda y Gehlen recomendó a Skorzeny; en 1962 el Mossad reclutó a Skorzeny, que listó a científicos alemanes, asesinó a Heinz Krug y envió una carta bomba en operaciones dirigidas por Shamir."
+     "titulo": "Propaganda y refugio",
+     "cuando": "1954 – 1965",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Von Leers se trasladó a Egipto a instancias del muftí Amin al-Husseini, se convirtió al islam como Omar Amin y dirigió la propaganda contra Israel en el departamento de información. Murió allí en 1965. Alois Brunner, responsable de la deportación de más de 100 000 judíos, huyó en 1954 a Egipto, donde trabajó con armas, y después a Siria, donde asesoró al régimen."
+      }
+     ]
+    },
+    {
+     "titulo": "Guerra secreta por los científicos",
+     "cuando": "1962 – 1964",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Egipto empleó a científicos alemanes en un programa de cohetes. En 1989 una revista israelí afirmó que el Mossad había reclutado a Skorzeny para informar sobre ellos; el exjefe Isser Harel confirmó que se reclutó a exnazis para espiar a países árabes. Distintas versiones sitúan el reclutamiento en 1963 o 1964."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se afirma que en 1962 el Mossad reclutó a Skorzeny, que este hizo listas de los científicos, asesinó a Heinz Krug y envió una carta bomba que mató a cinco egipcios, en operaciones dirigidas por Isaac Shamir. Lo de Krug y la carta bomba se ha contado como rumor, y en 2018 Der Spiegel dudó de que Skorzeny participara en la muerte de Krug."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Constan el asesoramiento de Skorzeny y el papel de Von Leers. El entrenamiento de Arafat lo repiten la Wikipedia en inglés y obras de divulgación, sin fuente primaria hallada: sigue sin comprobar. La cifra de miles y que Nasser fuera elegido por la CIA no aparecen en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Constan el asesoramiento de Skorzeny y el trabajo de Von Leers. El entrenamiento de Arafat solo lo recoge el artículo, sin documento primario visto. La cifra de miles, la elección de Nasser por la CIA, el servicio a Gadafi y el papel de Shamir no aparecen en lo leído."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -90970,12 +91813,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): New European Order",
       "url": "https://en.wikipedia.org/wiki/New_European_Order",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): European Social Movement",
       "url": "https://en.wikipedia.org/wiki/European_Social_Movement",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -91001,23 +91844,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "El Movimiento Social Italiano tejió a finales de los cuarenta contactos con grupos afines de Europa y en 1950 reunió en Roma a Mosley, defensor de «Europa, una nación», a la Falange y a otras figuras de extrema derecha."
+     "cuando": "finales de los años 40 – 1950",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Movimiento Social Italiano (MSI) tejió contactos con grupos afines de Europa, con un centro de estudios y la revista Europa Unita. En 1950 reunió en Roma a Oswald Mosley, cuyo movimiento defendía «Europa, una nación», a representantes de la Falange y a otras figuras de extrema derecha."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "En el congreso de Malmö de 1951 nació el Movimiento Social Europeo, con Per Engdahl al frente de un consejo que incluía al italiano De Marsanich, al francés Bardèche y al alemán Priester. Los que lo veían poco racista y anticomunista, con René Binet, rompieron y formaron ese año en Zúrich, con Amaudruz, una oficina de enlace que en 1954 tomó el nombre de Nuevo Orden Europeo, con secretaría en Lausana y un programa de jerarquía racial. A sus reuniones asistieron miembros de la Falange, el MSI y el Partido Socialista del Reich; en 1955 se dividió por el Tirol del Sur."
+     "titulo": "Malmö y la escisión",
+     "cuando": "1951",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En un segundo congreso en Malmö nació el Movimiento Social Europeo, con el sueco Per Engdahl al frente de un consejo de cuatro, con De Marsanich (MSI), Maurice Bardèche y Karl-Heinz Priester. Proponía un imperio europeo anticomunista y corporativo. Un grupo encabezado por René Binet lo consideró tibio en lo racial y en el anticomunismo, y ese año formó en Zúrich, con Gaston-Armand Amaudruz, una oficina de enlace."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se sostiene que la iniciativa del MSI, inspirada en la idea de Mosley, y la escisión más radical, con la Falange y el Partido Socialista del Reich, suponían el regreso del nuevo orden europeo que había anunciado Hitler."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, por iniciativa del MSI nació el Movimiento Social Europeo, inspirado en Mosley, y el más radical Nuevo Orden Europeo, con la Falange y el Partido Socialista del Reich: volvía el nuevo orden anunciado por Hitler."
+     "titulo": "El Nuevo Orden Europeo en marcha",
+     "cuando": "1953 – 1955",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La oficina tomó el nombre de Nuevo Orden Europeo en 1954, con secretaría en Lausana dirigida por Amaudruz. Defendía un orden mundial basado en la jerarquía racial y negaba el Holocausto. A sus reuniones asistieron miembros de la Falange, el MSI y el Partido Socialista del Reich. En 1955 la disputa por el Tirol del Sur con el MSI provocó la salida de grupos de habla alemana."
+      }
+     ]
+    },
+    {
+     "titulo": "Declive",
+     "cuando": "1956 – 1997",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Movimiento Social Europeo quedó casi inactivo hacia 1957. El Nuevo Orden Europeo siguió de forma intermitente como red de contactos, con Amaudruz como figura visible. El neofascista italiano Stefano Delle Chiaie admitió en 1997, ante una comisión parlamentaria, haber participado en él."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El relato del autor coincide en lo esencial con lo leído. Que fuera el regreso del proyecto de Hitler es su lectura; la ideología racial de la escisión sí consta."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La fundación, los participantes y la ideología racial constan. Presentarlo como la continuación del proyecto de Hitler es una interpretación; el peso real de estas redes no se ha medido en lo leído."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -91179,7 +92055,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): International Civil Aviation Organization",
       "url": "https://en.wikipedia.org/wiki/International_Civil_Aviation_Organization",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -91194,28 +92070,46 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Existió una comisión internacional de navegación aérea hasta 1945."
+     "cuando": "1903 – 1944",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Antes de la OACI hubo conferencias internacionales sobre señales y distintivos (Berlín, 1903 y 1906; Londres, 1912). La Convención de París de 1919 creó la Comisión Internacional de Navegación Aérea, que funcionó hasta 1945."
+      }
+     ]
     },
     {
-     "titulo": "Creación",
-     "nivel": "hecho",
-     "texto": "El 7 de diciembre de 1944, 52 países firmaron en Chicago el Convenio de Aviación Civil Internacional, que creaba una organización provisional hasta que 26 lo ratificaran."
+     "titulo": "El Convenio de Chicago",
+     "cuando": "1944 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 7 de diciembre de 1944, 52 países firmaron en Chicago el Convenio sobre Aviación Civil Internacional. Preveía una organización provisional, que empezó a actuar el 6 de junio de 1945, hasta que 26 países lo ratificaran. El número 26 llegó en marzo de 1947, el convenio entró en vigor el 4 de abril y en octubre de 1947 la OACI pasó a ser agencia especializada de la ONU."
+      }
+     ]
     },
     {
-     "titulo": "Funciones",
-     "nivel": "hecho",
-     "texto": "Agencia de la ONU con sede en Montreal: coordina la navegación aérea y aprueba normas sobre navegación, seguridad, fronteras e investigación de accidentes, elaboradas por una comisión técnica de 19 expertos y adoptadas por un consejo político. Es la única con autoridad entre los Estados firmantes; la IATA, en cambio, es una asociación de aerolíneas."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Giuseppe Nocera usa los códigos del billete para decir que regula los aeropuertos mundiales junto con la IATA."
+     "titulo": "Qué hace y qué no",
+     "cuando": "1947 en adelante",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con sede en Montreal, adopta normas y prácticas recomendadas sobre navegación aérea, infraestructuras, seguridad, trámites fronterizos e investigación de accidentes. Las prepara una comisión técnica de 19 expertos y las aprueba un consejo político tras consultar a los Estados. Su autoridad alcanza a los Estados firmantes. La IATA es otra cosa: una asociación comercial de aerolíneas. Cada una tiene su propio sistema de códigos: los de aeropuerto de la OACI tienen cuatro letras y los de la IATA tres, y en general no guardan relación."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "A partir del código de aeropuerto del billete, se ha sostenido que la OACI regula los aeropuertos de todo el mundo y que la IATA, aunque formalmente ajena, responde a la organización de comercio y a la comisión económica europea de la ONU, y por tanto al sistema de Naciones Unidas."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La autoridad normativa deriva de un convenio que firman los Estados. La IATA es privada y distinta."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída muestra que la IATA dependa de la ONU. Los códigos de aeropuerto de tres letras son los de la IATA, no los de la OACI. La autoridad de la OACI nace de un convenio que firman los propios Estados, lo que no equivale a un control total de la ONU sobre los aeropuertos."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -91334,7 +92228,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): OECD",
       "url": "https://en.wikipedia.org/wiki/OECD",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Château de la Muette",
+      "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_la_Muette",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -91348,24 +92247,65 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Antecesora",
-     "nivel": "hecho",
-     "texto": "La Organización Europea de Cooperación Económica nació del Plan Marshall y de la conferencia de dieciséis países; se creó en 1948, con Robert Marjolin al frente, para poner en marcha la recuperación conjunta."
+     "titulo": "La antecesora",
+     "cuando": "1948 – 1952",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En abril de 1948 los países europeos que recibían ayuda del Plan Marshall crearon la Organización Europea de Cooperación Económica (OECE), cuya función principal era repartir el dinero estadounidense. Solo tenía miembros de Europa occidental y la dirigió el francés Robert Marjolin (1948-1955)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha presentado 1948 como el año de fundación de la propia OCDE."
+      }
+     ]
     },
     {
-     "titulo": "La OCDE",
-     "nivel": "hecho",
-     "texto": "El convenio se firmó el 14 de diciembre de 1960 y se fundó en 1961, con sede en París. Coordina políticas económicas y sociales de 38 Estados; se la llama el club de los países ricos: en 2017 sus miembros sumaban el 62,2 % del PIB nominal mundial."
+     "titulo": "La sede",
+     "cuando": "1921 – 1949",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El actual castillo de la Muette lo construyó en 1921-1922 el barón Henri James de Rothschild como residencia en París. La marina alemana lo ocupó en la guerra y el ejército estadounidense en 1945; en 1949 pasó a ser sede de la OECE."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se destaca que la sede parisina había sido propiedad de los Rothschild."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "La ficha recoge en «Según los autores» las tesis sobre ella."
+     "titulo": "De la OECE a la OCDE",
+     "cuando": "1952 – 1961",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Acabada la ayuda Marshall en 1952, la OECE se centró en asuntos económicos y perdió peso tras los Tratados de Roma de 1957. El convenio de la OCDE se firmó el 14 de diciembre de 1960 y la sustituyó en septiembre de 1961, con EE. UU. y Canadá como miembros de pleno derecho."
+      }
+     ]
+    },
+    {
+     "titulo": "Poder y dinero hoy",
+     "cuando": "1961 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tiene 38 miembros. La pagan sus gobiernos: la mayor fuente de ingresos son las cuotas obligatorias, según el tamaño de cada economía (unos 229,9 millones de euros en 2024), y los ingresos anuales superan los 900 millones de euros. Fija modelos y guías de fiscalidad internacional y en 2021 encauzó el acuerdo de un impuesto mínimo del 15 % a las multinacionales. Sus directrices para multinacionales no son vinculantes. El secretario general se elige por consenso."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que define políticas económicas globales: que hasta 1998 se limitaba a lo macroeconómico y desde entonces actúa como organismo multilateral, en sintonía con el sistema de la ONU."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su origen está ligado al dinero estadounidense de la posguerra.\n\nPendiente: cómo se financia y cómo se adoptan sus normas."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída respalda un cambio de naturaleza en 1998 ni que la propiedad anterior del edificio dé a los Rothschild influencia en la organización."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -91617,7 +92557,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): International Organization for Migration",
       "url": "https://en.wikipedia.org/wiki/International_Organization_for_Migration",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Organización Internacional para las Migraciones",
@@ -91627,7 +92567,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): International Organization for Migration",
       "url": "https://en.wikipedia.org/wiki/International_Organization_for_Migration",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Global Compact for Migration",
+      "url": "https://en.wikipedia.org/wiki/Global_Compact_for_Migration",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -91642,23 +92587,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Nació en el desorden migratorio de la Europa occidental tras la Segunda Guerra Mundial."
+     "cuando": "1945 – 1951",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Europa de posguerra tenía una gran cantidad de desplazados y refugiados. En 1951 se creó para atenderlo el Comité Intergubernamental Provisional para los Movimientos Migratorios de Europa."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Se creó en 1951 como Comité Intergubernamental Provisional para los Movimientos Migratorios de Europa, por tratado entre Estados. Con sede en Ginebra, es el principal organismo sobre migración: gestión de flujos, cooperación entre países y ayuda a migrantes, refugiados y desplazados, a menudo junto al ACNUR. Está asociada a la ONU desde 2016 y tiene más de 170 Estados miembros. Ha recibido críticas, como las de Amnistía y Human Rights Watch en 2003 por su papel en la política australiana con solicitantes de asilo."
+     "titulo": "Una agencia de transporte que cambia de nombre",
+     "cuando": "1951 – 1989",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Empezó como organismo logístico: organizó el traslado de casi un millón de migrantes en los años cincuenta, compitiendo con las agencias privadas de viajes. En 1952 pasó a llamarse Comité Intergubernamental para las Migraciones Europeas, en 1980 Comité Intergubernamental para las Migraciones y en 1989 Organización Internacional para las Migraciones."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, la OIM y el ACNUR, en Ginebra, controlan lo relativo a inmigrantes y refugiados, y la OIM impulsó el Pacto de Migración de 2018."
+     "titulo": "En la órbita de la ONU y el Pacto",
+     "cuando": "1992 – 2018",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Obtuvo estatus de observador en la Asamblea General en 1992 y en 2016 pasó a ser organización asociada a la ONU. Apoyó la creación del Pacto Mundial para la Migración, adoptado en Marrakech en diciembre de 2018 y respaldado por la Asamblea General por 152 votos contra 5 (Estados Unidos, Hungría, Israel, República Checa y Polonia) y 12 abstenciones. El pacto no es jurídicamente vinculante y reconoce la soberanía de los Estados sobre su política migratoria. La OIM coordina la red de la ONU creada para aplicarlo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se sostiene que la OIM, con el ACNUR, controla desde Ginebra lo relativo a inmigrantes y refugiados, y que fue la impulsora del pacto de 2018."
+      }
+     ]
+    },
+    {
+     "titulo": "Dinero y críticas",
+     "cuando": "2003 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tiene 174 Estados miembros y declaró en 2024 un presupuesto de unos 3700 millones de dólares, de aportaciones voluntarias de Estados y donaciones. En 2003 Amnistía y Human Rights Watch criticaron que gestionara para Australia centros de solicitantes de asilo en Nauru y Manus; hubo más críticas en 2022 por el alojamiento de refugiados en Indonesia, pagado por Australia."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La función de gestión es pública y responde ante los Estados; llamarla control es lectura del autor. El Pacto de 2018 no aparece en los pasajes buscados."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Su apoyo al pacto está comprobado. Actúa por encargo y con dinero de los Estados; llamar control a esa gestión es una interpretación. Las críticas apuntan más bien a que sirve a la política de cierre de algunos gobiernos."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -91696,7 +92674,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): International Maritime Organization",
       "url": "https://en.wikipedia.org/wiki/International_Maritime_Organization",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "OMI: breve historia",
@@ -91725,29 +92703,57 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Antes",
-     "nivel": "hecho",
-     "texto": "La seguridad marítima se regulaba con convenios sueltos, como el de Salvaguarda de la Vida en el Mar de 1914, tras el Titanic."
+     "titulo": "Antecedentes",
+     "cuando": "1914 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La seguridad del mar se regulaba con convenios sueltos. El más conocido es el de Salvaguarda de la Vida en el Mar (SOLAS) de 1914, adoptado tras el hundimiento del Titanic."
+      }
+     ]
     },
     {
-     "titulo": "Creación",
-     "nivel": "hecho",
-     "texto": "La conferencia marítima de la ONU en Ginebra, en febrero y marzo de 1948, acordó el organismo, que tardó diez años en entrar en vigor; su primera asamblea fue el 6 de enero de 1959, con otro nombre."
+     "titulo": "La creación",
+     "cuando": "1948 – 1959",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Conferencia Marítima de la ONU en Ginebra, en febrero y marzo de 1948, acordó un organismo internacional. Tardó diez años en entrar en vigor: Canadá fue el primero en ratificar, en octubre de 1948, y hasta marzo de 1958 no se alcanzaron los 21 Estados necesarios. Se llamó Organización Consultiva Marítima Intergubernamental (OCMI) y celebró su primera asamblea en Londres en enero de 1959."
+      }
+     ]
     },
     {
-     "titulo": "Hoy",
-     "nivel": "hecho",
-     "texto": "Agencia especializada con sede en Londres que regula seguridad, medio ambiente y cuestiones jurídicas del transporte marítimo. Gobierna una asamblea bienal con un consejo de 40 miembros y cinco comités; tiene 176 Estados."
+     "titulo": "Qué ha regulado",
+     "cuando": "1959 – 2004",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Puso al día el SOLAS (1960 y 1974), asumió el convenio de 1954 contra la contaminación por petróleo, impulsó el convenio MARPOL contra la contaminación desde buques, los de líneas de carga, abordajes y formación de tripulaciones y, desde 2004, un código obligatorio de protección de barcos y puertos. Pasó a llamarse OMI en 1982."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "La ficha recoge en «Según los autores» la tesis y la cifra de Giuseppe Nocera."
+     "titulo": "Quién manda hoy",
+     "cuando": "2023 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tiene 176 Estados miembros. Gobierna una asamblea cada dos años, con un consejo de 40 miembros. Las normas las aplican sobre todo las autoridades marítimas de cada país, que pueden inspeccionar buques extranjeros en sus puertos. En abril de 2025 su comité ambiental aprobó reglas para llevar las emisiones del transporte marítimo a cero neto hacia 2050, con un precio al carbono; en octubre hubo una reunión extraordinaria sobre su adopción."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha sostenido que regula casi todo el transporte marítimo mundial, más de cuatro quintas partes de los envíos."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Es un regulador acordado entre Estados. La cifra de más del 80 % consta como la parte del comercio mundial que va por mar, según la propia OMI."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La cifra de más del 80 % es, según la propia OMI, la parte del comercio mundial que va por mar, no una medida de lo que la organización controla. En lo leído hoy no consta su financiación."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -93019,7 +94025,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Operation Highjump",
       "url": "https://en.wikipedia.org/wiki/Operation_Highjump",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): New Swabia",
+      "url": "https://en.wikipedia.org/wiki/New_Swabia",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -93032,24 +94043,61 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Qué fue",
-     "nivel": "hecho",
-     "texto": "Programa de desarrollo antártico de la marina de EE. UU. de 1946-1947, organizado por el contraalmirante Byrd y mandado por el contraalmirante Larson. Empezó el 26 de agosto de 1946 y acabó a finales de febrero de 1947, con 4.700 hombres, 13 barcos y 33 aviones."
+     "titulo": "Antecedentes alemanes",
+     "cuando": "1938 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Alemania envió en diciembre de 1938 una expedición secreta a la Antártida al mando del capitán Alfred Ritscher. Su objetivo principal era buscar un emplazamiento para una estación ballenera y reducir la dependencia del aceite importado. Cartografió desde el aire una zona que llamó Nueva Suabia y volvió a Hamburgo en abril de 1939. No construyó allí ninguna estación ni base permanente."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha sostenido que aquella expedición, autorizada por Göring, junto con una frase de Dönitz sobre un refugio para el Führer, alimentó los rumores de bases nazis en el hielo."
+      }
+     ]
     },
     {
-     "titulo": "Objetivos",
-     "nivel": "hecho",
-     "texto": "Establecer la base Little America IV, probar la logística de barcos, aviones y equipos en la Antártida, entrenar personal, fotografiar y cartografiar, y por seguridad nacional probar navegación y comunicaciones polares y mantener presencia donde podía haber reclamaciones de soberanía."
+     "titulo": "La expedición de Byrd",
+     "cuando": "agosto de 1946 – febrero de 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Programa de la Marina de Estados Unidos organizado por el contraalmirante Richard Byrd. Llevó 4700 hombres, 13 barcos y 33 aviones para instalar la base Little America IV. Murieron cuatro hombres, tres de ellos al estrellarse un avión en una ventisca. Se retiró a finales de febrero por la llegada temprana del invierno."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano la relaciona con la expedición alemana y con leyendas de platillos."
+     "titulo": "Para qué",
+     "cuando": "1946 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entrenar personal y probar barcos, aviones y equipos en frío extremo; estudiar el coste de mantener bases; fotografiar y cartografiar; probar navegación y comunicaciones polares; y afianzar una posible soberanía estadounidense, objetivo que se negó en público. Byrd advirtió en marzo de 1947 de que, en otra guerra, Estados Unidos podría ser atacado por aviones a través de los polos."
+      }
+     ]
+    },
+    {
+     "titulo": "La leyenda",
+     "cuando": "después de 1945",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Según la leyenda que algunos autores recogen, la expedición fue en realidad una invasión rechazada por platillos nazis."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Las teorías sobre Nueva Suabia afirman que tras la expedición de 1938-39 se levantó allí una gran base donde habrían sobrevivido jerarcas y tropas nazis. No consta que Alemania dejara ninguna base."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Los objetivos descritos son militares, científicos y de soberanía. En lo leído no hay combate ni base alemana."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos leídos no recogen combate ni enemigo alguno. No se han consultado los archivos desclasificados de la operación ni el estudio de Summerhayes y Beeching sobre el mito."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -95232,7 +96280,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Gehlen Organization",
       "url": "https://en.wikipedia.org/wiki/Gehlen_Organization",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -95249,29 +96297,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Creación",
-     "nivel": "hecho",
-     "texto": "Servicio de inteligencia creado en junio de 1946 por las autoridades estadounidenses de ocupación con antiguos miembros de la sección Ejércitos Extranjeros Este, bajo Reinhard Gehlen, jefe de la inteligencia militar alemana en el frente oriental."
+     "titulo": "Antecedentes",
+     "cuando": "hasta 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Reinhard Gehlen, general de la Wehrmacht, había dirigido en el frente oriental la sección de inteligencia militar Ejércitos Extranjeros Este."
+      }
+     ]
     },
     {
-     "titulo": "Con la CIA",
-     "nivel": "hecho",
-     "texto": "Desde 1947 se orientó al espionaje político, económico y técnico contra el Este. Según un informe, fue durante años los únicos ojos y oídos de la CIA en el bloque soviético: ponía el personal y la CIA el dinero, coches y aviones. Entrevistaba a los prisioneros que volvían de la URSS."
+     "titulo": "La creación",
+     "cuando": "1946 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las autoridades estadounidenses de ocupación crearon en junio de 1946 la organización con antiguos miembros de aquella sección. Gehlen trabajaba bajo la inteligencia del ejército de Estados Unidos y buscaba ligarse a la CIA; en 1947 la alianza con la recién creada agencia la orientó al espionaje político, económico y técnico contra el bloque del Este."
+      }
+     ]
     },
     {
-     "titulo": "Exnazis y sucesión",
-     "nivel": "hecho",
-     "texto": "En 1953 se reconoció ante el Bundestag que unos 40 empleados venían de las SS y el SD; también hubo infiltración soviética. En 1956 se convirtió en el BND."
+     "titulo": "Seguir el dinero",
+     "cuando": "1947 – 1956",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La organización ponía el personal y la CIA el dinero, los coches y los aviones; en 1948 tenía un presupuesto anual de 1,5 millones de dólares. Según un informe, fue durante años los únicos ojos y oídos de la CIA sobre el terreno en el bloque soviético. Entrevistó a todos los prisioneros alemanes que volvieron de la URSS entre 1947 y 1955."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Skorzeny, fugado en 1948 con ayuda de la inteligencia estadounidense, reclutó para la organización, y que Allen Dulles, miembro de la Orden de Malta, contrató a antiguos nazis en Egipto."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "La ficha recoge en «Según los autores» las tesis sobre la organización."
+     "titulo": "Los exnazis y los topos",
+     "cuando": "1947 – 1961",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Empleó a cientos de antiguos miembros del partido nazi. Gehlen reconoció en 1953 ante una comisión del Bundestag que unos 40 venían de las SS y el SD; un diario británico cifró en al menos 100 los antiguos miembros de la Gestapo o las SS, entre ellos Alois Brunner. Los soviéticos la penetraron a fondo, a menudo con exnazis reclutados por ellos; Heinz Felfe y otros dos, descubiertos en 1961, les habían entregado miles de documentos."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después",
+     "cuando": "1956 – 1968",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 1 de abril de 1956 pasó a ser el BND, el servicio de inteligencia exterior de la República Federal, con Gehlen de presidente hasta 1968. El BND siguió empleando a antiguos nazis. Un responsable de la CIA que trabajó con Gehlen defendió que lo negativo escrito sobre él no respondía a los hechos; otro historiador sostiene que los nazis contratados engañaron al ejército estadounidense."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El empleo de exmiembros de las SS y la financiación estadounidense están documentados: seguir el dinero aquí lleva a la CIA."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El empleo de antiguos miembros de las SS y la financiación estadounidense están documentados. El artículo leído no menciona a Skorzeny como reclutador ni los contratos de Egipto."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -95462,7 +96548,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): World Customs Organization",
       "url": "https://en.wikipedia.org/wiki/World_Customs_Organization",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -95477,23 +96563,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "En 1947 trece gobiernos del comité europeo de cooperación económica acordaron estudiar una unión aduanera, origen de un consejo aduanero propio."
+     "cuando": "1947 – 1950",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1947 el comité europeo de cooperación económica, ligado a la reconstrucción, creó un grupo para estudiar una unión aduanera compatible con el acuerdo de aranceles y comercio (GATT). De ese trabajo salió en 1950, firmada en Bruselas, la convención que creó el Consejo de Cooperación Aduanera."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "La convención que creó el Consejo de Cooperación Aduanera entró en vigor en 1952 y su primera sesión se celebró en Bruselas el 26 de enero de 1953, con diecisiete países europeos. En 1994 pasó a llamarse Organización Mundial de Aduanas. Administra el Sistema Armonizado de clasificación de mercancías y los aspectos técnicos de los acuerdos de comercio sobre valoración y origen, y ayuda a las aduanas a cooperar y recaudar."
+     "titulo": "Puesta en marcha",
+     "cuando": "1952 – 1953",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La convención entró en vigor en 1952 y el consejo celebró su primera sesión en Bruselas el 26 de enero de 1953, con 17 miembros fundadores."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, la organización se adhirió en 2015 a la Agenda 2030 y es un organismo clave para el globalismo."
+     "titulo": "Expansión y poder técnico",
+     "cuando": "1988 – 1994",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se extendió fuera de Europa, en especial con los países surgidos de la descolonización. Desde 1988 rige el Sistema Armonizado, con el que se clasifican las mercancías, y administra los aspectos técnicos de los acuerdos de valoración y origen de la Organización Mundial del Comercio. En 1994 adoptó su nombre actual."
+      }
+     ]
+    },
+    {
+     "titulo": "Hoy",
+     "cuando": "2023 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sus miembros controlan las aduanas de 187 países, más del 98 % del comercio internacional. Se ocupa de la seguridad de la cadena de suministro, el contrabando, las falsificaciones, la digitalización y la inteligencia artificial aplicada a las aduanas. La dirige desde 2024 el estadounidense Ian Saunders."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se sostiene que se adhirió en 2015 a la Agenda 2030 y que es un organismo clave para el globalismo."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La versión oficial recoge que sus programas de apoyo a los objetivos de desarrollo sostenible son públicos; la adhesión de 2015 no aparece en los pasajes buscados. El papel de control global es tesis del autor."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Su influencia técnica sobre el comercio mundial es real y la ejercen los Estados miembros. La adhesión de 2015 a la Agenda 2030 no aparece en el artículo leído, y verla como instrumento de control global es una interpretación."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -96005,12 +97124,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: OTAN",
       "url": "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_del_Tratado_del_Atl%C3%A1ntico_Norte",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): NATO",
       "url": "https://en.wikipedia.org/wiki/NATO",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -96028,29 +97147,71 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Cómo nació (1947-1949)",
-     "nivel": "hecho",
-     "texto": "La OTAN es una alianza militar regida por el Tratado de Washington, firmado el 4 de abril de 1949, que obliga a sus miembros a defender a cualquiera que sea atacado por una potencia externa. Según la fuente, el contexto era la preocupación occidental por la política expansionista soviética: la ONU no podía mantener la estabilidad porque los vetos soviéticos bloqueaban las propuestas de Estados Unidos en el Consejo de Seguridad, y entre 1947 y 1949 hubo amenazas a Noruega, Grecia, Turquía y Checoslovaquia, el golpe de Praga (febrero de 1948) y el bloqueo de Berlín (junio de 1948 a mayo de 1949). En marzo de 1948 Francia, Bélgica, Países Bajos, Luxemburgo y el Reino Unido firmaron el Tratado de Bruselas (Unión Europea Occidental). Se negoció después una alianza más amplia con Estados Unidos y Canadá, a la que se invitó a Dinamarca, Islandia, Italia, Noruega y Portugal, sobre la base del artículo 51 de la Carta de la ONU. La dificultad principal fue incorporar a Estados Unidos, cuya Constitución impedía una alianza militar en tiempo de paz: el senador Vandenberg promovió la Resolución 239 (11 de junio de 1948), y el Senado hizo constar en el artículo 5 que cada país decidiría libremente las medidas ante una agresión, para conservar la decisión del Congreso. La fuente cita un acuerdo secreto británico llamado Pentagon Paper, con la marca «cita requerida»."
+     "titulo": "Antecedentes",
+     "cuando": "1947 – 1948",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Occidente preocupaba la expansión soviética y los vetos de la URSS bloqueaban el Consejo de Seguridad de la ONU. En marzo de 1948 Francia, Bélgica, Países Bajos, Luxemburgo y el Reino Unido firmaron el Tratado de Bruselas. La Constitución de EE. UU. se consideraba un obstáculo para aliarse en tiempo de paz; el senador Vandenberg promovió la resolución del Senado de 11 de junio de 1948 que abrió la puerta."
+      }
+     ]
+    },
+    {
+     "titulo": "El Tratado de Washington",
+     "cuando": "4 de abril de 1949",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Estados Unidos, Canadá y diez países europeos firmaron en Washington una alianza defensiva basada en el artículo 51 de la Carta de la ONU: un ataque exterior contra un miembro obliga a los demás a responder, decidiendo cada uno las medidas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha afirmado que la organización se fundó en Londres."
+      }
+     ]
     },
     {
      "titulo": "La Guerra Fría",
-     "nivel": "hecho",
-     "texto": "En sus primeros años la OTAN fue sobre todo una asociación política; la guerra de Corea llevó a crear una estructura militar permanente bajo dirección de Estados Unidos. En 1952 entraron Grecia y Turquía. En 1954 la Unión Soviética propuso unirse y los aliados lo rechazaron; el ingreso de Alemania Occidental el 9 de mayo de 1955 tuvo como respuesta inmediata el Pacto de Varsovia, firmado el 14 de mayo de 1955. En 1958 De Gaulle protestó por el papel hegemónico de Estados Unidos y propuso una dirección tripartita; al no obtenerla, retiró su flota del Mediterráneo (1959), prohibió armas nucleares extranjeras en Francia, probó su bomba (1960) y en 1966 sacó a las fuerzas francesas del mando integrado y ordenó salir a las tropas no francesas, por lo que el cuartel general (SHAPE) se trasladó en 1967 a Bélgica; Francia siguió en la alianza. España firmó el tratado el 30 de mayo de 1982 y, tras un referéndum en 1986 (52,54 % a favor de permanecer), se mantuvo fuera de la estructura militar integrada hasta el 1 de enero de 1999."
+     "cuando": "1950 – 1982",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al principio fue sobre todo una asociación política; la guerra de Corea llevó a una estructura militar permanente bajo dirección de EE. UU., con su cuartel general (SHAPE) en 1951. Entraron Grecia y Turquía (1952) y Alemania Occidental (1955), a lo que respondió el Pacto de Varsovia. De Gaulle, contrario a la hegemonía estadounidense, sacó a Francia del mando integrado en 1966. España firmó en 1982 y ratificó la permanencia en referéndum en 1986."
+      }
+     ]
     },
     {
-     "titulo": "Después de 1989",
-     "nivel": "hecho",
-     "texto": "El Pacto de Varsovia se disolvió el 1 de julio de 1991 y la OTAN reformuló sus objetivos. Su primera operación de ataque fue Fuerza Deliberada en Bosnia (1995) y en 1999 llevó a cabo Fuerza Aliada contra Yugoslavia por Kosovo, de la que se ocupa la ficha de las guerras yugoslavas. En 1999 se incorporaron Polonia, Hungría y la República Checa, y en 2004 Bulgaria, Eslovaquia, Eslovenia, Rumanía y los tres países bálticos. La fuente recoge que George Kennan criticó en 1997 y 1998 la expansión y habla de un incumplimiento de acuerdos entre Baker y Gorbachov (sin dar más detalle en el texto que leí). Tras el 11 de septiembre de 2001 Estados Unidos invocó por primera y única vez el artículo 5; la OTAN lideró desde agosto de 2003 la misión ISAF en Afganistán, y en Irak se limitó a entrenar fuerzas de seguridad, porque Alemania y otros países se negaron a implicar a la alianza en una guerra iniciada por Estados Unidos y el Reino Unido. El artículo 4 (consultas) se ha invocado cuatro veces: tres por Turquía (guerra de Irak y guerra civil siria) y una por Polonia en 2014. Tras la invasión rusa de Ucrania en 2022 entraron Finlandia (abril de 2023) y Suecia (marzo de 2024). Hoy son 32 miembros, con sede en Bruselas."
+     "titulo": "Ampliaciones y guerras",
+     "cuando": "1989 – 2024",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras caer el Muro incorporó a antiguos miembros del Pacto de Varsovia: Polonia, Hungría y Chequia en 1999 y siete países más en 2004. Atacó en Bosnia (1995) y Yugoslavia (1999). Tras el 11 de septiembre de 2001 activó por primera vez el artículo 5 y después actuó en Afganistán; en 2011, en Libia. George Kennan criticó la ampliación en 1997 y la fuente habla de incumplimiento de acuerdos entre Baker y Gorbachov. Tras la invasión de Ucrania entraron Finlandia (2023) y Suecia (2024)."
+      }
+     ]
     },
     {
-     "titulo": "Cómo funciona y qué críticas recibe",
-     "nivel": "hecho",
-     "texto": "Está gobernada por el Consejo del Atlántico Norte, formado por los representantes permanentes de cada miembro, que se reúne al menos una vez por semana y decide siempre por unanimidad: no hay votación por mayoría y cada nación conserva su soberanía. Lo preside el secretario general. Hay también una Asamblea Parlamentaria y una estructura militar dirigida por el Comité Militar. En 2017, según la fuente, el gasto militar conjunto de los miembros era el 52 % del mundial; en la cumbre de Newport (2014) se acordó llegar al menos al 2 % del PIB en 2024, y en 2025 se ordenó ampliarlo hasta el 5 %, y España se abstuvo y lo subió solo al 2,1 %. Entre las críticas recogidas están las de los ministros francés y británico durante la intervención en Libia, la de la UNESCO por el bombardeo de la televisión estatal libia, las del gobierno venezolano que dijo que buscaba los recursos naturales libios y las del ruso Lavrov sobre Malí, Siria e Irán. La fuente trata también la cuestión de si el artículo 5 cubre a Ceuta y Melilla, y recoge que en 2026 el secretario general Mark Rutte describió la alianza como «una plataforma para que los Estados Unidos proyecten poder»; no he contrastado esa frase."
+     "titulo": "Quién manda y quién paga",
+     "cuando": "2014 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La sede está en Bruselas y tiene 32 miembros. Decide el Consejo del Atlántico Norte, por unanimidad, presidido por el secretario general; la estructura militar la encabeza el Comité Militar. Cada país paga sus ejércitos y hay un presupuesto común de unos 5000 millones de euros (2026). EE. UU. es quien más gasta, y el conjunto supera la mitad del gasto militar mundial. En 2014 se fijó llegar al 2 % del PIB; en 2025, por exigencia de Trump, al 5 % con plazo en 2035, del que España se desmarcó."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que, aunque parece independiente, la controlan las órdenes del Templo y Constantiniana, y la ven como un regreso a la época de los Estados Pontificios."
+      }
+     ]
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Esta ficha tiene un autor registrado (sus tesis están arriba, con su versión oficial al lado); la sección «En detalle» solo recoge la versión de la fuente abierta. La fuente es un artículo de una enciclopedia abierta con una marca «cita requerida» y pasajes de actualidad que no he comprobado. No he leído la lista de miembros ni los acuerdos con países ajenos. Siguiendo la regla de seguir el dinero y el poder, queda abierto cómo se reparte la financiación real (la fuente solo da el porcentaje conjunto del gasto militar), qué industrias de defensa se benefician de las ampliaciones y quién decidió en cada caso las ampliaciones al Este. No consta aquí y queda como tema abierto, no como dato."
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída apoya el control por órdenes caballerescas ni la fundación en Londres. Tampoco se ha leído qué industrias de armamento ganan con las ampliaciones y el aumento del gasto."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -98420,7 +99581,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): National Renaissance Party (United States)",
       "url": "https://en.wikipedia.org/wiki/National_Renaissance_Party_(United_States)",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -98442,28 +99603,50 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Fundación",
-     "nivel": "hecho",
-     "texto": "Grupo neonazi estadounidense creado en enero de 1949 por Kurt Mertig, veterano pronazi ligado a la Liga Germano-Estadounidense, fusionando organizaciones fascistas previas, entre ellas el Partido Animista de James Madole."
+     "cuando": "1945 – 1949",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El National Renaissance Party fue un grupo neonazi de Estados Unidos creado en enero de 1949 por Kurt Mertig, veterano pronazi ligado a la Liga Germano-Estadounidense, al fundir organizaciones fascistas anteriores, entre ellas el Partido Animista que James H. Madole había creado en 1945. El nombre sale de una frase del testamento de Hitler. Mertig cedió pronto la jefatura a Madole, que la tuvo 30 años desde Nueva York."
+      }
+     ]
     },
     {
-     "titulo": "Madole y actividad",
-     "nivel": "hecho",
-     "texto": "Mertig le cedió pronto la jefatura, que Madole ejerció 30 años desde Nueva York. En 1953 creó un centro de pensamiento dirigido por H. Keith Thompson. Salió en prensa en los años cincuenta y sesenta por disturbios. En 1954 los investigadores le calculaban entre 200 y 700 miembros, otros nunca más."
+     "titulo": "Dinero, contactos y violencia",
+     "cuando": "1950 – 1967",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1953 creó un centro de estudios dirigido por H. Keith Thompson. Thompson y Frederick Weiss pagaron a comienzos de los cincuenta una tirada ampliada del boletín con un texto de Francis Parker Yockey; Eustace Mullins escribió en él. En 1954 la comisión de actividades antiamericanas lo investigó, sin acusación; los investigadores calculaban entre 200 y 700 miembros y el politólogo John George, nunca más de 50. Protagonizó disturbios en Nueva York, y Madole fue condenado a dos años en 1964, con libertad mientras apelaba."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha sostenido que Thompson, agente de la inteligencia de las SS desde 1941, trabajó con Skorzeny en la organización Odessa, representó en EE. UU. al partido alemán SRP, apoyó a Dönitz e impulsó este partido junto con George Sylvester Viereck y Weiss. También que la Liga Antidifamación, ligada a B'nai B'rith, financiaba grupos antisemitas para vigilarlos; la fecha de 1953 que se da para su fundación es errónea (fue en 1913)."
+      }
+     ]
     },
     {
-     "titulo": "Final",
-     "nivel": "hecho",
-     "texto": "Tras la muerte de Madole en 1979 se apagó."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano habla de Thompson y de sus conexiones; el detalle está en «Según los autores»."
+     "titulo": "Giro ocultista y final",
+     "cuando": "1970 – 1981",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En los setenta Madole lo llevó hacia el esoterismo, apoyado en la teosofía de Blavatsky contra la mezcla racial. Era amigo de Anton LaVey, de la Iglesia de Satán, y el partido se asoció con la Orden del Carnero Negro, creada por un miembro suyo. Madole murió en 1979; los archivos se perdieron en un accidente tras su funeral y en 1981 el partido había desaparecido."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta a Madole, siguiendo a Nicholas Goodrick-Clarke, como padre del fascismo ocultista, y añade que tenía relación con el príncipe Aly Khan."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Era un grupo pequeño. La participación de Thompson consta; lo demás no se ha comprobado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El trato de Thompson con el partido está documentado. Su historial en las SS, Odessa, la relación con Aly Khan y la financiación por la Liga Antidifamación no aparecen en lo leído."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -98497,12 +99680,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Partido Socialista del Reich",
       "url": "https://es.wikipedia.org/wiki/Partido_Socialista_del_Reich",
-      "consultado": "2026-11-02"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Socialist Reich Party",
       "url": "https://en.wikipedia.org/wiki/Socialist_Reich_Party",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Otto Ernst Remer",
+      "url": "https://en.wikipedia.org/wiki/Otto_Ernst_Remer",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Hans-Ulrich Rudel",
+      "url": "https://en.wikipedia.org/wiki/Hans-Ulrich_Rudel",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -98519,29 +99712,79 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Fundación",
-     "nivel": "hecho",
-     "texto": "Creado el 2 de octubre de 1949 en Hamelín por Otto Remer, Fritz Dorls y Gerhard Krüger, expulsados de un partido de derecha nacional. Se veía heredero del partido nazi y la mayoría de sus seguidores habían militado en él; lo apoyó el coronel Hans-Ulrich Rudel."
+     "titulo": "Antecedentes",
+     "cuando": "1944 – 1949",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Otto Ernst Remer, oficial del Ejército alemán, mandaba en julio de 1944 el batallón de guardia de Berlín. Tras oír por teléfono a Hitler, que había sobrevivido al atentado del día 20, detuvo a los conjurados; fue ascendido a coronel y, en 1945, a general de brigada. Estuvo prisionero de los estadounidenses hasta 1947."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores atribuyen a Remer haber frenado el golpe junto con Otto Skorzeny; el artículo leído sobre Remer no menciona a Skorzeny."
+      }
+     ]
     },
     {
-     "titulo": "Organización y votos",
-     "nivel": "hecho",
-     "texto": "Copió estructuras nazis, con un frente paramilitar, juventudes y rama femenina. Tuvo éxito en Baja Sajonia y Bremen y se alió con el Nuevo Orden Europeo de René Binet."
+     "titulo": "Fundación y programa",
+     "cuando": "1949 – 1950",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El partido se creó el 2 de octubre de 1949 en Hamelín. Lo fundaron Remer, Fritz Dorls y Gerhard Krüger, tras su exclusión de un partido de derecha nacional, con el respaldo de Hans-Ulrich Rudel, coronel de la aviación que había emigrado a Argentina en 1948. La mayoría de sus seguidores habían militado en el partido nazi, del que se consideraba heredero.\n\nCopió sus organizaciones, con un frente paramilitar, juventudes y rama femenina. Sostenía que Adenauer era un títere de Estados Unidos, negaba el Holocausto, pedía recuperar los territorios del este y defendía la neutralidad entre los dos bloques."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Rudel fundó en Argentina la «Kameradenwerk», una organización de socorro a criminales de guerra nazis, y ayudó a fugitivos a llegar a Latinoamérica y Oriente Próximo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores presentan a Rudel como el padrino del partido y el jefe en Argentina de una red de ayuda a los huidos."
+      }
+     ]
+    },
+    {
+     "titulo": "Votos y dinero",
+     "cuando": "1950 – 1952",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En las elecciones de 1951 logró un 11 % en Baja Sajonia, con 16 escaños, y un 7,7 % en Bremen, con 8. Se alió con la organización llamada Nuevo Orden Europeo, ligada al francés René Binet.\n\nSobre su financiación, los artículos en inglés afirman que recibió dinero de la Unión Soviética, interesada en desestabilizar Alemania Occidental, y que el propio Remer lo reconoció en una entrevista de 1997. Uno de sus benefactores fue la condesa Faber-Castell."
+      }
+     ]
     },
     {
      "titulo": "Prohibición",
-     "nivel": "hecho",
-     "texto": "El gobierno pidió prohibirlo en noviembre de 1951 y el Tribunal Constitucional lo hizo el 23 de octubre de 1952, la primera prohibición de un partido."
+     "cuando": "1951 – 1952",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Gobierno pidió prohibirlo el 16 de noviembre de 1951. Los dirigentes lo dieron por disuelto el 12 de septiembre de 1952 y el 23 de octubre el Tribunal Constitucional lo declaró ilegal: fue la primera prohibición de un partido en la República Federal. Perdió sus escaños."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "La ficha recoge en «Según los autores» las tesis sobre él."
+     "titulo": "Qué fue de Remer",
+     "cuando": "1952 – 1997",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Perseguido por intentar reconstruir un movimiento neonazi, se escondió y huyó a Egipto, donde asesoró a Gamal Abdel Nasser y trató a Johann von Leers. En 1956 se le situaba en Damasco comerciando con armas; el Frente de Liberación Nacional argelino fue uno de sus clientes. Volvió a Alemania en los años ochenta, fue condenado en 1992 por incitación al odio racial y huyó a España, donde murió en Marbella en 1997."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha escrito también que desde Egipto y Siria actuó como asesor y traficante de armas al servicio de la causa árabe, lo que en lo esencial coincide con lo anterior."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La continuidad ideológica y personal con el nazismo está documentada.\n\nPendiente: su financiación."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La continuidad de personas e ideas con el nazismo está documentada. El dinero soviético lo sostienen los artículos en inglés leídos, apoyados en testimonios y documentos que aquí no se han visto directamente; su cuantía no consta."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -104049,7 +105292,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Trinity (nuclear test)",
       "url": "https://en.wikipedia.org/wiki/Trinity_(nuclear_test)",
-      "consultado": "2026-11-13"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Prueba Trinity",
@@ -104070,6 +105313,71 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Antecedentes",
+     "cuando": "1942 – 1944",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El esfuerzo estadounidense para construir la bomba pasó al Ejército en junio de 1942 como Proyecto Manhattan. En septiembre se puso al frente al general Leslie Groves, y el diseño de las armas se hizo en el laboratorio de Los Álamos (Nuevo México), dirigido por Robert Oppenheimer. La bomba de plutonio exigía un mecanismo nuevo, de implosión, y las dudas sobre si funcionaría llevaron a decidir una prueba. Groves la aprobó con reservas: preocupaba perder un plutonio cuya producción había costado mucho dinero y esfuerzo."
+      }
+     ]
+    },
+    {
+     "titulo": "La explosión",
+     "cuando": "16 de julio de 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A las 5:29 de la mañana, hora local, el ejército detonó en lo alto de una torre de acero la primera arma nuclear: una bomba de plutonio de implosión, del mismo diseño que la lanzada sobre Nagasaki el 9 de agosto. El origen del nombre en clave «Trinity» no se conoce con seguridad; suele atribuirse a Oppenheimer y a la poesía de John Donne. La fecha la marcó la política: Truman quería la prueba hecha antes de la conferencia de Potsdam, que empezaba ese día.\n\nLa energía liberada se estimó oficialmente en 21 kilotones, y un nuevo análisis publicado en 2021 la sitúa en 24,8. Fundió la arena en un vidrio verdoso radiactivo y vaporizó la torre. Oppenheimer recordaría después que pensó en un verso del Bhagavad Gita sobre convertirse en la muerte, destructora de mundos."
+      }
+     ]
+    },
+    {
+     "titulo": "El secreto",
+     "cuando": "julio – agosto de 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El resplandor se vio a cientos de kilómetros. La base aérea de Alamogordo difundió una explicación falsa, preparada de antemano: había estallado un polvorín. William Laurence, periodista de «The New York Times» cedido al proyecto, redactaba los comunicados. La verdad se hizo pública tras la bomba de Hiroshima."
+      }
+     ]
+    },
+    {
+     "titulo": "La lluvia radiactiva",
+     "cuando": "1945 – 2020",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La mayor contaminación fuera de la zona de pruebas cayó a unos 50 kilómetros, en Chupadera Mesa; el ejército compró 88 reses a los ganaderos. Los vecinos no sabían nada del proyecto y quedaron fuera de la ley de compensación por radiación de 1990. Un estudio del Instituto Nacional del Cáncer publicado en 2020 señaló cinco condados de Nuevo México como los más contaminados."
+      }
+     ]
+    },
+    {
+     "titulo": "Lecturas ocultistas",
+     "cuando": "posteriores a 1945",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien recoge que un discípulo de Crowley, Kenneth Grant, interpretó la prueba como un acto para canalizar entidades que quieren hacerse pasar por extraterrestres o por inteligencia artificial."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Es una interpretación de ocultistas posteriores. La prueba fue un ensayo militar de un diseño de bomba."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ningún artículo leído recoge la interpretación de Grant ni nada que apoye una finalidad ritual. No se ha consultado la obra de Grant. Queda por precisar el daño a la salud de quienes vivían a sotavento."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -113333,7 +114641,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Ratlines (World War II)",
       "url": "https://en.wikipedia.org/wiki/Ratlines_(World_War_II)",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Martin Bormann",
+      "url": "https://en.wikipedia.org/wiki/Martin_Bormann",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Walter Rauff",
+      "url": "https://en.wikipedia.org/wiki/Walter_Rauff",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -113354,29 +114672,75 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Las rutas",
-     "nivel": "hecho",
-     "texto": "Desde 1945 nazis y colaboradores huyeron de Europa por dos vías que acabaron cooperando: por España y por Roma y Génova. La mayoría se instaló en Argentina u otros países sudamericanos."
+     "titulo": "Cómo se montaron",
+     "cuando": "1942 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Vaticano ya había sondeado en 1942 la disposición de Argentina a recibir inmigrantes católicos europeos, y los nazis pagaban a funcionarios argentinos desde hacia 1943 para proteger a sus agentes, lo que favoreció el ascenso de Perón. Desde 1945 se usaron las llamadas «rutas de ratas», dos vías que acabaron cooperando: una por España y otra por Roma y Génova. La mayoría de los huidos se instaló en Argentina y otros países sudamericanos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Según una versión, Martin Bormann no murió en Berlín: habría escapado a Argentina disfrazado de sacerdote jesuita, ayudado por Heinrich Müller, jefe de la Gestapo, y habría creado en el mundo 750 empresas tapadera."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los restos de Bormann aparecieron en Berlín en 1972 y el ADN de un familiar confirmó en 1998 que eran suyos: murió en mayo de 1945 al intentar salir de la ciudad."
+      }
+     ]
     },
     {
      "titulo": "Quién ayudó",
-     "nivel": "hecho",
-     "texto": "Clérigos católicos como el obispo austriaco Alois Hudal y el sacerdote croata Draganović, y algunas oficinas de la Cruz Roja. Los nazis pagaron desde hacia 1943 a funcionarios argentinos, lo que impulsó a Perón, cuyo régimen abrió otras rutas por Escandinavia y Suiza."
+     "cuando": "1945 – 1950",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Roma, el obispo austriaco Alois Hudal, simpatizante nazi, ayudó a escapar a criminales como Franz Stangl, Erich Priebke o Eichmann; en 1948 pidió a Perón 5000 visados. El sacerdote croata Draganović dirigió una red franciscana centrada en los ustachas. La oficina de Roma de la Cruz Roja expedía salvoconductos que en Sudamérica valían como pasaporte, y en varios casos la firma estaba falsificada.\n\nEl régimen de Perón colaboró con la red de Draganović y puso al menos un millón de francos suizos para otras rutas por Escandinavia y Suiza. El cardenal argentino Antonio Caggiano y el francés Tisserant gestionaron en 1946 la salida de colaboracionistas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se sostiene que Perón, que había sido agregado militar en Roma y admiraba a Hitler y Mussolini, fomentó la inmigración de nazis, con ayuda del Vaticano y de la inteligencia estadounidense, aunque en 1949 reconoció a Israel. Hay quien cifra en hasta 300 los criminales acogidos."
+      }
+     ]
     },
     {
-     "titulo": "También los aliados",
-     "nivel": "hecho",
-     "texto": "Escaparon Pavelić, Eichmann y Mengele. Desde 1945 Estados Unidos usó las rutas para sacar posibles activos de la guerra fría, como Klaus Barbie."
+     "titulo": "Los aliados y los servicios secretos",
+     "cuando": "1945 – 1962",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1945 el contraespionaje militar de Estados Unidos (CIC) usó estas rutas para sacar de Austria a informantes útiles en la guerra fría; pagó a Draganović y por su red salió en 1951 Klaus Barbie hacia Bolivia.\n\nWalter Rauff, responsable de los camiones de gas, se escondió en conventos italianos, al parecer protegido por Hudal. Fue reclutado por la inteligencia siria en 1948 y después trabajó para el servicio israelí; pasó a Ecuador en 1949 y a Chile en 1958, fue pagado por el espionaje de Alemania Occidental (1958-1962) y más tarde sirvió a la represión de Pinochet. Murió en Santiago en 1984."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "La ficha recoge en «Según los autores» las tesis sobre las rutas."
+     "titulo": "Bariloche",
+     "cuando": "1945 – 1995",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores recuerdan que en 1995 Bariloche fue noticia como capital del Tercer Reich en el exilio, donde vivieron Erich Priebke y Reinhard Kopps y adonde iba de visita Rauff. Añaden que la estancia San Ramón, cercana, pertenecía al príncipe Esteban de Schaumburg-Lippe, de la familia del príncipe Bernardo de Holanda, que fue de las SS antes de cofundar el grupo Bilderberg."
+      }
+     ]
+    },
+    {
+     "titulo": "Cuántos fueron y qué se investigó",
+     "cuando": "1992 – 2025",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se ha estimado que hasta 9000 criminales de guerra y colaboradores se refugiaron en Argentina (hasta 5000), Brasil y Chile. Eichmann fue capturado en 1960 y ejecutado en 1962; Mengele murió en Brasil en 1979. Una comisión argentina dijo en 1998 que solo habían llegado entre 150 y 180 criminales, cifra que el Centro Simon Wiesenthal consideró demasiado baja. En 2024 un exfiscal estadounidense informó de vínculos documentales entre Credit Suisse y una de las rutas, y en 2025 Argentina publicó en internet 1850 documentos."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La participación de clérigos, gobiernos y la inteligencia estadounidense está descrita. Que participaran personas de una institución no prueba una orden de toda ella."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las cifras de fugados van de unos cientos a miles según quién cuente. Que participaran clérigos, funcionarios o agentes no prueba por sí solo una orden de toda la institución. Sobre el dinero quedan por aclarar el oro que habría llegado a Argentina y las cuentas suizas. No se ha comprobado en lo leído la propiedad de la estancia San Ramón."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -121673,7 +123037,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Last will and testament of Adolf Hitler",
       "url": "https://en.wikipedia.org/wiki/Last_will_and_testament_of_Adolf_Hitler",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Martin Bormann",
+      "url": "https://en.wikipedia.org/wiki/Martin_Bormann",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -121690,24 +123059,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
+     "titulo": "Los días previos",
+     "cuando": "enero – abril de 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Martin Bormann volvió con Hitler al búnker de Berlín el 16 de enero de 1945. El 22 de abril Hitler declaró que se quedaría en la ciudad y se suicidaría si no llegaba el socorro. El 28 supo por la radio de Estocolmo que Himmler negociaba en secreto con los aliados occidentales; mandó ejecutar a Fegelein, enlace de las SS, y antes de medianoche se casó con Eva Braun."
+      }
+     ]
+    },
+    {
      "titulo": "La firma",
-     "nivel": "hecho",
-     "texto": "Hitler firmó su testamento político y su testamento privado en el búnker el 29 de abril de 1945, dictados a Traudl Junge, la víspera de suicidarse con Eva Braun. Se cree que Goebbels ayudó a redactarlo."
+     "cuando": "29 de abril de 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dictó a su secretaria Traudl Junge un testamento privado y otro político, firmados de madrugada en el búnker, la víspera de suicidarse. Junge recordó que leía de unas notas, y se cree que Goebbels ayudó a redactarlos. Fueron testigos del político Goebbels, Bormann y los generales Burgdorf y Krebs."
+      }
+     ]
     },
     {
-     "titulo": "Contenido",
-     "nivel": "hecho",
-     "texto": "Negaba haber querido la guerra, pedía seguir luchando, declaraba traidores a Himmler y Göring y nombraba un gobierno: Dönitz presidente y jefe de la marina y de Guerra, Goebbels canciller, Bormann ministro del Partido y Seyss-Inquart de Exteriores, entre otros. Encargaba a Bormann ocuparse de bienes de valor sentimental para sus allegados y dejaba el resto al partido."
+     "titulo": "El reparto del poder",
+     "cuando": "29 de abril de 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el texto político negaba haber querido la guerra, culpaba de ella a los judíos y pedía seguir luchando. Expulsaba del partido y de sus cargos a Göring y a Himmler, a quienes llamaba traidores, y repartía el poder: Dönitz, presidente del Reich y jefe de las fuerzas armadas; Goebbels, canciller; Bormann, ministro del Partido; Seyss-Inquart, ministro de Exteriores, entre otros."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta a Bormann como el sucesor designado por Hitler."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Según el propio texto, el sucesor en la jefatura del Estado era Dönitz."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano recoge los nombramientos y sostiene que Bormann quedaba como sucesor."
+     "titulo": "Seguir el dinero",
+     "cuando": "29 de abril de 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El testamento privado dejaba la colección de arte a una galería en Linz, su ciudad; lo de valor sentimental o necesario para una vida modesta, a sus hermanos, a la madre de Eva Braun y a sus colaboradores; y el resto al partido nazi o, si ya no existía, al Estado. Bormann quedaba como albacea con plenos poderes legales para decidir."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después",
+     "cuando": "abril de 1945 – 1946",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hitler se suicidó el 30 de abril. Goebbels, que había añadido una declaración diciendo que desobedecería la orden de abandonar Berlín, se mató con su familia; Bormann murió al intentar huir. Bormann avisó a Dönitz sin transmitirle la exigencia de seguir combatiendo. Dönitz dio por válido el testamento, pero formó gobierno a su criterio y buscó una capitulación parcial. Tres mensajeros sacaron copias del búnker; un soldado británico encontró los originales cosidos en la chaqueta de uno de ellos, Heinz Lorenz."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Según el texto, el presidente era Dönitz, no Bormann."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe cuánto del texto es de Hitler y cuánto de Goebbels. Los artículos leídos no dicen qué pasó con todos los bienes que se repartían."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -122542,60 +123958,79 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Batalla de Berlín",
       "url": "https://es.wikipedia.org/wiki/Batalla_de_Berl%C3%ADn",
-      "consultado": "2026-11-25"
+      "consultado": "2026-12-20"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Qué fue y cuándo",
-     "nivel": "hecho",
-     "texto": "La batalla de Berlín fue la última gran batalla de la Segunda Guerra Mundial en Europa. Empezó el 16 de abril de 1945 con la gran ofensiva soviética sobre la capital del Tercer Reich y terminó el 2 de mayo, cuando los defensores alemanes rindieron la ciudad al Ejército Rojo.\n\nHitler se suicidó el 30 de abril en el búnker de la Cancillería. Los combates callejeros continuaron en el noroeste, oeste y sudoeste hasta la rendición incondicional de Alemania, el 8 de mayo (9 de mayo en la Unión Soviética)."
-    },
-    {
-     "titulo": "Los antecedentes",
-     "nivel": "hecho",
-     "texto": "Desde la Operación Bagration de agosto de 1944, Rumanía y Bulgaria se habían rendido y Alemania había perdido Budapest y casi toda Hungría. El 12 de enero de 1945 el Ejército Rojo lanzó la ofensiva del Vístula-Óder, avanzó hasta 40 kilómetros al día y el 27 de enero alcanzó Auschwitz. A finales de mes el frente se estabilizó a unos 60 kilómetros al este de Berlín, en el Óder.\n\nEn Yalta los aliados fijaron las esferas de influencia y los soviéticos pidieron que las fuerzas angloestadounidenses quedaran lo más lejos posible de la capital. Aunque la producción armamentística alemana se mantenía, faltaban materias primas, combustible y munición, y Albert Speer, ministro de Armamentos, reconoció que «la guerra estaba perdida»."
+     "titulo": "Antecedentes",
+     "cuando": "agosto de 1944 – marzo de 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la Operación Bagration, el frente oriental siguió bastante estable desde agosto de 1944, pero Rumanía y Bulgaria se habían rendido y Alemania había perdido Budapest y casi toda Hungría. El 12 de enero de 1945 el Ejército Rojo lanzó la ofensiva del Vístula-Óder, avanzó hasta 40 kilómetros al día, llegó a Auschwitz el 27 y se detuvo a unos 60 kilómetros al este de Berlín, en el Óder.\n\nEn Yalta los aliados fijaron sus esferas de influencia y los soviéticos procuraron que las fuerzas angloestadounidenses quedaran lo más lejos posible de la capital. La industria de armas alemana aguantaba, pero faltaban materias primas, combustible y munición, y el ministro de Armamentos, Albert Speer, reconoció que la guerra estaba perdida."
+      }
+     ]
     },
     {
      "titulo": "La preparación",
-     "nivel": "hecho",
-     "texto": "El 9 de abril cayó Königsberg y el 2.º Frente Bielorruso de Rokosovski avanzó al Óder. Stalin dispuso que Zhúkov llegara primero a Berlín, con el 1.er Frente Bielorruso, y que Kónev cubriera el sur con el 1.er Frente Ucraniano. Los soviéticos y polacos reunieron 2,5 millones de hombres, 6.250 tanques, 7.500 aviones y 41.600 piezas de artillería.\n\nEnfrente, un millón de soldados alemanes con 1.519 tanques y 9.303 piezas de artillería, con poco combustible. El 20 de marzo Hitler puso al general Gotthard Heinrici al mando del Grupo de Ejércitos Vístula; Heinrici, especialista en guerra defensiva, debilitó otros puntos del Óder, inundó la llanura de Seelow y llevó sus mejores unidades a las alturas, donde la defensa era más fácil."
+     "cuando": "marzo – abril de 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Stalin concedió a Zhúkov, con el 1.er Frente Bielorruso, llegar primero a Berlín; Kónev avanzaría por el sur y Rokosovski por el norte. Soviéticos y polacos reunieron 2,5 millones de hombres, 6250 tanques, 7500 aviones y 41 600 piezas de artillería; muchos de sus casi cien mil vehículos los había suministrado Estados Unidos con la Ley de Préstamo y Arriendo. Enfrente había un millón de soldados alemanes, 1519 tanques y 9303 piezas, con muy poco combustible.\n\nEl 20 de marzo Hitler puso al general Heinrici, especialista en defensa, en el lugar de Himmler al mando del Grupo de Ejércitos Vístula. Heinrici concentró fuerzas en las alturas de Seelow e hizo inundar la llanura situada delante."
+      }
+     ]
     },
     {
-     "titulo": "La ofensiva del Seelow",
-     "nivel": "hecho",
-     "texto": "A las dos de la mañana del 16 de abril 22.000 cañones soviéticos abrieron fuego. Heinrici había retirado sus tropas y las bajas fueron pocas; la niebla, el humo y el polvo hicieron que los reflectores soviéticos, en vez de cegar a los alemanes, delataran a las formaciones de Zhúkov. Los cañones antiaéreos de la colina diezmaron los tanques.\n\nStalin, molesto, dio permiso a Kónev para tomar Berlín, lo que presionó a Zhúkov, que empleó sus reservas con enormes pérdidas. En la noche del 18 de abril los soviéticos alcanzaron el último cinturón defensivo de Heinrici. El 19, el 9.º Ejército empezó a disgregarse y el LVI Cuerpo Panzer de Weidling retrocedió hacia Berlín."
+     "titulo": "Seelow y el cerco",
+     "cuando": "16 – 24 de abril de 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la madrugada del 16 de abril 22 000 cañones abrieron fuego. Heinrici había retirado el grueso de sus tropas; la niebla y el humo hicieron que los reflectores soviéticos delataran a los atacantes, y los antiaéreos diezmaron los tanques. Stalin, molesto, dio permiso a Kónev para tomar Berlín, lo que empujó a Zhúkov a gastar sus reservas con enormes pérdidas. El 19 el 9.º Ejército alemán empezó a disgregarse.\n\nEl 21 cayeron los primeros proyectiles sobre la ciudad. Hitler ordenó contraataques imposibles; el 22, al saber que el de Steiner no había avanzado, sufrió un colapso nervioso, admitió que la guerra estaba perdida y decidió quedarse. El 24 Berlín quedó sitiada y el general Weidling se hizo cargo de la defensa."
+      }
+     ]
     },
     {
-     "titulo": "El cerco y la calle",
-     "nivel": "hecho",
-     "texto": "El 21 de abril las primeras baterías soviéticas bombardearon la ciudad. Zhúkov rodeó la capital por el noreste y el este y Kónev quebró el flanco norte del Grupo de Ejércitos Centro. Hitler ordenó contraataques imposibles, como el del III Cuerpo SS de Steiner con 10.000 hombres contra una fuerza diez veces mayor; cuando supo que había fracasado, sufrió un colapso nervioso y decidió quedarse en Berlín.\n\nLa defensa quedó en manos de restos de la Wehrmacht y las Waffen-SS, jóvenes de las Juventudes Hitlerianas, ancianos del Volkssturm y policías. Los soviéticos tomaron la periferia desde el 24 de abril, cruzaron el Spree y llegaron al centro. Evitaron las calles anchas, expuestas a emboscadas, y abrieron pasos en las paredes para saltar de edificio en edificio. La población se refugió en sótanos, torres antiaéreas y el metro."
+     "titulo": "La lucha en las calles",
+     "cuando": "24 – 30 de abril de 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Defendían la ciudad restos de la Wehrmacht y de las Waffen-SS, muchachos de las Juventudes Hitlerianas, ancianos del Volkssturm y policías. Los soviéticos evitaron las calles anchas y abrieron paso reventando paredes de edificio en edificio; la población se refugió en sótanos, torres antiaéreas y el metro. La rivalidad entre Zhúkov y Kónev hizo que sus tropas se estorbaran y causó bajas por fuego propio.\n\nEl 30 asaltaron el Reichstag y esa noche izaron allí una bandera, aunque el edificio no quedó controlado hasta el 2 de mayo. La famosa foto de la bandera es una recreación posterior."
+      }
+     ]
     },
     {
-     "titulo": "El Reichstag y la bandera",
-     "nivel": "hecho",
-     "texto": "El 29 de abril el 3.er Ejército de Choque cruzó el puente Moltke. En la madrugada, Hitler firmó su testamento y se casó con Eva Braun. El 30 de abril, tras resolver los problemas de artillería, los soviéticos asaltaron el Reichstag; la resistencia alemana fue feroz y no entraron hasta la noche, en combates habitación por habitación que siguieron hasta el 2 de mayo.\n\nLa famosa foto de los dos soldados plantando la bandera en el techo es una recreación tomada al día siguiente. La bandera ondeó la noche del 30 de abril, pero el edificio no quedó controlado hasta el 2 de mayo."
+     "titulo": "Suicidio y rendición",
+     "cuando": "30 de abril – 8 de mayo de 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 30 de abril Hitler y Eva Braun se suicidaron y sus cuerpos fueron quemados en el patio de la Cancillería. El 1 de mayo los Goebbels mataron a sus seis hijos y se suicidaron; Burgdorf y Krebs lo hicieron después. Los soviéticos querían la ciudad para el 1 de mayo; la guarnición se rindió el 2. Siguieron combates en algunos barrios hasta la capitulación de Alemania, el 8 de mayo (9 en la Unión Soviética), y muchas unidades marcharon al oeste para entregarse a los aliados occidentales."
+      }
+     ]
     },
     {
-     "titulo": "El suicidio de Hitler y la rendición",
-     "nivel": "hecho",
-     "texto": "El 30 de abril, tras recibir el informe de que la Cancillería resistiría 48 horas más, Hitler y Eva Braun se suicidaron en el búnker y sus cuerpos fueron rociados con gasolina y quemados en el patio. Magda Goebbels envenenó a sus seis hijos y se suicidó con su marido; al día siguiente lo hicieron los generales Burgdorf y Krebs.\n\nEn la noche del 1 de mayo, varios grupos intentaron huir hacia los estadounidenses; Bormann y Stumpfegger murieron junto a un puente del Spree. El 1 de mayo, a las dos de la madrugada, Krebs fue enviado a negociar con Chuikov, que rechazó cualquier negociación. El 2 de mayo, a las 2:50, el general Weidling ofreció la rendición incondicional de Berlín."
+     "titulo": "El coste",
+     "cuando": "abril – mayo de 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre el 16 de abril y el 2 de mayo las fuerzas soviéticas tuvieron unas 361 000 bajas entre muertos, desaparecidos y heridos, de ellas 81 116 muertos o desaparecidos, y perdieron 1997 tanques y cañones de asalto. Para el bando alemán la fuente da 458 000 muertos y heridos y 479 298 prisioneros, además de unos 20 000 civiles muertos. Hubo suicidios en masa en todo el Reich, y tropas soviéticas cometieron violaciones, saqueos y asesinatos, cuya magnitud se discute."
+      }
+     ]
     },
     {
-     "titulo": "Las pérdidas",
-     "nivel": "hecho",
-     "texto": "Entre el 16 de abril y el 2 de mayo las tropas soviéticas perdieron 81.116 muertos o desaparecidos, 280.251 heridos, 1.997 tanques y cañones de asalto, 2.108 piezas de artillería y 917 aviones: unos 361.367 soldados entre muertos, heridos y desaparecidos. El 8.º Ejército de la Guardia de Chuikov perdió 28.673 hombres.\n\nLas pérdidas alemanas fueron 458.000 entre muertos y heridos, 479.298 prisioneros, 4.183 tanques y cañones de asalto, 20.675 piezas de artillería y 5.995 aviones, además de unos 20.000 civiles muertos durante los combates."
-    },
-    {
-     "titulo": "Las consecuencias",
-     "nivel": "hecho",
-     "texto": "Conocido el suicidio de Hitler, se sucedieron los suicidios en todo el Reich: más de cien mil personas en los días siguientes, entre ellas 35 generales del Ejército, 6 de la Luftwaffe, 8 almirantes, 13 generales de las Waffen-SS y 11 de los 43 Gauleiter.\n\nDurante el asalto y los días posteriores, tropas soviéticas cometieron violaciones, saqueos y asesinatos, cuya magnitud se discute; la mayoría de las violaciones se produjo entre el 23 de abril y el 8 de mayo. La Stavka había previsto el problema y Kónev ordenó ya en enero reasignar a batallones de castigo a los mandos responsables de saqueos y excesos. La ciudad quedó en ruinas y Alemania, dividida en zonas de ocupación."
-    },
-    {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Quedan abiertas las cifras exactas de civiles muertos y de violaciones, que varían mucho según la fuente, y el reparto de responsabilidades en la violencia de los días de la ocupación. También se discute cuánto pesó la rivalidad entre Zhúkov y Kónev en las bajas soviéticas por fuego amigo.\n\nPara seguir el dinero y el poder harían falta los papeles del reparto de Berlín entre los aliados, el coste de la reconstrucción y el destino del patrimonio saqueado, que esta ficha no ha consultado. Tampoco se ha leído la bibliografía citada (Beevor, Bellamy)."
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las cifras de civiles muertos y de violaciones varían según la fuente. No se han consultado los acuerdos sobre el reparto de Berlín, el coste de la reconstrucción ni el destino de los bienes saqueados."
+      }
+     ]
     }
    ],
    "citas": [],
@@ -123308,6 +124743,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Transistor",
       "url": "https://es.wikipedia.org/wiki/Transistor",
       "consultado": "2026-11-24"
+     },
+     {
+      "titulo": "Wikipedia (en): History of the transistor",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_transistor",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -123319,6 +124759,61 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Antecedentes",
+     "cuando": "1925 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las válvulas de vacío amplificaban y conmutaban la corriente, pero eran mucho mayores que lo que vendría después. Julius Edgar Lilienfeld pidió en Canadá en 1925 la primera patente del principio del transistor de efecto de campo; no publicó artículos y la industria lo ignoró. El alemán Oskar Heil patentó otro en 1934. No hay prueba directa de que se construyeran."
+      }
+     ]
+    },
+    {
+     "titulo": "El invento en Bell Labs",
+     "cuando": "1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Acabada la guerra, William Shockley consiguió fondos y laboratorio en Bell Labs y trabajó con John Bardeen y Walter Brattain. Su intento de transistor de efecto de campo fracasó por los problemas de superficie del semiconductor y de ahí salió el transistor de contacto puntual, de germanio, que funcionó en diciembre de 1947. El día 23 lo mostraron a directivos como amplificador de voz con una ganancia de potencia de 18."
+      }
+     ]
+    },
+    {
+     "titulo": "Patentes y rivalidades",
+     "cuando": "1948",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Shockley se sintió desplazado porque el mérito fue para Bardeen y Brattain, y los abogados de Bell Labs dejaron su nombre fuera de la patente por el parecido de algunos escritos suyos con la de Lilienfeld. En 1948 Shockley presentó el transistor bipolar de unión. En París, los alemanes Herbert Mataré y Heinrich Welker lograron por su cuenta en agosto un dispositivo parecido, el «transistrón»: Bell Labs no había anunciado el suyo hasta junio."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que la electrónica de válvulas anterior mostraba fenómenos «sobreunitarios» (más energía de salida que de entrada) que se fueron eliminando con el transistor bipolar."
+      }
+     ]
+    },
+    {
+     "titulo": "Fábricas y licencias",
+     "cuando": "1951 – 1956",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Western Electric abrió en Allentown (Pensilvania) la primera línea comercial el 1 de octubre de 1951. Bell Labs vendió licencias de fabricación: Texas Instruments las aprovechó y el japonés Masaru Ibuka pagó 50 000 dólares para lo que sería Sony. La radio Regency TR-1 salió en 1954 a 49,95 dólares y vendió más de 100 000 unidades. En 1956 Bardeen, Brattain y Shockley recibieron el Nobel de Física."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Un amplificador, sea válvula o transistor, saca la potencia de su fuente de alimentación. Ninguna fuente leída recoge fenómenos sobreunitarios medidos en válvulas ni que alguien los suprimiera."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -125679,7 +127174,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: IUCN",
       "url": "https://en.wikipedia.org/wiki/International_Union_for_Conservation_of_Nature",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Unión Internacional para la Conservación de la Naturaleza",
@@ -125702,24 +127197,65 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Fundación",
-     "nivel": "hecho",
-     "texto": "El 5 de octubre de 1948, en Fontainebleau, representantes de gobiernos y organizaciones conservacionistas, impulsados por la UNESCO, firmaron el acta de la Unión Internacional para la Protección de la Naturaleza, después para la Conservación."
+     "titulo": "La fundación",
+     "cuando": "1948",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 5 de octubre de 1948, en Fontainebleau, representantes de gobiernos y de organizaciones conservacionistas firmaron el acta de la Unión Internacional para la Protección de la Naturaleza. La iniciativa partió de la UNESCO y en especial de su primer director general, el biólogo británico Julian Huxley. Se llamó así hasta 1956 y ahora es la Unión para la Conservación."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien incluye esta unión entre las organizaciones fundadas por Huxley y la presenta como afiliada a la ONU."
+      }
+     ]
     },
     {
-     "titulo": "Qué hace",
-     "nivel": "hecho",
-     "texto": "Reúne más de 1.400 organizaciones públicas y privadas de más de 170 países, unos 16.000 expertos voluntarios y más de 900 empleados. Reúne datos, investiga y asesora a gobiernos y empresas, sin buscar movilizar al público; es conocida por la Lista Roja de especies amenazadas."
+     "titulo": "Seguir el dinero",
+     "cuando": "1948 – 1980",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al principio dependía casi por completo del dinero de la UNESCO. Para tener una base estable participó en 1961 en la creación del Fondo Mundial para la Naturaleza (WWF), que recaudaba fondos; luego sumó ingresos por informes para el programa ambiental de la ONU. En 1985 WWF rompió los lazos estrechos al asumir sus propios proyectos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha descrito a WWF como una rama de las organizaciones creadas por Huxley."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "La ficha recoge en «Según los autores» la tesis de Jorge Guerra sobre Julian Huxley."
+     "titulo": "Poder e influencia",
+     "cuando": "1980 – 2017",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tiene estatuto de observador y consultivo en la ONU, ayuda a aplicar convenios sobre naturaleza y biodiversidad y asesora a gobiernos y empresas. En 2017 contaba con unos 1400 miembros. En 2012 ingresó 114 millones de francos suizos, el 61 % de presupuestos de ayuda oficial al desarrollo; el resto, de cuotas, fundaciones, instituciones y empresas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que el ambientalismo, del que el Convenio sobre la Diversidad Biológica sería ejemplo, es una cortina de humo de planes transhumanistas y de gobierno mundial, de raíces fabianas, y que el cambio climático es una estafa."
+      }
+     ]
+    },
+    {
+     "titulo": "Críticas",
+     "cuando": "1948 – 2025",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se le ha reprochado anteponer la naturaleza a los pueblos indígenas, con un modelo de áreas protegidas sin habitantes que mantuvo hasta los años ochenta, una mirada centrada en Europa y Norteamérica y la cercanía a empresas como Shell o Coca-Cola."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El impulso de la UNESCO consta; la versión oficial atribuye también la iniciativa a Julian Huxley; en los pasajes leídos hoy no aparece su nombre.\n\nPendiente: su financiación."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El papel de Huxley en la fundación está documentado. Ninguna fuente leída prueba que la unión o el convenio sirvan a un plan transhumanista."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -126064,12 +127600,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: UNESCO",
       "url": "https://en.wikipedia.org/wiki/UNESCO",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Julian Huxley",
       "url": "https://en.wikipedia.org/wiki/Julian_Huxley",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -126087,29 +127623,75 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Qué es y cómo nació",
-     "nivel": "hecho",
-     "texto": "La Unesco es un organismo especializado de la ONU, fundado el 16 de noviembre de 1945 para contribuir a la paz y la seguridad mediante la educación, la ciencia, la cultura y las comunicaciones. Fue concebida para promover la paz y la solidaridad intelectual tras la Segunda Guerra Mundial, con Francia y el Reino Unido como impulsores. Su constitución entró en vigor el 4 de noviembre de 1946, ratificada por veinte países, y su sede principal, en París, se inauguró en 1958. En 2017 tenía 195 Estados miembros. Sus antecedentes son una resolución de la Sociedad de Naciones del 21 de septiembre de 1921 y el Comité Internacional de Cooperación Intelectual (1922, con Bergson, Einstein, Marie Curie y Millikan entre sus miembros), con un Instituto en París desde 1924, y la Oficina Internacional de Educación (1925), que se unió a la Unesco en 1969. La Segunda Guerra Mundial interrumpió esa labor."
+     "titulo": "Antecedentes",
+     "cuando": "1921 – 1944",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Una resolución de la Sociedad de Naciones de septiembre de 1921 abrió el camino al Comité Internacional de Cooperación Intelectual (1922), con miembros como Bergson, Einstein, Marie Curie y Millikan, y en 1924 se creó en París su Instituto. Desde noviembre de 1942 los ministros de Educación aliados se reunieron en Londres, y en la Declaración de Moscú de 1943 China, Reino Unido, Estados Unidos y la URSS plantearon la necesidad de una organización internacional."
+      }
+     ]
     },
     {
-     "titulo": "La fundación (1942-1946)",
-     "nivel": "hecho",
-     "texto": "Según la fuente, la Unesco tiene sus raíces en 1942, cuando los Aliados empezaron a preparar el restablecimiento de sus sistemas educativos en la Conferencia de Ministros Aliados de Educación, celebrada en el Reino Unido y convocada por miembros de 21 Clubes Rotarios del mundo. Como resultado, del 1 al 16 de noviembre de 1945 se reunió en Londres una conferencia de la ONU sobre educación y cultura con 44 países, de los que 37 decidieron fundar la Unesco y firmaron su constitución el 16 de noviembre. La ratificaron veinte Estados: Arabia Saudita, Australia, Brasil, Canadá, Checoslovaquia, China, Dinamarca, Egipto, Estados Unidos, Francia, Grecia, India, Líbano, México, Noruega, Nueva Zelanda, República Dominicana, Reino Unido, Sudáfrica y Turquía. Poco después empezó en París la primera Conferencia General. Japón y la República Federal Alemana entraron en 1951, Francia y España en 1953 y la URSS en 1956. En 1957 Sudáfrica fue el primer país en irse, alegando «interferencias» en sus «problemas raciales». En 1960 se lanzó el primer gran proyecto, la protección de los templos de Abu Simbel y otros 21 monumentos amenazados por la presa de Asuán."
+     "titulo": "La fundación",
+     "cuando": "1945 – 1946",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La constitución se firmó el 16 de noviembre de 1945 y entró en vigor el 4 de noviembre de 1946. La UNESCO es la agencia de la ONU para la educación, la ciencia, la cultura y la comunicación, con sede en París y el fin declarado de promover la paz. La primera Conferencia General, entre noviembre y diciembre de 1946, eligió director general a Julian Huxley."
+      }
+     ]
+    },
+    {
+     "titulo": "Huxley y la eugenesia",
+     "cuando": "1936 – 1962",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Huxley (1887-1975), biólogo evolutivo británico, fue miembro destacado de la Sociedad Eugenésica, su vicepresidente (1937-1944) y presidente (1959-1962). Defendía el control de la natalidad y creía que la eugenesia servía para eliminar variantes indeseables; tras la guerra sostuvo que la raza carecía de sentido biológico e impulsó la declaración de la UNESCO sobre la cuestión racial. Escribió en quince días un folleto de 60 páginas sobre el propósito y la filosofía de la organización, publicado como documento oficial, con oposición de conservadores, de la Iglesia católica y del bloque comunista. Su mandato se redujo de seis a dos años a petición de la delegación estadounidense, por motivos no aclarados."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se sostiene que Huxley fundó la UNESCO y que su manifiesto pedía recuperar la eugenesia como la primera de las ciencias a la vez que empujaba a aceptar un gobierno mundial."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Fue su primer director general; según la versión oficial, el documento mencionaba la eugenesia dentro de un «humanismo evolutivo» y la organización no lo adoptó como línea oficial."
+      }
+     ]
+    },
+    {
+     "titulo": "Poder y dinero",
+     "cuando": "1970 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En los años setenta, con Amadou-Mahtar M'Bow de director, el apoyo a un Nuevo Orden Mundial de la Información y el informe MacBride fueron denunciados en Estados Unidos y Reino Unido como intentos de limitar la libertad de prensa. Estados Unidos se fue en 1984 alegando politización, hostilidad al libre mercado y mala gestión, y volvió en 2003.\n\nTras la admisión de Palestina en 2011, la ley estadounidense cortó sus pagos, en torno al 22 % del presupuesto. Washington anunció otra salida en 2017, efectiva al final de 2018, por los atrasos, la necesidad de reformas y un sesgo contra Israel; regresó en 2023 y en julio de 2025 anunció que se marcha de nuevo el 31 de diciembre de 2026."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien opina que lo que dictaba la UNESCO fue papel mojado hasta la Agenda 2030 y que desde entonces inculca en la sociedad una agenda dañina."
+      }
+     ]
     },
     {
      "titulo": "Qué hace",
-     "nivel": "hecho",
-     "texto": "Se orienta a que los pueblos gestionen mejor su desarrollo mediante recursos naturales y valores culturales, sin perder identidad ni diversidad, con especial apoyo a la alfabetización. En educación prioriza la enseñanza elemental, la formación de docentes y la construcción de escuelas; en cultura, la salvaguarda del patrimonio, de las tradiciones orales y la promoción del libro y la lectura; en información, la libre circulación de ideas, la libertad de prensa y el pluralismo de los medios. Sus primeras actividades se centraron en reconstruir los sistemas educativos dañados por la guerra y en promover los valores de paz y derechos humanos."
+     "cuando": "1945 – 2022",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Trabaja en educación, ciencias naturales y sociales, cultura y comunicación: alfabetización, apoyo técnico, patrimonio (la campaña para salvar Abu Simbel empezó en 1960 y la convención del patrimonio mundial es de 1972), ciencia (impulsó en 1951 la creación del CERN) y libertad de prensa. Desde 1950 publicó declaraciones contra el racismo."
+      }
+     ]
     },
     {
-     "titulo": "Crisis y debates: NWICO, retiradas y Palestina",
-     "nivel": "hecho",
-     "texto": "En los años setenta, bajo la dirección de Amadou-Mahtar M'Bow y con más peso de los países no alineados, se planteó el Nuevo Orden Mundial de la Información y la Comunicación (NWICO), que según la fuente implicaba más control estatal de los medios, frente a la estrategia comercial defendida por Estados Unidos, y el Informe MacBride propuso medidas para la «democratización de la comunicación». Estados Unidos rompió relaciones y cortó fondos citando diferencias de gestión y abandonó la organización en 1985, y el Reino Unido y Singapur en 1986, con una fuerte caída del presupuesto. Con Federico Mayor Zaragoza como director general desde 1987 se aparcó el NWICO a favor de posiciones más occidentales. Estados Unidos volvió el 1 de octubre de 2003. En octubre de 2011 la Unesco aprobó la adhesión de Palestina como miembro de pleno derecho, con 14 votos en contra, entre ellos Estados Unidos e Israel; Estados Unidos dejó de pagar su cuota anual de 80 millones de dólares (más de 600 millones de deuda según la fuente). El 12 de octubre de 2017 Estados Unidos anunció su retirada, tras la declaración de la Ciudad Vieja de Hebrón como Patrimonio de la Humanidad, y ese mismo día Israel anunció la suya; ambas se hicieron efectivas el 31 de diciembre de 2018."
-    },
-    {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Esta ficha tiene un autor registrado (sus tesis están arriba, con su versión oficial al lado); la sección «En detalle» solo recoge la versión de la fuente abierta. La fuente es un artículo de una enciclopedia abierta; la lista de directores generales está vacía en el texto que leí, así que no puedo confirmar con ella lo que se dice de Julian Huxley ni de su manifiesto, que es la tesis del autor. Siguiendo la regla de seguir el dinero y el poder, queda abierto quién financia hoy a la Unesco (la fuente solo da los impagos de Estados Unidos), qué fundaciones privadas influyen en sus programas y cómo se decide qué patrimonio se declara. No consta aquí y queda como tema abierto, no como dato."
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha leído el texto de Huxley, así que no se ha comprobado qué dice sobre gobierno mundial ni con qué palabras trata la eugenesia. Ninguna fuente leída respalda que la Agenda 2030 cambiara el peso de sus recomendaciones. Falta saber qué fundaciones y empresas financian hoy sus programas."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -135101,6 +136683,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Alan Moore",
       "url": "https://es.wikipedia.org/wiki/Alan_Moore",
       "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (en): Alan Moore",
+      "url": "https://en.wikipedia.org/wiki/Alan_Moore",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -135112,6 +136699,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién es",
+     "cuando": "1953 – 1978",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Alan Moore nació en Northampton el 18 de noviembre de 1953 en una familia obrera. Fue expulsado del instituto en 1970 por vender LSD, encadenó empleos y participó en fanzines y colectivos artísticos."
+      }
+     ]
+    },
+    {
+     "titulo": "Los cómics",
+     "cuando": "1979 – 1988",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Empezó en revistas británicas como 2000 AD y Warrior. DC Comics lo fichó en 1983 para La Cosa del Pantano, donde creó a John Constantine, mago inglés de clase obrera. Siguieron Watchmen y V de Vendetta. Rompió con DC por los derechos de autor y el reparto de beneficios."
+      }
+     ]
+    },
+    {
+     "titulo": "El mago",
+     "cuando": "1993 en adelante",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al cumplir cuarenta años se declaró mago ceremonial. Sostiene que la magia y el arte son lo mismo, estudió la cábala y a Aleister Crowley y tomó como divinidad a Glycon, un dios serpiente romano que él mismo considera un fraude antiguo. Llevó estos temas a Promethea."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se le llama mago del caos y se cuenta que asegura haber visto en persona a Constantine, el personaje que creó."
+      }
+     ]
+    },
+    {
+     "titulo": "Contra la industria",
+     "cuando": "1999 – 2022",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Volvió a trabajar para sellos que acabaron en manos de DC y se marchó de nuevo. Pide que se retire su nombre y renuncia al dinero de las adaptaciones de obras que no le pertenecen. Publicó la novela Jerusalem (2016), dejó el cómic en 2019 y en 2024 inició la serie de novelas Long London."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Su práctica de la magia es pública y declarada por él. El avistamiento de Constantine y la etiqueta de mago del caos no aparecen en los pasajes leídos."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -141970,7 +143612,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Ben Bernanke",
       "url": "https://en.wikipedia.org/wiki/Ben_Bernanke",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Ballotpedia: Ben Bernanke",
@@ -141985,7 +143627,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Ben Bernanke",
       "url": "https://en.wikipedia.org/wiki/Ben_Bernanke",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Ben Bernanke",
@@ -141997,23 +143639,66 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Economista estadounidense de origen judío (Augusta, Georgia, 13-12-1953), criado en Carolina del Sur, hijo de un farmacéutico y una maestra."
+     "cuando": "1953 – 2002",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ben Shalom Bernanke nació en Augusta (Georgia) el 13 de diciembre de 1953 y creció en Dillon (Carolina del Sur), en una de las pocas familias judías del lugar, hijo de un farmacéutico y una maestra. Fue profesor en Princeton, donde dirigió el departamento de Economía, y estudió la Gran Depresión y el papel de la banca en ella."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Enseñó en Stanford y en Princeton, donde dirigió el departamento de Economía hasta 2002; estudió cómo la ruptura del crédito en 1930-1933 agravó la Gran Depresión. Gobernador de la Reserva Federal desde 2002, presidió brevemente el consejo de asesores económicos de Bush y la Reserva de 2006 a 2014. En la crisis de 2008 bajó el tipo de interés casi a cero y aplicó medidas inusuales; fue criticado por el rescate de entidades y por presionar a Bank of America para comprar Merrill Lynch. Nobel de Economía en 2022 con Diamond y Dybvig."
+     "titulo": "Subida al poder",
+     "cuando": "2002 – 2006",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue gobernador de la Reserva Federal de 2002 a 2005, presidió el consejo de asesores económicos de George W. Bush y en febrero de 2006 sucedió a Alan Greenspan al frente de la Reserva."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, fue presidente de la Fed y miembro del comité de 2013, y lo califica por su cuenta de sionista."
+     "titulo": "La crisis y el dinero",
+     "cuando": "2007 – 2010",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Bajó el tipo de interés del 5,25 % a cero en menos de un año y creó 1,3 billones de dólares entre noviembre de 2008 y junio de 2010 para comprar activos a los bancos y al Gobierno. La Reserva respaldó rescates como el de la aseguradora AIG. Se le criticó no haber previsto la crisis y salvar a Wall Street, y una carta del fiscal de Nueva York lo mencionó en las acusaciones sobre la compra de Merrill Lynch por Bank of America."
+      }
+     ]
+    },
+    {
+     "titulo": "Segundo mandato",
+     "cuando": "2010 – 2014",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Senado lo confirmó en 2010 por 70 votos contra 30, el margen más estrecho hasta entonces para ese cargo. Dejó la presidencia el 31 de enero de 2014."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se le cita como presidente de la Reserva Federal y miembro del comité de 2013, y se le califica además de sionista."
+      }
+     ]
+    },
+    {
+     "titulo": "Después",
+     "cuando": "2014 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se incorporó al centro de estudios Brookings y en 2015 pasó a asesorar al fondo de inversión Citadel y a la gestora PIMCO. En 2022 recibió el Nobel de Economía con Douglas Diamond y Philip Dybvig. En 2026 entró en el consejo fiduciario de Anthropic, empresa de inteligencia artificial."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El cargo en 2013 consta. El calificativo de sionista es del autor y no aparece en lo buscado; el origen judío no equivale a una posición política."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El cargo en 2013 y su paso posterior al sector financiero constan. El calificativo de sionista no aparece en lo leído: su origen y práctica judía no equivalen a una posición política."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -142878,6 +144563,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Benjamín Netanyahu",
       "url": "https://es.wikipedia.org/wiki/Benjam%C3%ADn_Netanyahu",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Benjamin Netanyahu",
+      "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -142891,24 +144581,61 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Político israelí (Tel Aviv, 21-10-1949), de padres judíos seculares; el primer jefe de gobierno nacido después de la creación de Israel. Sirvió en la unidad de operaciones especiales Sayeret Matkal y estudió en el MIT, con un máster en su escuela de negocios en 1977."
+     "titulo": "Quién es",
+     "cuando": "1949 – 1988",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Benjamin Netanyahu nació en Tel Aviv el 21 de octubre de 1949 y creció en Jerusalén y en Estados Unidos. Sirvió en la unidad de operaciones especiales Sayeret Matkal, estudió arquitectura y gestión en el MIT y trabajó en el Boston Consulting Group. Su hermano Yonatan murió dirigiendo la operación de Entebbe. Fue número dos de la embajada en Washington (1982-1984) y después embajador ante la ONU, donde trató con Fred Trump."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Trabajó en el Boston Consulting Group, donde trabó amistad con Mitt Romney; volvió a Israel, creó un instituto antiterrorista con el nombre de su hermano, muerto en Entebbe, y fue embajador ante la ONU (1984-1988). Líder del Likud desde 1993, ha sido primer ministro en 1996-1999, 2009-2021 y desde diciembre de 2022, el que más tiempo ha ocupado el cargo, y entre medias ministro de Exteriores y de Finanzas. Ha hecho de su cercanía a Trump una baza política y de la amenaza nuclear iraní un tema central; en 2002 sostuvo ante el Congreso de EE. UU. que no había duda de que Irak buscaba armas nucleares. Imputado por corrupción en el cargo, criticado por el fallo ante el ataque de Hamás de 2023 y por los asentamientos, la Corte Penal Internacional ordenó su detención en noviembre de 2024 por presuntos crímenes en Gaza."
+     "titulo": "Llegada al poder",
+     "cuando": "1993 – 2009",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Líder del Likud desde 1993 y opuesto a los acuerdos de Oslo, ganó en 1996 a Shimon Peres tras una oleada de atentados y gobernó hasta 1999. En 2002, como particular, sostuvo ante el Congreso de EE. UU. que no había duda de que Sadam Husein buscaba armas nucleares. Como ministro de Finanzas aplicó privatizaciones y recortes de impuestos. Volvió a dirigir el Likud en 2005."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, lleva desde los años noventa anunciando que Irán está a semanas de la bomba y la novedad de 2026 sería haber encontrado un presidente que le haga caso; el invitado recoge el rumor, que el autor no da por probado, de que no se le veía y circulaban vídeos manipulados."
+     "titulo": "Irán, Trump y la justicia",
+     "cuando": "2009 – 2021",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Primer ministro otra vez desde 2009, presentó a Irán como la mayor amenaza para Israel; combatió el acuerdo nuclear de 2015, incluso con un discurso ante el Congreso de EE. UU., e hizo de su cercanía a Trump una baza. Juzgado por corrupción desde 2020, salió del cargo en 2021."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que desde los años noventa anuncia que Irán está a semanas de tener la bomba nuclear y que la novedad de 2026 fue encontrar un presidente dispuesto a hacerle caso."
+      }
+     ]
+    },
+    {
+     "titulo": "Las guerras",
+     "cuando": "2022 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Regresó en diciembre de 2022. Tras el ataque de Hamás del 7 de octubre de 2023 lanzó la guerra de Gaza y fue muy criticado por el fallo de seguridad; la Corte Penal Internacional ordenó su detención en 2024. En 2025 atacó las instalaciones nucleares iraníes y el 28 de febrero de 2026 inició con EE. UU. una ofensiva para cambiar el régimen, en la que murió Alí Jameneí; según fuentes diplomáticas, presionó a Trump para lanzarla. En noviembre de 2025 había pedido el indulto. Según la Wikipedia leída hoy, dejó de ser primer ministro en 2026 y es líder de la oposición."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien recoge, sin darlo por probado, el rumor de que en plena guerra no se le veía, circulaban vídeos manipulados y había faltado a dos reuniones del gabinete de seguridad."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su insistencia en la amenaza iraní consta al menos desde 2009 en los pasajes leídos; los anuncios de «semanas» desde los noventa y el rumor sobre su desaparición no aparecen en lo buscado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "En marzo de 2026 se difundió la noticia falsa de su muerte, que según un medio israelí partió de la agencia iraní Tasnim; él la desmintió con un vídeo verificado. No se ha comprobado la serie de anuncios de «semanas» desde los años noventa."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -143453,7 +145180,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Candace Pert",
       "url": "https://en.wikipedia.org/wiki/Candace_Pert",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Opioid receptor",
@@ -143477,6 +145204,69 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1946 – 1974",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Candace Beebe Pert nació en Manhattan el 26 de junio de 1946. Estudió biología en Bryn Mawr (1970) y se doctoró en farmacología en la Universidad Johns Hopkins en 1974, en el laboratorio de Solomon Snyder."
+      }
+     ]
+    },
+    {
+     "titulo": "El receptor opioide",
+     "cuando": "años setenta",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Siendo estudiante de doctorado identificó el receptor opiáceo del cerebro, el lugar de las células al que se unen las endorfinas, analgésicos que produce el propio cuerpo. El hallazgo abrió un campo nuevo en neurociencia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha sostenido, a partir de su trabajo, que los péptidos son la expresión bioquímica de cada emoción, que toda emoción es positiva y que reprimirla corta el flujo de energía."
+      }
+     ]
+    },
+    {
+     "titulo": "Carrera y negocio",
+     "cuando": "1975 – 2013",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Trabajó en el Instituto Nacional de Salud Mental de 1975 a 1987, donde desde 1983 fue la única mujer jefa de sección. En 1987 se fue a dirigir un laboratorio privado, fue profesora investigadora en Georgetown y más tarde trabajó en RAPID Pharmaceuticals. Publicó más de 250 artículos y tenía patentes de péptidos modificados contra la psoriasis, el alzhéimer y otras dolencias.\n\nUno de ellos, el péptido T, se probó contra el sida en un ensayo de más de 200 pacientes (1990-1995): no superó al placebo en sus objetivos principales, aunque hubo mejora en el subgrupo con más deterioro y análisis posteriores vieron menos carga viral."
+      }
+     ]
+    },
+    {
+     "titulo": "La divulgación",
+     "cuando": "1993 – 2013",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Publicó «Molecules of Emotion» (1997), participó en un programa de Bill Moyers en la televisión pública (1993) y en la película «What the Bleep Do We Know!?» (2004), y dio conferencias sobre la comunicación entre mente y cuerpo. El libro enlaza su ciencia con las «medicinas energéticas». Murió el 12 de septiembre de 2013 en Potomac (Maryland)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien fecha su muerte en 2003."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Murió en 2013."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El receptor opioide es un hallazgo reconocido; las tesis sobre emociones y energía no cuentan, según la versión oficial, con respaldo experimental. El año del descubrimiento aparece como 1972 o 1973. No se ha localizado el origen del epígrafe que se le atribuye."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -146401,7 +148191,7 @@ window.CRONO = {
      {
       "titulo": "Macrolibrarsi (ficha de autor)",
       "url": "https://www.macrolibrarsi.it/autori/_corrado_malanga.php",
-      "consultado": "2026-11-03"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Università di Pisa, repositorio ARPI: Malanga, Corrado",
@@ -146418,6 +148208,51 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién es",
+     "cuando": "1951 – 1978",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Corrado Malanga nació en La Spezia en 1951 y se licenció en química en la Universidad de Pisa en 1978."
+      }
+     ]
+    },
+    {
+     "titulo": "Universidad y abducciones",
+     "cuando": "desde 1978",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Según la semblanza de su librería, trabajó como investigador y profesor universitario y publicó trabajos de síntesis orgánica, a la vez que estudiaba el fenómeno ovni en Italia y, sobre todo, los relatos de abducciones extraterrestres."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se le atribuye la idea de que los seres que manipularían a las personas carecen de alma y espíritu y se alimentan de su atención. Otra lectura responde que se trata de contenidos de la mente."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que publica",
+     "cuando": "2025 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre sus libros recientes en Edizioni Spazio Interiore figuran uno que compara relatos de contacto extraterrestre con apariciones marianas (2025) y otro sobre Giza, firmado con Filippo Biondi y Armando Mei (2026)."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La fuente leída es una librería que vende sus obras y da por buenos sus resultados; no es una evaluación independiente. No se ha visto hoy ninguna comprobación científica de las abducciones ni de los seres que describe. No hay artículo sobre él en la Wikipedia en inglés ni en italiano."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -148119,12 +149954,22 @@ window.CRONO = {
      {
       "titulo": "Encyclopedia.com",
       "url": "https://www.encyclopedia.com/arts/educational-magazines/mckale-donald-m-1943",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Encyclopedia.com: McKale, Donald M. 1943-",
       "url": "https://www.encyclopedia.com/arts/educational-magazines/mckale-donald-m-1943",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Conspiracy theories about Adolf Hitler's death",
+      "url": "https://en.wikipedia.org/wiki/Conspiracy_theories_about_Adolf_Hitler's_death",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): German submarine U-530",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-530",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -148139,23 +149984,46 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Historiador estadounidense nacido en Clay Center (Kansas) el 24-10-1943, formado en Iowa State (1966), Missouri (1967) y Kent State, donde se doctoró en 1970."
+     "cuando": "1943 – 1970",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Historiador estadounidense nacido en Clay Center (Kansas) el 24 de octubre de 1943. Se formó en la Universidad Estatal de Iowa (1966) y la de Misuri (1967) y se doctoró en Kent State en 1970."
+      }
+     ]
     },
     {
      "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Enseñó en Georgia College desde 1970 y en la Universidad de Clemson desde 1979. Escribió sobre los tribunales del partido nazi (1974), la organización exterior del partido (1977), el mito de la supervivencia de Hitler (1981, reeditado en 2001), el diplomático Curt Prüfer, la guerra germano-británica por Oriente Próximo en la Primera Guerra Mundial y «Hitler's Shadow War» (2002), sobre el Holocausto y la guerra."
+     "cuando": "1970 – 2002",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Enseñó en Georgia College (1970-1979) y desde 1979 en la Universidad de Clemson. Escribió sobre los tribunales del partido nazi (1974), la organización del partido en el extranjero (1977), el mito de la supervivencia de Hitler (1981, con edición revisada en 2001), el diplomático Curt Prüfer (1987), la guerra entre Alemania y Gran Bretaña en Oriente Próximo en la época de la Primera Guerra Mundial (1998) y el Holocausto y la guerra (2002)."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, McKale sitúa el origen del rumor de la huida de Hitler en un submarino rendido en julio de 1945."
+     "titulo": "El mito de la huida de Hitler",
+     "cuando": "1945 – 1981",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En junio de 1945 el mariscal Zhúkov, por orden de Stalin, dijo en público que Hitler no se había suicidado sino escapado. El submarino U-530 se rindió en Mar del Plata el 10 de julio de 1945 y el U-977 el 17 de agosto, y sobre ambos nacieron leyendas de que habían llevado a Sudamérica a jerarcas nazis u oro. Según la reseña enciclopédica de su libro, McKale atribuye el mito a la propaganda soviética deliberada, a los deseos de antiguos nazis y a las fantasías de la prensa; también ha señalado que los archivos del FBI no dan ningún indicio creíble de que Hitler sobreviviera. El consenso de los historiadores occidentales es que se suicidó el 30 de abril de 1945."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha sostenido que McKale sitúa el origen del rumor de la huida en un submarino que se rindió en julio de 1945."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Consta que McKale escribió «Hitler: The Survival Myth». El libro no se ha abierto, así que el origen del rumor que le atribuye el autor queda sin comprobar."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El libro no se ha abierto. La fecha de julio de 1945 encaja con la rendición del U-530, pero lo leído muestra que el rumor ya circulaba en junio y que McKale habla de propaganda soviética, antiguos nazis y prensa. No se sabe qué dice exactamente sobre el submarino."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -148844,6 +150712,16 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Donna Haraway",
       "url": "https://es.wikipedia.org/wiki/Donna_Haraway",
       "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (en): Donna Haraway",
+      "url": "https://en.wikipedia.org/wiki/Donna_Haraway",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): A Cyborg Manifesto",
+      "url": "https://en.wikipedia.org/wiki/A_Cyborg_Manifesto",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -148855,6 +150733,51 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién es",
+     "cuando": "1944 – 1972",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Filósofa estadounidense nacida en Denver el 6 de septiembre de 1944. Se educó con monjas católicas, estudió Zoología con Filosofía e Inglés en el Colorado College y, con una beca Fulbright, pasó por la Fundación Teilhard de Chardin de París para estudiar filosofía evolutiva y teología. Se doctoró en Biología en Yale en 1972 con una tesis sobre las metáforas en la biología experimental."
+      }
+     ]
+    },
+    {
+     "titulo": "El manifiesto cíborg",
+     "cuando": "1985 – 1991",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Profesora en Hawái (1971-1974), Johns Hopkins (1974-1980) y desde 1980 en Santa Cruz, donde fue la primera con plaza fija en teoría feminista de Estados Unidos. En 1985 publicó en Socialist Review el ensayo conocido como «Manifiesto cíborg», revisado en 1991. Usa la figura del cíborg, mezcla de máquina y organismo, para rechazar las fronteras rígidas entre humano y animal, humano y máquina, o naturaleza y cultura, y los dualismos que a su juicio sostienen la dominación. Propone unirse por afinidad y no por identidad, y se considera un hito del posthumanismo feminista."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien toma su preferencia por el cíborg frente a la figura de la diosa como signo de antihumanismo."
+      }
+     ]
+    },
+    {
+     "titulo": "Obra posterior",
+     "cuando": "1988 – 2025",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En «Conocimientos situados» (1988) sostuvo que todo saber parte de una posición y puso en cuestión la objetividad científica entendida como mirada desde ninguna parte. En «Primate Visions» (1989) analizó la primatología desde el feminismo, y después escribió sobre las especies de compañía y el «Chthuluceno» (2016). Es profesora emérita en Santa Cruz y recibió el premio Erasmus en 2025."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que su pensamiento sea antihumanista es una valoración: su obra critica el antropocentrismo y la idea de un sujeto humano cerrado, pero en lo leído no consta que proponga eliminar lo humano. Se le ha reprochado además una escritura difícil de entender fuera de la cultura estadounidense."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -155536,13 +157459,83 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Francis Fukuyama",
       "url": "https://es.wikipedia.org/wiki/Francis_Fukuyama",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Francis Fukuyama",
+      "url": "https://en.wikipedia.org/wiki/Francis_Fukuyama",
+      "consultado": "2026-12-20"
      }
     ]
    },
    "citas": [],
    "conexiones": [],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién es",
+     "cuando": "1952 – 1979",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Francis Fukuyama nació en Chicago el 27 de octubre de 1952, nieto de un emigrante japonés e hijo de un pastor congregacionalista doctor en sociología. Estudió clásicas en Cornell con Allan Bloom y se doctoró en ciencia política en Harvard con una tesis sobre la amenaza soviética en Oriente Próximo."
+      }
+     ]
+    },
+    {
+     "titulo": "RAND, Estado y universidad",
+     "cuando": "1979 – 2010",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entró en 1979 en la RAND Corporation y trabajó en el Departamento de Estado en los años ochenta; se le considera un contribuyente clave a la doctrina Reagan. Fue profesor en George Mason y Johns Hopkins."
+      }
+     ]
+    },
+    {
+     "titulo": "El fin de la historia",
+     "cuando": "1989 – 1992",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras un artículo en The National Interest publicó en 1992 «El fin de la Historia y el último hombre»: con el final de la Guerra Fría, la democracia liberal y el capitalismo podían ser la forma final de gobierno."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien cree que las élites tecnológicas pretenden cerrar la historia quedándose ellas arriba."
+      }
+     ]
+    },
+    {
+     "titulo": "Neoconservadurismo y ruptura",
+     "cuando": "1997 – 2008",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Participó en el Proyecto para el Nuevo Siglo Estadounidense, firmó en 1998 la carta que pedía apoyar el derrocamiento de Sadam Husein y apoyó la guerra de Irak. En 2004 ya se oponía a ella, pidió la dimisión de Rumsfeld y en 2006 comparó el neoconservadurismo con el leninismo. En 2008 votó a Obama."
+      }
+     ]
+    },
+    {
+     "titulo": "Después",
+     "cuando": "2002 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En «Our Posthuman Future» (2002) matizó su tesis: la biotecnología puede alterar la naturaleza humana. Desde 2010 está en Stanford. En 2022 defendió el liberalismo frente a la derecha populista y la izquierda identitaria, y en 2026 se definía como socialdemócrata. Es consejero de un foro de la National Endowment for Democracy y miembro del patronato de RAND."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Su relación con centros de poder de Washington consta. Ninguna fuente leída lo presenta como portavoz de un plan de élites tecnológicas; su libro de 2002 más bien advierte de riesgos de la tecnología."
+      }
+     ]
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -158619,12 +160612,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Geoffrey_Parker_(historian)",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Geoffrey Parker",
       "url": "https://es.wikipedia.org/wiki/Geoffrey_Parker",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Uskok War",
+      "url": "https://en.wikipedia.org/wiki/Uskok_War",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -158643,23 +160641,46 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Historiador británico (Nottingham, 25-12-1943), discípulo de John H. Elliott y uno de los mayores conocedores de la España de los siglos XVI y XVII."
+     "cuando": "1943 en adelante",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Historiador británico nacido en Nottingham el 25 de diciembre de 1943. Se formó en Cambridge, donde estudió con John H. Elliott, y es uno de los mayores especialistas en la España y la Europa de los siglos XVI y XVII."
+      }
+     ]
     },
     {
      "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Enseñó en St. Andrews, la Columbia Británica, Illinois y Yale, y desde 1997 es catedrático en la Universidad Estatal de Ohio. Autor de más de treinta libros, entre ellos los dedicados al ejército de Flandes y el camino español, la rebelión de Flandes, la revolución militar, la gran estrategia de Felipe II y la Guerra de los Treinta Años. Es miembro de la Academia Británica y correspondiente de la Real Academia de la Historia desde 1987."
+     "cuando": "1972 en adelante",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ha enseñado en St. Andrews, la Columbia Británica, Illinois y Yale, y desde 1997 en la Universidad Estatal de Ohio. Entre sus libros están los dedicados al ejército de Flandes y el camino español (1972), la rebelión de Flandes (1977), la Guerra de los Treinta Años (1984, obra colectiva), la revolución militar (1988), la gran estrategia de Felipe II (1998) y la crisis mundial del siglo XVII ligada al clima (2013). Es miembro de la Academia Británica y correspondiente de la Real Academia de la Historia desde 1987."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, que cita el libro de Parker sobre la Guerra de los Treinta Años, la guerra de los uscocos fue un conflicto menor que amenazó con una guerra general."
+     "titulo": "La guerra de los uscocos",
+     "cuando": "1615 – 1617",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los uscocos eran soldados croatas que Austria empleaba en guerra irregular; mal pagados, se dieron a la piratería, también contra barcos venecianos, y a Venecia protegerse le costaba cada vez más. La guerra, llamada también de Gradisca, enfrentó a Venecia, con apoyo de tropas holandesas e inglesas, con los austríacos del archiduque Fernando, ayudado por España. Felipe III apoyó a Fernando dentro de un acuerdo que incluía cesiones territoriales y el respaldo a su candidatura imperial. La paz acordó ejecutar o desterrar a muchos uscocos y poner una guarnición austríaca en Senj."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Citando el libro de Parker sobre la Guerra de los Treinta Años, se ha sostenido que la guerra de los uscocos fue un conflicto menor que amenazó con convertirse en una guerra general."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El libro consta en su bibliografía; no se ha abierto, así que la cita sobre los uscocos queda sin comprobar en el original."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El libro consta en su bibliografía, pero no se ha abierto: la cita sobre los uscocos queda sin comprobar en el original."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -164525,9 +166546,74 @@ window.CRONO = {
       "titulo": "Mental Floss: phantom time hypothesis",
       "url": "https://www.mentalfloss.com/history/phantom-time-hypothesis-conspiracy-theory",
       "consultado": "2026-12-08"
+     },
+     {
+      "titulo": "Wikipedia (en): Phantom time conspiracy theory",
+      "url": "https://en.wikipedia.org/wiki/Phantom_time_conspiracy_theory",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (de): Heribert Illig",
+      "url": "https://de.wikipedia.org/wiki/Heribert_Illig",
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "Quién es",
+     "cuando": "1947 – 1988",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Heribert Illig nació en 1947 en Vohenstrauß (Baviera). Estudió filología alemana, se doctoró en la Universidad de Bremen en 1987 con un trabajo sobre Egon Friedell y trabajó como analista de sistemas en un banco antes de dedicarse a escribir y publicar. De 1981 a 1988 fue miembro destacado de la Sociedad para la Reconstrucción de la Historia Humana y Natural, dedicada al catastrofismo, a Immanuel Velikovsky y a revisar la cronología."
+      }
+     ]
+    },
+    {
+     "titulo": "Primero, la prehistoria y Egipto",
+     "cuando": "1989 – 1994",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dirigió la revista «Vorzeit-Frühzeit-Gegenwart» (1989-1994). Antes de ocuparse de la Edad Media propuso otras cronologías para la prehistoria y para el antiguo Egipto; con Gunnar Heinsohn planteó recortar dos mil años de la historia egipcia."
+      }
+     ]
+    },
+    {
+     "titulo": "El «tiempo fantasma»",
+     "cuando": "1991",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1991 sostuvo que los 297 años que van de septiembre de 614 a agosto de 911 no existieron y que toda la época carolingia, Carlomagno incluido, es una invención. Según su guion, el emperador Otón III y el papa Silvestre II alteraron el cómputo de los años para situarse en el año 1000 y legitimar el imperio de Otón. Alegaba escasez de restos arqueológicos, poca fiabilidad de las dataciones, exceso de confianza en los textos, el románico del siglo X y que la reforma gregoriana de 1582 solo corrigió diez días y no trece."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene la misma idea fechándola en 1986 y atribuyéndola también a un segundo investigador alemán: faltan unos 300 años, entre los siglos VIII y XI, y sus registros son falsos. En esa versión, Otón II y Silvestre II habrían falsificado pruebas para apoderarse de tierras y fabricarse un árbol genealógico regio, aprovechando el miedo al cambio de milenio."
+      }
+     ]
+    },
+    {
+     "titulo": "La respuesta de los historiadores",
+     "cuando": "1995 – 1997",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1995 publica con su propia editorial, Mantis, y su revista «Zeitensprünge». Su libro «Das erfundene Mittelalter» («La Edad Media inventada», 1996) tuvo mucho eco en la prensa alemana y los historiadores lo rechazaron. Johannes Fried señaló que muchas fuentes independientes atestiguan la existencia de Carlomagno; en 1997 la revista «Ethik und Sozialwissenschaften» abrió un debate en el que Gerd Althoff sostuvo que habría habido que inventar una cultura entera.\n\nLas observaciones astronómicas antiguas, como eclipses anteriores al año 600 y las de la China de los Tang, el cometa Halley y la dendrocronología encajan con la cronología habitual. La reforma gregoriana quería volver a la situación del Concilio de Nicea (325), no a la de Julio César."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas no respaldan la fecha de 1986 ni el papel de Otón II: dan 1991 y Otón III. Ninguna presenta una prueba de la supuesta falsificación."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -164966,12 +167052,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Pope in the White House",
       "url": "https://en.wikipedia.org/wiki/Pope_in_the_White_House",
-      "consultado": "2026-11-12"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Hillary Clinton",
       "url": "https://es.wikipedia.org/wiki/Hillary_Clinton",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -164985,24 +167071,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Política, diplomática y abogada estadounidense (Chicago, 26-10-1947), de soltera Rodham, formada en Wellesley College (1969), donde empezó presidiendo a los jóvenes republicanos, y en Derecho por Yale (1973)."
+     "titulo": "Quién es",
+     "cuando": "1947 – 1975",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hillary Diane Rodham nació en Chicago el 26 de octubre de 1947. Se graduó en Wellesley College en 1969 y en Derecho por Yale en 1973, trabajó como asesora parlamentaria, se mudó a Arkansas y se casó con Bill Clinton en 1975."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Se instaló en Arkansas, se casó con Bill Clinton en 1975 y fue en 1979 la primera mujer socia del bufete Rose. Como primera dama (1993-2001) impulsó una reforma sanitaria que el Congreso rechazó en 1994 y programas de infancia. Senadora por Nueva York (2001-2009), perdió las primarias de 2008 ante Obama y fue secretaria de Estado (2009-2013): respaldó la intervención en Libia, fue criticada por el ataque de Bengasi, articuló las sanciones a Irán que llevaron al acuerdo de 2015 y fue muy cuestionada por usar un servidor de correo privado, sin acusaciones. Pasó a la Fundación Clinton y en 2016 ganó el voto popular pero perdió la presidencia ante Trump."
+     "titulo": "De Arkansas a la Casa Blanca",
+     "cuando": "1977 – 2001",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1977 cofundó una organización de defensa de la infancia de Arkansas y en 1979 fue la primera mujer socia del bufete Rose. Fue primera dama de Arkansas y, de 1993 a 2001, de Estados Unidos: impulsó una reforma sanitaria que el Congreso rechazó en 1994 y programas de salud y adopción infantil. En diciembre de 2000 la editorial Simon & Schuster le adelantó 8 millones de dólares por sus memorias."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, Hillary Clinton habló de un túnel entre Roma y Washington, prueba para él de que el Vaticano lo controla todo."
+     "titulo": "Senadora y secretaria de Estado",
+     "cuando": "2001 – 2013",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Senadora por Nueva York (2001-2009), votó la Ley Patriot y en 2002 la autorización de la guerra de Irak, voto que luego lamentó. Perdió las primarias de 2008 ante Obama y fue secretaria de Estado (2009-2013): defendió la intervención militar en Libia y afrontó el ataque de Bengasi de 2012, en el que murió el embajador estadounidense."
+      }
+     ]
+    },
+    {
+     "titulo": "Dinero, fundación y candidatura",
+     "cuando": "2007 – 2016",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 2007 el patrimonio del matrimonio superaba los 50 millones de dólares, ganados sobre todo con libros y conferencias de Bill. Tras salir del Gobierno cobraba entre 200 000 y 225 000 dólares por conferencia, a menudo ante firmas de Wall Street; en quince meses hasta marzo de 2015 ingresó más de 11 millones por ellas. La Fundación Clinton volvió a aceptar donaciones de gobiernos extranjeros al dejar ella el cargo, y siguió recibiendo grandes sumas de particulares extranjeros a veces vinculados a sus gobiernos.\n\nEn 2016 fue la primera mujer candidata a la presidencia por un gran partido; ganó el voto popular y perdió el Colegio Electoral ante Donald Trump."
+      }
+     ]
+    },
+    {
+     "titulo": "El bulo del túnel",
+     "cuando": "1870 – 1960",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La teoría del «Papa en la Casa Blanca» fue una creencia anticatólica estadounidense. En la campaña de 1928, el Ku Klux Klan la usó contra el demócrata católico Al Smith; el rumor más extremo decía que se excavaba un pasadizo, quizá un túnel transatlántico, para traer al Papa. Reapareció en la campaña de John F. Kennedy en 1960."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien asegura que la propia Clinton habló de un túnel entre Roma y Washington y lo toma como prueba de que el Vaticano lo controla todo."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En los pasajes buscados no aparece ese túnel. La versión oficial sitúa su origen en un bulo anticatólico de los años veinte; en las fuentes leídas hoy no se ha comprobado ese origen."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída recoge que Clinton dijera nada sobre ese túnel. El relato del túnel que sí está documentado es el bulo de los años veinte."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -168810,12 +170939,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (referencia, sin contrastar)",
       "url": "https://es.wikipedia.org/wiki/Jacobo_Grinberg",
-      "consultado": "2026-11-03"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "México Desconocido: Jacobo Grinberg",
       "url": "https://www.mexicodesconocido.com.mx/jacobo-grinberg-el-cientifico-que-investigo-el-chamanismo-y-desaparecio-misteriosamente.html",
       "consultado": "2026-12-04"
+     },
+     {
+      "titulo": "Wikipedia (en): Jacobo Grinberg",
+      "url": "https://en.wikipedia.org/wiki/Jacobo_Grinberg",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -168833,39 +170967,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Biografía",
-     "nivel": "hecho",
-     "texto": "Nació en Ciudad de México el 12 de diciembre de 1946, de familia judía de ascendencia europea. Según la fuente, decidió estudiar la mente a los doce años, cuando su madre murió de un tumor cerebral maligno. Estudió psicología en la UNAM; en 1963 pasó un año en un kibutz de Israel y conoció las enseñanzas cabalísticas en Safed. En 1970 fue a Nueva York a estudiar psicofisiología en el Brain Research Institute y se doctoró con una investigación sobre los efectos electrofisiológicos de los estímulos geométricos en el cerebro."
+     "titulo": "Quién fue",
+     "cuando": "1946 – 1970",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Jacobo Grinberg-Zylberbaum nació en Ciudad de México el 12 de diciembre de 1946, en una familia judía de ascendencia europea. Decidió estudiar la mente a los doce años, al morir su madre de un tumor cerebral. Estudió psicología en la UNAM y en 1963 pasó un año en un kibutz de Israel, donde conoció enseñanzas cabalísticas en Safed. En 1970 fue a Nueva York a estudiar psicofisiología y se doctoró con una investigación sobre los efectos de estímulos geométricos en el cerebro."
+      }
+     ]
     },
     {
      "titulo": "Laboratorios e instituto",
-     "nivel": "hecho",
-     "texto": "De vuelta en México fundó un laboratorio de psicofisiología en la Universidad Anáhuac y, a finales de los setenta, otro en la UNAM. En 1987 fundó el Instituto Nacional para el Estudio de la Conciencia (INPEC), financiado por la UNAM y el Conacyt, donde publicó varios de sus libros. Según la fuente escribió más de 50 artículos y 54 libros sobre actividad cerebral, brujería, chamanismo, telepatía y meditación."
-    },
-    {
-     "titulo": "Método y críticas",
-     "nivel": "hecho",
-     "texto": "Dijo aplicar el método científico al estudio del chamanismo para entender el «mundo mágico» e intentó cambiar la forma de entender la relación entre ciencia y conciencia. Su trabajo pretendía exhibir bases científicas para la telepatía y otras disciplinas esotéricas, y la comunidad científica lo criticó por ello."
+     "cuando": "años setenta – 1994",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fundó un laboratorio de psicofisiología en la Universidad Anáhuac, otro en la UNAM a finales de los setenta y en 1987 el Instituto Nacional para el Estudio de la Conciencia, financiado por la UNAM y el Conacyt. Escribió más de cincuenta libros y artículos sobre cerebro, brujería, chamanismo, telepatía y meditación."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Quien lo reivindica lo presenta como un neurofisiólogo de gran importancia que habló de una matriz sintérgica, enseñó a niños a «ver con las manos», midió actividad cerebral anómala en chamanes y sufrió presiones."
+      }
+     ]
     },
     {
      "titulo": "La teoría sintérgica",
-     "nivel": "tesis",
-     "texto": "Tesis de Grinberg: existe un continuo espacio-energético del que el ser humano común solo percibe una parte, y esa parte es lo que llamamos «realidad»; con ella intenta responder a cómo se crea la experiencia. Nació de su trabajo con Bárbara Guerrero, «Pachita», curandera mexicana que hacía cirugía psíquica: tras seguirla alrededor de un año, concluyó que su capacidad de sanar venía de dos realidades, un campo neuronal que rodea el cerebro y una red espacio-temporal. Lo recogió en los libros «Pachita» y «Chamanes de México»; «El cerebro consciente» se tradujo a siete idiomas. Ver [[cirugias-psiquicas-pachita]] y [[potencial-transferido-grinberg]]."
+     "cuando": "1979 – 1994",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Grinberg propuso que existe un continuo de energía del que el ser humano corriente solo percibe una parte, y que esa parte es lo que llamamos realidad. Se apoyó en su trabajo de alrededor de un año con Bárbara Guerrero, «Pachita», curandera que practicaba cirugía psíquica, a la que atribuyó una capacidad de sanar debida a un campo neuronal en torno al cerebro y a una red del espacio-tiempo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Intentó aplicar el método científico al chamanismo y la telepatía. La comunidad científica lo criticó y rechazó su trabajo por dar por supuesta la capacidad psíquica: tomar cualquier desviación del azar como telepatía."
+      }
+     ]
     },
     {
      "titulo": "La desaparición",
-     "nivel": "hecho",
-     "texto": "Desaparece desde el 8 de diciembre de 1994. El 12 de diciembre su familia preparó una fiesta por su cumpleaños 48 y no apareció; al principio no extrañó porque solía viajar sin avisar. La familia dio aviso a las autoridades en mayo de 1995 y se creó una fiscalía especial. Había anunciado un viaje al Tíbet, pero la investigación dijo que nunca había salido del país. En 1996 se cerró el caso. En 2023 circuló en redes que habría asumido otra identidad como el místico Shiva Shambho; su hermano Ari Telch lo descartó. Lo que pasó sigue sin saberse."
+     "cuando": "diciembre de 1994 – 1996",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Falta desde el 8 de diciembre de 1994. No apareció en la fiesta de su 48 cumpleaños, el día 12; como solía viajar sin avisar, la familia no dio aviso hasta mayo de 1995. Se creó una fiscalía especial. Había anunciado un viaje al Tíbet, pero la investigación concluyó que no había salido del país. El caso se cerró en 1996."
+      }
+     ]
     },
     {
-     "titulo": "Legado",
-     "nivel": "hecho",
-     "texto": "Penguin Random House reeditó sus obras en 2024 y Netflix estrenó en 2020 el documental «El secreto del doctor Grinberg» sobre su desaparición."
+     "titulo": "Después",
+     "cuando": "2020 – 2024",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Netflix estrenó en 2020 «El secreto del doctor Grinberg» y Penguin Random House reeditó sus obras en 2024. En 2023 circuló que había reaparecido como un místico llamado Shiva Shambho; su hermano Ari Telch lo descartó."
+      }
+     ]
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Tema abierto: qué le ocurrió. La teoría sintérgica y las cirugías psíquicas no se dan por comprobadas; el potencial transferido (1994) se anota aparte. Falta una fuente primaria de sus libros y un segundo artículo sobre su trayectoria."
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe qué le ocurrió. La teoría sintérgica no está comprobada. Ninguna fuente leída documenta las presiones ni sus resultados con niños o chamanes."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -169248,12 +171414,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Jaime Caruana",
       "url": "https://en.wikipedia.org/wiki/Jaime_Caruana",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Jaime Caruana",
       "url": "https://es.wikipedia.org/wiki/Jaime_Caruana",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Management of the BIS | Bank for International Settlements",
@@ -169264,24 +171430,57 @@ window.CRONO = {
    },
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Economista y funcionario español (Valencia, 14-3-1952), titulado como ingeniero de telecomunicación por la Politécnica de Madrid en 1974."
+     "titulo": "Formación y Tesoro",
+     "cuando": "1952 – 1999",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Jaime Caruana nació en Valencia el 14 de marzo de 1952 y se tituló como ingeniero de telecomunicación en la Politécnica de Madrid en 1974. De 1996 a 1999 fue director general del Tesoro y Política Financiera."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Director general del Tesoro (1996-1999) y gobernador del Banco de España (2000-2006); en mayo de 2006 los inspectores del banco le advirtieron de que su lectura complaciente de la economía llevaba al desastre, y el crecimiento del crédito de esos años se ha ligado a la burbuja inmobiliaria. Pasó al FMI en 2006 de la mano de Rodrigo Rato, dirigió el Banco de Pagos Internacionales de 2009 a 2017 y en 2018 entró como consejero independiente de BBVA; es miembro del Grupo de los Treinta."
+     "titulo": "Banco de España y Basilea",
+     "cuando": "2000 – 2006",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue gobernador del Banco de España de julio de 2000 a julio de 2006 y presidió desde 2003 el Comité de Basilea, donde sacó adelante el acuerdo Basilea II (2004) sobre regulación bancaria. En mayo de 2006 la asociación de inspectores del banco alertó de la pasividad ante el crecimiento del crédito, ligado después a la burbuja inmobiliaria. El artículo en castellano matiza que el aviso llegó dos meses antes de acabar su mandato."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, fue director general del BPI y gobernador del Banco de España, y su familia está condecorada con la Orden de San Juan de Jerusalén."
+     "titulo": "FMI y BPI",
+     "cuando": "2006 – 2017",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En agosto de 2006 Rodrigo Rato, que había coincidido con él como ministro de Economía, lo llevó al FMI como director del departamento monetario y de capital. De abril de 2009 a noviembre de 2017 dirigió el Banco de Pagos Internacionales, el banco de los bancos centrales."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se le menciona como director general del BPI y antiguo gobernador del Banco de España, y se añade que su familia está condecorada con la Orden de San Juan de Jerusalén."
+      }
+     ]
+    },
+    {
+     "titulo": "Banca privada",
+     "cuando": "2018",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 2018 entró como consejero independiente de BBVA y en sus comisiones delegada, de riesgos y de tecnología. Es miembro del Grupo de los Treinta."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Los dos cargos constan. La condecoración de la Orden de San Juan no aparece en lo leído. El recorrido Banco de España, FMI, BPI y banca privada es un hilo útil para seguir el dinero."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El recorrido Tesoro, Banco de España, FMI, BPI y banca privada está comprobado. La condecoración familiar de la Orden de San Juan no aparece en lo leído."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -181922,7 +184121,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Malcolm Knight",
       "url": "https://en.wikipedia.org/wiki/Malcolm_Knight",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -181937,24 +184136,57 @@ window.CRONO = {
    "vivo": true,
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Economista y banquero canadiense (nacido en 1944), formado en Ciencia Política y Economía en Toronto y doctor por la London School of Economics."
+     "titulo": "Quién es",
+     "cuando": "1944 – 1975",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Economista y banquero canadiense nacido en 1944. Estudió Ciencia Política y Economía en Toronto y se doctoró en la London School of Economics. Enseñó en Toronto y en la LSE entre 1971 y 1975."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Enseñó en Toronto y la LSE, trabajó en el Fondo Monetario Internacional de 1975 a 1999, donde llegó a subdirector de varios departamentos, y fue número dos del Banco de Canadá (1999-2003). De abril de 2003 a septiembre de 2008 dirigió el Banco de Pagos Internacionales, el primer no europeo en el cargo, y de allí pasó directamente a vicepresidente de Deutsche Bank (hasta 2012), encargado de la relación con reguladores y bancos centrales."
+     "titulo": "Del FMI al Banco de Canadá",
+     "cuando": "1975 – 2003",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el Fondo Monetario Internacional (1975-1999) pasó por el departamento de investigación y llegó a subdirector en los departamentos de Oriente Próximo, de asuntos monetarios y cambiarios y de Europa. De 1999 a 2003 fue subgobernador principal, número dos, del Banco de Canadá."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, se le atribuye una frase sobre la capacidad del BPI para adaptarse por ser pequeño, flexible y libre de interferencias políticas; el autor replica que el banco no se adapta, sino que moldea las circunstancias."
+     "titulo": "Al frente del BPI",
+     "cuando": "2003 – 2008",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De abril de 2003 a septiembre de 2008 fue director general del Banco de Pagos Internacionales, el primero no europeo. En esos años formó parte del Foro de Estabilidad Financiera, que informaba al G8 y al G20, y fue fideicomisario de la fundación que supervisa las normas contables internacionales."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se le atribuye una frase según la cual el BPI puede adaptarse por ser pequeño, flexible y libre de interferencias políticas. Hay quien replica que el banco no se adapta a las circunstancias, sino que las moldea."
+      }
+     ]
+    },
+    {
+     "titulo": "El paso a la banca privada",
+     "cuando": "2008 – 2014",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Anunció en junio de 2008 que se iba a Deutsche Bank. De octubre de 2008 a marzo de 2012 fue vicepresidente del grupo, encargado de la relación con reguladores y bancos centrales, y siguió como consultor hasta 2014. Fue además consejero de la reaseguradora Swiss Re (2010-2014)."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La frase no aparece en el artículo leído. El paso del BPI a Deutsche Bank es un hecho que interesa para seguir el dinero; la réplica del autor es su interpretación."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La frase sobre el BPI no aparece en lo leído. El salto de dirigir el banco de los bancos centrales a llevar la relación de un gran banco privado con los reguladores está documentado; si hubo algún conflicto de intereses, ninguna fuente leída lo dice."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -183955,13 +186187,58 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Masaru Emoto",
       "url": "https://en.wikipedia.org/wiki/Masaru_Emoto",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      }
     ]
    },
    "conexiones": [],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1943 – 1992",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Empresario y escritor japonés nacido en Yokohama el 22 de julio de 1943. Se graduó en la universidad municipal de esa ciudad con cursos de relaciones internacionales, trabajó en el periódico Yomiuri Shimbun y en 1986 fundó la empresa International Health Medical. En 1989 obtuvo en exclusiva la venta de un aparato, el «analizador de resonancia magnética», que decía diagnosticar casi cualquier enfermedad. En 1992 se hizo «doctor en medicina alternativa» por una universidad de la India que vendía títulos ilegítimos y acabó cerrada."
+      }
+     ]
+    },
+    {
+     "titulo": "El agua y los cristales",
+     "cuando": "1999 – 2007",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sostenía que la conciencia y las emociones cambian la estructura del agua: exponía vasos a palabras, imágenes o música, los congelaba y fotografiaba los cristales, que según él salían bellos o deformes. Desde 1999 publicó «Mensajes del agua», editado por su sello Hado, y «Los mensajes ocultos del agua» (2004) fue superventas del New York Times."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que se inspiró en el Hado para sus cristales de hielo y que conviene ver sus documentales originales."
+      }
+     ]
+    },
+    {
+     "titulo": "La recepción científica",
+     "cuando": "2003 – 2008",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se le critica la falta de controles, no dar detalles suficientes y un diseño que permite la manipulación o el error. En 2003 James Randi le ofreció un millón de dólares si reproducía el resultado en condiciones pactadas y no obtuvo respuesta. En 2008 publicó en una revista criticada por acoger ciencia marginal, con coautores de su propio instituto y del Instituto de Ciencias Noéticas. Sus ideas se consideran pseudociencia. Murió el 17 de octubre de 2014."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída recoge una reproducción controlada que confirme sus resultados. Tampoco explica ninguna qué relación exacta hay entre sus ideas y la noción de Hado, más allá de que así se llamaba la editorial de sus primeros libros."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -185231,7 +187508,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Mervyn King, Baron King of Lothbury",
       "url": "https://en.wikipedia.org/wiki/Mervyn_King,_Baron_King_of_Lothbury",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Britannica: Mervyn King",
@@ -185246,30 +187523,73 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Mervyn King, Baron King of Lothbury",
       "url": "https://en.wikipedia.org/wiki/Mervyn_King,_Baron_King_of_Lothbury",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Economista británico (Chesham Bois, 30-3-1948), hijo de un mozo de estación que se recicló como profesor; estudió en Cambridge y Harvard."
+     "titulo": "Quién es",
+     "cuando": "1948 – 1984",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mervyn King nació el 30 de marzo de 1948 en Chesham Bois (Buckinghamshire), hijo de un mozo de estación que después se hizo profesor de geografía. Estudió economía en King's College, Cambridge, y en Harvard. Investigó en Cambridge y enseñó en Birmingham, Harvard y el MIT, donde compartió despacho con Ben Bernanke."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Investigador y profesor en Cambridge, Birmingham, Harvard, el MIT y la London School of Economics, donde fundó un grupo de mercados financieros. Entró en el Banco de Inglaterra en 1990, fue economista jefe en 1991, subgobernador en 1998, año en que ingresó en el Grupo de los Treinta, y gobernador de 2003 a 2013. Le tocó la crisis de 2008; se le acusó de negar fondos a Northern Rock, a lo que respondió que la última palabra era del ministro de Hacienda. En 2010 dijo que la forma de organizar la banca que tenemos es la peor de todas. Par vitalicio desde 2013, enseñó en la Universidad de Nueva York."
+     "titulo": "De la universidad al Banco de Inglaterra",
+     "cuando": "1984 – 2003",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Catedrático de la London School of Economics desde 1984, fundó allí el Financial Markets Group. Entró en el Banco de Inglaterra en 1990, fue economista jefe en 1991 y subgobernador en 1998, año en que ingresó en el Grupo de los Treinta. Participó en el comité que fija los tipos de interés desde su creación."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, era el gobernador del Banco de Inglaterra que en 2013 presidía el comité de gobernadores, y es masón."
+     "titulo": "Gobernador y la crisis",
+     "cuando": "2003 – 2013",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gobernador desde julio de 2003 hasta junio de 2013. Antes de 2008 sostuvo que era difícil identificar burbujas; se le ha reprochado no atajar la inmobiliaria. Se le acusó de negar fondos a Northern Rock, con la consiguiente retirada masiva de depósitos; respondió que la última palabra fue del ministro de Hacienda, Alistair Darling, que en sus memorias le criticó por anteponer el riesgo moral al rescate. Después bajó los tipos casi a cero, atacó a la gran banca y pidió dividir las mayores entidades."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se le menciona como el gobernador que en 2013 presidía el comité de gobernadores de bancos centrales en el Banco de Pagos Internacionales, y se afirma que es masón."
+      }
+     ]
+    },
+    {
+     "titulo": "Poder y política",
+     "cuando": "2009 – 2013",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Apoyó en 2010 los recortes de gasto del Gobierno de coalición, por lo que fue acusado de intervenir en política. La ley de servicios financieros de 2012 pasó al Banco la mayor parte de la supervisión macroprudencial. Algunos grandes bancos advirtieron de que podrían marcharse si su sucesor no era menos hostil; fue Mark Carney."
+      }
+     ]
+    },
+    {
+     "titulo": "Después",
+     "cuando": "2013 – 2025",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde julio de 2013 es par vitalicio independiente. Fue profesor de la Universidad de Nueva York (2014-2022), preside la orquesta Philharmonia desde 2020 y presidió el Marylebone Cricket Club en 2024/25."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El cargo consta hasta 2013. En los artículos leídos no aparece que sea masón ni la presidencia de ese comité."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída dice que sea masón ni confirma que presidiera ese comité del Banco de Pagos en 2013."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -185308,7 +187628,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Michael A. Aquino",
       "url": "https://en.wikipedia.org/wiki/Michael_A._Aquino",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -185322,28 +187642,64 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en San Francisco en 1946, licenciado y doctor en ciencia política por la Universidad de California en Santa Bárbara; murió en 2019."
+     "cuando": "1946 – 1980",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Michael Aquino nació en San Francisco el 16 de octubre de 1946. Se graduó en ciencia política en la Universidad de California en Santa Bárbara en 1968 como militar distinguido del programa de oficiales, y allí se doctoró en 1980."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que su familia procede de Italia, de la llamada nobleza negra, aunque no de sus trece grandes casas."
+      }
+     ]
     },
     {
-     "titulo": "Ejército",
-     "nivel": "hecho",
-     "texto": "Oficial especialista en guerra psicológica, sirvió en Vietnam y con los boinas verdes, fue enlace con la OTAN, destinado en el Presidio de San Francisco y agregado de reserva en la agencia de inteligencia de Defensa."
+     "titulo": "El oficial",
+     "cuando": "1968 – 1994",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue especialista en guerra psicológica, sirvió en Vietnam y con los boinas verdes y, en los años setenta y primeros ochenta, fue enlace a tiempo parcial con la OTAN. Sirvió en el Presidio de San Francisco, en 1981 fue agregado de reserva en la Agencia de Inteligencia de la Defensa, con acceso a documentos secretos, y en 1982 estudió en el Instituto del Servicio Exterior. Antes del doctorado trabajó brevemente en Merrill Lynch. En 1980 firmó con Paul Vallely el texto «From PSYOP to MindWar»."
+      }
+     ]
     },
     {
-     "titulo": "Satanismo",
-     "nivel": "hecho",
-     "texto": "Entró en la Iglesia de Satán en 1969, la dejó en 1975 y fundó el Templo de Set, del que fue sumo sacerdote."
+     "titulo": "El satanismo",
+     "cuando": "1969 – 1975",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entró en 1969 en la Iglesia de Satán de Anton LaVey y ascendió deprisa. Rechazaba el ateísmo y el materialismo de LaVey y se marchó en 1975, cuando este empezó a vender cargos. Ese año fundó el Templo de Set, de orientación ocultista y muy influido por Crowley, del que fue sumo sacerdote. En uno de sus destinos en Europa hizo un ritual en el castillo de Wewelsburg, usado por las SS; dijo que su interés por el nazismo era académico y negó ser racista."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo presenta como fundador de la Iglesia de Satán, aunque después precisa que lo que fundó fue el Templo de Set, escindido de ella."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Iglesia de Satán la dirigía LaVey; Aquino fundó el Templo de Set."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano lo llama primero fundador de la Iglesia de Satán, precisa después que fundó el Templo de Set y le atribuye origen en la nobleza negra italiana."
+     "titulo": "La acusación del Presidio",
+     "cuando": "1986 – 1994",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1987 se le implicó en una investigación por abusos a menores en la guardería militar del Presidio, en plena ola de pánico satánico. Se cerró por falta de pruebas; los Aquino estaban en Washington en las fechas del supuesto hecho. En 1990 no se renovó su contrato a tiempo completo, y siguió como reservista hasta 1994. El caso y su pasado en guerra psicológica lo convirtieron en blanco frecuente de teorías conspirativas."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "No fundó la Iglesia de Satán; no consta vínculo de su familia con la nobleza italiana."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Murió el 1 de septiembre de 2019. Ninguna fuente leída recoge vínculo alguno de su familia con la nobleza italiana."
+      }
+     ]
     }
    ],
    "naturaleza": "ocultismo",
@@ -196367,7 +198723,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Robert Torricelli",
       "url": "https://en.wikipedia.org/wiki/Robert_Torricelli",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Senado de EE. UU., Comité de Ética: carta de amonestación (30-7-2002)",
@@ -196382,7 +198738,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Robert Torricelli",
       "url": "https://en.wikipedia.org/wiki/Robert_Torricelli",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Background: Bowing Out | PBS News",
@@ -196402,23 +198758,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Abogado y político demócrata estadounidense (Paterson, Nueva Jersey, 27-8-1951), hijo de un abogado y de una bibliotecaria escolar; después se dedicó a la consultoría y la promoción inmobiliaria."
+     "cuando": "1951 – 1982",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Robert Guy Torricelli nació en Paterson (Nueva Jersey) el 27 de agosto de 1951, hijo de un abogado, a su vez hijo de inmigrantes sicilianos, y de una bibliotecaria escolar. Estudió en Rutgers y Harvard, trabajó para el gobernador Brendan Byrne y para el vicepresidente Walter Mondale y participó en la campaña de Carter de 1980."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Representó a Nueva Jersey en la Cámara (1983-1997), donde destacó en política exterior, y en el Senado (1997-2003); presidió el comité de campaña de los senadores demócratas en 2000. La investigación penal federal se cerró a comienzos de 2002, pero ese verano el Comité de Ética del Senado lo amonestó por aceptar regalos indebidos del empresario David Chang, condenado por contribuciones ilegales a su campaña, y en septiembre abandonó la reelección. En 2003 un tribunal lo nombró supervisor especial de una limpieza ambiental, y en 2007 se le criticó el destino de fondos de campaña sobrantes."
+     "titulo": "En la Cámara",
+     "cuando": "1983 – 1997",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Representó a Nueva Jersey, con especial peso en política exterior y en el comité de inteligencia. Fue el principal impulsor de la ley de 1992 que endureció el embargo a Cuba; sus críticos ligaron su giro a las donaciones de exiliados cubanos. En 1995 acusó a la CIA de ocultar información sobre dos asesinatos en Guatemala."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, el exsenador Torricelli sería un «agente» de los Torlonia y los Borghese."
+     "titulo": "Senado y caída",
+     "cuando": "1997 – 2002",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Senador desde 1997, dirigió en 2000 la campaña de los senadores demócratas. Seis donantes habían aportado de forma ilegal a su campaña de 1996. La investigación penal federal se cerró a comienzos de 2002, pero ese verano el Comité de Ética lo amonestó por aceptar regalos indebidos del donante David Chang, que se había declarado culpable de infringir la ley electoral. El 30 de septiembre abandonó la reelección y le reemplazó Frank Lautenberg."
+      }
+     ]
+    },
+    {
+     "titulo": "Después",
+     "cuando": "2003 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Un tribunal federal lo nombró en 2003 supervisor de una limpieza ambiental. Montó una consultora y una inmobiliaria, ha representado al grupo opositor iraní MEK y se sienta en varios consejos de empresas. En 2007 se le criticó que diera los fondos de campaña sobrantes a su fundación."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha afirmado que sería un «agente» de las familias Torlonia y Borghese."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Los Torlonia y los Borghese no aparecen en lo leído; la versión oficial tampoco halla vínculo con familias nobles italianas. Sí consta el escándalo de los regalos, sin cargos penales contra él."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El escándalo de los regalos y donaciones consta, sin cargos penales contra él. Ningún artículo leído nombra a los Torlonia ni a los Borghese, así que ese vínculo no está acreditado."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -200094,7 +202483,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Stephen Hawking",
       "url": "https://es.wikipedia.org/wiki/Stephen_Hawking",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Stephen Hawking",
+      "url": "https://en.wikipedia.org/wiki/Stephen_Hawking",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Vacuum energy",
+      "url": "https://en.wikipedia.org/wiki/Vacuum_energy",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -200106,6 +202505,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1942 – 1966",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Stephen William Hawking nació en Oxford el 8 de enero de 1942, en una familia de médicos; su padre era investigador en biología. Estudió Física en el University College de Oxford y en 1962 pasó a Cambridge, donde se doctoró en 1966 en relatividad general y cosmología.\n\nEn 1963, con 21 años, le diagnosticaron esclerosis lateral amiotrófica y le dieron unos dos años de vida. La enfermedad lo paralizó a lo largo de décadas, pero vivió más de cincuenta años con ella."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué hizo en la física",
+     "cuando": "1965 – 1983",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con Roger Penrose formuló teoremas sobre las singularidades del espacio-tiempo en la relatividad general. En 1974 sostuvo que los agujeros negros emiten radiación y pueden llegar a evaporarse; al principio fue muy discutido y a finales de los años setenta ya se aceptaba como un avance importante. En 1979 obtuvo la cátedra Lucasiana de Cambridge, que ocupó hasta 2009. En 1983 propuso con Jim Hartle un modelo de universo sin frontera en el tiempo."
+      }
+     ]
+    },
+    {
+     "titulo": "El vacío y la energía infinita",
+     "cuando": "1974 en adelante",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la teoría cuántica de campos el vacío no está inerte: se describe con fluctuaciones o partículas virtuales, y la suma de su energía da un resultado infinito. Los físicos lo tratan mediante la renormalización, atendiendo a las diferencias de energía. La radiación de Hawking se explica con pares virtuales junto al horizonte de un agujero negro: uno cae y el otro escapa. El valor de la energía del vacío que calcula la teoría no cuadra con el que permite la observación del universo, y ese problema sigue sin resolver."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria y muy hostil, que lo tacha de charlatán, sostiene que él mismo admite que los campos fluctúan incluso en el vacío con una energía infinita, y deduce que esas fluctuaciones son las que alimentan los campos de fuerza."
+      }
+     ]
+    },
+    {
+     "titulo": "Fama, dinero y posiciones públicas",
+     "cuando": "1982 – 2018",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1982, para pagar la educación de sus hijos y los gastos de casa, decidió escribir un libro de divulgación y firmó con la editorial comercial Bantam a cambio de un gran anticipo. «Breve historia del tiempo» salió en 1988 y estuvo 237 semanas en la lista de superventas del Sunday Times; la fama le trajo importantes ingresos. Fue miembro de la Real Sociedad y de la Pontificia Academia de las Ciencias. Defendió el desarme nuclear y la investigación con células madre, consideró un crimen de guerra la invasión de Irak de 2003 y criticó la política israelí hacia los palestinos. Murió en Cambridge el 14 de marzo de 2018 y sus cenizas están en la abadía de Westminster."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída apoya que la energía infinita del vacío alimente los campos de fuerza tal como lo plantea esa lectura, ni que Hawking fuera un charlatán. Tampoco se ha localizado el pasaje suyo al que se refiere. La paradoja de la información en los agujeros negros y el valor real de la energía del vacío siguen discutiéndose."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -201814,7 +204268,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Timothy Dolan",
       "url": "https://en.wikipedia.org/wiki/Timothy_Dolan",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -201832,28 +204286,70 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién es",
-     "nivel": "hecho",
-     "texto": "Nacido en San Luis en 1950, doctor en historia de la Iglesia estadounidense, secretario de la nunciatura en Washington, rector del Colegio Norteamericano de Roma (1994-2001), arzobispo de Milwaukee (2002-2009) y de Nueva York (2009-2025), cardenal."
+     "cuando": "1950 – 1994",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Timothy Michael Dolan nació en San Luis (Misuri) el 6 de febrero de 1950, el mayor de cinco hijos de un ingeniero aeronáutico que trabajaba como supervisor en McDonnell Douglas. Estudió en el seminario y en Roma, se ordenó en 1976, se doctoró en historia del catolicismo estadounidense y en 1987 fue secretario de la nunciatura en Washington."
+      }
+     ]
     },
     {
-     "titulo": "Poder",
-     "nivel": "hecho",
-     "texto": "Presidió la conferencia episcopal de Estados Unidos (2010-2013) y visitó seminarios de Irlanda tras los informes sobre abusos."
+     "titulo": "Ascenso",
+     "cuando": "1994 – 2009",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue rector del Colegio Norteamericano de Roma (1994-2001), obispo auxiliar de San Luis (2001), donde investigó a sacerdotes acusados de abusos, y arzobispo de Milwaukee (2002-2009)."
+      }
+     ]
+    },
+    {
+     "titulo": "Nueva York, poder y política",
+     "cuando": "2009 – 2024",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Benedicto XVI lo nombró arzobispo de Nueva York en 2009 y cardenal en 2012. Presidió la conferencia episcopal de Estados Unidos (2010-2013) y es gran prior de la lugartenencia del este de la Orden del Santo Sepulcro. Se opuso a la obligación de cubrir anticonceptivos en los seguros de empresa, y pronunció la invocación en la investidura de Trump en 2017 y una oración en la convención republicana de 2020."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo describe como uno de los superintendentes del Vaticano en Estados Unidos, con parte en la decisión de quién llega a la presidencia, y atribuye a su familia, que sería jesuita y multimillonaria, la propiedad de Cablevisión."
+      }
+     ]
     },
     {
      "titulo": "Abusos y dinero",
-     "nivel": "hecho",
-     "texto": "Según The New York Times (2012), la archidiócesis de Milwaukee en su etapa pagó hasta 20.000 dólares a algunos curas abusadores para que dejaran el sacerdocio. Documentos publicados muestran que en 2007 pidió permiso a Roma para traspasar 57 millones de dólares a un fideicomiso, que a su juicio protegería esos fondos de demandas. En 2024 la archidiócesis de Nueva York demandó a su aseguradora por no pagar reclamaciones."
+     "cuando": "2007 – 2024",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 2012 The New York Times reveló que la archidiócesis de Milwaukee bajo su mando había pagado hasta 20 000 dólares a sacerdotes abusadores para que dejaran el sacerdocio de inmediato, sin esperar a que Roma los secularizara. Documentos de la quiebra publicados en 2013 mostraron que en 2007 pidió permiso al Vaticano para pasar 57 millones de dólares a un fideicomiso que los protegería de las demandas; Roma lo aprobó. En octubre de 2024 la archidiócesis de Nueva York demandó a la aseguradora Chubb por no pagar reclamaciones de abusos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se habla asimismo de un gran escándalo de abusos que envolvería a su archidiócesis de Nueva York."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Rubén Avilés lo llama superintendente del Vaticano que interviene en la elección presidencial y atribuye a su familia la propiedad de Cablevisión."
+     "titulo": "El cónclave y el relevo",
+     "cuando": "2025 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Participó en el cónclave de mayo de 2025; según varios medios fue un muñidor de apoyos a Robert Prevost, elegido León XIV. El papa aceptó su renuncia por edad en diciembre de 2025 y en febrero de 2026 le sucedió Ronald Hicks. En 2026 fue nombrado capellán jefe adjunto de la policía de Nueva York."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La intervención electoral y la propiedad de Cablevisión no tienen apoyo en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Su influencia en la Iglesia estadounidense y su presencia en actos políticos constan. Que decida presidentes o que su familia posea Cablevisión no aparece en lo leído: el artículo solo habla de un padre empleado en la industria aeronáutica."
+      }
+     ]
     }
    ],
    "naturaleza": "logias",
@@ -205683,7 +208179,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Zhou Xiaochuan",
       "url": "https://en.wikipedia.org/wiki/Zhou_Xiaochuan",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Britannica: Zhou Xiaochuan",
@@ -205698,7 +208194,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Zhou Xiaochuan",
       "url": "https://en.wikipedia.org/wiki/Zhou_Xiaochuan",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Zhou Xiaochuan",
@@ -205709,24 +208205,47 @@ window.CRONO = {
    },
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Economista chino (Yixing, 29-1-1948), hijo de Zhou Jiannan, alto cargo industrial perseguido en la Revolución Cultural, durante la cual el hijo trabajó en un cuerpo de producción en Heilongjiang. Ingeniero químico y doctor por Tsinghua en 1985."
+     "titulo": "Quién es",
+     "cuando": "1948 – 1985",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Zhou Xiaochuan nació en Yixing (Jiangsu) el 29 de enero de 1948. Su padre, Zhou Jiannan, fue un alto cargo industrial perseguido en la Revolución Cultural, durante la que el hijo sirvió en un cuerpo de producción en Heilongjiang. Se graduó en el Instituto de Tecnología Química de Pekín y se doctoró en ingeniería de sistemas por Tsinghua en 1985."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Desde 1986 trabajó en la reforma económica en el Consejo de Estado y fue asistente del ministro de Comercio Exterior; antes de 1989 fue protegido de Zhao Ziyang. Dirigió después el Banco de China como ejecutivo, la administración de divisas, el Banco de Construcción, donde se crearon sociedades para los préstamos fallidos, y la comisión de valores. Gobernó el Banco Popular de China de 2002 a 2018, a cargo del saneamiento de unos 865.000 millones de dólares de mala deuda. En 2009 propuso sustituir gradualmente el dólar como reserva por los Derechos Especiales de Giro del FMI."
+     "titulo": "Reformador y banquero del Estado",
+     "cuando": "1986 – 2002",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1986 trabajó en la reforma económica del Consejo de Estado y fue asistente del ministro de Comercio Exterior; antes de la represión de Tiananmén era protegido de Zhao Ziyang. Fue vicepresidente del Banco de China (1991-1995), responsable de las divisas, vicegobernador del banco central, presidente del Banco de Construcción, donde supervisó las sociedades creadas para los préstamos fallidos, y presidente de la comisión de valores (2000-2002). Según Michael Pillsbury, quería reformas de mercado manteniendo el control del Partido."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, figuraba entre los miembros del comité de 2013 como representante del banco de China."
+     "titulo": "Al frente del banco central",
+     "cuando": "2002 – 2018",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gobernó el Banco Popular de China desde diciembre de 2002 hasta 2018, con el encargo de sanear unos 865 000 millones de dólares de préstamos fallidos. En marzo de 2009 propuso que los derechos especiales de giro del FMI fueran sustituyendo a una moneda nacional como reserva mundial y criticó la regulación laxa de Occidente. En marzo de 2013 fue reelegido; en 2017 defendió suprimir los controles de capital y dejar que el mercado fije el valor del yuan."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se le menciona como miembro, en 2013, del comité de gobernadores de bancos centrales, en representación del banco de China."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Consta que en 2013 gobernaba el Banco Popular de China, que no es la misma entidad que el Banco de China. Los artículos leídos no hablan de ese comité."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "En 2013 gobernaba el Banco Popular de China, que es el banco central y no la misma entidad que el Banco de China. Los artículos leídos no hablan de ese comité."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -208616,6 +211135,21 @@ window.CRONO = {
       "titulo": "Heidegger on Realism and the Correspondence Theory of Truth (Dialogue, Cambridge)",
       "url": "https://www.cambridge.org/core/journals/dialogue-canadian-philosophical-review-revue-canadienne-de-philosophie/article/abs/heidegger-on-realism-and-the-correspondence-theory-of-truth/5D79FEBA14E9CA543320E84AF8B9DCDE",
       "consultado": "2026-11-18"
+     },
+     {
+      "titulo": "Wikipedia (en): Synarchism",
+      "url": "https://en.wikipedia.org/wiki/Synarchism",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Gestell",
+      "url": "https://en.wikipedia.org/wiki/Gestell",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Complejo industrial-militar",
+      "url": "https://es.wikipedia.org/wiki/Complejo_industrial-militar",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -208626,6 +211160,51 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Los conceptos de partida",
+     "cuando": "siglo XIX – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "«Sinarquía» significa gobierno conjunto o armónico. La usó sobre todo Alexandre Saint-Yves d'Alveydre (1842-1909) para su gobierno ideal: una sociedad jerárquica con colaboración entre clases y tres consejos, de enseñanza, justicia y comercio. Más tarde la palabra pasó a designar también un gobierno en la sombra de una élite secreta; el «Pacto sinárquico» de la Francia de Vichy lo consideran un montaje la mayoría de los historiadores."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La tesis traza una línea que va del racionalismo, el positivismo y Darwin hasta la segunda posguerra: un proceso tecnocientífico, entendido al modo de Heidegger, impulsado por un complejo militar, industrial y tecnológico y por una oligarquía concreta."
+      }
+     ]
+    },
+    {
+     "titulo": "La técnica y el complejo militar-industrial",
+     "cuando": "1949 – 1961",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Heidegger expuso en 1949, y publicó en 1954, que la esencia de la técnica moderna es el «Gestell» o armazón: un modo de mostrarse la realidad por el que todo, también el hombre, queda dispuesto como reserva disponible. En 1961 el presidente Eisenhower advirtió en su despedida de la influencia del complejo militar-industrial, el interés conjunto del ejército y la industria de defensa sobre las decisiones públicas."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis sobre el mundo posterior a 1945",
+     "cuando": "desde 1945",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Según esta lectura, el mundo multipolar es apariencia: obra una sinarquía «inversa», contraria a la que entendían Saint-Yves d'Alveydre y Guénon, que funde a toda la humanidad en una misma masa. El resultado sería una «civilización mundial del no ser», que reduce lo humano a lo cuantitativo y prepara la sustitución del hombre por la máquina."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Es una interpretación filosófica que no puede verificarse empíricamente. Que existan intereses militares e industriales y una crítica filosófica de la técnica no demuestra una dirección única ni una sinarquía que unifique el mundo; ninguna fuente leída lo sostiene."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
