@@ -19213,6 +19213,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Waldemar Jungner",
       "url": "https://en.wikipedia.org/wiki/Waldemar_Jungner",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Edison's Alkaline Battery (ETHW)",
+      "url": "https://ethw.org/Edison%27s_Alkaline_Battery",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Battcon: Edison tenía razón con las baterías níquel-hierro de 100 años (Vertiv)",
+      "url": "https://www.vertiv.com/48dbac/globalassets/documents/battcon-static-assets/2011/thomas-edison-had-it-right-when-he-said-that-his-nickel-iron-batteries-would-last-100-years..pdf",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -19293,6 +19303,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "Las fuentes leídas confirman la gran robustez y larga vida de la batería de níquel-hierro, pero no la cifra de cincuenta años ni una ocultación deliberada: el artículo en inglés habla de más de veinte años en usos de respaldo y documenta que otras tecnologías la desplazaron por su baja energía específica, su carga lenta y su coste. No hay en lo leído rastro de que se suprimiera a propósito; al contrario, se fabricó hasta 1972 y vuelve a producirse en varios países. Tampoco se detalla en las fuentes consultadas el rendimiento doméstico que le atribuye la tesis. Queda sin resolver si las dos fechas de invención (1898 o 1899) reflejan patentes distintas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Contraste con fuentes abiertas hoy: la historia de la empresa coincide (vendida en 1972 a Exide, producto retirado en 1975), pero ninguna fuente localizada da el motivo de la retirada; la explicación habitual es de rendimiento (voluminosa, carga lenta, poca energía específica), no una orden de ocultación. Sobre la duración, un trabajo presentado en el congreso Battcon prueba celdas siguiendo los manuales de Edison de 1916, 1924 y 1930 con el título de que podrían durar cien años, y un resumen de congreso del IEEE habla de celdas de más de 80 años aún funcionales; son afirmaciones de la comunidad técnica y de aficionados, no una garantía de fábrica. Así, la cifra de cincuenta años queda como orden de magnitud plausible para ejemplares bien cuidados, no como dato verificado, y la ocultación deliberada sigue sin respaldo."
       }
      ]
     }
@@ -19414,6 +19428,16 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerras del Opio",
       "url": "https://es.wikipedia.org/wiki/Guerras_del_Opio",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Oficina Alemana de Patentes y Marcas (DPMA): Aspirin, marca con historia",
+      "url": "https://www.dpma.de/en/explore/milestones/brands-with-history/aspirin",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Hektoen International: De la amapola a la morfina y la heroína",
+      "url": "https://hekint.org/2023/05/30/from-poppy-to-morphine-and-heroin/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -19512,6 +19536,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "La cronología de la heroína de Bayer tiene contradicciones en las fuentes: un pasaje fecha su comercialización con ese nombre en 1895; otro registra la marca en junio de 1898 y la sitúa en el mercado ese año, y el artículo sobre Bayer habla de promoción «a mediados del siglo XIX», antes de su síntesis. No se ha podido resolver esa discrepancia."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Contraste del 20-12-2026 con fuentes abiertas. Fechas: Bayer registró «Heroin» como marca en 1898 (el registro alemán figura el 16 de mayo o el 17 de junio de 1898, según la fuente) y la vendió en polvo ese año como supresor de la tos, impulsada por Heinrich Dreser; Bayer dejó de producirla en 1913. La diacetilmorfina ya la había sintetizado Charles Alder Wright en 1874, de modo que Bayer no tuvo prioridad. Por tanto 1898 es la fecha de la marca y la comercialización; el 1895 y el «mediados del siglo XIX» de las fuentes leídas no se sostienen para la heroína de Bayer. Fentanilo: es un opioide sintético (Janssen, 1960), no se obtiene del opio afgano; este dato de química general no figura en las fuentes consultadas hoy. Ninguna de las fuentes abiertas atribuye al MI6 ni a las fuerzas armadas la transformación del opio afgano."
       }
      ]
     }
@@ -21345,6 +21373,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Bohemian Grove",
       "url": "https://en.wikipedia.org/wiki/Bohemian_Grove",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Bohemian Grove (relectura)",
+      "url": "https://en.wikipedia.org/wiki/Bohemian_Grove",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -21425,6 +21458,20 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "En 1978 el Departamento de Empleo y Vivienda Justa de California acusó al club de discriminar por negarse a contratar a mujeres. En enero de 1981 un juez administrativo respaldó la práctica, pero la comisión estatal lo revocó y ordenó al club reclutar empleadas; tras pasar por los tribunales, el Tribunal de Apelación de California falló contra el club y el Tribunal Supremo estatal negó la revisión en 1987, de modo que el club tuvo que contratar mujeres para el campamento de verano.\n\nDesde 1984 hubo tala fuera del área central, dentro de las 2.712 acres del club: entre 1984 y 2007 se retiraron unos 11 millones de pies tablares de madera de secuoya y abeto de Douglas. El guardabosques del club, Edward Tunheim, dimitió en 2006 por la presión para talar más, preocupado por el riesgo de incendio. En 2007 el club pidió un permiso de tala no industrial; ecologistas y abogados lo impugnaron, y el 10 de marzo de 2011 el juez René A. Chouteau rechazó el plan aprobado por el Departamento de Bosques y Protección contra Incendios. Según la enciclopedia, el club no tiene entonces permitido talar ninguna de sus tierras.\n\nEn junio de 2023 un grupo de exempleados demandó al Grove por robo de salarios y prácticas laborales ilegales; el club quedó fuera de la causa en enero de 2024 porque un juez consideró que no encajaba en la definición legal de empleador, y en mayo de 2024 se presentó otra demanda."
+      }
+     ]
+    },
+    {
+     "titulo": "Comprobaciones de diciembre de 2026",
+     "cuando": null,
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026 en la edición inglesa: el Santuario del Búho es una estatua hueca de hormigón sobre armazón de acero, de unos 30 pies (9 m), construida a finales de los años veinte; la ceremonia de la Cremación del Cuidado es teatro de los socios, ideada en 1881 y celebrada desde 1929 ante el búho; en 1913 pasó a la primera noche como «exorcismo del Demonio». La página no habla de Moloch ni de los Torlonia en la parte leída."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La identificación con Moloch, el vínculo con los Torlonia y la altura del búho en otras fuentes (que discrepa de los 30 pies) siguen sin respaldo."
       }
      ]
     },
@@ -36412,6 +36459,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): First Vatican Council",
       "url": "https://en.wikipedia.org/wiki/First_Vatican_Council",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): First Vatican Council (relectura)",
+      "url": "https://en.wikipedia.org/wiki/First_Vatican_Council",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Papal infallibility (relectura)",
+      "url": "https://en.wikipedia.org/wiki/Papal_infallibility",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -36519,6 +36576,24 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "El teólogo Hans Küng publicó en 1970 «¿Infalible? Una pregunta», en el que negaba que la infalibilidad papal se dedujera de las Escrituras y la explicaba por factores históricos: el deseo de estabilidad tras la Revolución Francesa, la industrialización, el liberalismo y el socialismo, la defensa de los Estados Pontificios frente a la unificación italiana y el interés de Pío IX. La Santa Sede le retiró en 1979 la licencia para enseñar teología católica, aunque no lo excomulgó."
+      }
+     ]
+    },
+    {
+     "titulo": "Comprobaciones de diciembre de 2026",
+     "cuando": null,
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026 en la edición inglesa del concilio: el 13 de julio de 1870 hubo una votación previa con 451 placet, 88 non placet y 62 placet iuxta modum, y unos 60 opositores salieron de Roma antes de la final; el 18 de julio la votación final dio 533 a favor y 2 en contra (los obispos Riccio y Fitzgerald). Pío IX suspendió el concilio con la bula «Postquam Dei munere» el 20 de octubre de 1870; la ficha lateral da el 20 de septiembre de 1870 (toma de Roma) como fin de hecho."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El artículo inglés sobre la infalibilidad papal da en cambio «433 afirmativos y solo dos negativos». Las dos cifras (533 y 433) siguen en conflicto entre artículos de la misma enciclopedia; se necesitan las actas para zanjarlo."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna de las páginas leídas habla de control jesuita ni de las finanzas del concilio; ambas cuestiones quedan sin respaldo."
       }
      ]
     },
@@ -44312,6 +44387,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "La cifra de cuatro es una forma de mirar el centro y el este de Europa: deja fuera los imperios británico y francés, que también combatieron y se repartieron parte de lo otomano."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Cotejo ampliado el 20-12-2026 con los artículos ingleses completos de los cuatro imperios (no solo introducciones): coinciden el principado otomano de hacia 1299 y la toma de Constantinopla en 1453; el imperio ruso desde 1721, con 126 millones de habitantes en el censo de 1897 y casi una sexta parte de las tierras emergidas; la Alemania de 1913 como mayor economía del continente y tercera del mundo; y Austria-Hungría como segundo país de Europa por superficie, con Bosnia ocupada en 1878 y anexionada en 1908. No se ha cotejado todo el detalle de las caídas de 1917-1923 más allá de la introducción de cada artículo."
       }
      ]
     }
@@ -45031,6 +45110,11 @@ window.CRONO = {
       "titulo": "Hektoen International: John Tyndall (J. M. S. Pearce)",
       "url": "https://hekint.org/?p=26179",
       "consultado": "2026-11-26"
+     },
+     {
+      "titulo": "Wikipedia (en): Henry Charlton Bastian (relectura)",
+      "url": "https://en.wikipedia.org/wiki/Henry_Charlton_Bastian",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -45136,6 +45220,20 @@ window.CRONO = {
       {
        "nivel": "tesis",
        "texto": "Strick advierte de que las esporas suelen presentarse como la prueba decisiva, aunque en parte esa lectura es posterior. Tyndall tuvo que contradecir algunos de sus propios experimentos de 1875 y 1876 para defender el hallazgo; sus aliados no se lo reprocharon y pocos partidarios de Bastian quedaron convencidos.\n\nSu conclusión es que los experimentos por sí solos no decidieron el resultado: el declive de la generación espontánea no se explica solo por ellos, sino también por la derrota de una facción darwinista frente a otra y por cambios teóricos y técnicos."
+      }
+     ]
+    },
+    {
+     "titulo": "Comprobaciones de diciembre de 2026",
+     "cuando": null,
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Releída el 20-12-2026 la edición inglesa sobre Bastian: fue elegido miembro de la Royal Society en 1868, defendió la generación espontánea (arquebiosis) y la heterogénesis y se opuso a la teoría de los gérmenes. La página no habla del debate con Tyndall, de la financiación de ninguno de los bandos ni de las actas de la Royal Society; solo cita como lectura un artículo de 1999 sobre el darwinismo y el origen de la vida en los debates de 1868-1873."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La financiación de ambos bandos y el contenido de las actas de la Royal Society siguen sin verificar; habría que consultar el archivo de la Royal Society."
       }
      ]
     },
@@ -58498,6 +58596,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Spanish flu",
       "url": "https://en.wikipedia.org/wiki/Spanish_flu",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Europe PMC: Cannell y otros, On the epidemiology of influenza (texto completo, PMC2279112)",
+      "url": "https://europepmc.org/article/PMC/PMC2279112",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -58574,6 +58677,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "El resultado negativo consta, pero no demuestra por sí solo que la gripe no se contagie: no se podía saber quién tenía el virus ni quién era ya inmune. En esta lectura no se han consultado los informes originales de Rosenau, solo su descripción en la revisión de 2008."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Releída el 20-12-2026 la revisión de 2008 (texto completo en Europe PMC): dice que Rosenau y seis colegas intentaron infectar a 100 «voluntarios obtenidos de la Marina», sitúa la serie en 1919, afirma expresamente que Rosenau no da la fecha ni la estación de los ensayos, y repite lo de 19 donantes con diez voluntarios y los diez enfermos tosiendo a la cara de otros diez; además cita las cinco tentativas de Jordan con más de 150 personas sanas. Por tanto el número de voluntarios (100 en la revisión, más de 60 en la versión oficial de la ficha) y las fechas (noviembre-diciembre de 1918 y febrero-marzo de 1919 en la ficha) no coinciden entre fuentes. La fuente de la Universidad de Míchigan, que sustenta las fechas y la cifra menor, devolvió acceso denegado (403) y no se pudo releer; sigue sin resolverse."
       }
      ]
     }
@@ -62454,7 +62561,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: un aparato que Lester Hendershot presentó en 1928 como un motor sin combustible. Lester Hendershot (1898–1961) presentó en 1928 un «motor sin combustible» que, según él, sacaba energía del campo magnético terrestre; la prensa se hizo eco y militares como el mayor Lanphier lo vieron funcionar. Un crítico atribuyó su marcha a una pila escondida, su propio socio negó que funcionara sin combustible y en 1935 Hendershot reconoció que usaba una pequeña batería y que solo daba potencias mínimas. Nunca se demostró que funcionara sin una fuente de energía. Época y lugar: Estados Unidos, en el periodo de entreguerras (1918-1939).",
+    "resumen": "Qué es: un aparato que Lester Hendershot presentó en 1928 como un motor sin combustible. Lester Hendershot (1898–1961) presentó en 1928 un «motor sin combustible» que, según él, sacaba energía del campo magnético terrestre; la prensa se hizo eco y militares como el mayor Lanphier lo vieron funcionar. Un crítico atribuyó su marcha a una pila escondida, Hendershot admitió que en modelos anteriores había usado pilas, aunque sostuvo que el motor actual no las necesitaba; la confesión de 1935 y la negativa del socio que antes recogía esta ficha no se han podido comprobar en fuentes abiertas. Nunca se demostró que funcionara sin una fuente de energía. Época y lugar: Estados Unidos, en el periodo de entreguerras (1918-1939).",
     "fuentes": [
      {
       "titulo": "Kook Science: Lester Hendershot (recopila la prensa de 1928–1935)",
@@ -62537,6 +62644,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "Ninguna fuente leída muestra que un laboratorio independiente comprobara el aparato, ni que produjera energía sin una fuente oculta, ni que hubiera censura. La ficha recoge que en 1935 Hendershot reconoció usar una pequeña batería y que su socio negó que funcionara sin combustible; hoy no se ha podido releer la recopilación que lo cuenta."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Releídas el 20-12-2026 las fuentes accesibles: la nota de Time (5-3-1928) lo presenta como ingeniero civil que trabajaba para el servicio topográfico de EE. UU., que mostró el aparato en Pittsburgh, Detroit y Manhattan y cuya energía sería la electricidad acumulada por la Tierra; los físicos lo veían posible solo para un motor de juguete. La recopilación de prensa de 1928 (rexresearch) confirma la demostración en Selfridge ante Lanphier y Lindbergh y la asociación con Peat. La confesión de 1935 no aparece en ninguna de ellas ni en la búsqueda abierta; lo que sí consta (1928) es que, ante Hochstetter, Hendershot reconoció que había usado pilas de lápiz en modelos anteriores. La confesión de 1935 y la negativa del socio quedan, pues, sin comprobar y se han retirado de la versión oficial."
       }
      ]
     }
@@ -72905,6 +73016,16 @@ window.CRONO = {
       "titulo": "Wikipedia (es): USS Maine (ACR-1)",
       "url": "https://es.wikipedia.org/wiki/USS_Maine_(ACR-1)",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Naval History and Heritage Command: Battleship Maine",
+      "url": "https://history.navy.mil/browse-by-topic/ships/ships-of-steam/uss-maine.html",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Naval History and Heritage Command: «Remember the Maine!» (H-Gram 015)",
+      "url": "https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-015/h-015-3.html",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -73014,6 +73135,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "Los recuentos de víctimas varían según la fuente (261, 266 o 268 muertos; 89 o 94 supervivientes). Tampoco se ha consultado aquí qué intereses económicos estadounidenses había en Cuba, una cuestión que queda pendiente."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Contraste del 20-12-2026. Víctimas: las fuentes abiertas dan entre 260 y 268 muertos (el Centro de Historia Naval de EE. UU. da 261 estadounidenses; otras fuentes, 266 o 268); el número de supervivientes no se halló en estas fuentes. Causa: el tribunal naval de 1898 concluyó que una mina submarina provocó la explosión de dos o más pañoles, sin hallar responsable; la investigación española sostuvo la combustión espontánea del carbón junto al pañol; la junta de 1911 repitió la tesis de la mina y el almirante Rickover (1976) defendió una causa interna por fuego en la carbonera. Los historiadores navales sitúan la explosión inicial en el pañol de proyectiles de 6 pulgadas, y la cuestión sigue sin resolver. La tesis de falsa bandera no tiene respaldo en ninguna de estas investigaciones."
       }
      ]
     }
@@ -76759,6 +76884,16 @@ window.CRONO = {
       "titulo": "Wikipedia: Abraham Flexner",
       "url": "https://es.wikipedia.org/wiki/Abraham_Flexner",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Abraham Flexner (relectura)",
+      "url": "https://en.wikipedia.org/wiki/Abraham_Flexner",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Flexner Report (relectura)",
+      "url": "https://en.wikipedia.org/wiki/Flexner_Report",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -76952,6 +77087,24 @@ window.CRONO = {
       {
        "nivel": "tesis",
        "texto": "No falta quien señala el informe como causa directa de la mayoría de los problemas de salud actuales."
+      }
+     ]
+    },
+    {
+     "titulo": "Comprobaciones de diciembre de 2026",
+     "cuando": null,
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026 en la edición inglesa de la biografía de Abraham Flexner y en la del informe: el Consejo de Educación Médica de la Asociación Médica Estadounidense (creado en 1904) encargó en 1908 la encuesta a la Fundación Carnegie, cuyo presidente eligió a Flexner, que no era médico ni científico; visitó las 155 facultades de Medicina de Norteamérica. Se publicó como Boletín nº 4 de la Fundación Carnegie. Tras el informe, Rockefeller donó millones a universidades y hospitales y creó la General Education Board; Flexner formó parte de ella entre 1912 y 1925 (secretario desde 1917). La edición española da 1913-1928."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Ninguna de las dos páginas inglesas lo llama «agente» de Rockefeller o de Carnegie: lo presentan como investigador elegido por Carnegie y luego miembro y secretario de la junta."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La página del informe no dice cómo se pagó la encuesta; queda abierto cuánto pesaron los intereses de los financiadores en las recomendaciones."
       }
      ]
     },
@@ -78887,6 +79040,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Mario Draghi",
       "url": "https://en.wikipedia.org/wiki/Mario_Draghi",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Istituto Massimiliano Massimo (relectura)",
+      "url": "https://en.wikipedia.org/wiki/Istituto_Massimiliano_Massimo",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -78951,6 +79109,20 @@ window.CRONO = {
       {
        "nivel": "tesis",
        "texto": "Otra lectura ve en Mario Draghi a un exalumno de este centro jesuita y sostiene que los Massimo se habrían valido del colegio para gobernar una parcela de la Compañía."
+      }
+     ]
+    },
+    {
+     "titulo": "Comprobaciones de diciembre de 2026",
+     "cuando": null,
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026 en la edición inglesa: la página da 1551 como origen de la escuela (una escuela de Ignacio de Loyola, dato sin cita); en 1873 Massimiliano Massimo heredó el Palacio Peretti y en 1879 lo puso a disposición de los jesuitas para la «refundación» del colegio, lo que explica las fechas de 1873 y 1879. Mario Draghi figura entre los antiguos alumnos; no se menciona a Ferdinando Massimo ni ningún espionaje."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Ferdinando Massimo y el espionaje siguen sin fuente."
       }
      ]
     },
@@ -80388,6 +80560,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Kirishitan",
       "url": "https://en.wikipedia.org/wiki/Kirishitan",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "History of the Catholic Church in Japan (Wikipedia)",
+      "url": "https://wikiwand.com/en/articles/History_of_the_Catholic_Church_in_Japan",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -80484,6 +80661,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "Consta la obra educativa de los jesuitas en Japón y su regreso tras la apertura de Meiji, con la fundación de la Universidad Sofía en 1913. Ninguna fuente leída hoy respalda que alteraran el rumbo de las dinastías japonesas ni que a comienzos del siglo XX manejaran a un dirigente del país; no se identifica a ningún líder en ese sentido. Lo documentado en esos años es más bien lo contrario: una universidad católica que tuvo que negociar con el Estado y el Ejército japoneses, como muestra el conflicto de Yasukuni de 1932 y la instrucción vaticana de 1936. Queda abierto qué papel tuvo la Compañía de Jesús en la política japonesa de la posguerra, cuestión sobre la que las fuentes consultadas no dicen nada."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Nueva búsqueda abierta hoy: no se halló ninguna fuente que respalde un control jesuita de las dinastías japonesas ni una operación de influencia en torno a la Universidad Sofía a comienzos del siglo XX. Lo documentado es una injerencia política de los jesuitas a finales del periodo Momoyama (intermediarios en conflictos entre daimios y, según un estudio académico, suministro ocasional de armas), previa a la prohibición del cristianismo; y que el gobierno Meiji deportó en 1870 a unos tres mil cristianos de Urakami, es decir, no fue uniformemente favorable. La tesis se mantiene como afirmación de un autor sin sostén en lo consultado."
       }
      ]
     }
@@ -80715,6 +80896,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "Se discute cuánto pesó Serbia y si el movimiento era nacionalista serbio o yugoslavo. Que Princip militó en la Joven Bosnia consta; las fuentes leídas no dicen que llegara a ingresar en la Mano Negra. Una afirma que solo un miembro tuvo contacto con ella, lo que encaja mal con la ayuda en armas. Mazzini no aparece nombrado entre sus inspiradores."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Releídas el 20-12-2026 las Wikipedia en español y en inglés: la española fija la fundación en mayo de 1911; la inglesa dice que empezó a actuar en 1904 y que en 1911 Gaćinović publicó el artículo «Young Bosnia» y se hizo miembro de la Mano Negra y de la Narodna Odbrana. La discrepancia (1904 frente a 1911) no se resuelve: puede ser que el círculo informal fuera anterior al nombre y a la fecha de fundación. Ninguna de las dos nombra a Princip como miembro de la Mano Negra."
       }
      ]
     }
@@ -83751,6 +83936,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): District of Columbia Organic Act of 1801",
       "url": "https://en.wikipedia.org/wiki/District_of_Columbia_Organic_Act_of_1801",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): District of Columbia Organic Act of 1871 (relectura)",
+      "url": "https://en.wikipedia.org/wiki/District_of_Columbia_Organic_Act_of_1871",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -83818,6 +84008,20 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "El artículo de Wikipedia sobre la ley señala que esta es la base de varias afirmaciones del movimiento de «ciudadanos soberanos», según las cuales la ley convirtió al Distrito, y por tanto a todo Estados Unidos, en una corporación empresarial. El artículo lo atribuye a un malentendido del término «corporación municipal» que emplea la ley: una corporación es cualquier grupo autorizado para actuar jurídicamente como una sola entidad; en este caso, un distrito incorporado y organizado de Estados Unidos. La mayoría de las ciudades y condados estadounidenses son corporaciones municipales. Años después, partidarios de QAnon retomaron la idea para sostener falsamente que Donald Trump juraría como 19.º presidente de los «Estados Unidos originales» el 4 de marzo de 2021.\n\nLa definición legal que se cita como apoyo es el apartado 15 de 28 U.S.C. § 3002. El texto oficial de Cornell muestra que las definiciones se aplican «a este capítulo», el 176, dedicado al cobro de deudas federales, y que el apartado 15 dice que «United States» significa una corporación federal, una agencia, departamento, comisión, junta u otra entidad de Estados Unidos, o un instrumento suyo. La ley que añadió esas definiciones es de 1990, no de 1871."
+      }
+     ]
+    },
+    {
+     "titulo": "Comprobaciones de diciembre de 2026",
+     "cuando": null,
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026 en la edición inglesa de la ley: creó un gobernador nombrado, un consejo de once miembros, una asamblea de veintidós elegida localmente y una junta de obras públicas. En 1874 el Congreso sustituyó ese gobierno territorial por una junta de tres comisionados nombrados (no 1875). El gobernador Shepherd, nombrado en 1873, gastó el triple de lo presupuestado en mejoras y la ciudad quedó en quiebra. El artículo explica que la expresión «municipal corporation» de la ley origina la tesis de que el país se convirtió en una empresa, y que nace de entender mal el término. No menciona a los Rothschild."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Siguen pendientes el texto de la ley y las cuentas de la quiebra para fijar las cifras (6,25 millones estimados y 9 de coste según el artículo sobre Shepherd)."
       }
      ]
     },
@@ -87818,6 +88022,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Freemasonry in Italy",
       "url": "https://en.wikipedia.org/wiki/Freemasonry_in_Italy",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Peter Tompkins",
+      "url": "https://en.wikipedia.org/wiki/Peter_Tompkins",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (it): Massoneria in Italia",
+      "url": "https://it.wikipedia.org/wiki/Massoneria_in_Italia",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -87866,7 +88080,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Con Raoul Palermi la Gran Logia llegó a 14 000 miembros en 1921 y apoyó la marcha sobre Roma. Según el historiador Peter Tompkins, los cuatro jefes de la marcha y otros jerarcas fascistas pertenecían a ella. Muchos masones italianos fueron fascistas fervientes, pero el fascismo declaró la masonería incompatible en 1923, los escuadristas devastaron templos y en 1925 se prohibió. La Gran Logia se disolvió; el gran maestre del Grande Oriente y otros masones fueron confinados."
+       "texto": "Con Raoul Palermi la Gran Logia llegó a 14 000 miembros en 1921 y apoyó la marcha sobre Roma. Según el periodista y escritor Peter Tompkins, los cuatro jefes de la marcha y otros jerarcas fascistas pertenecían a ella. Muchos masones italianos fueron fascistas fervientes, pero el fascismo declaró la masonería incompatible en 1923, los escuadristas devastaron templos y en 1925 se prohibió. La Gran Logia se disolvió; el gran maestre del Grande Oriente y otros masones fueron confinados."
       },
       {
        "nivel": "tesis",
@@ -87894,7 +88108,11 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Lo ocurrido en las elecciones de 1929 no aparece en lo leído. La interpretación de Tompkins sobre el peso masónico en 1922 y 1943 es la de un historiador y no se ha contrastado con otros."
+       "texto": "Lo ocurrido en las elecciones de 1929 no aparece en lo leído. La interpretación de Tompkins sobre el peso masónico en 1922 y 1943 es la de un periodista y escritor (agente de la OSS en Roma en 1944) y no se ha contrastado con otros."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026: Tompkins no es historiador sino periodista, agente de la OSS en Roma y autor; el error estaba en la ficha y se ha corregido. La Wikipedia italiana sobre las elecciones de 1929 y la de la masonería en Italia no mencionan a los masones en ese año: la afirmación de 1929 sigue sin fuente."
       }
      ]
     }
@@ -88987,6 +89205,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Coronium",
       "url": "https://en.wikipedia.org/wiki/Coronium",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Oxford University Press (blog): Mendeléyev y el éter",
+      "url": "https://blog.oup.com/?p=74310",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Walter Grotrian (Wikipedia en)",
+      "url": "https://en.wikipedia.org/wiki/Walter_Grotrian",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -89048,7 +89276,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Mendeléyev murió en San Petersburgo el 2 de febrero de 1907, casi ciego. Las dos especies que había imaginado no se confirmaron. La entrada sobre los elementos predichos afirma que ningún elemento de ese lugar ultraligero ha sido detectado; hoy algunas tablas sitúan allí al neutrón aislado, el «neutronio». El eka-manganeso, en cambio, correspondió al tecnecio, aislado en 1937 por Carlo Perrier y Emilio Segrè. La línea verde de 530,3 nm que sustentaba al coronio se debía en realidad al hierro altamente ionizado Fe XIV (Fe13+): Walter Grotrian y Bengt Edlén lo identificaron en 1939; la calibración inicial, defectuosa, daba 531,68 nm. La entrada sobre el coronio sitúa el hallazgo en los años treinta y añade que otras líneas inusuales de la corona procedían de iones muy cargados, como el níquel. En 1955, en honor de Mendeléyev, se dio su nombre al mendelevio, elemento de número atómico 101."
+       "texto": "Mendeléyev murió en San Petersburgo el 2 de febrero de 1907, casi ciego. Las dos especies que había imaginado no se confirmaron. La entrada sobre los elementos predichos afirma que ningún elemento de ese lugar ultraligero ha sido detectado; hoy algunas tablas sitúan allí al neutrón aislado, el «neutronio». El eka-manganeso, en cambio, correspondió al tecnecio, aislado en 1937 por Carlo Perrier y Emilio Segrè. La línea verde de 530,3 nm que sustentaba al coronio se debía en realidad al hierro altamente ionizado Fe XIV (Fe13+): Walter Grotrian (1939) y Bengt Edlén lo identificaron en los años treinta y cuarenta: Grotrian reconoció en 1939 que otras líneas coronales eran de hierro muy ionizado y Edlén anunció en 1941 que la línea verde correspondía a Fe XIV; la calibración inicial, defectuosa, daba 531,68 nm. La entrada sobre el coronio sitúa el hallazgo en los años treinta y añade que otras líneas inusuales de la corona procedían de iones muy cargados, como el níquel. En 1955, en honor de Mendeléyev, se dio su nombre al mendelevio, elemento de número atómico 101."
       }
      ]
     },
@@ -89057,7 +89285,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Los artículos consultados no respaldan que la periodicidad de los elementos provenga de vibraciones en el éter: presentan el éter como una hipótesis de Mendeléyev, no como una explicación aceptada. La entrada en castellano sí menciona un «gas etéreo» que provocaría vibraciones luminosas en los cuerpos radiactivos, pero advierte de que falta la cita y no lo relaciona con la periodicidad. Tampoco hay confirmación de que existieran el newtonio ni el coronio: el primero no ha sido detectado y la línea del segundo corresponde al hierro ionizado. Queda por aclarar la discrepancia entre las dos entradas en inglés sobre las masas atómicas que Mendeléyev atribuyó a esos gases: 0,14 y 0,4 en una, frente a un intervalo de 5,3×10⁻¹¹ a 9,6×10⁻⁷ Da para el más ligero en la otra. Ninguna fuente leída sitúa esa idea del éter antes de 1902, más de treinta años después de su tabla."
+       "texto": "Los artículos consultados no respaldan que la periodicidad de los elementos provenga de vibraciones en el éter: presentan el éter como una hipótesis de Mendeléyev, no como una explicación aceptada. La entrada en castellano sí menciona un «gas etéreo» que provocaría vibraciones luminosas en los cuerpos radiactivos, pero advierte de que falta la cita y no lo relaciona con la periodicidad. Tampoco hay confirmación de que existieran el newtonio ni el coronio: el primero no ha sido detectado y la línea del segundo corresponde al hierro ionizado. Las dos entradas en inglés discrepan sobre las masas atómicas que Mendeléyev atribuyó a esos gases: 0,14 y 0,4 en una, frente a un intervalo de 5,3×10⁻¹¹ a 9,6×10⁻⁷ Da para el más ligero en la otra. Una tercera fuente de divulgación (Oxford University Press) da 0,17 para el newtonio y 0,4 para el coronio, de modo que el valor del coronio (0,4) coincide en todas y el del newtonio varía (0,14 o 0,17 como peso atómico extrapolado en la tabla, e intervalo minúsculo como masa de partícula estimada por cálculo cinético); no se ha podido abrir el texto original de 1902 para decidir entre 0,14 y 0,17. Ninguna fuente leída sitúa esa idea del éter antes de 1902, más de treinta años después de su tabla."
       }
      ]
     }
@@ -100393,6 +100621,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Black Hand (Serbia)",
       "url": "https://en.wikipedia.org/wiki/Black_Hand_(Serbia)",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Dragutin Dimitrijević",
+      "url": "https://en.wikipedia.org/wiki/Dragutin_Dimitrijevi%C4%87",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -100495,6 +100728,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "El artículo en inglés dice que el Gobierno serbio estaba bastante informado de las actividades de la sociedad, pero lo leído no aclara cuánto sabía del plan de Sarajevo. El parecido con el modelo italiano está en el nombre de la revista y en la referencia a los carbonarios; no demuestra continuidad con la red de Mazzini."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Fechas del juicio de Salónica, contrastadas el 20-12-2026: la Wikipedia en español dice que Dimitrijević y otros fueron arrestados en 1916, juzgados en junio de 1917 y que el 14 de junio de 1917 los principales acusados fueron condenados a muerte y ejecutados, con unos 180 oficiales internados; la inglesa sobre Dimitrijević sitúa el juicio en mayo de 1917 (condena el 23 de mayo) y la ejecución el 26 de junio de 1917. Las fechas varían entre fuentes, probablemente por mezclar calendario juliano y gregoriano, y no se resuelven aquí; lo que ambas confirman es la ejecución en el verano de 1917 y las acusaciones de complot contra el regente."
       }
      ]
     }
@@ -108230,6 +108467,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Armisticio del 11 de noviembre de 1918",
       "url": "https://es.wikipedia.org/wiki/Armisticio_del_11_de_noviembre_de_1918",
       "consultado": "2026-11-25"
+     },
+     {
+      "titulo": "Wikipedia (en): Battle of the Somme",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Somme",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -108264,7 +108506,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "1916 fue el año de las grandes matanzas. La batalla de Verdún empezó el 21 de febrero: 1.500 cañones alemanes bombardearon ocho horas una franja de trece kilómetros y la lucha se prolongó más de nueve meses, con cientos de miles de víctimas, sin que la ciudad cayera. El general Pétain se convirtió en héroe nacional por su defensa y la «Voie sacrée» mantuvo el suministro.\n\nEl 1 de julio comenzó la batalla del Somme, con un bombardeo previo de un millón y medio de proyectiles que no destruyó los refugios alemanes: los británicos tuvieron 57.740 bajas el primer día, de ellas 19.240 muertos, 8.000 en la primera media hora. En cuatro meses y medio avanzaron entre ocho y diez kilómetros. El 15 de septiembre aparecieron los primeros carros de combate. En el este, la ofensiva Brusílov fue la mayor victoria de la Entente en toda la guerra y llevó a Austria-Hungría al borde del colapso, pero costó tantas bajas que un año después el ejército ruso se derrumbó.\n\nEn enero de 1917 Alemania reanudó la guerra submarina sin restricciones. El telegrama Zimmermann, en el que Alemania ofrecía a México territorios estadounidenses si entraba en guerra, y el hundimiento de barcos mercantes llevaron a Estados Unidos a declarar la guerra el 2 de abril. Su ejército era minúsculo, pero con la Ley de Servicio Selectivo reclutó a 2,8 millones de hombres y en el verano de 1918 llegaban a Francia más de 10.000 soldados al día.\n\nEn Rusia, la revolución de febrero derribó al zar y la de octubre llevó al poder a los bolcheviques, que firmaron la paz de Brest-Litovsk el 3 de marzo de 1918 y sacaron al país de la guerra. En el frente occidental, el fracaso de la ofensiva de Nivelle provocó motines en 68 divisiones francesas, y la tercera batalla de Ypres dejó más de medio millón de bajas para avanzar ocho kilómetros. En Cambrai, en noviembre, se usaron por primera vez carros de combate en masa."
+       "texto": "1916 fue el año de las grandes matanzas. La batalla de Verdún empezó el 21 de febrero: 1.500 cañones alemanes bombardearon ocho horas una franja de trece kilómetros y la lucha se prolongó más de nueve meses, con cientos de miles de víctimas, sin que la ciudad cayera. El general Pétain se convirtió en héroe nacional por su defensa y la «Voie sacrée» mantuvo el suministro.\n\nEl 1 de julio comenzó la batalla del Somme, con un bombardeo previo de un millón y medio de proyectiles que no destruyó los refugios alemanes: los británicos tuvieron 57.470 bajas el primer día, de ellas 19.240 muertos, 8.000 en la primera media hora. En cuatro meses y medio avanzaron entre ocho y diez kilómetros. El 15 de septiembre aparecieron los primeros carros de combate. En el este, la ofensiva Brusílov fue la mayor victoria de la Entente en toda la guerra y llevó a Austria-Hungría al borde del colapso, pero costó tantas bajas que un año después el ejército ruso se derrumbó.\n\nEn enero de 1917 Alemania reanudó la guerra submarina sin restricciones. El telegrama Zimmermann, en el que Alemania ofrecía a México territorios estadounidenses si entraba en guerra, y el hundimiento de barcos mercantes llevaron a Estados Unidos a declarar la guerra el 2 de abril. Su ejército era minúsculo, pero con la Ley de Servicio Selectivo reclutó a 2,8 millones de hombres y en el verano de 1918 llegaban a Francia más de 10.000 soldados al día.\n\nEn Rusia, la revolución de febrero derribó al zar y la de octubre llevó al poder a los bolcheviques, que firmaron la paz de Brest-Litovsk el 3 de marzo de 1918 y sacaron al país de la guerra. En el frente occidental, el fracaso de la ofensiva de Nivelle provocó motines en 68 divisiones francesas, y la tercera batalla de Ypres dejó más de medio millón de bajas para avanzar ocho kilómetros. En Cambrai, en noviembre, se usaron por primera vez carros de combate en masa."
       }
      ]
     },
@@ -108316,6 +108558,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "No hay recuento exacto de muertos: los militares se sitúan entre nueve y diez millones y los civiles se estiman en más de siete, con cifras que llegan a trece. No hay acuerdo sobre cuánto pesó cada causa. La fuente leída no permite comprobar el vínculo entre la guerra y la banca central de capital privado, ni detalla toda la cadena de préstamos entre las potencias."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Cotejo ampliado el 20-12-2026 contra la Wikipedia en español (y la inglesa para el Somme): coinciden las cifras de movilizados y muertos por país, el coste de 956 000 millones de marcos oro, el 87 % financiado con deuda, las bajas francesas de agosto de 1914, el gas de Ypres, los motines en 68 divisiones, la ofensiva Michael (60 km, a menos de 120 km de París) y el hambre de 424 000 alemanes. Un error corregido: las bajas británicas del primer día del Somme son 57 470 (19 240 muertos) según la Wikipedia inglesa; la española trae 57 740, que parece una errata, y la ficha la había copiado."
       }
      ]
     }
@@ -114593,6 +114839,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): History of the Federal Reserve System",
       "url": "https://en.wikipedia.org/wiki/History_of_the_Federal_Reserve_System",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Aldrich Plan",
+      "url": "https://en.wikipedia.org/wiki/Aldrich_Plan",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -114659,6 +114910,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "La reunión y la autoría del plan constan. Cuánto pesó ese texto en la ley final se discute: fue un compromiso entre republicanos, demócratas progresistas y conservadores. Las fuentes no concuerdan del todo en la lista de asistentes."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Contrastado el 20-12-2026: la Wikipedia inglesa sobre el club de la isla Jekyll da, para la tarde del 22 de noviembre de 1910, siete asistentes: Aldrich, A. P. Andrew, Warburg, Vanderlip, Davison, Norton y Strong, que salieron de Hoboken con nombres de pila o claves y con la excusa de cazar patos; esa es la lista que mejor respalda la ficha. El coronel House no figura en esa lista, pero sí en la de la Wikipedia inglesa sobre la historia de la Reserva Federal, que lo añade como octavo nombre: la discrepancia entre fuentes abiertas es real y no se resuelve aquí. El artículo inglés sobre el plan Aldrich no menciona la reunión."
       }
      ]
     }
@@ -114738,6 +114993,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): X Club",
       "url": "https://en.wikipedia.org/wiki/X_Club",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Nature (journal) (relectura)",
+      "url": "https://en.wikipedia.org/wiki/Nature_(journal)",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -114809,6 +115069,24 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "Nature se presenta como una de las revistas científicas más prestigiosas del mundo. Para la mayoría de los científicos, publicar en ella es una marca de prestigio: según Science, los trabajos empíricos suelen recibir muchas citas y eso favorece ascensos, financiación y atención de los medios; la competencia con Science es muy fuerte. La revista rechaza en torno al 95 % de los artículos que recibe para revisión por pares; la versión inglesa dice que se acepta menos del 8 % de los trabajos enviados y que la mayoría se rechaza sin revisión externa. Su factor de impacto aparece con cifras distintas según la fuente y el año: 41,456 según Journal Citation Reports, 49,962 en 2022 según SCI Journal y 50,5 para 2022 según Journal Citation Reports en la versión inglesa. En septiembre de 2022 ocupaba el primer puesto entre las revistas en inglés en Google Scholar, con un índice h de 444, y en 2012 decía tener unos tres millones de lectores únicos al mes.\n\nLa revista también ha tenido escándalos y correcciones. En 2003 retiró cinco artículos del físico Jan Hendrik Schön, publicados entre 2000 y 2001, por datos falsificados; en 2024 retiró un artículo de 2002 sobre células madre, el más citado de los retirados hasta entonces. En 1988 publicó un trabajo de Jacques Benveniste sobre la «memoria del agua» que suscitó polémica y cuya replicación refutó el resultado. Estudios sobre calidad metodológica han señalado que algunas revistas de alto prestigio, Nature incluida, publican estructuras significativamente deficientes y que la fiabilidad global de la investigación puede decaer al subir el rango de la revista. En 2020 se disculpó por su cobertura inicial de la covid-19 y respaldó a Joe Biden; el filósofo de la ciencia Byron Hyde criticó esos pronunciamientos políticos por el daño a la confianza pública."
+      }
+     ]
+    },
+    {
+     "titulo": "Comprobaciones de diciembre de 2026",
+     "cuando": null,
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026 en la edición inglesa: fundada por Norman Lockyer en 1869, su primer propietario y editor fue Alexander Macmillan, y el respaldo económico de la familia Macmillan se cita como ayuda a su desarrollo; en mayo de 2015 pasó a Springer Nature. La página no menciona a los Rothschild."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Cifras dispares que conviene fijar con año: factor de impacto 56,1 (2025, ficha lateral), 50,5 (informe de 2022) y 42,778 (2019). Se acepta menos del 8 % de los envíos, sin año; que la mayoría se rechace sin revisión por pares lo marca la propia página como pendiente de cita."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Sigue sin respaldo la idea de una compra por los Rothschild; queda sin datos el dinero perdido o ganado en los primeros años."
       }
      ]
     },
@@ -117703,6 +117981,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Rockefeller Foundation",
       "url": "https://en.wikipedia.org/wiki/Rockefeller_Foundation",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia: Flexner Report",
+      "url": "https://en.wikipedia.org/wiki/Flexner_Report",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia: Abraham Flexner",
+      "url": "https://en.wikipedia.org/wiki/Abraham_Flexner",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -117808,6 +118096,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "La cuota del 90 % del refino es aproximadamente correcta para el momento de máximo dominio (más del 90 % al final de los años 1870; 91 % en 1904), pero en 1911 ya había bajado al 64–70 %. El dinero de Rockefeller en la medicina y la desaparición de las escuelas alternativas tras 1910 están documentados; el informe Flexner, sin embargo, lo encargó y publicó el entorno de Carnegie y no consta que Rockefeller lo concibiera como parte de un plan. En lo leído hoy no hay respaldo para presentarlo como sionista, para un plan unificado de monopolio de petróleo, química y medicina, para las tasas de suicidio de los médicos ni para el relato de las vitaminas; la vitamina B12 se aisló después de 1910. La baquelita tampoco salió del petróleo. Queda por estudiar, con los archivos del General Education Board, qué facultades y laboratorios recibieron fondos, con qué condiciones y qué patentes resultaron."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado hoy con fuentes abiertas: el informe de 1910 lo encargó la Fundación Carnegie y no Rockefeller; Abraham Flexner pasó después a la Junta General de Educación (GEB) de Rockefeller, a partir de 1912 o 1913 según la fuente y hasta 1925–1928, y esa junta financió la reforma de la enseñanza médica que siguió. Esa cadena prueba financiación y colaboración posteriores, no que el informe fuera la fase de un plan de monopolio. En cuanto a los suicidios, el único estudio hallado cubre 1891–1903 en Estados Unidos y da una media de 41 (sin que el resumen precise la unidad) y atribuye las causas a la competencia en la profesión, el trato constante con la muerte y el estrés, no a la pobreza; no se halló ninguna serie de 1900–1919 que sitúe a los médicos con la tasa más alta de suicidios, ni que cite su estatus bajo. Sigue sin respaldo la condición de «sionista»."
       }
      ]
     }
@@ -118669,6 +118961,11 @@ window.CRONO = {
       "titulo": "Encyclopedia.com: Steiner, Rudolf",
       "url": "https://www.encyclopedia.com/people/philosophy-and-religion/other-religious-beliefs-biographies/rudolf-steiner",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Goetheanum: historia de la Sociedad Antroposófica",
+      "url": "https://goetheanum.ch/en/society/history",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -118772,7 +119069,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Queda sin resolver la afiliación formal de Steiner. El artículo sobre su relación con la Sociedad Teosófica dice que en 1899 se unió a la sección teosófica alemana y que años más tarde pasó a dirigirla; el artículo sobre la Sociedad Antroposófica lo hace secretario general de la rama alemana en 1902 y sitúa en agosto de 1900 su primera conferencia ante teósofos alemanes. El propio Steiner afirmó después que nunca se había considerado parte del movimiento teosófico. Las fuentes consultadas tampoco coinciden en la fecha de fundación de la Sociedad Antroposófica: el artículo que la trata da el 28 de diciembre de 1912 en un pasaje y febrero de 1913 en otro, y el artículo sobre Steiner la sitúa a finales de 1912."
+       "texto": "Queda sin resolver la afiliación formal de Steiner. El artículo sobre su relación con la Sociedad Teosófica dice que en 1899 se unió a la sección teosófica alemana y que años más tarde pasó a dirigirla; el artículo sobre la Sociedad Antroposófica lo hace secretario general de la rama alemana en 1902 y sitúa en agosto de 1900 su primera conferencia ante teósofos alemanes. El propio Steiner afirmó después que nunca se había considerado parte del movimiento teosófico. Las fuentes de Wikipedia no coinciden en la fecha de fundación de la Sociedad Antroposófica (28 de diciembre de 1912 en un pasaje, febrero de 1913 en otro, finales de 1912 en el artículo sobre Steiner), pero la historia de la propia Sociedad (Goetheanum) la fecha el 28 de diciembre de 1912 en Colonia, con unos 3000 miembros, y no menciona fundación en 1913; febrero de 1913 queda como fecha de organización posterior sin respaldo propio."
       }
      ]
     }
@@ -123298,7 +123595,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: la Sociedad Estadounidense contra el Cáncer (ACS) es una organización voluntaria de salud dedicada a eliminar el cáncer. Se estableció en 1913, tiene su sede central en Atlanta (Georgia), se organiza en seis regiones con voluntarios médicos y laicos y publica revistas científicas revisadas por pares, como «Cancer» y «CA: A Cancer Journal for Clinicians». La American Society for the Control of Cancer se fundó el 22 de mayo de 1913 en Nueva York por diez médicos y cinco laicos o empresarios, y adoptó el nombre actual en 1944. John D. Rockefeller Jr. aportó los primeros fondos, pero no consta como fundador. La parte sobre una lista de «métodos no probados» con esos criterios y sobre la FDA no se ha podido contrastar en las fuentes consultadas. Época y lugar: Nueva York (Estados Unidos), en los años previos a la Primera Guerra Mundial (1913).",
+    "resumen": "Qué es: la Sociedad Estadounidense contra el Cáncer (ACS) es una organización voluntaria de salud dedicada a eliminar el cáncer. Se estableció en 1913, tiene su sede central en Atlanta (Georgia), se organiza en seis regiones con voluntarios médicos y laicos y publica revistas científicas revisadas por pares, como «Cancer» y «CA: A Cancer Journal for Clinicians». La American Society for the Control of Cancer se fundó el 22 de mayo de 1913 en Nueva York por diez médicos y cinco laicos o empresarios, y adoptó el nombre actual en 1944. Ninguna de las fuentes consultadas señala a John D. Rockefeller Jr. como fundador ni recoge una aportación inicial suya. La parte sobre una lista de «métodos no probados» con esos criterios y sobre la FDA no se ha podido contrastar en las fuentes consultadas. Época y lugar: Nueva York (Estados Unidos), en los años previos a la Primera Guerra Mundial (1913).",
     "fuentes": [
      {
       "titulo": "American Cancer Society: Our History",
@@ -123399,6 +123696,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "La aportación inicial de John D. Rockefeller Jr. que recoge la versión de la ficha no aparece en las páginas leídas hoy, y ninguna lo presenta como fundador. Tampoco se ha comprobado una lista conjunta con la FDA ni los criterios que se le atribuyen."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026: la página de historia de la propia sociedad (cancer.org) da 15 fundadores en 1913 (diez médicos y cinco no médicos), sin mencionar a Rockefeller ni a la FDA; el primer dinero que describe es el de 1946 (Lasker, más de 4 millones). Las Wikipedia en inglés y español tampoco nombran a Rockefeller ni a una lista conjunta con la FDA. La aportación inicial de Rockefeller no queda respaldada en fuentes abiertas y se ha retirado del resumen oficial; la lista con la FDA sigue como tesis sin contrastar."
       }
      ]
     }
@@ -131875,6 +132176,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): International Telecommunication Union",
       "url": "https://en.wikipedia.org/wiki/International_Telecommunication_Union",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia: Unión Internacional de Telecomunicaciones (relectura)",
+      "url": "https://es.wikipedia.org/wiki/Uni%C3%B3n_Internacional_de_Telecomunicaciones",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -131938,6 +132244,20 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "La Conferencia de Plenipotenciarios es el órgano supremo de la UIT: está formada por todos los Estados miembros, se reúne cada cuatro años y fija las políticas, la orientación y las actividades de la Unión, además de elegir a los miembros de los demás órganos. Entre conferencias gobierna el Consejo, de 48 miembros, que se reúne una vez al año. El Secretariado se ocupa de la planificación administrativa y presupuestaria, de supervisar el cumplimiento de la normativa y de publicar los resultados, y lo encabeza un secretario general elegido por la Conferencia de Plenipotenciarios para un mandato de cuatro años.\n\nEl 29 de septiembre de 2022, en la Conferencia de Plenipotenciarios de Bucarest, Doreen Bogdan-Martin fue elegida secretaria general con 139 votos de 172 frente a Rashid Ismailov; es la primera mujer que dirige la UIT. La organización tiene 194 Estados miembros —el último en incorporarse fue Palaos, el 19 de septiembre de 2024— y cerca de 900 miembros de sector: empresas, fabricantes, medios, centros de investigación y organismos internacionales y regionales que no votan pero pueden influir en las decisiones. La edición española da cifras algo distintas: 193 países y unas 700 entidades privadas. La UIT se estructura en tres sectores: radiocomunicaciones (UIT-R), normalización (UIT-T) y desarrollo (UIT-D)."
+      }
+     ]
+    },
+    {
+     "titulo": "Comprobaciones de diciembre de 2026",
+     "cuando": null,
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Releídas el 20-12-2026 las ediciones inglesa y española de Wikipedia: ninguna da cifras de presupuesto ni de contribuciones. La inglesa desglosa los miembros de sector (533 miembros de sector, 207 asociados y 158 de la academia, unos 900 en total, sin voto) y la española habla de 193 países y unas setecientas entidades privadas."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Sigue sin verificarse con fuente abierta de estas ediciones quién financia la UIT y en qué proporción, y cuánto pesan las entidades privadas en las decisiones. Habría que consultar los informes financieros de la propia UIT."
       }
      ]
     },
@@ -132782,6 +133102,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): International Federation for Information and Documentation",
       "url": "https://en.wikipedia.org/wiki/International_Federation_for_Information_and_Documentation",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia: Henri La Fontaine",
+      "url": "https://en.wikipedia.org/wiki/Henri_La_Fontaine",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Nobelprize.org: Henri La Fontaine, biografía",
+      "url": "https://nobelprize.org/prizes/peace/1913/fontaine/biographical",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -132869,11 +133199,15 @@ window.CRONO = {
       },
       {
        "nivel": "hipotesis",
-       "texto": "No se ha encontrado en lo leído prueba de que La Fontaine fuera masón: su artículo lo adscribe al Partido Social-Demócrata y no habla de masonería. Tampoco se ha comprobado que en 1920 fuera relator de una comisión de la Sociedad de Naciones; se le acredita como representante de Bélgica en su Asamblea (1920–1921) y en el Consejo Interparlamentario (1927–1932)."
+       "texto": "Corrección del 20-12-2026: la Wikipedia en inglés sí lo describe como masón de la logia bruselense Les Amis Philanthropes (los artículos leídos antes no lo decían). Lo que sigue sin comprobarse es que en 1920 fuera relator de una comisión de la Sociedad de Naciones; se le acredita como delegado de Bélgica en su primera Asamblea (1920–1921) y en el Consejo Interparlamentario (1927–1932)."
       },
       {
        "nivel": "hipotesis",
        "texto": "Que la UIA «acoja» los 17 objetivos de la Agenda 2030 no figura en los artículos leídos, y documentar organizaciones no equivale a dirigirlas. Tampoco hay en lo leído datos sobre la financiación de La Fontaine y Otlet ni sobre la actividad del instituto durante la ocupación nazi, salvo que el Mundaneum de Otlet fue destruido."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Contraste del 20-12-2026 con fuentes abiertas: Henri La Fontaine entró en el Senado belga en 1895, fue senador hasta 1935 con dos breves interrupciones, ganó el Nobel de la Paz de 1913 (el primer socialista en recibirlo) y, según Nobelprize.org, fue delegado en la primera Asamblea de la Sociedad de Naciones (1920–1921), donde se ocupó sobre todo del estatuto de la Corte Internacional de Justicia y de la cooperación intelectual. Ninguna fuente abierta habla de un cargo de relator en 1920. La UIA figura fundada en 1907 como Oficina Central de Asociaciones Internacionales por La Fontaine y Otlet, renombrada en 1910 como Unión de Asociaciones Universales; el Instituto Internacional de Bibliografía de 1895 es una institución aparte, de modo que la identificación UIA-IIB sigue siendo una lectura y no un dato."
       }
      ]
     }
@@ -136281,6 +136615,10 @@ window.CRONO = {
       {
        "nivel": "tesis",
        "texto": "Una interpretación sostiene que la ONU absorbió a la UPU al concluir la Segunda Guerra Mundial y pone ese caso entre los ejemplos de cómo se controlan los servicios de correo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La voz inglesa, consultada de nuevo el 20-12-2026, da 192 miembros: 190 Estados y dos membresías conjuntas de grupos de territorios dependientes. Esa diferencia en el recuento (Estados frente a miembros) explica en buena parte por qué las cifras de 191 y 192 que dan las dos voces no son contradictorias del todo. La misma voz fecha el Tratado de Berna el 9 de octubre de 1874, con el nombre de Unión General de Correos, y el cambio a Unión Postal Universal en 1878."
       }
      ]
     },
@@ -140675,6 +141013,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "La idea de que un sistema retiene deliberadamente a las personas en las necesidades básicas no aparece en los artículos leídos sobre Maslow."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026: la Wikipedia en inglés recoge críticas a Maslow por falta de rigor científico, por subjetividad del método biográfico y por no ser universal entre culturas, pero no la idea de que un sistema mantenga a la gente retenida en las necesidades básicas. Esa lectura sigue siendo una tesis sin respaldo en fuentes abiertas."
       }
      ]
     }
@@ -142623,6 +142965,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Aldous Huxley",
       "url": "https://en.wikipedia.org/wiki/Aldous_Huxley",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Fabian Society",
+      "url": "https://en.wikipedia.org/wiki/Fabian_Society",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -142714,6 +143061,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "La militancia fabiana no consta: los dos artículos leídos no la mencionan. Haría falta una fuente sobre los socios de la Sociedad Fabiana."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026: ni la Wikipedia en inglés ni la española sobre Huxley mencionan la Sociedad Fabiana, y el artículo inglés de la Sociedad Fabiana no lo nombra. Sin fuente abierta que lo sostenga, la pertenencia sigue como tesis sin respaldo."
       }
      ]
     }
@@ -144182,6 +144533,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Alois Brunner",
       "url": "https://en.wikipedia.org/wiki/Alois_Brunner",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (de): Alois Brunner",
+      "url": "https://de.wikipedia.org/wiki/Alois_Brunner",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -144264,6 +144620,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "No se conocen con certeza la fecha ni el lugar de su muerte: el servicio interior alemán mantiene 2010 frente a la fecha de 2001. El BND destruyó en los años noventa su expediente, y los restantes se contradicen sobre si trabajó para él. No se sabe en qué consistió exactamente su trabajo para Siria. La cifra de miles de nazis en El Cairo no aparece en lo leído."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Cifras de deportados, contrastadas el 20-12-2026: las Wikipedia en español e inglés hablan de «más de» o «alrededor de» 100 000; la inglesa desglosa unos 47 000 (después 56 000) judíos austríacos, 43 000 de Grecia y casi 24 000 desde Drancy; la alemana suma 128 500 de Viena, Berlín, Grecia, Francia y Eslovaquia y da unos 50 000 desde Salónica. Los totales y los desgloses difieren según la fuente y ninguno es un recuento definitivo; la ficha mantiene «más de 100 000»."
       }
      ]
     }
@@ -144433,6 +144793,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): James H. Madole",
       "url": "https://en.wikipedia.org/wiki/James_H._Madole",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): National Renaissance Party",
+      "url": "https://en.wikipedia.org/wiki/National_Renaissance_Party",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -144490,6 +144855,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "La relación con Madole no aparece ni en el artículo sobre Aly Khan ni en el de Madole leídos hoy: queda sin comprobar, igual que de qué tipo habría sido."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Releídos el 20-12-2026 los artículos ingleses de Aly Khan y de James Madole: ninguno nombra al otro, y el del partido de Madole (National Renaissance Party) tampoco cita a Aly Khan ni a los ismaelíes. No hay fuente abierta que respalde la relación; sigue sin comprobar."
       }
      ]
     }
@@ -145661,6 +146030,21 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Louis Pasteur",
       "url": "https://en.wikipedia.org/wiki/Louis_Pasteur",
       "consultado": "2026-11-26"
+     },
+     {
+      "titulo": "Wikipedia (en): Zymase",
+      "url": "https://en.wikipedia.org/wiki/Zymase",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (fr): Antoine Béchamp (relectura)",
+      "url": "https://fr.wikipedia.org/wiki/Antoine_B%C3%A9champ",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Antoine Béchamp (relectura)",
+      "url": "https://en.wikipedia.org/wiki/Antoine_B%C3%A9champ",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -145758,6 +146142,28 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "El fisiólogo Jules Tissot (1870-1950), profesor del Museo Nacional de Historia Natural de París, creyó confirmar las microzimas con fotografías de alta precisión de células vegetales y animales. Fundó en 1948 la liga «Santé et Liberté», que en 1954 se fusionó con una asociación de padres de víctimas de la vacunación para dar la Liga Nacional contra la Obligación de las Vacunaciones. La liga cambió de nombre en 1964 —pasó a llamarse Liga Nacional por la Libertad de las Vacunaciones— y sufrió una escisión en 1992, con la creación de la Asociación Libertad Información Salud.\n\nEl movimiento reunió a partidarios de la medicina natural, el ayuno, el vegetarianismo y la pedagogía Freinet. La edición francesa subraya que esas teorías sirvieron para legitimar a posteriori un rechazo cultural a la vacuna, no que lo originaran. La biología actual no reconoce las microzimas y sigue considerando la célula como unidad básica de la vida; solo las mantienen pequeños grupos de medicina alternativa, de microscopía de campo oscuro y de oposición a las vacunas, algunos de ellos defensores de teorías alternativas del cáncer."
+      }
+     ]
+    },
+    {
+     "titulo": "Comprobaciones de diciembre de 2026",
+     "cuando": null,
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026: la edición inglesa lista de 1858 una memoria sobre la fermentación («Recherches sur la fermentation») y, de 1870, «La théorie du microzyma et la théorie cellulaire»; no fecha el nombre «microzyma». La edición francesa liga el término a su libro «Les Microzymas» (1883, segunda edición 1893) y fecha en 1881 el comienzo de su disputa con Pasteur; dejó su puesto de Lille en 1888."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El artículo sobre la zimasa indica que Buchner aisló en 1897 la zimasa de la levadura (extracto sin células que fermentaba el azúcar; Nobel de Química 1907) y que la «zimasa» de Béchamp, que daba solo inversión del azúcar sin fermentación alcohólica, era en realidad invertasa: son sustancias distintas con el mismo nombre. Algunos historiadores sostienen que Buchner repitió experimentos de Béchamp de 1857; el artículo lo discute."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Sobre el plagio: las ediciones consultadas recogen que sus partidarios, y Béchamp mismo, acusaron a Pasteur de plagiar y ocultar su obra; es una acusación, no un hecho establecido, y no se aporta prueba documental en esas páginas."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Sigue sin verificarse en la memoria original de 1858 qué descubrió exactamente Béchamp ese año ni la fecha precisa de la palabra «microzyma»."
       }
      ]
     },
@@ -152295,6 +152701,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Charles Lindbergh",
       "url": "https://en.wikipedia.org/wiki/Charles_Lindbergh",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Sociedad Histórica de Minnesota: controversias de Lindbergh",
+      "url": "https://www.mnhs.org/lindbergh/learn/controversies",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Council on Foreign Relations: el discurso de Des Moines de Lindbergh",
+      "url": "https://www.cfr.org/articles/charles-lindberghs-des-moines-speech",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -152386,6 +152802,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "Los dos artículos difieren también sobre su participación bélica: la versión inglesa solo documenta un derribo japonés en el Pacífico, como civil; la española habla de derribos de aviones japoneses en el Pacífico y en Europa al servicio de las fuerzas aéreas estadounidenses. La autoría del secuestro de su hijo también sigue discutida: Hauptmann fue ejecutado, pero su culpabilidad está cuestionada."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Contraste del 20-12-2026 con fuentes abiertas: el discurso de Des Moines fue el 11 de septiembre de 1941 y en él señaló a la administración Roosevelt, a los británicos y a los judíos como empujadores hacia la guerra, con grave daño para su reputación y la de America First. Dimitió de su comisión en la reserva del Cuerpo Aéreo del Ejército en abril de 1941, tras la reprimenda pública de Roosevelt (una página de PBS da 1939, que parece un error). En 1944 fue al Pacífico como representante técnico civil de United Aircraft, voló unas cincuenta misiones de combate y se le acredita al menos un derribo, que otras fuentes describen como no oficial; no se halló ninguna fuente que sitúe derribos en Europa, de modo que la versión española queda sin respaldo en ese punto."
       }
      ]
     }
@@ -154301,6 +154721,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Bologna massacre",
       "url": "https://en.wikipedia.org/wiki/Bologna_massacre",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Pilgrims Society",
+      "url": "https://en.wikipedia.org/wiki/Pilgrims_Society",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Bilderberg Group",
+      "url": "https://en.wikipedia.org/wiki/Bilderberg_Group",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -154381,6 +154811,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "Ninguna fuente leída relaciona a Rockefeller ni a la Trilateral con el atentado de Bolonia, ni menciona a los Peregrinos o International Resorts."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026 en la Wikipedia inglesa: David Rockefeller figura como fundador de la Comisión Trilateral (1973), por su desacuerdo con que Bilderberg excluyera a Japón, y como único miembro de su grupo asesor en las reuniones Bilderberg; el artículo de Bilderberg no lo nombra entre los fundadores, así que la fundación de Bilderberg sigue sin respaldo. El artículo sobre la Sociedad de los Peregrinos cita a familias como los Rockefeller entre las vinculadas a ella, pero no nombra a David; International Resorts no aparece en ninguna de las fuentes leídas."
       }
      ]
     }
@@ -154468,6 +154902,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Kennedy–Thorndike experiment",
       "url": "https://en.wikipedia.org/wiki/Kennedy–Thorndike_experiment",
       "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Wikipedia (en): Dayton Miller (relectura)",
+      "url": "https://en.wikipedia.org/wiki/Dayton_Miller",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -154562,6 +155001,16 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "En 2006, Roberts volvió a tratar los datos originales con técnicas modernas y consideró que los aparentes efectos periódicos podían surgir de la primitiva reducción de datos y eran estadísticamente insignificantes. Las precisiones actuales han descartado los resultados de Miller, que nadie ha reproducido; hoy se consideran compatibles con un resultado nulo, y la relatividad especial no necesita el éter."
+      }
+     ]
+    },
+    {
+     "titulo": "Comprobaciones de diciembre de 2026",
+     "cuando": null,
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026 en la edición inglesa: fue presidente de la Sociedad Estadounidense de Física (1925) y de la Sociedad Acústica de América (1931-1933); no se menciona ninguna sociedad astronómica. Empezó el trabajo con el interferómetro en 1900 con Morley y siguió perfeccionándolo tras 1904 hasta su resumen de 1933, es decir, unos treinta y tres años, no quince. Los resultados nulos de otros experimentos se acumularon en los años veinte, pero la revisión decisiva es de 1955, que atribuye la señal a errores sistemáticos, sobre todo de temperatura. No se fecha en 1927 ningún descarte."
       }
      ]
     },
@@ -157303,6 +157752,11 @@ window.CRONO = {
       "titulo": "AnthroWiki: Ehrenfried Pfeiffer",
       "url": "https://en.anthrowiki.at/Ehrenfried_Pfeiffer",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "AnthroWiki: Ehrenfried Pfeiffer (nueva dirección)",
+      "url": "https://en.anthro.wiki/Ehrenfried_Pfeiffer",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -157386,7 +157840,11 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Ninguna de las fuentes leídas hoy presenta una validación clínica independiente de la cristalización con cloruro de cobre como prueba de cáncer; el artículo de Wikipedia lo describe como el uso que Pfeiffer le dio al método, y la ficha advierte de que no es una prueba diagnóstica validada. Tampoco se ha leído hoy la AnthroWiki que la ficha cita como segunda fuente. La fecha de nacimiento tiene variantes en algunas fuentes (30 de enero), aunque la mayoría y el artículo consultado dan el 19 de febrero."
+       "texto": "Ninguna de las fuentes leídas hoy presenta una validación clínica independiente de la cristalización con cloruro de cobre como prueba de cáncer; el artículo de Wikipedia lo describe como el uso que Pfeiffer le dio al método, y la ficha advierte de que no es una prueba diagnóstica validada. La fecha de nacimiento tiene variantes en algunas fuentes (30 de enero), aunque la mayoría y el artículo consultado dan el 19 de febrero."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Releída hoy la AnthroWiki: da el 19-2-1899 (Múnich) y el 30-11-1961 (Spring Valley, Nueva York), sin mencionar el 30 de enero. Presenta la cristalización con cloruro de cobre como uno de los métodos de formación de imágenes de la antroposofía, con el que se estudia el grado de vitalidad de los alimentos a partir de jugos vegetales o preparados de sangre, y atribuye el doctorado honoris causa de 1939 a «su investigación sobre el cáncer», sin vincularlo expresamente a la cristalización. La obra «Sensitive Crystallization Processes» (1975; versión alemana de 1935) la presenta su editorial como teoría pionera de la cristalización sensible como prueba de sangre para detectar cáncer. Todas esas fuentes son del propio círculo antroposófico.\n\nUna búsqueda abierta no encontró ninguna evaluación independiente ni réplica de la prueba como diagnóstico de cáncer; sí hay un estudio con sangre humana (80 pacientes en 8 grupos patológicos) que halló cristales más regulares en sanos, pero lo consultado no permite decir quién lo hizo ni que detecte cáncer."
       }
      ]
     }
@@ -157758,6 +158216,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Elvina Pallavicini",
       "url": "https://en.wikipedia.org/wiki/Elvina_Pallavicini",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (it): Pallavicini (famiglia)",
+      "url": "https://it.wikipedia.org/wiki/Pallavicini_(famiglia)",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -157828,6 +158291,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "Consta su apoyo a Cheney y Rumsfeld. El artículo leído no menciona un origen iraní de la familia, ni la visita de Rumsfeld, ni que ella influyera en la decisión de ir a la guerra."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026: el apoyo a Cheney y Rumsfeld figura en las Wikipedia italiana e inglesa. El artículo italiano sobre la familia Pallavicini hace descender el linaje de la estirpe Obertenga, italiana, sin mención alguna a Irán o Persia; la visita de Rumsfeld al palacio no aparece en ninguna fuente abierta consultada, de modo que sigue como hipótesis sin respaldo."
       }
      ]
     }
@@ -159891,6 +160358,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "La relación entre el dinero nazi y la Argentina de Perón tiene indicios publicados, pero el depósito a nombre de Eva se da solo como algo que se ha informado. La oposición antiperonista especuló con que la gira servía para meter fondos en Suiza; la Wikipedia en inglés lo considera improbable, porque había formas más discretas de hacerlo, y duda de que existiera la cuenta. La reunión de Estrasburgo y las cifras de 6000, 100 y 800 millones no aparecen en las fuentes leídas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026: el depósito «a nombre de Eva» no figura en el artículo inglés ni en el español sobre Eva Perón, sino en el artículo inglés sobre las «ratlines», que dice que Skorzeny facilitó la transferencia de la fortuna de la cuenta Max Heiliger «reportedly» (según se ha informado) a nombre de la futura esposa de Perón; ese mismo artículo sitúa a Skorzeny viajando a Argentina como guardaespaldas de Eva. El artículo de Eva Perón solo recoge la especulación antiperonista sobre una cuenta suiza y la considera poco probable. Por tanto el depósito es una afirmación de una sola fuente, sin precisar documento, y sigue sin verificarse."
       }
      ]
     }
@@ -161412,6 +161883,16 @@ window.CRONO = {
       "titulo": "Wikipedia (fr): Fernand Braudel",
       "url": "https://fr.wikipedia.org/wiki/Fernand_Braudel",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Collège de France: Fernand Braudel, biografía",
+      "url": "https://www.college-de-france.fr/en/chair/fernand-braudel-history-of-modern-civilization-statutory-chair/biography",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia: Fernand Braudel",
+      "url": "https://en.wikipedia.org/wiki/Fernand_Braudel",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -161482,6 +161963,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "Hay discrepancias menores entre las dos versiones: la española dice que su padre era profesor de matemáticas y que fue profesor en Bar-le-Duc desde 1923; la francesa dice que su padre era maestro de escuela y que en 1923 fue destinado a Constantina (Argelia). La española sitúa la muerte en la noche del 27 al 28 de noviembre en Saint-Gervais y la francesa el 27 en Cluses."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Contraste del 20-12-2026 con fuentes abiertas: nació el 24 de agosto de 1902 en Luméville-en-Ornois (Mosa). Para la muerte las fuentes también discrepan: el 27-11-1985 en Cluses (Wikipedia en inglés y enciclopedia noruega), el 28-11-1985 en París (Collège de France) y la noche del 27 al 28 en Saint-Gervais (artículo en español). El Collège de France dice que fue hijo de un maestro, lo que respalda la versión francesa frente a la de profesor de matemáticas; no se confirmó Bar-le-Duc ni el destino en Constantina en 1923, solo que pasó por Argelia hacia 1923–1924. La lectura de Venecia como éxito comercial medieval con los astilleros como única industria no se localizó en estas fuentes."
       }
      ]
     }
@@ -162802,6 +163287,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Francis Parker Yockey",
       "url": "https://en.wikipedia.org/wiki/Francis_Parker_Yockey",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (de): Francis Parker Yockey",
+      "url": "https://de.wikipedia.org/wiki/Francis_Parker_Yockey",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -162877,6 +163367,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "Varios datos de su vida son inciertos. No se sabe quién le financiaba ni le ayudó a huir durante años, ni el alcance real de sus contactos soviéticos. El artículo leído fecha su muerte el 17 de junio de 1960 y la versión oficial de esta ficha el 16."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Fecha de la muerte, contrastada el 20-12-2026: las Wikipedia en español y en alemán dan el 16 de junio de 1960 y la inglesa el 17 de junio; sin fuente primaria a la vista no se resuelve y la ficha mantiene el 16 (mayoría de las fuentes). Además la alemana sitúa su nacimiento en Manistee Township (Michigan), frente a Chicago en la inglesa; sin resolver."
       }
      ]
     }
@@ -164505,6 +164999,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Paracelsianism",
       "url": "https://en.wikipedia.org/wiki/Paracelsianism",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (de): Frater Albertus",
+      "url": "https://de.wikipedia.org/wiki/Frater_Albertus",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -164566,6 +165065,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "Las fuentes leídas son muy breves: no dicen cuándo ni por qué emigró, cómo se formó en alquimia ni cómo se financió su escuela. La lámina de los tres principios no se ha podido ver, y no se sabe que su alquimia tenga comprobación experimental."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Ampliado el 20-12-2026 con la Wikipedia en alemán: Riedel nació en Dresde, se fue en 1929 a Salt Lake City, donde ingresó en una orden neorrosacruz (AMORC), fundó en 1960 la Paracelsus Research Society y en 1980 el Paracelsus College, mezcló alquimia, espagiria, cábala y astrología, dio cursos en Europa y Australia y murió en Salt Lake City; su escuela cerró tras su muerte en 1984. Lo anterior corrige el vacío sobre cuándo emigró y cómo se formó, aunque el pasaje sigue apoyado en fuentes breves y no hay biografía académica consultada."
       }
      ]
     }
@@ -166732,6 +167235,11 @@ window.CRONO = {
       "titulo": "Wikipedia (fr): Georges Lakhovsky",
       "url": "https://fr.wikipedia.org/wiki/Georges_Lakhovsky",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Georges Lakhovsky (relectura)",
+      "url": "https://en.wikipedia.org/wiki/Georges_Lakhovsky",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -166798,6 +167306,20 @@ window.CRONO = {
      ]
     },
     {
+     "titulo": "Comprobaciones de diciembre de 2026",
+     "cuando": null,
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026 en la edición inglesa: el nacimiento se da como 1869 en el texto y 17 de septiembre de 1870 en la ficha lateral; ambos lo sitúan en Ilya, región de Minsk. Como formación solo figura el Instituto de Ingeniería de Odesa; no hay datos de estudios de medicina. El oscilador de ondas múltiples se califica de controvertido, se dice que lo usó contra el cáncer, y no se menciona ningún ensayo clínico ni prueba de eficacia. Esa edición no habla de d'Arsonval."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Siguen sin verificarse el año exacto de nacimiento, la formación en medicina y los resultados clínicos con fuente independiente."
+      }
+     ]
+    },
+    {
      "titulo": "Lo que queda abierto",
      "partes": [
       {
@@ -166857,6 +167379,16 @@ window.CRONO = {
      {
       "titulo": "National Archives (The Text Message): «Hunting Hitler Part VII: The Search Continues, June-September 1945»",
       "url": "https://text-message.blogs.archives.gov/2015/12/17/hunting-hitler-part-vii-the-search-continues-june-september-1945/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia: Georgy Zhukov",
+      "url": "https://en.wikipedia.org/wiki/Georgy_Zhukov",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "FRUS 1955–1957, vol. XXIV, doc. 79: nota editorial sobre la destitución de Zhúkov",
+      "url": "https://history.state.gov/historicaldocuments/frus1955-57v24/d79",
       "consultado": "2026-12-20"
      }
     ]
@@ -166986,6 +167518,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "Las dos wikipedias difieren sobre la fecha y la causa de su destitución (1957 en la inglesa, 1958 en la española). Tampoco coinciden en el año de su nombramiento como ministro de Defensa: la española dice 1956 y la inglesa 1955."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado hoy con fuentes abiertas. Anuncio del 9 de junio de 1945: la prensa de la época (Reuters, AP) recoge que Zhúkov dijo en rueda de prensa en Berlín que no podía hacer ninguna declaración definitiva sobre el destino de Hitler, que no se habían hallado cadáveres que pudieran ser el suyo y que podría haber huido en avión; que lo hiciera «por orden de Stalin» solo figura en fuentes secundarias de estilo enciclopédico, sin documento primario, y ninguna menciona a Vyshinski. Fechas: la Wikipedia en inglés da su mandato como ministro de Defensa del 9-2-1955 al 26-10-1957 (sucesor, Malinovski); el comunicado de TASS del 26-10-1957 anunció su sustitución y el 2-11-1957 el Comité Central lo expulsó del Presidium y del propio Comité Central. Quedan así descartados el 1956 (nombramiento) y el 1958 de la Wikipedia en español como fecha de destitución; el 1958 podría corresponder a su paso a la reserva, que no se localizó."
       }
      ]
     }
@@ -169202,6 +169738,11 @@ window.CRONO = {
       "titulo": "Project Gutenberg Australia: H. G. Wells, The New World Order (texto)",
       "url": "https://gutenberg.net.au/ebooks04/0400671h.html",
       "consultado": "2026-12-04"
+     },
+     {
+      "titulo": "Wikipedia (en): H. G. Wells (relectura)",
+      "url": "https://en.wikipedia.org/wiki/H._G._Wells",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -169290,6 +169831,20 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "La edición inglesa de la biografía de Wells considera The Rights of Man (1940) su escrito más influyente sobre la igualdad y los derechos humanos y le atribuye haber preparado el terreno a la Declaración Universal de Derechos Humanos, que la ONU adoptó en 1948, poco después de su muerte. Wells falleció en Londres el 13 de agosto de 1946. Fue diabético y en 1934 cofundó la Asociación Diabética, hoy Diabetes UK. Recibió cuatro nominaciones al Premio Nobel de Literatura, en 1921, 1932, 1935 y 1946, y su influencia se reconoció más tarde en la ciencia ficción y en los estudios del futuro."
+      }
+     ]
+    },
+    {
+     "titulo": "Comprobaciones de diciembre de 2026",
+     "cuando": null,
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026 en la edición inglesa: nació el 21 de septiembre de 1866 en Bromley, Kent. La misma edición dice que sus escritos sobre igualdad y derechos humanos, sobre todo «The Rights of Man» (1940), sentaron las bases de la Declaración Universal de 1948; no menciona la Declaración Sankey ni dice que «The New World Order» la inspirara."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En esa edición no aparecen los términos «transhumanismo» ni «modificación genética»; solo se dice que su ficción imaginó la ingeniería biológica antes de ser común en el género y que «La isla del doctor Moreau» describe híbridos creados por vivisección. La influencia en la ONU y la relación con el transhumanismo siguen siendo lecturas, no hechos documentados."
       }
      ]
     },
@@ -171121,6 +171676,14 @@ window.CRONO = {
       {
        "nivel": "tesis",
        "texto": "Las versiones discrepan. Unos autores sostienen que lo mató cerca de Múnich Otto Skorzeny, antiguo jefe de comandos nazi reclutado por el Mossad. Otra reconstrucción afirma que lo secuestró en Múnich un equipo dirigido por el propio Harel y que murió en Israel tras un duro interrogatorio. En 2018 la prensa alemana puso en duda la participación de Skorzeny y señaló que la orden fue de Harel."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Fuente leída el 20-12-2026: el artículo de la Unión Ortodoxa (ou.org) fija la desaparición el 11 de septiembre de 1962, tras salir de su oficina de Múnich, y recuerda que viajaba a menudo a El Cairo. No dice quién lo mató, no afirma que lo mataran y no nombra a Skorzeny ni a Harel."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Según ese artículo, un periódico israelí hoy desaparecido, HaBoker, sostuvo que agentes egipcios lo secuestraron para impedir que hiciera negocios con Israel; es una versión más, distinta de las que atribuyen el hecho al Mossad."
       }
      ]
     },
@@ -172969,6 +173532,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Howard Hughes",
       "url": "https://en.wikipedia.org/wiki/Howard_Hughes",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Resorts International",
+      "url": "https://en.wikipedia.org/wiki/Resorts_International",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Robert Maheu",
+      "url": "https://en.wikipedia.org/wiki/Robert_Maheu",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -173065,7 +173638,11 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Las fuentes leídas hoy confirman que Maheu dirigió las operaciones de Hughes en Nevada y que cobró una indemnización de 2,2 millones de dólares tras un pleito, pero no mencionan Resorts International, Atlantic City, Donald Trump ni los planes de la CIA y la mafia contra Castro. Tampoco confirman que lo manipularan o encerraran por oponerse a un conglomerado. Todo eso procede de las versiones recogidas y sigue sin comprobarse aquí. La fecha de nacimiento no es unánime: el artículo inglés cita un registro bautismal que la fija el 24 de septiembre de 1905, y el español señala que algunos biógrafos la ponen en duda. Tampoco coinciden sobre si murió antes de despegar de México o ya en vuelo."
+       "texto": "Las fuentes leídas hoy confirman que Maheu dirigió las operaciones de Hughes en Nevada y que cobró una indemnización de 2,2 millones de dólares tras un pleito, pero no mencionan Resorts International, Atlantic City, Donald Trump ni los planes de la CIA y la mafia contra Castro (véase el apunte comprobado en fuentes abiertas, a continuación). Tampoco confirman que lo manipularan o encerraran por oponerse a un conglomerado. Todo eso procede de las versiones recogidas y sigue sin comprobarse aquí. La fecha de nacimiento no es unánime: el artículo inglés cita un registro bautismal que la fija el 24 de septiembre de 1905, y el español señala que algunos biógrafos la ponen en duda. Tampoco coinciden sobre si murió antes de despegar de México o ya en vuelo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado en fuentes abiertas (2026-12-20): Resorts International procede de Mary Carter Paint, empresa que la Wikipedia en llama «ampliamente considerada una fachada de la CIA»; compró terrenos en las Bahamas (1962), el 75 % de Paradise Island (1966) y abrió allí un casino en 1967; financió en 1970 la firma de seguridad Intertel, que más tarde dio seguridad a Hughes (sin fecha en la fuente); abrió en Atlantic City, en 1978, el primer casino legal fuera de Nevada; y en 1987 Donald Trump compró su control. Esas fuentes no vinculan el traslado a Atlantic City con la muerte de Hughes (1976). Robert Maheu, antiguo agente del FBI y hombre de Hughes en Nevada, fue en 1960 intermediario de la CIA con el mafioso Johnny Roselli en el plan para matar a Castro, según relató él mismo ante el Comité Church en 1975. Que Hughes participara en esas tramas o que su imperio sirviera de pantalla a la CIA, aparte de la cobertura del K-129 en 1972, sigue sin respaldo."
       }
      ]
     }
@@ -175731,6 +176308,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Federal Bureau of Investigation",
       "url": "https://en.wikipedia.org/wiki/Federal_Bureau_of_Investigation",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia: America First Committee",
+      "url": "https://www.wikipedia.org/wiki/America_First_Committee",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia: Roy Cohn",
+      "url": "https://en.wikipedia.com/wiki/Roy_Cohn",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -175940,6 +176527,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "Sobre el secuestro de Lindbergh, la fuente que lo relata dice quedarse con la versión oficial por falta de información, y la culpabilidad de Hauptmann sigue debatiéndose. La sospecha de que Hoover tuvo que ver en el asesinato de Martin Luther King no pasa de sospecha en lo leído."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Contraste del 20-12-2026 con fuentes abiertas. Cohn y la ONU: en el verano de 1952 un gran jurado federal de Nueva York investigó la supuesta infiltración comunista en la Secretaría de la ONU y emitió un informe crítico sin acusaciones; una fuente sitúa a Cohn como ayudante confidencial del fiscal Irving Saypol y otra como ayudante especial del fiscal general McGranery para investigar a empleados estadounidenses de la ONU, y el proceso de Rosenberg le dio a conocer a Hoover. No consta que fuera «informante» de Hoover ni que esa colaboración durara hasta su muerte. Purvis: la Wikipedia en inglés recoge que se «alega» que Hoover lo apartó por envidia de su fama, sin más prueba (tesis, no hecho). America First: los resultados abiertos describen la vigilancia del FBI al comité y acusaciones de críticos de que ayudaba a Alemania, pero ninguna sobre financiación del gobierno alemán; la radio de 1932 y los Minutemen siguen sin respaldo localizado."
       }
      ]
     }
@@ -181347,6 +181938,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Joseph Goebbels",
       "url": "https://es.wikipedia.org/wiki/Joseph_Goebbels",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia: Magda Goebbels",
+      "url": "https://en.wikipedia.com/wiki/Magda_Goebbels",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -181465,6 +182061,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "Los diarios de Goebbels, fuente principal para su biografía, son también objeto de debate: Longerich advierte de que representan el intento consciente del propagandista de crear una fuente para influir en la interpretación futura de su propio papel histórico. No consta en lo leído si Hitler tomó en serio el «milagro de la providencia» que Goebbels le anunció tras la muerte de Franklin D. Roosevelt."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Contraste del 20-12-2026: las fuentes abiertas coinciden en que el 1 de mayo de 1945 murieron los seis hijos, envenenados con cianuro (en algunos relatos con ayuda de un médico o dentista de las SS), y en que la pareja se suicidó; difieren en el método, pues unos dicen cianuro, otros disparo, y otros cianuro más disparo de un soldado de las SS. Un testigo sitúa a Schwägermann en la incineración, no en el disparo. No se halló una fuente abierta que dé la reconstrucción de Longerich sobre el peso real de Goebbels, de modo que ese punto sigue como valoración del biógrafo recogida en la Wikipedia."
       }
      ]
     }
@@ -184512,6 +185112,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Karl Haushofer",
       "url": "https://en.wikipedia.org/wiki/Karl_Haushofer",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Karl Haushofer (relectura)",
+      "url": "https://en.wikipedia.org/wiki/Karl_Haushofer",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -184593,6 +185198,20 @@ window.CRONO = {
       {
        "nivel": "tesis",
        "texto": "Hay quien añade que sus planteamientos dejaron huella en Yockey."
+      }
+     ]
+    },
+    {
+     "titulo": "Comprobaciones de diciembre de 2026",
+     "cuando": null,
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026 en la edición inglesa: murió con su esposa en la noche del 10 al 11 de marzo de 1946 (no consta el 13 de marzo de la edición española). Nunca fue miembro del Partido Nazi. Que fuera miembro secreto de la Sociedad Thule es una afirmación de algunos escritores que otro historiador califica de rumor sin fundamento; no se menciona el Partido Obrero Alemán ni el MI6. Francis Parker Yockey solo aparece en la bibliografía, en el título de un libro. Fue interrogado para la acusación de Núremberg y el interrogador recomendó procesarlo, pero no se dice que hubiera juicio ni absolución: murió en marzo de 1946."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Siguen sin respaldo en fuentes abiertas leídas la pertenencia a Thule y al Partido Obrero, la relación con Yockey y la intervención del MI6 en su muerte."
       }
      ]
     },
@@ -185627,6 +186246,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Lenin's Testament",
       "url": "https://en.wikipedia.org/wiki/Lenin%27s_Testament",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Vladimir Lenin (relectura)",
+      "url": "https://en.wikipedia.org/wiki/Vladimir_Lenin",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Lenin's Testament",
+      "url": "https://en.wikipedia.org/wiki/Lenin%27s_Testament",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -185706,6 +186335,24 @@ window.CRONO = {
      ]
     },
     {
+     "titulo": "Comprobaciones de diciembre de 2026",
+     "cuando": null,
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026 en la edición inglesa: en 1917 Lenin y otros exiliados negociaron en Suiza el paso por Alemania, que lo permitió en lo que fue «de hecho un tren extraterritorial» y no uno sellado; el texto no habla de dinero alemán ni de cifras. Sí recoge que en 1918 firmó con los Imperios Centrales el tratado de Brest-Litovsk (3 de marzo) y que atribuyó a una «coincidencia de intereses» la cooperación con Alemania. La financiación alemana sigue apareciendo solo en la edición española."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Sobre el testamento, el artículo inglés específico dice que la mayoría de los historiadores acepta que lo escribió Lenin (lo dan por auténtico, entre otros, Carr, Deutscher, Volkogónov y Lewin). Una minoría lo discute: se ha propuesto que lo redactó Krúpskaya, y una monografía de 2003 lo tacha de falsificación; otros historiadores califican esa tesis de endeble. Que Stalin citara el pasaje y que nadie en su círculo dudara de su autenticidad se aduce a favor de que es genuino."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Jesuitas y masonería no aparecen en ninguna de las páginas leídas y quedan sin respaldo."
+      }
+     ]
+    },
+    {
      "titulo": "Lo que queda abierto",
      "partes": [
       {
@@ -185756,6 +186403,16 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Léon Degrelle",
       "url": "https://en.wikipedia.org/wiki/L%C3%A9on_Degrelle",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Tribunal Constitucional: STC 214/1991, de 11 de noviembre",
+      "url": "https://hj.tribunalconstitucional.es/HJ/es/Resolucion/GetDocumentResolucion/1853",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Rexist Party",
+      "url": "https://en.wikipedia.org/wiki/Rexist_Party",
       "consultado": "2026-12-20"
      }
     ]
@@ -185848,6 +186505,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "Las fuentes leídas confirman los jesuitas, la admiración por Maurras, el conocimiento de José Antonio Primo de Rivera y Codreanu, que Degrelle decía haber inspirado a Tintín —Hergé lo negó— y que en 1954 obtuvo la nacionalidad española como José León Ramírez Reina. No confirman, en cambio, que fundara las Waffen-SS: su Legión Valona fue integrada en ellas en 1943. Tampoco aparece que Skorzeny lo llevara a Madrid como ayudante; solo consta que se relacionó con él en los años sesenta. La frase de Hitler sobre tener un hijo como él solo se conoce por el propio Degrelle, que la recogía en sus escritos, y no hay testimonio independiente, por lo que debe tomarse como dudosa. Las wikipedias discrepan sobre sus estudios: la española dice que se doctoró en Derecho por Lovaina; la inglesa, que abandonó Derecho en Namur y que Lovaina solo le dio un diploma de candidatura en Filosofía y Letras en 1927. También difieren en las cifras de 1937 y en el tribunal que confirmó su condena por negacionismo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Contrastado en fuentes abiertas (2026-12-20): en la elección parcial de Bruselas de abril de 1937, Van Zeeland, apoyado por todos los partidos y por el cardenal Van Roey, obtuvo 275 840 votos (75,9 %) frente a 69 242 (19,05 %) de Degrelle; en 1939 Rex bajó al 4,4 % y perdió 17 de sus 21 escaños. El caso Friedman llegó al Tribunal Constitucional en la sentencia 214/1991, del 11 de noviembre de 1991, que estimó el amparo de Violeta Friedman contra una sentencia del Tribunal Supremo del 5 de diciembre de 1989 que había rechazado su casación; el juzgado de primera instancia había absuelto a los demandados el 16 de junio de 1986 por falta de legitimación. Por tanto el tribunal que resolvió en 1991 fue el Constitucional, no el Supremo, y en lo comprobado no consta que impusiera una multa; no se ha leído el fallo completo."
       }
      ]
     }
@@ -187312,6 +187973,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Linus Pauling",
       "url": "https://en.wikipedia.org/wiki/Linus_Pauling",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Willenbring, Xu y Tang (2010): agua y anestesia, estudio de dinámica molecular",
+      "url": "https://pubs.rsc.org/en/content/articlelanding/2010/cp/c003573d",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -187395,6 +188061,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "Tampoco hay una respuesta cerrada sobre las dosis altas de vitamina C: la Wikipedia en español recoge que algunos médicos han pedido revalorizarlas, sobre todo por vía intravenosa en el cáncer, y que siguen siendo motivo de investigación."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Búsqueda abierta del 20-12-2026: no se halló ninguna fuente que describa en «La naturaleza del enlace químico» un modelo de agua en dos estados. Lo documentado en relación con el agua es otra cosa: la teoría molecular de la anestesia general que Pauling publicó en Science en 1961, según la cual los anestésicos gaseosos, que no forman enlaces de hidrógeno, producirían en el cerebro diminutos cristales de hidrato de tipo clatrato (una red de 46 moléculas de agua por celda con enlaces de unos 2,76 Å, como en el hielo). Un estudio de dinámica molecular de 2010 argumenta contra esa idea: habría pocos agrupamientos tipo clatrato y el agua influiría en la anestesia mediando interacciones entre subunidades de proteínas. La afirmación de los «dos estados del agua» queda sin respaldo localizado."
       }
      ]
     }
@@ -187848,6 +188518,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Jacques Monod",
       "url": "https://en.wikipedia.org/wiki/Jacques_Monod",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Archivo de nominaciones del Nobel: manual de uso",
+      "url": "https://nobelprize.org/nomination/archive/manual.php",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia: Corentin Louis Kervran",
+      "url": "https://en.wikipedia.org/wiki/Corentin_Louis_Kervran",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -187969,6 +188649,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "Tampoco consta en las fuentes leídas una replicación independiente de las reacciones que se atribuyen a la URSS ni de las de Proton-21. Sigue pendiente consultar el archivo de nominaciones del Nobel y la nota autobiográfica «Hors-d'œuvre» incluida en «Preuves en Biologie de Transmutations à Faible Énergie» (1975)."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Intento de comprobación del 20-12-2026: el archivo público de nominaciones del Nobel solo recoge datos hasta 1953 en Fisiología o Medicina (hasta 1963 en los demás premios) y las nominaciones se mantienen selladas cincuenta años, por lo que no se puede localizar una candidatura de Kervran de 1975 en esa base; la Wikipedia en inglés lo describe como ingeniero y escritor francés conocido por sus afirmaciones de transmutación biológica, sin base científica y consideradas desacreditadas, y recibió en 1993 el premio paródico Ig Nobel de Física. La candidatura de 1975 sigue sin confirmar y los datos sobre Monod (Nobel de 1965) y Tanon (muerto en 1969) siguen en contra de la versión que la sostiene."
       }
      ]
     }
@@ -189511,6 +190195,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Partition of India",
       "url": "https://en.wikipedia.org/wiki/Partition_of_India",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Mahatma Gandhi (relectura)",
+      "url": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -189578,6 +190267,20 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "El 30 de enero de 1948, a las 17:17, cuando Gandhi cruzaba el jardín de Birla House, en Nueva Delhi, camino de una reunión de oración, Nathuram Godse, nacionalista hindú vinculado a la Hindu Mahasabha y al RSS, le disparó tres balas al pecho a quemarropa. Algunas versiones dicen que murió en el acto; otras, que lo llevaron a una habitación y murió unos treinta minutos después. La Wikipedia española explica que Godse y otros radicales lo acusaban de debilitar al nuevo Gobierno con su insistencia en que se pagara a Pakistán el dinero prometido.\n\nGodse no huyó; varios cómplices fueron detenidos. El juicio comenzó el 27 de mayo de 1948 y duró ocho meses; el juez Atma Charan dictó sentencia el 10 de febrero de 1949. La acusación presentó 149 testigos y la defensa ninguno. Todos los acusados salvo uno fueron declarados culpables; ocho por conspiración de asesinato. Nathuram Godse y Narayan Apte fueron condenados a la horca y ejecutados el 15 de noviembre de 1949; otros seis, entre ellos Gopal Godse, recibieron cadena perpetua. Vinayak Damodar Savarkar fue absuelto por falta de pruebas."
+      }
+     ]
+    },
+    {
+     "titulo": "Comprobaciones de diciembre de 2026",
+     "cuando": null,
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026 en la edición inglesa: la independencia de 1947 llegó «en términos que Gandhi desaprobaba»; la Liga Musulmana presionó por un Estado separado «contra la fuerte oposición de Gandhi»; no asistió a las celebraciones oficiales y recorrió zonas de violencia religiosa y ayunó para frenarla. En 1942 pidió a los británicos que se fueran de la India y lo encarcelaron junto a decenas de miles de dirigentes del Congreso; fue preso «muchas veces y durante muchos años» (por ejemplo, condenado por sedición a seis años tras su detención del 10 de marzo de 1922). Esa edición no dice que consintiera la partición y no sostiene que fuera agente británico."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La discrepancia sobre su consentimiento (la edición española atribuye a Patel obtenerlo; la inglesa lo presenta opuesto) sigue abierta; la tesis del agente sigue sin respaldo."
       }
      ]
     },
@@ -190085,6 +190788,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "No se sabe en qué se apoya la relación con Teilhard de Chardin: su nombre no aparece en los dos artículos sobre Mao leídos, y no se conocen fechas ni lugares en que se trataran. Las cifras de muertos de la hambruna varían enormemente."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Releídas el 20-12-2026 las dos Wikipedia: el nombre de Teilhard de Chardin no aparece en ninguna. El pasaje sobre la Revolución Cultural (Guardias Rojos, persecución de decenas de millones de personas, Lin Biao fallecido en un accidente aéreo en 1971) está en la Wikipedia en español; la inglesa lo resume y habla de millones de muertos en la violencia de esa etapa, de modo que la cifra de «decenas de millones» corresponde a personas perseguidas, no a muertos."
       }
      ]
     }
@@ -190452,6 +191159,11 @@ window.CRONO = {
       "titulo": "NASA: eclipses de Luna 1991-2000",
       "url": "https://eclipse.gsfc.nasa.gov/LEdecade/LEdecade1991.html",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Floris Books: obituario de Matthias Thun (hijo)",
+      "url": "https://www.florisbooks.co.uk/blog/2020/09/09/obituary-matthias-thun-1948-2020-by-titia-thun/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -190518,6 +191230,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "La ciencia no ve pruebas de un efecto lunar así, y las pruebas de la revista de consumidores Which no demostraron un beneficio claro. Algún jardinero, como Charles Dowding, cree posibles ganancias modestas a partir de ensayos muy pequeños."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026: no existe artículo sobre ella en las Wikipedia en alemán ni en inglés. La biografía de la editorial Floris Books confirma abril de 1922, la muerte el 9 de febrero de 2012 poco antes de cumplir 90 años, el encuentro con Walter Thun a principios de los años cuarenta, los cursos de Darmstadt, el calendario de Franz Rulni, los rábanos, los 27 idiomas, el calendario del vino de 2010 y a sus hijos Matthias y Christina desde 1972. Dos matices: la página escribe «cerca de Malburg» (probable errata de Marburgo, sin confirmar) y no da el año de inicio del calendario, solo que se publica desde hace unos cincuenta años, compatible con 1963. Una nota necrológica breve titulada «Maria Thun, 1922-2012» confirma los años. Los resultados de los ensayos siguen sin respaldo independiente."
       }
      ]
     }
@@ -190795,6 +191511,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Mario Roso de Luna",
       "url": "https://es.wikipedia.org/wiki/Mario_Roso_de_Luna",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia: Mario Roso de Luna (relectura)",
+      "url": "https://es.wikipedia.org/wiki/Mario_Roso_de_Luna",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -190851,6 +191572,16 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "Roso de Luna murió en Madrid el 8 de noviembre de 1931 y fue enterrado en el cementerio civil. Ha quedado noticia, quizá legendaria, de que en su lecho de muerte dijo a sus allegados que ningún hombre es indispensable y que continuaran y superaran su obra.\n\nSu memoria quedó en el callejero: el Ayuntamiento de Madrid dio su nombre tras la muerte a la calle en la que pasó sus últimos años, aunque con la llegada del franquismo se volvió a la denominación anterior, calle del Buen Suceso. Llevan su nombre el instituto de su pueblo natal, en Logrosán, calles de Cáceres, Mérida, Badajoz, Don Benito y Miajadas, y una residencia universitaria anexa a la Facultad de Empresariales y Turismo en Cáceres."
+      }
+     ]
+    },
+    {
+     "titulo": "Comprobaciones de diciembre de 2026",
+     "cuando": null,
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026 en la edición española: teósofo y miembro activo del Ateneo de Madrid, tradujo a Blavatsky, escribió la serie «Biblioteca de las Maravillas» y fundó la revista «Hesperia» (Madrid, 1921-1925); lo llaman «el mago rojo de Logrosán». Murió el 8 de noviembre de 1931 en Madrid. Se le atribuye la frase «Ningún hombre es indispensable. No me lloréis», que la propia página califica de quizá legendaria. La página no usa la expresión «renacimiento esotérico»."
       }
      ]
     },
@@ -191096,6 +191827,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Ratlines (World War II)",
       "url": "https://en.wikipedia.org/wiki/Ratlines_(World_War_II)",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia: Nazi secret meeting in Strasbourg 1944",
+      "url": "https://en.wikipedia.org/wiki/Nazi_secret_meeting_in_Strasbourg_1944",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Archivos Nacionales de EE. UU.: SHAEF EW-Pa 128, «Real Plan or Red Herring?»",
+      "url": "https://text-message.blogs.archives.gov/2025/06/03/shaef-intelligence-report-ew-pa-128-aka-the-red-house-report-real-plan-or-red-herring/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -191237,6 +191978,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "La identificación por ADN de los restos hallados en Berlín descarta que Bormann huyera personalmente. La fuga de capitales es otra cuestión: en lo leído hoy no consta que se celebrara la reunión de Estrasburgo del 10 de agosto de 1944, ni que salieran más de 6.000 millones de dólares hacia Buenos Aires, ni que Bormann dirigiera después una red de 750 empresas o un cuarto Reich. Las fuentes recogen indicios y acusaciones sobre cuentas y oro nazi en Argentina, pero no permiten darlos por probados. Queda pendiente el examen de los informes aliados sobre capitales alemanes en Argentina."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado hoy: la reunión de Estrasburgo existió como informe aliado. El documento SHAEF EW-Pa 128 (la llamada «Red House Report»), fechado el 7 de noviembre de 1944 y de tres páginas, recoge un encuentro de industriales y militares alemanes en el Hôtel de la Maison Rouge (Rotes Haus), el 10 de agosto de 1944, para planear actividad clandestina tras la derrota y transferencias de fondos a países neutrales; los Archivos Nacionales de EE. UU. titulan su comentario «plan real o pista falsa». La entrada de Wikipedia sobre esa reunión no menciona a Bormann, no da cifra de dinero (habla de fuga de capitales sobre todo hacia Suiza, en gran parte nunca recuperados) ni de 750 empresas, y dice que los historiadores aceptan debates reales sobre salvar empresas, capitales y patentes, pero consideran leyendas urbanas las versiones de un «cuarto Reich». Las cifras de 6.000 millones de dólares y de 750 empresas solo aparecen en páginas divulgativas sin fuente. Los restos hallados en Berlín en 1972 se identificaron como Bormann por ADN mitocondrial en 1998 (prueba dirigida por Wolfgang Eisenmenger, Múnich), aunque un periodista la cuestionó entonces."
       }
      ]
     }
@@ -192179,6 +192924,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Max Planck",
       "url": "https://en.wikipedia.org/wiki/Max_Planck",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Erwin Planck",
+      "url": "https://en.wikipedia.org/wiki/Erwin_Planck",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -192267,7 +193017,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Las fuentes no fijan la fecha de la ejecución de Erwin: el artículo español da el 3 de enero de 1945 en un pasaje y el 23 de enero en otros dos, y el inglés se queda con el 23. Tampoco coinciden del todo sobre el cambio de nombre de la sociedad: el inglés lo fecha en 1948 y el español dice que ocurrió tras la muerte de Planck.\n\nNo se ha podido confirmar que la entrevista con Hitler de mayo de 1933 estuviera dedicada monográficamente a Fritz Haber; el texto inglés menciona su caso como la excepción en que la KWG chocó con el régimen y pasa luego a la entrevista, sin afirmar que fuera ese el motivo. Sobre la cita de la materia, la ficha la da por verificada con la signatura del Archivo de la Sociedad Max Planck (Abt. Va, Rep. 11 Planck, Nr. 1797) y la sitúa en la conferencia «Das Wesen der Materie» (Florencia, 1944); el texto original no se ha consultado directamente y el artículo inglés se limita a atribuirle la declaración en 1944. La ficha oficial la considera una reflexión filosófica y religiosa de sus últimos años, no un resultado de la física, y la lectura que ve en ella una «matriz de información» es una interpretación, no un hallazgo experimental."
+       "texto": "Las fuentes no fijan la fecha de la ejecución de Erwin: el artículo español da el 3 de enero de 1945 en un pasaje y el 23 de enero en otros dos, y el inglés se queda con el 23. El artículo inglés sobre Erwin Planck confirma el 23 de enero de 1945 (ahorcado en la prisión de Plötzensee, Berlín) y una condena a muerte dictada el 23 de octubre de 1944; la fecha del 3 de enero queda como discrepancia del artículo español. Tampoco coinciden del todo sobre el cambio de nombre de la sociedad: el inglés lo fecha en 1948 y el español dice que ocurrió tras la muerte de Planck.\n\nNo se ha podido confirmar que la entrevista con Hitler de mayo de 1933 estuviera dedicada monográficamente a Fritz Haber; el texto inglés menciona su caso como la excepción en que la KWG chocó con el régimen y pasa luego a la entrevista, sin afirmar que fuera ese el motivo. Sobre la cita de la materia, la ficha la da por verificada con la signatura del Archivo de la Sociedad Max Planck (Abt. Va, Rep. 11 Planck, Nr. 1797) y la sitúa en la conferencia «Das Wesen der Materie» (Florencia, 1944); el texto original no se ha consultado directamente y el artículo inglés se limita a atribuirle la declaración en 1944. La ficha oficial la considera una reflexión filosófica y religiosa de sus últimos años, no un resultado de la física, y la lectura que ve en ella una «matriz de información» es una interpretación, no un hallazgo experimental."
       }
      ]
     }
@@ -192340,6 +193090,16 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (de): Max Warburg",
       "url": "https://de.wikipedia.org/wiki/Max_Warburg",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (de): Max Warburg (relectura)",
+      "url": "https://de.wikipedia.org/wiki/Max_Warburg",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Max Warburg (relectura)",
+      "url": "https://en.wikipedia.org/wiki/Max_Warburg",
       "consultado": "2026-12-20"
      }
     ]
@@ -192422,6 +193182,20 @@ window.CRONO = {
       {
        "nivel": "tesis",
        "texto": "Hay quien coloca a Max Warburg en un linaje que servía a los Borghese y lo señala como financiador de la maquinaria militar hitleriana. De manera más amplia, otra versión acusa al conjunto de los Warburg de sufragar al nazismo."
+      }
+     ]
+    },
+    {
+     "titulo": "Comprobaciones de diciembre de 2026",
+     "cuando": null,
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Releídas el 20-12-2026 las ediciones alemana e inglesa: la alemana dice que fue miembro del Reichsbankrat «desde 1924» y que tras 1933 tuvo que dejarlo por su origen judío, y que perteneció al consejo de vigilancia de IG Farben «de 1925 a 1931»; la inglesa dice solo que desde 1933 sirvió en el consejo del Reichsbank bajo Schacht y no menciona IG Farben. La discrepancia de fechas se mantiene: Reichsbank 1924 (de) frente a 1933 (en); IG Farben salida en 1931 (de) frente a 1932 (ficha oficial)."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Ni el nombre de Sutton ni el de los Borghese aparecen en ninguna de las dos ediciones: la afirmación de un linaje al servicio de los Borghese y de financiación del rearme sigue sin respaldo en fuentes abiertas."
       }
      ]
     },
@@ -192936,6 +193710,16 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Menachem Mendel Schneerson",
       "url": "https://es.wikipedia.org/wiki/Menachem_Mendel_Schneerson",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Biblioteca Nacional de Israel: invitación a la boda del Rebe",
+      "url": "https://blog.nli.org.il/en/lubavitcher-rebbes-wedding/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Chabad.org: 14 de kislev de 1928, boda del Rebe",
+      "url": "https://www.lubavitch.com/14-kislev-1928-marriage-of-the-rebbe-and-rebbetzin",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -193041,7 +193825,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Las fuentes leídas hoy no recogen ningún vídeo en el que Schneerson instara a Netanyahu a acelerar la venida del Mesías; ese punto queda sin comprobar. Sigue abierto si el propio Schneerson afirmó ser el Mesías: el artículo dice que nunca lo dijo de manera explícita, aunque lo insinuó y alentó el canto «Yechi» y el título de rey Mesías. Tampoco es un dato cerrado el número de volúmenes: la introducción del artículo habla de más de 400 y el apartado de legado de más de 250. Las dos versiones de Wikipedia tampoco coinciden en el año de la boda: la inglesa da 1928 y la española, 1929. La entrada de Britannica que figura en la ficha no se ha consultado hoy."
+       "texto": "Las fuentes leídas hoy no recogen ningún vídeo en el que Schneerson instara a Netanyahu a acelerar la venida del Mesías; ese punto queda sin comprobar. Sigue abierto si el propio Schneerson afirmó ser el Mesías: el artículo dice que nunca lo dijo de manera explícita, aunque lo insinuó y alentó el canto «Yechi» y el título de rey Mesías. Tampoco es un dato cerrado el número de volúmenes: la introducción del artículo habla de más de 400 y el apartado de legado de más de 250. Las dos versiones de Wikipedia no coinciden en el año de la boda (la inglesa da 1928 y la española, 1929), pero la fecha contrastada con fuentes del propio movimiento y con la Biblioteca Nacional de Israel es el 14 de kislev de 5689, es decir, el 27 de noviembre de 1928, en Varsovia; el 1929 español parece un error. La entrada de Britannica que figura en la ficha no se ha consultado hoy."
       }
      ]
     }
@@ -193668,6 +194452,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Mohamed Naguib",
       "url": "https://en.wikipedia.org/wiki/Mohamed_Naguib",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Blackpast: Mohamed Naguib (1901–1984)",
+      "url": "https://blackpast.org/global-african-history/people-global-african-history/mohamed-naguib-1901-1984",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia: Mohamed Naguib",
+      "url": "https://www.wikipedia.org/wiki/Mohamed_Naguib",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -193742,6 +194536,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "Las fechas varían ligeramente entre las versiones: 19 o 20 de febrero de 1901 para el nacimiento, 28 o 29 de agosto de 1984 para la muerte y 1971 o 1972 para la liberación. También queda abierto si Naguib fue dirigente de pleno derecho o una figura decorativa: la Wikipedia en inglés recoge que los historiadores lo ven como jefe genuino del movimiento, mientras que los oficiales jóvenes lo tomaban por una cabeza visible."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Contraste del 20-12-2026 con fuentes abiertas: su muerte el 28 de agosto de 1984 y el nacimiento en 1901 se confirman; el día exacto de febrero no se pudo cerrar. El arresto domiciliario empezó en noviembre de 1954 y duró unos dieciocho años; la mayoría de las fuentes fechan su liberación por Sadat en 1972 y algunas en 1971, de modo que la discrepancia persiste. No se halló en estas fuentes ninguna mención a Skorzeny como asesor de Naguib, que sigue dependiendo del artículo inglés sobre aquel."
       }
      ]
     }
@@ -196058,6 +196856,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): New European Order",
       "url": "https://en.wikipedia.org/wiki/New_European_Order",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Resultados electorales del Reino Unido: Birmingham Ladywood, 1924 (Parlamento)",
+      "url": "https://api.parliament.uk/uk-general-elections/constituencies/885",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia: European Social Movement",
+      "url": "https://en.wikipedia.org/wiki/European_Social_Movement",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -196171,6 +196979,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "Queda por precisar el alcance real de la idea de «Europa, una nación» en los grupos neofascistas europeos de posguerra y si la coincidencia de nombres y asistentes equivale a una continuidad organizativa; las fuentes leídas describen contactos y afinidades, no una dirección única."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026. Los 77 votos son el dato correcto: los resultados oficiales de 1924 en Birmingham Ladywood dan 13.374 votos a Chamberlain (unionista) y 13.297 a Mosley (laborista), con diferencia de 77 y recuento repetido cinco veces; la «a 100 votos» de la entradilla de la Wikipedia en inglés es un redondeo. Sobre el Movimiento Social Europeo: la Wikipedia en inglés dice que nació del Movimiento Social Italiano, que organizó una conferencia en Roma en 1950 a la que asistió Mosley, cuyo Movimiento de la Unión defendía «Europa, una nación»; es decir, contacto y afinidad documentados, no inspiración directa ni dirección de Mosley. Los escindidos René Binet y Maurice Bardèche contribuyeron a formar el Nuevo Orden Europeo; el movimiento estaba prácticamente moribundo hacia 1957."
       }
      ]
     }
@@ -196340,6 +197152,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Socialist Reich Party",
       "url": "https://en.wikipedia.org/wiki/Socialist_Reich_Party",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Hans-Ulrich Rudel",
+      "url": "https://en.wikipedia.org/wiki/Hans-Ulrich_Rudel",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (de): Otto Ernst Remer",
+      "url": "https://de.wikipedia.org/wiki/Otto_Ernst_Remer",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -196423,6 +197245,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "Los artículos leídos no mencionan ninguna ayuda de Skorzeny en 1944 ni describen la red de Rudel en Argentina. El alcance y el origen del dinero soviético del partido no están comprobados con documentos vistos aquí. La cronología de su exilio tampoco cuadra del todo entre las versiones."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Releído el 20-12-2026: ni la Wikipedia inglesa ni la alemana sobre Remer nombran a Skorzeny en el 20 de julio de 1944 (queda como tesis sin respaldo). La inglesa sí afirma que el partido recibió cierta financiación de la Unión Soviética y colaboró con el Partido Comunista de Alemania, sin precisar documentos; el artículo inglés de Rudel dice que ayudó a fugitivos nazis a escapar a Latinoamérica y Oriente Próximo desde Argentina y que estuvo en contacto con Skorzeny, lo que respalda en parte la red atribuida a Rudel, aunque no su vínculo con Remer."
       }
      ]
     }
@@ -196602,6 +197428,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "La atribución del caso Krug se puso en duda en «Der Spiegel» en 2018. Bormann, Estrasburgo, el oro argentino, Suiza, Shamir y Gladio no se sostienen en los artículos leídos. Las dos versiones difieren en el día de su muerte, 5 o 7 de julio."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Releídas el 20-12-2026 las dos Wikipedia: ambas dan el 5 de julio de 1975 como fecha de su muerte en Madrid (la duda entre el 5 y el 7 no se confirma en ellas). Sobre el Mossad, la española dice que lo reclutó en 1962 y la inglesa, que una revista israelí lo afirmó en 1989 y lo situó en 1963, con confirmación posterior de un diario y de un antiguo jefe del Mossad; por eso la fecha oscila entre 1962 y 1964 según la fuente. Bormann, Gladio y Shamir no aparecen en ninguna de las dos, de modo que siguen como tesis sin respaldo."
       }
      ]
     }
@@ -201630,6 +202460,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Union Banking Corporation",
       "url": "https://en.wikipedia.org/wiki/Union_Banking_Corporation",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia: Union Banking Corporation",
+      "url": "https://en.wikipedia.org/wiki/Union_Banking_Corporation",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Mail & Guardian (reproduce The Guardian, 25-9-2004): Bush y la conexión con Hitler",
+      "url": "https://mg.co.za/article/2004-09-25-bush-and-the-hitler-connection/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -201740,6 +202580,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "La acción civil alemana de 2004 se conoce por la Wikipedia en español, que cita a The Guardian; no se ha leído el texto original ni su resolución. El alcance del beneficio personal de Bush y de su conocimiento de los negocios alemanes sigue siendo la cuestión abierta principal."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado hoy: el 25 de septiembre de 2004 The Guardian publicó, con archivos recién hallados en los Archivos Nacionales de EE. UU., que Bush fue director y accionista de empresas ligadas a los financiadores del nazismo; la prensa de agencias (AP) sobre los mismos documentos desclasificados precisó que no muestran que Bush ayudara directamente a ese esfuerzo. Bush era uno de los siete directores de la Union Banking Corporation, propiedad de un banco controlado por los Thyssen; el gobierno la incautó en octubre de 1942 con la Ley de Comercio con el Enemigo, nunca se presentaron cargos contra sus directores estadounidenses, los activos se devolvieron tras la guerra y la sociedad se disolvió en los años cincuenta. Con ello el beneficio personal queda documentado solo como tenencia de una acción y dirección sin acusación, y no se ha localizado en fuente abierta la acción civil alemana de 2004 ni su resolución."
       }
      ]
     }
@@ -202117,6 +202961,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Otto Skorzeny",
       "url": "https://en.wikipedia.org/wiki/Otto_Skorzeny",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (de): Reinhard Gehlen",
+      "url": "https://de.wikipedia.org/wiki/Reinhard_Gehlen",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -202206,7 +203055,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "El vínculo de la Organización Gehlen con la CIA, su paso al BND y el empleo de antiguos nazis están documentados. En cambio, el artículo sobre Gehlen no menciona a Skorzeny ni a Nasser. El artículo en inglés sobre Skorzeny dice que este reclutó para la Organización Gehlen junto con Hartmann Lauterbacher y que Gehlen lo envió en 1953 a Egipto como asesor militar de Naguib, no de Nasser; no recoge que Nasser pidiera ayuda ni que la recomendación se hiciera a petición suya.\n\nLas dos versiones de Wikipedia discrepan sobre la familia de Gehlen: la española lo hace hijo de un librero y de familia católica; la inglesa, hijo de un oficial y editor protestante. Su papel en el complot contra Hitler se conoce por sus propias memorias. La fecha de su liberación oficial también varía: la versión española dice junio de 1946 y la inglesa, julio."
+       "texto": "El vínculo de la Organización Gehlen con la CIA, su paso al BND y el empleo de antiguos nazis están documentados. En cambio, el artículo sobre Gehlen no menciona a Skorzeny ni a Nasser. El artículo en inglés sobre Skorzeny dice que este reclutó para la Organización Gehlen junto con Hartmann Lauterbacher y que Gehlen lo envió en 1953 a Egipto como asesor militar de Naguib, no de Nasser; no recoge que Nasser pidiera ayuda ni que la recomendación se hiciera a petición suya.\n\nSobre la familia de Gehlen las dos versiones de Wikipedia discrepan, pero la alemana lo resuelve: familia protestante y padre, Walther Gehlen (1871-1943), comandante retirado de artillería imperial que desde 1908 fue librero y acabó dirigiendo la editorial Ferdinand Hirt de Breslau; así, «librero» y «editor» son ambos correctos y «católica» parece un error de la versión española. Tampoco la Wikipedia alemana menciona a Skorzeny en Egipto ni a Nasser o Naguib, así que la recomendación de Gehlen a petición de Nasser sigue sin respaldo. Su papel en el complot contra Hitler se conoce por sus propias memorias. La fecha de su liberación oficial también varía: la versión española dice junio de 1946 y la inglesa, julio."
       }
      ]
     }
@@ -202907,6 +203756,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Kenneth Snelson",
       "url": "https://en.wikipedia.org/wiki/Kenneth_Snelson",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia: Tensegrity",
+      "url": "https://www.wikipedia.org/wiki/Tensegrity",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia: Buckminster Fuller",
+      "url": "https://www.wikipedia.com/wiki/Bucky_Fuller",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -203039,6 +203898,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "Las dos wikipedias no coinciden en la fecha de la muerte de su hija Alexandra (1922 en la inglesa, 1927 en la española); no se ha leído hoy una fuente que las concilie."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado hoy: la mayoría de las biografías sitúan la muerte de Alexandra en 1922, poco antes de cumplir cuatro años, por complicaciones de polio y meningitis espinal; una enciclopedia la achaca a la epidemia de gripe de posguerra, pero también en 1922. Por tanto el 1927 de la Wikipedia en español no se sostiene y la ficha puede darse por buena con 1922. Sobre la tensegridad: la Wikipedia en inglés dice que Fuller acuñó el término en los años sesenta (de «tensional integrity») y otras fuentes que empezó a aplicarlo a lo que Snelson había construido en el invierno de 1948–49, cuando Snelson lo llamaba «compresión flotante»; la patente de Fuller no nombra a Snelson, y la paternidad de la idea sigue disputada."
       }
      ]
     }
@@ -203999,6 +204862,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Robert Monroe",
       "url": "https://en.wikipedia.org/wiki/Robert_Monroe",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (de): Robert Monroe",
+      "url": "https://de.wikipedia.org/wiki/Robert_Monroe",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -204065,6 +204933,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "Las salidas del cuerpo descansan en testimonios; las fuentes leídas no aportan prueba de que la conciencia abandone el cuerpo. Sobre Hemi-Sync los resultados son dispares: sirvió para reducir parte de un analgésico en cirugía, pero no para sustituir un anestésico."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Lugar de nacimiento, contrastado el 20-12-2026: la Wikipedia inglesa dice Indiana, la española Virginia (el 30-10-1915 coincide) y la enciclopedia de referencia encyclopedia.com habla de su «nativa Lexington, Kentucky», donde también lo sitúa la inglesa de niño. Tres versiones sin resolver; ninguna fuente abierta decide cuál es la correcta. Además la Wikipedia alemana fecha la fundación del Instituto Monroe en 1974, frente al 1978 de la versión oficial de la ficha."
       }
      ]
     }
@@ -204952,6 +205824,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Little Albert experiment",
       "url": "https://en.wikipedia.org/wiki/Little_Albert_experiment",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "APA Monitor: Little Albert (2010)",
+      "url": "https://www.apa.org/monitor/2010/01/little-albert",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "The Psychologist (BPS): Looking back, finding Little Albert",
+      "url": "https://bps.org.uk/psychologist/looking-back-finding-little-albert",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -205052,6 +205934,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "Tampoco está claro qué respondía exactamente el bebé ni si llegó a tener una fobia a las ratas: un repaso de 1979 de Ben Harris encontró pocas pruebas de una fobia estable, calificó los resultados de «interesantes pero ininterpretables» y señaló que los manuales suelen exagerar o distorsionar el alcance de sus miedos. Se ignora si el temor persistió después, pues la madre retiró al niño del estudio antes de que se intentara revertirlo y no hay constancia de seguimiento."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Contraste del 20-12-2026. La identidad sigue disputada entre dos grupos: Beck, Levinson e Irons (2009) propusieron a Douglas Merritte (1919–1925) a partir de censos, datos familiares y comparaciones biométricas, y lo defendieron de nuevo en 2010; Powell, Digdon, Harris y Smithson (American Psychologist, 2014) concluyeron que el candidato probable es Albert Barger y que Merritte no lo es, y objetaron que el niño se llamara Albert si se llamaba Douglas. La hidrocefalia de Merritte consta en su historia médica y los críticos la usan en su contra. Otro trabajo de 2014 en History of Psychology rebate que Albert tuviera un deterioro neurológico, afirmado en 2012. No hay consenso posterior en las fuentes consultadas. El alcance real del miedo lo cuestiona el repaso de 1979 ya citado."
       }
      ]
     }
@@ -207313,6 +208199,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Assassination of Archduke Franz Ferdinand",
       "url": "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Sophie, Duchess of Hohenberg (relectura)",
+      "url": "https://en.wikipedia.org/wiki/Sophie,_Duchess_of_Hohenberg",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -207390,6 +208281,16 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "Los cuerpos viajaron a Trieste en el acorazado SMS Viribus Unitis y de allí a Viena en tren especial. El jefe de la casa imperial, el príncipe Alfredo de Montenuovo, organizó un funeral reducido: la mayoría de las casas reales extranjeras fueron expresamente desinvitadas y los tres hijos de la pareja quedaron fuera de las pocas ceremonias públicas. Tras una breve misa en el Hofburgo, fueron enterrados juntos, como él había pedido, en la cripta del castillo de Artstetten, porque a Sofía se le prohibía el enterramiento en la cripta Imperial. El castillo alberga hoy un museo en su memoria.\n\nEl 23 de julio de 1914 Austria-Hungría entregó a Serbia un ultimátum de cuarenta y ocho horas. Serbia aceptó unas exigencias y rechazó o matizó otras; Austria-Hungría rompió relaciones y le declaró la guerra el 28 de julio. La movilización rusa desencadenó la austrohúngara y la alemana, y en pocos días las grandes potencias, salvo Italia, estaban en guerra.\n\nEn octubre de 1914 se celebró en Sarajevo el proceso contra los conspiradores y la red que les había facilitado armas y paso: veinticinco personas fueron acusadas. Gavrilo Princip fue declarado culpable de asesinato y alta traición; por ser menor de edad se libró de la pena de muerte y fue condenado a veinte años de prisión. Otros cuatro atacantes recibieron condenas de cárcel y cinco acusados mayores fueron sentenciados a la horca. En 1917, en Salónica, un tribunal serbio juzgó a miembros de la Mano Negra por alta traición, cargos que después se consideraron en gran parte fabricados; la organización fue disuelta y tres de sus dirigentes ejecutados."
+      }
+     ]
+    },
+    {
+     "titulo": "Comprobaciones de diciembre de 2026",
+     "cuando": null,
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026 en la edición inglesa: se ignora dónde conoció Sofía a Francisco Fernando; pudieron coincidir en un baile en Praga en 1894 (la fecha de 1888 de la edición española no se confirma). Tras la boda del 1 de julio de 1900 fue princesa de Hohenberg; en 1909 se la elevó a duquesa con tratamiento de Alteza (no 1905). El 28 de junio de 1914 el coche, tras equivocarse de calle, frenó y retrocedió despacio junto a Princip, que disparó dos veces a unos metros: Francisco Fernando fue herido en el cuello y Sofía en el abdomen. Es el relato que se adopta frente a «al doblar una esquina»."
       }
      ]
     },
@@ -211664,6 +212565,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "El trabajo para Israel consta en 1949, antes de instalarse en Sudamérica, no después. Bariloche no aparece en los artículos leídos. El alcance de su papel en la represión chilena no está del todo establecido."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026: sobre las muertes, la Wikipedia en inglés dice que se le acusa de casi 100 000 (y otra cita habla de más de 100 000 judíos en los camiones) y la española de hasta 250 000; son cifras de acusación, no establecidas. Lo del MI6 en 1948 figura solo en la Wikipedia en español; la inglesa no lo menciona. La inglesa sitúa su empleo en el BND entre 1958 y 1963 (la ficha dice 1958-1962) y recoge que habría trabajado para la inteligencia israelí antes de existir el Mossad, según el libro de un agente del Mossad."
       }
      ]
     }
@@ -211699,6 +212604,11 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia (referencia, sin contrastar)",
+      "url": "https://en.wikipedia.org/wiki/Walter_Russell",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Walter Russell (relectura)",
       "url": "https://en.wikipedia.org/wiki/Walter_Russell",
       "consultado": "2026-12-20"
      }
@@ -211768,6 +212678,20 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "En 1948, a los setenta y siete años, se divorció de Helen y se casó, entre cierta polémica, con Daisy Stebbing, una inmigrante inglesa de cuarenta y cuatro años, antigua modelo y mujer de negocios, que tomó el nombre de Lao. Desde Reno emprendieron un viaje en coche por el país en busca de un lugar para su obra y su museo. Encontraron Swannanoa, la hacienda abandonada de un magnate del ferrocarril en la montaña, en la frontera de los condados de Augusta y Nelson (Virginia), y la arrendaron por cincuenta años. Allí instalaron el museo y la Walter Russell Foundation.\n\nEn 1957 el Estado de Virginia concedió la carta a la University of Science and Philosophy, una escuela por correspondencia. Las pruebas nucleares en la atmósfera les llevaron a publicar Atomic Suicide? (1957), donde advertían de graves consecuencias para el planeta y la humanidad si la radiactividad se explotaba como combustible mundial. Russell murió en 1963 y Lao en 1988."
+      }
+     ]
+    },
+    {
+     "titulo": "Comprobaciones de diciembre de 2026",
+     "cuando": null,
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026 en la edición inglesa: Russell dijo haber vivido en mayo de 1921 una experiencia que describió en un texto de 1950 y a la que dio el nombre de «iluminación cósmica»; en 1926 registró una tabla periódica de los elementos en espiral; sus escritos científicos atrajeron poca atención de los científicos y defendió sus ideas en la prensa en 1930-1931. La página lleva avisos de exactitud discutida y de fuentes autoeditadas, no menciona los dos vórtices y no ofrece comprobación independiente."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Los dos vórtices y los dibujos de la experiencia solo constan en la tesis del propio autor; la página española sigue sin extracto que los respalde."
       }
      ]
     },
@@ -212464,6 +213388,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Craniosacral therapy",
       "url": "https://en.wikipedia.org/wiki/Craniosacral_therapy",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): William Garner Sutherland (relectura)",
+      "url": "https://en.wikipedia.org/wiki/William_Garner_Sutherland",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -212527,6 +213456,20 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "La terapia craneosacral se presenta como una medicina alternativa que usaría un tacto suave para percibir movimientos rítmicos de los huesos del cráneo que, según la evidencia científica, no existen, y para «ajustar» articulaciones inmóviles del cráneo con fin terapéutico. La enciclopedia la califica de pseudociencia y de charlatanería, basada en errores fundamentales sobre la anatomía y la fisiología del cráneo humano, y señala que la investigación médica no ha hallado pruebas significativas de que la terapia craneosacral o la osteopatía craneal aporten beneficio alguno a la salud; manipular los huesos del cráneo puede ser dañino, sobre todo en niños y bebés. La American Cancer Society recomienda no usarla en menores de dos años y advierte de que la evidencia disponible no respalda que ayude contra el cáncer ni contra otra enfermedad; en 2018 constaban al menos dos muertes por manipulación espinal con esta terapia.\n\nLos practicantes no logran identificar el supuesto pulso craneosacral y distintos practicantes dan resultados diferentes para el mismo paciente. La revisión sistemática de Edzard Ernst en octubre de 2012 concluyó que la idea de que la terapia produjera algo más que efectos inespecíficos no se basaba en ensayos rigurosos, y calificó de «lamentablemente pobre» la calidad de cinco de los seis ensayos revisados. Una revisión de 2019 halló indicios limitados de alivio hasta seis meses en dolor crónico, pero la Oficina de Ciencia y Sociedad de la Universidad McGill la impugnó por la baja calidad metodológica de los estudios. Ernst escribió que en 2005 una fundación del entonces príncipe Carlos incluyó la terapia craneosacral en un folleto de terapias alternativas populares, pero admitía que carecía de regulación, de un programa de formación definido y de supervisión profesional."
+      }
+     ]
+    },
+    {
+     "titulo": "Comprobaciones de diciembre de 2026",
+     "cuando": null,
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026 en la edición inglesa: Sutherland llamó «respiración primaria» al movimiento rítmico que decía notar en el cráneo y lo aplicó a todos los tejidos; no aparece «Aliento de Vida». Se ha conjeturado que tomó ideas de la traducción inglesa de 1882 de los escritos de Swedenborg sobre el cerebro, apoyándose en un artículo de 2009; es conjetura. La página no cita estudios que respalden la osteopatía craneal y lleva un aviso de falta de citas."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "El respaldo científico de la terapia no consta en la fuente leída; «Aliento de Vida» queda sin respaldo."
       }
      ]
     },
@@ -213366,6 +214309,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Adolfo Suárez",
       "url": "https://es.wikipedia.org/wiki/Adolfo_Suárez",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "JTA: Arafat's visit to Spain draws protest from Jewish organizations (17-9-1979)",
+      "url": "https://www.jta.org/archive/arafats-visit-to-spain-draws-protest-from-jewish-organizations",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -213417,6 +214365,10 @@ window.CRONO = {
       {
        "nivel": "tesis",
        "texto": "Una lectura incluye esa invitación entre los gestos que Estados Unidos no perdonó a Suárez."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Fecha comprobada el 20-12-2026 en una fuente de la época: la agencia JTA, en un despacho del 17 de septiembre de 1979, cuenta que Arafat salió de España «ayer» (16 de septiembre) tras una visita de 48 horas, invitado oficialmente por el Gobierno, y que se reunió con el presidente Adolfo Suárez y con el ministro de Exteriores Marcelino Oreja. El despacho llama a esa reunión la primera vez que un jefe de Estado o de Gobierno de Europa occidental lo recibía; no menciona honores de jefe de Estado. Por tanto la visita fue en septiembre de 1979 y el «1981» de la Wikipedia en español es un error de fecha; los honores de jefe de Estado solo constan en esa Wikipedia."
       }
      ]
     },
@@ -215742,6 +216694,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Thomas McKeown (physician)",
       "url": "https://en.wikipedia.org/wiki/Thomas_McKeown_(physician)",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Armstrong y otros (1999): Control of infectious diseases (PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10458535/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -215822,6 +216779,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "Las fuentes leídas no permiten comprobar las cifras del 91 % al 98 % para la mortalidad y, por separado, para la incidencia de las infecciosas antes de la vacunación masiva, ni los informes de Estados Unidos, Reino Unido, Alemania y el Instituto de Salud Carlos III que se citan como respaldo. Tampoco ofrecen datos sobre un aumento exponencial posterior de las enfermedades crónicas y autoinmunes. Sí está documentado que buena parte de la caída de la mortalidad infecciosa precedió a vacunas y antibióticos y que la medicina curativa explica poco; no lo está que las vacunas fueran inútiles: las fuentes las consideran útiles para contener enfermedades ya poco frecuentes y les atribuyen, con la penicilina, un papel en la caída de la mortalidad por viruela y sepsis. La tesis de McKeown sigue discutida: se le critica haber minimizado la higiene y la sanidad pública, y su énfasis en la nutrición no excluye, según Deaton, el control directo de las enfermedades. Cuánto pesó cada factor depende del país y del periodo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Contraste hoy con fuentes abiertas: el trabajo de Armstrong y colaboradores (JAMA, 1999) confirma 797 muertes por infecciosas por 100.000 en 1900 y 36 en 1980, con la caída más rápida entre 1938 y 1952 (un 8,2 % anual, la era de los antibióticos). Con esas dos cifras la caída total es de un 95,5 % en ochenta años (cálculo de Nexus), y con las de la tuberculosis (365 a 33,1) es del 91 %; pero ambos periodos incluyen la era de antibióticos y vacunas, así que el rango 91–98 % no mide lo ocurrido «antes de las vacunas». Una revisión de los CDC da una tasa de tuberculosis de 46 por 100.000 en 1940, antes de los antibióticos, ya muy por debajo de la de 1861; y un análisis de ciudades estadounidenses halla una caída gradual y constante de 1900 a 1930 que se acelera después. Los informes oficiales de Reino Unido y Alemania y el del Instituto de Salud Carlos III siguen sin localizarse."
       }
      ]
     }
@@ -223956,6 +224917,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Sun",
       "url": "https://en.wikipedia.org/wiki/Sun",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Patente US1947267: soldadura con hidrógeno atómico",
+      "url": "https://patentimages.storage.googleapis.com/4b/7a/0c/db3a9a691d7e4f/US1947267.pdf",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -224046,7 +225012,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Las fuentes leídas no confirman que la recombinación del hidrógeno atómico rinda más energía que la empleada en disociarlo: el artículo sobre la soldadura describe que el átomo absorbe calor del arco y lo libera al recombinarse, sin hablar de rendimiento superior, y ninguna fuente consultada menciona el factor de 900 veces. Tampoco hay en lo leído respaldo a las patentes de Kanarev, a la transmutación de elementos, a la descontaminación de residuos nucleares ni a las mejoras de salud; son afirmaciones que la ficha atribuye a algunos autores. El artículo sobre el hidrógeno naciente en inglés considera el concepto desacreditado en química orgánica, aunque sí se invoca la formación de hidrógeno atómico en química inorgánica y ciencias de la corrosión. Sobre el Sol, el artículo consultado atribuye su energía a la fusión nuclear del hidrógeno en helio, no a su disociación molecular. No se sabe, con lo leído, cuánta de la aplicación industrial de la limpieza de motores o de la reducción del consumo de combustible está documentada."
+       "texto": "Las fuentes leídas no confirman que la recombinación del hidrógeno atómico rinda más energía que la empleada en disociarlo: el artículo sobre la soldadura describe que el átomo absorbe calor del arco y lo libera al recombinarse, sin hablar de rendimiento superior, y ninguna fuente consultada menciona el factor de 900 veces. Una búsqueda abierta tampoco lo recoge, y por conservación de la energía la recombinación libera lo que costó disociar (unos 436 kJ por mol de H₂ en condiciones normales; una patente de la época cita unos 42 000 cal por gramo de hidrógeno a alta temperatura), de modo que un rendimiento superior al aporte no es compatible con la termodinámica; las aplicaciones «extraoficiales» (combustible, residuos nucleares, salud) no figuran en ninguna fuente abierta consultada. Tampoco hay en lo leído respaldo a las patentes de Kanarev, a la transmutación de elementos, a la descontaminación de residuos nucleares ni a las mejoras de salud; son afirmaciones que la ficha atribuye a algunos autores. El artículo sobre el hidrógeno naciente en inglés considera el concepto desacreditado en química orgánica, aunque sí se invoca la formación de hidrógeno atómico en química inorgánica y ciencias de la corrosión. Sobre el Sol, el artículo consultado atribuye su energía a la fusión nuclear del hidrógeno en helio, no a su disociación molecular. No se sabe, con lo leído, cuánta de la aplicación industrial de la limpieza de motores o de la reducción del consumo de combustible está documentada."
       }
      ]
     }
@@ -224908,6 +225874,16 @@ window.CRONO = {
       "titulo": "RationalWiki: Thomas E. Bearden (resume sus tesis)",
       "url": "https://kiwix.lema.org/rationalwiki_en_all_maxi_2021-03/A/Thomas_E._Bearden",
       "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Resumen afín sobre las tesis de Bearden (studfile.net)",
+      "url": "https://studfile.net/preview/21523401/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "arXiv 1601.08223: cuantización de campos sin masa y ecuaciones de Maxwell generalizadas",
+      "url": "https://arxiv.org/pdf/1601.08223",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -224990,6 +225966,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "Ninguna de las fuentes leídas hoy describe un aparato concreto que haya producido más energía de la que recibe ni una medición independiente que lo confirme; los artículos de Wikipedia consultados no mencionan a Bearden, a Heaviside ni a Lorentz en relación con esta propuesta, y no se ha leído hoy la fuente que la ficha cita sobre Bearden. El artículo sobre la energía del punto cero recoge propuestas teóricas de extracción de energía de un solo baño térmico sin contradecir expresamente las leyes de la termodinámica, pero no presenta ningún dispositivo validado."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado hoy con fuentes abiertas: un resumen afín a Bearden atribuye a Heaviside (no a Lorentz) el recorte de las ecuaciones de Maxwell que habría dejado fuera una parte escalar, y vincula esa parte con una posible unificación de gravedad y electromagnetismo; el mismo texto admite que su idea de onda longitudinal es discutida. Un artículo técnico de 2016 sostiene que las ondas escalares no existen en una electrodinámica con corrientes conservadas y que las soluciones longitudinales de Maxwell solo aparecen si se violan las condiciones de divergencia (por ejemplo con carga presente). No se halló ninguna medición independiente de un generador de ese tipo. La mención a Lorentz de la ficha parece venir de la condición de Lorenz y no se pudo confirmar tal cual."
       }
      ]
     }
@@ -231789,6 +232769,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Neuron doctrine",
       "url": "https://en.wikipedia.org/wiki/Neuron_doctrine",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikiquote (es): Santiago Ramón y Cajal",
+      "url": "https://es.wikiquote.org/wiki/Santiago_Ram%C3%B3n_y_Cajal",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Reglas y consejos sobre investigación científica",
+      "url": "https://es.wikipedia.org/wiki/Reglas_y_consejos_sobre_investigaci%C3%B3n_cient%C3%ADfica",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -231862,6 +232852,10 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "No se ha localizado la obra original de la frase sobre el cerebro y la voluntad que suele atribuirse a Cajal."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Comprobado el 20-12-2026: Wikiquote en español recoge la frase («todo hombre puede ser, si se lo propone, escultor de su propio cerebro...») entre las citas de Cajal, pero sin indicar la obra, y el artículo de Wikipedia sobre «Reglas y consejos sobre investigación científica» no la reproduce. La atribución a Cajal está difundida; la obra original sigue sin localizarse en una fuente abierta."
       }
      ]
     }
