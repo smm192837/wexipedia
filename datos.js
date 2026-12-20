@@ -4595,6 +4595,14 @@ window.CRONO = {
      "referencia": "Canal «Saliendo De La Caverna».",
      "resumen": "Pit sostiene que el sistema de partidos se diseñó desde fuera: CIA y socialdemocracia alemana levantaron el PSOE de González en Suresnes, Alianza Popular nació como derecha atlantista y las élites del franquismo cambiaron política por negocios.",
      "estado": "procesada"
+    },
+    {
+     "id": "gladio-en-espana-4-saliendo-caverna",
+     "titulo": "GLADIO en España: Adolfo Suárez, héroe trágico y mártir de la transición (parte 4)",
+     "tipo": "video",
+     "referencia": "Canal «Saliendo De La Caverna».",
+     "resumen": "Pit sostiene que EE. UU. y la corona eligieron a Suárez como figura de transición y que, al resistirse a la OTAN y querer una política propia, su partido, el ejército y los poderes fácticos lo echaron.",
+     "estado": "procesada"
     }
    ]
   },
@@ -45051,6 +45059,77 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "dimision-de-adolfo-suarez-1981",
+   "tipo": "hecho",
+   "titulo": "La dimisión de Adolfo Suárez (1981)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1981,
+    "texto": "29 de enero de 1981",
+    "fuente": "oficial"
+   },
+   "resumen": "Suárez anuncia por televisión que deja la presidencia del Gobierno y la de UCD.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-4-saliendo-caverna",
+     "ubicacion": "línea 77",
+     "url": null,
+     "contradice": [],
+     "resumen": "Pit recoge el testimonio de Alberto Recarte: en 1980 el vicepresidente Fernando Abril Martorell le planteó relevar a Suárez."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-4-saliendo-caverna",
+     "ubicacion": "línea 53",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, dimitió acorralado por el ejército, la corona, la banca, la Iglesia, su propio partido y EE. UU., sobre todo por resistirse a la OTAN."
+    }
+   ],
+   "oficial": {
+    "resumen": "El 29 de enero de 1981 Adolfo Suárez anunció en un mensaje televisado su dimisión como presidente del Gobierno y de UCD. Los historiadores la relacionan con las luchas internas de su partido y el desgaste acumulado. Le sucedió Leopoldo Calvo-Sotelo, cuya investidura interrumpió el golpe del 23 de febrero.",
+    "fuentes": [
+     {
+      "titulo": "El Debate: la dimisión de Adolfo Suárez",
+      "url": "https://www.eldebate.com/espana/20260703/dignidad-adolfo-suarez-dimision_435345.html",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Universidad Carlos III (OCW): del triunfo de UCD en 1979 al 23-F",
+      "url": "https://ocw.uc3m.es/pluginfile.php/7471/mod_page/content/22/T6-4-1_Del-triunfo-UCD-1979-al-23F.pdf",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "adolfo-suarez",
+     "nota": "Quien dimite."
+    },
+    {
+     "id": "golpe-del-23-f-1981",
+     "nota": "Semanas después."
+    },
+    {
+     "id": "leopoldo-calvo-sotelo",
+     "nota": "Le sucede."
+    },
+    {
+     "id": "union-de-centro-democratico",
+     "nota": "Su partido, dividido."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
+  },
+  {
    "id": "din-i-ilahi-1582",
    "tipo": "hecho",
    "titulo": "El Din-i Ilahi de Akbar (1582)",
@@ -59245,6 +59324,22 @@ window.CRONO = {
      "url": null,
      "contradice": [],
      "resumen": "Según Pit, fue una operación encubierta en la que participaron personas ligadas a la CIA."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-4-saliendo-caverna",
+     "ubicacion": "línea 53",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit (parte 4), se hizo para quitar de en medio a Suárez, no para volver a la dictadura, y con implicación de la CIA."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-4-saliendo-caverna",
+     "ubicacion": "línea 81",
+     "url": null,
+     "contradice": [],
+     "resumen": "Recoge, según el libro de Emilio Contreras, que Armada pidió al director de la Seguridad del Estado, Francisco Laína, sumar a Policía y Guardia Civil a una solución militar, y que este se negó."
     }
    ],
    "oficial": {
@@ -72058,6 +72153,85 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "ingreso-de-espana-en-la-otan-1982",
+   "tipo": "hecho",
+   "titulo": "España ingresa en la OTAN (1982)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1982,
+    "texto": "30 de mayo de 1982",
+    "fuente": "oficial"
+   },
+   "resumen": "España pasa a ser el miembro número dieciséis de la Alianza Atlántica.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-4-saliendo-caverna",
+     "ubicacion": "línea 53",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, se llegó a amenazar al gobierno de Suárez con arrebatarle Canarias si España no entraba."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-4-saliendo-caverna",
+     "ubicacion": "línea 55",
+     "url": null,
+     "contradice": [],
+     "resumen": "Sostiene que el gobierno de Calvo-Sotelo lo presentó como útil para Palestina, Gibraltar y la economía, argumentos que considera falsos, y que se hizo sin referéndum."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-4-saliendo-caverna",
+     "ubicacion": "línea 81",
+     "url": null,
+     "contradice": [],
+     "resumen": "Recuerda que, según Marcelino Oreja, Suárez veía precipitado el ingreso por sus efectos con los países árabes."
+    }
+   ],
+   "oficial": {
+    "resumen": "El 30 de mayo de 1982, con el Gobierno de Leopoldo Calvo-Sotelo, España pasó a ser el decimosexto miembro de la OTAN, sin entrar en su estructura militar integrada y sin referéndum previo. En 1986 un referéndum aprobó la permanencia.",
+    "fuentes": [
+     {
+      "titulo": "Ministerio de Asuntos Exteriores: España en la OTAN",
+      "url": "https://www.exteriores.gob.es/RepresentacionesPermanentes/otan/es/Organismo/paginas/espa%C3%B1a-en-la-OTAN.aspx",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Real Instituto Elcano: 40 años de España en la OTAN",
+      "url": "https://www.realinstitutoelcano.org/especiales/40-anyos-de-espana-en-la-otan/",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "leopoldo-calvo-sotelo",
+     "nota": "Presidía el Gobierno."
+    },
+    {
+     "id": "adolfo-suarez",
+     "nota": "No impulsó el ingreso."
+    },
+    {
+     "id": "otan-1949",
+     "nota": "La alianza."
+    },
+    {
+     "id": "referendum-otan-1986",
+     "nota": "La permanencia se votó en 1986."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
+  },
+  {
    "id": "inquisicion-espanola",
    "tipo": "hecho",
    "titulo": "Inquisición española",
@@ -77464,7 +77638,24 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Ley con la que las Cortes franquistas abrieron paso a la democracia.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-4-saliendo-caverna",
+     "ubicacion": "línea 35",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, las Cortes aprobaron su propio desmontaje en parte por chantajes, sobornos y el peso de EE. UU., con información reunida por el SECED y la CIA."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-4-saliendo-caverna",
+     "ubicacion": "línea 53",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, la reforma fue más una transacción que una transición: las grandes familias del franquismo no perdieron poder ni dinero."
+    }
+   ],
    "oficial": {
     "resumen": "Ley 1/1977, de 4 de enero, impulsada por el presidente Adolfo Suárez, que permitió desmontar jurídicamente las estructuras de la dictadura de Franco. Las Cortes franquistas la aprobaron el 18 de noviembre de 1976 (425 de 531 procuradores) y el referéndum del 15 de diciembre la respaldó con el 94,17 % de los votos y una participación del 77 %. Fue la última ley fundamental.",
     "fuentes": [
@@ -77496,7 +77687,6 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
-   "solo_oficial": true,
    "detalle": [
     {
      "titulo": "Qué queda abierto",
@@ -88796,6 +88986,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=1835s",
      "contradice": [],
      "resumen": "Recuerda que en 1990 Calvo-Sotelo dijo que bajo Franco Gladio era el gobierno y que el ministro Serra negó que España hubiera formado parte tras una investigación que encargó al propio CESID."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-4-saliendo-caverna",
+     "ubicacion": "línea 53",
+     "url": null,
+     "contradice": [],
+     "resumen": "Pit recoge que, según el general italiano Fausto Fortunato, Francia y EE. UU. apoyaron entre 1971 y 1974 la entrada de España en la red e Italia se opuso."
     }
    ],
    "oficial": {
@@ -93929,6 +94127,14 @@ window.CRONO = {
      "url": null,
      "contradice": [],
      "resumen": "Según Pit, el PCE siguió en los últimos años del franquismo una evolución muy trazada, hasta desobedecer a Moscú."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-4-saliendo-caverna",
+     "ubicacion": "línea 79",
+     "url": null,
+     "contradice": [],
+     "resumen": "Pit recoge que, según Andrés Cassinello, entonces jefe del SECED, los ministros militares sabían de antemano que el PCE iba a ser legalizado."
     }
    ],
    "oficial": {
@@ -109378,6 +109584,14 @@ window.CRONO = {
      "url": null,
      "contradice": [],
      "resumen": "Según Pit, sus agentes escoltaron a Felipe González hasta el congreso de Suresnes."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-4-saliendo-caverna",
+     "ubicacion": "línea 21",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit (parte 4), este servicio filtró a los candidatos para presidir el gobierno de la Transición."
     }
    ],
    "oficial": {
@@ -113521,6 +113735,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=2640s",
      "contradice": [],
      "resumen": "Sostiene, con el testimonio de Marco Pozzan, que Delle Chiaie y los suyos provocaron el choque para que no se culpara a la policía."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-4-saliendo-caverna",
+     "ubicacion": "línea 53",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit (parte 4), es la principal prueba de la mano de Gladio en España y de su conexión con la Triple A."
     }
    ],
    "oficial": {
@@ -120234,6 +120456,66 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "union-de-centro-democratico",
+   "tipo": "hecho",
+   "titulo": "Unión de Centro Democrático (UCD)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1977,
+    "hasta": 1983,
+    "texto": "1977 – 1983",
+    "fuente": "oficial"
+   },
+   "resumen": "Coalición y luego partido de Adolfo Suárez, que gobernó España de 1977 a 1982.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-4-saliendo-caverna",
+     "ubicacion": "línea 53",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, EE. UU. y Alemania querían dos partidos en turno y no un centro mayoritario como el que Suárez quiso mantener."
+    }
+   ],
+   "oficial": {
+    "resumen": "UCD fue una coalición, después partido, creada en 1977 y encabezada por Adolfo Suárez, que reunió familias políticas diversas. Ganó las elecciones de 1977 (165 diputados) y 1979 (168), sin llegar a la mayoría absoluta de 176. Tras la dimisión de Suárez se descompuso y se disolvió después de las elecciones de 1982.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Unión de Centro Democrático (España)",
+      "url": "https://es.wikipedia.org/wiki/Uni%C3%B3n_de_Centro_Democr%C3%A1tico_%28Espa%C3%B1a%29",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Región de Murcia (datos del Ministerio del Interior): escaños en elecciones generales",
+      "url": "https://econet.carm.es/inicio/-/crem/sicrem/PU14/pdf/sec55.pdf",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "adolfo-suarez",
+     "nota": "Su líder."
+    },
+    {
+     "id": "leopoldo-calvo-sotelo",
+     "nota": "Gobernó con ella en 1981-1982."
+    },
+    {
+     "id": "elecciones-generales-1977",
+     "nota": "Las ganó."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
   },
   {
    "id": "union-de-rusia-1318",
@@ -127531,6 +127813,22 @@ window.CRONO = {
      "url": null,
      "contradice": [],
      "resumen": "Según Pit, en el plan de la Transición tenía fecha de caducidad, pero el apoyo popular a UCD no estaba previsto."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-4-saliendo-caverna",
+     "ubicacion": "línea 9",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, el rey y EE. UU. le eligieron como figura con buena imagen y en apariencia manejable para una transición influida por la CIA."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-4-saliendo-caverna",
+     "ubicacion": "línea 53",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, hizo una política exterior soberanista (no alineados, Arafat, sin reconocer a Israel) que no gustaba al rey ni a EE. UU."
     }
    ],
    "oficial": {
@@ -135067,6 +135365,66 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "carlos-arias-navarro",
+   "tipo": "persona",
+   "titulo": "Carlos Arias Navarro",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1908,
+    "hasta": 1989,
+    "texto": "11-12-1908 – 27-11-1989",
+    "fuente": "oficial"
+   },
+   "resumen": "Último presidente del Gobierno de Franco y primero de la monarquía.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-4-saliendo-caverna",
+     "ubicacion": "línea 41",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, EE. UU. y su entorno español alimentaron una campaña para apartarlo y abrir paso a Suárez."
+    }
+   ],
+   "oficial": {
+    "resumen": "Carlos Arias Navarro (Madrid, 1908 – 1989), fiscal y notario, fue director general de Seguridad, alcalde de Madrid y ministro de la Gobernación. Presidió el Gobierno de España desde el final de 1973 hasta julio de 1976, cuando dimitió; le sucedió Adolfo Suárez.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Carlos Arias Navarro",
+      "url": "https://es.wikipedia.org/wiki/Carlos_Arias_Navarro",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "BOE, 2-7-1976: cese del presidente del Gobierno",
+      "url": "https://www.boe.es/boe/dias/1976/07/02/pdfs/A12948-12948.pdf",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "adolfo-suarez",
+     "nota": "Le sucedió."
+    },
+    {
+     "id": "juan-carlos-i",
+     "nota": "Primer presidente de su reinado."
+    },
+    {
+     "id": "dictadura-franquista",
+     "nota": "Último presidente del régimen."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
+  },
+  {
    "id": "carlos-borbon-dos-sicilias",
    "tipo": "persona",
    "titulo": "Carlos de Borbón-Dos Sicilias",
@@ -135877,6 +136235,62 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "carmen-diez-de-rivera",
+   "tipo": "persona",
+   "titulo": "Carmen Díez de Rivera",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1942,
+    "hasta": 1999,
+    "texto": "29-8-1942 – 29-11-1999",
+    "fuente": "oficial"
+   },
+   "resumen": "Jefa de gabinete de Adolfo Suárez en 1976-1977 y después eurodiputada.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-4-saliendo-caverna",
+     "ubicacion": "línea 69",
+     "url": null,
+     "contradice": [],
+     "resumen": "Pit, siguiendo el libro de Emilio Contreras, la presenta como la primera en traicionar a Suárez: habría pasado información a la oposición y a la prensa hasta que él la apartó."
+    }
+   ],
+   "oficial": {
+    "resumen": "Carmen Díez de Rivera (Madrid, 1942 – 1999) dirigió el gabinete del presidente Adolfo Suárez entre 1976 y 1977, con un papel en la apertura política. Fue diputada del Parlamento Europeo de 1987 a 1999.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Carmen Díez de Rivera",
+      "url": "https://es.wikipedia.org/wiki/Carmen_D%C3%ADez_de_Rivera",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Demócrata: «Desorden en la Moncloa», su paso por el gabinete de Suárez",
+      "url": "https://www.democrata.es/politica/carmen-diez-rivera-jefa-gabinete-suarez-cincuenta-anos/",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "adolfo-suarez",
+     "nota": "Fue su jefa de gabinete."
+    },
+    {
+     "id": "juan-carlos-i",
+     "nota": "Era amiga personal."
+    }
+   ],
+   "estado": "aprobado",
    "vista": "politica"
   },
   {
@@ -143577,6 +143991,62 @@ window.CRONO = {
     }
    ],
    "naturaleza": "ideales-sociales",
+   "vista": "politica"
+  },
+  {
+   "id": "fernando-herrero-tejedor",
+   "tipo": "persona",
+   "titulo": "Fernando Herrero Tejedor",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1920,
+    "hasta": 1975,
+    "texto": "30-8-1920 – 12-6-1975",
+    "fuente": "oficial"
+   },
+   "resumen": "Fiscal y ministro del final del franquismo, valedor de Adolfo Suárez.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-4-saliendo-caverna",
+     "ubicacion": "línea 25",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, aupó a Suárez y lo tenía como sucesor; recoge rumores, sin pruebas, de que su muerte en 1975 no fue un accidente."
+    }
+   ],
+   "oficial": {
+    "resumen": "Fernando Herrero Tejedor (Castellón, 1920 – Adanero, 1975) fue fiscal del Tribunal Supremo de 1965 a 1975 y ministro secretario general del Movimiento en 1975. Murió en un accidente de tráfico el 12 de junio de 1975.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Fernando Herrero Tejedor",
+      "url": "https://es.wikipedia.org/wiki/Fernando_Herrero_Tejedor",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DB~e): Fernando Herrero Tejedor",
+      "url": "https://dbe.rah.es/biografias/11959/fernando-herrero-tejedor",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "adolfo-suarez",
+     "nota": "Fue su valedor."
+    },
+    {
+     "id": "juan-carlos-i",
+     "nota": "Apoyó su candidatura, según Pit."
+    }
+   ],
+   "estado": "aprobado",
    "vista": "politica"
   },
   {
@@ -159659,6 +160129,14 @@ window.CRONO = {
      "url": null,
      "contradice": [],
      "resumen": "Según Pit, los medios cerraron el paso a toda derecha que no fuera monárquica: el rey era la piedra angular del sistema."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-4-saliendo-caverna",
+     "ubicacion": "línea 41",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit (parte 4), el rey declaró a Newsweek que Arias era un desastre, parte de la campaña para relevarlo."
     }
    ],
    "oficial": {
@@ -163185,6 +163663,70 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "leopoldo-calvo-sotelo",
+   "tipo": "persona",
+   "titulo": "Leopoldo Calvo-Sotelo",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1926,
+    "hasta": 2008,
+    "texto": "14-4-1926 – 3-5-2008",
+    "fuente": "oficial"
+   },
+   "resumen": "Presidente del Gobierno de 1981 a 1982; con él España entró en la OTAN.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-4-saliendo-caverna",
+     "ubicacion": "línea 53",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, fue la pieza de recambio cuando Suárez se negó a apartarse."
+    }
+   ],
+   "oficial": {
+    "resumen": "Leopoldo Calvo-Sotelo (Madrid, 1926 – Pozuelo de Alarcón, 2008), ingeniero de caminos y político de UCD, presidió el Gobierno de España de febrero de 1981 a diciembre de 1982. Durante su mandato España ingresó en la OTAN.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Leopoldo Calvo-Sotelo",
+      "url": "https://es.wikipedia.org/wiki/Leopoldo_Calvo-Sotelo",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "La Moncloa: biografía de Leopoldo Calvo-Sotelo",
+      "url": "https://www.lamoncloa.gob.es/presidente/presidentes/paginas/calvosotelo_bio.aspx",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "adolfo-suarez",
+     "nota": "Le sucedió."
+    },
+    {
+     "id": "golpe-del-23-f-1981",
+     "nota": "El golpe interrumpió su investidura."
+    },
+    {
+     "id": "ingreso-de-espana-en-la-otan-1982",
+     "nota": "Lo llevó a cabo."
+    },
+    {
+     "id": "union-de-centro-democratico",
+     "nota": "Su partido."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
+  },
+  {
    "id": "leopoldo-i-habsburgo",
    "tipo": "persona",
    "titulo": "Leopoldo I de Habsburgo",
@@ -166100,6 +166642,14 @@ window.CRONO = {
      "url": null,
      "contradice": [],
      "resumen": "Según Pit, Alianza Popular se creó para servir a los intereses del aparato de inteligencia de EE. UU."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-4-saliendo-caverna",
+     "ubicacion": "línea 27",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit (parte 4), quiso presidir el gobierno, pero EE. UU. no se fiaba de él y le pesaron los sucesos de Vitoria y Montejurra."
     }
    ],
    "oficial": {
@@ -184384,6 +184934,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=HuhndZUq20Q&t=6997s",
      "resumen": "Según el autor, Skorzeny entrenó a voluntarios árabes y palestinos, entre ellos Arafat.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-4-saliendo-caverna",
+     "ubicacion": "línea 53",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, la invitación de Suárez a Arafat fue uno de los gestos que EE. UU. no le perdonó."
     }
    ],
    "oficial": {
