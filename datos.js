@@ -22734,66 +22734,6 @@ window.CRONO = {
    "vista": "politica"
   },
   {
-   "id": "carlomagno-rey-de-los-francos-768",
-   "tipo": "hecho",
-   "titulo": "Carlomagno, rey de los francos (768)",
-   "carril": "politica-economia",
-   "temas": [],
-   "fecha": {
-    "desde": 768,
-    "fuente": "oficial"
-   },
-   "resumen": "Tras la muerte de Pipino el Breve (24-9-768), Carlomagno fue investido rey en Noyon el 9-10-768 y compartió el reino con su hermano Carlomán.",
-   "segun": [],
-   "oficial": {
-    "resumen": "Pipino el Breve murió el 24 de septiembre de 768 y el reino franco se dividió entre sus hijos Carlomagno y Carlomán. El 9 de octubre, tras el funeral, Carlomagno fue investido rey en Noyon y Carlomán en Soissons. Carlomagno recibió las regiones exteriores del reino (Neustria, el oeste de Aquitania y el norte de Austrasia). Reinaron juntos hasta la muerte de Carlomán el 5-12-771.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia (es): Carlomagno",
-      "url": "https://es.wikipedia.org/wiki/Carlomagno",
-      "consultado": "2026-11-24"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "carlomagno",
-     "nota": "Hito de su vida."
-    },
-    {
-     "id": "coronacion-carlomagno-800",
-     "nota": "Hito anterior a la coronación imperial."
-    }
-   ],
-   "estado": "aprobado",
-   "solo_oficial": true,
-   "detalle": [
-    {
-     "titulo": "Quién era y cómo accedió al trono",
-     "nivel": "hecho",
-     "texto": "Carlomagno fue el primogénito de Pipino el Breve (rey desde 751 y muerto el 24 de septiembre de 768) y de Bertrada de Laon. Casi todo lo que se sabe de su vida procede de su biógrafo Eginardo y de su *Vita Karoli Magni*. Tras morir su padre, según la tradición franca, el reino se dividió entre él y su hermano Carlomán: Carlos recibió las regiones exteriores y costeras (Neustria, el oeste de Aquitania y el norte de Austrasia) y Carlomán las interiores (sur de Austrasia, Septimania, este de Aquitania, Borgoña, Provenza y Suabia, junto a Italia). El 9 de octubre, tras el funeral, los dos hermanos fueron coronados por los nobles y ungidos por los obispos: Carlos en Noyon y Carlomán en Soissons."
-    },
-    {
-     "titulo": "El reinado compartido (768-771)",
-     "nivel": "hecho",
-     "texto": "El primer acontecimiento fue el levantamiento de aquitanos y gascones en 769. Carlomán se negó a participar y volvió a Borgoña, y Carlos marchó hacia Burdeos, estableció campamento en Fronsac y obtuvo la entrega del cabecilla Hunaldo por el duque de Gascuña, Lupo II; los francos sometieron Aquitania por completo. Con su madre mediando, los hermanos mantuvieron una relación tibia. En 770 Carlos firmó un tratado con el duque Tasilón III de Baviera y se casó con una hija del rey lombardo Desiderio (hoy llamada Desiderata) para rodear a su hermano de aliados, pese a la oposición inicial del papa Esteban III. Un año después la repudió y se casó con Hildegarda, una sueva de trece años; Desiderio, furioso, habría pactado con Carlomán, pero este murió el 5 de diciembre de 771 y su viuda Gerberga huyó con sus hijos a la corte lombarda. Carlos quedó como único rey."
-    },
-    {
-     "titulo": "Carlos y sus hijos",
-     "nivel": "hecho",
-     "texto": "Durante el primer periodo de paz (780-782) Carlos nombró reyes subordinados a sus hijos menores, ungidos por el papa en 781: Carlomán tomó la Corona de Hierro y el nombre de Pipino como rey de Italia, y Luis fue rey de Aquitania. Los criaron en las costumbres de sus reinos, pero el poder siguió en manos de su padre; en 792 desterró a Pipino el Jorobado por una revuelta. Con sus hijas hizo algo muy discutido: las mantuvo en casa y no les permitió casarse, probablemente para evitar ramas rivales, como la de Tasilón de Baviera, aunque toleró sus relaciones y honró a los hijos que tuvieron; Luis las desterró a conventos al morir su padre."
-    },
-    {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La ficha no tiene autores registrados. La fuente es un artículo de una enciclopedia abierta que se apoya sobre todo en el cronista Eginardo, escrito en la corte del propio Carlomagno, y en historiadores posteriores; las cifras de la época (ejércitos, deportados, muertos) son estimaciones de esa fuente, no datos comprobados con otra. No he leído las secciones del artículo sobre su nacimiento, nombres, aspecto o familia ni los matrimonios y concubinatos. Siguiendo la regla de seguir el dinero y el poder, queda abierto cómo se repartieron entre la nobleza franca las tierras y el botín de las conquistas, y qué peso tenían en la elección de Carlos las familias aristocráticas y la Iglesia. No consta aquí y queda como tema abierto, no como dato."
-    }
-   ],
-   "naturaleza": "gobiernos",
-   "vista": "politica"
-  },
-  {
    "id": "carta-del-atlantico-1941",
    "tipo": "hecho",
    "titulo": "La Carta del Atlántico (1941)",
@@ -32750,6 +32690,30 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=3953s",
      "resumen": "Según Iru Landucci, la orden convenció a la humanidad de que la Tierra es una esfera que gira, sin instrumentos que lo probasen en la época.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "origen-jesuita-riqueza-rothschild",
+     "ubicacion": "línea 1",
+     "url": "https://www.youtube.com/watch?v=G5krK3-SyEs",
+     "resumen": "Explica que la expulsión se debió a su explotación económica y a su interferencia política, con ejemplos de Chile.",
+     "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "origen-jesuita-riqueza-rothschild",
+     "ubicacion": "línea 1",
+     "url": "https://www.youtube.com/watch?v=G5krK3-SyEs",
+     "resumen": "Dice que desde 1750 hubo conflictos y que en 1767 los expulsaron Portugal, Francia, Dos Sicilias, Malta, Parma, España y Austria.",
+     "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "1:11:57–1:15:22; 1:20:46–1:22:04",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Según Pit, que cita a John Robinson (Pruebas de una conspiración): tras la expulsión, los jesuitas se reciclaron con Prusia y Rusia e infiltraron la masonería francesa a través de los Illuminati (1776-1789). Guerra lo sostiene, con la duda de si fue «definitivo» o coyuntural.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -32808,6 +32772,26 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Compañía de Jesús",
       "url": "https://es.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_de_Jes%C3%BAs",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia: Suppression of the Society of Jesus",
+      "url": "https://en.wikipedia.org/wiki/Suppression_of_the_Society_of_Jesus",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Britannica: Jesuit",
+      "url": "https://www.britannica.com/topic/Jesuit",
+      "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Biblioteca Virtual Miguel de Cervantes: La expulsión de los jesuitas de España (1767)",
+      "url": "https://www.cervantesvirtual.com/portales/expulsion_jesuitas/expulsion_espana/",
+      "consultado": "2026-11-20"
+     },
+     {
+      "titulo": "Wikipedia: Expulsión de los jesuitas de España de 1767",
+      "url": "https://es.wikipedia.org/wiki/Expulsi%C3%B3n_de_los_jesuitas_de_Espa%C3%B1a_de_1767",
+      "consultado": "2026-12-19"
      }
     ]
    },
@@ -32847,6 +32831,14 @@ window.CRONO = {
     {
      "id": "pablo-iii",
      "nota": "(propuesta del cronista)"
+    },
+    {
+     "id": "supresion-jesuitas-1773",
+     "nota": "Desenlace."
+    },
+    {
+     "id": "reducciones-jesuitas",
+     "nota": "Causa, según el autor."
     }
    ],
    "estado": "borrador",
@@ -32930,17 +32922,82 @@ window.CRONO = {
      ]
     },
     {
+     "titulo": "Expulsión de los jesuitas (1767): Antecedentes: una orden rica y molesta",
+     "cuando": "1750 – 1764",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A mediados del siglo XVIII la Compañía de Jesús tenía fama en Europa de maniobrar en política y de prosperar en lo económico, y varios monarcas la veían como una injerencia extranjera. El jansenismo y la Ilustración habían dejado anticuados sus métodos educativos y su idea del Estado; según Antonio Domínguez Ortiz, una monarquía cada vez más laica y absoluta pasó a verlos como competidores molestos.\n\nLos choques empezaron con disputas comerciales y territoriales en Portugal (1750), Francia (1755) y Nápoles y Sicilia. Pombal, ministro de José I, los implicó en el atentado contra el rey de 1758 (caso Távora), secuestró sus bienes en enero de 1759 y deportó a unos mil a los Estados Pontificios. En Francia el Parlamento de París los condenó en 1762 tras una gran quiebra, y Luis XV disolvió la orden en noviembre de 1764."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores atribuyen la caída de la orden a su explotación económica y a su intromisión política, con ejemplos tomados de Chile, y datan los conflictos desde 1750."
+      }
+     ]
+    },
+    {
+     "titulo": "Expulsión de los jesuitas (1767): El motín de Esquilache y la pesquisa",
+     "cuando": "1766 – enero de 1767",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1766 estalló en Madrid el motín de Esquilache. El detonante fue un decreto que prohibía capas largas y sombreros de ala ancha, pero el fondo era el alza del pan tras malas cosechas y la liberalización del grano de 1765. Hubo cuarenta muertos y la revuelta se extendió a Zaragoza, Elche, Guipúzcoa y otros lugares.\n\nEl fiscal del Consejo de Castilla, Pedro Rodríguez de Campomanes, antijesuita declarado, abrió una pesquisa secreta sobre los instigadores. Según Domínguez Ortiz reunió correo violado, delaciones y chismes, material «de tan sospechoso origen y tan escasa fuerza probatoria» que solo podía acusar a individuos aislados. En enero de 1767 su dictamen culpó a los jesuitas de querer cambiar la forma de gobierno."
+      }
+     ]
+    },
+    {
+     "titulo": "Expulsión de los jesuitas (1767): La expulsión",
+     "cuando": "enero – abril de 1767",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Un consejo extraordinario formado por el conde de Aranda dio la acusación por probada y propuso la expulsión de España y las Indias. Una junta presidida por el duque de Alba, con los secretarios Grimaldi, Muniain, Múzquiz y Roda, la ratificó y aconsejó al rey no explicar los motivos: Carlos III invocó razones que reservaba «en su real ánimo». Aranda preparó la operación en secreto durante marzo y las casas se cerraron a principios de abril.\n\nSalieron 2.641 jesuitas de España y 2.630 de las Indias. Fueron llevados primero a Córcega, entonces genovesa; cuando la isla pasó a Francia en 1768, el papa Clemente XIII tuvo que admitirlos en los Estados Pontificios. Después el rey consultó a los 56 obispos españoles: seis desaprobaron, cinco no contestaron y el resto aprobó. En Nápoles, Tanucci los expulsó en noviembre sin acusación ni juicio."
+      }
+     ]
+    },
+    {
+     "titulo": "Expulsión de los jesuitas (1767): Seguir el dinero: las temporalidades",
+     "cuando": "1767 – 1773",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El secreto servía también para que no vendieran bienes. Sus «temporalidades» se confiscaron: las fincas rústicas se subastaron, los templos pasaron a los obispos y los colegios se convirtieron en seminarios, se cedieron a otras órdenes o siguieron enseñando, como el Colegio Imperial de Madrid. Con la venta de parte de esos bienes el rey pagó a los expulsos una pensión exigua. En México sus grandes haciendas se subastaron en beneficio del Tesoro y de los criollos que las compraron; muchas familias criollas lo vivieron como un acto despótico.\n\nLa Wikipedia inglesa encuadra la expulsión en las reformas borbónicas, que buscaban más control y más ingresos para la Corona. Apoderarse del patrimonio de la orden beneficiaba a los gobiernos, pero el historiador Charles Gibson advierte que no se sabe cuánto pesó como motivo."
+      }
+     ]
+    },
+    {
+     "titulo": "Expulsión de los jesuitas (1767): Qué vino después: supresión y supervivencia",
+     "cuando": "1767 – 1815",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Siguieron Malta y Parma, cuya presión llevó a todas las cortes borbónicas a exigir al papa la disolución. Clemente XIV suprimió la Compañía con el breve Dominus ac Redemptor (21 de julio de 1773). La orden no desapareció: Federico II de Prusia no permitió publicar el breve y Catalina II de Rusia autorizó un nuevo noviciado. Austria y Hungría la suprimieron en 1782. Pío VII la restableció el 7 de agosto de 1814 y Fernando VII permitió su regreso a España en 1815.\n\nHoy se descartan tanto la lectura liberal del triunfo de las luces sobre el fanatismo como la conservadora de Menéndez Pelayo sobre una conspiración de jansenistas y filósofos: el dictamen de Campomanes muestra que no fue un problema religioso."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene, apoyándose en un libro de John Robison de 1797, que tras la expulsión los jesuitas se reorganizaron con Prusia y Rusia y se infiltraron en la masonería francesa a través de los Illuminati entre 1776 y 1789; incluso entre quienes lo defienden se duda de si fue algo pasajero o duradero. Algunos autores presentan además las expulsiones como simultáneas en 1767 en Portugal, Francia, las Dos Sicilias, Malta, Parma, España y Austria."
+      }
+     ]
+    },
+    {
      "titulo": "Lo que queda abierto",
      "partes": [
       {
        "nivel": "hipotesis",
        "texto": "Lo comprobado es la red educativa, la obediencia al general y al papa, la influencia política y las expulsiones, que explican parte de su fama. Ninguna fuente leída respalda que dirija estados, bancos, servicios secretos o revoluciones, que haya emitido dinero (la banca veneciana es anterior a ella) ni que los Farnese o Venecia controlaran a Loyola. La frase de la espada no aparece en las obras de su supuesto autor."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Las expulsiones fueron escalonadas: Portugal en 1759, Francia en 1764, España y Nápoles en 1767, Parma y Malta después y Austria en 1782. La culpa de los jesuitas en los motines no se probó, y no se sabe cuánto pesó la codicia de sus bienes frente a la razón política. La supervivencia en Prusia y Rusia está documentada; su paso a la masonería y a los Illuminati no aparece en ninguna fuente leída."
       }
      ]
     }
    ],
    "pais": [
     "espana"
+   ],
+   "alias": [
+    "expulsion-jesuitas-1767"
    ],
    "naturaleza": "logias",
    "vista": "religion"
@@ -35599,142 +35656,6 @@ window.CRONO = {
     ]
    },
    "vista": "ciencia"
-  },
-  {
-   "id": "conjura-de-venecia-1618",
-   "tipo": "hecho",
-   "titulo": "Conjura de Venecia (1618)",
-   "carril": "politica-economia",
-   "naturaleza": "conflictos-belicos",
-   "temas": [
-    "religion"
-   ],
-   "pais": [
-    "espana"
-   ],
-   "fecha": {
-    "desde": 1618,
-    "fuente": "autor"
-   },
-   "resumen": "Episodio de 1618 en que Venecia denunció un complot contra la República atribuido al embajador español, marqués de Bedmar, y al virrey de Nápoles, duque de Osuna, con el gobernador de Milán, marqués de Villafranca. En junio el Consejo de los Diez mandó quemar en efigie a Osuna y a Quevedo. Los historiadores discuten si hubo un complot real o si fue una construcción política veneciana.",
-   "segun": [
-    {
-     "autor": "pit-saliendo-de-la-caverna",
-     "obra": "conjura-veneciana-monarquia-hispanica",
-     "ubicacion": "1:05:11–1:10:10",
-     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
-     "resumen": "Según Pit, que cita a la filóloga André Mansau (cartas de Sarpi y documentos del Palacio Ducal): la «conjura» habría sido una trama de los servicios secretos venecianos, un montaje de falsa bandera, para expulsar de su mar a las flotas española, genovesa y francesa. Pit también lee una frase atribuida a Sarpi sobre redactar un relato «verdadero y completo» y publicar las cartas de los rebeldes.",
-     "contradice": []
-    },
-    {
-     "autor": "jorge-guerra",
-     "obra": "conjura-veneciana-monarquia-hispanica",
-     "ubicacion": "1:10:32–1:11:57",
-     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
-     "resumen": "Tesis del autor: confirma lo expuesto por Pit («está en las cartas de Sarpi»); Venecia ganaba tiempo para preparar la guerra de los Treinta Años y España no sabía que detrás estaba el capital anglovenciano.",
-     "contradice": []
-    }
-   ],
-   "conexiones": [
-    {
-     "id": "paolo-sarpi",
-     "nota": "Sus cartas son la fuente que citan Pit y Guerra."
-    },
-    {
-     "id": "guerra-treinta-anos",
-     "nota": "Según Guerra, la conjura fue un paso previo de la guerra."
-    },
-    {
-     "id": "ruptura-venecia-1607",
-     "nota": "Contexto del enfrentamiento Venecia-Roma-España."
-    },
-    {
-     "id": "felipe-iii",
-     "nota": "Reinado en que ocurre."
-    }
-   ],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "La versión veneciana, que debe mucho a Paolo Sarpi, atribuye el complot a Osuna, Villafranca y Bedmar; Osuna y Quevedo siempre lo negaron. No está confirmado que la conjuración existiera: algunos historiadores sostienen que existió solo en la mente de los senadores venecianos, como pretexto para forzar la salida de Bedmar. Hay dudas incluso sobre la presencia de Quevedo en Venecia en 1618.",
-    "fuentes": [
-     {
-      "titulo": "El Debate: Quevedo y la conjuración del duque de Osuna",
-      "url": "https://www.eldebate.com/historia/20221125/quevedo-conjuracion-duque-osuna_71378.html",
-      "consultado": "2026-12-18"
-     },
-     {
-      "titulo": "Wikipedia: Bedmar Conspiracy",
-      "url": "https://en.wikipedia.org/wiki/Bedmar_Conspiracy",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Real Academia de la Historia (DBE): Pedro Téllez Girón",
-      "url": "https://dbe.rah.es/biografias/8570/pedro-tellez-giron",
-      "consultado": "2026-12-18"
-     },
-     {
-      "titulo": "Wikipedia (es): Conjuración de Venecia",
-      "url": "https://es.wikipedia.org/wiki/Conjuraci%C3%B3n_de_Venecia",
-      "consultado": "2026-12-19"
-     }
-    ]
-   },
-   "detalle": [
-    {
-     "titulo": "Antecedentes: Venecia contra los Habsburgo",
-     "cuando": "1607 – 1617",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Tras el entredicho papal contra Venecia, levantado en 1607, siguieron años tensos. Los uscocos de Senj, piratas apoyados por la Austria de los Habsburgo, hostigaban el control veneciano del Adriático. La campaña veneciana de 1615 contra ellos llevó a la guerra con Austria, apoyada por España; en la disputa por Monferrato Venecia se alineó con Francia y Saboya. Su comercio en Levante sufría la competencia inglesa y holandesa, y desde 1615 contrataba barcos ingleses y holandeses para la guerra. La guerra de los uscocos terminó con el Tratado de Madrid de 1617, poco después de que la flota del virrey de Nápoles venciera a la veneciana en Ragusa."
-      }
-     ]
-    },
-    {
-     "titulo": "Qué pasó en mayo de 1618",
-     "cuando": "18 – 19 de mayo de 1618",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El 18 de mayo de 1618 un joven hugonote, Balthasar Juven, denunció un complot. Según la versión veneciana, el virrey de Nápoles (duque de Osuna, asistido por Quevedo), el gobernador de Milán (marqués de Villafranca) y el embajador español (marqués de Bedmar) habían usado a mercenarios franceses en Venecia para infiltrar soldados de paisano, sobornar a mercenarios holandeses y abrir paso a un desembarco de la flota napolitana en el Lido, con toma del Palacio Ducal y del Arsenal.\n\nEl Consejo de los Diez actuó enseguida: Jacques Pierre fue arrojado al mar en un saco y Nicolas Regnault y los hermanos Desbouleaux, ahorcados en la Piazzetta; la cifra de ejecutados se ha estimado en unos trescientos. Hubo un intento de asalto popular a la embajada española y Quevedo, según la tradición, huyó disfrazado de mendigo. Osuna y Bedmar quedaron impunes, pero fueron apartados de sus cargos. Ocurrió el día después de la elección del dux Antonio Priuli, que negociaba la paz con Austria."
-      }
-     ]
-    },
-    {
-     "titulo": "Quién salió ganando",
-     "cuando": "1618 – 1648",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Venecia consiguió la salida de los cargos españoles que consideraba hostiles. Las fuentes españolas acusan a las autoridades venecianas de haber manipulado el caso para comprometerlos. La versión oficial veneciana se debe en buena parte a Paolo Sarpi, que publicó anónimamente un relato que atribuía la conjura a Osuna. Después las relaciones entre ambos estados fueron más cordiales; España se implicó en la guerra de los Treinta Años (1618-1648), en la que Venecia ocupaba una posición clave junto al Camino Español y la Valtelina. El episodio pasó a la propaganda antiespañola."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sostiene, apoyándose en una filóloga que estudió las cartas de Sarpi y documentos del Palacio Ducal, que la conjura fue un montaje de falsa bandera de los servicios secretos venecianos para expulsar del Adriático a las flotas española, genovesa y francesa; se cita una frase atribuida a Sarpi sobre escribir un relato «verdadero y completo» y publicar las cartas de los rebeldes. Otro autor coincide y añade que Venecia ganaba tiempo para preparar la guerra de los Treinta Años y que España no sabía que detrás estaba el capital anglo-veneciano."
-      }
-     ]
-    },
-    {
-     "titulo": "Qué dicen los historiadores",
-     "cuando": "1674 – siglo XX",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El relato más difundido es el de Saint-Réal (1674), muy cuestionado como historiador, que inspiró la tragedia Venice Preserv'd de Otway (1682) y obras posteriores hasta Simone Weil. Garrett Mattingly (1956) aceptó la conjura como un fracaso no autorizado por Felipe III. Alessandro Luzio (1918), con los archivos de los Gonzaga, negó la acción conjunta de Bedmar, Osuna y Villafranca y vio el relato veneciano inflado por el miedo. Giorgio Spini halló en archivos españoles que Bedmar y Osuna habían hablado de un golpe, pero sus planes no coincidían con las confesiones. Hugh Trevor-Roper concluyó que no se sabe si fue un plan real o una fantasía de la época."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "No se sabe si hubo complot. Ninguna fuente leída hoy confirma una operación de falsa bandera ni la intervención de capital inglés; tampoco que Venecia buscara con ello preparar la guerra de los Treinta Años. Las fuentes leídas hoy no tratan la quema en efigie de Osuna y Quevedo ni aclaran si Quevedo estaba en Venecia."
-      }
-     ]
-    }
-   ],
-   "vista": "politica"
   },
   {
    "id": "conquista-britanica-de-egipto-1882",
@@ -49922,6 +49843,31 @@ window.CRONO = {
      "resumen": "Según el autor: azpilcueta relata que profesores de Salamanca debatieron ante Carlos V sobre la licitud de matar al rey.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "documental-paolo-sarpi",
+     "ubicacion": "min. 20:46",
+     "url": "https://www.youtube.com/watch?v=UDWUUrEbiYc&t=1246s",
+     "resumen": "Según el autor, Azpilcueta, «amigo de Sarpi», fue el mayor economista salmantino.",
+     "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "documental-paolo-sarpi",
+     "ubicacion": "min. 52:09",
+     "url": "https://www.youtube.com/watch?v=UDWUUrEbiYc&t=3129s",
+     "resumen": "Según el autor, Azpilcueta protegió a Sarpi de la curia y defendió que era lícito cambiar dinero con beneficio.",
+     "contradice": []
+    },
+    {
+     "autor": "javier-torrox",
+     "obra": "tiranicidio-pura-virtud",
+     "ubicacion": "40:40",
+     "url": null,
+     "resumen": "Según el autor: el Comentario resolutorio de usuras de Azpilcueta es la obra fundacional del capitalismo y Adam Smith repite sus tesis.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -49951,10 +49897,32 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Martín de Azpilcueta",
       "url": "https://es.wikipedia.org/wiki/Mart%C3%ADn_de_Azpilcueta",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Real Academia de la Historia",
+      "url": "https://dbe.rah.es/biografias/7368/martin-de-azpilcueta",
+      "consultado": "2026-11-04"
+     },
+     {
+      "titulo": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mart%C3%ADn_de_Azpilcueta",
+      "consultado": "2026-11-04"
+     },
+     {
+      "titulo": "Wikipedia: Martín de Azpilcueta",
+      "url": "https://es.wikipedia.org/wiki/Martín_de_Azpilcueta",
+      "consultado": "2026-11-20"
      }
     ]
    },
-   "citas": [],
+   "citas": [
+    {
+     "resumen": "Carlos V oyó en Salamanca debatir si era lícito dar muerte al rey",
+     "atribuida_a": "Martín de Azpilcueta",
+     "verificacion": "dudosa",
+     "fuente": "La biografía consultada dice que el emperador le oyó disertar sobre el origen democrático del poder, no sobre matar al rey"
+    }
+   ],
    "conexiones": [
     {
      "id": "francisco-de-vitoria",
@@ -49979,6 +49947,10 @@ window.CRONO = {
     {
      "id": "leyes-nuevas-1542",
      "nota": "El debate sobre los indígenas."
+    },
+    {
+     "id": "paolo-sarpi",
+     "nota": ""
     }
    ],
    "estado": "aprobado",
@@ -50050,14 +50022,73 @@ window.CRONO = {
      ]
     },
     {
+     "titulo": "Martín de Azpilcueta: Quién fue",
+     "cuando": "1492 – 1524",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Martín de Azpilcueta y Jaureguízar, el «Doctor Navarro», nació en Barásoain (Reino de Navarra) el 13 de diciembre de 1492, en una familia noble agramontesa de origen baztanés. Era primo segundo de la madre de san Francisco Javier.\n\nEstudió Artes, Filosofía y Teología en Alcalá (1509-1516) y Derecho Canónico en Toulouse, donde obtuvo la cátedra de Cánones en 1518, con 26 años; enseñó también en Cahors. Ordenado sacerdote, volvió a Navarra en 1523 y tomó en Roncesvalles el hábito de canónigo regular de san Agustín."
+      }
+     ]
+    },
+    {
+     "titulo": "Martín de Azpilcueta: Salamanca y Coímbra",
+     "cuando": "1524 – 1555",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1524 pasó a Salamanca, donde tuvo que doctorarse de nuevo y fue catedrático catorce años. Carlos V le ofreció una plaza en el Consejo Real de Navarra y una canonjía en Pamplona, que rehusó. El emperador le oyó una vez disertar sobre el origen democrático del poder. Entre sus discípulos estuvo Diego de Covarrubias.\n\nEn 1538, por orden del emperador, se trasladó a la nueva Universidad de Coímbra: Juan III de Portugal le dio la cátedra de Prima de Cánones y una renta de 850 ducados anuales. Fue consejero, confesor y consultor de la Inquisición, rechazó un obispado y se jubiló en 1554."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que, según el propio Azpilcueta, profesores de Salamanca debatieron ante Carlos V si era lícito matar al rey. La biografía consultada solo habla de una disertación sobre el origen democrático del poder, de modo que esa versión no coincide con la oficial."
+      }
+     ]
+    },
+    {
+     "titulo": "Martín de Azpilcueta: El dinero y la usura",
+     "cuando": "1556",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1556 publicó en Salamanca el «Comentario resolutorio de usuras», junto al «Manual de confesores y penitentes». Estudió los efectos de la llegada de metales preciosos de América y es tenido por el primer formulador de la teoría cuantitativa del dinero: el poder de compra del dinero varía de un país a otro según abunden o escaseen los metales. Sostuvo que toda mercancía se encarece cuando la demanda es fuerte y la oferta escasa, y que el dinero es una mercancía más, cuyo préstamo se paga con interés.\n\nEn lo político defendió la supremacía del poder popular frente al absolutismo, el derecho de gentes, la separación entre papado y reyes, y se opuso a la tortura judicial y a los abusos de la conquista de América."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores lo presentan como el mayor economista de la escuela salmantina y subrayan que defendió la licitud de cambiar dinero con beneficio. Una lectura va más allá: el «Comentario resolutorio de usuras» sería la obra fundacional del capitalismo, y Adam Smith habría repetido sus ideas. Esto último no aparece en las fuentes oficiales leídas."
+      }
+     ]
+    },
+    {
+     "titulo": "Martín de Azpilcueta: La defensa de Carranza y Roma",
+     "cuando": "1561 – 1586",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1561 fue nombrado defensor de Bartolomé de Carranza, arzobispo de Toledo, encarcelado por la Inquisición en 1559. Cuando el proceso pasó a Roma en 1567 lo siguió y allí vivió sus últimos diecinueve años. Gregorio XIII dictó sentencia en 1576: Carranza quedó como «vehementemente sospechoso» de herejía y murió días después.\n\nEn Roma fue consultor de la Penitenciaría a propuesta de Pío V y Carlos Borromeo, y le consultaron Gregorio XIII y Sixto V. Fue propuesto dos veces para cardenal, pero Felipe II lo impidió a través de su embajador. Murió en Roma el 21 de junio de 1586, con 93 años; sus obras completas se publicaron en Venecia en 1598."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que fue amigo de Paolo Sarpi y que lo protegió frente a la curia romana."
+      }
+     ]
+    },
+    {
      "titulo": "Lo que queda abierto",
      "partes": [
       {
        "nivel": "hipotesis",
        "texto": "Ninguna fuente leída dice quién financió la escuela ni menciona banqueros. La amistad entre Azpilcueta y Sarpi, la protección ante la curia y la cadena de influencias hasta 1789 o el Banco de Ámsterdam siguen sin comprobar."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída menciona a Sarpi: la amistad y la protección quedan sin comprobar. Tampoco se ha comprobado la filiación directa entre sus tesis y las de Adam Smith, ni el supuesto debate sobre el tiranicidio ante Carlos V."
       }
      ]
     }
+   ],
+   "alias": [
+    "martin-de-azpilcueta"
    ],
    "naturaleza": "ideales-sociales",
    "vista": "politica"
@@ -53879,154 +53910,6 @@ window.CRONO = {
     }
    ],
    "vista": "politica"
-  },
-  {
-   "id": "expulsion-jesuitas-1767",
-   "tipo": "hecho",
-   "titulo": "Expulsión de los jesuitas (1767)",
-   "carril": "religion",
-   "temas": [],
-   "pais": [
-    "espana"
-   ],
-   "fecha": {
-    "desde": 1767
-   },
-   "resumen": "Los jesuitas fueron expulsados de Portugal (1759), Francia (1764) y de España y sus dominios por Carlos III: el decreto lo dictaminó el fiscal Campomanes y lo aprobó el Consejo el 29-1-1767, el rey lo ratificó el 20-2 y se ejecutó el 2-4-1767, en secreto.",
-   "segun": [
-    {
-     "autor": "jorge-guerra",
-     "obra": "origen-jesuita-riqueza-rothschild",
-     "ubicacion": "línea 1",
-     "url": "https://www.youtube.com/watch?v=G5krK3-SyEs",
-     "resumen": "Explica que la expulsión se debió a su explotación económica y a su interferencia política, con ejemplos de Chile.",
-     "contradice": []
-    },
-    {
-     "autor": "jorge-guerra",
-     "obra": "origen-jesuita-riqueza-rothschild",
-     "ubicacion": "línea 1",
-     "url": "https://www.youtube.com/watch?v=G5krK3-SyEs",
-     "resumen": "Dice que desde 1750 hubo conflictos y que en 1767 los expulsaron Portugal, Francia, Dos Sicilias, Malta, Parma, España y Austria.",
-     "contradice": []
-    },
-    {
-     "autor": "pit-saliendo-de-la-caverna",
-     "obra": "conjura-veneciana-monarquia-hispanica",
-     "ubicacion": "1:11:57–1:15:22; 1:20:46–1:22:04",
-     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
-     "resumen": "Según Pit, que cita a John Robinson (Pruebas de una conspiración): tras la expulsión, los jesuitas se reciclaron con Prusia y Rusia e infiltraron la masonería francesa a través de los Illuminati (1776-1789). Guerra lo sostiene, con la duda de si fue «definitivo» o coyuntural.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Los jesuitas fueron expulsados de Portugal (1759), Francia (1764) y de España y sus dominios por Carlos III: el decreto lo dictaminó el fiscal Campomanes y lo aprobó el Consejo el 29-1-1767, el rey lo ratificó el 20-2 y se ejecutó el 2-4-1767, en secreto. Los motivos del decreto no se precisan («gravísimas causas»); el Gobierno los acusó de instigar los motines de 1766, acusación no probada. Salieron 2.641 jesuitas de España y 2.630 de las Indias; Austria actuó en 1782 con la supresión de sus casas.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Suppression of the Society of Jesus",
-      "url": "https://en.wikipedia.org/wiki/Suppression_of_the_Society_of_Jesus",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Britannica: Jesuit",
-      "url": "https://www.britannica.com/topic/Jesuit",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "Biblioteca Virtual Miguel de Cervantes: La expulsión de los jesuitas de España (1767)",
-      "url": "https://www.cervantesvirtual.com/portales/expulsion_jesuitas/expulsion_espana/",
-      "consultado": "2026-11-20"
-     },
-     {
-      "titulo": "Wikipedia: Expulsión de los jesuitas de España de 1767",
-      "url": "https://es.wikipedia.org/wiki/Expulsi%C3%B3n_de_los_jesuitas_de_Espa%C3%B1a_de_1767",
-      "consultado": "2026-12-19"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "supresion-jesuitas-1773",
-     "nota": "Desenlace."
-    },
-    {
-     "id": "reducciones-jesuitas",
-     "nota": "Causa, según el autor."
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "Antecedentes: una orden rica y molesta",
-     "cuando": "1750 – 1764",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "A mediados del siglo XVIII la Compañía de Jesús tenía fama en Europa de maniobrar en política y de prosperar en lo económico, y varios monarcas la veían como una injerencia extranjera. El jansenismo y la Ilustración habían dejado anticuados sus métodos educativos y su idea del Estado; según Antonio Domínguez Ortiz, una monarquía cada vez más laica y absoluta pasó a verlos como competidores molestos.\n\nLos choques empezaron con disputas comerciales y territoriales en Portugal (1750), Francia (1755) y Nápoles y Sicilia. Pombal, ministro de José I, los implicó en el atentado contra el rey de 1758 (caso Távora), secuestró sus bienes en enero de 1759 y deportó a unos mil a los Estados Pontificios. En Francia el Parlamento de París los condenó en 1762 tras una gran quiebra, y Luis XV disolvió la orden en noviembre de 1764."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Algunos autores atribuyen la caída de la orden a su explotación económica y a su intromisión política, con ejemplos tomados de Chile, y datan los conflictos desde 1750."
-      }
-     ]
-    },
-    {
-     "titulo": "El motín de Esquilache y la pesquisa",
-     "cuando": "1766 – enero de 1767",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En 1766 estalló en Madrid el motín de Esquilache. El detonante fue un decreto que prohibía capas largas y sombreros de ala ancha, pero el fondo era el alza del pan tras malas cosechas y la liberalización del grano de 1765. Hubo cuarenta muertos y la revuelta se extendió a Zaragoza, Elche, Guipúzcoa y otros lugares.\n\nEl fiscal del Consejo de Castilla, Pedro Rodríguez de Campomanes, antijesuita declarado, abrió una pesquisa secreta sobre los instigadores. Según Domínguez Ortiz reunió correo violado, delaciones y chismes, material «de tan sospechoso origen y tan escasa fuerza probatoria» que solo podía acusar a individuos aislados. En enero de 1767 su dictamen culpó a los jesuitas de querer cambiar la forma de gobierno."
-      }
-     ]
-    },
-    {
-     "titulo": "La expulsión",
-     "cuando": "enero – abril de 1767",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Un consejo extraordinario formado por el conde de Aranda dio la acusación por probada y propuso la expulsión de España y las Indias. Una junta presidida por el duque de Alba, con los secretarios Grimaldi, Muniain, Múzquiz y Roda, la ratificó y aconsejó al rey no explicar los motivos: Carlos III invocó razones que reservaba «en su real ánimo». Aranda preparó la operación en secreto durante marzo y las casas se cerraron a principios de abril.\n\nSalieron 2.641 jesuitas de España y 2.630 de las Indias. Fueron llevados primero a Córcega, entonces genovesa; cuando la isla pasó a Francia en 1768, el papa Clemente XIII tuvo que admitirlos en los Estados Pontificios. Después el rey consultó a los 56 obispos españoles: seis desaprobaron, cinco no contestaron y el resto aprobó. En Nápoles, Tanucci los expulsó en noviembre sin acusación ni juicio."
-      }
-     ]
-    },
-    {
-     "titulo": "Seguir el dinero: las temporalidades",
-     "cuando": "1767 – 1773",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El secreto servía también para que no vendieran bienes. Sus «temporalidades» se confiscaron: las fincas rústicas se subastaron, los templos pasaron a los obispos y los colegios se convirtieron en seminarios, se cedieron a otras órdenes o siguieron enseñando, como el Colegio Imperial de Madrid. Con la venta de parte de esos bienes el rey pagó a los expulsos una pensión exigua. En México sus grandes haciendas se subastaron en beneficio del Tesoro y de los criollos que las compraron; muchas familias criollas lo vivieron como un acto despótico.\n\nLa Wikipedia inglesa encuadra la expulsión en las reformas borbónicas, que buscaban más control y más ingresos para la Corona. Apoderarse del patrimonio de la orden beneficiaba a los gobiernos, pero el historiador Charles Gibson advierte que no se sabe cuánto pesó como motivo."
-      }
-     ]
-    },
-    {
-     "titulo": "Qué vino después: supresión y supervivencia",
-     "cuando": "1767 – 1815",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Siguieron Malta y Parma, cuya presión llevó a todas las cortes borbónicas a exigir al papa la disolución. Clemente XIV suprimió la Compañía con el breve Dominus ac Redemptor (21 de julio de 1773). La orden no desapareció: Federico II de Prusia no permitió publicar el breve y Catalina II de Rusia autorizó un nuevo noviciado. Austria y Hungría la suprimieron en 1782. Pío VII la restableció el 7 de agosto de 1814 y Fernando VII permitió su regreso a España en 1815.\n\nHoy se descartan tanto la lectura liberal del triunfo de las luces sobre el fanatismo como la conservadora de Menéndez Pelayo sobre una conspiración de jansenistas y filósofos: el dictamen de Campomanes muestra que no fue un problema religioso."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sostiene, apoyándose en un libro de John Robison de 1797, que tras la expulsión los jesuitas se reorganizaron con Prusia y Rusia y se infiltraron en la masonería francesa a través de los Illuminati entre 1776 y 1789; incluso entre quienes lo defienden se duda de si fue algo pasajero o duradero. Algunos autores presentan además las expulsiones como simultáneas en 1767 en Portugal, Francia, las Dos Sicilias, Malta, Parma, España y Austria."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "Las expulsiones fueron escalonadas: Portugal en 1759, Francia en 1764, España y Nápoles en 1767, Parma y Malta después y Austria en 1782. La culpa de los jesuitas en los motines no se probó, y no se sabe cuánto pesó la codicia de sus bienes frente a la razón política. La supervivencia en Prusia y Rusia está documentada; su paso a la masonería y a los Illuminati no aparece en ninguna fuente leída."
-      }
-     ]
-    }
-   ],
-   "naturaleza": "logias",
-   "vista": "religion"
   },
   {
    "id": "expulsion-jesuitas-rusia-1820",
@@ -65040,6 +64923,22 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
      "resumen": "Según Pit: la guerra desgastó y endeudó a católicos y protestantes con los bancos; pregunta si Venecia la provocó usando a los jesuitas.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "1:05:11–1:10:10",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Según Pit, que cita a la filóloga André Mansau (cartas de Sarpi y documentos del Palacio Ducal): la «conjura» habría sido una trama de los servicios secretos venecianos, un montaje de falsa bandera, para expulsar de su mar a las flotas española, genovesa y francesa. Pit también lee una frase atribuida a Sarpi sobre redactar un relato «verdadero y completo» y publicar las cartas de los rebeldes.",
+     "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "1:10:32–1:11:57",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Tesis del autor: confirma lo expuesto por Pit («está en las cartas de Sarpi»); Venecia ganaba tiempo para preparar la guerra de los Treinta Años y España no sabía que detrás estaba el capital anglovenciano.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -65053,6 +64952,26 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Guerra de los Treinta Años",
       "url": "https://es.wikipedia.org/wiki/Guerra_de_los_Treinta_A%C3%B1os",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "El Debate: Quevedo y la conjuración del duque de Osuna",
+      "url": "https://www.eldebate.com/historia/20221125/quevedo-conjuracion-duque-osuna_71378.html",
+      "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia: Bedmar Conspiracy",
+      "url": "https://en.wikipedia.org/wiki/Bedmar_Conspiracy",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Real Academia de la Historia (DBE): Pedro Téllez Girón",
+      "url": "https://dbe.rah.es/biografias/8570/pedro-tellez-giron",
+      "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (es): Conjuración de Venecia",
+      "url": "https://es.wikipedia.org/wiki/Conjuraci%C3%B3n_de_Venecia",
       "consultado": "2026-12-19"
      }
     ]
@@ -65121,11 +65040,59 @@ window.CRONO = {
      ]
     },
     {
+     "titulo": "Conjura de Venecia (1618): Antecedentes: Venecia contra los Habsburgo",
+     "cuando": "1607 – 1617",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras el entredicho papal contra Venecia, levantado en 1607, siguieron años tensos. Los uscocos de Senj, piratas apoyados por la Austria de los Habsburgo, hostigaban el control veneciano del Adriático. La campaña veneciana de 1615 contra ellos llevó a la guerra con Austria, apoyada por España; en la disputa por Monferrato Venecia se alineó con Francia y Saboya. Su comercio en Levante sufría la competencia inglesa y holandesa, y desde 1615 contrataba barcos ingleses y holandeses para la guerra. La guerra de los uscocos terminó con el Tratado de Madrid de 1617, poco después de que la flota del virrey de Nápoles venciera a la veneciana en Ragusa."
+      }
+     ]
+    },
+    {
+     "titulo": "Conjura de Venecia (1618): Qué pasó en mayo de 1618",
+     "cuando": "18 – 19 de mayo de 1618",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 18 de mayo de 1618 un joven hugonote, Balthasar Juven, denunció un complot. Según la versión veneciana, el virrey de Nápoles (duque de Osuna, asistido por Quevedo), el gobernador de Milán (marqués de Villafranca) y el embajador español (marqués de Bedmar) habían usado a mercenarios franceses en Venecia para infiltrar soldados de paisano, sobornar a mercenarios holandeses y abrir paso a un desembarco de la flota napolitana en el Lido, con toma del Palacio Ducal y del Arsenal.\n\nEl Consejo de los Diez actuó enseguida: Jacques Pierre fue arrojado al mar en un saco y Nicolas Regnault y los hermanos Desbouleaux, ahorcados en la Piazzetta; la cifra de ejecutados se ha estimado en unos trescientos. Hubo un intento de asalto popular a la embajada española y Quevedo, según la tradición, huyó disfrazado de mendigo. Osuna y Bedmar quedaron impunes, pero fueron apartados de sus cargos. Ocurrió el día después de la elección del dux Antonio Priuli, que negociaba la paz con Austria."
+      }
+     ]
+    },
+    {
+     "titulo": "Conjura de Venecia (1618): Quién salió ganando",
+     "cuando": "1618 – 1648",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Venecia consiguió la salida de los cargos españoles que consideraba hostiles. Las fuentes españolas acusan a las autoridades venecianas de haber manipulado el caso para comprometerlos. La versión oficial veneciana se debe en buena parte a Paolo Sarpi, que publicó anónimamente un relato que atribuía la conjura a Osuna. Después las relaciones entre ambos estados fueron más cordiales; España se implicó en la guerra de los Treinta Años (1618-1648), en la que Venecia ocupaba una posición clave junto al Camino Español y la Valtelina. El episodio pasó a la propaganda antiespañola."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene, apoyándose en una filóloga que estudió las cartas de Sarpi y documentos del Palacio Ducal, que la conjura fue un montaje de falsa bandera de los servicios secretos venecianos para expulsar del Adriático a las flotas española, genovesa y francesa; se cita una frase atribuida a Sarpi sobre escribir un relato «verdadero y completo» y publicar las cartas de los rebeldes. Otro autor coincide y añade que Venecia ganaba tiempo para preparar la guerra de los Treinta Años y que España no sabía que detrás estaba el capital anglo-veneciano."
+      }
+     ]
+    },
+    {
+     "titulo": "Conjura de Venecia (1618): Qué dicen los historiadores",
+     "cuando": "1674 – siglo XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El relato más difundido es el de Saint-Réal (1674), muy cuestionado como historiador, que inspiró la tragedia Venice Preserv'd de Otway (1682) y obras posteriores hasta Simone Weil. Garrett Mattingly (1956) aceptó la conjura como un fracaso no autorizado por Felipe III. Alessandro Luzio (1918), con los archivos de los Gonzaga, negó la acción conjunta de Bedmar, Osuna y Villafranca y vio el relato veneciano inflado por el miedo. Giorgio Spini halló en archivos españoles que Bedmar y Osuna habían hablado de un golpe, pero sus planes no coincidían con las confesiones. Hugh Trevor-Roper concluyó que no se sabe si fue un plan real o una fantasía de la época."
+      }
+     ]
+    },
+    {
      "titulo": "Lo que queda abierto",
      "partes": [
       {
        "nivel": "hipotesis",
        "texto": "Ninguna fuente leída hoy atribuye un papel a Sarpi ni a Venecia en el origen de la guerra, ni documenta su financiación por bancos concretos. Las cifras de pérdida de población varían según la región y el autor. No se ha leído hoy la correspondencia de Sarpi."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe si hubo complot. Ninguna fuente leída hoy confirma una operación de falsa bandera ni la intervención de capital inglés; tampoco que Venecia buscara con ello preparar la guerra de los Treinta Años. Las fuentes leídas hoy no tratan la quema en efigie de Osuna y Quevedo ni aclaran si Quevedo estaba en Venecia."
       }
      ]
     }
@@ -65143,9 +65110,27 @@ window.CRONO = {
     {
      "id": "federico-v-palatinado",
      "nota": ""
+    },
+    {
+     "id": "paolo-sarpi",
+     "nota": "Sus cartas son la fuente que citan Pit y Guerra."
+    },
+    {
+     "id": "ruptura-venecia-1607",
+     "nota": "Contexto del enfrentamiento Venecia-Roma-España."
+    },
+    {
+     "id": "felipe-iii",
+     "nota": "Reinado en que ocurre."
     }
    ],
    "estado": "aprobado",
+   "pais": [
+    "espana"
+   ],
+   "alias": [
+    "conjura-de-venecia-1618"
+   ],
    "naturaleza": "conflictos-belicos",
    "vista": "politica"
   },
@@ -74718,43 +74703,6 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
-   "id": "justiniano-emperador-de-oriente",
-   "tipo": "hecho",
-   "titulo": "Justiniano intenta restaurar el Imperio",
-   "carril": "politica-economia",
-   "naturaleza": "gobiernos",
-   "temas": [],
-   "fecha": {
-    "desde": 527,
-    "texto": "527-565",
-    "fuente": "oficial",
-    "hasta": 565
-   },
-   "resumen": "Emperador de Oriente que quiso revivir la grandeza de Roma y reconquistó buena parte de los territorios perdidos de Occidente.",
-   "segun": [],
-   "oficial": {
-    "resumen": "Emperador de Oriente que quiso revivir la grandeza de Roma y reconquistó buena parte de los territorios perdidos de Occidente.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia (es): Justiniano I",
-      "url": "https://es.wikipedia.org/wiki/Justiniano_I",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "World History Encyclopedia: Justiniano intenta restaurar el Imperio",
-      "url": "https://www.worldhistory.org/Justinian_I/",
-      "consultado": "2026-12-20"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [],
-   "estado": "aprobado",
-   "solo_oficial": true,
-   "nueva": true,
-   "vista": "politica"
-  },
-  {
    "id": "juventudes-hitlerianas-1926",
    "tipo": "hecho",
    "titulo": "Juventudes Hitlerianas (1926)",
@@ -82747,7 +82695,7 @@ window.CRONO = {
      "nota": "Rey contra cuyo ministro estalló el motín."
     },
     {
-     "id": "expulsion-jesuitas-1767",
+     "id": "compania-de-jesus",
      "nota": "La pesquisa posterior culpó a los jesuitas."
     }
    ],
@@ -112580,7 +112528,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "expulsion-jesuitas-1767",
+     "id": "compania-de-jesus",
      "nota": "Antecedente."
     },
     {
@@ -132836,6 +132784,10 @@ window.CRONO = {
     {
      "id": "monarquias-carolingias",
      "nota": ""
+    },
+    {
+     "id": "coronacion-carlomagno-800",
+     "nota": "Hito anterior a la coronación imperial."
     }
    ],
    "estado": "aprobado",
@@ -132895,6 +132847,26 @@ window.CRONO = {
      ]
     },
     {
+     "titulo": "Carlomagno, rey de los francos (768): Quién era y cómo accedió al trono",
+     "nivel": "hecho",
+     "texto": "Carlomagno fue el primogénito de Pipino el Breve (rey desde 751 y muerto el 24 de septiembre de 768) y de Bertrada de Laon. Casi todo lo que se sabe de su vida procede de su biógrafo Eginardo y de su *Vita Karoli Magni*. Tras morir su padre, según la tradición franca, el reino se dividió entre él y su hermano Carlomán: Carlos recibió las regiones exteriores y costeras (Neustria, el oeste de Aquitania y el norte de Austrasia) y Carlomán las interiores (sur de Austrasia, Septimania, este de Aquitania, Borgoña, Provenza y Suabia, junto a Italia). El 9 de octubre, tras el funeral, los dos hermanos fueron coronados por los nobles y ungidos por los obispos: Carlos en Noyon y Carlomán en Soissons."
+    },
+    {
+     "titulo": "Carlomagno, rey de los francos (768): El reinado compartido (768-771)",
+     "nivel": "hecho",
+     "texto": "El primer acontecimiento fue el levantamiento de aquitanos y gascones en 769. Carlomán se negó a participar y volvió a Borgoña, y Carlos marchó hacia Burdeos, estableció campamento en Fronsac y obtuvo la entrega del cabecilla Hunaldo por el duque de Gascuña, Lupo II; los francos sometieron Aquitania por completo. Con su madre mediando, los hermanos mantuvieron una relación tibia. En 770 Carlos firmó un tratado con el duque Tasilón III de Baviera y se casó con una hija del rey lombardo Desiderio (hoy llamada Desiderata) para rodear a su hermano de aliados, pese a la oposición inicial del papa Esteban III. Un año después la repudió y se casó con Hildegarda, una sueva de trece años; Desiderio, furioso, habría pactado con Carlomán, pero este murió el 5 de diciembre de 771 y su viuda Gerberga huyó con sus hijos a la corte lombarda. Carlos quedó como único rey."
+    },
+    {
+     "titulo": "Carlomagno, rey de los francos (768): Carlos y sus hijos",
+     "nivel": "hecho",
+     "texto": "Durante el primer periodo de paz (780-782) Carlos nombró reyes subordinados a sus hijos menores, ungidos por el papa en 781: Carlomán tomó la Corona de Hierro y el nombre de Pipino como rey de Italia, y Luis fue rey de Aquitania. Los criaron en las costumbres de sus reinos, pero el poder siguió en manos de su padre; en 792 desterró a Pipino el Jorobado por una revuelta. Con sus hijas hizo algo muy discutido: las mantuvo en casa y no les permitió casarse, probablemente para evitar ramas rivales, como la de Tasilón de Baviera, aunque toleró sus relaciones y honró a los hijos que tuvieron; Luis las desterró a conventos al morir su padre."
+    },
+    {
+     "titulo": "Carlomagno, rey de los francos (768): Qué queda abierto",
+     "nivel": "hipotesis",
+     "texto": "La ficha no tiene autores registrados. La fuente es un artículo de una enciclopedia abierta que se apoya sobre todo en el cronista Eginardo, escrito en la corte del propio Carlomagno, y en historiadores posteriores; las cifras de la época (ejércitos, deportados, muertos) son estimaciones de esa fuente, no datos comprobados con otra. No he leído las secciones del artículo sobre su nacimiento, nombres, aspecto o familia ni los matrimonios y concubinatos. Siguiendo la regla de seguir el dinero y el poder, queda abierto cómo se repartieron entre la nobleza franca las tierras y el botín de las conquistas, y qué peso tenían en la elección de Carlos las familias aristocráticas y la Iglesia. No consta aquí y queda como tema abierto, no como dato."
+    },
+    {
      "titulo": "Lo que queda abierto",
      "partes": [
       {
@@ -132903,6 +132875,9 @@ window.CRONO = {
       }
      ]
     }
+   ],
+   "alias": [
+    "carlomagno-rey-de-los-francos-768"
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
@@ -133308,7 +133283,7 @@ window.CRONO = {
      "nota": "Motín contra su ministro."
     },
     {
-     "id": "expulsion-jesuitas-1767",
+     "id": "compania-de-jesus",
      "nota": "Expulsa a los jesuitas."
     },
     {
@@ -142724,7 +142699,7 @@ window.CRONO = {
    ],
    "conexiones": [
     {
-     "id": "conjura-de-venecia-1618",
+     "id": "guerra-treinta-anos",
      "nota": "Acusado de espía."
     },
     {
@@ -159507,6 +159482,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Justinian I",
       "url": "https://en.wikipedia.org/wiki/Justinian_I",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "World History Encyclopedia: Justiniano intenta restaurar el Imperio",
+      "url": "https://www.worldhistory.org/Justinian_I/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -159596,6 +159576,9 @@ window.CRONO = {
       }
      ]
     }
+   ],
+   "alias": [
+    "justiniano-emperador-de-oriente"
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
@@ -164638,7 +164621,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "expulsion-jesuitas-1767",
+     "id": "compania-de-jesus",
      "nota": "Episodio de la misma época."
     }
    ],
@@ -164758,169 +164741,6 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
-   "vista": "politica"
-  },
-  {
-   "id": "martin-de-azpilcueta",
-   "tipo": "persona",
-   "titulo": "Martín de Azpilcueta",
-   "carril": "politica-economia",
-   "temas": [
-    "religion"
-   ],
-   "fecha": {
-    "desde": 1492,
-    "hasta": 1586,
-    "fuente": "oficial"
-   },
-   "resumen": "Canonista y economista navarro de la Escuela de Salamanca.",
-   "segun": [
-    {
-     "autor": "jorge-guerra",
-     "obra": "documental-paolo-sarpi",
-     "ubicacion": "min. 20:46",
-     "url": "https://www.youtube.com/watch?v=UDWUUrEbiYc&t=1246s",
-     "resumen": "Según el autor, Azpilcueta, «amigo de Sarpi», fue el mayor economista salmantino.",
-     "contradice": []
-    },
-    {
-     "autor": "jorge-guerra",
-     "obra": "documental-paolo-sarpi",
-     "ubicacion": "min. 52:09",
-     "url": "https://www.youtube.com/watch?v=UDWUUrEbiYc&t=3129s",
-     "resumen": "Según el autor, Azpilcueta protegió a Sarpi de la curia y defendió que era lícito cambiar dinero con beneficio.",
-     "contradice": []
-    },
-    {
-     "autor": "javier-torrox",
-     "obra": "tiranicidio-pura-virtud",
-     "ubicacion": "40:40",
-     "url": null,
-     "resumen": "Según el autor: el Comentario resolutorio de usuras de Azpilcueta es la obra fundacional del capitalismo y Adam Smith repite sus tesis.",
-     "contradice": [],
-     "coincide": []
-    },
-    {
-     "autor": "javier-torrox",
-     "obra": "tiranicidio-pura-virtud",
-     "ubicacion": "42:23",
-     "url": null,
-     "resumen": "Según el autor: azpilcueta relata que profesores de Salamanca debatieron ante Carlos V sobre la licitud de matar al rey.",
-     "contradice": [],
-     "coincide": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Martín de Azpilcueta, el Doctor Navarro (Barásoain, 13-12-1492 – Roma, 1586), canonista y moralista de la escuela de Salamanca, formuló en 1556 una teoría cuantitativa del dinero y escribió el «Manual de confesores y penitentes». Publicó el Comentario resolutorio de usuras en Salamanca en 1556. Llamarlo obra fundacional del capitalismo, repetida por Adam Smith, es tesis del autor.",
-    "fuentes": [
-     {
-      "titulo": "Real Academia de la Historia",
-      "url": "https://dbe.rah.es/biografias/7368/martin-de-azpilcueta",
-      "consultado": "2026-11-04"
-     },
-     {
-      "titulo": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Mart%C3%ADn_de_Azpilcueta",
-      "consultado": "2026-11-04"
-     },
-     {
-      "titulo": "Wikipedia: Martín de Azpilcueta",
-      "url": "https://es.wikipedia.org/wiki/Martín_de_Azpilcueta",
-      "consultado": "2026-11-20"
-     },
-     {
-      "titulo": "Wikipedia (es): Martín de Azpilcueta",
-      "url": "https://es.wikipedia.org/wiki/Mart%C3%ADn_de_Azpilcueta",
-      "consultado": "2026-12-19"
-     }
-    ]
-   },
-   "citas": [
-    {
-     "resumen": "Carlos V oyó en Salamanca debatir si era lícito dar muerte al rey",
-     "atribuida_a": "Martín de Azpilcueta",
-     "verificacion": "dudosa",
-     "fuente": "La biografía consultada dice que el emperador le oyó disertar sobre el origen democrático del poder, no sobre matar al rey"
-    }
-   ],
-   "conexiones": [
-    {
-     "id": "escuela-de-salamanca",
-     "nota": ""
-    },
-    {
-     "id": "paolo-sarpi",
-     "nota": ""
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "Quién fue",
-     "cuando": "1492 – 1524",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Martín de Azpilcueta y Jaureguízar, el «Doctor Navarro», nació en Barásoain (Reino de Navarra) el 13 de diciembre de 1492, en una familia noble agramontesa de origen baztanés. Era primo segundo de la madre de san Francisco Javier.\n\nEstudió Artes, Filosofía y Teología en Alcalá (1509-1516) y Derecho Canónico en Toulouse, donde obtuvo la cátedra de Cánones en 1518, con 26 años; enseñó también en Cahors. Ordenado sacerdote, volvió a Navarra en 1523 y tomó en Roncesvalles el hábito de canónigo regular de san Agustín."
-      }
-     ]
-    },
-    {
-     "titulo": "Salamanca y Coímbra",
-     "cuando": "1524 – 1555",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En 1524 pasó a Salamanca, donde tuvo que doctorarse de nuevo y fue catedrático catorce años. Carlos V le ofreció una plaza en el Consejo Real de Navarra y una canonjía en Pamplona, que rehusó. El emperador le oyó una vez disertar sobre el origen democrático del poder. Entre sus discípulos estuvo Diego de Covarrubias.\n\nEn 1538, por orden del emperador, se trasladó a la nueva Universidad de Coímbra: Juan III de Portugal le dio la cátedra de Prima de Cánones y una renta de 850 ducados anuales. Fue consejero, confesor y consultor de la Inquisición, rechazó un obispado y se jubiló en 1554."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sostiene que, según el propio Azpilcueta, profesores de Salamanca debatieron ante Carlos V si era lícito matar al rey. La biografía consultada solo habla de una disertación sobre el origen democrático del poder, de modo que esa versión no coincide con la oficial."
-      }
-     ]
-    },
-    {
-     "titulo": "El dinero y la usura",
-     "cuando": "1556",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En 1556 publicó en Salamanca el «Comentario resolutorio de usuras», junto al «Manual de confesores y penitentes». Estudió los efectos de la llegada de metales preciosos de América y es tenido por el primer formulador de la teoría cuantitativa del dinero: el poder de compra del dinero varía de un país a otro según abunden o escaseen los metales. Sostuvo que toda mercancía se encarece cuando la demanda es fuerte y la oferta escasa, y que el dinero es una mercancía más, cuyo préstamo se paga con interés.\n\nEn lo político defendió la supremacía del poder popular frente al absolutismo, el derecho de gentes, la separación entre papado y reyes, y se opuso a la tortura judicial y a los abusos de la conquista de América."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Varios autores lo presentan como el mayor economista de la escuela salmantina y subrayan que defendió la licitud de cambiar dinero con beneficio. Una lectura va más allá: el «Comentario resolutorio de usuras» sería la obra fundacional del capitalismo, y Adam Smith habría repetido sus ideas. Esto último no aparece en las fuentes oficiales leídas."
-      }
-     ]
-    },
-    {
-     "titulo": "La defensa de Carranza y Roma",
-     "cuando": "1561 – 1586",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En 1561 fue nombrado defensor de Bartolomé de Carranza, arzobispo de Toledo, encarcelado por la Inquisición en 1559. Cuando el proceso pasó a Roma en 1567 lo siguió y allí vivió sus últimos diecinueve años. Gregorio XIII dictó sentencia en 1576: Carranza quedó como «vehementemente sospechoso» de herejía y murió días después.\n\nEn Roma fue consultor de la Penitenciaría a propuesta de Pío V y Carlos Borromeo, y le consultaron Gregorio XIII y Sixto V. Fue propuesto dos veces para cardenal, pero Felipe II lo impidió a través de su embajador. Murió en Roma el 21 de junio de 1586, con 93 años; sus obras completas se publicaron en Venecia en 1598."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sostiene que fue amigo de Paolo Sarpi y que lo protegió frente a la curia romana."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "Ninguna fuente leída menciona a Sarpi: la amistad y la protección quedan sin comprobar. Tampoco se ha comprobado la filiación directa entre sus tesis y las de Adam Smith, ni el supuesto debate sobre el tiranicidio ante Carlos V."
-      }
-     ]
-    }
-   ],
-   "pais": [
-    "espana"
-   ],
-   "naturaleza": "ideales-sociales",
    "vista": "politica"
   },
   {
@@ -204561,33 +204381,6 @@ window.CRONO = {
      "oposiciones": []
     }
    },
-   "expulsion-jesuitas-1767": {
-    "fecha": "1767-01-29",
-    "pos": {
-     "Sol": "9°Acu",
-     "Mercurio": "16°Cap",
-     "Venus": "14°Acu",
-     "Marte": "23°Ari",
-     "Júpiter": "22°Vir",
-     "Saturno": "13°Gem",
-     "Urano": "25°Ari",
-     "Neptuno": "4°Vir",
-     "Plutón": "10°Cap"
-    },
-    "aspectos": [
-     {
-      "a": "Marte",
-      "b": "Urano",
-      "aspecto": "conjunción",
-      "orbe": 2.5
-     }
-    ],
-    "sin_pluton": false,
-    "luna": {
-     "pos": "0°Acu",
-     "oposiciones": []
-    }
-   },
    "exsurge-domine-1520": {
     "fecha": "1520-06-15",
     "pos": {
@@ -212240,7 +212033,6 @@ window.CRONO = {
      "tratado-de-madrid-1750",
      "providas-romanorum-1751",
      "paz-de-paris-1763",
-     "expulsion-jesuitas-1767",
      "declaracion-de-independencia-eeuu-1776",
      "toma-de-la-bastilla",
      "convencion-nacional",
