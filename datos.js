@@ -10415,7 +10415,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Osage Indian murders",
       "url": "https://en.wikipedia.org/wiki/Osage_Indian_murders",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -10429,28 +10429,66 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "El petróleo",
-     "nivel": "hecho",
-     "texto": "El pueblo osage, trasladado desde Kansas a Oklahoma en los años 1870, conservó los derechos minerales de su reserva. Hallado petróleo en 1897, cada miembro inscrito recibía su parte de las regalías, un derecho que podía heredar alguien que no fuera osage."
+     "cuando": "1870 – 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El pueblo osage, trasladado a la fuerza de Kansas a Oklahoma en los años 1870, conservó los derechos minerales de su reserva. En 1897 apareció petróleo y cada miembro inscrito cobraba su parte de las regalías, un derecho que podían heredar personas que no fueran osage. Solo en 1923 la tribu ingresó más de 30 millones de dólares, y el auge atrajo a muchos oportunistas blancos."
+      }
+     ]
     },
     {
      "titulo": "La tutela",
-     "nivel": "hecho",
-     "texto": "Desde 1906 el Congreso creó un sistema de tutela para «menores e incapaces» en manos de los tribunales de Oklahoma, que declaraban incapaces a los indígenas sin atender a su capacidad real; muchos tutores se apropiaban de su riqueza y numerosos hombres blancos se casaron con mujeres osage."
+     "cuando": "1906 – 1924",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Leyes de 1906 y posteriores crearon una tutela para «menores e incapaces» bajo los tribunales de Oklahoma, y en 1921 el Congreso la exigió para todo osage de media sangre o más hasta que demostrara competencia. Los tutores eran abogados y comerciantes blancos, y muchos se quedaban con la riqueza de sus tutelados; muchos blancos se casaron además con mujeres osage. En 1924 Interior acusó de corrupción a dos docenas de tutores: todos evitaron el castigo con acuerdos extrajudiciales."
+      }
+     ]
     },
     {
-     "titulo": "Los asesinatos",
-     "nivel": "hecho",
-     "texto": "La mayoría ocurrió entre 1921 y 1926. Al menos 24 osages de sangre completa murieron de forma violenta o sospechosa entre 1918 y 1931, y periodistas apuntan que las víctimas pudieron ser cientos. Parte de los crímenes buscaba heredar los derechos."
+     "titulo": "El reinado del terror",
+     "cuando": "1921 – 1925",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1918 y 1931 al menos 24 osages de sangre completa murieron de forma violenta o sospechosa, la mayoría entre 1921 y 1926. En 1921 apareció Anna Brown con un tiro en la cabeza; en 1923 mataron a Henry Roan y una bomba destruyó la casa de Rita Smith. El ganadero William Hale había hecho que su sobrino Ernest Burkhart se casara con Mollie Kyle, hermana de ambas, para reunir en ella los derechos de la familia, y ordenó las muertes; a Mollie la estaban envenenando. Dos hombres que viajaron a buscar ayuda o pruebas, Barney McBride y el abogado W. W. Vaughan, aparecieron muertos. La policía local, dominada por blancos poderosos, apenas investigó."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano lo cita como caso juzgado en 1926 y ganado por el FBI, fundacional para su prestigio, y menciona el libro y la película."
+     "titulo": "La investigación y los juicios",
+     "cuando": "1925 – 1929",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los ancianos osage pidieron ayuda al Bureau of Investigation, precursor del FBI, que envió a Tom White con agentes en su mayoría encubiertos. Destaparon la red de Hale y una amplia corrupción de funcionarios, abogados y jueces. Entre 1926 y 1929, tras cambios de sede, jurados sin acuerdo y apelaciones, Hale y sus cómplices fueron condenados. La mayoría de los asesinatos nunca se juzgó."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien señala este caso, juzgado en 1926 y ganado por el FBI, como uno de los que fundaron su prestigio; lo relatan el libro «Los asesinos de la luna» y la película de Scorsese."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después",
+     "cuando": "1925 – 2011",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1925 el Congreso prohibió que quien no fuera osage heredara derechos de osages con media sangre o más. Hale salió en libertad condicional en 1947. En 2000 la nación Osage demandó al Departamento del Interior por gestionar mal sus bienes; el pleito se cerró en 2011 con 380 millones de dólares."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Los crímenes por el petróleo constan. En los apartados leídos no se detalla la investigación federal; la versión oficial recoge la condena de William Hale.\n\nEs un caso en que seguir el dinero explica los hechos, con el marco legal de la tutela como pieza clave."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe cuántas fueron las víctimas. Investigaciones periodísticas posteriores sugieren que hubo muertes encubiertas o mal registradas y que pudieron ser cientos."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -23174,15 +23212,80 @@ window.CRONO = {
      {
       "titulo": "Schauberger, canal de troncos de Steyrling",
       "url": "https://pks.or.at/?p=189",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Patente AT113772B de Viktor Schauberger (Google Patents)",
       "url": "https://patents.google.com/patent/AT113772B/en",
-      "consultado": "2026-12-04"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (de): Viktor Schauberger",
+      "url": "https://de.wikipedia.org/wiki/Viktor_Schauberger",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Viktor Schauberger",
+      "url": "https://en.wikipedia.org/wiki/Viktor_Schauberger",
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "El guarda forestal",
+     "cuando": "1885 – 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Viktor Schauberger (1885-1958) nació en Holzschlag (Alta Austria), se formó como guarda forestal y combatió en la Primera Guerra Mundial. Antes de la guerra había pasado al servicio del príncipe Adolf de Schaumburg-Lippe, y hacia 1920 era guarda mayor de sus bosques en Steyrling."
+      }
+     ]
+    },
+    {
+     "titulo": "El canal de Steyrling",
+     "cuando": "1922",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Para el príncipe diseñó y construyó varios canales para hacer flotar troncos, basados en su observación de la naturaleza. Redujeron el coste del transporte de la madera a una décima parte y le valieron un ascenso. Era el propietario de los bosques quien se beneficiaba del ahorro."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien cuenta que convenció a un conde austriaco para que financiara canales de sección ovalada por los que los troncos flotaban en agua a 4 °C, en lugar de arrojarlos al río, y que así observó la estratificación térmica del agua."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después",
+     "cuando": "1924 – 1930s",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De 1924 a 1926 asesoró al Ministerio de Agricultura sobre el transporte de madera por agua y participó en más instalaciones; la de Neuberg, en el valle del Mürz, funcionó hasta 1951 y aparece en la película «Tragendes Wasser». Patentó un dispositivo para sacar troncos largos de estos canales (solicitado en 1928) y en los años treinta construyó otros dentro y fuera de Austria. Presentó estos canales como prueba de sus ideas sobre el movimiento del agua."
+      }
+     ]
+    },
+    {
+     "titulo": "Del canal a la «implosión»",
+     "cuando": "1934 – 1958",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sus ideas derivaron hacia una supuesta energía de «implosión» que la física no respalda. Se entrevistó con Hitler en 1934 y en la guerra trabajó para los nazis, con presos de Mauthausen en 1944. Al terminar, los estadounidenses lo interrogaron y confiscaron sus aparatos."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que los canales funcionaron y abarataron el transporte consta. Ninguna fuente leída hoy habla de agua a 4 °C ni de estratificación térmica, y el financiador aparece como príncipe de Schaumburg-Lippe, no como conde austriaco."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -36794,7 +36897,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Solvay Conference",
       "url": "https://en.wikipedia.org/wiki/Solvay_Conference",
-      "consultado": "2026-11-12"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Britannica: Solvay Conferences",
@@ -36809,12 +36912,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Luminiferous aether",
       "url": "https://en.wikipedia.org/wiki/Luminiferous_aether",
-      "consultado": "2026-11-12"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Congreso Solvay",
       "url": "https://es.wikipedia.org/wiki/Congreso_Solvay",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Bohr–Einstein debates",
+      "url": "https://en.wikipedia.org/wiki/Bohr–Einstein_debates",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Dayton Miller",
+      "url": "https://en.wikipedia.org/wiki/Dayton_Miller",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -36842,6 +36955,71 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "El problema del éter",
+     "cuando": "1887 – 1913",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se suponía que la luz necesitaba un medio, el éter. Desde finales del siglo XIX una serie de experimentos, entre ellos el de Michelson y Morley (1887), no logró detectar el movimiento de la Tierra respecto de él. La relatividad especial de 1905 daba las mismas fórmulas sin éter, y los científicos la adoptaron muy deprisa: el éter quedó descartado por sobrar."
+      }
+     ]
+    },
+    {
+     "titulo": "Los congresos y su mecenas",
+     "cuando": "1911 – 1924",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El industrial y químico belga Ernest Solvay convocó en Bruselas, en 1911, el primer congreso, presidido por Hendrik Lorentz y dedicado a la radiación y los cuantos. Eran reuniones por invitación. Tras la Primera Guerra Mundial los alemanes quedaron fuera en 1921 y 1924; en 1924 el rey de Bélgica dio apoyo adicional."
+      }
+     ]
+    },
+    {
+     "titulo": "La revolución cuántica",
+     "cuando": "1925 – 1927",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1925 Heisenberg reformuló la teoría cuántica; después Schrödinger propuso la mecánica ondulatoria y en 1926 Born la interpretó en términos de probabilidad. Einstein y Schrödinger rechazaban esa renuncia a la causalidad. Para octubre de 1927 Heisenberg y Born daban la revolución por terminada."
+      }
+     ]
+    },
+    {
+     "titulo": "El quinto congreso",
+     "cuando": "24 – 29 de octubre de 1927",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con el tema «Electrones y fotones» y Lorentz en él, reunió a Einstein, Bohr, Marie Curie, Planck, De Broglie, Dirac, Heisenberg, Pauli, Born, Compton, Ehrenfest y Schrödinger. De 29 asistentes, 17 tenían o tendrían el Nobel. Levantado ya el veto a los alemanes, pudieron ir casi todos los autores de la teoría cuántica. Allí empezó el debate público entre Einstein y Bohr sobre si la mecánica cuántica era una descripción completa; la interpretación de Bohr acabó siendo la dominante. Buena parte del relato del debate procede de lo que Bohr escribió décadas después."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que en este congreso los teóricos enterraron el éter «por decreto»: un consenso en torno a una interpretación cuántica lo dio por innecesario sin base experimental, cuando la cuestión seguía abierta desde 1887. Se señala que no se invitó a Tesla, Lodge, Steinmetz ni Miller, y se habla de rumores según los cuales los datos de Miller estaban sobre la mesa y se sugirió no construir más interferómetros."
+      }
+     ]
+    },
+    {
+     "titulo": "El éter después",
+     "cuando": "1920 – 1935",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dayton Miller siguió defendiendo en esos años una pequeña deriva del éter, que nadie consiguió reproducir. Se siguió experimentando: el de Michelson, Gale y Pearson (1925) y el de Hammar (1935) fueron en contra del arrastre del éter. Es decir, el debate experimental no se cerró con una votación ni con un congreso."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas no recogen que en 1927 se discutiera ni se votara el éter, y la física lo venía dejando desde 1905. No se ha hallado nada que apoye el rumor sobre los datos de Miller, ni se han leído las actas completas."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -37873,7 +38051,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): World Energy Council",
       "url": "https://en.wikipedia.org/wiki/World_Energy_Council",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Daniel Nicol Dunlop",
+      "url": "https://en.wikipedia.org/wiki/Daniel_Nicol_Dunlop",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -37887,24 +38070,47 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Origen",
-     "nivel": "hecho",
-     "texto": "La idea fue de Daniel Dunlop, que quería reunir expertos de todo el mundo sobre energía. En 1923 organizó comités nacionales, y en 1924 la primera World Power Conference reunió en Londres a 1.700 expertos de 40 países, que el 11 de julio decidieron crear una organización permanente con Dunlop de secretario general."
+     "titulo": "El organizador",
+     "cuando": "1868 – 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La idea fue de Daniel Nicol Dunlop (1868-1935), escocés que hizo carrera en la filial europea de Westinghouse y en 1911 ayudó a fundar en Londres, con Sebastian de Ferranti y otros, la patronal de fabricantes eléctricos BEAMA, de la que fue secretario y después director. Fue además teósofo desde su juventud y en 1920 ingresó en la Sociedad Antroposófica de Rudolf Steiner."
+      }
+     ]
     },
     {
-     "titulo": "Evolución",
-     "nivel": "hecho",
-     "texto": "Pasó a llamarse World Energy Conference en 1968 y World Energy Council en 1989. Tiene sede en Londres, está acreditado ante la ONU, cubre todas las fuentes de energía y reúne a más de 3.000 organizaciones en más de 90 países: gobiernos, empresas públicas y privadas, universidades y ONG. Publica estudios y asesora estrategias energéticas."
+     "titulo": "La fundación",
+     "cuando": "1923 – 1928",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Uno o dos años después de la Primera Guerra Mundial Dunlop empezó a organizar una conferencia mundial sobre la energía. En 1923 impulsó comités nacionales y en 1924 la primera World Power Conference reunió en Londres a 1.700 expertos de 40 países; el 11 de julio acordaron crear una organización permanente con el mismo nombre. Dunlop fue su primer secretario general, hasta 1928."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Giuseppe Nocera lo presenta como cúspide de la energía, con los cárteles energéticos por debajo."
+     "titulo": "De conferencia a consejo",
+     "cuando": "1968 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pasó a llamarse World Energy Conference en 1968 y World Energy Council en 1989. Tiene sede en Londres, está acreditado ante la ONU, abarca todas las fuentes de energía y declara más de 3.000 organizaciones miembros en más de 90 países: gobiernos, empresas privadas y estatales, universidades y ONG. Publica estudios, organiza un congreso mundial cada tres años y busca orientar las estrategias energéticas mundiales, regionales y nacionales."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo presenta como la representación de toda la energía del mundo, con los cárteles energéticos por debajo de él."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su tamaño y acreditación constan, según su propia descripción. En lo leído no aparece capacidad de mando sobre empresas ni cárteles.\n\nPendiente: quién lo financia y qué decisiones ha influido."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Su tamaño y su acreditación constan, según la descripción que da de sí mismo. Ninguna fuente leída le atribuye capacidad de mando sobre empresas o cárteles, ni dice quién lo financió o qué decisiones concretas ha determinado."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -40819,7 +41025,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Crac del 29",
       "url": "https://es.wikipedia.org/wiki/Crac_del_29",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Wall Street crash of 1929",
+      "url": "https://en.wikipedia.org/wiki/Wall_Street_crash_of_1929",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -40837,29 +41048,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
+     "titulo": "Antecedentes",
+     "cuando": "1918 – 1925",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la Primera Guerra Mundial Estados Unidos pasó a ser el principal productor y exportador del mundo, con el 42 % de la actividad industrial, y Nueva York sustituyó a Londres como centro financiero. Europa quedó endeudada (la deuda pública de Francia se multiplicó por 6,5, la británica por 11, la alemana por 27), Alemania cargada de reparaciones y el patrón oro roto. Tras la recesión de 1920-1921 llegaron los «felices años veinte»."
+      }
+     ]
+    },
+    {
+     "titulo": "Burbuja, crédito y sobreproducción",
+     "cuando": "1925 – septiembre de 1929",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1925 la producción superó al consumo, con una renta muy concentrada (según Galbraith, el 5 % de la población recibía un tercio), precios agrícolas hundidos y salarios bajos. Aun así se compraban acciones a crédito: en agosto de 1929 los corredores prestaban a pequeños inversores más de dos tercios del valor, y había prestados más de 8500 millones de dólares, más que todo el efectivo en circulación.\n\nEn marzo de 1929 un aviso de la Reserva Federal provocó una caída que frenó el banquero Charles E. Mitchell ofreciendo 25 millones en créditos. El Dow Jones llegó a su máximo, 381,17, el 3 de septiembre. Poco antes del desplome el economista Irving Fisher hablaba de una meseta alta permanente."
+      }
+     ]
+    },
+    {
      "titulo": "Los días del crac",
-     "nivel": "hecho",
-     "texto": "Tras cinco años en los que el índice Dow Jones Industrial quintuplicó su valor, los precios alcanzaron su máximo, 381,17, el 3 de septiembre de 1929. Después el mercado cayó con fuerza durante un mes y perdió el 17 % en la caída inicial; en la semana siguiente recuperó más de la mitad de las pérdidas, y volvió a caer. La caída se aceleró el Jueves Negro, 24 de octubre, con un récord de 12,9 millones de acciones negociadas. Desde el día 15 la acumulación de órdenes de venta ya bajaba los valores, y ese jueves unos 13 millones de títulos se pusieron a la venta a bajo precio sin encontrar comprador.\n\nA la una de la tarde del viernes 25 varios grandes banqueros de Wall Street se reunieron para buscar una salida al pánico. Estaban Thomas W. Lamont, por J. P. Morgan; Albert Wiggin, del Chase National Bank; y Charles E. Mitchell, presidente del National City Bank. Eligieron a Richard Whitney, vicepresidente de la Bolsa de Nueva York, para actuar en su nombre: con los recursos de los banqueros detrás, Whitney colocó una oferta de compra de un gran bloque de acciones de U.S. Steel muy por encima del mercado y después hizo lo mismo con otra gran empresa. Era una táctica parecida a la que acabó con el pánico de 1907, y esta vez detuvo la caída solo ese día.\n\nEl lunes 28 de octubre el Dow Jones perdió un 13 %, récord hasta entonces. El Martes Negro, 29 de octubre, se negociaron 16,4 millones de acciones, una cifra que no se superaría hasta 1969, y el índice perdió otro 12 %. La bolsa perdió 14.000 millones de dólares ese día y 30.000 millones en la semana, diez veces el presupuesto anual del Gobierno federal y mucho más de lo que Estados Unidos gastó en la Primera Guerra Mundial. En esos tres días 100.000 trabajadores perdieron su empleo. William C. Durant y miembros de la familia Rockefeller intentaron comprar grandes cantidades de acciones para mostrar confianza, sin éxito."
+     "cuando": "Octubre – noviembre de 1929",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Jueves Negro, 24 de octubre, se negociaron 12,9 millones de acciones. Los banqueros Thomas Lamont (Morgan), Albert Wiggin (Chase) y Mitchell (National City) se reunieron y encargaron a Richard Whitney, vicepresidente de la Bolsa, comprar U.S. Steel y otros grandes valores por encima del mercado, como en el pánico de 1907. Frenó la caída muy poco tiempo. El lunes 28 el índice perdió un 13 % y el Martes Negro, 29, otro 12 % con 16,4 millones de acciones: 14 000 millones de dólares perdidos en el día. William Durant y los Rockefeller compraron para dar confianza, sin éxito. El 13 de noviembre el índice marcó un suelo provisional."
+      }
+     ]
     },
     {
-     "titulo": "Una caída de casi una década",
-     "nivel": "hecho",
-     "texto": "No fue cosa de un solo día. Las caídas continuaron durante un mes; el 13 de noviembre hubo otra, y en la primavera de 1930 la Banca Morgan decidió vender las acciones que había acumulado y hubo una nueva caída. Desde abril de 1931 el mercado se embarcó en un descenso constante que no terminó hasta el 8 de julio de 1932, cuando el Dow Jones cerró en 41,22, un 89 % por debajo del máximo, su nivel más bajo desde 1800. No volvió a los niveles de antes de 1929 hasta 1954. La caída coincidió con el comienzo de la Gran Depresión, que según la ficha duró hasta que Estados Unidos entró en la Segunda Guerra Mundial, el 8 de diciembre de 1941, y llevó a reformas financieras y nuevas regulaciones que se convirtieron en punto de referencia.\n\nPoco antes, el economista Irving Fisher había proclamado que los precios de las acciones habían alcanzado «lo que parece ser una meseta alta permanente». La ciudad de Nueva York era ya la mayor metrópolis del país y en Wall Street muchos creían que el mercado podía sostener esos niveles."
+     "titulo": "La larga caída y las reformas",
+     "cuando": "1930 – 1954",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hubo una recuperación hasta abril de 1930. Esa primavera la banca Morgan vendió las acciones acumuladas y comenzó un descenso que acabó el 8 de julio de 1932 en 41,22, un 89 % bajo el máximo. El nivel de 1929 no se recuperó hasta 1954. El Senado investigó las causas con la Comisión Pecora (1932); la ley Glass-Steagall (1933) separó la banca comercial de la de inversión y en 1934 nació la SEC, que prohibió la manipulación y el uso de información privilegiada."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien destaca que, como en 2008, el golpe cayó de lleno sobre las familias, que perdieron granjas y casas, y que de aquella agitación salió el programa de Roosevelt."
+      }
+     ]
     },
     {
-     "titulo": "Antecedentes: la economía de la posguerra",
-     "nivel": "hecho",
-     "texto": "Tras la Primera Guerra Mundial, Estados Unidos era el principal productor y exportador del mundo de materias primas, productos industriales y alimentos, y se había convertido en la primera potencia industrial, con el 42 % de la actividad industrial mundial. Nueva York sustituyó a Londres como centro financiero. Pero el fuerte endeudamiento de las naciones europeas con EE. UU. hizo que el bloque europeo dejara de comprarle, y la producción excedente no tenía dónde colocarse. La deuda pública de Francia se multiplicó por 6,5, la de Gran Bretaña por 11 y la de Alemania por 27. El Tratado de Versalles había impuesto reparaciones de guerra a los vencidos, sobre todo a Alemania, que vio hipotecada su economía durante décadas. Además, la fragmentación de Europa central y oriental en varios estados rompió los circuitos del oro y destruyó el sistema del patrón oro, sobre el que descansaban los pagos internacionales y el equilibrio financiero del siglo XIX.\n\nLa reconversión de la economía de guerra tampoco fue fácil: tras el crecimiento de 1919, entre 1920 y 1921 hubo una grave recesión por la restricción de créditos de EE. UU. a Europa y por el descenso de la demanda una vez cubiertas las necesidades básicas. Afectó a cada país de forma distinta: Alemania sufrió hiperinflación; Italia, quiebras de empresas y de bancos, con una grave crisis social."
-    },
-    {
-     "titulo": "Sobreproducción y crédito",
-     "nivel": "hecho",
-     "texto": "A partir de 1925 la producción superó las necesidades reales de consumo, sobre todo en Estados Unidos, donde los stocks crecían a medida que Europa se reconstruía. La ficha recoge varias causas: una distribución desigual de las rentas, que limitaba el consumo a las capas más ricas (según Galbraith, en EE. UU. el 5 % de la población recibía la tercera parte de la renta nacional); precios de monopolio, de tipo cartel, que obligaban a mantener grandes stocks sin vender; un desfase entre los precios agrícolas e industriales, que bajaba el poder adquisitivo de los campesinos, grandes clientes de la industria; y el aumento de producción de países menos desarrollados durante la guerra. El sector agrario fue el más perjudicado: su índice de precios bajó de 147 en 1925 a 138 en 1929. Algunos autores sostienen que más que superproducción hubo bajo consumo: el problema no era el exceso de oferta sino la caída de la demanda.\n\nEn lo interno, muchos inversores estadounidenses invertían todos sus ahorros y compraban a crédito sin garantías suficientes. Cuando no hubo demanda, no pudieron pagar sus préstamos y los bancos no pudieron devolver a la Reserva Federal, con lo que los inversores endeudados fueron obligados a vender y la bolsa se desplomó."
-    },
-    {
-     "titulo": "Qué papel tuvo y qué se discute",
-     "nivel": "hipotesis",
-     "texto": "Economistas e historiadores no están de acuerdo en qué papel desempeñó el crac en los acontecimientos económicos, sociales y políticos posteriores. La ficha oficial dice que empezó la Gran Depresión; la fuente recoge que coincidió con ella, sin afirmar que la causara. Otra línea de explicación relaciona las oscilaciones previas con la Ley de Tarifas Smoot-Hawley, que se debatía en el Congreso: el economista Jude Wanniski lo propuso, y Richard M. Salsman escribió que en octubre de 1929 circulaban rumores de que el presidente Hoover no la vetaría, y los precios cayeron aún más.\n\nSiguiendo la regla de seguir el dinero y el poder, hay dos hechos para colocar en la mesa, sin sacar de ellos más de lo que dicen. Uno es que los grandes banqueros de Wall Street se coordinaron para sostener el mercado el 25 de octubre y no lo lograron. El otro es que la Banca Morgan vendió sus acciones en la primavera de 1930 y hubo otra caída. Quién ganó o perdió con cada movimiento, y si hubo decisiones deliberadas, no consta en estas fuentes; queda como tema abierto, no como dato."
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No hay acuerdo sobre cuánto pesó el crac en la Gran Depresión. Se discuten también sus detonantes: el arancel Smoot-Hawley, las palabras del ministro británico Snowden contra la especulación o la regulación de las eléctricas. Las fuentes leídas no dicen quién ganó con la caída."
+      }
+     ]
     }
    ],
    "vista": "economia"
@@ -43043,6 +43282,16 @@ window.CRONO = {
       "titulo": "WSU Puyallup: Biodynamic agriculture (resumen de revisiones)",
       "url": "https://Puyallup.WSU.edu/wp-content/uploads/sites/403/2015/03/biodynamic-agriculture.pdf",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (de): Biologisch-dynamische Landwirtschaft",
+      "url": "https://de.wikipedia.org/wiki/Biologisch-dynamische_Landwirtschaft",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Biodynamic agriculture",
+      "url": "https://en.wikipedia.org/wiki/Biodynamic_agriculture",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -43066,6 +43315,65 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Antecedentes",
+     "cuando": "1921 – 1923",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Varios agricultores antropósofos preguntaron a Steiner por el agotamiento de las semillas y el deterioro de suelos, cultivos y ganado, que atribuían a los abonos químicos. En agosto de 1922, Erhard Bartsch e Immanuel Voegele, que trabajaban en la finca de Koberwitz, le pidieron un curso, y antes de finales de 1923 lo prometió al grupo reunido en torno al conde Carl Wilhelm von Keyserlingk, gran terrateniente."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se cuenta que Steiner no quería dar las conferencias porque los agricultores necesitarían conocimientos de antroposofía, pero accedió."
+      }
+     ]
+    },
+    {
+     "titulo": "El curso",
+     "cuando": "7 – 16 de junio de 1924",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fueron ocho conferencias en Schloss Koberwitz, cerca de Breslau (hoy Kobierzyce, Polonia), ante 111 asistentes de seis países, menos de la mitad agricultores. A Steiner, ya muy enfermo, se le garantizaron 20.000 marcos para viajes y honorarios de los artistas que le acompañaban. El acceso se controlaba en la puerta y se organizó protección por temor a agresores de derechas, que ya le habían atacado en Múnich."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sitúa en estas conferencias de junio de 1924 la gestación del calendario biodinámico."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué salió de allí",
+     "cuando": "1924 – 1933",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El tercer día se formó un círculo experimental de agricultores antropósofos, porque Steiner quería comprobar con ensayos lo que proponía; Keyserlingk lo presidió, aunque no quiso aplicar los métodos en sus fincas. En 1927 se creó la sociedad Demeter para vender los productos. El texto del curso circuló en copias limitadas y con obligación de secreto; no se publicó hasta 1963."
+      }
+     ]
+    },
+    {
+     "titulo": "Bajo el nazismo",
+     "cuando": "1933 – 1941",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Bartsch mantuvo buenas relaciones con Rudolf Hess y con el ministro Darré, y las fincas biodinámicas pasaron de unas cien a más de mil. La asociación fue disuelta en junio de 1941, tras el vuelo de Hess a Gran Bretaña, aunque continuó la colaboración con las SS, incluidas plantaciones ligadas a campos de concentración."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Steiner no dio un sistema agrícola completo, sino unas pautas. La eficacia de sus preparados no está demostrada. Se ha señalado el parecido de sus ideas con las del agrónomo Richard Krzymowski, que enseñaba en Breslau en 1924, sin que las fuentes leídas prueben que las tomara de él."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -43926,12 +44234,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Reforma Gentile",
       "url": "https://it.wikipedia.org/wiki/Riforma_Gentile",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Banco di Roma",
       "url": "https://it.wikipedia.org/wiki/Banco_di_Roma",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (it): Esposizione del crocifisso nelle aule scolastiche italiane",
+      "url": "https://it.wikipedia.org/wiki/Esposizione_del_crocifisso_nelle_aule_scolastiche_italiane",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -43952,29 +44265,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El marco",
-     "nivel": "hecho",
-     "texto": "La ley del 3 de diciembre de 1922 dio al gobierno de Mussolini poder para legislar por decreto hasta finales de 1923. Con él se aprobó la reforma Gentile, obra del filósofo Giovanni Gentile, ministro de Instrucción, con Giuseppe Lombardo Radice; Mussolini la llamó «la más fascista» de las reformas."
+     "titulo": "El banco cercano a la Santa Sede",
+     "cuando": "1914 – 1922",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Banco di Roma, presidido a principios de siglo por Ernesto Pacelli, dio entrada en su capital a una banca participada por los bancos católicos italianos. Tuvo una crisis en 1914, con ayuda del Banco de Italia, y en 1921 volvía a estar sobreendeudado con él; gobierno y banco central lo refinanciaban por miedo a otra quiebra bancaria. Desde 1916 lo presidía Carlo Santucci."
+      }
+     ]
     },
     {
-     "titulo": "La religión en la escuela",
-     "nivel": "hecho",
-     "texto": "La enseñanza católica quedó como fundamento y coronación de la escuela primaria, obligatoria desde primero, con maestros aprobados por la autoridad eclesiástica; los padres podían renunciar para ocuparse ellos, y el alumno permanecía en el aula. Gentile defendía que la doctrina religiosa era el mayor logro intelectual al alcance de las clases populares. La enseñanza se daba solo en italiano."
+     "titulo": "Crucifijo y decretos",
+     "cuando": "1922 – 1923",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Una circular del Ministerio de Instrucción de 22 de noviembre de 1922, y otra de abril de 1923, trataron de la presencia del crucifijo en las aulas, que después fijaron decretos de 1924 y 1928; en los tribunales la impuso una circular de 1926. La ley de 3 de diciembre de 1922 dio al gobierno de Mussolini poder para legislar por decreto hasta finales de 1923."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el fascismo arrancó con un paquete favorable al clero: catequesis en la escuela pública, crucifijos en dependencias oficiales, obras en templos dañados por la guerra y rescate del Banco de Roma, ligado a la Santa Sede."
+      }
+     ]
     },
     {
-     "titulo": "Duración",
-     "nivel": "hecho",
-     "texto": "Sus líneas esenciales siguieron en vigor ya en la República."
+     "titulo": "La reforma Gentile",
+     "cuando": "1923",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El filósofo Giovanni Gentile, ministro de Instrucción, con Giuseppe Lombardo Radice, puso la religión católica como «fundamento y coronación» de la escuela primaria: obligatoria desde primero, con maestros que la autoridad eclesiástica declarara idóneos, salvo que los padres quisieran ocuparse ellos. Gentile la veía como el mayor logro intelectual al alcance de las clases populares, pero no la consideraba necesaria para formar a la élite en los liceos. El socialista Giacomo Matteotti se opuso, entre otras razones, por la pérdida de laicidad."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra dice que el gobierno fascista empezó con medidas favorables al clero: catequesis en la escuela, crucifijos en dependencias oficiales y obra en templos dañados por la guerra."
+     "titulo": "El salvamento del banco",
+     "cuando": "1923",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1923, ya con el fascismo, el Banco di Roma fue adquirido por una sociedad controlada en parte por el consorcio estatal de ayudas a la industria y por la Banca Commerciale y el Credito Italiano. Acabó en 1933 bajo control público, en el IRI."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La religión obligatoria consta. En lo leído no se tratan los crucifijos ni las iglesias; la versión oficial los recoge.\n\nEl motivo declarado por Gentile era filosófico y de Estado, lo que no excluye el interés de ganar apoyo católico."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La religión en la escuela, las circulares del crucifijo y el rescate del banco constan; la reconstrucción de iglesias no aparece en lo leído hoy. Tampoco prueban esas fuentes que las medidas fueran un pago pactado con el Vaticano, aunque el interés en ganar apoyo católico es una lectura posible."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -49568,7 +49909,7 @@ window.CRONO = {
      {
       "titulo": "Einstein, «Ether and the Theory of Relativity» (Leiden, 1920), en MacTutor, Universidad de St Andrews",
       "url": "https://mathshistory.st-andrews.ac.uk/Extras/Einstein_ether",
-      "consultado": "2026-11-13"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "The Collected Papers of Albert Einstein, vol. 7, doc. 38",
@@ -49578,7 +49919,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Teorías sobre el éter",
       "url": "https://es.wikipedia.org/wiki/Teor%C3%ADas_sobre_el_%C3%A9ter",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -49607,49 +49948,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "La conferencia",
-     "nivel": "hecho",
-     "texto": "El 5 de mayo de 1920 Albert Einstein pronunció en la Universidad de Leiden, en alemán, una conferencia titulada «El éter y la teoría de la relatividad». La traducción inglesa la publicó Methuen, en Londres, en 1922. Lo que sigue resume esa traducción, tal como la reproduce la Universidad de St Andrews."
+     "titulo": "Antecedentes: por qué hubo un éter",
+     "cuando": "Siglo XVII – 1904",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En su conferencia, Einstein señaló dos caminos que llevaron a suponer un medio invisible. Uno fue la gravedad: la acción a distancia de Newton incomodaba porque en la experiencia solo se actúa por contacto. El otro fue la luz: su parecido con las ondas elásticas llevó, en la primera mitad del siglo XIX, a dar por seguro un «éter luminífero» casi rígido.\n\nNi Maxwell ni sus seguidores lograron un modelo mecánico satisfactorio de ese éter. Lorentz le quitó las propiedades mecánicas: según Einstein, la única que le dejó fue la inmovilidad."
+      }
+     ]
     },
     {
-     "titulo": "Por qué hubo éter, según Einstein",
-     "nivel": "hecho",
-     "texto": "Einstein empieza preguntando por qué los físicos añadieron a la materia ordinaria una segunda clase de materia. Señala dos caminos. El primero es la gravedad: Newton la describió como una acción a distancia, algo que incomodaba porque en la experiencia solo se actúa por contacto, y una salida era suponer un medio que la transmitiera. El segundo es la luz: cuando en la primera mitad del siglo XIX se vio su parecido con las ondas elásticas, se dio por seguro que vibraba un medio que llenaba el universo.\n\nComo la luz se polariza, ese medio debía comportarse como un sólido: un éter casi rígido y en reposo. El experimento de Fizeau y la aberración de la luz parecían apoyarlo."
+     "titulo": "La relatividad especial y el éter",
+     "cuando": "1905",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La relatividad especial de 1905 explicaba los resultados experimentales sin recurrir a un éter, y la mayoría de los físicos acabó considerando inútil la idea del éter luminífero. En Leiden, Einstein matizó que esa teoría no obliga a negar todo éter: se puede admitir uno si no se le atribuye ningún estado de movimiento."
+      }
+     ]
     },
     {
-     "titulo": "De Maxwell a Lorentz",
-     "nivel": "hecho",
-     "texto": "Para Maxwell el éter aún tenía propiedades mecánicas, pero ni él ni sus seguidores lograron un modelo mecánico satisfactorio: las leyes eran claras y las explicaciones mecánicas, torpes. Con Hertz, la materia y el éter quedaron cargando a la vez con estados mecánicos y eléctricos sin relación comprensible entre sí, y la teoría chocaba con el experimento de Fizeau.\n\nLorentz resolvió el problema quitando al éter sus propiedades mecánicas y a la materia las electromagnéticas. Einstein dice, medio en broma, que la única propiedad mecánica que Lorentz le dejó al éter fue la inmovilidad."
-    },
-    {
-     "titulo": "Lo que quitó la relatividad especial",
-     "nivel": "hecho",
-     "texto": "La relatividad especial hace válidas las mismas ecuaciones en cualquier sistema que se mueva de manera uniforme. Suponer un éter en reposo respecto de uno solo de ellos introducía una desigualdad en la teoría que nada en la experiencia respaldaba, y a Einstein le parecía inaceptable.\n\nLa salida que parecía natural era negar el éter. Pero Einstein sostiene que la relatividad especial no obliga a ello: se puede admitir un éter si no se le atribuye ningún estado de movimiento, es decir, si se le quita el último rasgo mecánico. Prohíbe, eso sí, imaginarlo hecho de partículas que puedan seguirse en el tiempo. Añade que, dentro de esa teoría, la hipótesis parece al principio vacía, porque las ecuaciones no la necesitan."
-    },
-    {
-     "titulo": "El «éter» de la relatividad general",
-     "nivel": "hecho",
-     "texto": "El argumento a favor es este: negar el éter es afirmar que el espacio vacío no tiene ninguna cualidad física, y la mecánica no encaja con eso, porque un cuerpo que gira se comporta de otro modo que uno que no gira. Newton lo resolvió tratando el espacio como algo real; Einstein dice que bien podría haberlo llamado éter. Mach intentó evitarlo remitiendo la inercia al conjunto de las masas del universo.\n\nEn la relatividad general las medidas del espacio y del tiempo cambian de un punto a otro y dependen en parte de la materia: hacen falta diez funciones, los potenciales gravitatorios, para describir un espacio que ya no puede llamarse físicamente vacío. A eso llama Einstein el éter de la relatividad general: un medio sin cualidades mecánicas ni de movimiento, que contribuye a determinar lo que ocurre y cuyo estado en cada lugar depende de la materia y del entorno."
-    },
-    {
-     "titulo": "Cómo termina y qué dejó pendiente",
-     "nivel": "hecho",
-     "texto": "La conclusión tiene dos mitades. La primera: según la relatividad general el espacio tiene cualidades físicas, y en ese sentido existe un éter sin el cual no habría propagación de la luz, ni reglas, ni relojes. La segunda: ese éter no puede pensarse como un medio ponderable, compuesto de partes que se sigan en el tiempo, y no se le puede aplicar la idea de movimiento.\n\nEinstein deja abierto qué papel tendría en la estructura de las partículas elementales. Veía como un gran avance unir en una sola teoría el campo gravitatorio y el electromagnético (menciona un intento de Hermann Weyl que no creía que fuera a sostenerse) y advertía que la teoría cuántica podía poner límites a las teorías de campos."
+     "titulo": "La conferencia de Leiden",
+     "cuando": "5 de mayo de 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Einstein habló en alemán en la Universidad de Leiden sobre «El éter y la teoría de la relatividad»; la traducción inglesa la publicó Methuen en Londres en 1922.\n\nSu argumento: negar el éter es afirmar que el espacio vacío no tiene ninguna cualidad física, y la mecánica no encaja con eso, porque la rotación tiene efectos. En la relatividad general las medidas del espacio y del tiempo cambian de un punto a otro, dependen en parte de la materia y se describen con diez funciones, los potenciales gravitatorios. A eso llamó éter de la relatividad general: un medio sin cualidades mecánicas ni de movimiento que contribuye a determinar lo que ocurre.\n\nConcluyó que en ese sentido existe un éter y que el espacio sin él es impensable, pues no habría propagación de la luz, ni reglas, ni relojes. A renglón seguido advirtió que no puede pensarse como un medio ponderable hecho de partes ni se le puede aplicar la idea de movimiento."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que con la relatividad general Einstein terminó admitiendo que el éter es necesario: el espacio tiene propiedades físicas, sin éter sería impensable y algo vacío no podría curvarse."
+      }
+     ]
     },
     {
      "titulo": "Qué recorrido tuvo",
-     "nivel": "hecho",
-     "texto": "Einstein usó a veces la palabra éter para el campo gravitatorio. Historiadores como John Stachel sostienen que no se contradice con haberlo abandonado en 1905, porque a este nuevo éter no le atribuye sustancia ni movimiento. El uso de la palabra encontró poco apoyo y no tuvo papel en el desarrollo posterior de la física.\n\nMás tarde algunos físicos, como Paul Dirac o Robert B. Laughlin, compararon el vacío cuántico con un éter. Paul Davies marca la diferencia principal: el vacío cuántico no tiene un sistema de referencia privilegiado ni un reposo respecto del cual medir el movimiento. La hipótesis concreta de Dirac no obtuvo apoyo mayoritario."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Nacho López Cabanas, con la relatividad general Einstein acabó reconociendo que el éter es necesario: el espacio tiene propiedades físicas y sin éter es impensable; añade que algo vacío no podría curvarse."
+     "cuando": "Después de 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Einstein usó a veces la palabra éter para el campo gravitatorio. Historiadores como John Stachel sostienen que eso no choca con su abandono del éter en 1905, porque al nuevo no le atribuye sustancia ni movimiento. El uso encontró poco apoyo y no tuvo papel en el desarrollo posterior de la física. Más tarde, Paul Dirac comparó el vacío cuántico con un éter; su hipótesis no obtuvo el apoyo de una parte significativa de los físicos."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las frases que recoge el autor sobre las propiedades físicas del espacio están en la conferencia. Lo que la lectura completa añade es que el mismo párrafo final le niega partes y movimiento: no es el éter luminífero que servía de soporte mecánico a la luz. Cuánto se parece este éter al que defienden hoy los autores es discutible, y la palabra sola no lo decide.\n\nNo se han leído el original alemán ni la edición de los Collected Papers, y en lo leído no consta por qué Einstein eligió este tema para Leiden. Es una lectura de trabajo de Nexus, no un dato."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "En la conferencia, Einstein dejó sin resolver qué papel tendría este éter en la estructura de las partículas elementales. La palabra es la misma, pero el concepto no es el éter mecánico que servía de soporte a la luz; en las fuentes leídas no consta por qué eligió este tema para Leiden."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -53105,12 +53454,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Leyes fascistísimas",
       "url": "https://it.wikipedia.org/wiki/Leggi_fascistissime",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (it): Discorso di Benito Mussolini del 3 gennaio 1925",
       "url": "https://it.wikipedia.org/wiki/Discorso_di_Benito_Mussolini_del_3_gennaio_1925",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Giacomo Matteotti",
+      "url": "https://es.wikipedia.org/wiki/Giacomo_Matteotti",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -53131,29 +53485,61 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El caso Matteotti",
-     "nivel": "hecho",
-     "texto": "El 30 de mayo de 1924 el diputado socialista Giacomo Matteotti denunció fraudes electorales; su asesinato se atribuyó, por la oposición y la prensa independiente, a la dirección fascista o a su connivencia. En diciembre de 1924, con tensiones internas, la oposición publicó el memorial de Cesare Rossi sobre la complicidad de la cúpula."
+     "titulo": "Antecedentes: la mayoría y Matteotti",
+     "cuando": "1922 – junio de 1924",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mussolini gobernaba desde la marcha sobre Roma, en octubre de 1922. La ley electoral Acerbo de 1923 daba dos tercios de los escaños a la lista más votada que pasara del 25 %, y en abril de 1924 la lista nacional obtuvo el 64,9 % de los votos, con fraude e intimidación.\n\nEl 30 de mayo de 1924 el diputado socialista Giacomo Matteotti denunció en la Cámara esas ilegalidades. El 10 de junio fue secuestrado en Roma por militantes fascistas dirigidos por Amerigo Dumini, y su cadáver apareció el 16 de agosto. La oposición abandonó el Parlamento (la secesión del Aventino)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien subraya que hasta enero de 1925 Mussolini gobernaba todavía con liberales y católicos y que la oposición conservaba sus escaños: el régimen totalitario aún no existía."
+      }
+     ]
     },
     {
-     "titulo": "El discurso",
-     "nivel": "hecho",
-     "texto": "El 3 de enero de 1925 Mussolini asumió en la Cámara la responsabilidad política, moral e histórica, retó a la oposición a acusarlo y anunció que la situación se aclararía en 48 horas."
+     "titulo": "La crisis",
+     "cuando": "diciembre de 1924",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Gobierno se tambaleaba, con tensiones en el partido fascista por una reforma del ejército. Los jefes de la oposición publicaron el memorial de Cesare Rossi, que acusaba a la cúpula fascista de complicidad en el asesinato. El 31 de diciembre unas decenas de cónsules de la Milicia se presentaron ante Mussolini para exigirle que acabara con el respeto a la legalidad."
+      }
+     ]
     },
     {
-     "titulo": "El giro",
-     "nivel": "hecho",
-     "texto": "El ministro del Interior, Federzoni, ordenó restringir la prensa y cerrar círculos opositores: fin del Estado liberal. En los meses siguientes llegaron las leyes «fascistísimas»."
+     "titulo": "El discurso del 3 de enero",
+     "cuando": "3 – 14 de enero de 1925",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mussolini asumió en la Cámara la «responsabilidad política, moral e histórica» de lo ocurrido, retó a la oposición a acusarlo formalmente y anunció que la situación se aclararía en 48 horas. La oposición no supo reaccionar.\n\nEsa misma noche el ministro del Interior, Luigi Federzoni, telegrafió a los prefectos para que vigilaran y cerraran círculos y asociaciones, detuvieran opositores y aplicaran a fondo el decreto contra la prensa. En una semana había cientos de detenidos y muchos locales cerrados. Los historiadores, entre ellos Renzo De Felice, lo consideran el paso a la dictadura."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra sitúa ahí el giro al Estado totalitario: antes gobernaba con liberales y católicos y la oposición conservaba escaños."
+     "titulo": "Las leyes fascistísimas",
+     "cuando": "1925 – 1928",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La ley de diciembre de 1925 puso al jefe del Gobierno por encima del Parlamento, responsable solo ante el rey. Otras normas sometieron la prensa, permitieron legislar por decreto, sustituyeron los ayuntamientos electos por podestás nombrados y prohibieron la huelga, dejando la negociación colectiva a los sindicatos fascistas. En noviembre de 1926 se disolvieron los partidos y asociaciones contrarios al régimen, se creó el Tribunal Especial, con pena de muerte, y el confinamiento de antifascistas, y la Cámara declaró cesados a los diputados del Aventino y a los comunistas. En 1928 quedó la lista única."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se ha sostenido que la supresión de los demás partidos y del régimen liberal se consumó a lo largo de 1925. Las normas leídas sitúan el remate en 1926."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Coincide con lo leído, que lo considera historiográficamente el punto de inflexión."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El 3 de enero como punto de inflexión coincide con lo que sostiene la historiografía leída. Que fascistas mataron a Matteotti está establecido; nunca se demostró que Mussolini diera la orden."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -54741,12 +55127,27 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Michelson–Gale–Pearson experiment",
       "url": "https://en.wikipedia.org/wiki/Michelson–Gale–Pearson_experiment",
-      "consultado": "2026-12-07"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Michelson y Gale, Astrophysical Journal 61 (1925), p. 140",
       "url": "https://articles.adsabs.harvard.edu/pdf/1925ApJ....61..140M",
       "consultado": "2026-12-08"
+     },
+     {
+      "titulo": "Wikipedia (en): Sagnac effect",
+      "url": "https://en.wikipedia.org/wiki/Sagnac_effect",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Dayton Miller",
+      "url": "https://en.wikipedia.org/wiki/Dayton_Miller",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Michelson–Morley experiment",
+      "url": "https://en.wikipedia.org/wiki/Michelson–Morley_experiment",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -54757,6 +55158,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Antecedentes: el éter",
+     "cuando": "1904 – 1913",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se suponía que la luz viajaba por un medio, el éter. El experimento de Michelson y Morley (1887) no detectó el movimiento de la Tierra respecto de él, y la repetición de Morley con Dayton Miller en 1904 tampoco. Ese mismo año Michelson propuso un montaje para saber si la rotación terrestre afecta a la propagación de la luz. En 1913 el francés Georges Sagnac mostró con un interferómetro en anillo que la rotación desplaza las franjas, buscando probar el éter."
+      }
+     ]
+    },
+    {
+     "titulo": "El experimento",
+     "cuando": "1925",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Michelson y Henry G. Gale, con Pearson, montaron en Clearing (Illinois) un anillo de 1,9 kilómetros de perímetro. La luz de un arco de carbón lo recorría en los dos sentidos. No era un aparato de brazos como el de Miller: eran dos rectángulos, uno mucho mayor que otro, para medir la rotación.\n\nSe midió un desplazamiento de 230 milésimas de franja, con precisión de 5, frente a las 237 previstas. Confirmó la velocidad de rotación que daba la astronomía. Según sus autores, el resultado era compatible tanto con un éter en reposo como con la relatividad especial."
+      }
+     ]
+    },
+    {
+     "titulo": "Miller y los años siguientes",
+     "cuando": "1920 – 1930",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En paralelo, Miller midió en el monte Wilson una pequeña «deriva del éter», de unos 10 km/s cuando se esperaban cerca de 30. En una reunión publicada en 1928, con Michelson y Lorentz, se acordó que hacían falta más experimentos. Kennedy (1926), Illingworth (1927) y Joos (1930) no hallaron la señal, y nadie ha logrado reproducir los resultados de Miller; un análisis de 1955 los atribuyó en parte a fluctuaciones estadísticas y a la temperatura."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Michelson y Gale copiaron con una subvención el banco de Miller hacia 1927-1929, anunciaron que lo refutarían y nunca publicaron resultados claros. No encaja con lo comprobado: el experimento de Michelson y Gale se publicó en 1925 y era un montaje distinto, pensado para otra cosa."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que vino después",
+     "cuando": "hasta hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Un efecto Sagnac positivo es lo que predice la relatividad, porque la rotación es absoluta en ella. Hoy las correcciones de este tipo por la rotación terrestre se aplican de forma rutinaria en el GPS, y el mismo efecto se usa en los giroscopios láser."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El resultado por sí solo no decide entre éter en reposo y relatividad; la preferencia por esta viene del conjunto de experimentos. Ninguna fuente leída hoy habla de una subvención para copiar el aparato de Miller."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -58485,35 +58941,73 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Alleged British use of chemical weapons in the Iraqi Revolt",
       "url": "https://en.wikipedia.org/wiki/Alleged_British_use_of_chemical_weapons_in_the_Iraqi_Revolt",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Lo que se planteó",
-     "nivel": "hecho",
-     "texto": "El 12 de mayo de 1919 Churchill escribió en el Ministerio de Guerra que no entendía los escrúpulos sobre el gas, que estaba firmemente a favor de usar gas venenoso contra tribus «incivilizadas» y que no hacía falta emplear solo los más mortíferos, sino otros que causaran gran molestia y terror. El manual militar británico de 1914 consideraba que las leyes de la guerra no regían frente a pueblos «incivilizados»."
-    },
-    {
-     "titulo": "Lo que se hizo en Irak",
-     "nivel": "hecho",
-     "texto": "La mayoría de los historiadores sostiene que las autoridades británicas estudiaron el uso de armas químicas en la revuelta iraquí y no las usaron. Se llevaron granadas lacrimógenas y se aprobó su empleo, pero las pruebas las hallaron poco prácticas; el desarrollo se frenó por el coste político tras el tratado de desarme de Washington. Pesaron las dificultades prácticas más que reparos morales."
-    },
-    {
      "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Gran Bretaña había usado gas en Oriente Medio contra los otomanos, en la segunda batalla de Gaza. En 1919 el subsecretario para la India, lord Sinha, bloqueó un pedido de 16.000 proyectiles."
+     "cuando": "1914 – 1919",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El manual militar británico de 1914 decía que las leyes de la guerra solo regían entre naciones «civilizadas». En la Primera Guerra Mundial, Gran Bretaña usó gas contra los otomanos en Oriente Medio, sobre todo en la segunda batalla de Gaza. En julio de 1919 se enviaron proyectiles de gas a la India para la frontera del noroeste, pero lord Sinha, subsecretario para la India, bloqueó un pedido de 16.000 proyectiles: creía que solo debían usarse en represalia."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, Churchill ordenó en 1920 reprimir con gas una rebelión de kurdos e iraquíes, con unos 10.000 muertos, la primera vez que se gaseaba a civiles."
+     "titulo": "La nota de Churchill",
+     "cuando": "12 de mayo de 1919",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Churchill, secretario de Guerra y del Aire, escribió en una nota del Ministerio de Guerra que no entendía los escrúpulos sobre el gas y que estaba firmemente a favor de usar gas venenoso contra tribus «incivilizadas». Añadió que no hacía falta emplear solo los más mortíferos: otros podían causar gran molestia y terror sin efectos permanentes graves en la mayoría. En la misma nota defendía el gas lacrimógeno."
+      }
+     ]
+    },
+    {
+     "titulo": "La revuelta iraquí",
+     "cuando": "1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La opinión mayoritaria de los historiadores es que las autoridades británicas estudiaron usar armas químicas contra la revuelta y no lo hicieron. El 17 de septiembre Churchill autorizó enviar de Egipto a Irak proyectiles con un gas lacrimógeno para el ejército, pero las pruebas mostraron que harían falta demasiados para lograr efecto. El historiador R. M. Douglas concluyó en 2009 que no se usó gas venenoso."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Churchill ordenó en 1920 reprimir con gas una rebelión de kurdos e iraquíes, con unos 10.000 muertos, y que fue la primera vez que se gaseó a civiles."
+      }
+     ]
+    },
+    {
+     "titulo": "El gas desde el aire, descartado",
+     "cuando": "1921 – 1922",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La fuerza aérea siguió interesada: el 9 de enero de 1922 Churchill aprobó adaptar proyectiles de gas para lanzarlos desde aviones. El 31 de enero detuvo el plan, presionado por el Consejo del Aire, porque el tratado de Washington prohibía los gases asfixiantes y venenosos. Pesaron las dificultades prácticas y el coste político más que los reparos morales.\n\nUna carta errónea de un funcionario del Ministerio del Aire, de septiembre de 1921, afirmaba que el ejército ya había disparado gas en 1920; el ministerio se corrigió en diciembre."
+      }
+     ]
+    },
+    {
+     "titulo": "Cómo se discutió después",
+     "cuando": "1986 – 2009",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Charles Townshend afirmó en 1986 que el ejército había usado proyectiles de gas en 1920. La fuente más citada es Geoff Simons (1994). Lawrence James sostiene que Churchill accedió a una petición de la RAF pero no se usó; Niall Ferguson, que se contempló el gas mostaza y faltaron suministros. Douglas apunta que la contundencia de la nota de 1919 ayudó a creer que se había usado."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La postura de Churchill a favor del gas está documentada y el texto va más allá de los lacrimógenos en su frase literal, aunque añada que no hacían falta los más mortíferos. El uso en Irak lo rechaza la mayoría de los historiadores; la fuente más citada a favor es discutida."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que Churchill defendió el gas está documentado. El uso efectivo en Irak lo rechaza la mayoría de los historiadores, aunque hay voces contrarias. Ninguna fuente leída hoy sostiene con pruebas que fuera la primera vez que se gaseaba a civiles ni atribuye al gas la cifra de 10.000 muertos."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -58934,7 +59428,17 @@ window.CRONO = {
      {
       "titulo": "Rex Research: Lester Hendershot (recortes de prensa)",
       "url": "https://www.rexresearch.com/hendershot/hendershot.htm",
-      "consultado": "2026-12-04"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Time (5-3-1928): Aeronautics: Fuelless Motor",
+      "url": "https://time.com/archive/6818263/aeronautics-fuelless-motor/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Chemtrails (Substack): Lester Hendershot: Fuelless Motor",
+      "url": "https://chemtrails.substack.com/p/lester-hendershot-fuelless-motor",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -58950,6 +59454,57 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "El inventor y la idea",
+     "cuando": "1925 – febrero de 1928",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lester Jennings Hendershot, de 29 años en 1928, nació en Hyndman (Pensilvania), tenía pocos estudios y vivía cerca de Pittsburgh. Según su mujer, la máquina se le apareció en un sueño sobre las «corrientes de la tierra»; él contó que la halló buscando una brújula fiable para la aviación. D. Barr Peat, director del aeródromo Bettis, se entusiasmó con el modelo y se asoció con él. La prensa hablaba de capitalistas interesados en comprar o controlar el invento."
+      }
+     ]
+    },
+    {
+     "titulo": "Las demostraciones",
+     "cuando": "Febrero – marzo de 1928",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "William B. Stout, fabricante de aviones ligado a Ford, dijo haber visto una demostración «impresionante». En el campo militar de Selfridge lo presenciaron el mayor Thomas Lanphier, su comandante, y Charles Lindbergh. Lanphier contó que el primer modelo quemó el motor de una máquina de coser y tuvo encendida una lámpara 26 horas, y que él mismo ayudó a montar un segundo que encendió dos lámparas de 110 vatios. La revista Time recogió que los físicos veían plausible el principio, pero dudaban de que diera para algo más que un motor de juguete."
+      }
+     ]
+    },
+    {
+     "titulo": "La acusación de fraude",
+     "cuando": "1928",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El doctor Frederick Hochstetter, de Pittsburgh, lo denunció como un engaño: sostuvo que era un generador alimentado por una pila de lápiz de carbón escondida. Hendershot respondió que había usado esas pilas en experimentos anteriores, pero que el motor actual funcionaba con el campo magnético terrestre. En noviembre un congresista, M. Clyde Kelly, se planteaba pedirle una patente especial si cinco científicos lo aprobaban, y el inventor afirmaba tener un motor de 60 caballos en marcha desde hacía dos semanas."
+      }
+     ]
+    },
+    {
+     "titulo": "La explicación alternativa",
+     "cuando": "1928",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que antes del transistor muchos montajes de válvulas y mezclas de gases, entre ellos el de Hendershot, daban más energía de la que recibían, y que fueron silenciados poco a poco."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída muestra que un laboratorio independiente comprobara el aparato, ni que produjera energía sin una fuente oculta, ni que hubiera censura. La ficha recoge que en 1935 Hendershot reconoció usar una pequeña batería y que su socio negó que funcionara sin combustible; hoy no se ha podido releer la recopilación que lo cuenta."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -68399,7 +68954,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Peking Man",
       "url": "https://en.wikipedia.org/wiki/Peking_Man",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Britannica: Peking man",
@@ -68410,6 +68965,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Homo erectus pekinensis",
       "url": "https://es.wikipedia.org/wiki/Hombre_de_Pek%C3%ADn",
       "consultado": "2026-11-24"
+     },
+     {
+      "titulo": "Wikipedia (en): Pierre Teilhard de Chardin",
+      "url": "https://en.wikipedia.org/wiki/Pierre_Teilhard_de_Chardin",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -68421,6 +68981,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Los primeros hallazgos",
+     "cuando": "1918 – 1927",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1918 el geólogo sueco Johan Gunnar Andersson conoció el yacimiento de Zhoukoudian, a unos 50 km de Pekín. El paleontólogo austriaco Otto Zdansky halló allí un diente humano en 1921. En 1926 Andersson interesó en el lugar al anatomista canadiense Davidson Black, del Peking Union Medical College (financiado por la Fundación Rockefeller), al geólogo chino Weng Wenhao y a Teilhard de Chardin. En 1927 Black nombró con un solo diente nuevo el Sinanthropus pekinensis; Teilhard llegó a dudar de que fuera humano."
+      }
+     ]
+    },
+    {
+     "titulo": "Las grandes excavaciones",
+     "cuando": "1928 – 1937",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Teilhard se incorporó como asesor y geólogo; las excavaciones fueron un trabajo de equipo chino y occidental. En 1929 Black logró que la Fundación Rockefeller financiara un laboratorio propio, y el 2 de diciembre de ese año el chino Pei Wenzhong descubrió una bóveda craneal casi completa. Hasta 1936 aparecieron otras cuatro, y en total salieron restos de al menos 40 individuos y más de 100 000 piezas de herramientas de piedra. Hoy se clasifica como Homo erectus, de hace entre unos 800 000 y 230 000 años, aunque la cronología es imprecisa."
+      }
+     ]
+    },
+    {
+     "titulo": "La pérdida de los fósiles",
+     "cuando": "1937 – 1941",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La guerra con Japón frenó las excavaciones. Franz Weidenreich, sucesor de Black, hizo moldes y dibujos detallados. En 1941 se acordó enviar los originales a Estados Unidos en dos cajas, escoltadas por los marines; salieron del colegio el 4 de diciembre, el barco que debía recogerlos fue atacado y no se sabe qué fue de ellos. Cuatro dientes de las primeras campañas siguen en Upsala. Las excavaciones se reanudaron desde 1949."
+      }
+     ]
+    },
+    {
+     "titulo": "Teilhard y la acusación de engaño",
+     "cuando": "1953 – 1957",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La sospecha de fraude que sí ha rodeado a Teilhard es la de otro fósil: el hombre de Piltdown, en Inglaterra, destapado como falso en 1953. Había ayudado allí unos días en 1913; Stephen Jay Gould lo acusó de complicidad y otros especialistas lo rechazaron. Julian Huxley elogió su pensamiento en el prólogo de «El fenómeno humano», de 1955."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el hombre de Pekín fue un engaño urdido por Teilhard y que Julian Huxley le rindió homenaje en 1957."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída apoya que el hombre de Pekín sea falso: hay restos de muchos individuos, hallados por varios equipos y en campañas posteriores a 1949. Tampoco aparece el homenaje de 1957. Se ignora el paradero de los originales y se discute si aquellos homínidos dominaban el fuego o vivían en la cueva."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -71791,7 +72406,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Goetheanum",
       "url": "https://en.wikipedia.org/wiki/Goetheanum",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "HAL: «The First Goetheanum: A Centenary for Organic Architecture» (J. Paull)",
@@ -71815,28 +72430,46 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "El edificio",
-     "nivel": "hecho",
-     "texto": "Steiner lo concibió como obra de arte total: doble cúpula de madera sobre base de hormigón, vidrieras, pinturas sobre la evolución humana y columnas talladas. Empezado en 1913, se inauguró en septiembre de 1920."
+     "cuando": "1913 – 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Rudolf Steiner proyectó en Dornach (Suiza) un edificio de madera y hormigón con doble cúpula, concebido como obra de arte total, con vidrieras, pinturas sobre la evolución humana y columnas talladas. Se empezó en 1913 para acoger las representaciones de verano de la Sociedad Antroposófica y se abrió el 26 de septiembre de 1920."
+      }
+     ]
     },
     {
      "titulo": "El fuego",
-     "nivel": "hecho",
-     "texto": "La noche de fin de año de 1922 ardió hasta los cimientos pese a antropósofos y bomberos. Solo murió Jakob Ott, relojero y antropósofo local, a quien se acusó falsamente, ya muerto, de ser el incendiario."
+     "cuando": "31 de diciembre de 1922 – 1 de enero de 1923",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El edificio ardió la noche de fin de año. Hay quien afirma que fue provocado, pero no se ha probado."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se recuerda, con alguna duda, como un gran incendio ocurrido alrededor de un año antes de la muerte de Steiner."
+      }
+     ]
     },
     {
-     "titulo": "Después",
-     "nivel": "hecho",
-     "texto": "El segundo edificio, de hormigón, se terminó en 1928 y sigue en uso."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Artur Sala lo menciona con dudas, un año antes de la muerte de Steiner."
+     "titulo": "El segundo Goetheanum",
+     "cuando": "1923 – 1928",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1923 Steiner diseñó el sustituto, todo de hormigón visto. Las obras empezaron en 1924 y acabaron en 1928, ya muerto su autor. Es hoy el centro mundial del movimiento antroposófico y está protegido como monumento nacional suizo."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El relato popular dice que fue provocado, pero nunca se probó. Steiner murió en 1925, algo más de dos años después."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe qué causó el fuego. Steiner murió en 1925, más de dos años después del incendio."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -78115,12 +78748,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Edmund A. Walsh",
       "url": "https://en.wikipedia.org/wiki/Edmund_A._Walsh",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Región rusa de la Compañía de Jesús",
       "url": "https://jesuit.ru/russian-jesuit-region-welcomes-you/",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -78142,34 +78775,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El protagonista",
-     "nivel": "hecho",
-     "texto": "Edmund Walsh (nacido en 1885, sacerdote en 1916) organizó en 1919 la Escuela de Servicio Exterior de Georgetown."
+     "titulo": "El contexto",
+     "cuando": "1919 – 1921",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Rusia soviética sufrió en 1921 una gran hambruna, en plena persecución religiosa. El jesuita estadounidense Edmund Walsh (nacido en 1885) había organizado en 1919 la escuela de servicio exterior de Georgetown."
+      }
+     ]
     },
     {
-     "titulo": "La misión de 1922",
-     "nivel": "hecho",
-     "texto": "El Vaticano le encargó coordinar la misión pontificia de socorro contra la hambruna en Rusia, con cocinas católicas donde esperaban y comían niños. Walsh llegó a Moscú en marzo de 1922 y en junio Pío XI lo nombró director de la misión. Esta trabajó de agosto de 1922 a septiembre de 1924. Según el historiador Paul Gabel, citado por Wikipedia, tenía órdenes estrictas de los bolcheviques y del Vaticano de no hacer proselitismo."
+     "titulo": "La misión de socorro",
+     "cuando": "1922 – 1924",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Walsh fue nombrado representante católico en la American Relief Administration, la llamada «misión Hoover», y llegó a Moscú en marzo de 1922; en junio Pío XI lo puso al frente de la misión pontificia de socorro, en la que negoció con los dirigentes soviéticos los intereses católicos. Según el historiador Paul Gabel, llegó a dar comida diaria a más de 160.000 personas y gastó el equivalente a 1,5 millones de dólares; los bolcheviques y el Vaticano le prohibían hacer proselitismo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que en 1922 Lenin volvió a admitir oficialmente a los jesuitas en Rusia, como parte de su relación con la orden."
+      }
+     ]
     },
     {
-     "titulo": "Los jesuitas y las autoridades",
-     "nivel": "hecho",
-     "texto": "En la misión había miembros de cuatro órdenes: jesuitas, salesianos, verbitas y claretianos. Según el resumen del estudio de Evgenia Tokareva, su presencia era especialmente indeseada en los años de persecución religiosa y de los primeros grandes procesos contra clérigos ortodoxos y católicos, y Walsh irritó a las autoridades al informar al Vaticano de hechos desfavorables para ellas."
+     "titulo": "El choque",
+     "cuando": "1923",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Walsh presenció el juicio-farsa de 1923 contra el arzobispo Jan Cieplak y monseñor Konstanty Budkiewicz, ejecutado esa Pascua, y difundió las actas en la prensa extranjera, lo que frenó el reconocimiento diplomático de la URSS en varios países. El patriarca ortodoxo Tikhon acusó a la misión de proselitismo; los historiadores Gabel y Zatko sostienen que las pruebas no lo respaldan. En octubre fueron expulsados algunos católicos ligados a ella, supuestamente por hacer proselitismo."
+      }
+     ]
     },
     {
-     "titulo": "Después",
-     "nivel": "hecho",
-     "texto": "Walsh fue un anticomunista declarado y una autoridad sobre la Rusia soviética; medió en México en 1929 y asesoró en Núremberg en 1945-1946."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra sostiene que en 1922 Lenin volvió a admitir oficialmente a los jesuitas en Rusia, dentro de su relación con la orden."
+     "titulo": "Qué vino después",
+     "cuando": "1923 – 1992",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Walsh regresó convertido en anticomunista militante. La región rusa de la Compañía de Jesús sitúa su regreso oficial en 1992."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "No se ha hallado ninguna fuente de una readmisión formal: consta la presencia de jesuitas dentro de la misión de socorro, y la región rusa de la Compañía sitúa el regreso oficial en 1992. No se han leído el acuerdo del 12 de marzo de 1922, el artículo de M. P. Trythall (2018) ni el texto completo de Tokareva, así que la búsqueda no permite descartar la tesis del todo. La página de CNEWA no se pudo abrir."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Consta que hubo jesuitas en Rusia dentro de la misión de socorro, pero ninguna fuente leída habla de una readmisión formal de la orden. No se ha leído el texto del acuerdo de 1922 entre el Vaticano y el gobierno soviético, de modo que la tesis no se puede descartar del todo."
+      }
+     ]
     }
    ],
    "naturaleza": "logias",
@@ -81422,6 +82078,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Conferencia de San Remo",
       "url": "https://es.wikipedia.org/wiki/Conferencia_de_San_Remo",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): Mandatory Palestine",
+      "url": "https://en.wikipedia.org/wiki/Mandatory_Palestine",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -81447,29 +82108,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Cómo surgió",
-     "nivel": "hecho",
-     "texto": "Tras la revuelta árabe de 1916, fuerzas británicas expulsaron a las otomanas del Levante. Londres había ofrecido independencia árabe en la correspondencia Husayn-McMahon, pero repartió Siria con Francia en el acuerdo Sykes-Picot, visto por los árabes como traición, y en 1917 prometió con la Declaración Balfour un hogar nacional judío."
+     "titulo": "Promesas en plena guerra",
+     "cuando": "1915 – 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la correspondencia McMahon-Husayn, Londres se comprometió a respetar la independencia árabe si había revuelta, que estalló en 1916. Pero con el acuerdo Sykes-Picot se repartió con Francia la Siria otomana, lo que los árabes vieron como una traición, y en 1917, con la Declaración Balfour, prometió su apoyo a un «hogar nacional» judío en Palestina. Entre 1917 y 1918 las tropas británicas expulsaron a las otomanas del Levante."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien resume el proceso así: Gran Bretaña echó a los otomanos de Palestina y después, en San Remo y bajo la Sociedad de las Naciones, se creó el mandato británico."
+      }
+     ]
     },
     {
      "titulo": "El mandato",
-     "nivel": "hecho",
-     "texto": "Se estableció en 1920 y la Sociedad de Naciones lo formalizó en 1922, con inglés, árabe y hebreo como idiomas oficiales. Hubo oleadas de inmigración judía y auge de los dos nacionalismos, que llevaron a la revuelta árabe de 1936-1939 y la insurgencia judía de 1944-1948."
+     "cuando": "1920 – 1929",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En julio de 1920 una administración civil sustituyó a la militar, con Herbert Samuel, sionista y antiguo ministro británico, como primer alto comisionado. La Sociedad de las Naciones concedió formalmente el mandato en 1922. Al empezar, la población era musulmana en un 78 %, judía en un 11 % y cristiana en un 10 % aproximadamente.\n\nEl consejo legislativo previsto en 1922 fracasó: los árabes protestaron porque, siendo el 88 %, solo tenían el 43 % de los puestos, y boicotearon las elecciones. Hubo disturbios en 1921 y en 1929; en estos últimos murieron 250 personas."
+      }
+     ]
     },
     {
-     "titulo": "Final",
-     "nivel": "hecho",
-     "texto": "La ONU aprobó en noviembre de 1947 partirlo en dos Estados. Los británicos fijaron el final para la medianoche del 14 de mayo de 1948 y se fueron retirando. La guerra dividió el territorio entre Israel, Jordania, que se anexionó Cisjordania, y Egipto en Gaza."
+     "titulo": "Inmigración, dinero y revuelta",
+     "cuando": "1929 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Agencia Judía funcionó desde 1929 como un casi gobierno que gestionaba la inmigración y la compra de tierras. Entre 1922 y 1947 la economía judía creció un 13,2 % anual, sobre todo por la inmigración y el capital extranjero, frente al 6,5 % de la árabe.\n\nEn 1936 estalló la revuelta árabe. En 1937 la comisión Peel propuso partir el territorio y los árabes lo rechazaron. Los británicos aplastaron la revuelta: al acabar, en 1939, habían muerto más de 5.000 árabes, 400 judíos y 200 británicos. El Libro Blanco de 1939 limitó la inmigración y la compra de tierras por judíos."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra cuenta que Gran Bretaña expulsó a los otomanos y que tras San Remo y bajo la Sociedad de Naciones se creó el mandato."
+     "titulo": "Guerra e insurgencia",
+     "cuando": "1939 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Unos 30.000 judíos de Palestina sirvieron en las fuerzas británicas. Los que huían de los nazis por encima del cupo eran internados o deportados. En 1944 el grupo Lehi asesinó en El Cairo al ministro británico lord Moyne, y en 1946 el Irgún voló el hotel Rey David de Jerusalén, con 92 muertos. Londres llegó a necesitar más de 100.000 soldados; la situación se hizo impopular en Gran Bretaña y el Congreso de EE. UU. retrasó préstamos que necesitaba para su reconstrucción."
+      }
+     ]
+    },
+    {
+     "titulo": "El final",
+     "cuando": "1947 – 1948",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Londres llevó el asunto a la ONU, que el 29 de noviembre de 1947 aprobó partir el territorio en dos Estados, por 33 votos contra 13 y 10 abstenciones. La Agencia Judía aceptó; los dirigentes árabes lo rechazaron y empezó la guerra civil. El mandato acabó a medianoche del 14 de mayo de 1948. La guerra dejó el territorio dividido entre Israel, Transjordania, que se anexionó Cisjordania, y Egipto en Gaza."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La secuencia coincide con lo leído. Las promesas incompatibles a árabes y judíos son el punto central para entender el conflicto."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Si las promesas hechas a árabes y judíos podían cumplirse a la vez es la cuestión de fondo. El ministro Bevin admitió en 1947 que no se habían logrado las instituciones de autogobierno que exigía el mandato; las fuentes leídas no cierran el reparto de responsabilidades."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -85339,17 +86038,17 @@ window.CRONO = {
      {
       "titulo": "FRUS 1925, vol. II: Morgan al Secretario de Estado (18-11-1925)",
       "url": "https://history.state.gov/historicaldocuments/frus1925v02/d317",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "FRUS 1925, vol. II: Secretario de Estado a Morgan (préstamo de 100 millones)",
       "url": "https://history.state.gov/historicaldocuments/frus1925v02/d318",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Thomas W. Lamont",
       "url": "https://en.wikipedia.org/wiki/Thomas_W._Lamont",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -85371,23 +86070,60 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién era Lamont",
-     "nivel": "hecho",
-     "texto": "Thomas Lamont (1870-1948), hijo de un pastor metodista de pocos recursos, estudió en Harvard, empezó de periodista y pasó a los negocios y a la banca; presidió el comité que renegoció la deuda exterior de México."
+     "cuando": "1870 – 1924",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Thomas W. Lamont (1870-1948), hijo de un pastor metodista de pocos recursos, estudió en Harvard, empezó de periodista y pasó a los negocios y a la banca. En 1911 se hizo socio de J. P. Morgan & Co. Representó al Tesoro de EE. UU. en la Conferencia de Paz de París, participó en el Plan Dawes de 1924 sobre las reparaciones alemanas, presidió el comité de banqueros que renegoció la deuda de México y asesoró de modo oficioso a varios presidentes. Fue uno de los principales agentes de las inversiones de Morgan en el extranjero."
+      }
+     ]
     },
     {
-     "titulo": "El préstamo a Italia",
-     "nivel": "hecho",
-     "texto": "Se describió como una especie de «misionero» del fascismo italiano y consiguió para el gobierno de Mussolini un préstamo de 100 millones de dólares. Después consideró intolerable la guerra de Etiopía de 1935, y en 1940 la policía fascista detuvo al representante de J. P. Morgan en Italia, Giovanni Fummi."
+     "titulo": "El contexto: Mussolini en el poder",
+     "cuando": "1922 – 1925",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mussolini gobernaba desde la marcha sobre Roma de octubre de 1922, y en enero de 1925 abrió la dictadura."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Lamont fue el principal valedor de Mussolini en el mundo anglosajón, que presidió la sociedad angloamericana de los Peregrinos entre 1939 y 1945 y que los Morgan siguieron desde Italia, en primera línea, el ascenso fascista. Una de esas versiones fecha esa presencia en 1932, después de la marcha sobre Roma."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano lo presenta como el mayor valedor de Mussolini en el mundo anglosajón y presidente de los Peregrinos (1939-1945); dice que presionó junto a Morgan para un crédito de 50 millones en 1925 y cita una reunión de Morgan con Mussolini ese año."
+     "titulo": "El préstamo de 1925",
+     "cuando": "abril – noviembre de 1925",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores afirman que Lamont y Morgan presionaron al secretario de Estado Kellogg para dar a Italia un crédito de 50 millones de dólares, y sitúan, por un recorte de prensa, una reunión de J. P. Morgan con Mussolini en Roma el 13 de abril de 1925."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 14 de noviembre de 1925 Italia y EE. UU. acordaron en Washington el arreglo de la deuda italiana. El 17, Lamont avisó por teléfono al Departamento de Estado de que negociaban con el conde Volpi, ministro italiano de Hacienda, un préstamo de 100 millones de dólares para estabilizar la moneda, y el contrato se firmó el 18. El 23, el Departamento contestó que no ponía objeciones a la emisión en el mercado estadounidense, sin juzgarla como negocio, y pidió que el folleto no mencionara la actitud del Gobierno."
+      }
+     ]
+    },
+    {
+     "titulo": "Después",
+     "cuando": "1926 – 1943",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lamont se describió como una especie de «misionero» del fascismo italiano; su biografía en Wikipedia sitúa el préstamo en 1926, aunque la carta de la firma prueba que se firmó en 1925. La guerra de Etiopía de 1935 le pareció intolerable. En septiembre de 1940 la policía fascista detuvo a Giovanni Fummi, representante principal de J. P. Morgan en Italia, y Lamont gestionó su liberación. En 1943 pasó a presidir la banca."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El apoyo y el préstamo constan, de 100 millones, no 50.\n\nContrastada la fecha: según la carta de J. P. Morgan & Co. al secretario de Estado, el contrato del préstamo se firmó el 18 de noviembre de 1925. El 1926 de una entrada leída antes queda descartado. En lo leído no aparecen los Peregrinos ni la reunión."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El apoyo de Lamont y el préstamo están comprobados, por 100 millones y no 50. Las fuentes leídas hoy no mencionan la reunión del 13 de abril, la presidencia de los Peregrinos ni presiones sobre Kellogg."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -86372,6 +87108,16 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Lenin",
       "url": "https://es.wikipedia.org/wiki/Lenin",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Vladimir Lenin",
+      "url": "https://en.wikipedia.org/wiki/Vladimir_Lenin",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Lenin's Testament",
+      "url": "https://en.wikipedia.org/wiki/Lenin's_Testament",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -86393,24 +87139,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "La enfermedad",
-     "nivel": "hecho",
-     "texto": "Lenin conservaba una bala en el cuello de un atentado, extraída en 1922; en mayo de ese año sufrió un primer infarto cerebral y en diciembre otro que lo dejó en silla de ruedas. En marzo de 1923, tras saber de un altercado entre Krúpskaya y Stalin, sufrió el tercero y perdió el habla."
+     "titulo": "El atentado y la salud",
+     "cuando": "1918 – 1921",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 30 de agosto de 1918 Fanny Kaplan le disparó y le hirió con dos balas; se recuperó, pero su salud quedó dañada. A finales de 1921 estaba gravemente enfermo, con insomnio y dolores de cabeza; llegó a plantearse el suicidio y pidió a Krúpskaya y a Stalin que le consiguieran cianuro."
+      }
+     ]
     },
     {
-     "titulo": "El final",
-     "nivel": "hecho",
-     "texto": "Entre diciembre de 1922 y marzo de 1923 solo pudo dictar artículos, algunos secretos; había decidido dejar un testamento al partido. Murió en Gorki el 21 de enero de 1924."
+     "titulo": "Los infartos cerebrales",
+     "cuando": "1922 – 1923",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lo atendieron 26 médicos, muchos extranjeros, sin acordar la causa. En abril de 1922 le extrajeron las balas; en mayo sufrió el primer infarto cerebral y en diciembre el segundo. Ese mes el Politburó encargó a Stalin controlar quién podía verlo."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra habla de una «oportuna» muerte de quien no veía a Stalin capacitado para gobernar, que abrió paso a un «títere» elegido por «oscuras sombras del poder»."
+     "titulo": "El testamento y la lucha por el poder",
+     "cuando": "diciembre de 1922 – marzo de 1923",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dictó entonces las notas conocidas como su testamento: criticaba a varios dirigentes y en una posdata pedía apartar a Stalin de la secretaría general por demasiado brusco. Riñó con él por el trato a Krúpskaya. Stalin colocaba mientras tanto a sus partidarios. En marzo de 1923 el tercer infarto le dejó sin habla, y Krúpskaya guardó el texto en secreto. La mayoría de los historiadores lo da por auténtico; algunos, como Kotkin o Sájarov, lo dudan."
+      }
+     ]
+    },
+    {
+     "titulo": "La muerte",
+     "cuando": "1924",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 21 de enero de 1924 cayó en coma y murió en Gorki, a los 53 años; la causa oficial fue una enfermedad incurable de los vasos sanguíneos. Cerca de un millón de personas pasaron ante el cuerpo, que se embalsamó pese a las protestas de Krúpskaya. El estudio de su cerebro halló una esclerosis grave."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después",
+     "cuando": "1924 – 1926",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El testamento no se impuso: se decidió no difundirlo y Stalin siguió en el cargo. Max Eastman lo dio a conocer en Occidente en 1925 y lo publicó en inglés en 1926."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien ve «oportuna» la muerte de quien no consideraba a Stalin capaz de gobernar, porque abrió paso a un títere que unas «oscuras sombras del poder» juzgaban idóneo para su plan."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La enfermedad larga y progresiva está descrita y explica la muerte sin intervención de nadie. En lo leído no hay indicio de que fuera provocada.\n\nQue Stalin se benefició es cierto; no prueba causa."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La enfermedad larga y el hallazgo en el cerebro explican la muerte sin intervención de nadie, y ninguna fuente leída da indicios de que fuera provocada. Que Stalin se beneficiara no lo prueba."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -86809,7 +87598,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (francés): Benito Mussolini, distinciones",
       "url": "https://fr.wikipedia.org/wiki/Benito_Mussolini",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Benito Mussolini",
@@ -86819,7 +87608,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (italiano): Benito Mussolini, onorificenze",
       "url": "https://it.wikipedia.org/wiki/Benito_Mussolini",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (de): Benito Mussolini",
+      "url": "https://de.wikipedia.org/wiki/Benito_Mussolini",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Orden de Malta",
+      "url": "https://es.wikipedia.org/wiki/Orden_de_Malta",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -86836,24 +87635,47 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Contexto",
-     "nivel": "hecho",
-     "texto": "Mussolini presidía el gobierno italiano desde 1922. En esos años buscó el entendimiento con la Iglesia que culminó en los pactos de 1929."
+     "titulo": "La Orden",
+     "cuando": "1113 – 1923",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Orden de Malta, o de San Juan de Jerusalén, nació como institución hospitalaria para peregrinos, fue reconocida por el papa en 1113, tomó después carácter militar y tiene su sede en Roma desde 1834. Es una orden religiosa católica y a la vez un soberano sin territorio. En sus normas, el grupo de caballeros de honor y devoción está reservado a la nobleza de sangre."
+      }
+     ]
     },
     {
-     "titulo": "El dato",
-     "nivel": "hecho",
-     "texto": "Las listas de condecoraciones de las Wikipedias en francés e italiano dan el grado de bailío gran cruz de honor y devoción y la fecha del 2 de abril de 1923. La alemana lo clasifica con ese grado y la española, entre los caballeros de la Orden, sin que en lo buscado dé fecha."
+     "titulo": "La distinción",
+     "cuando": "2 de abril de 1923",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las Wikipedias en francés e italiano recogen entre las condecoraciones de Mussolini el grado de bailío gran cruz de honor y devoción, ambas con fecha del 2 de abril de 1923. La alemana lo clasifica con ese mismo grado y la española, entre los caballeros de la Orden. Mussolini, hijo de un herrero, llevaba entonces unos meses al frente del Gobierno."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien destaca que recibió una condecoración de la Orden de Malta, a la que describe como católica, aristocrática y conservadora."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra afirma que Mussolini recibió una condecoración de la Orden de Malta, que describe como católica, aristocrática y conservadora."
+     "titulo": "El acercamiento posterior",
+     "cuando": "1923 – 1929",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En esos años el jefe fascista buscó ganarse a la mayoría católica: bautizó a sus hijos en 1923, se casó por la Iglesia en 1925 y en 1929 firmó los Pactos de Letrán con la Santa Sede."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Falta una fuente de la propia Orden o un documento. Las dos listas no llevan nota y pueden depender una de otra, así que la fecha y el grado se apoyan, por ahora, en lo que equivale a una sola fuente enciclopédica."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha hallado documento ni fuente de la propia Orden. Las listas enciclopédicas pueden copiarse entre sí, así que el grado y la fecha se apoyan en poco. Tampoco se sabe quién propuso la distinción ni qué se buscaba con ella; una condecoración a un jefe de Gobierno no prueba dependencia."
+      }
+     ]
     }
    ],
    "naturaleza": "logias",
@@ -86912,6 +87734,16 @@ window.CRONO = {
       "titulo": "Wikipedia: Benito Mussolini",
       "url": "https://es.wikipedia.org/wiki/Benito_Mussolini",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): Benito Mussolini",
+      "url": "https://en.wikipedia.org/wiki/Benito_Mussolini",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Lateran Treaty",
+      "url": "https://en.wikipedia.org/wiki/Lateran_Treaty",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -86936,24 +87768,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Anticlerical de origen",
-     "nivel": "hecho",
-     "texto": "Mussolini atacó con dureza el cristianismo y la Iglesia en su etapa socialista, pidió expulsar del partido a quienes aceptaran ritos religiosos y fue expulsado en 1914 del Partido Socialista por su nacionalismo."
+     "titulo": "Un anticlerical en el socialismo",
+     "cuando": "1883 – 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Benito Mussolini nació en 1883 en la Romaña, de un padre herrero, socialista y anticlerical y de una maestra muy católica. En su juventud atacó con dureza el cristianismo y la Iglesia, denunció a los socialistas que bautizaban a sus hijos y pidió expulsar del partido a quienes se casaran por la Iglesia. En 1912 entró en la dirección del Partido Socialista y dirigió su periódico, «Avanti!»; con la guerra de 1914 pasó al bando intervencionista."
+      }
+     ]
     },
     {
-     "titulo": "El acercamiento",
-     "nivel": "hecho",
-     "texto": "En el poder buscó apoyo apaciguando a la mayoría católica: en 1924 comulgaron tres de sus hijos y en 1925 se casó por la Iglesia. En 1929 firmó los Pactos de Letrán. Tras acuerdos de 1931, Pío XI le concedió en 1932 la Orden de la Espuela de Oro, segunda condecoración papal, y Mussolini visitó la Santa Sede."
+     "titulo": "Llegada al poder con apoyos",
+     "cuando": "1922 – 1925",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El rey Víctor Manuel III lo nombró jefe del Gobierno en 1922, tras la Marcha sobre Roma. Su primer gabinete fue una coalición conservadora que reunía la voluntad de la industria, la monarquía y la Iglesia, con ministros de la derecha del Partido Popular católico. En 1923 el ala conservadora del catolicismo político ingresó en el Partido Fascista, y en julio Luigi Sturzo, jefe de los populares, dejó el partido por presión del Vaticano.\n\nEn la crisis por el asesinato del diputado Matteotti el rey se negó a destituirlo, y el 3 de enero de 1925 Mussolini abandonó toda apariencia democrática."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra sostiene que un plan liberal acabó en dictadura, alianza con Hitler, cierre de logias y persecución de judíos; presenta a Mussolini como títere, con un jesuita en medio, y como fracaso de los «anglovenecianos» y victoria de los «nacionalcatólicos»."
+     "titulo": "El pacto con la Iglesia",
+     "cuando": "1923 – 1932",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Para ganarse a la mayoría católica hizo bautizar a sus hijos en 1923 y en 1925 se casó por la Iglesia con Rachele, con la que ya estaba casado por lo civil. Las negociaciones empezaron en 1926 y el 11 de febrero de 1929 se firmaron los Pactos de Letrán: nació el Estado de la Ciudad del Vaticano, el catolicismo quedó como religión del Estado, la Santa Sede recibió una compensación económica, se enseñó religión en las escuelas, el clero obtuvo subvenciones y exenciones y se prohibieron la masonería y el control de la natalidad. Pío XI llamó a Mussolini hombre de la Providencia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el régimen llegó con un plan de raíz liberal que fracasó: lo que se presenta como derrota de una corriente que llaman «anglovenecianos» y victoria de los «nacionalcatólicos», que lo habrían apartado de ese plan. En medio sitúan a los jesuitas, interesados en los dos bandos con vistas a la gran guerra que se preparaba, y ven en Mussolini el ejemplo mismo de un títere con un jesuita por medio."
+      }
+     ]
+    },
+    {
+     "titulo": "Choques y deriva",
+     "cuando": "1929 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras firmar, Mussolini afirmó que la Iglesia estaba subordinada al Estado y en los tres meses siguientes secuestró más ediciones de periódicos católicos que en los siete años anteriores; según se cuenta, estuvo cerca de ser excomulgado. En 1932 escenificó la reconciliación con Pío XI. En 1938 recuperó el lenguaje anticlerical y en privado llegó a llamar al papado un tumor que había que extirpar.\n\nEse año promulgó las leyes raciales contra los judíos; el Vaticano consideró que la prohibición de matrimonios mixtos violaba el concordato. La alianza militar con Alemania llegó en mayo de 1939."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunas lecturas ven el recorrido como la deriva de aquel primer plan hacia la dictadura de partido único, la alianza con Hitler, el cierre de las logias, el acoso a los judíos y la proclamación de un nuevo imperio romano."
+      }
+     ]
+    },
+    {
+     "titulo": "La caída",
+     "cuando": "1940 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entró en la guerra en junio de 1940. El 24 de julio de 1943 el Gran Consejo Fascista se volvió contra él y al día siguiente el rey lo destituyó y lo hizo detener. Los alemanes lo rescataron en septiembre y lo pusieron al frente de la República Social Italiana; murió en abril de 1945."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Hubo pacto y beneficio mutuo, documentados. Un trato entre dos poderes no es lo mismo que dirigir a una de las partes, y el pasado anticlerical apunta a un cálculo. En lo leído no aparece el jesuita.\n\nPendiente: los choques entre la Santa Sede y el régimen."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Están documentados el pacto, el beneficio mutuo y la presión vaticana sobre el partido católico. Eso no prueba que la Santa Sede dirigiera a Mussolini: hubo choques abiertos, y quien lo apartó del poder fue el rey tras el voto de sus propios jerarcas. Ninguna fuente leída menciona a un jesuita que lo manejara."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -98966,12 +99845,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Kalergi Plan",
       "url": "https://en.wikipedia.org/wiki/Kalergi_Plan",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Richard von Coudenhove-Kalergi",
       "url": "https://en.wikipedia.org/wiki/Richard_von_Coudenhove-Kalergi",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -98985,29 +99864,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Qué es",
-     "nivel": "hecho",
-     "texto": "El llamado «plan Kalergi» es una teoría conspirativa de extrema derecha y antisemita: afirma que Richard Coudenhove-Kalergi urdió sustituir a los europeos blancos mediante la inmigración."
-    },
-    {
-     "titulo": "De dónde sale",
-     "nivel": "hecho",
-     "texto": "Parte de un pasaje de su libro Praktischer Idealismus (1925), donde predecía que la humanidad futura sería mestiza. El neonazi austriaco Gerd Honsik difundió la idea en un libro de 2005. Circula con citas deformadas, como la falsa de que los judíos gobernarían Europa. Organizaciones antirracistas lo describen como versión de la teoría del «genocidio blanco», y el diario Linkiesta lo comparó con los Protocolos."
-    },
-    {
      "titulo": "Quién fue Kalergi",
-     "nivel": "hecho",
-     "texto": "Político y filósofo (1894-1972), hijo de un diplomático austrohúngaro y de una japonesa, pionero de la integración europea y presidente de la Unión Paneuropea durante 49 años."
+     "cuando": "1894 – 1923",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Richard von Coudenhove-Kalergi (1894-1972) fue hijo de un conde y diplomático austrohúngaro y de la japonesa Mitsuko Aoyama. Se crio en las fincas familiares de Bohemia, se doctoró en Filosofía en Viena en 1917 y en 1915 se casó con la actriz judía Ida Roland. En 1923 publicó «Pan-Europa» y lanzó el movimiento paneuropeo, pionero de la integración europea, que presidió hasta su muerte."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Giuseppe Nocera lo cita como ejemplo de señalar al ejecutor y no a los verdaderos ideólogos, que para él serían los Habsburgo."
+     "titulo": "El libro de 1925",
+     "cuando": "1925",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En «Praktischer Idealismus» predijo que la desaparición de las clases hereditarias y de las distancias llevaría a una humanidad futura mestiza, que sustituiría la diversidad de pueblos por la diversidad de personas. Es una predicción: el pasaje no describe medidas para provocarla."
+      }
+     ]
+    },
+    {
+     "titulo": "El blanco de los nazis",
+     "cuando": "1928 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hitler atacó su paneuropeísmo y lo llamó bastardo en su «Segundo libro» (1928). Los nazis veían la Unión Paneuropea como un instrumento de la masonería (Kalergi había estado en una logia de Viena entre 1921 y 1926) y en 1943 le retiraron el doctorado tratándolo de judío, aunque no lo era. Huyó de Austria en 1938 y acabó en EE. UU. Aquella propaganda es la base de la teoría posterior."
+      }
+     ]
+    },
+    {
+     "titulo": "El «plan Kalergi»",
+     "cuando": "2005 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La teoría, de extrema derecha y antisemita, afirma que Kalergi urdió sustituir a los europeos blancos mediante la inmigración para que una élite judía gobernara una población sin identidad. El neonazi austriaco Gerd Honsik la desarrolló en un libro de 2005. Circula con citas fuera de contexto o falsas, como la de que los judíos gobernarían Europa. El Southern Poverty Law Center y Hope not Hate la describen como una versión del «genocidio blanco», y el diario italiano Linkiesta la calificó de bulo comparable a los Protocolos. Se ha difundido en Europa y en Norteamérica."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que al hablar de este plan se señala al ejecutor, el conde, y se deja fuera a los verdaderos ideólogos, que serían los Habsburgo."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Una predicción en un libro no es un plan: no hay documento que describa medidas para ejecutarlo. En lo leído no aparecen los Habsburgo como ideólogos.\n\nSe recoge con aviso por su carácter antisemita."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se conoce, en lo leído, ningún documento con un plan de sustitución. Kalergi colaboró con políticos como Otto de Habsburgo, pero eso no prueba que los Habsburgo idearan nada de esto."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -109642,7 +110549,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Chatham House",
       "url": "https://en.wikipedia.org/wiki/Chatham_House",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -109660,29 +110567,57 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Origen",
-     "nivel": "hecho",
-     "texto": "Nació de una reunión convocada por Lionel Curtis el 30 de mayo de 1919 entre delegados británicos y estadounidenses de la conferencia de París, que defendía el estudio experto de las relaciones internacionales. Los británicos fundaron su instituto en Londres; Balfour y Clynes estuvieron entre sus primeros presidentes."
+     "titulo": "Origen en París",
+     "cuando": "1919",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 30 de mayo de 1919, Lionel Curtis reunió a delegados británicos y estadounidenses de la Conferencia de Paz de París. Defendía que el análisis experto de las relaciones internacionales continuara en un instituto. Las dos delegaciones acabaron creando organismos separados: los estadounidenses, el Council on Foreign Relations de Nueva York."
+      }
+     ]
     },
     {
-     "titulo": "Sede y regla",
-     "nivel": "hecho",
-     "texto": "En 1922, por donación del canadiense Leonard y su esposa, se instaló en Chatham House. De allí viene la «regla de Chatham House»: se puede contar lo tratado, pero no quién lo dijo ni quién asistió."
+     "titulo": "Fundación y sede",
+     "cuando": "1920 – 1926",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Instituto Británico de Asuntos Internacionales celebró su reunión inaugural el 5 de julio de 1920, presidida por Robert Cecil; Edward Grey propuso su creación. Ambos, con Arthur Balfour y John R. Clynes, fueron sus primeros presidentes. En 1922 recibió como regalo del canadiense R. W. Leonard el edificio de Chatham House y empezó a publicar la revista International Affairs. En 1926 obtuvo la carta real y pasó a ser «Royal»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que se fundó en 1920 con la dinastía Astor y que, aunque se presenta como centro de pensamiento, actúa como un gran poder de influencia entre la política y las corporaciones que mantiene a los gobiernos dentro de las reglas del FMI y del Banco Mundial."
+      }
+     ]
+    },
+    {
+     "titulo": "Seguir el dinero",
+     "cuando": "1929 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1929 lo dirigió Ivison Macadam, que consiguió fondos para ampliar la sede: Waldorf Astor, John Power y otros pagaron buena parte de un edificio contiguo, y los hijos de Astor costearon la unión de las propiedades. En la Segunda Guerra Mundial, con Astor como presidente, su servicio de prensa e investigación trabajó desde Oxford para el Foreign Office, al que acabó trasladado en 1943. Varios de sus miembros pasaron después a la ONU y al FMI, y su estudio sobre el oro influyó en el sistema de Bretton Woods."
+      }
+     ]
     },
     {
      "titulo": "Hoy y críticas",
-     "nivel": "hecho",
-     "texto": "Admite socios individuales y empresas, universidades, embajadas y ONG, y se organiza en trece programas. Se le critica elitismo, poca transparencia de financiación, afinidad con políticas intervencionistas y sus vínculos iniciales con el imperialismo británico."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Giuseppe Nocera dice que se fundó con la dinastía Astor, recibió el título «Royal» en 1926 y, presentándose como centro de pensamiento, actúa como gran poder de influencia."
+     "cuando": "Actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tiene unos 6.000 socios individuales, además de empresas, universidades, embajadas y ONG. Entre sus socios corporativos figuran BP, ExxonMobil, Shell, HSBC, BAE Systems, Northrop Grumman, el Banco de Inglaterra, el ministerio de Defensa y el Foreign Office, además de fundaciones como Open Society, Carnegie y Gates. La «regla de Chatham House» permite contar lo tratado, pero no quién lo dijo ni quién asistió; la mayoría de las reuniones son abiertas a cita.\n\nSe le critica elitismo, poca transparencia en la financiación, afinidad con políticas intervencionistas y sus vínculos iniciales con el imperialismo británico."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La influencia y la opacidad de financiación son críticas documentadas. En lo leído hoy no aparecen los Astor.\n\nLectura de trabajo de Nexus: Curtis, de la Mesa Redonda, une este instituto con la red imperial de Milner. Pendiente: sus donantes."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El dinero de los Astor está documentado desde 1929, pero lo leído no los pone entre los fundadores de 1920. Tampoco prueba que el instituto obligue a ningún gobierno a seguir las reglas del FMI o del Banco Mundial."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -112185,7 +113120,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Banco di Roma",
       "url": "https://it.wikipedia.org/wiki/Banco_di_Roma",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Bank of Italy",
@@ -112195,7 +113130,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Ernesto Pacelli",
       "url": "https://en.wikipedia.org/wiki/Ernesto_Pacelli",
-      "consultado": "2026-12-08"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Banco di Roma",
+      "url": "https://en.wikipedia.org/wiki/Banco_di_Roma",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -112216,29 +113156,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El banco",
-     "nivel": "hecho",
-     "texto": "Lo fundaron en 1880 nobles romanos: el príncipe Bandini, el duque Francesco Borghese y el marqués Mereghi, con el príncipe Placido Gabrielli de presidente. Con Ernesto Pacelli (1903-1915) se expandió por Italia y fue el primer banco italiano con filiales en el extranjero."
+     "titulo": "El banco de la nobleza romana",
+     "cuando": "1880 – 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Banco di Roma se fundó el 9 de marzo de 1880 por iniciativa de nobles romanos: el príncipe Giustiniano Bandini, el duque Francesco Borghese y el marqués Mereghi, con el príncipe Placido Gabrielli de presidente. Con Ernesto Pacelli, asesor financiero de varios papas y primo del futuro Pío XII, presidente desde 1903, se extendió por Italia y fue el primer banco italiano con filiales en el extranjero.\n\nLa Santa Sede guardaba allí grandes depósitos y en 1914 poseía el 25 % del capital; varias propiedades papales figuraban a nombre de Pacelli por la incertidumbre de la «cuestión romana»."
+      }
+     ]
     },
     {
-     "titulo": "Libia y la crisis",
-     "nivel": "hecho",
-     "texto": "Cerrado el paso en Italia por la Banca Commerciale y el Credito Italiano, se volcó en el Mediterráneo, sobre todo en Libia; según lo leído, la guerra de Giolitti contra Turquía se decidió también para salvarlo de la quiebra y la expropiación. Después el banco central lo refinanció por temor a otro hundimiento como el de la Banca di Sconto."
+     "titulo": "Libia",
+     "cuando": "1907 – 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con la expansión en Italia frenada por la Banca Commerciale y el Credito Italiano, el banco se volcó en el Mediterráneo, sobre todo en Libia. Una de las razones de que el Gobierno de Giolitti declarara la guerra a Turquía fue salvar al banco del hundimiento y de una posible expropiación. En 1914 las pérdidas obligaron a reducir capital y el Banco de Italia lo ayudó a recuperarse."
+      }
+     ]
     },
     {
-     "titulo": "Salida",
-     "nivel": "hecho",
-     "texto": "En 1923, ya con el fascismo, lo tomó la Società Nazionale Mobiliare, participada por un consorcio público de crédito industrial y por los dos grandes bancos."
+     "titulo": "El Vaticano sale",
+     "cuando": "1915 – 1916",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A comienzos de 1915 hubo retiradas masivas, y Benedicto XV organizó un rescate de 9 millones de liras a través del Credito Nazionale, ligado a la banca católica y garantizado con las acciones vaticanas. En 1916 Carlo Santucci sustituyó a Pacelli, que debía mucho dinero al banco, y la Santa Sede entregó sus acciones: desde entonces no controló un paquete significativo, aunque conservó depósitos."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra sitúa medidas favorables al clero en el arranque del gobierno fascista."
+     "titulo": "El rescate público",
+     "cuando": "1921 – 1923",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1921 el banco volvía a estar en crisis y muy endeudado con el Banco de Italia. El Gobierno y el banco central lo refinanciaron por miedo a otro derrumbe como el de la Banca Italiana di Sconto. En 1923, ya con Mussolini, pasó a la Società Nazionale Mobiliare, en la que un consorcio público de crédito industrial tenía el 26 % y la Commerciale y el Credito Italiano otro 26 %."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el gobierno fascista arrancó con un paquete de favores al clero, entre ellos la catequesis en la escuela, los crucifijos en oficinas públicas, obras en templos dañados por la guerra y el rescate de este banco vinculado a la Santa Sede."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después",
+     "cuando": "1933 – 1992",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El consorcio público acabó integrado en 1933 en el IRI, el instituto estatal de salvamento, que pasó a controlar el banco. En 1937 fue declarado banco de interés nacional y en 1992 se fusionó en la Banca di Roma, después absorbida por UniCredit."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El rescate con dinero ligado al Estado consta. En los pasajes leídos no se menciona el interés del Vaticano, que la versión oficial sí recoge.\n\nSeguir el dinero: nobleza romana en el capital, una guerra colonial ligada a sus cuentas y un rescate público."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El rescate con dinero ligado al Estado consta. En cambio, lo leído indica que en 1923 el Vaticano ya no era un accionista relevante, y ninguna fuente leída muestra que la operación se hiciera como favor a la Santa Sede. No se sabe qué pesó más: evitar otra quiebra o ganarse al mundo católico."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -116390,6 +117368,16 @@ window.CRONO = {
       "titulo": "USHMM: The SS (Schutzstaffel)",
       "url": "https://encyclopedia.ushmm.org/content/en/article/ss",
       "consultado": "2026-12-04"
+     },
+     {
+      "titulo": "Wikipedia (en): Schutzstaffel",
+      "url": "https://en.wikipedia.org/wiki/Schutzstaffel",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Heinrich Himmler",
+      "url": "https://en.wikipedia.org/wiki/Heinrich_Himmler",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -116402,24 +117390,47 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Qué eran",
-     "nivel": "hecho",
-     "texto": "Las SS nacieron de una pequeña guardia voluntaria del partido nazi en Múnich (1923). Himmler entró en 1925, fue su delegado en 1927 y la dirigió de 1929 a 1945; de unos cientos de hombres pasó a ser la principal agencia de seguridad, vigilancia y terror del Estado, con las SS generales, las tropas de combate, las unidades de los campos y la Gestapo y el servicio de inteligencia."
+     "titulo": "De guardia de sala a SS",
+     "cuando": "1923 – 1928",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El partido nazi creó en Múnich, hacia 1923, pequeñas guardias para proteger sus actos y a Hitler. En 1925 se reorganizó como Schutzstaffel (SS), subordinada a las SA. Era diminuta: llegó a caer de 1000 a 280 hombres. Heinrich Himmler, de familia católica y que abandonó el catolicismo en 1923-1924 para volcarse en el ocultismo y el antisemitismo, ingresó en 1925 y fue segundo jefe desde 1927."
+      }
+     ]
     },
     {
-     "titulo": "La referencia a los jesuitas",
-     "nivel": "hecho",
-     "texto": "Según lo leído, Himmler concebía las SS como una élite ideológica, «fusión de caballeros teutónicos, jesuitas y samuráis japoneses»."
+     "titulo": "La «orden» de Himmler",
+     "cuando": "1929 – 1934",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Jefe de las SS desde enero de 1929, las concibió como una élite ideológica, una «fusión de caballeros teutónicos, jesuitas y samuráis japoneses», y como una orden al estilo teutónico. Exigía obediencia total al Führer, prueba de ascendencia «aria» y el lema «Mi honor es la lealtad». En 1934 creó escuelas de oficiales con adoctrinamiento ideológico y las SS pasaron a depender solo de Hitler."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el cuerpo armado nazi y su policía política copiaron de la Compañía de Jesús la organización, los juramentos y el catecismo, poniendo al Führer en el lugar de Cristo."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Rubén Avilés sostiene que las SS y la policía política copiaron la organización, los juramentos y el catecismo de la orden, cambiando a Cristo por el Führer."
+     "titulo": "Religión propia, contra la cristiana",
+     "cuando": "1934 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De los miembros se esperaba que renunciaran a la fe cristiana: la Navidad se cambió por el solsticio y la boda religiosa por un rito pagano. Himmler presentó como misión de las SS dar a Alemania en medio siglo unos fundamentos no cristianos. La organización, que incluía la Gestapo, el servicio de inteligencia, las tropas de combate y los guardianes de los campos, fue la principal responsable del Holocausto y en Núremberg fue declarada criminal."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La referencia a los jesuitas como inspiración está documentada, junto a otras dos. Una admiración declarada no demuestra copia de reglas ni vínculo con la Compañía.\n\nPendiente: comparar los textos de formación de las SS con las Constituciones jesuitas."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La referencia a los jesuitas como inspiración aparece en lo leído, junto a otras dos. Una admiración declarada no demuestra que se copiaran reglas o textos, ni que la Compañía tuviera parte alguna. No se han comparado los textos de formación de las SS con las Constituciones jesuitas."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -116464,6 +117475,16 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Iósif Stalin",
       "url": "https://es.wikipedia.org/wiki/I%C3%B3sif_Stalin",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (es): Iósif Stalin",
+      "url": "https://es.wikipedia.org/wiki/Iósif_Stalin",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Joseph Stalin",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Stalin",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -116489,24 +117510,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Los rivales",
-     "nivel": "hecho",
-     "texto": "Tras la muerte de Lenin en 1924, Stalin fue sofocando a sus rivales. Frente a la revolución mundial de Trotski defendió el socialismo en un solo país. En 1926 Zinóviev y Kámenev se unieron a Krúpskaya en una oposición; después Stalin se volvió contra la derecha de Bujarin, su aliado."
+     "titulo": "La base del poder",
+     "cuando": "1922 – 1923",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Stalin, georgiano de familia pobre, fue nombrado secretario general del partido el 3 de abril de 1922. El puesto se tenía por menor, pero le permitió colocar a sus fieles en los cargos clave; el control del aparato fue la base de su ascenso. Lenin, ya enfermo, pidió en sus últimos escritos que se le apartara, y la petición no prosperó."
+      }
+     ]
     },
     {
-     "titulo": "1929",
-     "nivel": "hecho",
-     "texto": "Trotski fue desterrado en 1929 y asesinado en México en 1940 por orden de Stalin. El 18 de diciembre de 1929, en su cumpleaños, arrancó el culto a la personalidad con una glorificación en Pravda."
+     "titulo": "La pelea por la sucesión",
+     "cuando": "1924 – 1927",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Muerto Lenin en enero de 1924, Stalin organizó el funeral y se presentó como su heredero leal. Se alió con Zinóviev y Kámenev contra Trotski; después, con Bujarin contra aquellos dos, que en 1926 se unieron a Trotski en la Oposición Unida. Frente a la revolución permanente de Trotski defendió el «socialismo en un solo país». Trotski salió del Comité Central en octubre de 1927."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra afirma que Stalin tomó el poder en 1929, sucediendo a Lenin tras el exilio de Trotski, y gobernó con mano de hierro hasta 1953."
+     "titulo": "Dirigente supremo",
+     "cuando": "1928 – 1929",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Trotski fue desterrado a Kazajistán en 1928 y expulsado del país en 1929. Stalin sustituyó la Nueva Política Económica por los planes quinquenales, lanzó la requisa de grano y la colectivización y se volvió contra la derecha de Bujarin. El 18 de diciembre de 1929, en su cumpleaños, «Pravda» abrió el culto a su persona."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien fecha en 1929 la toma del poder: al exiliar a Trotski, Stalin se habría erigido en sucesor de Lenin para gobernar con mano de hierro."
+      }
+     ]
+    },
+    {
+     "titulo": "La dictadura",
+     "cuando": "1930 – 1953",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Siguieron la liquidación de los campesinos acomodados, la industrialización forzosa, el hambre y la Gran Purga: Zinóviev y Kámenev fueron ejecutados en 1936, Bujarin y Rýkov en 1938, y Trotski asesinado en México en 1940. Las cifras de los archivos soviéticos recogen unas 800 000 ejecuciones entre 1921 y 1953 y de 1,5 a 1,7 millones de muertes en los campos. Gobernó hasta su muerte, el 5 de marzo de 1953."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Coincide en lo esencial. Su ascenso fue gradual y empezó con el cargo de secretario general en 1922."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La fecha de 1929 es una convención razonable: el ascenso fue gradual, de 1922 a finales de la década, y las últimas purgas de la vieja dirección llegaron en los años treinta."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -120607,7 +121661,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Torches of Freedom",
       "url": "https://en.wikipedia.org/wiki/Torches_of_Freedom",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "History: Torches of Freedom",
@@ -120627,28 +121681,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "El tabú",
-     "nivel": "hecho",
-     "texto": "Fumar se consideraba impropio de mujeres: en 1904 una neoyorquina fue condenada a prisión por fumar ante sus hijos y en 1908 la ciudad prohibió fumar en público a las mujeres. En la Primera Guerra Mundial muchas empezaron a hacerlo."
+     "cuando": "Antes de 1929",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Estados Unidos fumar se consideraba impropio de una mujer: en 1904 Jennie Lasher fue condenada a treinta días de cárcel por fumar ante sus hijos y en 1908 Nueva York prohibió a las mujeres fumar en público. En la Primera Guerra Mundial, al ocupar puestos de los hombres, muchas empezaron a hacerlo."
+      }
+     ]
     },
     {
      "titulo": "El negocio",
-     "nivel": "hecho",
-     "texto": "En 1928 George Washington Hill, presidente de American Tobacco, vio en ellas una mina de oro, y las tabacaleras redoblaron la publicidad."
+     "cuando": "1928",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las tabacaleras redoblaron la publicidad dirigida a mujeres. George Washington Hill, presidente de American Tobacco, dijo que sería como abrir una mina de oro en el jardín de casa, y contrató a Edward Bernays, considerado el padre de las relaciones públicas, para ganar fumadoras. Bernays consultó al psicoanalista A. A. Brill, que describió los cigarrillos como «antorchas de la libertad»."
+      }
+     ]
     },
     {
-     "titulo": "La campaña",
-     "nivel": "hecho",
-     "texto": "La expresión «antorchas de la libertad» la usó el psicoanalista A. A. Brill; Edward Bernays contrató a mujeres para desfilar fumando en el desfile de Pascua del 31 de marzo de 1929, presentando el cigarrillo como emancipación."
+     "titulo": "El desfile",
+     "cuando": "31 de marzo de 1929",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Bernays pagó a mujeres para que fumaran en el desfile de Pascua de Nueva York. Las eligió atractivas pero sin aspecto de modelos, llevó sus propios fotógrafos y las imágenes se difundieron por el mundo como una protesta por la igualdad."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien resume la maniobra como una campaña de Lucky Strike, en abril de 1929, pensada para asociar el cigarrillo con el poder femenino."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra sostiene que Bernays organizó en abril de 1929 la campaña de Lucky Strike para asociar el cigarrillo al poder femenino."
+     "titulo": "Consecuencias",
+     "cuando": "1929 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las mujeres compraban el 5 % de los cigarrillos en 1923, el 12 % en 1929, el 18,1 % en 1935 y el 33,3 % en 1965. El cáncer de pulmón superó en 1987 al de mama como principal causa de muerte por cáncer entre las estadounidenses. En los años noventa las tabacaleras reutilizaron la imagen de la emancipación en otros países."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Coincide, con una precisión: el desfile fue el 31 de marzo.\n\nEs un caso claro de interés comercial usando una causa social."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El desfile fue el 31 de marzo, no en abril. La subida del consumo venía de antes, y la fuente leída no mide cuánto se debe a este acto."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -136749,7 +137831,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Anton LaVey",
       "url": "https://en.wikipedia.org/wiki/Anton_LaVey",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): James H. Madole",
+      "url": "https://en.wikipedia.org/wiki/James_H._Madole",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -136768,33 +137855,66 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Howard Stanton Levey (Chicago, 1930 - San Francisco, 1997), músico de órgano en bares y clubes y escritor."
+     "cuando": "1930 – 1950s",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Howard Stanton Levey nació en Chicago el 11 de abril de 1930 y creció en California. Contó que trabajó en un circo y como fotógrafo de la policía de San Francisco; el periodista Lawrence Wright no halló pruebas de ninguna de las dos cosas. Desde 1948 fue organista en bares y clubes."
+      }
+     ]
     },
     {
-     "titulo": "Biografía discutida",
-     "nivel": "hecho",
-     "texto": "El periodista Lawrence Wright no halló pruebas de que trabajara en un circo ni en la policía de San Francisco, como contaba."
+     "titulo": "La Iglesia de Satán",
+     "cuando": "1965 – 1972",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En San Francisco se hizo famoso como personaje: un león como mascota, conferencias sobre ocultismo los viernes y un grupo, la Orden del Trapezoide. El 30 de abril de 1966 declaró fundada la Iglesia de Satán. Bodas y bautizos satánicos le dieron prensa mundial y el apodo de «Papa Negro». Mezcló ideas de Nietzsche, Ayn Rand, Mencken y el darwinismo social, con materiales como «Might Is Right» y las claves enoquianas de John Dee, y publicó «La Biblia satánica» (1969)."
+      }
+     ]
     },
     {
-     "titulo": "La iglesia",
-     "nivel": "hecho",
-     "texto": "Fundó la Iglesia de Satán en 1966 y escribió la Biblia Satánica, con un sistema materialista e individualista sin nada sobrenatural, aunque usó materiales de ocultistas anteriores, como el sistema enoquiano de John Dee."
+     "titulo": "La alianza con Madole",
+     "cuando": "Finales de los sesenta – años setenta",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El neonazi James H. Madole, hostil al cristianismo, se acercó a él. Según un antiguo mando de su partido citado por el historiador Nicholas Goodrick-Clarke, las relaciones entre el National Renaissance Party y la Iglesia eran cordiales y ambos se reunían a menudo en la sede del partido y en una librería de Nueva York."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien califica de estrecha la relación entre la Iglesia de Satán y el partido de Madole."
+      }
+     ]
     },
     {
      "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "En 1975 anunció que los grados superiores podían concederse a cambio de aportaciones económicas, el año de la escisión de Aquino."
+     "cuando": "1975 – 1980",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A principios de 1975 anunció que los grados superiores podían concederse a cambio de dinero. Michael Aquino se marchó ese año y creó el Templo de Set; la Iglesia sostiene que la medida buscaba depurar a sus miembros. En 1980 el FBI, que lo interrogó por un supuesto complot contra Ted Kennedy, anotó que su interés por la Iglesia era estrictamente monetario."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano afirma estrechas relaciones de su iglesia con el partido de Madole."
+     "titulo": "Últimos años",
+     "cuando": "1984 – 1997",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Rompió con su compañera Diane Hegarty, que lo demandó, y siguió con Blanche Barton, que le sucedió al frente de la Iglesia. Murió en San Francisco de un edema pulmonar en octubre de 1997: el 29 según la familia, el 31 según el certificado. Escribió sobre conspiraciones y defendió la eugenesia."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Esa relación no aparece en los pasajes leídos."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Buena parte de la biografía que contó de sí mismo resultó falsa o sin pruebas. El alcance real de la alianza con Madole descansa sobre todo en testimonios de antiguos militantes."
+      }
+     ]
     }
    ],
    "naturaleza": "ocultismo",
@@ -137040,6 +138160,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Antonio García-Trevijano",
       "url": "https://es.wikipedia.org/wiki/Antonio_Garc%C3%ADa-Trevijano",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (es): Antonio García-Trevijano",
+      "url": "https://es.wikipedia.org/wiki/Antonio_García-Trevijano",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -137054,23 +138179,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Jurista, notario y pensador republicano español (Alhama de Granada, 18-7-1927 – Madrid, 28-2-2018), cuarto de ocho hijos de un registrador de la propiedad."
+     "cuando": "1927 – 1961",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Antonio García-Trevijano Forte nació en Alhama de Granada el 18 de julio de 1927, cuarto de ocho hijos de un registrador de la propiedad liberal y antifranquista; su abuelo paterno había sido diputado y gobernador civil. Estudió Derecho en Granada, dio clase allí muy joven y a los 27 años ganó las oposiciones de notario. Siendo notario trabó amistad con el entonces príncipe Juan Carlos, cadete en Zaragoza. En 1961 pidió la excedencia y abrió en Madrid un bufete que llegó a ser de los más importantes del país."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Rafael Calvo Serer lo introdujo en el círculo de Don Juan en Estoril. Apoyó el diario «Madrid» como medio de oposición, participó en el proceso de independencia de Guinea Ecuatorial y financió a fondo perdido la editorial antifranquista Ruedo Ibérico. En 1974 promovió la Junta Democrática de España, de la que fue coordinador y redactor del manifiesto, y organizó su fusión en la «Platajunta». Sufrió cárcel, multas y un atentado ultraderechista. Defendió la ruptura, rechazó el sistema de 1978 como partitocracia y en 2006 fundó un movimiento por la república constitucional."
+     "titulo": "Don Juan, el diario «Madrid» y Guinea",
+     "cuando": "1961 – 1973",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A través de Antonio Fontán y de Rafael Calvo Serer, del Opus Dei, entró en el círculo de Juan de Borbón en Estoril. Se declaraba republicano pero colaboraba con él contra Franco; según Calvo Serer, era hombre de su confianza, aunque no lo nombró consejero por no ser monárquico.\n\nFue abogado y apoderado del diario «Madrid», crítico con el régimen, suspendido y finalmente cerrado en 1971. En la conferencia constitucional de Guinea Ecuatorial (1967-1968) asesoró a Francisco Macías, que acabó siendo el árbitro; sus motivos se discuten entre los historiadores. A finales de 1969 financió a fondo perdido y en secreto la editorial antifranquista Ruedo Ibérico."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien, aun reconociendo su amistad con Juan de Borbón, sostiene que no hay que tomarlo en serio."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, García-Trevijano, amigo de Juan de Borbón, no hay que tomarlo en serio."
+     "titulo": "La ruptura",
+     "cuando": "1974 – 1976",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En julio de 1974 fundó con otros la Junta Democrática de España, redactó su manifiesto y fue su coordinador. En marzo de 1976 la Junta se fusionó con la Plataforma de Convergencia Democrática en la «Platajunta», que reunió a la oposición. Sufrió un ataque ultraderechista, pasó 76 días en la cárcel de Carabanchel y vio imponerse la reforma frente a la ruptura que defendía. Después se le acusó de dar soporte jurídico a los crímenes de Macías y de lucrarse en Guinea, en una denuncia sin documentación que la sostuviera; el opositor guineano Severo Moto la consideró falsa. Dejó la política activa."
+      }
+     ]
+    },
+    {
+     "titulo": "El pensador republicano",
+     "cuando": "1990 – 2018",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Rechazó la Constitución de 1978 y definió el sistema como partitocracia. En 1994 participó en la fundación de una asociación de escritores y periodistas contra la corrupción, y en 1995 se supo que el CESID había grabado sus conversaciones. En 2006 fundó el Movimiento de Ciudadanos hacia la República Constitucional, con separación de poderes en origen, distritos uninominales y justicia independiente, ideas que expuso en «Teoría pura de la república». Murió en Madrid el 28 de febrero de 2018."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El artículo cita a Calvo Serer, que lo llama hombre de confianza de Don Juan, aunque no lo nombraron consejero por no ser monárquico. El juicio sobre si hay que tomarlo en serio es una opinión del autor, no un hecho comprobable."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Si hay que tomarlo en serio es un juicio de valor, no un hecho comprobable. Sobre su papel en Guinea Ecuatorial hay versiones enfrentadas y la acusación de 1976 no quedó documentada en lo leído."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -137450,7 +138608,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Antony C. Sutton (críticas a su trilogía)",
       "url": "https://en.wikipedia.org/wiki/Antony_C._Sutton",
-      "consultado": "2026-11-13"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "The New York Review of Books: reseña de Turner, German Big Business and the Rise of Hitler (1985)",
@@ -137460,12 +138618,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Antony Sutton",
       "url": "https://es.wikipedia.org/wiki/Antony_Sutton",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Antony C. Sutton",
       "url": "https://en.wikipedia.org/wiki/Antony_C._Sutton",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -137480,23 +138638,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Economista e historiador británico (Londres, 14-2-1925 – Reno, 17-6-2002), formado en Londres, Gotinga y California y doctor en ciencias por Southampton; liberal ferviente y contrario al corporativismo."
+     "cuando": "1925 – 1968",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Antony Cyril Sutton nació en Londres el 14 de febrero de 1925. Estudió en las universidades de Londres, Gotinga y California (Los Ángeles) y se doctoró en ciencias por la de Southampton. La familia se trasladó a California en 1957 y él se hizo ciudadano estadounidense en 1962. Fue profesor de Economía en la Universidad Estatal de California en Los Ángeles. Era un liberal ferviente, partidario del libre comercio y contrario al corporativismo."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Enseñó Economía en la UCLA e investigó en la Hoover Institution (1968-1973). En tres volúmenes sobre la tecnología occidental sostuvo que el 95 % de la infraestructura industrial soviética se construyó con asistencia o empresas occidentales y crédito de sus gobiernos, trabajo que elogió Brzezinski. Después publicó los libros sobre Wall Street y la revolución bolchevique, el ascenso de Hitler y Roosevelt; salió de la Hoover Institution, cuyo director lo consideraba un problema. En los ochenta investigó la orden Skull and Bones y más tarde la fusión fría. Según él, la gran banca buscaba un «socialismo corporativo». Sus libros, sobre todo la trilogía, recibieron críticas académicas."
+     "titulo": "La Hoover Institution y la tecnología soviética",
+     "cuando": "1968 – 1973",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1968 y 1973 fue investigador de la Hoover Institution, en Stanford. Allí escribió en tres volúmenes «Western Technology and Soviet Economic Development», donde sostuvo que Occidente tuvo un papel decisivo en el desarrollo de la URSS desde sus comienzos: fábricas como la del automóvil GAZ o las acerías se levantaron con ayuda o asistencia técnica de empresas y gobiernos occidentales, con EE. UU. en lugar destacado. Zbigniew Brzezinski citó el trabajo con elogio.\n\nEn 1973 publicó una versión divulgativa sobre la ayuda militar, «National Suicide», en plena guerra de Vietnam. Concluía que la Guerra Fría no se libraba para frenar el comunismo sino para generar contratos de armamento, porque EE. UU. había armado a los dos bandos al menos en Corea y Vietnam. Salió de la Hoover; él y sus allegados afirmaron que lo echaron por ese libro."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, siguiendo a Sutton, los Warburg, Schiff y Loeb financiaron por igual al marxismo y al fascismo, y otros miembros de los Peregrinos financiaron a los bolcheviques; lo recomienda como el mejor autor sobre Wall Street y los dos totalitarismos y rechaza que se cuestione su credibilidad."
+     "titulo": "La trilogía sobre Wall Street",
+     "cuando": "1974 – 1976",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Publicó «Wall Street and the Bolshevik Revolution» (1974), «Wall Street and FDR» (1975) y «Wall Street and the Rise of Hitler» (1976). Según estos libros, grandes financieros y empresas de EE. UU., entre ellos la Guaranty Trust Company, ayudaron a los bolcheviques, a Hitler y a Roosevelt para obtener ventajas y monopolios, y lo que buscaban era un «socialismo corporativo»: la sociedad sometida al Estado y el Estado a la gran banca."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores, siguiendo esta línea, sostienen que las mismas casas bancarias —citan a los Warburg, Schiff y Loeb— financiaron por igual al marxismo y al fascismo, y que ellas y otros miembros del círculo de los Peregrinos pagaron directamente a los bolcheviques. Hay quien tiene a Sutton por la mejor referencia sobre el papel de Wall Street en los dos totalitarismos y no admite que se ponga en duda su credibilidad."
+      }
+     ]
+    },
+    {
+     "titulo": "La recepción y los últimos años",
+     "cuando": "1975 – 2002",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los libros recibieron críticas académicas. Virgil D. Medlin encontró numerosos errores de hecho en el de la revolución bolchevique y uso de fuentes dudosas, como rumores; Howard Dickman calificó el de Roosevelt de floja historia conspirativa; Samuel Lieberstein y Richard Thurlow objetaron que la obra sobre la tecnología soviética pasaba por alto las innovaciones propias y otras explicaciones de la industrialización. En sentido contrario, el historiador T. Hunt Tooley lo considera el más importante de los autores conservadores y libertarios que trataron la influencia de los banqueros.\n\nEn los años ochenta estudió la sociedad de Yale Skull and Bones, en la que veía su trabajo más importante, y después la fusión fría. Murió en Reno (Nevada) el 17 de junio de 2002."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Consta la tesis general de Sutton sobre la gran banca y los bolcheviques y nazis, y también la crítica académica. Los nombres Warburg, Schiff, Loeb y los Peregrinos no aparecen en lo buscado; que una tesis esté en Sutton no la convierte en hecho comprobado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Está comprobado que hubo tecnología y empresas occidentales en la industrialización soviética; la tesis de que la gran banca dirigió a la vez comunismo, nazismo y New Deal es discutida. Los artículos leídos hoy no mencionan a los Warburg, Schiff, Loeb ni a los Peregrinos: que una idea se atribuya a Sutton no la convierte en hecho comprobado."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -139516,7 +140707,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Pope Benedict XVI",
       "url": "https://en.wikipedia.org/wiki/Pope_Benedict_XVI",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -139535,33 +140726,66 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Joseph Ratzinger (Marktl, 1927 - Vaticano, 2022), ordenado en 1951, teólogo asesor del cardenal Frings en el Vaticano II."
+     "cuando": "1927 – 1959",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Joseph Ratzinger nació en Marktl (Baviera) el 16 de abril de 1927, hijo de un policía. Fue ordenado sacerdote en Freising en 1951, se doctoró en 1953 con una tesis sobre san Agustín y en 1958, con 31 años, era catedrático."
+      }
+     ]
     },
     {
-     "titulo": "Giro",
-     "nivel": "hecho",
-     "texto": "De posiciones liberales pasó a conservadoras tras las revueltas universitarias de 1968; cofundó la revista Communio en 1972."
+     "titulo": "El teólogo",
+     "cuando": "1959 – 1976",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el Concilio Vaticano II (1962-1965) fue asesor del cardenal Frings y se le veía como reformista, cercano a Hans Küng. Después de las revueltas de 1968 adoptó posiciones conservadoras, aunque él negó que hubiera ruptura en su pensamiento. En 1972 cofundó la revista «Communio»."
+      }
+     ]
     },
     {
-     "titulo": "Poder",
-     "nivel": "hecho",
-     "texto": "Arzobispo de Múnich y cardenal en 1977, prefecto de Doctrina de la Fe desde 1981-1982, decano del colegio cardenalicio en 2002 y papa en 2005. Su papel en las normas de secreto sobre denuncias de abusos fue objeto de polémica."
+     "titulo": "En la cúpula de la Iglesia",
+     "cuando": "1977 – 2005",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1977 Pablo VI lo nombró arzobispo de Múnich y cardenal. En 1981 Juan Pablo II lo puso al frente de la Congregación para la Doctrina de la Fe, heredera del Santo Oficio; en 2002 fue además decano del colegio cardenalicio. Durante un cuarto de siglo fue una de las figuras de más peso del Vaticano. En 2001 consiguió que su congregación asumiera todas las investigaciones de abusos sexuales; su carta de ese año sobre la confidencialidad de esos procesos fue vista por muchos como una invitación al encubrimiento, mientras los obispos sostenían que no impedía acudir a la justicia civil."
+      }
+     ]
     },
     {
-     "titulo": "Renuncia",
-     "nivel": "hecho",
-     "texto": "Alegando edad y salud renunció el 28 de febrero de 2013, el primero desde 1415 y sin presiones formales desde 1294; fue papa emérito hasta su muerte."
+     "titulo": "El pontificado",
+     "cuando": "2005 – 2013",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Elegido el 19 de abril de 2005 en la cuarta votación, defendió la doctrina tradicional, combatió el relativismo y amplió el uso de la misa tridentina. Su discurso de Ratisbona (2006) tensó las relaciones con el islam. En el último año estalló el caso Vatileaks, con denuncias de corrupción, luchas internas y mala gestión financiera. Alegando edad y falta de fuerzas renunció el 28 de febrero de 2013: el primero desde 1415 y el primero sin presiones formales desde 1294. Le sucedió Francisco."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Juan Pablo II y Benedicto XVI, o Ratzinger y Francisco, son las dos caras de un mismo procedimiento."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano lo ve con Juan Pablo II, o con Francisco, como dos caras de un mismo procedimiento."
+     "titulo": "Papa emérito y los abusos",
+     "cuando": "2013 – 2022",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 2020 un informe del Vaticano reprochó a Juan Pablo II y a Benedicto XVI haber dejado ascender o actuar al excardenal McCarrick pese a conocer las acusaciones. En enero de 2022 un informe jurídico encargado por la Iglesia concluyó que, como arzobispo de Múnich, no actuó debidamente en cuatro casos. Él negó faltas personales, admitió errores y pidió perdón. Murió el 31 de diciembre de 2022."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Esa lectura es del autor. La Britannica no se pudo abrir."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La idea de que dos papas sucesivos sean dos caras de lo mismo es una interpretación: nada de lo leído la demuestra. Sobre su responsabilidad en los casos de abusos hay una conclusión del informe de Múnich y la negativa del interesado."
+      }
+     ]
     }
    ],
    "naturaleza": "logias",
@@ -146626,12 +147850,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Edgar Mitchell",
       "url": "https://en.wikipedia.org/wiki/Edgar_Mitchell",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Society for Scientific Exploration",
       "url": "https://en.wikipedia.org/wiki/Society_for_Scientific_Exploration",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -146642,6 +147866,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1930 – 1966",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Edgar Mitchell nació en Hereford (Texas) el 17 de septiembre de 1930 y se consideraba de Artesia (Nuevo México). Perteneció a DeMolay, organización juvenil masónica, y a una logia de Artesia. Ingresó en la Marina en 1952, fue piloto naval y de pruebas y se doctoró en aeronáutica y astronáutica en el MIT en 1964. La NASA lo seleccionó en 1966."
+      }
+     ]
+    },
+    {
+     "titulo": "La Luna",
+     "cuando": "1970 – 1971",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Colaboró en el rescate del Apolo 13 y en febrero de 1971 fue piloto del módulo lunar del Apolo 14; con Alan Shepard fue el sexto hombre en pisar la Luna. En el viaje de vuelta tuvo una intensa experiencia mística y contó que hizo en privado experimentos de percepción extrasensorial."
+      }
+     ]
+    },
+    {
+     "titulo": "La conciencia y lo paranormal",
+     "cuando": "1972 – 1982",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dejó la NASA y la Marina en 1972 y en 1973 presidió la fundación del Institute of Noetic Sciences. La periodista Annie Jacobsen sostiene que un instituto suyo sirvió de conducto de la CIA para pagar a Andrija Puharich y Uri Geller. En 1976 pidió al director de la CIA, George H. W. Bush, fondos para la visión remota; Bush no los dio y sugirió acudir a los militares, de donde salió en 1978 el proyecto Stargate. La Society for Scientific Exploration, dedicada a temas de la ciencia marginal, se fundó en 1982."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien atribuye a Mitchell y a Truzzi la creación de la sociedad que edita la revista «EdgeScience»."
+      }
+     ]
+    },
+    {
+     "titulo": "Ovnis y últimos años",
+     "cuando": "1996 – 2016",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sostuvo que había visitas extraterrestres y que los gobiernos las ocultaban, citando fuentes anónimas; la NASA respondió que no compartía su opinión, y en 2014 él admitió que nunca había visto un ovni y que lo de una camarilla mundial era especulación suya. Contó que un sanador a distancia lo curó de un cáncer de riñón que no llegó a confirmarse con biopsia. Murió en West Palm Beach el 4 de febrero de 2016."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos leídos no dicen que Mitchell ni Truzzi fundaran la Society for Scientific Exploration ni mencionan «EdgeScience»."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -149739,12 +151018,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Eustace Mullins",
       "url": "https://en.wikipedia.org/wiki/Eustace_Mullins",
-      "consultado": "2026-11-02"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Eustace Mullins",
       "url": "https://en.wikipedia.org/wiki/Eustace_Mullins",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -149762,23 +151041,64 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Escritor estadounidense (Roanoke, 9-3-1923 – Hockley, Texas, 2-2-2010), supremacista blanco, teórico de la conspiración antisemita y negacionista del Holocausto; veterano de la aviación en la Segunda Guerra Mundial y graduado en 1949."
+     "cuando": "1923 – 1949",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Eustace Clarence Mullins Jr. nació en Roanoke (Virginia) el 9 de marzo de 1923, hijo de un dependiente de una tienda de ropa. Sirvió 38 meses en la aviación del ejército en la Segunda Guerra Mundial y se graduó en 1949 en la Universidad Washington and Lee. Se le describe como supremacista blanco, teórico de la conspiración antisemita y negacionista del Holocausto."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Trabajó en la Biblioteca del Congreso como investigador fotográfico, ayudó en 1950 al senador McCarthy y fue discípulo de Ezra Pound, de quien escribió una biografía. Poco después de publicar «Los secretos de la Reserva Federal» (1952), donde sostiene que varios banqueros conspiraron para redactar la ley, fue despedido por difundir artículos violentamente antisemitas. Colaboró con el National Renaissance Party de Madole y otros grupos, fabricó textos falsos que circularon en la extrema derecha y presentó numerosos pleitos; el Southern Poverty Law Center lo llamó una organización del odio de un solo hombre."
+     "titulo": "Pound y el libro sobre la Reserva Federal",
+     "cuando": "1949 – 1952",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Washington trabajó en la Biblioteca del Congreso y en 1950 ayudó a investigar al senador McCarthy. Visitaba a Ezra Pound, internado en el psiquiátrico St. Elizabeths, y llegó a hacerle de secretario. El propio Mullins contó que en 1949 Pound le enseñó un billete de diez dólares y le pidió que investigara la Reserva Federal. El libro salió en 1952, publicado por otros dos discípulos del poeta tras el rechazo de dieciocho editoriales, y sostiene que varios banqueros conspiraron para redactar la ley. Poco después la Biblioteca lo despidió por difundir artículos violentamente antisemitas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se sostiene que Pound le encargó seguir el dinero y que de esa inspiración salió el libro; que Mullins fundó un comité para liberar al poeta; y que el hospital estaba ligado al programa MK Ultra. La misma lectura recuerda que Pound, muerto un 1 de noviembre, escribió en los «Cantos» sobre la profanación de Eleusis, entendida como la traición del saber mistérico por sacerdotes que convirtieron el Imperio romano en Imperio vaticano."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Pound dijo al joven Mullins en el psiquiátrico que investigara el dinero; el libro sobre la Reserva Federal nació de esa inspiración, Mullins fundó un comité para liberar a Pound y fue miembro del NRP; Ernie Lazar mostró que alteró documentos del FBI."
+     "titulo": "La extrema derecha",
+     "cuando": "1952 – 1958",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Habló y escribió para el National Renaissance Party, grupo neofascista de James H. Madole, y compartió piso con Matt Koehl, luego jefe del Partido Nazi Americano. En 1952 publicó un artículo de elogio a Hitler. Entre 1953 y 1954 trabajó para un comité de la industria petrolera estadounidense, al que después demandó alegando que lo había contratado como propagandista encubierto contra el sionismo; el comité lo negó y la demanda fue desestimada. En 1958 cofundó con Robert Kuttner un Instituto de Biopolítica."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se recuerda que Mullins militó en ese partido, cuyo jefe, llamado por el historiador Goodrick-Clarke padre del fascismo ocultista, tomaba de Blavatsky su idea de la raza, trataba con el príncipe Aly Khan y con la Iglesia de Satán de LaVey, y de cuyas filas salió la Orden del Carnero Negro."
+      }
+     ]
+    },
+    {
+     "titulo": "Falsificaciones y legado",
+     "cuando": "1960 – 2010",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Inventó un libro inexistente y un discurso de un rabino que no existió, que circularon durante décadas en la extrema derecha, y presentó numerosos pleitos casi siempre perdidos. El Southern Poverty Law Center lo llamó una organización del odio de un solo hombre. En los años noventa era un referente del movimiento de las milicias, y su libro, reeditado en 1983 con acusaciones a los Rothschild y a la City de Londres, sigue influyendo en la extrema derecha. Murió en Hockley (Texas) el 2 de febrero de 2010."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien añade que el investigador Ernie Lazar demostró que alteró documentos del FBI que reproducía."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Constan la relación con Pound, el libro y el NRP. El consejo en el psiquiátrico, el comité y Ernie Lazar no aparecen en lo buscado; el artículo sí recoge que Mullins fabricaba textos falsos."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Constan el encargo de Pound, según el relato del propio Mullins, y su historial de invenciones, que obliga a comprobar por separado cada afirmación de sus libros. El artículo leído no menciona el comité para liberar a Pound, a Ernie Lazar, MK Ultra ni la Orden del Carnero Negro."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -152189,17 +153509,18 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Fidel Castro",
-      "url": "https://es.wikipedia.org/wiki/Fidel_Castro"
+      "url": "https://es.wikipedia.org/wiki/Fidel_Castro",
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Fidel Castro",
       "url": "https://es.wikipedia.org/wiki/Fidel_Castro",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Fidel Castro",
       "url": "https://en.wikipedia.org/wiki/Fidel_Castro",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -152213,23 +153534,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Abogado y revolucionario cubano (Birán, 13-8-1926 – La Habana, 25-11-2016), hijo de un campesino español acaudalado. Estudió en los lasalianos y en dos colegios de jesuitas en Cuba (Dolores, en Santiago, y Belén, en La Habana) y Derecho en la Universidad de La Habana desde 1945."
+     "cuando": "1926 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fidel Castro Ruz nació en Birán (Cuba) el 13 de agosto de 1926, hijo de Ángel Castro, un gallego que se hizo hacendado rico, y de Lina Ruz, entonces su empleada doméstica. Estudió con los lasalianos y después en dos colegios de los jesuitas: Dolores, en Santiago (desde 1939), y Belén, en La Habana (desde 1942), donde acabó el bachillerato en 1945."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que lo prepararon los jesuitas en España, y deja sin resolver si fue caballero de la Orden de Malta."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Asaltó el cuartel Moncada en 1953, fue encarcelado e indultado y preparó en México la expedición de 1956, financiada por varias fuentes, entre ellas el exministro Aureliano Sánchez Arango. Derrocó a Batista el 1 de enero de 1959; primer ministro hasta 1976 y presidente hasta 2008. Declaró marxista la revolución en 1961, afrontó Bahía de Cochinos, la crisis de los misiles con apoyo soviético y el «periodo especial» tras caer la URSS; delegó el poder en su hermano Raúl en 2006. Varias fuentes lo consideran un dictador. Forbes estimó en 2006 su fortuna en 900 millones de dólares, contando buena parte de patrimonio público."
+     "titulo": "De la universidad a la guerrilla",
+     "cuando": "1945 – 1958",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Estudió Derecho en la Universidad de La Habana, donde adoptó ideas antiimperialistas y de izquierda. En 1953 asaltó el cuartel Moncada; fue encarcelado y amnistiado en 1955. En México formó el Movimiento 26 de Julio, con Raúl Castro y Ernesto «Che» Guevara. La expedición del yate Granma, en 1956, se financió con varias fuentes, entre ellas el exministro Aureliano Sánchez Arango. Siguió la guerra de guerrillas en la Sierra Maestra contra Batista."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, lo prepararon los jesuitas en España; no sabe si era caballero de Malta."
+     "titulo": "El poder y la Guerra Fría",
+     "cuando": "1959 – 1991",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Batista cayó el 1 de enero de 1959 y en febrero Castro fue primer ministro. Nacionalizó industria y comercio, extendió educación y sanidad, y controló la prensa y reprimió la disidencia. Se alió con la URSS, a cambio de azúcar y otros productos; en 1961 rechazó en Bahía de Cochinos la invasión organizada por la CIA y declaró socialista la revolución, y en 1962 vivió la crisis de los misiles. Fue presidente desde 1976 y dirigió el Partido Comunista de 1965 a 2011. Apoyó movimientos y gobiernos revolucionarios y envió tropas a Angola y Etiopía."
+      }
+     ]
+    },
+    {
+     "titulo": "El final y el dinero",
+     "cuando": "1991 – 2016",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la caída de la URSS dirigió el «periodo especial». En 2006 delegó el poder en su hermano Raúl y en 2008 dejó la presidencia. Murió en La Habana el 25 de noviembre de 2016. Sus partidarios lo ven como defensor del socialismo y la independencia cubana; sus críticos, como un dictador responsable de abusos, exilio y empobrecimiento.\n\nForbes le atribuyó en 2006 una fortuna de 900 millones de dólares, contando empresas estatales y otros bienes. Castro dijo que renunciaría si le probaban un solo dólar en el exterior."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Los jesuitas lo educaron, pero en Cuba: no aparece formación en España. Sobre la Orden de Malta no se ha hallado nada en lo buscado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los jesuitas lo educaron, pero en Cuba: los artículos leídos no recogen ninguna formación en España ni relación con la Orden de Malta. La cifra de Forbes no quedó probada con documentos en lo leído."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -158944,12 +160298,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/H._Keith_Thompson",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): H. Keith Thompson",
       "url": "https://en.wikipedia.org/wiki/H._Keith_Thompson",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -158967,24 +160321,61 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Ejecutivo de Nueva York (17-9-1922 – 3-3-2002), agente nazi y figura de la extrema derecha estadounidense, nacido en Nueva Jersey."
+     "titulo": "Juventud y guerra",
+     "cuando": "1922 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Harold Keith Thompson nació en Nueva Jersey el 17 de septiembre de 1922. De adolescente militó en el German American Bund y en America First, contra la entrada en la guerra. El 27 de julio de 1941 fue nombrado agente especial de la inteligencia exterior del SD, el servicio de las SS, y juró lealtad a Hitler. Durante la guerra sirvió, sin embargo, en la Marina de EE. UU."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien resume su historial así: agente de la inteligencia de las SS desde 1941."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "De adolescente militó en el German American Bund y en America First; en julio de 1941 fue nombrado agente especial de la inteligencia exterior del SD y juró lealtad a Hitler, aunque después sirvió en la Marina de EE. UU. Se graduó en Yale en 1946 y fue condenado por un consejo de guerra en los marines en 1949. Trabó amistad con Skorzeny, con quien trabajó para montar ODESSA, y con Remer, y en 1951 se registró como representante en EE. UU. del Partido Socialista del Reich hasta su prohibición. Fue editor y agente literario, entre otros de Batista y Rudel, y con fortuna propia donó a campañas republicanas."
+     "titulo": "Posguerra",
+     "cuando": "1946 – 1949",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se graduó en Yale en 1946 y participó en la expedición antártica Highjump del almirante Byrd. Ingresó en los marines en 1948 y en 1949 un consejo de guerra lo condenó por «desviación sexual y maltrato»; fue expulsado cuando ya lo investigaban por sus actividades neonazis."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Thompson fue agente de la inteligencia de las SS desde 1941, trabajó con Skorzeny en Odessa y fue agente del SRP en EE. UU."
+     "titulo": "Enlace de los nazis",
+     "cuando": "Años cincuenta y sesenta",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Trabó amistad con Otto Skorzeny, con quien colaboró para montar ODESSA, y con el general Otto Ernst Remer. En 1951 se registró ante el Departamento de Justicia como representante en EE. UU. del Partido Socialista del Reich, hasta su prohibición en 1952. Se vinculó al National Renaissance Party, fue aliado de Francis Parker Yockey hasta 1960, hizo campaña por la libertad de Karl Dönitz y usó editoriales neonazis de Sudamérica para distribuir propaganda en Alemania. Buscó lazos con el Egipto de Nasser y con Amin al-Husayni."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que trabajó con Skorzeny en Odessa y que fue agente del partido SRP en Estados Unidos."
+      }
+     ]
+    },
+    {
+     "titulo": "Dinero y política",
+     "cuando": "Años cincuenta – 2002",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tuvo una empresa de relaciones públicas y fue editor y agente literario, entre otros de Fulgencio Batista, Carol II de Rumanía y el aviador nazi Hans-Ulrich Rudel. Con fortuna propia, donó a las campañas republicanas de Jesse Helms, Oliver North y Pat Buchanan, hasta el punto de recibir una distinción del partido. Murió el 3 de marzo de 2002."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las tres afirmaciones constan en el artículo leído. La existencia de ODESSA como organización es discutida, como advierte la versión oficial."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La existencia de ODESSA como organización es discutida. Lo leído no aclara qué hizo para el SD mientras servía en la Marina."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -159026,12 +160417,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Halfdan T. Mahler",
       "url": "https://en.wikipedia.org/wiki/Halfdan_T._Mahler",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Halfdan Mahler",
       "url": "https://en.wikipedia.org/wiki/Halfdan_Mahler",
       "consultado": "2026-11-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Declaration of Alma-Ata",
+      "url": "https://en.wikipedia.org/wiki/Declaration_of_Alma-Ata",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -159043,6 +160439,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1923 – 1950",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Halfdan Theodor Mahler nació en Vivild (Dinamarca) el 21 de abril de 1923, el último de siete hermanos. Descartó ser predicador y estudió medicina en la Universidad de Copenhague. Se orientó a la salud pública y entre 1950 y 1951 dirigió una campaña de la Cruz Roja contra la tuberculosis en Ecuador."
+      }
+     ]
+    },
+    {
+     "titulo": "Carrera en la OMS",
+     "cuando": "1951 – 1973",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entró en la OMS en 1951 y pasó casi diez años en la India en el programa nacional de tuberculosis. Desde 1962 dirigió la unidad de tuberculosis en Ginebra, en 1969 el área de análisis de sistemas de proyectos y en 1970 fue subdirector general. En 1973 fue elegido tercer director general."
+      }
+     ]
+    },
+    {
+     "titulo": "Salud para todos",
+     "cuando": "1975 – 1983",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1975 la OMS y UNICEF publicaron un informe que criticaba las campañas centradas en una sola enfermedad y la copia de modelos occidentales. En 1976 Mahler lanzó la meta de «salud para todos en el año 2000», y en 1978 la conferencia de Alma-Ata, convocada por ambos organismos, puso la atención primaria como clave; la declaración no obliga a los Estados y reclamaba un nuevo orden económico internacional. Fue reelegido en 1978 y 1983."
+      }
+     ]
+    },
+    {
+     "titulo": "La respuesta selectiva y el final",
+     "cuando": "1979 – 2016",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se le reprochó que la meta era demasiado amplia e idealista. En 1979 la Fundación Rockefeller patrocinó en Bellagio una conferencia de la que salió la atención primaria «selectiva», con intervenciones baratas y medibles, entre ellas la vacunación y la planificación familiar; el clima político de los ochenta la favoreció. Mahler reconoció que la OMS reaccionó tarde ante el sida. Al dejarla en 1988 dirigió hasta 1995 la Federación Internacional de Planificación de la Familia. Murió en Ginebra el 14 de diciembre de 2016."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que, por ser danés, dirigió la OMS bajo el control de la casa real de los Glücksburg."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída menciona a los Glücksburg ni ningún control de una casa real sobre su gestión; la nacionalidad por sí sola no lo prueba. Sí consta la pugna entre su modelo integral y el selectivo impulsado desde una fundación privada."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -166567,12 +168018,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/James_H._Madole",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): James H. Madole",
       "url": "https://en.wikipedia.org/wiki/James_H._Madole",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -166591,23 +168042,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Activista neonazi estadounidense (New Bedford, 7-7-1927 – 6-5-1979), hijo de un ingeniero y una oficinista, aficionado desde joven a la ciencia ficción, a través de la cual llegó al fascismo."
+     "cuando": "1927 – 1946",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "James Harting Madole nació en New Bedford (Massachusetts) el 7 de julio de 1927. El padre, ingeniero, dejó pronto a la familia y lo crio su madre, Grace Harting, oficinista y muy antisemita, que alentó sus ideas y con la que vivió toda su vida adulta. Asmático y aislado, creció en Brooklyn, el Bronx y Beacon (Nueva York), aficionado a la ciencia y a la ciencia ficción, por la que llegó al fascismo."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "En 1945 fundó el Partido Animista, disuelto en 1948. Muy poco después de que Kurt Mertig creara en 1949 el National Renaissance Party, quedó al frente con 22 años, con Frederick Weiss manejándolo entre bastidores en los primeros tiempos. En 1954 fue investigado por el Comité de Actividades Antiamericanas. Mezcló neonazismo con ocultismo, teosofía, neopaganismo y satanismo; desde 1966 buscó alianza con la Iglesia de Satán de LaVey, con la que hubo miembros comunes. Figura excéntrica y menos conocida que su rival Rockwell, murió de cáncer."
+     "titulo": "El Partido Animista",
+     "cuando": "1945 – 1948",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Por los círculos de la ciencia ficción conoció al activista fascista Charles B. Hudson, que influyó mucho en él. En 1945 fundó el Partido Animista, formado sobre todo por aficionados al género, que defendía la empresa privada y el gobierno de una élite intelectual y rechazaba la democracia liberal. Lo disolvió en 1948 al descubrir que varios miembros eran antifascistas infiltrados."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Madole dirigió el National Renaissance Party (1949), tomaba de Blavatsky su idea de la raza y tenía estrechas relaciones con la Iglesia de Satán de LaVey."
+     "titulo": "El National Renaissance Party",
+     "cuando": "1949 – 1965",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Kurt Mertig fundó el partido en 1949 en el barrio neoyorquino de Yorkville y, ya anciano, dejó el mando a Madole, de 22 años. Entre bastidores mandaba en los primeros tiempos Frederick Charles Weiss, que lo usaba para difundir su propaganda en el extranjero. El grupo desfilaba con uniformes nazis, hacía mucho ruido en la prensa y tenía pocos seguidores.\n\nEn 1954 fue uno de los principales investigados por el Comité de Actividades Antiamericanas. En 1964 Madole y Dan Burros fueron condenados a dos años por un caso surgido al hallarse armas en su coche; una apelación los dejó libres en menos de dos semanas. Su rival George Lincoln Rockwell lo eclipsó."
+      }
+     ]
+    },
+    {
+     "titulo": "Ocultismo y la Iglesia de Satán",
+     "cuando": "1966 – 1979",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Madole leía el nazismo en clave ocultista y teosófica, con influencia del hinduismo, y era muy hostil al cristianismo. Cuando Anton LaVey fundó en 1966 la Iglesia de Satán, buscó el contacto: intentaron aliarse a finales de los sesenta, hubo miembros comunes y, según un antiguo militante, se veían a menudo y Madole ponía grabaciones satánicas en las reuniones del partido. Desde 1974 publicó «The New Atlantis», su tratado ocultista, que situaba el origen de los arios en un Edén norteamericano. Murió de cáncer el 6 de mayo de 1979; el partido desapareció hacia 1980."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que su idea de la raza venía de Blavatsky, la fundadora de la teosofía, y subraya la estrecha relación que mantuvo con la Iglesia de Satán."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La jefatura del partido y la relación con LaVey constan. El artículo habla de influencia teosófica; el nombre de Blavatsky y su idea de la raza no aparecen en lo buscado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La jefatura del partido y el trato con LaVey constan, y también la influencia teosófica. El artículo leído no nombra a Blavatsky ni dice que la idea de raza de Madole saliera de ella."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -166841,13 +168325,68 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Jean Baudrillard",
       "url": "https://es.wikipedia.org/wiki/Jean_Baudrillard",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-20"
      }
     ]
    },
    "citas": [],
    "conexiones": [],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1929 – 1966",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Filósofo y sociólogo francés nacido en Reims el 27 de julio de 1929, nieto de campesinos e hijo de empleados públicos. Dio clases de alemán, estudió filología germánica en la Sorbona y tradujo a Marx, Brecht y Peter Weiss. La guerra de Argelia lo acercó a la política; escribió en «Les Temps Modernes», la revista de Sartre, y en 1966 defendió su tesis, «El sistema de los objetos», dirigida por Henri Lefebvre."
+      }
+     ]
+    },
+    {
+     "titulo": "La sociedad de consumo",
+     "cuando": "Años sesenta y setenta",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Enseñó sociología en Nanterre y fundó con Roland Barthes y otros la revista «Utopie». Sostuvo que el marxismo se había quedado atrás porque la base del orden social ya no era la producción, sino el consumo: se compran signos (prestigio, moda, pertenencia) más que objetos útiles."
+      }
+     ]
+    },
+    {
+     "titulo": "Simulacro e hiperrealidad",
+     "cuando": "Desde los años setenta",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con un cuento de Borges sobre un mapa tan detallado como el territorio explicó que ya no se distingue la representación de lo real: los simulacros preceden a los hechos y forman una «hiperrealidad», ante la que el receptor es pasivo. Ponía como ejemplo Estados Unidos, donde Disneylandia sirve para hacer creer que el resto es real."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien toma de su idea de simulacro que es posible escapar de la realidad simulada."
+      }
+     ]
+    },
+    {
+     "titulo": "Guerra, terrorismo y últimos años",
+     "cuando": "1990 – 2007",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Predijo que la guerra del Golfo no ocurriría y después sostuvo que «no tuvo lugar»: lo visto por televisión no era una guerra entre dos ejércitos; sus críticos lo acusaron de negar la realidad. Discutió el «fin de la historia» de Fukuyama, escribió sobre los atentados del 11 de septiembre y en 2005 apoyó el «no» francés a la Constitución europea. Murió en París el 6 de marzo de 2007."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El artículo leído describe la hiperrealidad como algo que sus implicados no advierten; no recoge que Baudrillard propusiera una salida."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -171918,12 +173457,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Juan Pablo II",
       "url": "https://es.wikipedia.org/wiki/Juan_Pablo_II",
-      "consultado": "2026-11-02"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Pope John Paul II",
       "url": "https://en.wikipedia.org/wiki/Pope_John_Paul_II",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -171937,33 +173476,80 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Karol Wojtyła (Wadowice, 1920 - Vaticano, 2005) estudió en un seminario clandestino mientras hacía trabajos forzados bajo la ocupación; arzobispo de Cracovia desde 1964 y papa desde 1978."
+     "cuando": "1920 – 1978",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Karol Wojtyła nació en Wadowice (Polonia) el 18 de mayo de 1920. Estudiaba en la Universidad Jaguelónica de Cracovia cuando la ocupación nazi la cerró en 1939; entre 1940 y 1944 trabajó, entre otros sitios, en una cantera de caliza y en la fábrica química Solvay para evitar la deportación. En 1942 entró en el seminario clandestino de Cracovia y se ordenó en 1946.\n\nFue obispo auxiliar de Cracovia en 1958, participó en el Concilio Vaticano II, fue arzobispo en 1964 y cardenal en 1967."
+      }
+     ]
     },
     {
-     "titulo": "Poder",
-     "nivel": "hecho",
-     "texto": "Símbolo del anticomunismo: su viaje a Polonia de 1979 impulsó el ambiente del que salió Solidaridad en 1980. Reagan abrió relaciones diplomáticas con el Vaticano en 1984. Criticó también el consumismo y el capitalismo liberal; visitó 129 países."
+     "titulo": "Elección y atentado",
+     "cuando": "1978 – 1981",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El cónclave de octubre de 1978 lo eligió como candidato de compromiso; fue el primer papa no italiano en 455 años. El 13 de mayo de 1981 el turco Mehmet Ali Ağca, del grupo fascista Lobos Grises, lo hirió de gravedad en la plaza de San Pedro. La teoría de que estaba detrás la Unión Soviética, que la CIA impulsó entonces, ha tenido apoyos posteriores pero sigue discutida."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hipotesis",
-     "texto": "Se ha alegado ampliamente que el banco vaticano financió en secreto a Solidaridad."
+     "titulo": "Polonia y la caída del comunismo",
+     "cuando": "1979 – 1990",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Su viaje a Polonia de junio de 1979 contribuyó a que en 1980 naciera el sindicato Solidaridad, al que después apoyó de forma tácita. En 1984 el gobierno de Reagan abrió relaciones diplomáticas con el Vaticano por primera vez desde 1870; a los dos los unía el anticomunismo. Se le atribuye un papel decisivo en el fin del comunismo en Europa central y oriental."
+      }
+     ]
     },
     {
-     "titulo": "Críticas",
-     "nivel": "hecho",
-     "texto": "Se le reprocha no haber actuado o no lo suficiente contra los abusos de sacerdotes, la disciplina a la teología de la liberación y su moral sexual. Canonizado en 2014."
+     "titulo": "Seguir el dinero: el Banco Ambrosiano",
+     "cuando": "1982",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Banco Ambrosiano quebró en 1982; el banco vaticano, dirigido por el obispo Paul Marcinkus, era su principal accionista. Su presidente, Roberto Calvi, miembro de la logia ilegal P2, había avisado al papa el 5 de junio de que la quiebra dañaría gravemente a la Iglesia, y el 18 de junio apareció ahorcado en Londres."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Se ha alegado ampliamente que el banco vaticano dio dinero a Solidaridad. También se atribuyen al papa vínculos con el Ambrosiano. Lo leído lo recoge como alegaciones, no como hechos probados."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano subraya su uso del águila bicéfala y ve en su sarcófago el cubo de Saturno."
+     "titulo": "Doctrina y críticas",
+     "cuando": "1979 – 2005",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mantuvo la doctrina contra el aborto, la anticoncepción, la ordenación de mujeres y el fin del celibato, criticó el consumismo y condenó las posiciones extremas de la teología de la liberación; bajo su pontificado se prohibió enseñar a teólogos como Leonardo Boff. Visitó 129 países. En 2003 se opuso a la invasión de Irak.\n\nSe le reprocha no haber actuado, o no con la dureza suficiente, contra los abusos sexuales del clero."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte y memoria",
+     "cuando": "2005 – 2014",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Murió el 2 de abril de 2005. Fue beatificado en 2011 y canonizado el 27 de abril de 2014."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien ve en él al papa moderno que más importancia dio al águila bicéfala, y lee en la forma trapezoidal de su sarcófago una alusión al cubo negro de Saturno y al monolito de la película «2001» (1968)."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La lectura simbólica del sepulcro no tiene apoyo en lo leído; la financiación de Solidaridad es una alegación."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída hoy apoya la lectura simbólica del águila bicéfala ni del sepulcro."
+      }
+     ]
     }
    ],
    "naturaleza": "logias",
@@ -178853,17 +180439,17 @@ window.CRONO = {
      {
       "titulo": "Floris Books: Maria Thun biography",
       "url": "https://www.florisbooks.co.uk/mariathun.html",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Irish Times: Biodynamic gardening",
       "url": "https://www.irishtimes.com/life-and-style/homes-and-property/gardens/biodynamic-gardening-sound-sense-or-plain-silly-1.2715065",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "NASA: eclipses de Luna 1991-2000",
       "url": "https://eclipse.gsfc.nasa.gov/LEdecade/LEdecade1991.html",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -178875,6 +180461,65 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1922 – años cuarenta",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Maria Thun nació cerca de Marburgo (Alemania) en abril de 1922, en una pequeña granja donde su padre observaba el cielo antes de decidir cuándo sembrar. A comienzos de los años cuarenta conoció a su futuro marido, Walter Thun, que la introdujo en la agricultura biodinámica, nacida de las ideas de Rudolf Steiner. Siguió cursos en el instituto de investigación biodinámica de Darmstadt."
+      }
+     ]
+    },
+    {
+     "titulo": "Los ensayos",
+     "cuando": "Años cincuenta",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Partiendo del calendario de siembra de Franz Rulni, sembró rábanos en días distintos y observó diferencias de forma y tamaño que relacionó con la constelación por la que pasaba la Luna. Extendió las pruebas a otros cultivos y dividió los días en días de raíz, hoja, flor y fruto."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que reunió un enorme banco de experimentos cuyos resultados demuestran que el calendario biodinámico funciona."
+      }
+     ]
+    },
+    {
+     "titulo": "El calendario",
+     "cuando": "1963 – 2012",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde principios de los años sesenta publicó un calendario anual de siembra, traducido a 27 idiomas; en 2010 salió además uno para elegir los días de beber vino, también vendido como aplicación. Sus hijos Matthias y Christina colaboraban desde 1972 y acabaron asumiendo el trabajo. Murió el 9 de febrero de 2012."
+      }
+     ]
+    },
+    {
+     "titulo": "El rábano del eclipse",
+     "cuando": "1994",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Se muestra como prueba una serie de rábanos sembrados a diario durante 28 días desde el 22 de abril de 1994, con formas distintas según el día; el del día 24 no habría salido por un eclipse de Luna. De ello se deduce que la forma de la materia depende de principios astrológicos y telúricos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Según el catálogo de la NASA, en 1994 solo hubo eclipses de Luna el 25 de mayo y el 18 de noviembre; ninguno en abril."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La ciencia no ve pruebas de un efecto lunar así, y las pruebas de la revista de consumidores Which no demostraron un beneficio claro. Algún jardinero, como Charles Dowding, cree posibles ganancias modestas a partir de ensayos muy pequeños."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -181637,7 +183282,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Michel Foucault",
       "url": "https://es.wikipedia.org/wiki/Michel_Foucault",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Michel Foucault",
+      "url": "https://en.wikipedia.org/wiki/Michel_Foucault",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -181649,6 +183299,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1926 – 1951",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Paul-Michel Foucault nació en Poitiers el 15 de octubre de 1926, en una familia acomodada; su padre era un cirujano que quería que siguiera sus pasos. Hizo parte del bachillerato en el colegio Saint-Stanislas, de los jesuitas. En 1946 entró en la École Normale Supérieure y estudió filosofía y psicología, con Jean Hyppolite y Louis Althusser como influencias. En esos años sufrió depresión e intentos de suicidio."
+      }
+     ]
+    },
+    {
+     "titulo": "Formación de una obra",
+     "cuando": "1950 – 1969",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Militó en el Partido Comunista Francés de 1950 a 1953. Trabajó en Francia y después en Suecia, Polonia y Alemania Occidental. En 1961 publicó la «Historia de la locura», donde trató la locura como una construcción social; siguieron «El nacimiento de la clínica» (1963), «Las palabras y las cosas» (1966), que fue un éxito de ventas, y «La arqueología del saber» (1969). Enseñó en Clermont-Ferrand, Túnez y la universidad de Vincennes."
+      }
+     ]
+    },
+    {
+     "titulo": "El poder y la vigilancia",
+     "cuando": "1970 – 1976",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1970 entró en el Collège de France, en la cátedra de Historia de los sistemas de pensamiento, que ocupó hasta su muerte. En 1971 fundó con Pierre Vidal-Naquet y Jean-Marie Domenach el Grupo de Información sobre las Prisiones. En «Vigilar y castigar» (1975) describió el poder disciplinario, que moldea a los individuos hasta que se vigilan a sí mismos; su modelo es el panóptico de Jeremy Bentham, una cárcel donde el preso nunca sabe si lo observan. En la «Historia de la sexualidad» (1976) habló del biopoder, ejercido sobre poblaciones enteras."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo invoca al hablar de la sociedad actual como una sociedad hipervigilada."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años y legado",
+     "cuando": "1978 – 1984",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1978 cubrió la revolución iraní para el «Corriere della sera» y se mostró admirado por el movimiento de Jomeini, lo que se le criticó mucho en Francia. Murió en París el 25 de junio de 1984 por complicaciones del sida; su pareja, Daniel Defert, fundó la asociación AIDES. Es uno de los autores más citados en humanidades y ciencias sociales."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Foucault analizó mecanismos históricos de vigilancia y murió en 1984: aplicar sus ideas a la vigilancia digital es una lectura posterior, no algo que él describiera."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -187387,7 +189092,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Philip K. Dick",
       "url": "https://en.wikipedia.org/wiki/Philip_K._Dick",
-      "consultado": "2026-11-18"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Philip K. Dick",
@@ -187412,23 +189117,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Escritor estadounidense de ciencia ficción (Chicago, 16-12-1928 – Santa Ana, 2-3-1982), nacido junto a una hermana melliza."
+     "cuando": "1928 – 1951",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Philip Kindred Dick nació en Chicago el 16 de diciembre de 1928, prematuro, junto a una melliza, Jane, que murió a las seis semanas por negligencia de los padres; la «gemela fantasma» reaparece en sus libros. Sus padres se divorciaron y se crio con la madre, sobre todo en California. Dejó la Universidad de Berkeley a las pocas semanas y trabajó en una tienda de discos. Sus lecturas de filosofía le llevaron a dudar de que la realidad percibida sea la verdadera."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Escribió 36 novelas y 121 cuentos; empezó a vender relatos a revistas populares en 1952. Sus primeras obras tratan de empresas monopolísticas, gobiernos autoritarios y estados alterados de conciencia, y las últimas de metafísica y teología, con la droga y la paranoia muy presentes. «El hombre en el castillo», sobre un mundo en el que ganó el Eje, recibió el premio Hugo en 1963. En 1974 tuvo una serie de visiones, entre ellas de la antigua Roma, que muchos estudiosos atribuyen a una crisis psicótica breve y que alimentaron su obra posterior."
+     "titulo": "El escritor",
+     "cuando": "1951 – 1970",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Vendió su primer cuento en 1951 y desde entonces vivió de escribir, con estrecheces. Escribió 45 novelas y unos 121 cuentos, con empresas monopolísticas, gobiernos autoritarios, drogas y realidades falsas como temas. «El hombre en el castillo» (1962), donde el Eje ganó la guerra, obtuvo el premio Hugo; siguieron «¿Sueñan los androides con ovejas eléctricas?» (1968) y «Ubik» (1969). Consumió anfetaminas durante años. En 1955 el FBI visitó su casa, él creía que por las ideas socialistas de su mujer."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Dick acierta al decir que el imperio nunca terminó: Roma se transfiguró en el Vaticano."
+     "titulo": "Las visiones",
+     "cuando": "1971 – 1980",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1971, abandonado por su mujer y bloqueado, sufrió un robo en casa que no se aclaró. En febrero y marzo de 1974 tuvo una serie de alucinaciones: un «rayo rosa», figuras geométricas, imágenes de Jesús y de la Roma antigua, y la sensación de vivir a la vez como Thomas, un cristiano perseguido en el siglo I. Ese año escribió al FBI acusando a varias personas de ser agentes del bloque soviético. Anotó sus reflexiones en un diario de unas ocho mil páginas, la «Exégesis», donde volvía a la idea de que la historia se había detenido en el siglo I y «el Imperio nunca terminó». Dudó siempre de su cordura."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que acertó: el imperio romano no terminó, sino que se transfiguró en el Vaticano."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte y legado",
+     "cuando": "1982 en adelante",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sufrió un derrame en febrero de 1982 y murió en Santa Ana (California) el 2 de marzo, a los 53 años, cuatro meses antes del estreno de «Blade Runner», basada en su novela de los androides. Después han salido de su obra «Desafío total», «Minority Report», «A Scanner Darkly» y la serie «The Man in the High Castle»."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El artículo recoge la frase «El Imperio nunca cayó», que le venía de un sueño de juventud, y sus visiones de Roma. La identificación de ese imperio con el Vaticano es lectura del autor y no aparece en lo buscado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe qué causó las experiencias de 1974. La frase sobre el Imperio consta, pero identificarlo con el Vaticano no aparece en el artículo leído."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -187634,7 +189372,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Pier Paolo Pasolini",
       "url": "https://es.wikipedia.org/wiki/Pier_Paolo_Pasolini",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Pier Paolo Pasolini",
+      "url": "https://en.wikipedia.org/wiki/Pier_Paolo_Pasolini",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -187660,23 +189403,60 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Escritor y director de cine italiano (Bolonia, 5-3-1922 – Ostia, 2-11-1975), hijo de un teniente del ejército y de una maestra; poeta, novelista, ensayista, periodista y activista."
+     "cuando": "1922 – 1949",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nació en Bolonia el 5 de marzo de 1922, hijo de un teniente del ejército y de una maestra friulana. Fue poeta, novelista, ensayista y director de cine, y militó en el Partido Comunista, que lo expulsó en 1949 tras un escándalo por su homosexualidad; él sostuvo que la Democracia Cristiana había movido el asunto para difamarlo."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Publicó poesía en friulano desde 1941, militó en el Partido Comunista, del que fue expulsado en 1949 por su homosexualidad, escribió novelas como «Ragazzi di vita» y desde 1961 dirigió cine; criticó el modelo de consumo y televisión que destruía las culturas populares. Su última película, «Saló o los 120 días de Sodoma», adapta a Sade. Fue asesinado en 1975; un joven de 17 años, Pino Pelosi, fue detenido con su coche. Dejó inacabada «Petróleo», que investiga asesinatos de los años setenta."
+     "titulo": "Obra y denuncia",
+     "cuando": "1961 – 1975",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dirigió «El evangelio según san Mateo», «Teorema», la Trilogía de la vida y, al final, «Saló o los 120 días de Sodoma» (1975), adaptación de Sade. Fue un crítico feroz del consumismo y de la televisión. En el «Corriere della Sera» pidió sentar en el banquillo a los dirigentes democristianos, a los que acusaba de estar penetrados por la mafia, de encubrir atentados neofascistas y de colaborar con la CIA. Desde 1970 escribía «Petróleo», novela sobre los manejos en la cúpula del Estado y de las empresas (ENI, CIA, mafia)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que en «Saló» retrató los abusos atribuidos al círculo del príncipe Borghese, y que declaró conocer a los asesinos de su país."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Pasolini habría retratado en «Saló» los abusos atribuidos al círculo de Borghese; decía conocer a los asesinos de su país; no murió como se cuenta, sino destrozado a propósito por «Petróleo» y por meterse con Gladio y las grandes empresas, con el chapero como señuelo."
+     "titulo": "La noche de Ostia",
+     "cuando": "2 de noviembre de 1975",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Apareció muerto en la playa de Ostia, golpeado con saña, atropellado varias veces con su propio coche y parcialmente quemado. Pino Pelosi, de 17 años, fue detenido conduciendo ese coche y confesó; en 1976 fue condenado a nueve años. La sentencia inicial hablaba de «otros desconocidos», expresión que después se suprimió, aunque se consideraba muy improbable que hubiera actuado una sola persona."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria rechaza la versión oficial: lo habrían destrozado a propósito por «Petróleo» y por meterse con la red Gladio y con las grandes empresas, y el joven sería un señuelo. Se apunta que sabía de Gladio y que aquella alianza de empresarios y militares prolongaba la del Tercer Reich."
+      }
+     ]
+    },
+    {
+     "titulo": "Retractación y reaperturas",
+     "cuando": "1992 – 2023",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "«Petróleo» se publicó inacabada en 1992. En los años noventa se relacionó el crimen con la logia P2, porque sus escritos vinculaban a Eugenio Cefis, miembro de ella, con delitos violentos. En 2005 Pelosi se retractó: dijo que había confesado bajo amenazas a su familia y que los autores fueron tres hombres con acento del sur. Su amigo Sergio Citti declaró que habían robado rollos de «Saló» y que Pasolini iba a negociar su devolución. Roma reabrió el caso y lo cerró por falta de elementos suficientes.\n\nEn 2010 el senador Marcello Dell'Utri anunció que tenía un capítulo perdido de «Petróleo». En 2023 se pidió reabrir la causa con análisis de ADN, que la ligan a la Banda della Magliana, cercana a la P2 y al terrorismo de ultraderecha."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El artículo dice que la autoría y las circunstancias del asesinato siguen en debate, y cuenta que Dell'Utri anunció en 2010 tener un capítulo perdido de «Petróleo». Borghese y Gladio no aparecen en lo buscado; las hipótesis sobre el móvil quedan abiertas."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se sabe quién lo mató ni por qué. La pista de un asesinato por encargo es la que hoy se considera más probable, pero no hay sentencia que la confirme. Ninguna fuente leída menciona a Gladio ni a Borghese en relación con él, ni recoge como frase literal que conociera a los asesinos de su país."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -189248,12 +191028,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Pol Pot",
       "url": "https://es.wikipedia.org/wiki/Pol_Pot",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Pol Pot",
       "url": "https://es.wikipedia.org/wiki/Pol_Pot",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Pol Pot",
+      "url": "https://en.wikipedia.org/wiki/Pol_Pot",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -189263,23 +191048,66 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Político y dictador camboyano, nacido Saloth Sar (Prek Sbauv, 19-5-1925 – Anlong Veng, 15-4-1998), el menor de siete hijos de un hacendado próspero. Su familia tenía lazos con la corte: una prima y una hermana fueron consortes reales y un hermano trabajó en el protocolo del palacio."
+     "cuando": "1925 – 1949",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Saloth Sar, después llamado Pol Pot, nació en Prek Sbauv (Camboya, entonces francesa) el 19 de mayo de 1925, hijo de un agricultor próspero. Su familia tenía lazos con la corte: una prima y una hermana fueron consortes del rey Monivong y un hermano trabajó en el protocolo del palacio. Se educó en colegios selectos, pero en 1948 suspendió el examen para seguir el bachillerato y pasó a estudiar carpintería en una escuela técnica de Nom Pen."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Criado en parte en Nom Pen, pasó por un monasterio budista y en 1948 fue enviado a estudiar a París, sin llegar a obtener diploma; se acercó al comunismo y al anticolonialismo. Lideró los Jemeres Rojos desde los años sesenta, tomó el poder en 1975 con apoyo de China y gobernó la Kampuchea Democrática hasta 1979: vació las ciudades para implantar un comunismo agrario, exterminó a intelectuales y supuestos enemigos y causó entre 1,5 y 2 millones de desaparecidos. Su hostilidad a Vietnam provocó la invasión que lo derribó; siguió combatiendo desde la frontera tailandesa, con apoyos que según el artículo incluyeron a EE. UU., Reino Unido, China y Tailandia."
+     "titulo": "Los años de París",
+     "cuando": "1949 – 1953",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Becado, llegó a París en octubre de 1949 con un pequeño grupo de estudiantes y se matriculó en radioelectrónica. No llegó a diplomarse. En París entró en un círculo marxista clandestino de camboyanos, del que salieron futuros dirigentes jemeres, como Ieng Sary, y en 1951 se afilió al Partido Comunista Francés."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien pone sus estudios en Francia como ejemplo del vínculo entre los dirigentes de Asia oriental y la aristocracia europea."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, Pol Pot estudió en Francia, ejemplo del vínculo entre los dirigentes de Asia oriental y la aristocracia europea."
+     "titulo": "De la clandestinidad al poder",
+     "cuando": "1953 – 1975",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Volvió en 1953, dio clases de francés y militó en la clandestinidad hasta dirigir el partido comunista camboyano tras la muerte de Tou Samouth en 1962. El golpe de Lon Nol de 1970, apoyado por EE. UU., y los bombardeos estadounidenses sobre el país favorecieron a los Jemeres Rojos. Con apoyo de China, y antes también de los comunistas vietnamitas, tomaron Nom Pen el 17 de abril de 1975."
+      }
+     ]
+    },
+    {
+     "titulo": "La Kampuchea Democrática",
+     "cuando": "1975 – 1979",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Vaciaron las ciudades para imponer un comunismo agrario, abolieron el mercado, la moneda y las escuelas y persiguieron religiones, minorías, intelectuales y enemigos reales o supuestos. Las purgas internas alimentaron la prisión S-21. El hambre, los trabajos forzados, la enfermedad y las ejecuciones causaron entre 1,5 y 2 millones de muertos. La guerra que alentó contra Vietnam trajo la invasión que lo derribó en enero de 1979."
+      }
+     ]
+    },
+    {
+     "titulo": "La selva y el final",
+     "cuando": "1979 – 1998",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Siguió la guerra desde la frontera con Tailandia, con ayuda de China y Tailandia; según el artículo en castellano, también de EE. UU. y Reino Unido. Dejó el mando militar en 1985. En 1997 ordenó matar a Son Sen; los suyos, encabezados por Ta Mok, lo apresaron y le hicieron un juicio interno. Murió el 15 de abril de 1998 en Anlong Veng, sin haber respondido ante un tribunal. La versión es un infarto; el periodista Nate Thayer sostuvo que se envenenó al saber que iban a entregarlo a EE. UU."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Constan los estudios en París y los lazos familiares con la corte camboyana. El vínculo con la aristocracia europea no aparece en lo buscado y de haber estudiado en Francia no se deduce."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Constan los estudios en París y los lazos familiares con la corte camboyana. De ahí no se deduce un vínculo con la aristocracia europea, que no aparece en lo leído: fue becado, se formó en radioelectrónica y su entorno allí fue el comunismo."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -191968,12 +193796,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Robert O. Becker",
       "url": "https://en.wikipedia.org/wiki/Robert_O._Becker",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Microwave News: Robert O. Becker, 1923-2008",
       "url": "https://microwavenews.com/news-center/robert-o-becker-1923-2008",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): Harold Saxton Burr",
+      "url": "https://en.wikipedia.org/wiki/Harold_Saxton_Burr",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -191985,6 +193818,71 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1923 – 1953",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Robert Otto Becker nació el 31 de mayo de 1923 en River Edge (Nueva Jersey). Sirvió en el ejército durante la Segunda Guerra Mundial, se licenció en el Gettysburg College en 1946 y en medicina en la Universidad de Nueva York en 1948. Volvió al cuerpo médico del ejército entre 1951 y 1953."
+      }
+     ]
+    },
+    {
+     "titulo": "Antes de él: el campo de la vida",
+     "cuando": "1932 – 1962",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Harold Saxton Burr, catedrático de anatomía en Yale, propuso en los años treinta una teoría electrodinámica del desarrollo: los seres vivos tendrían campos eléctricos medibles, que llamó campos L, capaces de moldear el organismo. Su teoría ha sido rechazada por la mayoría de los científicos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sitúa a Becker, junto con Burr, entre los pioneros que se atrevieron a proponer un sistema bioeléctrico que la ciencia occidental ignoraba."
+      }
+     ]
+    },
+    {
+     "titulo": "Regeneración y corrientes",
+     "cuando": "finales de los años 1950 – 1979",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Instalado en Syracuse, trabajó en el centro médico de la Universidad Estatal de Nueva York y dirigió la cirugía ortopédica del hospital de veteranos. Midió corrientes continuas en la superficie de los seres vivos, comparó la regeneración de salamandras y ranas y vio que el hueso genera electricidad al deformarse, lo que abrió la vía de tratar fracturas sin soldar con corriente; esa electroterapia no ha demostrado ser eficaz. Recibió el premio Middleton en 1964."
+      }
+     ]
+    },
+    {
+     "titulo": "La pelea contra los campos electromagnéticos",
+     "cuando": "años 1970 – 1990",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Encabezó la primera oposición a las líneas de alta tensión y formó parte de un comité de expertos sobre sus riesgos. En «The Body Electric» (1985) sostuvo que los daños eran mayores de lo admitido y que la industria contaminante influía mucho en los expertos que fijan los límites. Creía además que las ondas de frecuencia extremadamente baja podían permitir la percepción extrasensorial."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dejó",
+     "cuando": "1985 – 2008",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Su libro fue elogiado como divulgación y criticado por conclusiones especulativas y errores científicos; el biólogo Michael Levin reconoció que le inspiró. Murió el 14 de mayo de 2008 en Lowville (Nueva York)."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las corrientes eléctricas en los organismos están medidas; que formen un sistema de control del cuerpo como él proponía no está establecido. Ninguna fuente leída permite comprobar la influencia de la industria sobre los límites que denunció."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -192426,12 +194324,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Roger_Pearson_(anthropologist)",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Roger Pearson (anthropologist)",
       "url": "https://en.wikipedia.org/wiki/Roger_Pearson_(anthropologist)",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Northern League (neo-Nazi organisation)",
+      "url": "https://en.wikipedia.org/wiki/Northern_League_(neo-Nazi_organisation)",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -192450,23 +194353,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Antropólogo físico británico (Londres, 1927), eugenista, supremacista blanco y organizador de la extrema derecha; perdió a su único hermano y a cuatro primos en la Segunda Guerra Mundial, que describió como una guerra fratricida."
+     "cuando": "1927 – 1950s",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Antropólogo físico británico nacido en Londres en 1927. Su único hermano y cuatro primos murieron en la Segunda Guerra Mundial, que él describió como una guerra fratricida entre pueblos germánicos. Entró en el ejército en 1945, sirvió en la India, en la ocupación de Japón y en Singapur, y después dirigió empresas británicas en el actual Bangladés."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Sirvió en el ejército británico tras la guerra y fue empresario en el sur de Asia, donde presidió la asociación del té de Pakistán en Chittagong. En 1958 fundó la Northern League, pangermanista, antisemita y de ideología racial neonazi, que dejó en 1961. En EE. UU. publicó con Willis Carto, enseñó antropología desde 1967 y se doctoró en Londres en 1969. En 1975 se instaló en Washington, presidió el capítulo estadounidense de la Liga Anticomunista Mundial y dirigió revistas; formó parte del consejo editorial de la Heritage Foundation. El Pioneer Fund gastó 1,2 millones de dólares en sus actividades entre 1973 y 1999."
+     "titulo": "La Liga del Norte",
+     "cuando": "1958 – 1961",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1958 fundó, con Peter Huxley-Blythe entre sus colaboradores, la Northern League, pangermanista, antisemita y de ideología racial neonazi. Atrajo a antiguos nazis como Hans F. K. Günther, teórico racial, y Franz Altheim, antiguo ayudante de Himmler. La primera reunión se celebró en 1959 en Detmold (Alemania), cerca de donde entonces se situaba la batalla de Teutoburgo. Pearson dejó la Liga en 1961."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo presenta como un eugenista condecorado con la gran cruz de Malta y destaca que la Liga se estrenara junto a Detmold."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Pearson, eugenista con la gran cruz de Malta, fundó la Liga del Norte, cuya primera reunión fue en 1959 cerca de Detmold."
+     "titulo": "Estados Unidos: universidad y propaganda",
+     "cuando": "1965 – 1975",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1965 vendió sus negocios y se mudó a Estados Unidos, donde colaboró con las publicaciones del antisemita Willis Carto y editó con seudónimo la revista «The New Patriot». Enseñó antropología desde 1967, se doctoró en Londres en 1969, dirigió un departamento en la Universidad del Sur de Misisipi y fue decano en Montana Tech. Fundó el Institute for the Study of Man y en 1973 el «Journal of Indo-European Studies»."
+      }
+     ]
+    },
+    {
+     "titulo": "Washington: poder y dinero",
+     "cuando": "1975 – 1999",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Washington presidió el Council on American Affairs y el capítulo estadounidense de la Liga Anticomunista Mundial, de la que fue presidente mundial en 1978; dimitió acusado de haber metido en ella grupos nazis o neonazis. Estuvo en los consejos editoriales de la Heritage Foundation y otras entidades, publicó artículos de senadores y congresistas conservadores y recibió una carta de elogio del presidente Reagan, que la Casa Blanca matizó. Desde 1978 dirigió «Mankind Quarterly», revista tenida por racista.\n\nEl dinero venía en buena parte del Pioneer Fund, que gastó 1,2 millones de dólares en sus actividades entre 1973 y 1999."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Constan la fundación de la Liga y la primera reunión en Detmold en 1959. La condecoración de la Orden de Malta no aparece en lo buscado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La fundación de la Liga y la reunión de Detmold constan. La gran cruz de Malta no aparece en los artículos leídos. Seguía vivo en mayo de 2019, según el último dato de la fuente."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -192726,12 +194662,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Roy Cohn",
       "url": "https://es.wikipedia.org/wiki/Roy_Cohn",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Roy Cohn",
       "url": "https://en.wikipedia.org/wiki/Roy_Cohn",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Resorts International",
+      "url": "https://en.wikipedia.org/wiki/Resorts_International",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -192753,23 +194694,70 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Abogado estadounidense (Nueva York, 20-2-1927 – 2-8-1986), hijo único de una familia judía acomodada; su padre era un juez con influencia en el Partido Demócrata. Se graduó en Derecho en Columbia con veinte años."
+     "cuando": "1927 – 1948",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Roy Marcus Cohn nació en el Bronx el 20 de febrero de 1927, hijo único de una familia judía acomodada. Su padre era juez, con influencia en el Partido Demócrata; su abuelo materno había fundado el Bank of United States, que quebró en 1931 y cuyo presidente, tío de Cohn, acabó en la cárcel por fraude. Se graduó en Derecho en Columbia a los veinte años y entró en la fiscalía federal de Manhattan."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Se hizo famoso como fiscal en el juicio de espionaje contra Julius y Ethel Rosenberg y como abogado jefe del comité del senador McCarthy, puesto para el que lo apoyaron Hoover y el cardenal Spellman. Después ejerció treinta años en Nueva York para Trump, Onassis, Steinbrenner, jefes de la mafia y la archidiócesis católica, entre otros; presentó a Trump y a Murdoch y colaboró con Roger Stone en la campaña de Reagan de 1980. En 1986 fue expulsado de la abogacía por intentar defraudar a un cliente moribundo, y murió cinco semanas después por complicaciones del sida, que había negado."
+     "titulo": "Los Rosenberg y McCarthy",
+     "cuando": "1951 – 1954",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Como fiscal tuvo un papel destacado en el juicio por espionaje contra Julius y Ethel Rosenberg, ejecutados en 1953. Su interrogatorio de David Greenglass fue central para la condena; Greenglass alegó después que había cometido perjurio sobre Ethel y que la acusación lo animó. Cohn dijo haber influido en la elección del juez y en la pena de muerte de Ethel.\n\nCon el apoyo de J. Edgar Hoover, director del FBI, y del cardenal Spellman, fue abogado jefe del comité del senador McCarthy, puesto por el que competía Robert F. Kennedy. McCarthy y él sostenían que los soviéticos chantajeaban a funcionarios homosexuales."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Cohn, ya abogado de la mafia, empezó en 1952 a informar a Hoover a raíz de un caso de comunistas en la ONU y que siguió haciéndolo hasta morir. La misma lectura lo sitúa, como a la mafia, entre los enemigos de los Kennedy, y afirma que Hoover y él, homosexuales hostiles a los homosexuales, alcanzaron su poder extorsionando con escándalos sexuales."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Cohn y Hoover llegaron al poder extorsionando con escándalos sexuales; Cohn fue informante de Hoover desde 1952 hasta su muerte, ayudante de McCarthy, actor en la condena de los Rosenberg y enemigo de los Kennedy; fue mentor de Trump, lo relacionó con Murdoch, Stone y los casinos, ganó para él concesiones y rebajas fiscales con información sobre fiscales, también como abogado de Onassis; vivió en una suite del Hotel Plaza y por su consejo Trump dirigió Resorts. Murió de sida tras negarlo."
+     "titulo": "El abogado de los poderosos",
+     "cuando": "1954 – 1986",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Durante treinta años ejerció en Nueva York. Entre sus clientes estuvieron Onassis, George Steinbrenner, la archidiócesis católica y jefes mafiosos como Tony Salerno, Carmine Galante, John Gotti y Paul Castellano. Fue acusado tres veces en seis años, una de ellas por chantaje a accionistas de una empresa de autobuses, y salió absuelto. Antiguos clientes del hampa aseguraron que tenía fotos comprometedoras de Hoover.\n\nRupert Murdoch fue cliente suyo y Cohn presionó a Reagan en su favor. En la campaña de 1980 colaboró con Roger Stone."
+      }
+     ]
+    },
+    {
+     "titulo": "Trump",
+     "cuando": "1973 – 1986",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1973 defendió a Trump cuando el Gobierno lo acusó de discriminar a inquilinos negros; contrademandó por 100 millones de dólares, sin éxito, y el caso se cerró con un acuerdo en 1975. Le presentó a Murdoch a mediados de los setenta y, según se le atribuye, también a Salerno, que controlaba el hormigón y habría abaratado la obra de la Trump Tower. Trump decía apreciar su lealtad sin escrúpulos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta a Trump como discípulo de Cohn, de quien habría aprendido toda su filosofía y que lo conectó con Murdoch, Stone y el mundo de los casinos. Según esa lectura, Trump ganó pleitos sobre concesiones y rebajas fiscales gracias a lo que Cohn sabía de los fiscales y a la extorsión, y Cohn, como abogado de Onassis, presionó para que sus hoteles pagaran menos impuestos. También se subraya que Cohn viviera en la habitación 233 del Hotel Plaza, con números que se cargan de sentido y se ligan a sociedades secretas, y que Trump dirigiera Resorts entre 1986 y 1988 por consejo suyo."
+      }
+     ]
+    },
+    {
+     "titulo": "Caída y muerte",
+     "cuando": "1984 – 1986",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1984 le diagnosticaron sida, que ocultó: sostuvo hasta el final que tenía cáncer de hígado. En 1986 fue expulsado de la abogacía por apropiarse de dinero de clientes, mentir en una solicitud y falsear el testamento de un cliente moribundo. Murió el 2 de agosto de 1986 en Bethesda, cinco semanas después."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Constan McCarthy, los Rosenberg, Trump, Onassis, Murdoch, Stone y la muerte por sida negada. La extorsión, la condición de informante, el Hotel Plaza y Resorts no aparecen en lo buscado; las afirmaciones sobre la vida privada de personas con nombre quedan como del autor, sin comprobar."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La condición de informante desde 1952, la extorsión como método para ganar los pleitos de Trump y la habitación del Plaza no aparecen en lo leído. Trump compró el control de Resorts en julio de 1987, casi un año después de morir Cohn, y la fuente no dice que fuera por consejo suyo."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -195229,12 +197217,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Stanley Kubrick",
       "url": "https://es.wikipedia.org/wiki/Stanley_Kubrick",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Stanley Kubrick",
       "url": "https://es.wikipedia.org/wiki/Stanley_Kubrick",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Stanley Kubrick",
+      "url": "https://en.wikipedia.org/wiki/Stanley_Kubrick",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): 2001: A Space Odyssey",
+      "url": "https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -195252,23 +197250,56 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Director, guionista, productor y fotógrafo estadounidense nacionalizado británico (Nueva York, 26-7-1928 – Reino Unido, 7-3-1999), criado en Brooklyn durante la Gran Depresión; sus malas notas le cerraron la universidad."
+     "cuando": "1928 – 1950",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Stanley Kubrick nació en Nueva York el 26 de julio de 1928, primogénito de una familia judía acomodada de origen polaco y rumano. Mal estudiante, no pudo entrar en la universidad; la fotografía, el jazz y el ajedrez marcaron su juventud. Vendió fotos a la revista «Look» y se mantuvo también con apuestas y partidas de ajedrez."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Vivió de vender fotografías a la revista «Look», de las apuestas y del ajedrez. Desde 1951 rodó cortos que compró o financió RKO, y fundó una productora con James B. Harris. Sustituyó a Anthony Mann en «Espartaco» (1960), alcanzó su cumbre con «2001: una odisea del espacio» (1968), que le dio su único Óscar personal, por los efectos especiales, y es considerado uno de los cineastas más influyentes del siglo XX, de gran precisión técnica y carga simbólica."
+     "titulo": "Los primeros años de cine",
+     "cuando": "1951 – 1960",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Empezó con cortos que compró o financió la RKO. Con James B. Harris, a quien conoció jugando al ajedrez, fundó una productora. Kirk Douglas lo llamó para «Senderos de gloria» (1957) y en 1959 para dirigir «Espartaco» (1960), su primera gran producción, que ganó cuatro Óscar."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, fue el «gran anunciador de la élite», que habría elegido «2001» y Júpiter por saber lo que pasaría el 11 de septiembre; recoge un texto que une a Kubrick y Jung, nacidos un 26 de julio, como «agentes J y K»."
+     "titulo": "Inglaterra y «2001»",
+     "cuando": "1961 – 1968",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se instaló en Inglaterra, donde rodó «Lolita» (1962) y trabajó casi siempre desde casa el resto de su vida. Siguió «Teléfono rojo». En 1964 se asoció con el escritor Arthur C. Clarke para «2001: una odisea del espacio», preparada durante cinco años, con asesoramiento y acceso a naves de la NASA, y un coste de 10,5 millones de dólares. El viaje de la película va a Júpiter, aunque en borradores previos el destino era Saturno. Le dio su único Óscar personal, por los efectos visuales."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo tiene por el «gran anunciador de la élite»: habría elegido «2001» y Júpiter porque sabía lo que ocurriría el 11 de septiembre, del que sería el gran anunciador en negativo. También se recoge un texto que une a Kubrick y a Jung, nacidos ambos un 26 de julio, como los «verdaderos agentes J y K»."
+      }
+     ]
+    },
+    {
+     "titulo": "Las últimas películas",
+     "cuando": "1969 – 1999",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Preparó durante dos años un Napoleón que la MGM canceló en 1969. Después llegaron «La naranja mecánica» (1971), que él mismo pidió retirar del Reino Unido tras la polémica y las amenazas, «Barry Lyndon», «El resplandor», «La chaqueta metálica» y «Eyes Wide Shut». Murió de un infarto mientras dormía el 7 de marzo de 1999 en su casa de Childwickbury, seis días después de enseñar el montaje final de la última."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La fecha de nacimiento del 26 de julio coincide. La relación de la película con el 11 de septiembre y el resto de la lectura no aparecen en lo buscado y no tienen respaldo en la fuente leída. La versión oficial sitúa la muerte en Childwickbury y el artículo en St. Albans, la localidad cercana."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La coincidencia del 26 de julio es cuestión de calendario. Ningún artículo leído relaciona «2001» ni a Kubrick con un conocimiento previo del 11 de septiembre."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -196370,17 +198401,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Thomas Corbally",
       "url": "https://en.wikipedia.org/wiki/Thomas_Corbally",
-      "consultado": "2026-11-13"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Thomas Corbally",
       "url": "https://en.wikipedia.org/wiki/Thomas_Corbally",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "BuzzFeed News (Eamon Javers): This Private Investigator Was The Original Most Interesting Man In The World",
       "url": "https://www.buzzfeednews.com/article/eamonjavers/this-private-investigator-was-the-original-most-interesting",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -196406,23 +198437,68 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Empresario, investigador privado y aventurero estadounidense (Newark, 25-3-1921 – Nueva York, 15-4-2004), de una familia con agencia de detectives propia; su abuelo materno fue congresista demócrata."
+     "cuando": "1921 – 1943",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Thomas J. Corbally nació en Newark el 25 de marzo de 1921. Su abuelo paterno fundó una agencia de detectives, rodeada de mafiosos y políticos, y su abuelo materno fue congresista demócrata. El FBI llegó a creer que su padre financiaba destilerías clandestinas. Para entrar en la guerra antes que su país acudió al comité Clayton Knight, que reclutaba estadounidenses para Canadá desde el hotel Waldorf Astoria, y sirvió en la aviación canadiense hasta 1943."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que fue reclutado por los servicios británicos en el Waldorf Astoria, sede de reuniones de la sociedad de los Peregrinos."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Sirvió en la aviación canadiense hasta 1943 y después trabajó al menos hasta 1949 en la Alemania ocupada como civil de un destacamento del Departamento de Guerra que se cree que era tapadera de los servicios de inteligencia estadounidenses; un historiador del ejército, consultado por BuzzFeed News, lo identifica con la CIA. Participó en las investigaciones del caso Profumo, fue objeto de dos investigaciones del FBI en los años sesenta y durante muchos años hizo trabajos de espionaje industrial para la consultora Kroll. Se le atribuyen amistades muy dispares, entre ellas Kennedy, Kissinger y Roy Cohn."
+     "titulo": "Alemania ocupada",
+     "cuando": "Hasta 1949 al menos",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Trabajó como civil en el «War Department Detachment», que un historiador del Centro de Historia Militar del Ejército de EE. UU. identifica como el nombre de cobertura de la CIA en la Alemania de posguerra. El destacamento buscaba información política y económica y reclutó a antiguos nazis, como Klaus Barbie, contra el comunismo. No está claro qué misiones tuvo el propio Corbally."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se le presenta como antiguo agente de la OSS y de la CIA, utilizado por Roy Cohn y por Trump."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Corbally fue un antiguo agente de la OSS y de la CIA usado por Cohn y por Trump, con Trump en su agenda; el caso Profumo sería ejemplo de las trampas de miel que atribuye a Corbally, Cohn y Hoover, y fue reclutado por los británicos en el hotel Waldorf Astoria."
+     "titulo": "El caso Profumo",
+     "cuando": "1961 – 1963",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Londres era amigo de Stephen Ward, el osteópata que presentó al ministro de Guerra John Profumo a Christine Keeler, de 19 años, relacionada también con el agregado militar soviético Yevgeny Ivanov. A principios de 1963 Corbally avisó a la embajada estadounidense y a un diputado británico. Profumo mintió al Parlamento y dimitió. Corbally volvió a Nueva York para evitar ser detenido por proxenetismo y contó al FBI lo que sabía; su abogado era Cohn."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien pone el caso como ejemplo de trampa de miel, técnica que atribuye a Corbally, a Cohn y a Hoover."
+      }
+     ]
+    },
+    {
+     "titulo": "Dinero y clientes",
+     "cuando": "1966 – años noventa",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1966 el FBI lo investigó como posible correo de dinero de la mafia hacia Suiza y abandonó el caso. Con Cohn trató a Donald Trump. Durante años hizo espionaje industrial, como contratista independiente, para la consultora Kroll, a la que llevó clientes. En los noventa entró en la estafa de Marty Frankel a aseguradoras y el FBI volvió a investigarlo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien destaca que Trump figuraba en la agenda de Corbally."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su papel en Profumo consta. Su trabajo bajo la cobertura de la CIA en Alemania lo sostiene el reportaje de BuzzFeed News; la pertenencia a la OSS no aparece; Trump, las trampas de miel y el Waldorf Astoria no aparecen en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Murió en Nueva York en 2004. En lo leído no consta que fuera de la OSS ni que lo reclutaran los británicos: el comité del Waldorf era canadiense. Conoció a Trump, pero no aparece la agenda ni que Trump lo utilizara."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -197315,11 +199391,89 @@ window.CRONO = {
       "titulo": "Wikipedia: Timothy Leary",
       "url": "https://es.wikipedia.org/wiki/Timothy_Leary",
       "consultado": "2026-11-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Timothy Leary",
+      "url": "https://en.wikipedia.org/wiki/Timothy_Leary",
+      "consultado": "2026-12-20"
      }
     ]
    },
    "conexiones": [],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1920 – 1959",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Timothy Francis Leary nació en Springfield (Massachusetts) el 22 de octubre de 1920. Pasó por un colegio jesuita y por la academia militar de West Point, de la que salió tras un conflicto disciplinario; sirvió en el ejército en la Segunda Guerra Mundial y se doctoró en psicología clínica en Berkeley en 1950. Trabajó como profesor en San Francisco y en el hospital Kaiser de Oakland."
+      }
+     ]
+    },
+    {
+     "titulo": "Harvard y la psilocibina",
+     "cuando": "1960 – 1963",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1960 probó hongos con psilocibina en México y fundó en Harvard un proyecto para estudiar sus efectos. Sus colegas cuestionaron el rigor y la ética de unos experimentos en los que él mismo tomaba las drogas, y Harvard lo despidió, junto a Richard Alpert, en mayo de 1963."
+      }
+     ]
+    },
+    {
+     "titulo": "Millbrook y la contracultura",
+     "cuando": "1963 – 1969",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tres herederos de la fortuna Mellon, los hermanos Hitchcock, le cedieron una mansión en Millbrook (Nueva York). En 1966 fundó una religión con el LSD como sacramento y popularizó el lema «turn on, tune in, drop out». Las redadas del FBI acabaron con Millbrook."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo llama «agente» y subraya que difundió las drogas, el amor libre y un sincretismo de raíz oriental."
+      }
+     ]
+    },
+    {
+     "titulo": "Cárcel, fuga y colaboración",
+     "cuando": "1965 – 1976",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue detenido por marihuana en 1965 y 1968; el Tribunal Supremo anuló la primera condena. En 1970 se fugó de prisión con ayuda de los Weathermen, pagados por un grupo llamado Brotherhood of Eternal Love, y huyó a Argelia y Suiza. De nuevo preso, colaboró como informante del FBI para acortar la condena; él sostenía que solo dio datos sin importancia. Salió en 1976."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Se rumoreó que la CIA financiaba sus investigaciones. Walter Bowart le atribuye haber reconocido que trabajaba para la agencia desde 1962; es una cita indirecta y no prueba el vínculo."
+      }
+     ]
+    },
+    {
+     "titulo": "Ordenadores, espacio y muerte",
+     "cuando": "1977 – 1997",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Defendió la colonización del espacio, el aumento de la inteligencia y la prolongación de la vida, y en los ochenta se entusiasmó con los ordenadores y la realidad virtual. En 1988 se apuntó a la criopreservación; tres semanas antes de morir la rechazó y pidió ser incinerado. Murió el 31 de mayo de 1996 y parte de sus cenizas se lanzó al espacio en 1997."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos ven en su paso a la cibernética y el transhumanismo una continuación de la misma labor, y recuerdan que estuvo a punto de donar el cerebro para que lo resucitaran."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Su papel como informante del FBI consta; que actuara como agente de la CIA en la contracultura no está probado. Sobre la congelación, lo leído dice que pensó en conservar solo la cabeza por falta de dinero y que no esperaba resucitar."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -200297,22 +202451,27 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Yasser Arafat",
       "url": "https://en.wikipedia.org/wiki/Yasser_Arafat",
-      "consultado": "2026-11-18"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Yasir Arafat",
       "url": "https://es.wikipedia.org/wiki/Yasir_Arafat",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Yasir Arafat",
       "url": "https://es.wikipedia.org/wiki/Yasir_Arafat",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Otto Skorzeny",
       "url": "https://en.wikipedia.org/wiki/Otto_Skorzeny",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Adolfo Suárez",
+      "url": "https://es.wikipedia.org/wiki/Adolfo_Suárez",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -200327,23 +202486,64 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Político nacionalista palestino (El Cairo, 24-8-1929 – Clamart, 11-11-2004), graduado en 1950 en la universidad Rey Fuad I."
+     "cuando": "1929 – 1958",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Yasir Arafat nació en El Cairo en agosto de 1929, de padres palestinos, y se crio sobre todo allí. Estudió en la universidad Rey Fuad I, donde se graduó en 1950; abrazó el nacionalismo árabe, combatió junto a los Hermanos Musulmanes en la guerra de 1948 y presidió la unión de estudiantes palestinos entre 1952 y 1956."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El general Naguib tuvo en Egipto como asesor militar al antiguo oficial de las SS Otto Skorzeny, enviado en 1953 por Reinhard Gehlen, que trabajaba indirectamente para la CIA. Según la biografía en inglés de Skorzeny, este entrenó a voluntarios árabes en tácticas de comando y planeó sus incursiones desde Gaza en 1953-1954; uno de ellos habría sido Arafat."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Skorzeny entrenó a voluntarios árabes y palestinos, Arafat entre ellos."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Fundó Fatah en 1959 y presidió la OLP; operó desde varios países árabes, se enfrentó a Jordania en una breve guerra civil y pasó gran parte de su vida luchando contra Israel. En 1988 aceptó la resolución 242 de la ONU, negoció en Madrid, Oslo y Camp David y recibió en 1994 el Nobel de la Paz con Peres y Rabin. Presidió la Autoridad Nacional Palestina; sus rivales lo acusaron de corrupción o de ceder demasiado."
+     "titulo": "Fatah y la OLP",
+     "cuando": "1959 – 1982",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A finales de los años cincuenta cofundó Fatah, partidaria de la lucha armada contra Israel, y en 1969 fue elegido presidente de la OLP. El enfrentamiento con Jordania en 1970 lo llevó al Líbano, donde participó en la guerra civil y sufrió las invasiones israelíes de 1978 y 1982."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Skorzeny entrenó a voluntarios árabes y palestinos, entre ellos Arafat."
+     "titulo": "España",
+     "cuando": "Fines de los setenta – 1981",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Adolfo Suárez lo recibió en Madrid con honores de jefe de Estado, la primera vez que un país europeo lo trataba así. La Wikipedia en español lo fecha en 1981, año en cuyo enero dimitió Suárez, así que la fecha es dudosa."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura incluye esa invitación entre los gestos que Estados Unidos no perdonó a Suárez."
+      }
+     ]
+    },
+    {
+     "titulo": "De las armas a la negociación",
+     "cuando": "1983 – 2004",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde Túnez giró hacia la negociación: en 1988 aceptó la resolución 242 y el derecho de Israel a existir. Siguieron Madrid, los Acuerdos de Oslo (1993), el Nobel de la Paz con Rabin y Peres (1994), la presidencia de la Autoridad Nacional Palestina y el fracaso de Camp David (2000). Libia, Irak y Arabia Saudí lo financiaron en los ochenta; una auditoría del FMI en 2003 afirmó que había desviado 900 millones de dólares de fondos públicos a una cuenta bajo su control. Murió en Francia el 11 de noviembre de 2004, tras dos años casi confinado en Ramala."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El artículo sobre Arafat no menciona a Skorzeny, pero el artículo en inglés sobre Skorzeny sí dice que planeó incursiones de árabes entrenados desde Gaza en 1953-1954 y que uno de ellos fue Arafat. La búsqueda posterior solo halló obras de divulgación que lo repiten, sin documento ni estudio que lo confirme."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La muerte sigue discutida: equipos ruso y francés descartaron el crimen y uno suizo vio razonable el envenenamiento con polonio. El entrenamiento con Skorzeny lo afirma el artículo sobre este, pero el de Arafat no lo menciona. Ninguna fuente leída dice que la invitación de Suárez molestara a Washington."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -201122,12 +203322,27 @@ window.CRONO = {
      {
       "titulo": "Encyclopedia.com: Kolisko Effect",
       "url": "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/kolisko-effect",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Eugen Kolisko",
       "url": "https://wikipedia.com/wiki/Eugen_Kolisko",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (de): Lili Kolisko",
+      "url": "https://de.wikipedia.org/wiki/Lili_Kolisko",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Eugen Kolisko",
+      "url": "https://en.wikipedia.org/wiki/Eugen_Kolisko",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (de): Bildschaffende Methode",
+      "url": "https://de.wikipedia.org/wiki/Bildschaffende_Methode",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -201147,6 +203362,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quiénes eran",
+     "cuando": "1889 – 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lili Kolisko (Viena, 1889 – Gloucester, 1976) se ofreció en 1914 como voluntaria en un hospital militar y en 1917 se casó con el médico Eugen Kolisko (Viena, 1893). Eugen conoció la antroposofía por un compañero, escuchó a Rudolf Steiner desde 1914 y enseñaba química médica en Viena. En 1920 se mudaron a Stuttgart, donde él fue profesor y médico de la recién fundada escuela Waldorf; ambos mantenían un trato estrecho con Steiner."
+      }
+     ]
+    },
+    {
+     "titulo": "Los ensayos",
+     "cuando": "1923 – 1930",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1923 Lili publicó en Stuttgart su «demostración fisiológica y física de la eficacia de las entidades mínimas», sobre sustancias diluidas al modo homeopático. Ideó además el método de ascensión capilar: un extracto sube por papel de cromatografía y se interpreta el dibujo que deja, para juzgar la calidad de plantas y alimentos. Sus estudios, con los de Ehrenfried Pfeiffer, son base de la agricultura biodinámica."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se cuenta que el matrimonio, tras conocer a Steiner, desarrolló una homeopatía para plantas, descrita como de «altas dosis» para potenciarlas."
+      }
+     ]
+    },
+    {
+     "titulo": "La Luna, los planetas y los metales",
+     "cuando": "años 1930",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lili ensayó además con soluciones de sales metálicas durante conjunciones de planetas, y comunicó que la cristalización se retrasaba o se bloqueaba. Comparó siembras antes de la Luna llena y antes de la Luna nueva y vio crecer mejor las primeras. En 1934 la familia dejó Alemania y en 1936 Eugen se instaló en Inglaterra, donde murió en 1939."
+      }
+     ]
+    },
+    {
+     "titulo": "Las pruebas de repetición",
+     "cuando": "1939 – años 1980",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "J. Maby y T. Bedford Franklin probaron sus experimentos con plantas y publicaron en 1939 resultados negativos; otros tampoco confirmaron los de las soluciones. Los resultados favorables posteriores aparecieron sobre todo en publicaciones antroposóficas. Los métodos de formación de imágenes derivados no están validados ni reconocidos por la ciencia, y hay quien los clasifica como pseudociencia."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha demostrado que las diluciones potenciadas hagan crecer mejor las plantas. Las fuentes leídas no detallan cómo fueron los ensayos de Lili con plantas en los años 20 ni cuánto los dirigió Steiner."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -202218,9 +204488,78 @@ window.CRONO = {
       "titulo": "Goetheanum: Dynamised high dilutions in agriculture",
       "url": "https://www.sektion-landwirtschaft.org/en/sv/dynamised-high-dilutions-in-agriculture-what-do-we-know-today",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (en): Biodynamic agriculture",
+      "url": "https://en.wikipedia.org/wiki/Biodynamic_agriculture",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (de): Biologisch-dynamische Landwirtschaft",
+      "url": "https://de.wikipedia.org/wiki/Biologisch-dynamische_Landwirtschaft",
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "Origen",
+     "cuando": "1924",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La agricultura biodinámica nace de las ocho conferencias que Rudolf Steiner dio en 1924 en Koberwitz (Silesia). Steiner prescribió nueve preparados, numerados del 500 al 508, a base de estiércol, cuarzo molido metido en cuernos de vaca y plantas, con la idea de que llevan al suelo fuerzas terrestres y cósmicas."
+      }
+     ]
+    },
+    {
+     "titulo": "Cómo se preparan",
+     "cuando": "desde 1924",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los preparados se añaden a los abonos o se remueven en agua y se rocían sobre suelo y plantas. En al menos uno, el de ortiga, la receta manda remover en agua primero en el sentido de las agujas del reloj y después en el contrario."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien entiende la homeopatía más allá de las pastillas, como una dinamización del agua que estaría también en el origen de estos preparados. Según esa lectura, primero se gira en sentido levógiro para borrar la información del agua y luego muchas veces en sentido dextrógiro para grabarla, removiendo con un palo de madera para que quede impresa la intención."
+      }
+     ]
+    },
+    {
+     "titulo": "La Luna y el zodiaco",
+     "cuando": "1950 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La biodinámica tiene en cuenta influencias lunares y astrológicas: la fase de la Luna, la constelación que atraviesa y si de la planta se quiere la raíz, la hoja, la flor o el fruto."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se afirma que la Luna, al pasar por ciertas constelaciones (las reales del cielo, no las fechas del calendario), crea fuerzas formativas que ponen en marcha el crecimiento de las plantas a través del agua."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dicen las pruebas",
+     "cuando": "1994 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "No se ha establecido científicamente ninguna ventaja de las técnicas biodinámicas sobre prácticas ecológicas similares, ni efecto de los preparados más allá de los nutrientes que aportan. Un ensayo largo vio que tanto el cultivo ecológico como el biodinámico mejoran el suelo y rinden menos que el convencional. La biodinámica se considera pseudociencia por apoyarse en creencias esotéricas."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que el agua guarde una información que el giro borre o grabe no está demostrado, y ninguna fuente leída describe un mecanismo. Tampoco las fuentes leídas recogen la regla de levógiro para borrar y dextrógiro para grabar."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -202483,17 +204822,27 @@ window.CRONO = {
      {
       "titulo": "Irish Times: Biodynamic gardening: sound sense or plain silly?",
       "url": "https://www.irishtimes.com/life-and-style/homes-and-property/gardens/biodynamic-gardening-sound-sense-or-plain-silly-1.2715065",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Floris Books: Maria Thun biography",
       "url": "https://www.florisbooks.co.uk/mariathun.html",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Biodynamic Association (Reino Unido): calendario de siembra",
       "url": "https://www.biodynamic.org.uk/?p=2382",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (en): Biodynamic agriculture",
+      "url": "https://en.wikipedia.org/wiki/Biodynamic_agriculture",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (de): Biologisch-dynamische Landwirtschaft",
+      "url": "https://de.wikipedia.org/wiki/Biologisch-dynamische_Landwirtschaft",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -202517,6 +204866,79 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Antecedentes: sembrar mirando al cielo",
+     "cuando": "antes de 1924",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Antes de la biodinámica ya existían viejas reglas campesinas sobre cuándo sembrar mirando al cielo; los calendarios posteriores partieron en parte de ellas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo ve como un saber presente en todas las sociedades, donde el chamán decidía según la posición de la Luna, que Steiner sistematizó."
+      }
+     ]
+    },
+    {
+     "titulo": "La semilla en Steiner",
+     "cuando": "1924",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La agricultura biodinámica arranca con las conferencias de Steiner de 1924, que hablan de fuerzas terrestres y cósmicas actuando sobre el suelo y las plantas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se sostiene que cada órgano de la planta responde a un elemento (tierra, agua, fuego, aire) y que Steiner no dejó formalizado ningún calendario: lo desarrollaron después otros, entre ellos Ehrenfried Pfeiffer y Maria Thun."
+      }
+     ]
+    },
+    {
+     "titulo": "Maria Thun",
+     "cuando": "1922 – 1962",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nació en abril de 1922 cerca de Malburg, hija de un pequeño agricultor. En los años cuarenta, a través de su marido Walter Thun, entró en contacto con la biodinámica y con el calendario de siembra de Franz Rulni. Sembrando rábanos en fechas distintas creyó ver diferencias según la constelación que atravesaba la Luna, y en los años cincuenta extendió los ensayos a casi todos los cultivos. Dividió los días en cuatro clases: raíz, hoja, flor y fruto."
+      }
+     ]
+    },
+    {
+     "titulo": "El calendario anual",
+     "cuando": "1963 – 2012",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A principios de los sesenta empezó a publicar su calendario anual de siembra y plantación, que se ha traducido a muchos idiomas. Murió en 2012 y su hijo Matthias lo continúa; otros publican calendarios parecidos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que Thun reunió un gran banco de experimentos que verificaba que hay días que favorecen la raíz, el fruto o la flor."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué dicen las pruebas",
+     "cuando": "2021 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Una revisión de la Universidad de Valencia de más de cien trabajos (2021) no halló base científica fiable para relacionar las fases de la Luna con la fisiología de las plantas. Ese componente astrológico de la biodinámica se califica de pseudocientífico."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los resultados favorables de Thun proceden de sus propios ensayos y del entorno biodinámico; las fuentes leídas no muestran una confirmación independiente con controles."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -203902,7 +206324,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Ehrenfried Pfeiffer",
       "url": "https://en.wikipedia.org/wiki/Ehrenfried_Pfeiffer",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "J.-G. Barth (2004): Cupric chloride crystallisation with additives, Elemente der Naturwissenschaft 81",
@@ -203918,6 +206340,11 @@ window.CRONO = {
       "titulo": "AnthroWiki / anthroposophy.eu: Sensitive crystallization",
       "url": "https://anthroposophy.eu/Sensitive_crystallization",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (en): Biodynamic agriculture",
+      "url": "https://en.wikipedia.org/wiki/Biodynamic_agriculture",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -203933,6 +206360,65 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "La semilla: Steiner y la agricultura biodinámica",
+     "cuando": "1920 – 1925",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ehrenfried Pfeiffer (1899-1961), científico del suelo y antropósofo, empezó a trabajar con Rudolf Steiner en 1920. En 1924 Steiner dio el curso de agricultura del que nació la biodinámica y pidió que sus propuestas se probaran experimentalmente. Tras la muerte de Steiner en 1925, Pfeiffer trabajó en el laboratorio de investigación del Goetheanum, en Dornach (Suiza), y coordinó las pruebas de aquel curso."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Pfeiffer desarrolló estos métodos a partir de la semilla plantada por Steiner, como parte de las bases de la biodinámica."
+      }
+     ]
+    },
+    {
+     "titulo": "Los dos métodos",
+     "cuando": "desde 1925",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pfeiffer ideó dos métodos de «imagen formativa», de inspiración antroposófica. En la cristalización con cloruro de cobre, desarrollada con Erika Sabarth, se deja evaporar una solución de la sal mezclada con la muestra y se interpreta el dibujo de los cristales. En la cromatografía circular se lee del mismo modo el dibujo que queda en un filtro redondo. En ambos la lectura se hace por comparación con muestras conocidas y exige mucha práctica."
+      }
+     ]
+    },
+    {
+     "titulo": "De Europa a Estados Unidos",
+     "cuando": "1937 – 1961",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pfeiffer usó la cristalización como análisis de sangre para detectar el cáncer. Por ello le invitaron en 1937 al Hahnemann Medical College de Filadelfia, que en 1939 le dio un doctorado honorífico en Medicina. En 1938 publicó su libro de referencia sobre agricultura biodinámica y en 1940 emigró a EE. UU., donde impulsó la asociación biodinámica y aplicó la cromatografía al estudio del compost."
+      }
+     ]
+    },
+    {
+     "titulo": "Uso posterior",
+     "cuando": "hasta hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La cristalización se ha seguido estudiando, sobre todo para valorar la calidad de alimentos ecológicos, leyendo las imágenes con paneles entrenados o por análisis informático. La biodinámica, el marco del que salió, se considera una pseudociencia: no se ha demostrado que dé mejores resultados que la agricultura ecológica."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Los dos métodos se siguen enseñando en formaciones de orientación antroposófica, por ejemplo en sesiones de curso dedicadas a la cristalización y a la cromatografía de suelos."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída hoy acredita que la cristalización sirva para diagnosticar el cáncer u otra enfermedad: el doctorado honorífico no es una validación. No se ha leído el texto de los estudios modernos de reproducibilidad y validez, así que no se afirma aquí cuánto aciertan."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -209573,6 +212059,11 @@ window.CRONO = {
       "titulo": "Edzard Ernst: Ita Wegman e Iscador",
       "url": "https://edzardernst.com/category/iscador/",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (en): Anthroposophic medicine",
+      "url": "https://en.wikipedia.org/wiki/Anthroposophic_medicine",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -209596,6 +212087,71 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "De dónde sale",
+     "cuando": "Antes de 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Antes de 1920 algunos médicos y farmacéuticos homeópatas ya trabajaban con Rudolf Steiner (1861-1925), que les propuso una nueva forma de preparar medicamentos y una idea del ser humano tomada de la antroposofía, su filosofía espiritual."
+      }
+     ]
+    },
+    {
+     "titulo": "Fundación",
+     "cuando": "1920 – 1925",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1920 y 1925 Steiner dio varias series de conferencias médicas. En 1921 la médica Ita Wegman (1876-1943) abrió en Arlesheim (Suiza) la primera clínica antroposófica, que Steiner visitaba y donde sugería tratamientos. En 1925 ambos publicaron el primer libro de este enfoque."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sitúa su origen en un curso para médicos que Steiner dio en Dornach en 1920, con Ita Wegman como figura destacada."
+      }
+     ]
+    },
+    {
+     "titulo": "En qué consiste",
+     "cuando": "Desde los años veinte",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Combina masajes, ejercicio, euritmia, consejo y preparados, muchos ultradiluidos como en la homeopatía, elaborados con nociones alquímicas. Asocia planetas, metales y órganos, sostiene que el corazón no es una bomba y que vidas pasadas pueden influir en la enfermedad.\n\nPara el cáncer, Steiner conjeturó que el muérdago podía curarlo porque es un parásito que acaba matando a su huésped. Hay poca evidencia de que beneficie a los enfermos, y la Sociedad Estadounidense del Cáncer dice que los ensayos bien diseñados no apoyan que alargue o mejore la vida."
+      }
+     ]
+    },
+    {
+     "titulo": "Instituciones y dinero",
+     "cuando": "1963 – 2012",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1963 abrió en Arlesheim la clínica Lukas, para el cáncer, y en 1976 Alemania la reguló por ley como sistema terapéutico específico. En 2002 los seguros alemanes pagaron cerca de medio millón de recetas de muérdago. La empresa tecnológica Software AG, que financia proyectos antroposóficos, rescató con dinero a la universidad de Witten/Herdecke tras la crisis que siguió a su cátedra de medicina antroposófica; en 2012 Aberdeen estudió una cátedra cofinanciada por ella y la descartó."
+      }
+     ]
+    },
+    {
+     "titulo": "Críticas y riesgos",
+     "cuando": "1999 – 2022",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Edzard Ernst, Simon Singh y otros la califican de pseudociencia. Algunos de sus médicos se oponen a la vacunación infantil: se han producido brotes de sarampión y tosferina ligados a escuelas Waldorf. En la pandemia de covid-19 se criticó a hospitales antroposóficos alemanes por aplicar remedios sin base a pacientes, algunos graves."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La evidencia de beneficio clínico sigue siendo escasa y poco fiable. La sección médica del Goetheanum alega que los ensayos aleatorizados no se adaptan bien a sus terapias; ninguna fuente leída hoy demuestra la eficacia propia de sus remedios."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -210508,6 +213064,16 @@ window.CRONO = {
       "titulo": "Biographical Encyclopedia of Astronomers",
       "url": "https://mathshistory.st-andrews.ac.uk/BEA/chandrasekhar_bea.pdf",
       "consultado": "2026-11-15"
+     },
+     {
+      "titulo": "Wikipedia (en): Subrahmanyan Chandrasekhar",
+      "url": "https://en.wikipedia.org/wiki/Subrahmanyan_Chandrasekhar",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Stellar nucleosynthesis",
+      "url": "https://en.wikipedia.org/wiki/Stellar_nucleosynthesis",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -210524,6 +213090,57 @@ window.CRONO = {
      "atribuida_a": "Albert Einstein",
      "verificacion": "dudosa",
      "fuente": "No consta en la biografía de Chandrasekhar consultada (Britannica). Contrastador (28-11-2026): revisada y no localizada en fuente abierta; queda como atribución dudosa (REGLAS §2.4)."
+    }
+   ],
+   "detalle": [
+    {
+     "titulo": "Antecedentes: la energía de las estrellas",
+     "cuando": "1920 – 1928",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1920 Arthur Eddington propuso que las estrellas obtienen su energía de la fusión de hidrógeno en helio y apuntó que en ellas podrían formarse elementos más pesados. En 1928 George Gamow calculó la probabilidad de que dos núcleos venzan su repulsión eléctrica y se fusionen."
+      }
+     ]
+    },
+    {
+     "titulo": "Chandrasekhar y su límite",
+     "cuando": "1930 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Subrahmanyan Chandrasekhar (Lahore, 1910), sobrino del Nobel C. V. Raman, viajó en 1930 a Cambridge y en el trayecto aplicó la relatividad a las enanas blancas: por encima de cierta masa (1,44 soles) el resto de una estrella colapsa en estrella de neutrones o agujero negro. En 1935 Eddington lo criticó duramente en la Real Sociedad Astronómica y rechazó que hubiera tal límite; Bohr y Rosenfeld vieron flojos sus argumentos. Chandrasekhar completó la teoría en 1939."
+      }
+     ]
+    },
+    {
+     "titulo": "El origen de los elementos",
+     "cuando": "1946 – 1983",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La teoría de que los elementos se forman en las estrellas la propuso Fred Hoyle en 1946 y la desarrollaron en 1957 Margaret y Geoffrey Burbidge, William Fowler y Hoyle; predice bien las abundancias observadas. Chandrasekhar, profesor en Chicago desde 1937, compartió el Nobel de Física de 1983 por sus estudios sobre la estructura y evolución de las estrellas."
+      }
+     ]
+    },
+    {
+     "titulo": "La objeción",
+     "cuando": "Actualidad de la ficha",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien rechaza este «modelo caliente» (el equilibrio entre la fusión y la gravedad), que presenta como avalado por Einstein: la idea de que somos polvo de estrellas sería falsa porque la materia se crearía en el propio planeta a partir de lo inmaterial, y rechaza que la transmutación solo valga a millones de grados."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída apoya la creación de materia en la Tierra ni recoge un aval de Einstein. El modelo de fusión estelar tampoco es obra de Chandrasekhar: su aportación central leída aquí es la estructura de las estrellas y el límite de las enanas blancas."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -210897,7 +213514,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Noosfera",
       "url": "https://es.wikipedia.org/wiki/Noosfera",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Noosphere",
+      "url": "https://en.wikipedia.org/wiki/Noosphere",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Pierre Teilhard de Chardin",
+      "url": "https://en.wikipedia.org/wiki/Pierre_Teilhard_de_Chardin",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -210913,6 +213540,61 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Quién era Teilhard",
+     "cuando": "1881 – 1922",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pierre Teilhard de Chardin (1881-1955) fue un jesuita francés, paleontólogo y filósofo. En sus años de formación en Inglaterra leyó «La evolución creadora» de Henri Bergson, que le marcó. Enseñó geología en el Instituto Católico de París y se doctoró en ciencias en 1922. Desde 1921 se veía cada semana con Édouard Le Roy, discípulo de Bergson."
+      }
+     ]
+    },
+    {
+     "titulo": "Nace la palabra",
+     "cuando": "1922 – 1927",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La noosfera (del griego «noos», inteligencia) no tiene un solo autor. La inglesa de Wikipedia sitúa su primer uso impreso en un texto de Teilhard de 1922; otras fuentes dicen que la propuso Le Roy. El geoquímico ruso Vladímir Vernadski contó que conoció la idea por Le Roy en 1927 y la reelaboró desde la biogeoquímica; Teilhard, a su vez, había asistido a clases suyas. Ambos partían de la «biosfera» de Eduard Suess.\n\nEn Vernadski es la tercera fase de la Tierra, tras la materia inerte y la vida: la razón humana como fuerza que transforma el planeta. En Teilhard es la capa que forman las mentes al relacionarse y que converge hacia el Punto Omega, con un sentido teológico."
+      }
+     ]
+    },
+    {
+     "titulo": "Roma frena al jesuita",
+     "cuando": "1925 – 1955",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1925 el general de la Compañía le obligó a dejar la docencia en Francia y a retractarse de sus tesis sobre el pecado original; obedeció y marchó a China, donde participó en la excavación del Hombre de Pekín. «El fenómeno humano», escrito entre 1938 y 1940 y enviado a Roma en 1941, no recibió permiso de publicación, y en 1947 se le prohibió escribir o enseñar sobre filosofía. Murió en Nueva York el 10 de abril de 1955."
+      }
+     ]
+    },
+    {
+     "titulo": "Publicación, aviso y recepción",
+     "cuando": "1955 – 1981",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La obra apareció tras su muerte, con prólogo de Julian Huxley. En 1957 el Santo Oficio mandó retirar sus libros de las bibliotecas religiosas, y el 30 de junio de 1962 publicó un aviso (monitum) sobre ambigüedades y errores doctrinales, sin especificarlos; no los incluyó en el Índice. En 1981 la Santa Sede declaró que el aviso seguía en pie, aunque Ratzinger, Benedicto XVI y Francisco han hecho comentarios favorables a algunas de sus ideas. Entre los científicos la respuesta se dividió: George Gaylord Simpson rechazó con dureza sus teorías."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene, desde la escuela tradicionalista de René Guénon, que la noosfera es el principal elemento «contrainiciático» introducido en las sociedades esotéricas, porque invierte la manifestación: las tradiciones la describen descendiendo de lo sutil a lo denso, y aquí sube de lo denso a lo sutil."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No está claro quién acuñó la palabra, si Teilhard o Le Roy. La acusación de «contrainiciación» es un juicio doctrinal que ninguna fuente leída trata ni permite comprobar."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
