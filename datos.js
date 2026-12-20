@@ -20799,6 +20799,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Boston College",
       "url": "https://es.wikipedia.org/wiki/Boston_College",
       "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (en): Boston College",
+      "url": "https://en.wikipedia.org/wiki/Boston_College",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -20815,6 +20820,13 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién estudió aquí",
+     "nivel": "hecho",
+     "texto": "John Kerry, secretario de Estado (2013-2017): Derecho (1976).\n\nErnest Moniz, secretario de Energía (2013-2017).\n\nMargaret Heckler, secretaria de Salud (fallecida).\n\nAmy Poehler, actriz (1993)."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -31622,6 +31634,13 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién estudió aquí",
+     "nivel": "hecho",
+     "texto": "Clarence Thomas, juez del Tribunal Supremo (promoción de 1971).\n\nAnthony Fauci, médico y asesor sanitario (promoción de 1962).\n\nBob Casey Jr., exsenador.\n\nJames E. Burke, consejero delegado de Johnson & Johnson (fallecido)."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -33231,6 +33250,70 @@ window.CRONO = {
     {
      "id": "reducciones-jesuitas",
      "nota": "Causa, según el autor."
+    },
+    {
+     "id": "universidad-de-deusto-1886",
+     "nota": "Universidad jesuita."
+    },
+    {
+     "id": "universidad-pontificia-comillas-1890",
+     "nota": "Universidad jesuita."
+    },
+    {
+     "id": "georgetown-universidad",
+     "nota": "Universidad jesuita."
+    },
+    {
+     "id": "universidad-fordham-1841",
+     "nota": "Universidad jesuita."
+    },
+    {
+     "id": "college-holy-cross-1843",
+     "nota": "Universidad jesuita."
+    },
+    {
+     "id": "universidad-gregoriana",
+     "nota": "Universidad jesuita."
+    },
+    {
+     "id": "boston-college",
+     "nota": "Universidad jesuita."
+    },
+    {
+     "id": "universidad-saint-louis",
+     "nota": "Universidad jesuita."
+    },
+    {
+     "id": "universidad-loyola-chicago",
+     "nota": "Universidad jesuita."
+    },
+    {
+     "id": "universidad-marquette",
+     "nota": "Universidad jesuita."
+    },
+    {
+     "id": "universidad-santa-clara",
+     "nota": "Universidad jesuita."
+    },
+    {
+     "id": "universidad-gonzaga",
+     "nota": "Universidad jesuita."
+    },
+    {
+     "id": "universidad-javeriana-bogota",
+     "nota": "Universidad jesuita."
+    },
+    {
+     "id": "universidad-catolica-andres-bello",
+     "nota": "Universidad jesuita."
+    },
+    {
+     "id": "universidad-iberoamericana-mexico",
+     "nota": "Universidad jesuita."
+    },
+    {
+     "id": "universidad-de-namur",
+     "nota": "Universidad jesuita."
     }
    ],
    "estado": "borrador",
@@ -58280,6 +58363,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Donald Trump",
       "url": "https://en.wikipedia.org/wiki/Donald_Trump",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (es): Felipe VI de España",
+      "url": "https://es.wikipedia.org/wiki/Felipe_VI_de_España",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -58299,6 +58387,11 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "detalle": [
+    {
+     "titulo": "Quién estudió aquí",
+     "nivel": "hecho",
+     "texto": "Bill Clinton, presidente de EE. UU. (1993-2001).\n\nFelipe VI, rey de España: máster en Relaciones Internacionales.\n\nJerome Powell, expresidente de la Reserva Federal.\n\nJack Lew, ex secretario del Tesoro.\n\nHakeem Jeffries, líder demócrata en la Cámara de Representantes.\n\nAntonin Scalia, juez del Tribunal Supremo (fallecido)."
+    },
     {
      "titulo": "Antecedentes: las escuelas jesuitas de Maryland",
      "cuando": "1634 – 1786",
@@ -120702,6 +120795,67 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "universidad-catolica-andres-bello",
+   "tipo": "hecho",
+   "titulo": "Universidad Católica Andrés Bello (1953)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1953,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad jesuita de Caracas, fundada en 1953.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Universidad de Caracas fundada en 1953 y dirigida por padres jesuitas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad Católica Andrés Bello",
+      "url": "https://es.wikipedia.org/wiki/Universidad_Católica_Andrés_Bello",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): María Corina Machado",
+      "url": "https://es.wikipedia.org/wiki/María_Corina_Machado",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Juan Guaidó",
+      "url": "https://es.wikipedia.org/wiki/Juan_Guaidó",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Henrique Capriles",
+      "url": "https://es.wikipedia.org/wiki/Henrique_Capriles",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Julio Borges",
+      "url": "https://es.wikipedia.org/wiki/Julio_Borges",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "compania-de-jesus",
+     "nota": "Universidad de la orden."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién estudió aquí",
+     "nivel": "hecho",
+     "texto": "María Corina Machado, dirigente opositora y Nobel de la Paz 2025: ingeniera industrial.\n\nJuan Guaidó, presidente de la Asamblea Nacional y presidente interino (2019-2023).\n\nHenrique Capriles, exgobernador de Miranda: Derecho (1994).\n\nJulio Borges, expresidente de la Asamblea Nacional: Derecho (1992)."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "universidad-cornell",
    "tipo": "hecho",
    "titulo": "Universidad Cornell (1865)",
@@ -120754,6 +120908,26 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Universidad de Alcalá (histórica)",
       "url": "https://es.wikipedia.org/wiki/Universidad_de_Alcal%C3%A1_(hist%C3%B3rica)",
       "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (es): José María Aznar",
+      "url": "https://es.wikipedia.org/wiki/José_María_Aznar",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Pedro Sánchez",
+      "url": "https://es.wikipedia.org/wiki/Pedro_Sánchez",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Isabel Díaz Ayuso",
+      "url": "https://es.wikipedia.org/wiki/Isabel_Díaz_Ayuso",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Pablo Iglesias Turrión",
+      "url": "https://es.wikipedia.org/wiki/Pablo_Iglesias_Turrión",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -120766,6 +120940,13 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién estudió aquí",
+     "nivel": "hecho",
+     "texto": "De su heredera, la Universidad Complutense de Madrid, entre los actuales:\n\nJosé María Aznar, expresidente del Gobierno: Derecho.\n\nPedro Sánchez, presidente del Gobierno: Económicas en un centro adscrito (María Cristina, El Escorial).\n\nIsabel Díaz Ayuso, presidenta de la Comunidad de Madrid: Periodismo.\n\nPablo Iglesias, exvicepresidente: Derecho y Ciencias Políticas."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -120791,6 +120972,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Universidad de Barcelona",
       "url": "https://es.wikipedia.org/wiki/Universidad_de_Barcelona",
       "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (es): Salvador Illa",
+      "url": "https://es.wikipedia.org/wiki/Salvador_Illa",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -120798,6 +120984,13 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién estudió aquí",
+     "nivel": "hecho",
+     "texto": "Entre los actuales: Salvador Illa, presidente de la Generalitat: Filosofía."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -120855,6 +121048,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Universidad de Cambridge",
       "url": "https://es.wikipedia.org/wiki/Universidad_de_Cambridge",
       "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (en): Charles III",
+      "url": "https://en.wikipedia.org/wiki/Charles_III",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -120867,6 +121065,13 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién estudió aquí",
+     "nivel": "hecho",
+     "texto": "Carlos III del Reino Unido: Trinity College."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -121008,6 +121213,21 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Universidad de Deusto",
       "url": "https://es.wikipedia.org/wiki/Universidad_de_Deusto",
       "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "Wikipedia (es): Santiago Abascal",
+      "url": "https://es.wikipedia.org/wiki/Santiago_Abascal",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Imanol Pradales",
+      "url": "https://es.wikipedia.org/wiki/Imanol_Pradales",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Fernando Grande-Marlaska",
+      "url": "https://es.wikipedia.org/wiki/Fernando_Grande-Marlaska",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -121020,6 +121240,13 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién estudió aquí",
+     "nivel": "hecho",
+     "texto": "Santiago Abascal, presidente de Vox: licenciado en Sociología (2003).\n\nImanol Pradales, lehendakari: Sociología y Ciencias Políticas, y doctorado.\n\nFernando Grande-Marlaska, ministro del Interior: Derecho."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -121227,6 +121454,47 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "universidad-de-namur",
+   "tipo": "hecho",
+   "titulo": "Universidad de Namur (1831)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1831,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad jesuita de Namur (Bélgica), que los jesuitas reabrieron en 1831.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Universidad jesuita de Namur (Bélgica); los jesuitas reabrieron la escuela de la que procede en 1831.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Université de Namur",
+      "url": "https://en.wikipedia.org/wiki/Université_de_Namur",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "compania-de-jesus",
+     "nota": "Universidad de la orden."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién estudió aquí",
+     "nivel": "hecho",
+     "texto": "Jean-Luc Dehaene, primer ministro de Bélgica (fallecido).\n\nKoen Lenaerts, presidente del Tribunal de Justicia de la UE.\n\nMathias Cormann, exministro de Finanzas de Australia y secretario general de la OCDE.\n\nJean-François van Boxmeer, ex consejero delegado de Heineken."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "universidad-de-notre-dame",
    "tipo": "hecho",
    "titulo": "Universidad de Notre Dame (1842)",
@@ -121276,6 +121544,16 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Universidad de Oxford",
       "url": "https://es.wikipedia.org/wiki/Universidad_de_Oxford",
       "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (en): Mark Carney",
+      "url": "https://en.wikipedia.org/wiki/Mark_Carney",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Keir Starmer",
+      "url": "https://en.wikipedia.org/wiki/Keir_Starmer",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -121288,6 +121566,13 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién estudió aquí",
+     "nivel": "hecho",
+     "texto": "Mark Carney, primer ministro de Canadá: doctor en Economía.\n\nKeir Starmer: estudios de posgrado en Derecho, tras licenciarse en Leeds."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -121582,6 +121867,11 @@ window.CRONO = {
       "titulo": "«University of Salamanca», Encyclopaedia Britannica",
       "url": "https://www.britannica.com/topic/University-of-Salamanca",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (es): Alfonso Fernández Mañueco",
+      "url": "https://es.wikipedia.org/wiki/Alfonso_Fernández_Mañueco",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -121598,6 +121888,13 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién estudió aquí",
+     "nivel": "hecho",
+     "texto": "Entre los actuales: Alfonso Fernández Mañueco, licenciado en Derecho."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -121687,6 +121984,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Universidad de Sevilla",
       "url": "https://es.wikipedia.org/wiki/Universidad_de_Sevilla",
       "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (es): María Jesús Montero",
+      "url": "https://es.wikipedia.org/wiki/María_Jesús_Montero",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -121694,6 +121996,13 @@ window.CRONO = {
    "conexiones": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién estudió aquí",
+     "nivel": "hecho",
+     "texto": "Entre los actuales: María Jesús Montero, licenciada en Medicina y Cirugía."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -121976,6 +122285,54 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién estudió aquí",
+     "nivel": "hecho",
+     "texto": "Colin Powell, secretario de Estado (fallecido).\n\nJack Keane, general del Ejército de EE. UU.\n\nChester Nimitz, almirante (fallecido).\n\nVince Lombardi, entrenador de fútbol americano (fallecido)."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-gonzaga",
+   "tipo": "hecho",
+   "titulo": "Universidad Gonzaga (1887)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1887,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad jesuita de Spokane (Washington), fundada en 1887.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Universidad jesuita de Spokane (Washington), fundada en 1887 por el misionero jesuita Joseph Cataldo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Gonzaga University",
+      "url": "https://en.wikipedia.org/wiki/Gonzaga_University",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "compania-de-jesus",
+     "nota": "Universidad de la orden."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién estudió aquí",
+     "nivel": "hecho",
+     "texto": "Christine Gregoire, gobernadora de Washington (2005-2013).\n\nTom Foley, presidente de la Cámara de Representantes (fallecido).\n\nJohn Stockton, jugador de baloncesto.\n\nBing Crosby, cantante (fallecido)."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -121998,6 +122355,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Pontificia Universidad Gregoriana",
       "url": "https://es.wikipedia.org/wiki/Pontificia_Universidad_Gregoriana",
       "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (en): Pontifical Gregorian University",
+      "url": "https://en.wikipedia.org/wiki/Pontifical_Gregorian_University",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -122014,6 +122376,13 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién estudió aquí",
+     "nivel": "hecho",
+     "texto": "La universidad cuenta entre sus alumnos 17 papas, como Gregorio XV, Urbano VIII o Clemente XI.\n\nÓscar Romero, arzobispo de San Salvador y santo.\n\nMary McAleese, presidenta de Irlanda (1997-2011).\n\nCristóbal Clavio, el jesuita del calendario gregoriano."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -122041,6 +122410,11 @@ window.CRONO = {
       "titulo": "«Harvard University», Encyclopaedia Britannica",
       "url": "https://www.britannica.com/topic/Harvard-University",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (en): Mark Carney",
+      "url": "https://en.wikipedia.org/wiki/Mark_Carney",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -122053,6 +122427,13 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién estudió aquí",
+     "nivel": "hecho",
+     "texto": "Entre los actuales: Mark Carney, primer ministro de Canadá: Economía (1987)."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -122087,6 +122468,103 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-iberoamericana-mexico",
+   "tipo": "hecho",
+   "titulo": "Universidad Iberoamericana de México (1943)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1943,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad de Ciudad de México confiada a los jesuitas, fundada en 1943.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Universidad privada de Ciudad de México, fundada en 1943 y confiada a la Compañía de Jesús.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Universidad Iberoamericana Ciudad de México",
+      "url": "https://es.wikipedia.org/wiki/Universidad_Iberoamericana_Ciudad_de_México",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "compania-de-jesus",
+     "nota": "Universidad de la orden."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién estudió aquí",
+     "nivel": "hecho",
+     "texto": "En las páginas consultadas no aparecen antiguos alumnos con nombre."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-javeriana-bogota",
+   "tipo": "hecho",
+   "titulo": "Pontificia Universidad Javeriana (1623)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1623,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad jesuita de Bogotá, fundada en 1623 y restablecida en 1930.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Universidad de Bogotá, con sede en Cali, fundada en 1623 y restablecida en 1930, regentada por la Compañía de Jesús.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Pontificia Universidad Javeriana",
+      "url": "https://es.wikipedia.org/wiki/Pontificia_Universidad_Javeriana",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Ernesto Samper",
+      "url": "https://es.wikipedia.org/wiki/Ernesto_Samper",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Vicky Colbert",
+      "url": "https://es.wikipedia.org/wiki/Vicky_Colbert",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Carlos Negret",
+      "url": "https://es.wikipedia.org/wiki/Carlos_Negret",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "compania-de-jesus",
+     "nota": "Universidad de la orden."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién estudió aquí",
+     "nivel": "hecho",
+     "texto": "Ernesto Samper, presidente de Colombia (1994-1998): abogado y economista.\n\nVicky Colbert, socióloga, directora de la Fundación Escuela Nueva.\n\nCarlos Negret, Defensor del Pueblo (2016-2020)."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -122153,6 +122631,88 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "universidad-loyola-chicago",
+   "tipo": "hecho",
+   "titulo": "Universidad Loyola de Chicago (1870)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1870,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad jesuita de Chicago, fundada en 1870.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Universidad católica de Chicago, fundada en 1870 por el jesuita Arnold Damen como St. Ignatius College.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Loyola University Chicago",
+      "url": "https://en.wikipedia.org/wiki/Loyola_University_Chicago",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "compania-de-jesus",
+     "nota": "Universidad de la orden."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién estudió aquí",
+     "nivel": "hecho",
+     "texto": "William M. Daley, secretario de Comercio y jefe de gabinete de la Casa Blanca.\n\nLisa Madigan, fiscal general de Illinois.\n\nMarsha Linehan, psicóloga.\n\nBob Newhart, humorista (fallecido)."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-marquette",
+   "tipo": "hecho",
+   "titulo": "Universidad Marquette (1881)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1881,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad jesuita de Milwaukee, fundada en 1881.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Universidad católica de la Compañía de Jesús en Milwaukee (Wisconsin), establecida en 1881.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Marquette University",
+      "url": "https://en.wikipedia.org/wiki/Marquette_University",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "compania-de-jesus",
+     "nota": "Universidad de la orden."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién estudió aquí",
+     "nivel": "hecho",
+     "texto": "Doc Rivers, entrenador de baloncesto.\n\nScott Walker, exgobernador de Wisconsin (no llegó a graduarse).\n\nMarcus Lemonis, empresario.\n\nJoseph McCarthy, senador de la «caza de brujas» (fallecido)."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
    "id": "universidad-nacional-de-cordoba",
    "tipo": "hecho",
    "titulo": "Universidad Nacional de Córdoba (1613)",
@@ -122207,6 +122767,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Universidad Pontificia Comillas",
       "url": "https://es.wikipedia.org/wiki/Universidad_Pontificia_Comillas",
       "consultado": "2026-11-23"
+     },
+     {
+      "titulo": "Wikipedia (es): Anexo:Alumnado de la Universidad Pontificia Comillas",
+      "url": "https://es.wikipedia.org/wiki/Anexo:Alumnado_de_la_Universidad_Pontificia_Comillas",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -122223,6 +122788,95 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién estudió aquí",
+     "nivel": "hecho",
+     "texto": "José Ignacio Sánchez Galán, presidente ejecutivo de Iberdrola.\n\nFátima Báñez, ministra de Empleo (2011-2018).\n\nÁlvaro Nadal, exministro de Energía, Turismo y Agenda Digital.\n\nFernando Abril-Martorell, expresidente de Indra.\n\nPilar López Álvarez, directiva de Microsoft Ibérica."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-saint-louis",
+   "tipo": "hecho",
+   "titulo": "Universidad de San Luis (1818)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1818,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad jesuita de San Luis (Misuri), fundada en 1818.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Universidad privada de San Luis (Misuri), fundada en 1818; la Compañía de Jesús la dirige desde 1827.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Saint Louis University",
+      "url": "https://en.wikipedia.org/wiki/Saint_Louis_University",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "compania-de-jesus",
+     "nota": "Universidad de la orden."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién estudió aquí",
+     "nivel": "hecho",
+     "texto": "En las páginas consultadas no aparecen antiguos alumnos con nombre."
+    }
+   ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "universidad-santa-clara",
+   "tipo": "hecho",
+   "titulo": "Universidad de Santa Clara (1851)",
+   "carril": "ciencia-saber",
+   "naturaleza": "institutos",
+   "temas": [],
+   "fecha": {
+    "desde": 1851,
+    "fuente": "oficial"
+   },
+   "resumen": "Universidad jesuita de California, fundada en 1851.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Universidad jesuita de Santa Clara (California), fundada en 1851 por los jesuitas italianos John Nobili y Michael Accolti.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Santa Clara University",
+      "url": "https://en.wikipedia.org/wiki/Santa_Clara_University",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "compania-de-jesus",
+     "nota": "Universidad de la orden."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién estudió aquí",
+     "nivel": "hecho",
+     "texto": "Gavin Newsom, gobernador de California.\n\nJanet Napolitano, secretaria de Seguridad Nacional (2009-2013).\n\nPat Gelsinger, ex consejero delegado de Intel.\n\nBrendan Eich, creador de JavaScript."
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -122250,6 +122904,11 @@ window.CRONO = {
       "titulo": "«Traditions & History», Yale University",
       "url": "https://www.yale.edu/about-yale/traditions-history",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (en): JD Vance",
+      "url": "https://en.wikipedia.org/wiki/JD_Vance",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -122262,6 +122921,13 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "solo_oficial": true,
+   "detalle": [
+    {
+     "titulo": "Quién estudió aquí",
+     "nivel": "hecho",
+     "texto": "Entre los actuales: JD Vance, vicepresidente de EE. UU.: Derecho (2013)."
+    }
+   ],
    "vista": "ciencia"
   },
   {
