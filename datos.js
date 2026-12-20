@@ -2176,19 +2176,34 @@ window.CRONO = {
    "relato": {
     "parrafos": [
      "El 28 de junio de 1914, en Sarajevo, asesinan al archiduque Francisco Fernando ({{atentado-de-sarajevo|el atentado}}). Fue el detonante; la causa de fondo, según la historiografía, fue la rivalidad imperial de las potencias. El 28 de julio Austria-Hungría ataca Serbia y {{primera-guerra-mundial|la guerra}} arrastra a {{bloques-de-la-primera-guerra-mundial|dos bloques}}: los Aliados y las Potencias Centrales.",
-     "La primera batalla del Marne, en septiembre de 1914, frena el avance alemán sobre París y el frente occidental se queda en trincheras. En 1916 llegan las grandes matanzas de Verdún y el Somme. Mientras tanto, británicos y franceses se reparten sobre el papel el Imperio otomano ({{acuerdo-sykes-picot-1916|Sykes-Picot}}) y en 1917 Londres apoya un hogar judío en Palestina ({{declaracion-balfour|declaración Balfour}}).",
+     "{{primera-batalla-del-marne-1914|La primera batalla del Marne}}, en septiembre de 1914, frena el avance alemán sobre París y el frente occidental se queda en trincheras. En 1916 llegan las grandes matanzas de {{batalla-de-verdun-1916|Verdún}} y {{batalla-del-somme-1916|el Somme}}. Lejos del frente, el Imperio otomano comete {{genocidio-armenio-1915|el genocidio armenio}}. Mientras tanto, británicos y franceses se reparten sobre el papel el Imperio otomano ({{acuerdo-sykes-picot-1916|Sykes-Picot}}) y en 1917 Londres apoya un hogar judío en Palestina ({{declaracion-balfour|declaración Balfour}}).",
      "1917 cambia la guerra: la guerra submarina alemana empuja a Estados Unidos a entrar, y en Rusia estalla {{revolucion-rusa-1917|la revolución}}. La Rusia bolchevique sale del conflicto con {{tratado-de-brest-litovsk-1918|el tratado de Brest-Litovsk}} en marzo de 1918.",
-     "El armisticio del 11 de noviembre de 1918 pone fin a los combates. Deja unos 10 millones de militares muertos y cuatro imperios deshechos: el alemán, el austrohúngaro, el ruso y el otomano."
+     "{{armisticio-del-11-de-noviembre-1918|El armisticio del 11 de noviembre de 1918}} pone fin a los combates. Deja unos 10 millones de militares muertos y cuatro imperios deshechos: el alemán, el austrohúngaro, el ruso y el otomano."
     ],
     "fuentes": [
      {
       "titulo": "Primera Guerra Mundial — Wikipedia",
       "url": "https://es.wikipedia.org/wiki/Primera_Guerra_Mundial",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Primera batalla del Marne",
+      "url": "https://es.wikipedia.org/wiki/Primera_batalla_del_Marne",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Batalla de Verdún",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Verd%C3%BAn",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Batalla del Somme",
+      "url": "https://es.wikipedia.org/wiki/Batalla_del_Somme",
+      "consultado": "2026-12-20"
      }
     ]
    },
-   "revisado": "2026-12-20 contrastador",
+   "revisado": "2026-12-20 contrastador (ampliado)",
    "ejemplos": [
     "canal-de-panama-1914",
     "genocidio-armenio-1915",
@@ -2209,10 +2224,11 @@ window.CRONO = {
    },
    "relato": {
     "parrafos": [
-     "La paz se decide en París en 1919. {{tratado-de-versalles|El Tratado de Versalles}} castiga a Alemania y nace {{sociedad-de-naciones|la Sociedad de Naciones}} para evitar otra guerra; el Congreso de Estados Unidos vota no entrar en ella.",
-     "La paz no trae calma: revoluciones en Alemania y Hungría, guerra en Turquía y, en Italia, {{marcha-sobre-roma-1922|la marcha sobre Roma}} que lleva al poder a {{benito-mussolini|Mussolini}}. En Alemania fracasa {{putsch-de-munich-1923|el golpe de Múnich de 1923}}.",
+     "La paz se decide en París en 1919, mientras Rusia sigue en {{guerra-civil-rusa-1917|guerra civil}}, que dará paso a {{union-sovietica|la Unión Soviética}}. {{tratado-de-versalles|El Tratado de Versalles}} castiga a Alemania y nace {{sociedad-de-naciones|la Sociedad de Naciones}} para evitar otra guerra; el Congreso de Estados Unidos vota no entrar en ella.",
+     "La paz no trae calma: revoluciones en Alemania y Hungría, {{tratado-de-lausana-1923|guerra en Turquía}} y, en Italia, {{marcha-sobre-roma-1922|la marcha sobre Roma}} que lleva al poder a {{benito-mussolini|Mussolini}}. En Alemania fracasa {{putsch-de-munich-1923|el golpe de Múnich de 1923}}.",
      "Los años veinte son de prosperidad y consumo en buena parte del mundo desarrollado, hasta {{crac-de-1929|el crac de 1929}} y la Gran Depresión. Estados Unidos responde con {{new-deal-1933|el New Deal}}; en la Unión Soviética {{stalin-poder-1929|Stalin}} ya concentra el poder.",
-     "En 1933 {{adolf-hitler|Hitler}} llega al gobierno. Japón invade Manchuria y después China, Italia invade Etiopía, Alemania remilitariza Renania y se anexiona Austria. En 1938 {{acuerdos-de-munich-1938|los acuerdos de Múnich}} ceden ante Berlín; un año después empieza la guerra."
+     "España proclama en 1931 {{segunda-republica-espanola-1931|la Segunda República}} y en 1936 estalla {{guerra-civil-espanola|la Guerra Civil}}, de la que sale {{dictadura-franquista|la dictadura de Franco}}.",
+     "En 1933 {{adolf-hitler|Hitler}} llega al gobierno. Japón {{incidente-de-mukden-1931|invade Manchuria}} y después China, Italia {{guerra-de-etiopia-1935|invade Etiopía}}, Alemania remilitariza Renania y {{anschluss-1938|se anexiona Austria}}. En 1938 {{acuerdos-de-munich-1938|los acuerdos de Múnich}} ceden ante Berlín; un año después empieza la guerra."
     ],
     "fuentes": [
      {
@@ -2222,7 +2238,7 @@ window.CRONO = {
      }
     ]
    },
-   "revisado": "2026-12-20 contrastador",
+   "revisado": "2026-12-20 contrastador (ampliado)",
    "ejemplos": [
     "desastre-de-annual-1921",
     "gosbank-1921",
@@ -2262,19 +2278,39 @@ window.CRONO = {
    "relato": {
     "parrafos": [
      "El 1 de septiembre de 1939 Alemania invade Polonia; dos días después Reino Unido y Francia le declaran la guerra, y el 17 la Unión Soviética invade Polonia por el este. {{segunda-guerra-mundial|La guerra}} enfrentará a los Aliados y al Eje.",
-     "En la primavera de 1940 Alemania invade los Países Bajos y Francia. En 1941 ataca a la Unión Soviética en {{operacion-barbarroja-1941|la operación Barbarroja}}, que se estanca ante Moscú, Leningrado y Stalingrado. El 7 de diciembre de 1941 {{ataque-a-pearl-harbor-1941|Japón ataca Pearl Harbor}} y Estados Unidos entra en la guerra.",
-     "La guerra borra la línea entre militares y civiles: ciudades bombardeadas y {{holocausto|el Holocausto}}. En 1943 los Aliados desembarcan en Sicilia y en junio de 1944 en Normandía, mientras el frente oriental se hunde para Alemania. En {{conferencia-de-yalta-1945|Yalta}}, en 1945, se prepara el mundo de después.",
-     "Alemania se rinde en mayo de 1945. En agosto Estados Unidos lanza bombas atómicas sobre Hiroshima y Nagasaki, y Japón firma la rendición el 2 de septiembre. Fue la guerra más mortífera conocida, con entre 50 y 70 millones de muertos. Le siguen {{juicios-de-nuremberg-1945|los juicios de Núremberg}}, {{onu|las Naciones Unidas}} y la Guerra Fría."
+     "En la primavera de 1940 {{batalla-de-francia-1940|cae Francia}}, y ese verano Gran Bretaña resiste en {{batalla-de-inglaterra-1940|la batalla de Inglaterra}}. En 1941 ataca a la Unión Soviética en {{operacion-barbarroja-1941|la operación Barbarroja}}, que se estanca ante Moscú, Leningrado y {{batalla-de-stalingrado|Stalingrado}}. El 7 de diciembre de 1941 {{ataque-a-pearl-harbor-1941|Japón ataca Pearl Harbor}} y Estados Unidos entra en la guerra.",
+     "La guerra borra la línea entre militares y civiles: ciudades bombardeadas y {{holocausto|el Holocausto}}. En 1943 los Aliados desembarcan en Sicilia y en junio de 1944 {{desembarco-de-normandia-1944|en Normandía}}, mientras el frente oriental se hunde para Alemania. En {{conferencia-de-yalta-1945|Yalta}}, en 1945, se prepara el mundo de después.",
+     "Alemania se rinde en mayo de 1945. En agosto Estados Unidos lanza {{bombardeos-atomicos-1945|bombas atómicas sobre Hiroshima y Nagasaki}}, y Japón firma la rendición el 2 de septiembre. Fue la guerra más mortífera conocida, con entre 50 y 70 millones de muertos. Le siguen {{juicios-de-nuremberg-1945|los juicios de Núremberg}}, {{onu|las Naciones Unidas}} y la Guerra Fría."
     ],
     "fuentes": [
      {
       "titulo": "Segunda Guerra Mundial — Wikipedia",
       "url": "https://es.wikipedia.org/wiki/Segunda_Guerra_Mundial",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Batalla de Francia",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Francia",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Batalla de Inglaterra",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Inglaterra",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Batalla de Stalingrado",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Stalingrado",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Batalla de Normandía",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Normand%C3%ADa",
+      "consultado": "2026-12-20"
      }
     ]
    },
-   "revisado": "2026-12-20 contrastador",
+   "revisado": "2026-12-20 contrastador (ampliado)",
    "ejemplos": [
     "pacto-germano-sovietico-1939",
     "carta-del-atlantico-1941",
@@ -2295,8 +2331,9 @@ window.CRONO = {
    "relato": {
     "parrafos": [
      "Acabada la guerra, Estados Unidos y la Unión Soviética se reparten la influencia sin combatir directamente entre sí. {{plan-marshall-1948|El Plan Marshall}}, {{bloqueo-de-berlin-1948|el bloqueo de Berlín}} y {{otan-1949|la OTAN}} marcan los primeros años; {{revolucion-china-1949|China}} se hace comunista en 1949.",
-     "Se hunden los imperios coloniales, empezando por {{independencia-y-particion-de-la-india-1947|la India en 1947}}; también en 1947 la ONU aprueba partir Palestina, y en 1948 nace {{estado-de-israel|Israel}} en medio de la guerra. Hay guerra en Corea y en {{guerra-de-vietnam|Vietnam}}, {{revolucion-cubana|revolución en Cuba}} y, en 1962, la crisis de los misiles. En 1961 se alza {{muro-de-berlin-1961|el Muro de Berlín}}.",
-     "En 1973 {{crisis-del-petroleo-1973|el petróleo}} sacude la economía; China abre la suya en {{reforma-economica-china-1978|1978}} e Irán hace {{revolucion-islamica-1979|su revolución}} en 1979. {{caida-del-muro-de-berlin-1989|El Muro cae en 1989}} y en 1991 {{disolucion-de-la-urss-1991|la URSS se disuelve}}."
+     "Se hunden los imperios coloniales, empezando por {{independencia-y-particion-de-la-india-1947|la India en 1947}}; también en 1947 la ONU aprueba partir Palestina, y en 1948 nace {{estado-de-israel|Israel}} en medio de la guerra. Hay {{guerra-de-corea|guerra en Corea}} y en {{guerra-de-vietnam|Vietnam}}, {{revolucion-cubana|revolución en Cuba}} y, en 1962, {{crisis-de-los-misiles-1962|la crisis de los misiles}}. En 1961 se alza {{muro-de-berlin-1961|el Muro de Berlín}}.",
+     "La rivalidad también se juega en el espacio: {{sputnik-1-1957|el Sputnik}} en 1957 y {{apolo-11-1969|la llegada a la Luna}} en 1969. {{penicilina|La penicilina}} y {{transistor|el transistor}} cambian la vida diaria, y {{arpanet|Arpanet}} anticipa internet.",
+     "En 1973 {{crisis-del-petroleo-1973|el petróleo}} sacude la economía; China abre la suya en {{reforma-economica-china-1978|1978}} e Irán hace {{revolucion-islamica-1979|su revolución}} en 1979. Gorbachov intenta {{perestroika|la perestroika}} y en 1986 estalla {{accidente-de-chernobil-1986|Chernóbil}}. {{caida-del-muro-de-berlin-1989|El Muro cae en 1989}} y en 1991 {{disolucion-de-la-urss-1991|la URSS se disuelve}}."
     ],
     "fuentes": [
      {
@@ -2343,10 +2380,35 @@ window.CRONO = {
       "titulo": "Disolución de la Unión Soviética — Wikipedia",
       "url": "https://es.wikipedia.org/wiki/Disolución_de_la_Unión_Soviética",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Sputnik 1",
+      "url": "https://es.wikipedia.org/wiki/Sputnik_1",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Apolo 11",
+      "url": "https://es.wikipedia.org/wiki/Apolo_11",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Penicilina",
+      "url": "https://es.wikipedia.org/wiki/Penicilina",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Perestroika",
+      "url": "https://es.wikipedia.org/wiki/Perestroika",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Accidente de Chernóbil",
+      "url": "https://es.wikipedia.org/wiki/Accidente_de_Chern%C3%B3bil",
+      "consultado": "2026-12-20"
      }
     ]
    },
-   "revisado": "2026-12-20 contrastador",
+   "revisado": "2026-12-20 contrastador (ampliado)",
    "ejemplos": [
     "guerra-fria",
     "juicios-de-nuremberg-1945",
@@ -2385,9 +2447,11 @@ window.CRONO = {
    },
    "relato": {
     "parrafos": [
-     "Sin la URSS, Estados Unidos queda como la mayor potencia y el comercio y las finanzas se globalizan. Internet cambia la comunicación. Europa avanza en su unión y en 1999 nace {{nacimiento-del-euro-1999|el euro}}.",
-     "Tras los atentados del 11 de septiembre de 2001, Estados Unidos invade Afganistán, y en 2003 invade Irak. {{crisis-financiera-2008|La crisis financiera de 2008}} golpea a medio mundo y {{pandemia-covid-19|la pandemia de covid-19}}, desde 2020, frena la economía.",
-     "China llega a ser la segunda economía del mundo. En 2022 Rusia invade Ucrania a gran escala, el mayor conflicto convencional en Europa desde la Segunda Guerra Mundial; y el ataque de Hamás del 7 de octubre de 2023 abre la guerra de Gaza. Es historia abierta: lo que aquí se cuenta puede cambiar."
+     "Sin la URSS, Estados Unidos queda como la mayor potencia y el comercio y las finanzas se globalizan. Internet y {{world-wide-web|la web}} cambian la comunicación. Europa avanza en su unión y en 1999 nace {{nacimiento-del-euro-1999|el euro}}.",
+     "Los noventa traen {{guerras-yugoslavas|las guerras de Yugoslavia}}, {{genocidio-de-ruanda-1994|el genocidio de Ruanda}} y, en Sudáfrica, {{gobierno-de-mandela-1994|el gobierno de Mandela}} tras el apartheid.",
+     "Tras {{atentados-11s|los atentados del 11 de septiembre de 2001}}, Estados Unidos invade Afganistán, y en 2003 {{guerra-de-irak|invade Irak}}. En España, {{atentados-madrid-11m-2004|el 11 de marzo de 2004}} deja su propia herida. {{crisis-financiera-2008|La crisis financiera de 2008}} golpea a medio mundo y {{pandemia-covid-19|la pandemia de covid-19}}, desde 2020, frena la economía.",
+     "La década de 2010 trae {{primavera-arabe|la Primavera Árabe}}, {{estado-islamico-califato-2014|el califato del Estado Islámico}}, {{acuerdo-de-paris-2015|el Acuerdo de París}} sobre el clima y {{brexit|el brexit}}. Desde 2022 irrumpe {{chatgpt-2022|la inteligencia artificial generativa}}.",
+     "China llega a ser la segunda economía del mundo. En 2022 Rusia {{guerra-de-ucrania|invade Ucrania a gran escala}}, el mayor conflicto convencional en Europa desde la Segunda Guerra Mundial; y el ataque de Hamás del 7 de octubre de 2023 abre la guerra de Gaza. Es historia abierta: lo que aquí se cuenta puede cambiar."
     ],
     "fuentes": [
      {
@@ -2434,10 +2498,45 @@ window.CRONO = {
       "titulo": "Guerra de Gaza — Wikipedia",
       "url": "https://es.wikipedia.org/wiki/Guerra_de_Gaza",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): World Wide Web",
+      "url": "https://es.wikipedia.org/wiki/World_Wide_Web",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Nelson Mandela",
+      "url": "https://es.wikipedia.org/wiki/Nelson_Mandela",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Primavera Árabe",
+      "url": "https://es.wikipedia.org/wiki/Primavera_%C3%81rabe",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Estado Islámico",
+      "url": "https://es.wikipedia.org/wiki/Estado_Isl%C3%A1mico",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Acuerdo de París",
+      "url": "https://es.wikipedia.org/wiki/Acuerdo_de_Par%C3%ADs",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Salida del Reino Unido de la Unión Europea",
+      "url": "https://es.wikipedia.org/wiki/Salida_del_Reino_Unido_de_la_Uni%C3%B3n_Europea",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): ChatGPT",
+      "url": "https://es.wikipedia.org/wiki/ChatGPT",
+      "consultado": "2026-12-20"
      }
     ]
    },
-   "revisado": "2026-12-20 contrastador",
+   "revisado": "2026-12-20 contrastador (ampliado)",
    "ejemplos": [
     "disolucion-de-la-urss-1991",
     "guerras-yugoslavas",
@@ -5679,6 +5778,36 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "accidente-de-chernobil-1986",
+   "tipo": "hecho",
+   "titulo": "El accidente de Chernóbil",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1986,
+    "texto": "26 de abril de 1986",
+    "fuente": "oficial"
+   },
+   "resumen": "Explosión del reactor 4 durante una prueba de seguridad, por fallos de diseño, errores humanos y negligencia del gobierno soviético.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Explosión del reactor 4 durante una prueba de seguridad, por fallos de diseño, errores humanos y negligencia del gobierno soviético.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Accidente de Chernóbil",
+      "url": "https://es.wikipedia.org/wiki/Accidente_de_Chern%C3%B3bil",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
    "id": "aceleracionismo",
    "tipo": "hecho",
    "titulo": "El aceleracionismo",
@@ -6171,6 +6300,36 @@ window.CRONO = {
      "texto": "Compensaciones económicas e intereses de cada parte."
     }
    ],
+   "vista": "politica"
+  },
+  {
+   "id": "acuerdo-de-paris-2015",
+   "tipo": "hecho",
+   "titulo": "El Acuerdo de París",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 2015,
+    "texto": "2015",
+    "fuente": "oficial"
+   },
+   "resumen": "Acuerdo sobre el clima para reducir las emisiones y contener el calentamiento por debajo de 2 °C.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Acuerdo sobre el clima para reducir las emisiones y contener el calentamiento por debajo de 2 °C.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Acuerdo de París",
+      "url": "https://es.wikipedia.org/wiki/Acuerdo_de_Par%C3%ADs",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "politica"
   },
   {
@@ -8472,6 +8631,41 @@ window.CRONO = {
    ],
    "naturaleza": "banca",
    "vista": "economia"
+  },
+  {
+   "id": "apolo-11-1969",
+   "tipo": "hecho",
+   "titulo": "Apolo 11: el hombre en la Luna",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1969,
+    "texto": "16-24 de julio de 1969",
+    "fuente": "oficial"
+   },
+   "resumen": "Misión de la NASA que logró el primer alunizaje de seres humanos, con Armstrong, Aldrin y Collins.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Misión de la NASA que logró el primer alunizaje de seres humanos, con Armstrong, Aldrin y Collins.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Apolo 11",
+      "url": "https://es.wikipedia.org/wiki/Apolo_11",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "sputnik-1-1957",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
   },
   {
    "id": "archivo-secreto-vaticano-creacion",
@@ -16606,6 +16800,41 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "batalla-de-francia-1940",
+   "tipo": "hecho",
+   "titulo": "La caída de Francia",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1940,
+    "texto": "mayo-junio de 1940",
+    "fuente": "oficial"
+   },
+   "resumen": "Alemania invadió Francia, Bélgica, Países Bajos y Luxemburgo el 10 de mayo y en seis semanas derrotó a los aliados.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Alemania invadió Francia, Bélgica, Países Bajos y Luxemburgo el 10 de mayo y en seis semanas derrotó a los aliados.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Batalla de Francia",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Francia",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "segunda-guerra-mundial",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "batalla-de-gettysburg-1863",
    "tipo": "hecho",
    "titulo": "La batalla de Gettysburg",
@@ -16702,6 +16931,41 @@ window.CRONO = {
      "texto": "Lugar y año (711 o 712) discutidos; la fuente principal son crónicas árabes muy posteriores. Revisado el 12-12-2026. Lugar: la RAH ve improbable el Guadalete y la sitúa en la comarca de Medina Sidonia, junto a la laguna de la Janda y el río Barbate, aunque avisa de que el sitio exacto no es fácil de precisar. Fecha: la RAH da el 19 de julio; la tradicional es del 19 al 26."
     }
    ],
+   "vista": "politica"
+  },
+  {
+   "id": "batalla-de-inglaterra-1940",
+   "tipo": "hecho",
+   "titulo": "La batalla de Inglaterra",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1940,
+    "texto": "julio-octubre de 1940",
+    "fuente": "oficial"
+   },
+   "resumen": "Combates aéreos en los que Alemania quiso destruir a la RAF para poder invadir Gran Bretaña, sin lograrlo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Combates aéreos en los que Alemania quiso destruir a la RAF para poder invadir Gran Bretaña, sin lograrlo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Batalla de Inglaterra",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Inglaterra",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "batalla-de-francia-1940",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "politica"
   },
   {
@@ -17241,6 +17505,42 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "batalla-de-stalingrado",
+   "tipo": "hecho",
+   "titulo": "La batalla de Stalingrado",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1942,
+    "texto": "23 de agosto de 1942 - 2 de febrero de 1943",
+    "fuente": "oficial",
+    "hasta": 1943
+   },
+   "resumen": "Lucha entre el Ejército Rojo y el Eje por la ciudad, considerada la más sangrienta de la historia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Lucha entre el Ejército Rojo y el Eje por la ciudad, considerada la más sangrienta de la historia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Batalla de Stalingrado",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Stalingrado",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "operacion-barbarroja-1941",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "batalla-de-trafalgar-1805",
    "tipo": "hecho",
    "titulo": "La batalla de Trafalgar (1805)",
@@ -17301,6 +17601,41 @@ window.CRONO = {
      "texto": "Bajas y la muerte de Nelson y Gravina no se leyeron en la parte consultada. Segunda fuente añadida el 11-12-2026."
     }
    ],
+   "vista": "politica"
+  },
+  {
+   "id": "batalla-de-verdun-1916",
+   "tipo": "hecho",
+   "titulo": "La batalla de Verdún",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1916,
+    "texto": "21 de febrero - 18 de diciembre de 1916",
+    "fuente": "oficial"
+   },
+   "resumen": "La batalla más larga del frente occidental en la Primera Guerra Mundial, abierta por un ataque alemán a las defensas francesas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La batalla más larga del frente occidental en la Primera Guerra Mundial, abierta por un ataque alemán a las defensas francesas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Batalla de Verdún",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Verd%C3%BAn",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "primera-guerra-mundial",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "politica"
   },
   {
@@ -17533,6 +17868,41 @@ window.CRONO = {
      "texto": "Bajas no se leyeron. Revisado el 12-12-2026. Inicio: el cruce del río empezó a las 00:15 del 25 de julio, lo que explica que alguna fuente diga 24. Final: 16 de noviembre según Wikipedia, 17 según la RAH y 18 según Britannica; es el fin de la retirada y no hay un día único."
     }
    ],
+   "vista": "politica"
+  },
+  {
+   "id": "batalla-del-somme-1916",
+   "tipo": "hecho",
+   "titulo": "La batalla del Somme",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1916,
+    "texto": "1916",
+    "fuente": "oficial"
+   },
+   "resumen": "Ofensiva británica y francesa, en parte para aliviar Verdún, con más de un millón de bajas entre ambos bandos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Ofensiva británica y francesa, en parte para aliviar Verdún, con más de un millón de bajas entre ambos bandos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Batalla del Somme",
+      "url": "https://es.wikipedia.org/wiki/Batalla_del_Somme",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "batalla-de-verdun-1916",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "politica"
   },
   {
@@ -20389,6 +20759,37 @@ window.CRONO = {
     "bretton-woods-fmi-1944"
    ],
    "vista": "economia"
+  },
+  {
+   "id": "brexit",
+   "tipo": "hecho",
+   "titulo": "El brexit",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 2016,
+    "texto": "referéndum de 2016 - salida",
+    "fuente": "oficial",
+    "hasta": 2020
+   },
+   "resumen": "Salida del Reino Unido de la Unión Europea tras un referéndum en el que la apoyó el 51,9 % de los votantes.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Salida del Reino Unido de la Unión Europea tras un referéndum en el que la apoyó el 51,9 % de los votantes.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Salida del Reino Unido de la Unión Europea",
+      "url": "https://es.wikipedia.org/wiki/Salida_del_Reino_Unido_de_la_Uni%C3%B3n_Europea",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
   },
   {
    "id": "brigadas-internacionales",
@@ -28656,6 +29057,36 @@ window.CRONO = {
     }
    ],
    "vista": "economia"
+  },
+  {
+   "id": "chatgpt-2022",
+   "tipo": "hecho",
+   "titulo": "ChatGPT y la inteligencia artificial generativa",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 2022,
+    "texto": "30 de noviembre de 2022",
+    "fuente": "oficial"
+   },
+   "resumen": "OpenAI lanzó un chatbot de inteligencia artificial generativa que llamó la atención por sus respuestas elaboradas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "OpenAI lanzó un chatbot de inteligencia artificial generativa que llamó la atención por sus respuestas elaboradas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): ChatGPT",
+      "url": "https://es.wikipedia.org/wiki/ChatGPT",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
   },
   {
    "id": "checa-policia-secreta-sovietica",
@@ -42478,6 +42909,41 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "desembarco-de-normandia-1944",
+   "tipo": "hecho",
+   "titulo": "El desembarco de Normandía",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1944,
+    "texto": "desde el 6 de junio de 1944",
+    "fuente": "oficial"
+   },
+   "resumen": "Operación Overlord: los Aliados desembarcaron en Francia el Día D y abrieron la liberación de Europa occidental.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Operación Overlord: los Aliados desembarcaron en Francia el Día D y abrieron la liberación de Europa occidental.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Batalla de Normandía",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Normand%C3%ADa",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "segunda-guerra-mundial",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "destruccion-del-primer-templo-587-ac",
    "tipo": "hecho",
    "titulo": "La destrucción del Primer Templo (587 a.C.)",
@@ -50362,6 +50828,36 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "estado-islamico-califato-2014",
+   "tipo": "hecho",
+   "titulo": "El califato del Estado Islámico",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 2014,
+    "texto": "junio de 2014",
+    "fuente": "oficial"
+   },
+   "resumen": "Organización yihadista que en junio de 2014 proclamó un califato desde Mosul.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Organización yihadista que en junio de 2014 proclamó un califato desde Mosul.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Estado Islámico",
+      "url": "https://es.wikipedia.org/wiki/Estado_Isl%C3%A1mico",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "estado-libre-del-congo-1885",
    "tipo": "hecho",
    "titulo": "El Estado Libre del Congo de Leopoldo II (1885-1908)",
@@ -57204,6 +57700,42 @@ window.CRONO = {
     }
    ],
    "naturaleza": "ideales-sociales",
+   "vista": "politica"
+  },
+  {
+   "id": "gobierno-de-mandela-1994",
+   "tipo": "hecho",
+   "titulo": "Mandela preside Sudáfrica",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1994,
+    "texto": "1994-1999",
+    "fuente": "oficial",
+    "hasta": 1999
+   },
+   "resumen": "Primer presidente negro del país y primero elegido por sufragio universal; su gobierno desmontó la herencia del apartheid.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Primer presidente negro del país y primero elegido por sufragio universal; su gobierno desmontó la herencia del apartheid.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Nelson Mandela",
+      "url": "https://es.wikipedia.org/wiki/Nelson_Mandela",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "apartheid-en-sudafrica-1948",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "politica"
   },
   {
@@ -93232,6 +93764,36 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "penicilina",
+   "tipo": "hecho",
+   "titulo": "La penicilina",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1945,
+    "texto": "Nobel en 1945",
+    "fuente": "oficial"
+   },
+   "resumen": "Primer antibiótico de uso amplio. Fleming compartió el Nobel de 1945 con Chain y Florey, que idearon cómo producirlo en masa.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Primer antibiótico de uso amplio. Fleming compartió el Nobel de 1945 con Chain y Florey, que idearon cómo producirlo en masa.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Penicilina",
+      "url": "https://es.wikipedia.org/wiki/Penicilina",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
    "id": "pensando-la-evolucion-sandin",
    "tipo": "hecho",
    "titulo": "«Pensando la evolución, pensando la vida», de Máximo Sandín",
@@ -93461,6 +94023,42 @@ window.CRONO = {
     }
    ],
    "naturaleza": "conflictos-belicos",
+   "vista": "politica"
+  },
+  {
+   "id": "perestroika",
+   "tipo": "hecho",
+   "titulo": "La perestroika",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1985,
+    "texto": "desde 1985",
+    "fuente": "oficial",
+    "hasta": 1991
+   },
+   "resumen": "Reforma política y económica de Gorbachov para reorganizar el sistema socialista y poder conservarlo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Reforma política y económica de Gorbachov para reorganizar el sistema socialista y poder conservarlo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Perestroika",
+      "url": "https://es.wikipedia.org/wiki/Perestroika",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "disolucion-de-la-urss-1991",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "politica"
   },
   {
@@ -95043,6 +95641,37 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "primavera-arabe",
+   "tipo": "hecho",
+   "titulo": "La Primavera Árabe",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 2010,
+    "texto": "desde diciembre de 2010",
+    "fuente": "oficial",
+    "hasta": 2012
+   },
+   "resumen": "Protestas, levantamientos y rebeliones por la democracia en gran parte del mundo árabe, iniciadas en Túnez.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Protestas, levantamientos y rebeliones por la democracia en gran parte del mundo árabe, iniciadas en Túnez.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Primavera Árabe",
+      "url": "https://es.wikipedia.org/wiki/Primavera_%C3%81rabe",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "primavera-de-praga-1968",
    "tipo": "hecho",
    "titulo": "La Primavera de Praga (1968)",
@@ -95532,6 +96161,41 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "primera-batalla-del-marne-1914",
+   "tipo": "hecho",
+   "titulo": "La primera batalla del Marne",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1914,
+    "texto": "5-12 de septiembre de 1914",
+    "fuente": "oficial"
+   },
+   "resumen": "Victoria aliada que detuvo a las puertas de París el avance alemán y le obligó a retirarse.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Victoria aliada que detuvo a las puertas de París el avance alemán y le obligó a retirarse.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Primera batalla del Marne",
+      "url": "https://es.wikipedia.org/wiki/Primera_batalla_del_Marne",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "primera-guerra-mundial",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
   },
   {
    "id": "primera-cruzada-1095",
@@ -110098,6 +110762,36 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "sputnik-1-1957",
+   "tipo": "hecho",
+   "titulo": "Sputnik, el primer satélite",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1957,
+    "texto": "4 de octubre de 1957",
+    "fuente": "oficial"
+   },
+   "resumen": "La Unión Soviética puso en órbita el primer satélite artificial de la historia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Unión Soviética puso en órbita el primer satélite artificial de la historia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Sputnik 1",
+      "url": "https://es.wikipedia.org/wiki/Sputnik_1",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
    "id": "ss-modelo-jesuita",
    "tipo": "hecho",
    "titulo": "La SS y el modelo jesuita",
@@ -123097,6 +123791,36 @@ window.CRONO = {
    ],
    "naturaleza": "conflictos-belicos",
    "vista": "politica"
+  },
+  {
+   "id": "world-wide-web",
+   "tipo": "hecho",
+   "titulo": "La World Wide Web",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1991,
+    "texto": "principios de los noventa",
+    "fuente": "oficial"
+   },
+   "resumen": "Sistema que funciona sobre internet y permite consultar documentos enlazados mediante el protocolo HTTP.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Sistema que funciona sobre internet y permite consultar documentos enlazados mediante el protocolo HTTP.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): World Wide Web",
+      "url": "https://es.wikipedia.org/wiki/World_Wide_Web",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
   },
   {
    "id": "wwf-fundacion-1961",
