@@ -10574,7 +10574,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Asignado",
       "url": "https://es.wikipedia.org/wiki/Asignado",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Assignat",
+      "url": "https://en.wikipedia.org/wiki/Assignat",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -10586,6 +10591,79 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "La deuda heredada",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Francia de Luis XVI estaba fuertemente endeudada con acreedores nacionales y extranjeros, y la Corona no cobraba impuestos a la aristocracia ni al clero. El 2 de noviembre de 1789, a propuesta de Talleyrand, los bienes del clero pasaron a la nación sin compensación."
+      }
+     ],
+     "cuando": "1789"
+    },
+    {
+     "titulo": "Un bono con tierra detrás",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La tierra valía mucho pero no era dinero. El 21 de diciembre de 1789 se decretó la primera emisión, 400 millones de libras al 5 % de interés, para abril de 1790. La idea era pagar con ellos a los acreedores del Estado, que podrían usarlos para comprar bienes nacionales; los que volvieran al Tesoro se quemarían."
+      }
+     ],
+     "cuando": "1789-1790"
+    },
+    {
+     "titulo": "De bono a papel moneda",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En abril de 1790 pasaron a ser de curso legal y el interés bajó al 3 %. En septiembre se autorizaron 800 millones más y se suprimió el interés. Necker advirtió que arruinaría a Francia y dimitió; Mirabeau defendió la emisión como «dinero nacional»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Seguir el dinero: la venta de bienes permitió retirar una parte importante de la deuda. Los contrarios veían el respaldo como una incautación ilegítima de propiedad."
+      }
+     ],
+     "cuando": "1790"
+    },
+    {
+     "titulo": "Inflación, guerra y falsificaciones",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En septiembre de 1791 ya habían perdido un 18-20 %. La guerra desde abril de 1792 disparó las emisiones: unos 5.000 millones en agosto de 1793 y cerca de 8.000 en 1794. El máximo de precios no lo arregló, y negarse a cobrar en asignados llegó a castigarse con la muerte."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Hubo falsificación masiva, primero de delincuentes y luego de emigrados monárquicos y potencias enemigas; está documentada la colaboración de realistas franceses con autoridades británicas para fabricar papel en molinos ingleses."
+      }
+     ],
+     "cuando": "1791-1794"
+    },
+    {
+     "titulo": "El final",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Abolido el máximo, el asignado se hundió: 8 % de su valor en abril de 1795. Se emitieron unos 45.000 millones y el Directorio lo abolió el 19 de febrero de 1796, cuando valía una fracción mínima del nominal. Lo sustituyeron los mandatos territoriales, que también fracasaron."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo presenta como el segundo intento francés de papel moneda, respaldado en las tierras confiscadas a la Iglesia."
+      }
+     ],
+     "cuando": "1795-1796"
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída hoy detalla quién compró los bienes nacionales ni quién ganó con la depreciación."
+      }
+     ]
+    }
+   ],
    "vista": "economia"
   },
   {
@@ -94082,13 +94160,77 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Panóptico",
       "url": "https://es.wikipedia.org/wiki/Pan%C3%B3ptico",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Panopticon",
+      "url": "https://en.wikipedia.org/wiki/Panopticon",
+      "consultado": "2026-12-20"
      }
     ]
    },
    "citas": [],
    "conexiones": [],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "La reforma de las cárceles",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Beccaria, Hanway y Howard pusieron en discusión el castigo y el estado de las prisiones, y en 1779 una ley penitenciaria inglesa previó cárceles que no llegaron a construirse."
+      }
+     ],
+     "cuando": "1764-1779"
+    },
+    {
+     "titulo": "La idea",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Jeremy Bentham visitó en Krichev, en el Imperio ruso, a su hermano Samuel, que trabajaba con Potemkin y había ideado la vigilancia central para talleres. Jeremy la convirtió en cárcel: celdas en círculo y una torre desde la que se ve sin ser visto, de modo que el preso no sabe cuándo le miran. La Asamblea francesa mandó imprimir en 1791 su escrito."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Seguir el dinero: se gestionaba por contrato, con Bentham dispuesto a ser él mismo el director, y se vendía como más barato por necesitar menos personal. Defendía que el público vigilara también al director."
+      }
+     ],
+     "cuando": "1785-1791"
+    },
+    {
+     "titulo": "El fracaso del proyecto",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gastó mucho tiempo y casi toda su fortuna promoviéndolo y logró el acuerdo del Parlamento, pero hacia 1811 el proyecto se abandonó al oponerse el rey a la compra del terreno. La penitenciaría de Millbank (abierta en 1821) lo recogió solo en parte. No se construyó ningún panóptico en vida de Bentham."
+      }
+     ],
+     "cuando": "1791-1832"
+    },
+    {
+     "titulo": "Qué vino después",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cuba levantó entre 1926 y 1931 el Presidio Modelo con cuatro edificios panópticos. En 1975 Foucault lo convirtió en imagen de la sociedad disciplinaria, que alcanza a la escuela, la fábrica, el hospital y el cuartel; Deleuze respondió que venía una sociedad de control sin muros. Hoy se usa para hablar de cámaras y redes sociales."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien acepta la comparación y sostiene que hoy la vigilancia más eficaz es la que ejercen los iguales entre sí."
+      }
+     ],
+     "cuando": "siglo XX"
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Se discute hasta qué punto la metáfora sirve: algunos sociólogos objetan que los vigilados resisten y negocian, y no son pasivos."
+      }
+     ]
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -126542,22 +126684,32 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Capitol Hill",
       "url": "https://en.wikipedia.org/wiki/Capitol_Hill",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): United States Capitol",
       "url": "https://en.wikipedia.org/wiki/United_States_Capitol",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Treasury Building (Washington, D.C.)",
       "url": "https://en.wikipedia.org/wiki/Treasury_Building_(Washington,_D.C.)",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): The Pentagon",
       "url": "https://en.wikipedia.org/wiki/The_Pentagon",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Villa Farnese",
+      "url": "https://en.wikipedia.org/wiki/Villa_Farnese",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Villa Torlonia, Rome",
+      "url": "https://en.wikipedia.org/wiki/Villa_Torlonia,_Rome",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -126576,33 +126728,69 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "El solar y el nombre",
-     "nivel": "hecho",
-     "texto": "Pierre L’Enfant eligió en su plano de 1791 la colina para la sede del Congreso, a la que llamaba Jenkins Hill. El terreno pertenecía desde hacía años a la familia Carroll y en sus registros figuraba como «Rome». Thomas Jefferson le puso el nombre de Capitol Hill en 1793, evocando el templo de Júpiter del Capitolio romano, aunque la relación entre ambos no está del todo clara."
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pierre L'Enfant eligió en 1791 la colina para la sede del Congreso, a la que llamaba Jenkins Hill. El terreno era de la familia Carroll y en sus registros figuraba como «Rome». Jefferson la llamó Capitol Hill en 1793 evocando el templo de Júpiter del Capitolio romano, aunque la relación no está del todo clara."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la capital se llamó «Roma» antes que Washington."
+      }
+     ],
+     "cuando": "1791-1793"
     },
     {
      "titulo": "El Capitolio",
-     "nivel": "hecho",
-     "texto": "Washington aprobó en 1793 el diseño del arquitecto aficionado William Thornton, inspirado en la fachada este del Louvre y, en la parte central, en el Panteón de París. La obra la modificaron después otros arquitectos, como Benjamin Latrobe; los británicos la incendiaron en 1814. El edificio toma muchos elementos de iglesias y monumentos europeos, entre ellos las cúpulas de San Pedro del Vaticano y de San Pablo de Londres."
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Washington aprobó en 1793 el diseño de William Thornton, inspirado en la fachada este del Louvre y, en el centro, en el Panteón de París; puso la primera piedra con otros masones. Los británicos lo incendiaron en 1814 y se reconstruyó. Toma muchos elementos de iglesias y monumentos europeos, entre ellos las cúpulas de San Pedro y de San Pablo de Londres."
+      }
+     ],
+     "cuando": "1793-1819"
     },
     {
      "titulo": "El edificio del Tesoro",
-     "nivel": "hecho",
-     "texto": "La sede actual la proyectó Robert Mills tras el incendio de 1833; las alas este y central se terminaron en 1842. Su rasgo más visible es una columnata jónica de inspiración griega de unos 107 metros. Después se amplió, con intervención de Thomas U. Walter."
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras el incendio de 1833, Robert Mills proyectó la sede actual; las alas este y central se terminaron en 1842, con una columnata jónica de inspiración griega de unos 107 metros. Después se amplió, con intervención de Thomas U. Walter."
+      }
+     ],
+     "cuando": "1833-1842"
     },
     {
      "titulo": "El Pentágono",
-     "nivel": "hecho",
-     "texto": "Lo diseñó George Bergstrom; las obras empezaron en septiembre de 1941 y se inauguró en enero de 1943. La forma se debe al primer solar elegido, Arlington Farms, de contorno aproximadamente pentagonal. Roosevelt cambió el emplazamiento para no tapar las vistas desde el cementerio de Arlington y se mantuvo la forma porque le gustaba y rediseñar habría costado."
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lo diseñó George Bergstrom. La forma viene del primer solar elegido, Arlington Farms, aproximadamente pentagonal; Roosevelt cambió el emplazamiento y la mantuvo porque le gustaba. La Villa Farnese de Caprarola, obra de Vignola para el cardenal Alejandro Farnesio desde 1559, también es un pentágono."
+      }
+     ],
+     "cuando": "1941-1943"
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, el Capitolio, el edificio del Tesoro y el Pentágono copian edificios de Roma (San Pedro, villa Torlonia, Villa Farnese), y la capital se llamó «Roma» antes de Washington (1790)."
+     "titulo": "La tesis romana",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que el Capitolio, el Tesoro y el Pentágono copian edificios de Roma y su entorno: San Pedro, la villa Torlonia y la Villa Farnese."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Villa Torlonia la diseñó Valadier para un banquero y se empezó en 1806, después del diseño del Capitolio. El artículo sobre Villa Farnese afirma que sirvió de modelo al Pentágono, sin desarrollarlo; el artículo sobre el Pentágono explica la forma por el solar y no la menciona."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Dos puntos tienen apoyo parcial: el solar del Capitolio constaba como «Rome» en los registros de sus dueños (era el nombre de una finca, no de la capital) y la cúpula toma elementos de San Pedro, entre otros modelos. En lo leído no aparece villa Torlonia como modelo del Tesoro, ni Villa Farnese ni ningún edificio romano como modelo del Pentágono.\n\nPendientes: no se ha consultado nada sobre Villa Farnese ni sobre la historia de la finca «Rome»."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "«Rome» era el nombre de una finca, no de la capital. No se ha encontrado nada que ligue villa Torlonia con el Tesoro. Sobre Villa Farnese y el Pentágono las dos fuentes no encajan: haría falta un documento de los proyectistas."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -194727,12 +194915,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Intento de explicar la metamorfosis de las plantas",
       "url": "https://es.wikipedia.org/wiki/Intento_de_explicar_la_metamorfosis_de_las_plantas",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (de): Versuch die Metamorphose der Pflanzen zu erklären",
       "url": "https://de.wikipedia.org/wiki/Versuch_die_Metamorphose_der_Pflanzen_zu_erkl%C3%A4ren",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Metamorphosis of Plants",
+      "url": "https://en.wikipedia.org/wiki/Metamorphosis_of_Plants",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -194756,6 +194949,68 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "El libro",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Goethe publicó en 1790 el «Intento de explicar la metamorfosis de las plantas». Distingue tres tipos de metamorfosis (regular, retrógrada y accidental, esta sobre todo por insectos) y sigue la planta desde la semilla hasta el fruto. No trata la raíz."
+      }
+     ],
+     "cuando": "1790"
+    },
+    {
+     "titulo": "La hoja como órgano común",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Compara cotiledones, hojas del tallo, brácteas, sépalos, pétalos, estambres y pistilos como transformaciones de un mismo órgano, la hoja, e intenta derivar de ella también los frutos cerrados. Discute además la explicación de Linneo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores cuentan que llegó a la idea durante su estancia en Italia estudiando una planta, y ven en el libro una obra sobre la morfogénesis con elementos de alquimia, que busca el arquetipo de la planta y antepone lo cualitativo a lo cuantitativo."
+      }
+     ],
+     "cuando": "1790"
+    },
+    {
+     "titulo": "Los cuatro elementos",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que en el libro Goethe explica las formas de las plantas por cuatro fuerzas formativas y asigna la tierra a la raíz, el agua a la hoja, el fuego a la flor y el aire al fruto, desarrolladas desde un campo inmaterial; de ahí habría bebido la biodinámica, y se llega a llamar a Goethe el mayor científico del siglo XIX."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El contenido descrito en las fuentes leídas no incluye los cuatro elementos, y la raíz ni siquiera se trata. Sí existe una lectura del libro que habla de un arquetipo interno entendido como campo de fuerzas formativas."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Veintisiete años después Goethe lo reescribió para sus cuadernos de morfología. Se le considera cofundador de la morfología comparada; su visión de la homología se adelantó a la definición de Richard Owen (1843). Los genetistas Meyerowitz y Coen lo citan al confirmar la naturaleza foliar de estambres y carpelos, y el goetheanismo lo tiene por texto central."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En contenido hoy interesa sobre todo por historia: Hofmeister y Sachs corrigieron puntos como la equiparación del estambre con una hoja del tallo."
+      }
+     ],
+     "cuando": "1817 en adelante"
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha leído hoy el texto original entero; la presencia o no de los cuatro elementos se apoya en resúmenes enciclopédicos."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -199572,10 +199827,73 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Era astrológica",
       "url": "https://es.wikipedia.org/wiki/Era_astrol%C3%B3gica",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Astrological age",
+      "url": "https://en.wikipedia.org/wiki/Astrological_age",
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "La astronomía de fondo",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El eje de la Tierra cabecea y el punto del equinoccio de primavera retrocede sobre las estrellas, aproximadamente un grado cada 72 años: un signo en unos 2.150 años y la vuelta entera en unos 25.772. Se atribuye el descubrimiento a Hiparco, que no muestra conocer ninguna era astrológica."
+      }
+     ],
+     "cuando": "hacia 127 a. C."
+    },
+    {
+     "titulo": "La precesión antes de las eras",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ptolomeo y los astrónomos medievales manejaron la precesión con ritmos equivocados. En el siglo XV Pico della Mirandola ya observaba que el equinoccio estaba en la constelación de Piscis, y Newton explicó la causa del movimiento."
+      }
+     ],
+     "cuando": "siglos II-XVII"
+    },
+    {
+     "titulo": "Cuándo nace la idea",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las fuentes leídas sitúan el interés de los astrólogos por relacionar la historia con las eras a finales del siglo XIX, y el concepto, en las corrientes esotéricas y teosóficas de principios del XX, con Rudolf Steiner y Paul Le Cour entre los primeros en darle forma. La cultura popular lo difundió en los años sesenta con la «era de Acuario»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la teoría no es tradicional, sino moderna: habría nacido en el siglo XVIII, en el progresismo ilustrado y en logias masónicas."
+      }
+     ],
+     "cuando": "siglos XVIII-XX"
+    },
+    {
+     "titulo": "En qué era estamos",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "No hay acuerdo: las fechas propuestas para el comienzo de Acuario difieren en siglos, entre ellas 2062, hacia 2150, 2595, 2658 o 3573. Autores de astrología reconocen que es una de las partes más difusas de su disciplina, y la influencia de las eras sobre la historia carece de fundamento científico."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Según esta misma lectura, técnicamente seguimos en Piscis y faltarían unos 300 años para Acuario."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna fuente leída hoy documenta el origen ilustrado o masónico en el siglo XVIII; las que hay apuntan más tarde. Haría falta rastrear los textos del XVIII."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
