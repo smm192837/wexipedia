@@ -4566,6 +4566,17 @@ window.CRONO = {
       "jorge-guerra",
       "vicente-miro"
      ]
+    },
+    {
+     "id": "gladio-en-espana-1-saliendo-caverna",
+     "titulo": "GLADIO en España: la historia no contada (parte 1)",
+     "tipo": "video",
+     "fecha": "2024-01-08",
+     "duracion": "1 h 10 min",
+     "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE",
+     "referencia": "Canal «Saliendo De La Caverna».",
+     "resumen": "Pit, en solitario, sobre Gladio en España, siguiendo sobre todo a Grimaldos y a Ganser. Según Pit: la CIA controló la inteligencia española; neofascistas italianos se refugiaron en España y actuaron en Montejurra, El Papus y Atocha; hubo un campo de entrenamiento en Gran Canaria; Carrero era el enlace con la red; y la Transición se hizo a condición de mantener bases y entrar en la OTAN. Admite que mucho es especulación.",
+     "estado": "procesada"
     }
    ]
   },
@@ -9559,6 +9570,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=6420s",
      "resumen": "Jordi Barea recuerda que el coche acabó en el patio de los jesuitas y lo presenta como indicio sobre ellos.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-1-saliendo-caverna",
+     "ubicacion": "33:00",
+     "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=1980s",
+     "contradice": [],
+     "resumen": "Según Pit, Carrero era el enlace con la CIA y con Gladio y el obstáculo entre Franco y Juan Carlos, por lo que su muerte no le parece casual."
     }
    ],
    "oficial": {
@@ -9588,7 +9607,6 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
-   "solo_oficial": true,
    "detalle": [
     {
      "titulo": "Sin juicio",
@@ -9657,6 +9675,52 @@ window.CRONO = {
      "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
     }
    ],
+   "vista": "politica"
+  },
+  {
+   "id": "asesinato-de-humberto-delgado-1965",
+   "tipo": "hecho",
+   "titulo": "El asesinato del general Humberto Delgado (1965)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1965,
+    "texto": "13 de febrero de 1965",
+    "fuente": "oficial"
+   },
+   "resumen": "La policía política portuguesa mata en España al general opositor a Salazar.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-1-saliendo-caverna",
+     "ubicacion": "16:31",
+     "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=991s",
+     "contradice": [],
+     "resumen": "Según Pit, la trampa la urdieron la CIA y los servicios portugueses, que lo veían como un riesgo de que Portugal saliera de su órbita."
+    }
+   ],
+   "oficial": {
+    "resumen": "Humberto Delgado, principal opositor a Salazar, fue atraído con engaños a la frontera en febrero de 1965, secuestrado por un comando de la PIDE y asesinado junto a Villanueva del Fresno (Badajoz) con su secretaria, Arajaryr Moreira de Campos. La fuente leída no menciona participación de la CIA.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Humberto Delgado",
+      "url": "https://es.wikipedia.org/wiki/Humberto_Delgado",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "operacion-gladio",
+     "nota": "Según Pit, huella de la red en España."
+    }
+   ],
+   "estado": "aprobado",
    "vista": "politica"
   },
   {
@@ -10804,6 +10868,99 @@ window.CRONO = {
     }
    ],
    "naturaleza": "conflictos-belicos",
+   "vista": "politica"
+  },
+  {
+   "id": "atentado-contra-el-papus-1977",
+   "tipo": "hecho",
+   "titulo": "El atentado contra la revista El Papus (1977)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1977,
+    "texto": "20 de septiembre de 1977",
+    "fuente": "oficial"
+   },
+   "resumen": "Una bomba en la sede de la revista satírica El Papus, en Barcelona, mata al conserje.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-1-saliendo-caverna",
+     "ubicacion": "19:39",
+     "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=1179s",
+     "contradice": [],
+     "resumen": "Según Pit, fue una de las acciones de Gladio en la España de la Transición."
+    }
+   ],
+   "oficial": {
+    "resumen": "El 20 de septiembre de 1977 explotó un maletín bomba en la sede de El Papus, en la calle Tallers de Barcelona, y murió el conserje, Juan Peñalver. Lo reivindicó la Triple A, de extrema derecha; la investigación lo relacionó con militantes ultras de Barcelona, juzgados en 1983.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Atentado contra El Papus",
+      "url": "https://es.wikipedia.org/wiki/Atentado_contra_El_Papus",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "operacion-gladio",
+     "nota": "Según Pit."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
+  },
+  {
+   "id": "atentado-de-peteano-1972",
+   "tipo": "hecho",
+   "titulo": "El atentado de Peteano (1972)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1972,
+    "texto": "31 de mayo de 1972",
+    "fuente": "oficial"
+   },
+   "resumen": "Un coche bomba de neofascistas mata a tres carabineros en el noreste de Italia.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-1-saliendo-caverna",
+     "ubicacion": "51:09",
+     "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=3069s",
+     "contradice": [],
+     "resumen": "Según Pit, investigarlo llevó al juez Casson hasta Gladio; Cicuttini huyó a España, que no lo entregó, y fue detenido en Francia en 1998."
+    }
+   ],
+   "oficial": {
+    "resumen": "El 31 de mayo de 1972 un coche bomba mató a tres carabineros e hirió a dos en Peteano (Sagrado). Sus autores fueron Vincenzo Vinciguerra, que confesó, Carlo Cicuttini e Ivano Boccaccio, del grupo neofascista Ordine Nuovo; también se investigó a militares y policías por desviar las pesquisas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (it): Strage di Peteano",
+      "url": "https://it.wikipedia.org/wiki/Strage_di_Peteano",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "operacion-gladio",
+     "nota": "Su investigación destapó la red, según Pit."
+    },
+    {
+     "id": "matanza-de-atocha-1977",
+     "nota": "Se ha señalado a Cicuttini en ambos."
+    }
+   ],
+   "estado": "aprobado",
    "vista": "politica"
   },
   {
@@ -70476,6 +70633,56 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "incidente-de-palomares-1966",
+   "tipo": "hecho",
+   "titulo": "El accidente nuclear de Palomares (1966)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1966,
+    "texto": "17 de enero de 1966",
+    "fuente": "oficial"
+   },
+   "resumen": "Dos aviones de EE. UU. chocan sobre Almería y caen cuatro bombas termonucleares.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-1-saliendo-caverna",
+     "ubicacion": "21:05",
+     "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=1265s",
+     "contradice": [],
+     "resumen": "Según Pit, los acuerdos prohibían sobrevolar España con material nuclear, el régimen colaboró y silenció el suceso, y las indemnizaciones de EE. UU. compraron el silencio."
+    }
+   ],
+   "oficial": {
+    "resumen": "El 17 de enero de 1966 un bombardero B-52 y un avión cisterna KC-135 de EE. UU. chocaron al repostar sobre Palomares (Cuevas del Almanzora). Murieron siete de los once tripulantes y cayeron cuatro bombas termonucleares; no hubo explosión nuclear, pero dos se fragmentaron y esparcieron plutonio. Manuel Fraga y el embajador Angier Biddle Duke se bañaron ante las cámaras para calmar los temores.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Incidente de Palomares",
+      "url": "https://es.wikipedia.org/wiki/Incidente_de_Palomares",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "pactos-de-madrid-1953",
+     "nota": "Marco de la presencia militar de EE. UU."
+    },
+    {
+     "id": "dictadura-franquista",
+     "nota": "Gobierno en ese momento."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
+  },
+  {
    "id": "independencia-de-brasil-1822",
    "tipo": "hecho",
    "titulo": "Independencia de Brasil (1822)",
@@ -80432,7 +80639,24 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Un comando ultraderechista mata a cinco personas en un despacho de abogados laboralistas.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-1-saliendo-caverna",
+     "ubicacion": "19:39",
+     "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=1179s",
+     "contradice": [],
+     "resumen": "Según Pit, fue una de las acciones de Gladio en la Transición."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-1-saliendo-caverna",
+     "ubicacion": "51:09",
+     "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=3069s",
+     "contradice": [],
+     "resumen": "Sostiene que participó Carlo Cicuttini, neofascista italiano acogido en España."
+    }
+   ],
    "oficial": {
     "resumen": "Atentado de un comando ultraderechista la noche del 24 de enero de 1977 en un despacho de abogados laboralistas de Comisiones Obreras y del PCE, en el número 55 de la calle de Atocha de Madrid. Mataron a cinco personas —los abogados Enrique Valdelvira, Luis Javier Benavides y Francisco Javier Sauquillo, el estudiante Serafín Holgado y el administrativo Ángel Rodríguez Leal— e hirieron a cuatro.",
     "fuentes": [
@@ -80460,7 +80684,6 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
-   "solo_oficial": true,
    "detalle": [
     {
      "titulo": "Condenas",
@@ -88106,6 +88329,46 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=v8AXJRSc0FU&t=10519s",
      "resumen": "Asegura que a Pasolini lo mataron, entre otras cosas, porque sabía de Gladio, y que el cuarto Reich repite lo que fueron Gladio y el tercer Reich: una alianza de empresarios y militares.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-1-saliendo-caverna",
+     "ubicacion": "1:53",
+     "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=113s",
+     "contradice": [],
+     "resumen": "Según Pit, la crearon el MI6 y la CIA tras la guerra mundial; de prevenir un ataque soviético pasó a impedir que llegaran al poder comunistas o gobiernos soberanistas."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-1-saliendo-caverna",
+     "ubicacion": "8:37",
+     "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=517s",
+     "contradice": [],
+     "resumen": "Sostiene que la CIA controlaba la inteligencia española y que España fue refugio de sus neofascistas y tuvo su propia red durmiente."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-1-saliendo-caverna",
+     "ubicacion": "12:07",
+     "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=727s",
+     "contradice": [],
+     "resumen": "Recoge el testimonio de un coronel italiano, Alberto Bollo, sobre un campo de entrenamiento de la red en Gran Canaria; él mismo avisa de que no hay pruebas."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-1-saliendo-caverna",
+     "ubicacion": "26:00",
+     "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=1560s",
+     "contradice": [],
+     "resumen": "Cuenta que el juez Felice Casson destapó la red y que una colonia de neofascistas italianos vivió en España al final del franquismo."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-1-saliendo-caverna",
+     "ubicacion": "30:35",
+     "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=1835s",
+     "contradice": [],
+     "resumen": "Recuerda que en 1990 Calvo-Sotelo dijo que bajo Franco Gladio era el gobierno y que el ministro Serra negó que España hubiera formado parte tras una investigación que encargó al propio CESID."
     }
    ],
    "oficial": {
@@ -88149,6 +88412,26 @@ window.CRONO = {
     {
      "id": "cuarto-reich",
      "nota": "Según Guillermo Mas Arellano, el cuarto Reich repite el esquema de Gladio y el tercer Reich (propuesta, pendiente de visto bueno)"
+    },
+    {
+     "id": "sucesos-de-montejurra-1976",
+     "nota": "Relacionado con la red según Pit."
+    },
+    {
+     "id": "atentado-contra-el-papus-1977",
+     "nota": "Relacionado con la red según Pit."
+    },
+    {
+     "id": "matanza-de-atocha-1977",
+     "nota": "Relacionado con la red según Pit."
+    },
+    {
+     "id": "stefano-delle-chiaie",
+     "nota": "Relacionado con la red según Pit."
+    },
+    {
+     "id": "seced-cesid-servicios-secretos-1972",
+     "nota": "Relacionado con la red según Pit."
     }
    ],
    "estado": "aprobado",
@@ -88169,10 +88452,23 @@ window.CRONO = {
      "texto": "Según Guillermo Mas Arellano, Angleton rescató a Borghese y la CIA lo eligió para dirigir Gladio, con dinero de fundaciones Rockefeller y Mellon, de donde saldrían la P2 y el golpe Borghese; infiltrar la izquierda y patrocinar la derecha ya se hacía en EE. UU.; a Pasolini lo mataron entre otras cosas por saber de Gladio."
     },
     {
+     "titulo": "España",
+     "nivel": "tesis",
+     "texto": "Según Pit (Saliendo de la Caverna), que sigue sobre todo a Alfredo Grimaldos y a Daniele Ganser, la CIA controló la inteligencia española; neofascistas italianos hallaron refugio en España; hubo un campo de entrenamiento en Gran Canaria; y la red estaría detrás de Montejurra, El Papus y Atocha. Él mismo advierte que mucho es especulación y que hay indicios, no pruebas."
+    },
+    {
+     "titulo": "España: lo que consta y lo que no",
+     "nivel": "hecho",
+     "texto": "En 1990 el ministro Narcís Serra respondió en el Parlamento que España no había formado parte de la red. España entró en la OTAN en mayo de 1982, con Leopoldo Calvo-Sotelo en la presidencia del Gobierno, no con Felipe González. La participación española en Gladio no está probada judicialmente."
+    },
+    {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
      "texto": "La red y su implicación en hechos graves constan; el alcance de la CIA y su responsabilidad en los atentados siguen en debate. El rescate de Borghese consta; que dirigiera Gladio, las fundaciones y la muerte de Pasolini por ello no aparecen en lo buscado."
     }
+   ],
+   "pais": [
+    "espana"
    ],
    "naturaleza": "conflictos-belicos",
    "vista": "politica"
@@ -91435,7 +91731,16 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Bases militares de EE. UU. en España a cambio de ayuda; fin del aislamiento de Franco.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-1-saliendo-caverna",
+     "ubicacion": "1:02:47",
+     "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=3767s",
+     "contradice": [],
+     "resumen": "Según Pit, fue el precio del respaldo angloestadounidense a Franco: bases a cambio de salir del aislamiento, y la misma condición se impuso después a Juan Carlos."
+    }
+   ],
    "oficial": {
     "resumen": "Tres acuerdos ejecutivos firmados en Madrid el 26 de septiembre de 1953 entre Estados Unidos y la España de Franco: se instalarían cinco bases militares estadounidenses a cambio de ayuda económica y militar. Junto con el concordato con la Iglesia de un mes antes, integraron al régimen en el bloque occidental tras su aislamiento por su vínculo con el Eje.",
     "fuentes": [
@@ -91481,7 +91786,6 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
-   "solo_oficial": true,
    "detalle": [
     {
      "titulo": "Qué queda abierto",
@@ -108477,6 +108781,77 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "seced-cesid-servicios-secretos-1972",
+   "tipo": "hecho",
+   "titulo": "Los servicios secretos españoles: del SECED al CESID (1972-1977)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1972,
+    "texto": "22 de enero de 1972 (SECED); 1977 (CESID)",
+    "fuente": "oficial"
+   },
+   "resumen": "Carrero Blanco crea el SECED en 1972; en 1977 lo sustituye el CESID.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-1-saliendo-caverna",
+     "ubicacion": "33:00",
+     "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=1980s",
+     "contradice": [],
+     "resumen": "Según Pit, Carrero creó estos servicios para infiltrar universidades y movimientos sociales, muy ligados a la red Stay behind."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-1-saliendo-caverna",
+     "ubicacion": "8:37",
+     "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=517s",
+     "contradice": [],
+     "resumen": "Sostiene que estaban controlados por la CIA desde el principio."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-1-saliendo-caverna",
+     "ubicacion": "30:35",
+     "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=1835s",
+     "contradice": [],
+     "resumen": "Señala que en 1990 se encargó al propio CESID investigar si España estuvo en Gladio."
+    }
+   ],
+   "oficial": {
+    "resumen": "El Servicio Central de Documentación (SECED), heredero de la Organización Contrasubversiva Nacional creada en 1968 ante el movimiento estudiantil, se creó por decreto en 1972 bajo Carrero Blanco. El 14 de julio de 1977 el ministro Gutiérrez Mellado creó el CESID, que sustituyó a los servicios de la dictadura y funcionó hasta 2002.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Servicio Central de Documentación",
+      "url": "https://es.wikipedia.org/wiki/Servicio_Central_de_Documentaci%C3%B3n",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Centro Superior de Información de la Defensa",
+      "url": "https://es.wikipedia.org/wiki/Centro_Superior_de_Informaci%C3%B3n_de_la_Defensa",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "asesinato-de-carrero-blanco-1973",
+     "nota": "Impulsor del servicio."
+    },
+    {
+     "id": "operacion-gladio",
+     "nota": "Según Pit."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
+  },
+  {
    "id": "secuestro-hijo-lindbergh-1932",
    "tipo": "hecho",
    "titulo": "Secuestro del hijo de Lindbergh (1932)",
@@ -112549,6 +112924,64 @@ window.CRONO = {
      "texto": "Quién dio las órdenes de la represión no se leyó. Revisado el 12-12-2026. La RAH confirma las fechas (11 y 12 de enero) y habla de veinticinco muertos por la represión; Wikipedia cuenta 26. El mando de la Guardia de Asalto (capitán Manuel Rojas) queda solo con Wikipedia."
     }
    ],
+   "vista": "politica"
+  },
+  {
+   "id": "sucesos-de-montejurra-1976",
+   "tipo": "hecho",
+   "titulo": "Los sucesos de Montejurra (1976)",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1976,
+    "texto": "9 de mayo de 1976",
+    "fuente": "oficial"
+   },
+   "resumen": "Tiroteo en la romería carlista de Montejurra (Navarra) el 9 de mayo de 1976, con dos muertos y varios heridos.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-1-saliendo-caverna",
+     "ubicacion": "19:39",
+     "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=1179s",
+     "contradice": [],
+     "resumen": "Según Pit, fue una operación de Gladio para anular al carlismo, disidente frente al franquismo y partidario de fueros y cooperativismo."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-1-saliendo-caverna",
+     "ubicacion": "44:00",
+     "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=2640s",
+     "contradice": [],
+     "resumen": "Sostiene, con el testimonio de Marco Pozzan, que Delle Chiaie y los suyos provocaron el choque para que no se culpara a la policía."
+    }
+   ],
+   "oficial": {
+    "resumen": "Durante la romería anual, hombres de Sixto de Borbón-Parma, apoyados por el búnker franquista y con mercenarios neofascistas italianos y argentinos, abrieron fuego contra los seguidores de Carlos Hugo. Murieron Ricardo García Pellejero y Aniano Jiménez Santos. Los responsables quedaron libres en 1977 por la Ley de Amnistía.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Sucesos de Montejurra",
+      "url": "https://es.wikipedia.org/wiki/Sucesos_de_Montejurra",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "operacion-gladio",
+     "nota": "Según Pit."
+    },
+    {
+     "id": "stefano-delle-chiaie",
+     "nota": "Presencia de neofascistas italianos."
+    }
+   ],
+   "estado": "aprobado",
    "vista": "politica"
   },
   {
@@ -125854,7 +126287,16 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Presidente del Gobierno de 1976 a 1981; figura clave de la Transición.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-1-saliendo-caverna",
+     "ubicacion": "30:02",
+     "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=1802s",
+     "contradice": [],
+     "resumen": "Según Pit, se resistió a entrar en la OTAN y por eso se volvieron contra él el rey, el ejército, la banca y la Iglesia."
+    }
+   ],
    "oficial": {
     "resumen": "Adolfo Suárez (Cebreros, 25-9-1932 – Madrid, 23-3-2014) fue presidente del Gobierno de España de 1976 a 1981. Nombrado por Juan Carlos I tras ocupar cargos en el franquismo, dirigió el desmontaje de las instituciones de la dictadura, legalizó los partidos, entre ellos el Comunista, y ganó con UCD las elecciones de 1977, las primeras de la democracia. Dimitió en 1981.",
     "fuentes": [
@@ -125906,7 +126348,6 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
-   "solo_oficial": true,
    "detalle": [
     {
      "titulo": "En el franquismo",
@@ -154201,10 +154642,18 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=HuhndZUq20Q&t=7391s",
      "resumen": "Según el autor, Angleton rescató a Junio Valerio Borghese, al que la CIA eligió para dirigir Gladio.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-1-saliendo-caverna",
+     "ubicacion": "10:09",
+     "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=609s",
+     "contradice": [],
+     "resumen": "Según Pit, Kennedy lo destituyó en 1963 como jefe de contrainteligencia en Italia y de la red Gladio en Europa."
     }
    ],
    "oficial": {
-    "resumen": "James Jesus Angleton (Boise, 9-12-1917 – Washington, 11-5-1987) sirvió en la OSS en Italia, donde en 1945 sacó a Borghese de manos de los partisanos. Fue jefe de contrainteligencia de la CIA de 1954 hasta que el director William Colby lo apartó a finales de 1974.",
+    "resumen": "James Jesus Angleton (Boise, 9-12-1917 – Washington, 11-5-1987) sirvió en la OSS en Italia, donde en 1945 sacó a Borghese de manos de los partisanos. Fue jefe de contrainteligencia de la CIA de 1954 hasta que el director William Colby lo apartó a finales de 1974. No consta que Kennedy lo destituyera: dirigió la contrainteligencia de la CIA desde 1954 hasta mediados de los setenta.",
     "fuentes": [
      {
       "titulo": "Wikipedia",
@@ -154220,6 +154669,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): James Jesus Angleton",
       "url": "https://en.wikipedia.org/wiki/James_Jesus_Angleton",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): James Jesus Angleton",
+      "url": "https://en.wikipedia.org/wiki/James_Jesus_Angleton",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -159602,6 +160056,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=HuhndZUq20Q&t=7391s",
      "resumen": "Angleton rescató al príncipe Junio Valerio Borghese, de la familia papal, y la CIA lo eligió para dirigir el ejército secreto de Gladio, financiado por fundaciones Rockefeller y Mellon; de ahí saldría la P2 y el «golpe Borghese». Según algunos autores, ese círculo cometió abusos infantiles, lo que Pasolini habría retratado en «Saló». Borghese prologó «Los hombres y las ruinas» de Evola y publicó sus memorias en 1954.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-1-saliendo-caverna",
+     "ubicacion": "15:11",
+     "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=911s",
+     "contradice": [],
+     "resumen": "Según Pit, tras el golpe fallido de 1970 se refugió en España, seguido de muchos conjurados, y murió en Cádiz en circunstancias que llama extrañas."
     }
    ],
    "oficial": {
@@ -169522,6 +169984,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=HuhndZUq20Q&t=7199s",
      "resumen": "En 1962 el Mossad reclutó a Skorzeny: hizo listas de científicos alemanes en Egipto, asesinó al científico Heinz Krug y envió una carta bomba que mató a cinco egipcios; las operaciones las dirigía Isaac Shamir.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-1-saliendo-caverna",
+     "ubicacion": "42:21",
+     "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=2541s",
+     "contradice": [],
+     "resumen": "Según Pit, fundó en España el Paladin Group, una empresa de mercenarios que trabajó para Gladio y para varios regímenes."
     }
    ],
    "oficial": {
@@ -178405,6 +178875,65 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "vista": "ciencia"
+  },
+  {
+   "id": "stefano-delle-chiaie",
+   "tipo": "persona",
+   "titulo": "Stefano Delle Chiaie",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1936,
+    "hasta": 2019,
+    "texto": "1936-2019",
+    "fuente": "oficial"
+   },
+   "resumen": "Neofascista italiano que actuó en Italia, España y varias dictaduras latinoamericanas.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-1-saliendo-caverna",
+     "ubicacion": "44:00",
+     "url": "https://www.youtube.com/watch?v=-hlgQwnu8hE&t=2640s",
+     "contradice": [],
+     "resumen": "Según Pit, los servicios y la policía españoles lo protegieron y le pagaron por perseguir a opositores, con asesinatos."
+    }
+   ],
+   "oficial": {
+    "resumen": "Fundador de Avanguardia Nazionale, apoyó el golpe Borghese de 1970 y huyó a la España franquista, donde actuó hasta 1977; después trabajó para la Chile de Pinochet, la Triple A argentina y la Bolivia de Banzer.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Stefano Delle Chiaie",
+      "url": "https://es.wikipedia.org/wiki/Stefano_Delle_Chiaie",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "junio-valerio-borghese",
+     "nota": "Apoyó su golpe."
+    },
+    {
+     "id": "operacion-gladio",
+     "nota": "Se le vincula a la red."
+    },
+    {
+     "id": "operacion-condor",
+     "nota": "Actuó en ella según Pit."
+    },
+    {
+     "id": "logia-p2",
+     "nota": "Miembro según Pit."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
   },
   {
    "id": "stepan-razin",
