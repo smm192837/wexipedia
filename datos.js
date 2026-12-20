@@ -81278,12 +81278,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Karl Marx",
       "url": "https://en.wikipedia.org/wiki/Karl_Marx",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (de): Friedrich-Wilhelm-Gymnasium (Trier)",
       "url": "https://de.wikipedia.org/wiki/Friedrich-Wilhelm-Gymnasium_(Trier)",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -81302,23 +81302,36 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "La escuela",
-     "nivel": "hecho",
-     "texto": "El instituto se fundó en 1561 como colegio jesuita (Collegium Trinitas) y los jesuitas lo llevaron hasta la supresión de la orden en 1773. Pasó entonces al arzobispo elector de Tréveris; con la ocupación francesa fue escuela central y colegio, y tras la caída de Napoleón, un instituto real prusiano. El nombre actual es de 1896."
+     "cuando": "1561 – 1815",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El instituto de Tréveris se fundó en 1561 como colegio jesuita, y los jesuitas lo sostuvieron hasta la supresión de la orden en 1773. Pasó entonces al arzobispo elector; con la ocupación francesa fue escuela central y luego colegio, y tras la caída de Napoleón, un instituto real prusiano."
+      }
+     ]
     },
     {
      "titulo": "Los años de Marx",
-     "nivel": "hecho",
-     "texto": "Marx, bautizado en la Iglesia luterana en 1824, estudió en casa con su padre hasta 1830, cuando entró en el instituto. El director, Hugo Wyttenbach, amigo de su padre, había contratado a muchos humanistas liberales, lo que irritaba al gobierno conservador local.\n\nEn 1832 la policía registró la escuela y halló que circulaba literatura favorable al liberalismo político; las autoridades lo consideraron sedicioso, impusieron cambios y sustituyeron a parte del profesorado. Marx terminó en 1835 y se fue a la Universidad de Bonn."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, Marx fue un alumno corriente, educado en casa hasta los 12 años y, de 1830 a 1835, en el instituto de Tréveris, al que califica de alta escuela jesuita."
+     "cuando": "1830 – 1835",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Marx, bautizado luterano en 1824, estudió en casa con su padre hasta 1830, cuando entró en el instituto. El director, Hugo Wyttenbach, amigo de su padre, había contratado a muchos humanistas liberales, lo que irritaba al gobierno conservador local. En 1832 la policía registró la escuela y halló que circulaba literatura liberal; las autoridades la consideraron sediciosa, impusieron cambios y sustituyeron a parte del profesorado. Marx salió en 1835 y se fue a la Universidad de Bonn."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores lo presentan como un alumno corriente y llaman al instituto una alta escuela jesuita."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las fechas coinciden. La escuela había sido jesuita, pero en 1830 llevaba más de medio siglo fuera de la orden y era un instituto estatal prusiano con dirección liberal.\n\nEn lo leído no consta presencia jesuita en el claustro de esos años; no se ha revisado la lista de profesores."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La escuela había sido jesuita, pero en 1830 llevaba más de medio siglo fuera de la orden y era un instituto estatal prusiano de dirección liberal. En lo leído no consta presencia jesuita en el claustro de esos años."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -156426,7 +156439,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Isabel II de España",
       "url": "https://es.wikipedia.org/wiki/Isabel_II_de_España",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Banco Santander",
+      "url": "https://es.wikipedia.org/wiki/Banco_Santander",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -156472,24 +156490,57 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Reina de España de 1833 a 1868 (Madrid, 1830 – París, 1904), hija de Fernando VII y María Cristina de Borbón-Dos Sicilias."
+     "titulo": "Una niña reina",
+     "cuando": "1830 – 1843",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Isabel nació en Madrid el 10 de octubre de 1830, hija de Fernando VII y de María Cristina de Borbón-Dos Sicilias. La derogación de la llamada ley sálica le dio la sucesión, que su tío Carlos María Isidro no aceptó: estalló la guerra carlista. Gobernaron por ella su madre, hasta 1840, y Espartero, hasta 1843."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Heredó gracias a la Pragmática Sanción, lo que abrió la guerra con los carlistas; fue reina con menos de tres años, bajo regencias. Bajo su reinado hubo enriquecimientos de la clase dirigente, incluida su madre y el banquero marqués de Salamanca, que obtuvo concesiones y 129 millones de subvención en 1853-1854. Destronada en 1868, vivió en París, donde compró un palacio con dinero depositado en la casa Rothschild y un préstamo sobre sus joyas."
+     "titulo": "Reinado",
+     "cuando": "1843 – 1868",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El gobierno la casó a los dieciséis años con su primo Francisco de Asís. Intervino a menudo en política, influida por ministros y por una camarilla religiosa. El ferrocarril modernizó el país y enriqueció a parte de la clase dirigente, incluida su madre; el marqués de Salamanca obtuvo concesiones y 129 millones de subvención en 1853–1854."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, el Banco Santander lo creó un real decreto suyo y pertenece a los Borbones."
+     "titulo": "Un banco en Santander",
+     "cuando": "1857",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Banco de Santander se constituyó como banco de emisión por real decreto de 15 de mayo de 1857, promovido por seis comerciantes de la ciudad."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que el banco lo creó un real decreto de la reina y que pertenece a los Borbones."
+      }
+     ]
+    },
+    {
+     "titulo": "Destierro",
+     "cuando": "1868 – 1904",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La revolución de septiembre de 1868 la destronó. En París compró el palacio que llamó de Castilla con dinero depositado durante su reinado en la casa Rothschild y con un préstamo sobre sus joyas. Abdicó en su hijo Alfonso en 1870 y murió en París el 9 de abril de 1904."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El decreto autorizaba un banco promovido por comerciantes (ver la ficha del banco); no lo hacía propiedad real.\n\nLectura de trabajo de Nexus: las concesiones ferroviarias y el depósito en Rothschild son lo que merece seguirse."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El decreto autorizaba un banco de comerciantes: eso no lo hace propiedad de la corona, y en lo leído no aparece ninguna participación de los Borbones. Las concesiones ferroviarias y el depósito en Rothschild son lo que merece seguirse."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -181347,6 +181398,11 @@ window.CRONO = {
       "titulo": "Instituto Nacional del Cáncer de EE. UU.: Metastatic Cancer: When Cancer Spreads",
       "url": "https://cancer.gov/types/metastatic-cancer",
       "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Wikipedia (en): Rudolf Virchow",
+      "url": "https://en.wikipedia.org/wiki/Rudolf_Virchow",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -181358,6 +181414,61 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Formación",
+     "cuando": "1821 – 1848",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Rudolf Virchow nació el 13 de octubre de 1821 en Schivelbein, en Pomerania, hijo de un agricultor y tesorero municipal. Estudió medicina en Berlín y trabajó en el hospital de la Charité. En 1845 dio las primeras descripciones de la leucemia. La epidemia de tifus de la Alta Silesia (1847–1848), que el gobierno le encargó estudiar, lo convenció de que las epidemias tienen causas sociales."
+      }
+     ]
+    },
+    {
+     "titulo": "La patología celular",
+     "cuando": "1848 – 1858",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Comprometido con la revolución de 1848, perdió por un tiempo su puesto y se fue a la cátedra de anatomía patológica de Wurzburgo. Difundió que toda célula procede de otra, idea apoyada en Robert Remak, cuyo trabajo llegó a publicar como propio, y expresada en un lema que era de Raspail. En 1858 publicó «Patología celular». Sostuvo que el cáncer nace de células normales."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores le atribuyen la paternidad de la idea de metástasis, que en su opinión jamás se ha probado."
+      }
+     ]
+    },
+    {
+     "titulo": "Ciudad y política",
+     "cuando": "1859 – 1893",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Concejal de Berlín desde 1859, impulsó el agua corriente y el alcantarillado. Diputado prusiano y jefe del partido Progresista, se enfrentó a Bismarck, que en 1865 lo retó a un duelo que él rechazó, pero lo apoyó en el Kulturkampf contra la influencia de la Iglesia católica. Fue diputado del Reichstag de 1880 a 1893 y fundó sociedades de antropología y arqueología."
+      }
+     ]
+    },
+    {
+     "titulo": "Sus rechazos",
+     "cuando": "1870 – 1902",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "No aceptó la teoría de los gérmenes ni la desinfección que proponía Semmelweis, fue muy crítico con Darwin y se opuso a que Haeckel llevara la evolución a la escuela. Murió el 5 de septiembre de 1902."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La metástasis está documentada, como recoge la versión oficial de la ficha. Y no fue idea de Virchow: él creía que el cáncer se extendía por un líquido; la metástasis la describió Karl Thiersch en la década de 1860."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -184216,6 +184327,11 @@ window.CRONO = {
       "titulo": "«Thomas Henry Huxley», Encyclopaedia Britannica",
       "url": "https://www.britannica.com/biography/Thomas-Henry-Huxley",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (en): Thomas Henry Huxley",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Henry_Huxley",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -184231,6 +184347,65 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Aprendizaje",
+     "cuando": "1825 – 1846",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Thomas Henry Huxley nació en Ealing el 4 de mayo de 1825, el penúltimo de ocho hermanos. Desde los trece años fue aprendiz de médicos, uno de ellos en un barrio pobre de Londres, y entró becado en el hospital de Charing Cross."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores lo presentan como biólogo y filósofo, médico a los 20 años por la Universidad de Londres, con medalla de oro en fisiología y anatomía."
+      }
+     ]
+    },
+    {
+     "titulo": "El Rattlesnake",
+     "cuando": "1846 – 1854",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Endeudado, entró en la Marina y embarcó como ayudante de cirujano y naturalista en el Rattlesnake, rumbo a Australia y Nueva Guinea. Sus estudios de animales marinos le valieron ser elegido miembro de la Royal Society al volver y la Medalla Real. Aun así se quejaba de que la ciencia daba elogios pero no dinero."
+      }
+     ]
+    },
+    {
+     "titulo": "Defensor de Darwin",
+     "cuando": "1854 – 1864",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue catedrático de historia natural en la Escuela de Minas durante 31 años. Reseñó favorablemente «El origen de las especies» en The Times y en 1860, en Oxford, replicó al obispo Wilberforce; algunos historiadores creen que parte del relato de ese debate es posterior. Tuvo reservas sobre la selección natural. En 1864 fundó el X Club."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el éxito de «El origen de las especies» se debe en buena parte a su amistad con Darwin."
+      }
+     ]
+    },
+    {
+     "titulo": "Hombre público",
+     "cuando": "1869 – 1895",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Acuñó «agnóstico» en 1869. Formó parte de ocho comisiones reales y de la junta escolar de Londres, donde defendió un plan de estudios amplio que incluía la lectura de la Biblia. Presidió la Royal Society (1883–1885) y fue nombrado consejero privado en 1892. Murió en Eastbourne el 29 de junio de 1895; Julian y Aldous Huxley fueron sus nietos."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La medalla de oro a los veinte años consta, pero era del primer examen: no hizo el segundo y no obtuvo el título universitario. Que su apoyo ayudó a difundir la obra consta; cuánto del éxito se debe a la amistad no se puede medir."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -185299,6 +185474,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Víctor Manuel II de Italia",
       "url": "https://es.wikipedia.org/wiki/V%C3%ADctor_Manuel_II_de_Italia",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): Victor Emmanuel II",
+      "url": "https://en.wikipedia.org/wiki/Victor_Emmanuel_II",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -185324,24 +185504,61 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Último rey de Cerdeña (desde 1849) y primero de Italia (1861-1878), de la casa de Saboya, nacido en Turín en 1820."
+     "titulo": "Heredero",
+     "cuando": "1820 – 1849",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Víctor Manuel nació en Turín el 14 de marzo de 1820, hijo mayor de Carlos Alberto, de la casa de Saboya. Se casó en 1842 con Adelaida de Austria y combatió en la primera guerra de independencia. En 1849, tras la derrota de Novara frente a Austria, su padre abdicó y él subió al trono de Cerdeña."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Subió al trono tras la derrota y abdicación de su padre, Carlos Alberto. Con Cavour llevó a cabo la unificación entre 1859 y 1870; conservó el ordinal II, lo que molestó en el sur. Buscó reformar la economía y los impuestos. Tras la toma de Roma fue excomulgado y Pío IX no reconoció el Estado; la cuestión romana duró hasta 1929."
+     "titulo": "Con Cavour",
+     "cuando": "1849 – 1859",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Afianzó su poder reprimiendo a la izquierda republicana. En 1852 nombró primer ministro a Cavour, que aplicó un programa liberal y anticlerical, y en 1855 el reino entró en la guerra de Crimea junto a Francia y Gran Bretaña para ganarse aliados."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, Garibaldi dejó a Mazzini al optar por una corona constitucional encabezada por el rey piamontés, y en 1870 nació el régimen parlamentario italiano."
+     "titulo": "La unificación",
+     "cuando": "1859 – 1861",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La guerra de 1859 con Francia contra Austria dio Lombardía; en 1860 se sumaron por plebiscito Toscana, Módena, Parma y Romaña. Apoyó la expedición de los Mil de Garibaldi, lo frenó cuando quiso atacar Roma y recibió de él el sur. El 17 de marzo de 1861 el Parlamento lo proclamó rey de Italia; conservó el ordinal segundo, lo que se vio como una anexión piamontesa."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que Garibaldi se separó de Mazzini cuando optó por una corona constitucional encabezada por el soberano piamontés."
+      }
+     ]
+    },
+    {
+     "titulo": "Venecia y Roma",
+     "cuando": "1866 – 1878",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1866, aliado con Prusia, obtuvo el Véneto. En 1870, retiradas las tropas francesas por la guerra con Prusia, entró en Roma, que pasó a ser capital. Excomulgado, la pena se le levantó poco antes de morir en Roma, el 9 de enero de 1878."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien fecha en 1870 el nacimiento del régimen parlamentario italiano, tras la victoria del ejército saboyano con Garibaldi a su lado."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La alianza de Garibaldi con la monarquía consta. En lo leído ya había Parlamento en el reino sardo en 1849, antes de la fecha de 1870 que da el autor."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La alianza de Garibaldi con la monarquía consta. En cambio, ya había Cámara de Diputados en el reino de Cerdeña en 1849 y Parlamento italiano en 1861, así que 1870 no vale como nacimiento del régimen parlamentario."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
