@@ -66790,6 +66790,16 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerras del Opio",
       "url": "https://es.wikipedia.org/wiki/Guerras_del_Opio",
       "consultado": "2026-11-22"
+     },
+     {
+      "titulo": "Wikipedia (en): First Opium War",
+      "url": "https://en.wikipedia.org/wiki/First_Opium_War",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Second Opium War",
+      "url": "https://en.wikipedia.org/wiki/Second_Opium_War",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -66798,24 +66808,57 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "El comercio y el déficit de plata",
-     "nivel": "hecho",
-     "texto": "Las guerras del Opio (o anglo-chinas) fueron dos conflictos del siglo XIX entre China y el Reino Unido, el segundo con la participación de Francia: el primero entre 1839 y 1842 y el segundo de 1856 a 1860. Sus causas fueron los intereses comerciales del contrabando británico de opio y los esfuerzos del gobierno chino por imponer sus leyes a ese comercio. El comercio marítimo directo entre Europa y China empezó en el siglo XVI tras las colonias portuguesas de Goa y Macao, y se aceleró con la conquista española de Filipinas, de modo que el Galeón de Manila llegó a llevar más plata a China que la Ruta de la Seda. China limitó el contacto: solo permitió el comercio por Cantón y con monopolios y trámites rígidos. Como en Gran Bretaña había mucha demanda de té, seda y porcelana y en China poca de mercancías británicas, Londres tenía un gran déficit y pagaba con plata. Para compensarlo empezó en el siglo XVIII a exportar opio de la India británica a China, ilegalmente, y la fuente cita que el modelo ya lo había aplicado la Compañía Neerlandesa de las Indias Orientales. El emperador Daoguang prohibió la venta y el consumo en 1829 por el gran número de adictos."
+     "titulo": "Comercio y plata",
+     "cuando": "siglo XVI – 1830",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "China solo admitía a los británicos por Cantón y a través de un grupo de mercaderes autorizados. Gran Bretaña compraba té, seda y porcelana y lo pagaba en plata. La Compañía de las Indias Orientales cultivaba opio en Bengala y lo colocaba en China pese a la prohibición: hacia 1831 entraban cerca de 20.000 cajas al año."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores presentan las dos guerras como la lucha por dominar el tráfico de opio ligado a la East India Company."
+      }
+     ]
     },
     {
-     "titulo": "El auge del opio",
-     "nivel": "hecho",
-     "texto": "El opio se producía en China desde el siglo XV; se mezclaba con tabaco en un proceso inventado por los españoles, dominado por los neerlandeses en el siglo XVII y generalizado por los británicos en el XVIII. Los británicos lo produjeron a escala desde mediados del XVIII en la India, con un método que aprendieron de los mogoles, y tras invadir Bengala en 1764 vieron ganancias próximas al 400 %. Las exportaciones pasaron de unas 15 toneladas en 1730 a 75 en 1773, en más de 2.000 cajas de 70 kg. La fuente describe un comercio triangular: el opio de la India, Persia y el Imperio otomano iba a China, con él se pagaban porcelana, seda y té, que se vendían en el Reino Unido y en la costa este de Estados Unidos, y con los beneficios se compraba más opio. Según la fuente, en 1865 se creó el banco HSBC para administrar las ganancias del tráfico de opio (afirmación que no he contrastado). El emperador mandó a Lin Zexu combatir el tráfico: este atajó la corrupción de los funcionarios, hizo destruir más de 20.000 cajas de opio y escribió a la reina Victoria pidiendo que respetara las reglas del comercio internacional y no comerciara con sustancias tóxicas (la fuente da 1830 para estos hechos, pero los episodios que cita son de 1839)."
+     "titulo": "Fin del monopolio",
+     "cuando": "1833 – 1838",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Compañía perdió su monopolio y entraron comerciantes privados; la casa Jardine apoyó a los reformistas que lo consiguieron. En 1838 se vendían unas 1.400 toneladas de opio al año. En la corte china se discutió legalizarlo y gravarlo, y se impuso la prohibición."
+      }
+     ]
     },
     {
-     "titulo": "La escalada y las consecuencias",
-     "nivel": "hecho",
-     "texto": "El gobierno británico acusó a China de destruir mercancías británicas, y se sucedieron incidentes: el 7 de julio de 1839 marineros británicos y estadounidenses causaron altercados en Kowloon, y el 15 de agosto los chinos cortaron los víveres a los británicos; en noviembre dos barcos británicos llegaron a Cantón y hubo un enfrentamiento, que fue el primer episodio bélico, con Charles Elliot al mando del bloqueo. La derrota china en las dos guerras forzó al gobierno a tolerar el comercio de opio. Los británicos impusieron los «Tratados Desiguales», que abrieron varios puertos al comercio exterior y cedieron Hong Kong (Tratado de Nankín); Portugal siguió forzando condiciones y ampliando Macao. Según la fuente, esto contribuyó a la rebelión Taiping, a la de los Bóxers y a la caída de la dinastía Qing en 1912, y se consideran la primera guerra de drogas."
+     "titulo": "La primera guerra",
+     "cuando": "1839 – 1842",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El comisionado Lin Zexu obligó a los comerciantes a entregar el opio y lo destruyó en junio de 1839. El gobierno británico respaldó sus reclamaciones de indemnización y en 1840 envió una expedición. El Tratado de Nankín (1842) impuso una indemnización, abrió cinco puertos, concedió extraterritorialidad y cedió Hong Kong: el primero de los «tratados desiguales»."
+      }
+     ]
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Esta ficha tiene un autor registrado (sus tesis están arriba, con su versión oficial al lado); la sección «En detalle» solo recoge la versión de la fuente abierta. La fuente es un artículo breve de una enciclopedia abierta, con una marca «cita requerida» y con errores de fechas internos, como el 1830 para sucesos de 1839. No cuenta las campañas militares ni el contenido de los tratados con detalle. Siguiendo la regla de seguir el dinero y el poder, queda abierto el papel exacto de la Compañía de las Indias, de casas comerciales como Jardine Matheson y de los banqueros que financiaron el comercio, y la parte que tuvieron los comerciantes estadounidenses. No consta aquí y queda como tema abierto, no como dato."
+     "titulo": "La segunda guerra",
+     "cuando": "1856 – 1860",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gran Bretaña quería abrir toda China a sus compañías y legalizar el opio. El apresamiento del barco Arrow en 1856 sirvió de detonante y Francia se sumó tras la ejecución de un misionero. Los tratados de Tianjin (1858) y la Convención de Pekín (1860) abrieron más puertos y forzaron la legalización del opio. China cedió además grandes territorios a Rusia."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El peso del opio en las dos guerras consta, junto con el comercio libre y el trato diplomático. Queda por seguir quién financiaba el tráfico y cuánto ganaron las casas privadas y los comerciantes de otros países."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -116564,7 +116607,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Cell theory",
       "url": "https://en.wikipedia.org/wiki/Cell_theory",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Marcello Malpighi",
@@ -116575,6 +116618,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Marcello Malpighi",
       "url": "https://en.wikipedia.org/wiki/Marcello_Malpighi",
       "consultado": "2026-11-26"
+     },
+     {
+      "titulo": "Wikipedia (es): Teoría celular",
+      "url": "https://es.wikipedia.org/wiki/Teoría_celular",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -116592,44 +116640,71 @@ window.CRONO = {
    "citas": [],
    "detalle": [
     {
-     "titulo": "Ver la célula: el microscopio",
-     "nivel": "hecho",
-     "texto": "Los microscopios compuestos aparecen en Europa hacia 1620. En «Micrographia» (1665), Robert Hooke describió en láminas de corcho una multitud de poros que llamó células, del latín «cella», cuarto pequeño. Lo que veía eran las paredes vacías del tejido vegetal, y no las creyó vivas.\n\nAnton van Leeuwenhoek, con lentes de una sola pieza que él mismo tallaba y que llegaban a unos 270 aumentos, vio seres que se movían, los «animálculos», entre ellos bacterias; en una carta a la Royal Society de 1676 sostuvo que, al moverse, estaban vivos."
+     "titulo": "Ver la célula",
+     "cuando": "1665 – 1831",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En «Micrographia» (1665) Robert Hooke describió en el corcho unos poros que llamó células, y Leeuwenhoek vio con lentes propias seres que se movían, que en 1676 declaró vivos. Los tejidos animales, más frágiles, se estudiaron después. En 1804 Rudolphi y Link probaron que cada célula tiene su pared, y Dutrochet la llamó elemento fundamental de la organización."
+      }
+     ]
     },
     {
-     "titulo": "De la pared a la unidad viva",
-     "nivel": "hecho",
-     "texto": "Los tejidos animales, más frágiles, se estudiaron más tarde. A finales del siglo XVIII Xavier Bichat definió el tejido. En 1804 Karl Rudolphi y J. H. F. Link fueron premiados en Gotinga por demostrar que cada célula tiene su propia pared, frente a la idea de que las compartían. Henri Dutrochet llamó a la célula elemento fundamental de la organización y unidad fisiológica, y en 1831 Robert Brown describió el núcleo."
-    },
-    {
-     "titulo": "Schleiden y Schwann (1838-1839)",
-     "nivel": "hecho",
-     "texto": "El botánico Matthias Schleiden propuso que todas las partes de las plantas están hechas de células, y el fisiólogo Theodor Schwann extendió la idea a los animales en 1839. De ahí salieron dos principios: todo organismo se compone de una o más células y la célula es su unidad básica.\n\nNo todo lo que dijeron se sostuvo. Schleiden creía que las células nacían por una especie de cristalización, dentro o fuera de otras, y presentó como propia una idea que Barthélemy Dumortier había expuesto años antes. Esa formación libre fue refutada en los años 1850 por Robert Remak, Rudolf Virchow y Albert Kölliker."
+     "titulo": "Schleiden y Schwann",
+     "cuando": "1838 – 1839",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Schleiden, para las plantas, y Schwann, para los animales, propusieron que todo organismo se compone de células y que la célula es la unidad básica. Schleiden creía además que las células nacían por una especie de cristalización."
+      }
+     ]
     },
     {
      "titulo": "Toda célula procede de otra",
-     "nivel": "hecho",
-     "texto": "Remak publicó en 1852 observaciones sobre la división celular y sostuvo que las células nuevas salen de la bipartición de otras. En 1855 Virchow añadió el tercer principio y lo popularizó con el aforismo «omnis cellula e cellula», que la versión española atribuye en origen a François-Vincent Raspail. Se ha sugerido que Virchow plagió a Remak.\n\nCon ello terminaron las especulaciones sobre una sustancia informe de la que nacerían las células, y la continuidad entre células llevó a August Weismann a la idea de línea germinal."
+     "cuando": "1852 – 1858",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Aquella formación libre fue refutada en los años 1850 por Remak, Virchow y Kölliker. Remak publicó en 1852 sus observaciones sobre la división, apoyado en Dumortier, y en 1855 Virchow popularizó el lema «omnis cellula e cellula», que venía de Raspail. Se ha sugerido que Virchow plagió a Remak."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores oponen a Schwann, Henle y Virchow la observación de Béchamp de que la célula cambiaba, que este atribuía a la microzima, y sostienen que la idea de metástasis que atribuyen a Virchow jamás se ha probado."
+      }
+     ]
     },
     {
-     "titulo": "La aceptación",
-     "nivel": "hecho",
-     "texto": "La teoría se debatió durante el siglo XIX. El artículo español atribuye su aceptación definitiva a los experimentos de Pasteur sobre la multiplicación de microorganismos de una sola célula. Santiago Ramón y Cajal la extendió al tejido nervioso, el último que faltaba, con la doctrina de la neurona, apoyándose en las tinciones de plata de Camillo Golgi; ambos recibieron el Nobel en 1906."
+     "titulo": "Aceptación",
+     "cuando": "1858 – 1906",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La teoría se discutió durante el siglo; los experimentos de Pasteur con microorganismos de una célula ayudaron a su aceptación definitiva. Cajal, con las tinciones de Golgi, la extendió al tejido nervioso, y ambos recibieron el Nobel en 1906."
+      }
+     ]
     },
     {
-     "titulo": "La teoría hoy y sus bordes",
-     "nivel": "hecho",
-     "texto": "La versión moderna añade que las células nacen por división, que en ellas ocurren las funciones vitales y el flujo de energía y que contienen el material genético. El principal límite discutido son los virus: quienes los consideran seres vivos no aceptan que todo lo vivo esté hecho de células.\n\nSobre cómo funciona la célula por dentro hubo otra disputa, entre quienes atribuían sus propiedades a la membrana y quienes las atribuían al protoplasma. La teoría de la membrana, con sus bombas de iones, la acepta la gran mayoría de los fisiólogos; una minoría, asociada sobre todo a Gilbert Ling (1962), queda fuera de la corriente principal."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Artur Sala, mientras Schwann, Henle y Virchow levantaban la teoría celular, Béchamp observaba que la célula cambiaba y atribuía el cambio a la microzima. Atribuye a Virchow la idea de metástasis, que en su opinión jamás se ha probado, y sostiene que la teoría celular actual hay que descartarla porque hace 130 o 140 años se sabía más sobre la célula que ahora."
+     "titulo": "Hoy",
+     "cuando": "siglo XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La versión moderna añade que las células nacen por división y contienen el material genético. Se discuten sus bordes, como los virus. Sobre el funcionamiento interno venció la teoría de la membrana con sus bombas de iones; una minoría, con Gilbert Ling desde 1962, mantiene otra."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la teoría celular actual debe descartarse porque hace 130 o 140 años se sabía más sobre la célula que ahora."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La historia leída muestra que la teoría se corrigió por dentro (la formación libre de células cayó en veinte años), lo que no equivale a que haya que descartarla. Para valorar la afirmación de que antes se sabía más habría que concretar qué observación de entonces se ha perdido.\n\nQueda por documentar la prioridad entre Remak y Virchow con sus textos y quién financiaba los laboratorios y las cátedras alemanas de la época. Es una hipótesis de trabajo de Nexus, no un dato."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La teoría se corrigió por dentro, lo que no equivale a que haya que descartarla. Para valorar que antes se sabía más habría que concretar qué observación se ha perdido. La metástasis está documentada, como recoge la versión oficial."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -124084,7 +124159,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Fordham University",
       "url": "https://en.wikipedia.org/wiki/Fordham_University",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "«Fordham: A Story of Transformation», Fordham University",
@@ -124118,9 +124193,57 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Quién estudió aquí",
-     "nivel": "hecho",
-     "texto": "Colin Powell, secretario de Estado (fallecido).\n\nJack Keane, general del Ejército de EE. UU.\n\nChester Nimitz, almirante (fallecido).\n\nVince Lombardi, entrenador de fútbol americano (fallecido)."
+     "titulo": "Fundación",
+     "cuando": "1839 – 1846",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El obispo coadjutor de Nueva York, John Hughes, irlandés, compró en 1839 la finca de Rose Hill, en Fordham, y en 1841 abrió allí el colegio de San Juan, con seis alumnos, junto a un seminario. Los primeros profesores eran sacerdotes seculares y laicos."
+      }
+     ]
+    },
+    {
+     "titulo": "Los jesuitas",
+     "cuando": "1846 – 1907",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1846 el colegio obtuvo su carta estatal, llegaron los jesuitas y Hughes se lo vendió por 40.000 dólares. Desde entonces y hasta 2022 todos sus presidentes fueron jesuitas. En 1907 pasó a llamarse Universidad Fordham."
+      }
+     ]
+    },
+    {
+     "titulo": "Junta laica",
+     "cuando": "1969",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1969 la junta rectora pasó a tener mayoría de no clérigos y la universidad quedó como institución independiente de la Iglesia, sin dejar de definirse como jesuita y católica."
+      }
+     ]
+    },
+    {
+     "titulo": "Antiguos alumnos",
+     "cuando": "siglos XX y XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Han pasado por sus aulas Donald Trump, Geraldine Ferraro, el gobernador Andrew Cuomo, los directores de la CIA William Casey y John Brennan, el fiscal general John Mitchell y G. Gordon Liddy."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores la citan, junto con Georgetown, como cantera de políticos y ejecutivos."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que hayan estudiado allí personas con poder consta; una lista de nombres no prueba que la universidad o la orden dirijan sus carreras."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -142382,6 +142505,16 @@ window.CRONO = {
       "titulo": "Wikipedia: Edward Morley",
       "url": "https://es.wikipedia.org/wiki/Edward_Morley",
       "consultado": "2026-11-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Edward W. Morley",
+      "url": "https://en.wikipedia.org/wiki/Edward_W._Morley",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Michelson–Morley experiment",
+      "url": "https://en.wikipedia.org/wiki/Michelson–Morley_experiment",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -142397,6 +142530,51 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Teólogo y químico",
+     "cuando": "1838 – 1868",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Edward Morley nació en Newark el 29 de enero de 1838, hijo de un pastor, y creció en West Hartford; por su mala salud lo educó su padre en casa. Estudió en Williams College y después en el seminario teológico de Andover, y en 1868 fue llamado a predicar en una pequeña parroquia de Ohio. Casi a la vez obtuvo la cátedra de química del Western Reserve College."
+      }
+     ]
+    },
+    {
+     "titulo": "El experimento",
+     "cuando": "1885 – 1887",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1885 colaboró con Albert Michelson, que había hecho un primer intento poco preciso en 1881. En 1887 compararon la velocidad de la luz en direcciones perpendiculares para detectar el «viento del éter» y no hallaron diferencia apreciable. Fue la primera prueba fuerte contra las teorías del éter de su época y abrió el camino a la relatividad especial."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que el experimento descartó solo un éter estático y fijó la velocidad de la luz."
+      }
+     ]
+    },
+    {
+     "titulo": "El oxígeno",
+     "cuando": "1884 – 1895",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dedicó once años a medir con enorme precisión el peso atómico del oxígeno y en 1895 publicó su valor frente al hidrógeno. Siguió investigando con Dayton Miller sobre el éter y murió en Hartford el 24 de febrero de 1923."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La hipótesis que el experimento ponía a prueba era la de un éter quieto o arrastrado solo en parte; la de un arrastre completo era otra posibilidad distinta. En lo leído no consta que «fijara» la velocidad de la luz: no halló diferencia entre direcciones."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -148413,7 +148591,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Franz Brentano",
       "url": "https://en.wikipedia.org/wiki/Franz_Brentano",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -148425,6 +148603,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Familia y formación",
+     "cuando": "1838 – 1866",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Franz Brentano nació en Marienberg, junto al Rin, el 16 de enero de 1838, en una familia de escritores e intelectuales. Estudió filosofía en Múnich, Wurzburgo, Berlín y Münster, con especial interés por Aristóteles y la escolástica, y fue ordenado sacerdote católico."
+      }
+     ]
+    },
+    {
+     "titulo": "La ruptura con Roma",
+     "cuando": "1866 – 1873",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Empezó a enseñar en Wurzburgo, donde tuvo alumnos como Carl Stumpf y Anton Marty. Participó en el debate sobre la infalibilidad del papa y en 1873 dejó el sacerdocio a causa de su definición como dogma."
+      }
+     ]
+    },
+    {
+     "titulo": "Viena",
+     "cuando": "1874 – 1895",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1874 publicó «Psicología desde un punto de vista empírico», que devolvió a la filosofía el concepto escolástico de intencionalidad: todo acto mental se dirige a un objeto. Entre sus alumnos estuvieron Husserl, Freud, Masaryk, Meinong y Rudolf Steiner."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que aquel sacerdote y filósofo plantó la semilla de la psicología moderna."
+      }
+     ]
+    },
+    {
+     "titulo": "Herencia",
+     "cuando": "1895 – 1917",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Distinguió una psicología descriptiva, en primera persona, de otra genética, experimental. Su influencia llegó a la fenomenología y a varias escuelas de psicología y filosofía. Murió el 17 de marzo de 1917."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El magisterio sobre Freud y Husserl consta. Hablar de la semilla de la psicología moderna es una valoración: en la misma época había otras líneas, como la psicología experimental."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
