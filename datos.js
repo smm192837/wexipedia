@@ -71708,6 +71708,16 @@ window.CRONO = {
       "titulo": "Banco de la República (Colombia): repositorio, deuda externa de la Gran Colombia",
       "url": "https://repositorio.banrep.gov.co/bitstreams/163fd2c9-6959-415e-9a37-abfe8d7e87de/download",
       "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (en): Spanish American wars of independence",
+      "url": "https://en.wikipedia.org/wiki/Spanish_American_wars_of_independence",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Maitland Plan",
+      "url": "https://en.wikipedia.org/wiki/Maitland_Plan",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -71734,19 +71744,79 @@ window.CRONO = {
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "El vacío de poder",
-     "nivel": "hecho",
-     "texto": "En 1808 Napoleón forzó las abdicaciones de Bayona y puso en el trono a su hermano José; en España y en América se consideró ilegítimo."
+     "titulo": "Antecedentes",
+     "cuando": "1767 – 1807",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las reformas borbónicas apartaron a los criollos de los altos cargos y trataron los reinos americanos como colonias. La Corona expulsó a los jesuitas en 1767, lo que envió al exilio a muchos criollos de la orden, y en 1804 exigió a la Iglesia deudas que arruinaban a los hacendados. A ello se sumaron las ideas de la Ilustración y el ejemplo de Haití."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que los jesuitas habían educado a la clase criolla en ideas ilustradas y que, expulsada la orden, sus alumnos pasaron a las logias, que acabaron rompiendo los virreinatos."
+      }
+     ]
     },
     {
-     "titulo": "1814 y 1820",
-     "nivel": "hecho",
-     "texto": "Fernando VII recuperó el trono y reprimió a los liberales, pero no venció a los revolucionarios americanos, que tuvieron apoyo británico. En 1820 se pronunció Riego en Cádiz."
+     "titulo": "El plan británico",
+     "cuando": "1800 – 1807",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El general británico Thomas Maitland trazó en 1800 un plan para desmembrar la América española: tomar Buenos Aires, cruzar los Andes, liberar Chile y pasar al Perú. Gran Bretaña atacó Buenos Aires y Montevideo en 1806 y 1807 y fracasó. Francisco de Miranda había llevado antes a Londres sus proyectos de independencia."
+      }
+     ]
     },
     {
-     "titulo": "Los dirigentes",
-     "nivel": "hecho",
-     "texto": "Destacaron Hidalgo, Morelos, Bolívar y San Martín. A mediados de la década de 1820 casi toda la región era independiente, con gran inestabilidad."
+     "titulo": "Vacío de poder y juntas",
+     "cuando": "1808 – 1814",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Napoleón forzó la abdicación de los Borbones en 1808 y puso en el trono a su hermano José. Al no haber rey legítimo se formaron juntas en España y en América; muchas juraban fidelidad a Fernando VII y pocas declararon pronto la independencia. Hidalgo encabezó en México una revuelta campesina. Fueron también guerras civiles: en los ejércitos realistas los europeos eran una décima parte."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura añade que Hidalgo, Morelos y, antes, Túpac Amaru II pedían justicia y no separarse de España."
+      }
+     ]
+    },
+    {
+     "titulo": "Guerra y ayuda británica",
+     "cuando": "1814 – 1825",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fernando VII volvió en 1814 y quiso imponerse por las armas. En 1820 Riego se sublevó con las tropas que iban a embarcar, y los refuerzos no llegaron. San Martín cruzó los Andes, Bolívar liberó Nueva Granada y la batalla de Ayacucho (1824) decidió la guerra.\n\nGran Bretaña quería acceder a esos mercados sin romper con España y ayudó de forma encubierta: hasta unos 10.000 hombres de las islas combatieron allí, con legiones de veteranos y marinos como Cochrane, además de dinero y material. Según historiadores argentinos, San Martín conoció el plan Maitland en Londres a través de la logia Lautaro y lo siguió."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Los mismos autores resumen el papel británico en dinero, armas y barcos, señalan los préstamos de la City de 1822-1825 y ven en el plan Maitland el guion de la operación."
+      }
+     ]
+    },
+    {
+     "titulo": "Seguir el dinero y después",
+     "cuando": "1825 – 1836",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Londres reconoció a México, la Gran Colombia y el Río de la Plata en 1825; Estados Unidos había empezado en 1822. Los nuevos Estados, arruinados por la guerra, pidieron préstamos en Europa que los endeudaron. España renunció a la soberanía sobre la América continental en 1836."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien prolonga la historia hasta hoy: los jesuitas, que habrían formado a los criollos de la independencia, forman en universidades como Georgetown, Fordham o Boston College a la élite dirigente."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La ayuda británica y el endeudamiento constan. Que los jesuitas dirigieran el proceso a través de sus alumnos y de las logias no aparece en lo leído, que explica las guerras por varias causas. Que San Martín siguiera el plan Maitland lo sostienen algunos historiadores."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -110632,7 +110702,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Pope Pius VII",
       "url": "https://en.wikipedia.org/wiki/Pope_Pius_VII",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Britannica: Pius VII",
@@ -110643,6 +110713,16 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Pío VII",
       "url": "https://es.wikipedia.org/wiki/P%C3%ADo_VII",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (es): Pío VII",
+      "url": "https://es.wikipedia.org/wiki/Pío_VII",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Suppression of the Society of Jesus",
+      "url": "https://en.wikipedia.org/wiki/Suppression_of_the_Society_of_Jesus",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -110661,33 +110741,60 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Francia ocupó Roma el 2 de febrero de 1808. Anexionados los Estados Pontificios, Pío VII excomulgó el 10 de junio de 1809 a los usurpadores con la bula Quum memoranda."
+     "cuando": "1798 – 1809",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1798 los franceses apresaron a Pío VI, que murió preso en Valence en 1799. Pío VII, elegido en 1800, firmó el concordato de 1801 y asistió a la coronación de Napoleón. La relación se rompió al exigir el emperador que los Estados Pontificios se sumaran a su bloqueo contra Gran Bretaña. Roma fue ocupada el 2 de febrero de 1808 y, anexionados sus Estados, el papa excomulgó a los usurpadores con la bula «Quum memoranda» (10 de junio de 1809)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores recuerdan la muerte en cautiverio de Pío VI como precedente del confinamiento de su sucesor."
+      }
+     ]
     },
     {
      "titulo": "La detención",
-     "nivel": "hecho",
-     "texto": "La noche del 5 de julio el general Radet, con un millar de hombres, entró en el Quirinal. El papa fue llevado por Florencia, Alessandria y Grenoble hasta Savona, donde rechazó el concilio convocado en París en 1811."
+     "cuando": "julio de 1809",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La noche del 5 de julio el general Radet entró en el Quirinal con un millar de hombres. El papa se negó a renunciar al poder temporal y a retirar la excomunión, y fue llevado por Florencia, Alessandria y Grenoble hasta Savona."
+      }
+     ]
     },
     {
-     "titulo": "Fontainebleau",
-     "nivel": "hecho",
-     "texto": "En 1812 Napoleón lo trasladó a Fontainebleau con el pretexto de que los británicos podían liberarlo. En enero de 1813 firmó un concordato que le obligaba a ceder el poder temporal y en marzo se retractó. Quedó libre en enero de 1814."
+     "titulo": "Savona y Fontainebleau",
+     "cuando": "1809 – 1814",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Savona rechazó el concilio convocado en París en 1811. En 1812 Napoleón lo trasladó a Fontainebleau con el pretexto de que los británicos podían liberarlo. En enero de 1813 firmó un concordato que le hacía ceder el poder temporal y en marzo se retractó. Napoleón, ya casi vencido, lo liberó en enero de 1814."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el poder",
-     "nivel": "hecho",
-     "texto": "Estaban en juego los Estados Pontificios, el poder temporal y el control sobre los obispos."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra recuerda la muerte de Pío VI en cautiverio y el confinamiento de Pío VII, y dice que los jesuitas pactaron su ayuda a cambio de ser restablecidos."
+     "titulo": "El regreso y los jesuitas",
+     "cuando": "1814",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entró en Roma el 24 de mayo de 1814, recibido como un héroe. El 31 de julio restauró en todo el mundo la Compañía de Jesús con la bula «Sollicitudo omnium ecclesiarum». El primer paso lo había dado en 1801, al aprobar su existencia en Rusia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que los jesuitas pactaron su ayuda al papado a cambio de ser restablecidos."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El cautiverio consta. El pacto con los jesuitas no aparece en los pasajes leídos."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Constan el cautiverio y la restauración de la orden dos meses después del regreso. El pacto no aparece en lo leído: las fuentes hablan de muchas peticiones de restauración y de un proceso iniciado antes del cautiverio."
+      }
+     ]
     }
    ],
    "naturaleza": "logias",
@@ -129630,6 +129737,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Albert Pike",
       "url": "https://es.wikipedia.org/wiki/Albert_Pike",
       "consultado": "2026-11-02"
+     },
+     {
+      "titulo": "Wikipedia (en): Albert Pike",
+      "url": "https://en.wikipedia.org/wiki/Albert_Pike",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -129655,23 +129767,66 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Abogado, militar, escritor y masón estadounidense (Boston, 1809 – Washington, 1891). Sin recursos para ir a Harvard, fue maestro autodidacta."
+     "cuando": "1809 – 1847",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Albert Pike nació en Boston el 29 de diciembre de 1809. Aprobó el ingreso en Harvard pero no pudo pagarlo, estudió por su cuenta y fue maestro. En 1831 marchó al oeste y se asentó en Arkansas, donde fue periodista, dueño de un periódico y abogado. Mandó una compañía en la guerra con México."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Marchó al oeste en 1831, se instaló en Arkansas, donde fue periodista, dueño de un periódico y abogado; combatió en la guerra de México y fue oficial confederado. Desde 1859 hasta su muerte fue Soberano Gran Comendador del Rito Escocés para la jurisdicción sur. En 1871 publicó Morals and Dogma, referencia sobre el simbolismo masónico, usada también por sus críticos."
+     "titulo": "Política y masonería",
+     "cuando": "1850 – 1861",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entró en una logia en 1850, recibió el grado 33 en 1857 y desde 1859 hasta su muerte fue Soberano Gran Comendador del Rito Escocés para la jurisdicción sur. Se unió al partido Know Nothing, anticatólico y nativista, y defendió la esclavitud; en 1858 firmó una circular que pedía expulsar de Arkansas a los negros libres."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, el águila bicéfala está en la portada de esa obra y en la joya de su foto de grado 33, y aparece en películas; los pilares gemelos que describe serían un portal a los misterios, que el autor enlaza con las torres gemelas."
+     "titulo": "Guerra de Secesión y después",
+     "cuando": "1861 – 1868",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue enviado confederado ante las naciones indias y general de brigada; dimitió en 1862 tras chocar con sus superiores y estuvo arrestado. Tras la guerra se opuso al voto negro. Sobre el Ku Klux Klan hay desacuerdo: varios autores antiguos le atribuyen un cargo en él y su biógrafo Walter Lee Brown no halla prueba fiable de que ingresara."
+      }
+     ]
+    },
+    {
+     "titulo": "Moral y dogma",
+     "cuando": "1871",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Publicó «Morals and Dogma», sobre los grados del Rito Escocés, obra que ayudó a crecer a la orden."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores señalan que el águila bicéfala está en la portada del libro y en la joya de grado 33 que Pike luce en su retrato, y la siguen en el cine. También leen los pilares gemelos de la obra como un portal a los misterios, que relacionan con las Torres Gemelas."
+      }
+     ]
+    },
+    {
+     "titulo": "Muerte y memoria",
+     "cuando": "1891 – 2020",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Murió en Washington el 2 de abril de 1891 en la sede del Consejo Supremo. Su estatua en la capital, única al aire libre de un militar confederado en la ciudad, fue derribada en 2020."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La obra y su cargo constan. La relación con películas o con las torres gemelas es lectura del autor.\n\nAviso: las cartas entre Pike y Mazzini que circulan son apócrifas; la Biblioteca Británica desmintió tenerlas."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Constan la obra y el cargo. La relación con películas o con las Torres Gemelas es una interpretación, y la frase sobre el portal no se ha localizado en una edición abierta. Las cartas entre Pike y Mazzini que circulan se dieron por apócrifas en una revisión anterior de esta ficha; hoy no se ha vuelto a comprobar."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -150296,7 +150451,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Giuseppe Garibaldi",
       "url": "https://es.wikipedia.org/wiki/Giuseppe_Garibaldi",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Giuseppe Garibaldi",
+      "url": "https://en.wikipedia.org/wiki/Giuseppe_Garibaldi",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -150322,24 +150482,61 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Militar y político italiano (Niza, 1807 – Caprera, 1882), de padres ligures, llamado héroe de dos mundos."
+     "titulo": "Marino y conspirador",
+     "cuando": "1807 – 1834",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Giuseppe Garibaldi nació en Niza el 4 de julio de 1807, de padres ligures. Fue marino mercante y en 1833 entró en la Joven Italia de Mazzini. Tras participar en un levantamiento en el Piamonte fue condenado a muerte y huyó a Sudamérica."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Seguidor de Mazzini, fue condenado a muerte tras una revuelta en Piamonte y pasó catorce años en Sudamérica, donde luchó en Brasil y Uruguay y formó los Camisas Rojas. Volvió en 1848, fue general de la República Romana (1849), combatió en 1859 y dirigió la conquista del sur en 1860. Rompió con Mazzini y se alió con Cavour y la monarquía sarda."
+     "titulo": "Sudamérica y la masonería",
+     "cuando": "1835 – 1848",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Luchó en la revolución de Rio Grande contra el Imperio de Brasil y en Uruguay, con los colorados, bando que tenía apoyo francés y británico. Allí presidió la filial americana de la Joven Italia.\n\nIngresó en la masonería en Montevideo. Las fuentes no lo cuentan igual: una sitúa la iniciación en 1844 en la logia Asilo de la Virtud, irregular y no reconocida por las grandes obediencias; otra dice que perteneció a ella y que en agosto de 1844 fue iniciado en Les Amis de la Patrie, del Gran Oriente francés. Fue masón activo y llegó a gran maestre del Gran Oriente de Italia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores subrayan que no era masón cuando empezó: se habría iniciado en Iberoamérica, mientras dirigía a los exiliados de la Joven Italia."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, no era masón al principio y se inició en Iberoamérica en la logia «Asilo de Vertut», donde dirigía a los exiliados de la Joven Italia; después se distanció de Mazzini por la monarquía de Saboya."
+     "titulo": "De la República Romana a los Mil",
+     "cuando": "1848 – 1861",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Volvió a Italia en 1848 y defendió la República Romana (1849) hasta que entraron los franceses. Vivió después como marino, con paso por Nueva York, donde frecuentó logias. En 1859 mandó a los Cazadores de los Alpes y en 1860 conquistó Sicilia y Nápoles; en Palermo un almirante británico facilitó la tregua. Rompió con Mazzini, se alió con Cavour y la monarquía de Saboya y subordinó su ideal republicano a la unidad."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura explica su distancia de Mazzini por su apuesta, tras las derrotas, por una monarquía parlamentaria con Víctor Manuel."
+      }
+     ]
+    },
+    {
+     "titulo": "Los últimos combates",
+     "cuando": "1862 – 1882",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Intentó tomar Roma y fue preso en Aspromonte (1862). En 1864 lo aclamaron en Londres y se reunió con el primer ministro, Palmerston. Combatió contra Austria en 1866, apoyó la Comuna de París, fue diputado en Francia e Italia y fue hombre de la izquierda anticlerical. Murió en Caprera el 2 de junio de 1882."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La iniciación masónica en Sudamérica consta (logia Asilo di Vertud y, en Montevideo, Les Amis de la Patrie, donde fue iniciado en agosto de 1844), igual que la ruptura con Mazzini."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Constan su paso por la Joven Italia, su militancia masónica y la ruptura con Mazzini. En qué logia se inició depende de la fuente. El apoyo y la simpatía británicos aparecen en varios momentos; nada de lo leído muestra que actuara a las órdenes de Londres."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -162443,7 +162640,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Juan Donoso Cortés",
       "url": "https://es.wikipedia.org/wiki/Juan_Donoso_Cortés",
-      "consultado": "2026-12-19"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -162464,6 +162661,61 @@ window.CRONO = {
    "estado": "aprobado",
    "pais": [
     "espana"
+   ],
+   "detalle": [
+    {
+     "titulo": "Formación y liberalismo",
+     "cuando": "1809 – 1836",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Juan Donoso Cortés nació en Valle de la Serena (Badajoz) el 6 de mayo de 1809, de una familia de ricos hacendados. Estudió Derecho en Sevilla, enseñó en Cáceres y desde 1832 fue periodista político en Madrid, de línea liberal conservadora. En 1833 entró en la secretaría de Estado y en 1836 fue secretario del Consejo con Mendizábal."
+      }
+     ]
+    },
+    {
+     "titulo": "Moderado y hombre de la regente",
+     "cuando": "1837 – 1846",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue diputado desde 1837, hombre de confianza y agente de María Cristina en Francia, y participó en la reforma constitucional de Narváez de 1845. En 1846 recibió el marquesado de Valdegamas."
+      }
+     ]
+    },
+    {
+     "titulo": "Conversión y discurso sobre la dictadura",
+     "cuando": "1847 – 1849",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La muerte de su hermano y las revoluciones lo llevaron en 1847 a un catolicismo firme. El 4 de enero de 1849 pronunció en las Cortes su discurso sobre la dictadura: cuanto menor es el freno religioso interior, mayor la represión política; la elección ya no era entre libertad y dictadura, sino entre la dictadura del sable y la del puñal."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores destacan que recurre al ejemplo de la dictadura romana: la ley mientras sea posible y, si no basta, la dictadura para proteger la libertad."
+      }
+     ]
+    },
+    {
+     "titulo": "Obra y herencia",
+     "cuando": "1851 – 1853",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1851 publicó el «Ensayo sobre el catolicismo, el liberalismo y el socialismo»: temía que el liberalismo abriera paso al socialismo. Murió en París, donde era embajador, el 3 de mayo de 1853. Influyó en Menéndez y Pelayo, Vázquez de Mella, José Antonio Primo de Rivera y, sobre todo, en la teoría del estado de excepción de Carl Schmitt."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha abierto el texto del discurso, así que la formulación exacta de la frase sobre la legalidad y la dictadura sigue sin comprobar."
+      }
+     ]
+    }
    ],
    "vista": "politica"
   },
