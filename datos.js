@@ -20187,12 +20187,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Triple Alianza (1882)",
       "url": "https://es.wikipedia.org/wiki/Triple_Alianza_(1882)",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Triple Entente",
       "url": "https://es.wikipedia.org/wiki/Triple_Entente",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Triple Alliance (1882)",
@@ -20202,7 +20202,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Triple Entente",
       "url": "https://en.wikipedia.org/wiki/Triple_Entente",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -20216,29 +20216,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "La Triple Alianza",
-     "nivel": "hecho",
-     "texto": "Alemania y Austria-Hungría estaban aliadas desde 1879. Italia buscaba apoyo contra Francia, tras la toma francesa de Túnez en 1881, y su gobierno conservador simpatizaba con las dos monarquías. El tratado defensivo se firmó el 20 de mayo de 1882 y se renovó hasta expirar en 1915. Italia prometía neutralidad si estallaba una guerra entre Austria-Hungría y Rusia.\n\nItalia y Austria-Hungría nunca resolvieron su choque de intereses en los Balcanes y el Adriático."
+     "titulo": "Los orígenes de la Triple Alianza",
+     "cuando": "1879 – 1913",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la guerra franco-prusiana (1870-1871), Francia cedió Alsacia y Lorena al nuevo Imperio alemán y quedó recelosa de su potencia militar. El canciller Otto von Bismarck buscó aislarla diplomáticamente: primero con la Liga de los Tres Emperadores de 1873, con Rusia y Austria-Hungría, y luego con la Doble Alianza entre Alemania y Austria-Hungría, firmada en octubre de 1879. En mayo de 1882 se sumó Italia y nació la Triple Alianza.\n\nItalia quería apoyo frente a Francia, que ponía trabas a sus aspiraciones coloniales en Túnez y el Cuerno de África, y aspiraba a consolidarse como gran potencia europea; Bismarck la aceptó para que Francia tuviera un enemigo potencial en su costa mediterránea. Pero Italia y Austria-Hungría mantenían un contencioso por el Trentino, territorio austriaco con una numerosa minoría italiana, y los irredentistas italianos rechazaban aquella alianza. El tratado obligaba a las tres a apoyarse si una era atacada por Francia o Rusia; Alemania era la única con frontera con las dos. Se reafirmó varias veces hasta 1913. Los militares austrohúngaros desconfiaban de Italia y llegaron a planear una guerra preventiva contra ella; la campaña italiana en Libia de 1912 mostró la fragilidad del vínculo."
+      }
+     ]
     },
     {
-     "titulo": "La Triple Entente",
-     "nivel": "hecho",
-     "texto": "Se construyó por pasos: la alianza franco-rusa de 1894, después de que Alemania no renovara en 1890 su tratado con Rusia; la Entente cordiale franco-británica de 1904, sobre todo colonial; y el acuerdo anglo-ruso de 1907 sobre Persia, Afganistán y Tíbet. A diferencia de la Alianza, no era un pacto de defensa mutua, así que Londres conservaba libertad de acción.\n\nEntre los incentivos hubo dinero: Francia condicionó un préstamo a Japón en París a un acuerdo ruso-japonés y a garantías para Indochina."
+     "titulo": "La Triple Entente: acuerdos, no alianza",
+     "cuando": "1887 – 1907",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El bloque contrario se formó por pasos. La alianza franco-rusa de 1894 respondió al aislamiento de Rusia: Alemania no renovó en 1890 el tratado de Reaseguro firmado en 1887; la exclusión rusa del mercado financiero alemán en 1887 y la rivalidad con Austria-Hungría en los Balcanes empujaron a San Petersburgo hacia París. Rusia temía además que el Imperio Otomano, reorganizado y modernizado con ayuda británica, francesa y alemana, controlara los Dardanelos, por donde pasaban dos quintas partes de sus exportaciones. Francia buscaba un contrapeso a Alemania y recuperar Alsacia y Lorena.\n\nDespués vino la Entente Cordiale franco-británica de 1904, una serie de acuerdos sobre todo coloniales que pusieron fin al «espléndido aislamiento» británico ante la amenaza naval alemana; el acuerdo anglo-ruso de 1907 zanjó viejas rivalidades en Persia, Afganistán y el Tíbet. El conjunto se conoció como Triple Entente. A diferencia de la Triple Alianza, no era un pacto de defensa mutua: Londres conservaba libertad de acción, y el alto funcionario del Foreign Office Eyre Crowe escribió que la Entente no era una alianza, sino un marco de política común. El artículo español fecha el pacto en 1910, pero el inglés y la versión oficial de la ficha lo datan en 1907 y lo explican como suma de esos tres acuerdos.\n\nEl dinero fue parte del acercamiento. Francia hizo depender el préstamo que Japón quería colocar en París de un acuerdo ruso-japonés y de garantías para sus vulnerables posesiones en Indochina; Londres favoreció el acercamiento entre Rusia y Japón. La fuente inglesa presenta la operación como pieza de la coalición que después luchó en la guerra."
+      }
+     ]
     },
     {
-     "titulo": "1914",
-     "nivel": "hecho",
-     "texto": "Los tres miembros de la Entente entraron como Aliados contra Alemania, Austria-Hungría, el Imperio otomano y Bulgaria, y el 4 de septiembre de 1914 se comprometieron a no firmar la paz por separado. Italia no combatió con los Imperios Centrales, porque estos habían declarado la guerra sin ser atacados, y se unió después a los Aliados."
+     "titulo": "1914: los Imperios Centrales contra los Aliados",
+     "cuando": "1914 – 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la crisis de julio de 1914, Alemania cumplió su alianza con Austria-Hungría y entró en guerra a su lado. Italia declaró la neutralidad en agosto. Serbia y Bélgica se sumaron de inmediato a la Entente por el ataque austriaco contra Serbia y el ataque alemán contra Bélgica. El 4 de septiembre de 1914 los tres miembros de la Entente se comprometieron a no firmar la paz por separado y a exigir solo condiciones acordadas entre ellos. Los Imperios Centrales —Alemania, Austria-Hungría, el Imperio Otomano, incorporado en octubre de 1914, y Bulgaria— se enfrentaron a los Aliados; junto a estos combatieron Serbia, Bélgica y, más tarde, Italia y Estados Unidos, entre otros."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien cuenta los bandos de otro modo: llama Triple Alianza a Alemania, Austria-Hungría y el Imperio Otomano, con Bulgaria incorporada después, y Triple Entente o Aliados a Francia, Rusia y Gran Bretaña, con Italia —que habría cambiado de bando— y Estados Unidos."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra enumera los bloques así: la Triple Alianza con Alemania, Austria-Hungría y el Imperio otomano, con Bulgaria después; la Entente o Aliados con Francia, Rusia y Gran Bretaña, con Italia, que cambió de bando, y Estados Unidos."
+     "titulo": "Italia cambia de bando",
+     "cuando": "1914 – 1915",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Para atraer a Italia, la Triple Entente le prometió por el Tratado de Londres varios territorios austrohúngaros —Dalmacia, la costa adriática y el Trentino— a cambio de entrar en guerra contra los Imperios Centrales; el Imperio Otomano ya estaba del lado de Alemania y Austria-Hungría desde octubre de 1914. En mayo de 1915 Italia declaró la guerra a Alemania y Austria-Hungría, rompió la Triple Alianza y se incorporó al bando aliado, con el que quedó entre los vencedores en 1918. En la conferencia de París los demás vencedores no respetaron los pactos de 1915, lo que dejó en Italia un fuerte descontento nacionalista y ayudó al ascenso del fascismo."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El autor mezcla dos cosas distintas: la Triple Alianza de 1882 incluía a Italia y no al Imperio otomano ni a Bulgaria, que fueron del bando de los Imperios Centrales en la guerra.\n\nLectura de trabajo de Nexus: el préstamo condicionado muestra que la diplomacia de bloques iba acompañada de crédito. Pendiente: los préstamos franceses a Rusia."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La enumeración de los bandos mezcla dos cosas distintas: la Triple Alianza de 1882 fue el pacto de Alemania, Austria-Hungría e Italia, no de los Imperios Centrales. El Imperio Otomano y Bulgaria sí combatieron junto a Alemania y Austria-Hungría, pero no pertenecieron a aquella alianza; la fuente española advierte expresamente de que no deben confundirse. Italia tampoco cambió de bando a mitad de la guerra: era miembro de la Alianza, se quedó neutral en 1914 y en 1915 se pasó al bando aliado a cambio de territorios.\n\nQueda pendiente comprobar con fuentes los préstamos franceses a Rusia que la ficha deja apuntados: lo leído hoy solo documenta un préstamo francés a Japón condicionado a un acuerdo ruso-japonés y a garantías para Indochina. Los historiadores siguen debatiendo cuánto pesó el sistema de alianzas como causa de la guerra."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -52926,7 +52954,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Statue of Liberty",
       "url": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "HMDB: placa «Cornerstone of the Statue of Liberty Pedestal» (Masones de Nueva York, 1984)",
@@ -52936,7 +52964,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): William A. Brodie",
       "url": "https://en.wikipedia.org/wiki/William_A._Brodie",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): World Trade Center (1973–2001)",
+      "url": "https://en.wikipedia.org/wiki/World_Trade_Center_(1973%E2%80%932001)",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -52949,34 +52982,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El proyecto",
-     "nivel": "hecho",
-     "texto": "En 1865 el historiador y abolicionista Édouard de Laboulaye habló con el escultor Bartholdi de un monumento sobre la independencia estadounidense y el fin de la esclavitud. La guerra franco-prusiana lo retrasó. En 1875 se creó la Unión Franco-Americana: los franceses pagarían la estatua y los estadounidenses el solar y el pedestal. Eiffel diseñó la estructura de hierro.\n\nEntre los donantes franceses hubo quienes buscaban el apoyo de Estados Unidos al proyecto francés del canal de Panamá."
+     "titulo": "La idea y la Unión Franco-Americana",
+     "cuando": "1865 – 1875",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1865 el historiador y abolicionista francés Édouard de Laboulaye propuso levantar un monumento que recordara el centenario de la independencia estadounidense (1876), la permanencia de su democracia y la liberación de los esclavos. El escultor Auguste Bartholdi recogió la idea; según contó él mismo, el comentario de Laboulaye no era una propuesta formal, sino un estímulo. La guerra franco-prusiana retrasó el proyecto hasta 1875.\n\nEn septiembre de 1875 Laboulaye anunció el proyecto y creó la Unión Franco-Americana como brazo recaudador. La estatua recibió el nombre de «Libertad iluminando el mundo». El pueblo francés debía pagar la estatua —no el Gobierno francés— y los estadounidenses, el pedestal. La Unión empezó por las élites, pero también aportaron escolares, ciudadanos corrientes y 181 municipios franceses. Parte de las donaciones procedían de quienes confiaban en obtener apoyo estadounidense para el proyecto francés del canal de Panamá. El industrial del cobre Eugène Secrétan donó 128.000 libras de cobre."
+      }
+     ]
     },
     {
-     "titulo": "El pedestal y el dinero",
-     "nivel": "hecho",
-     "texto": "Lo proyectó el arquitecto Hunt. La recaudación estadounidense, desde 1882, fue mal por la crisis y las críticas; en 1884 el gobernador de Nueva York, Grover Cleveland, vetó una ayuda de 50.000 dólares. La desbloqueó la campaña de Joseph Pulitzer en su periódico New York World, que publicaba el nombre de cada donante. El pedestal se terminó en abril de 1886 y la estatua se inauguró el 28 de octubre."
+     "titulo": "El pedestal y la crisis del dinero",
+     "cuando": "1875 – 1884",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1881 el comité de Nueva York encargó a Richard Morris Hunt el pedestal. Hunt proyectó primero uno de 114 pies de alto, que las penurias económicas redujeron a 89; el diseño final combinó hormigón vertido en muros de hasta 20 pies de grosor con granito de Stony Creek. La cimentación, de 15 pies de profundidad, empezó a construirse en 1883.\n\nLa recaudación estadounidense para el pedestal había arrancado en 1882 y avanzaba con dificultad por la depresión posterior al pánico de 1873, las críticas a un monumento alegórico extranjero y la resistencia a que los contribuyentes pagaran el pedestal. En 1884 el gobernador de Nueva York, Grover Cleveland, vetó una ayuda pública de 50.000 dólares; al año siguiente fracasó un intento de obtener 100.000 del Congreso. El comité llegó a quedarse con solo 3.000 dólares en el banco y a suspender las obras, mientras otras ciudades se ofrecían a financiar todo si la estatua se mudaba.\n\nLa campaña de Joseph Pulitzer, editor del New York World, cambió la situación. Pulitzer prometió imprimir el nombre de todos los donantes, por pequeños que fueran sus aportes. El diario publicó cartas de contribuyentes anónimos y donaciones de céntimos; en cinco meses reunió el dinero. El 11 de agosto de 1885 anunció 102.000 dólares recaudados entre 120.000 donantes, el 80 % en sumas de menos de un dólar. Las obras se reanudaron. Francia había reunido unos 250.000 dólares para la estatua; Estados Unidos llegó a necesitar hasta 300.000 para el pedestal. Entre quienes participaron en la campaña estuvo la poetisa Emma Lazarus, que escribió «The New Colossus»."
+      }
+     ]
     },
     {
-     "titulo": "La masonería y la primera piedra",
-     "nivel": "hecho",
-     "texto": "El 5 de agosto de 1884 William A. Brodie, gran maestre de los masones del estado de Nueva York, colocó la piedra angular con ceremonia, ante miembros de la gran logia, representantes de los dos gobiernos, oficiales del ejército y la marina y legaciones extranjeras. Así lo dice la placa que los masones de Nueva York pusieron en el centenario.\n\nLa piedra angular lleva además una placa colocada por los masones."
+     "titulo": "La piedra angular y la masonería",
+     "cuando": "5 de agosto de 1884",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 5 de agosto de 1884 se colocó la piedra angular del pedestal. La puso William A. Brodie, gran maestre de los masones del estado de Nueva York ese año. Brodie era además un empresario escocés-estadounidense nacido en Kilbarchan en 1841. El propio Brodie justificó la elección de la Orden diciendo que ninguna otra organización había hecho más por promover la libertad y librar a los hombres de las cadenas de la ignorancia y la tiranía. La Wikipedia inglesa del monumento señala que la piedra angular lleva una placa colocada por los masones.\n\nLa ficha oficial, que se apoya en la placa conmemorativa de los masones de Nueva York de 1984 y en un folleto del Servicio de Parques Nacionales, añade que la ceremonia fue masónica y que asistieron miembros de la Gran Logia, representantes de los Gobiernos de Estados Unidos y Francia, oficiales del Ejército y la Marina y legaciones extranjeras. Brodie había nacido el 9 de agosto de 1841; sus padres emigraron a Estados Unidos cuando tenía dos años. Fue tesorero del condado de Livingston durante quince años, presidente de Geneseo Gas Company y de Geneseo Electric Company, anciano de la iglesia presbiteriana local y masón de alto grado; murió el 9 de mayo de 1917."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien ve en la Estatua de la Libertad un emblema de Lucifer y una figura andrógina. Esa lectura añade que el 5 de agosto de 1884 se celebró en el pedestal un rito masónico y que entre esa fecha y el 5 de agosto de 1966 —la que asocia al World Trade Center— median 82 años."
+      }
+     ]
     },
     {
-     "titulo": "Qué representa",
-     "nivel": "hecho",
-     "texto": "Es una figura vestida a la manera clásica inspirada en Libertas, diosa romana de la libertad, con antorcha, una tablilla con la fecha de la independencia y una cadena rota a los pies en recuerdo de la abolición."
+     "titulo": "La figura, su simbolismo y la inauguración",
+     "cuando": "1885 – 1886",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La estatua, de cobre y diseñada por Bartholdi, fue un regalo del pueblo francés; su estructura metálica interior la diseñó Gustave Eiffel. Representa a una mujer con manto y corona clásicos inspirada en Libertas, la diosa romana de la libertad. Alza una antorcha con la mano derecha y lleva en la izquierda una tablilla con la inscripción «JULY IV MDCCLXXVI» (4 de julio de 1776), fecha de la declaración de independencia de Estados Unidos. Con el pie izquierdo pisotea una cadena rota con su grillete, en recuerdo de la abolición de la esclavitud.\n\nEl vapor francés Isère llegó a Nueva York el 17 de junio de 1885 con la estatua desmontada en cajas. El pedestal no se terminó hasta abril de 1886; después se montó la estructura de Eiffel y se fijaron las planchas de cobre. La ceremonia de inauguración se celebró la tarde del 28 de octubre de 1886 y la presidió el presidente Grover Cleveland, antiguo gobernador de Nueva York. Hubo un desfile multitudinario y otro naval; Bartholdi soltó la bandera francesa antes de tiempo, interrumpiendo el discurso del senador William M. Evarts. Cleveland pronunció después su propio discurso."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, la estatua es símbolo luciferino y andrógino y su pedestal se inició el 5 de agosto de 1884 con ritual masónico, 82 años antes que el World Trade Center."
+     "titulo": "La coincidencia de fechas con el World Trade Center",
+     "cuando": "1884 – 1966",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La fecha de la colocación de la piedra angular del pedestal, el 5 de agosto de 1884, está documentada en la biografía de Brodie y en la ficha. La Wikipedia inglesa del World Trade Center fija el inicio de las obras del complejo original el 5 de agosto de 1966. Entre ambas fechas hay 82 años exactos."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La ceremonia masónica está documentada. La lectura luciferina y andrógina es interpretación del autor y no aparece en lo leído; la coincidencia de 82 años no prueba relación.\n\nPendiente: una crónica de 1884 que no proceda de los propios masones. No se ha comprobado la fecha de la piedra del World Trade Center."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La ceremonia masónica de 1884 está documentada; la lectura luciferina y andrógina es una interpretación que no aparece en los artículos de Wikipedia leídos. La coincidencia de 82 años con el inicio de las obras del World Trade Center consta como dato, pero ninguna fuente leída establece un vínculo entre ambos hechos; Wikipedia da esa fecha como comienzo de las obras, no como la colocación de una piedra angular, y no se ha comprobado que aquel día hubiera una ceremonia masónica. La ficha advierte además de que falta una crónica de 1884 que no proceda de los propios masones."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -87167,7 +87233,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: National Geographic Society",
       "url": "https://en.wikipedia.org/wiki/National_Geographic_Society",
-      "consultado": "2026-11-12"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Britannica: National Geographic Society",
@@ -87177,7 +87243,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): National Geographic Society",
       "url": "https://es.wikipedia.org/wiki/National_Geographic_Society",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Richard E. Byrd",
+      "url": "https://en.wikipedia.org/wiki/Richard_E._Byrd",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -87189,6 +87260,75 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Fundación en el Cosmos Club",
+     "cuando": "1888",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La National Geographic Society se organizó en Washington D. C. el 13 de enero de 1888, cuando treinta y tres exploradores y científicos se reunieron en el Cosmos Club, entonces en Lafayette Square, para crear una sociedad destinada a aumentar y difundir el conocimiento geográfico. Dos semanas después, el 27 de enero de 1888, quedó constituida. Su primer presidente fue Gardiner Greene Hubbard, cofundador de AT&T, y le sucedió su yerno Alexander Graham Bell (1898, según la Wikipedia española; la inglesa da 1897 en un pasaje y 1898 en otro)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra tesis más radical remonta la raíz del asunto a la ciencia británica de la época victoriana, a mediados del ochocientos: sostiene que los Rothschild habrían adquirido National Geographic y Nature como altavoces de una lectura de la vida acomodada al mercado y a la ambición de dominar el planeta."
+      }
+     ]
+    },
+    {
+     "titulo": "La revista y la familia Grosvenor",
+     "cuando": "1888 – 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El primer número de la revista National Geographic apareció en 1888: en octubre, según la Wikipedia inglesa, y el 22 de septiembre, según la española. En 1899 Bell nombró a su yerno Gilbert Hovey Grosvenor primer editor a tiempo completo de la revista; Grosvenor presidió después la sociedad entre 1920 y 1954, y luego su consejo hasta 1966. Bell y él diseñaron el sistema de socios y el uso de la fotografía como reclamo. Desde febrero de 1910 la portada de la revista lleva el conocido marco amarillo."
+      }
+     ]
+    },
+    {
+     "titulo": "Ciencia, exploración y televisión",
+     "cuando": "1900 – 2015",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La sociedad es una organización sin ánimo de lucro dedicada a la ciencia y la educación. Financia investigación y exploración: su Comité de Investigación y Exploración ha concedido más de 11.000 becas. La Wikipedia española cita entre las expediciones patrocinadas las excavaciones de Hiram Bingham en Machu Picchu (1912-1915), el vuelo de Richard E. Byrd sobre el Polo Sur (1929), los estudios de Jane Goodall sobre chimpancés y de Dian Fossey sobre gorilas, o el hallazgo del Titanic por Robert Ballard (1985).\n\nLa revista es el buque insignia: doce números al año, cuarenta ediciones en otros idiomas y una circulación conjunta de unos 6,8 millones de ejemplares mensuales, con unos sesenta millones de lectores. Sus especiales televisivos se emitieron en cadenas estadounidenses desde 1964 (CBS, después ABC, PBS y NBC) y pasaron al canal propio en 2005; el canal National Geographic nació a finales de los noventa en Asia y Europa como empresa conjunta con News Corporation, y en Estados Unidos empezó en 2001. Su división cinematográfica produjo documentales como March of the Penguins (2005), que recaudó más de 125 millones de dólares.\n\nLa sociedad también tuvo tropiezos financieros: en 2006 compró la editorial de materiales de inglés Hampton-Brown con buena parte de su dotación y la operación no dio mucho beneficio; hacia 2009 su dotación rondaba los 200 millones de dólares."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Para otra lectura crítica, los documentales que emitía a la hora de la comida —el león que devora a la gacela— dejaron impresa en el imaginario colectivo una visión de la naturaleza como lucha por la supervivencia, funcional al mercado libre."
+      }
+     ]
+    },
+    {
+     "titulo": "El negocio de los medios: 21st Century Fox y Disney",
+     "cuando": "2015 – 2019",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 9 de septiembre de 2015 la sociedad anunció que reorganizaba sus medios y publicaciones en National Geographic Partners, una empresa con ánimo de lucro controlada en un 73 % por 21st Century Fox; la sociedad conservó el 27 %. La nueva compañía reunió la revista National Geographic y otras publicaciones, así como los canales de televisión, en su mayoría ya en empresas conjuntas con Fox.\n\nEl 2 de noviembre de 2015 la sociedad y 21st Century Fox anunciaron el despido del 9 % de los 2.000 empleados de National Geographic, unos 180, la mayor reducción de plantilla de su historia. El 20 de marzo de 2019 Disney completó la compra de la mayor parte de los activos de 21st Century Fox y asumió su participación en National Geographic Partners: a través de Walt Disney Television controla el 73 % de los canales y la sociedad mantiene el 27 %."
+      }
+     ]
+    },
+    {
+     "titulo": "Hoy: recortes y nueva etapa",
+     "cuando": "2023 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 29 de junio de 2023 National Geographic despidió a los redactores que aún trabajaban en la revista y anunció que sus publicaciones dejarían de venderse en los quioscos físicos de Estados Unidos en 2024. Una portavoz dijo que seguiría publicando una revista mensual con escritores autónomos y los pocos editores que quedaban en la plantilla.\n\nEl museo de la sociedad en Washington cerró a principios de 2023 por una reforma y reabrió el 26 de junio de 2026 con el nombre de National Geographic Museum of Exploration. La sociedad sigue siendo una entidad sin ánimo de lucro gobernada por un consejo de treinta y tres miembros, mientras que sus medios pertenecen en un 73 % a Disney y en un 27 % a la propia sociedad."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna de las dos versiones de Wikipedia menciona a los Rothschild en la historia de la sociedad. La entidad nació en 1888, después de la ciencia victoriana de mediados del siglo XIX, y sus medios pasaron a ser mayoritariamente de 21st Century Fox y después de Disney; sobre Nature no se ha leído nada. La afirmación queda, por tanto, sin respaldo en las fuentes consultadas.\n\nTampoco se ha leído un estudio que mida si documentales como el de la gacela y el león cambiaron de verdad la idea popular de la naturaleza. Es una interpretación crítica, no un dato comprobado.\n\nQueda abierto cuánta autonomía editorial conserva la sociedad, propietaria del 27 % de National Geographic Partners, y cómo afectaron los despidos de 2023 a la producción de la revista."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -110601,34 +110741,82 @@ window.CRONO = {
       "titulo": "ARA: 33 cosas de la Sagrada Familia",
       "url": "https://es.ara.cat/cultura/33-cosas-no-sabias-sagrada-familia_130_5760814.html",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (es): Templo Expiatorio de la Sagrada Familia",
+      "url": "https://es.wikipedia.org/wiki/Templo_Expiatorio_de_la_Sagrada_Familia",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Sagrada Família",
+      "url": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia",
+      "consultado": "2026-12-20"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "El encargo",
-     "nivel": "hecho",
-     "texto": "Se concibió como templo expiatorio pagado con limosnas y donaciones, en un solar de Sant Martí de Provençals, dedicado a la Sagrada Familia como pedía el sacerdote Josep Manyanet."
+     "titulo": "La idea y el solar",
+     "cuando": "1866 – 1881",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La idea de un templo expiatorio dedicado a la Sagrada Familia fue del librero Josep Maria Bocabella, inspirado por el sacerdote Josep Manyanet, que en 1869 publicó «El espíritu de la Sagrada Familia» y lanzó la propuesta de un templo en Barcelona dedicado a ese culto. Para recaudar fondos, Bocabella había fundado en 1866 la Asociación Espiritual de Devotos de San José. En 1871 visitó al papa Pío IX en Roma y, en el mismo viaje, el santuario de Loreto, que le sirvió de inspiración para la iglesia proyectada; el artículo inglés fecha el viaje en 1872. En 1881 compró un solar en El Poblet, en San Martín de Provensals —entonces municipio independiente, agregado a Barcelona en 1897—, entre las calles Provenza, Mallorca, Marina y Cerdeña. Medía 130 por 120 metros, algo más que una manzana normal del Ensanche porque el Plan Cerdá lo había reservado para un hipódromo que no se construyó, y costó 172 000 pesetas de la época. Desde sus inicios el templo se sufragó con limosnas y donativos."
+      }
+     ]
     },
     {
-     "titulo": "Comienzo",
-     "nivel": "hecho",
-     "texto": "El arquitecto diocesano Francisco de Paula del Villar hizo un proyecto neogótico; el 19 de marzo de 1882 el obispo Urquinaona puso la primera piedra. Discrepancias llevaron a que en 1883 lo asumiera Gaudí. En 1885 se celebraron las primeras misas en la capilla de San José de la cripta."
+     "titulo": "El proyecto de Villar y la primera piedra",
+     "cuando": "1882 – 1883",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El proyecto se encargó primero al arquitecto diocesano Francisco de Paula del Villar y Lozano, que tras varios proyectos sucesivos diseñó un conjunto neogótico y descartó la idea de Bocabella de replicar el santuario de Loreto. Su plan era una iglesia de tres naves de 44 por 97 metros, con ventanales, contrafuertes exteriores y un campanario de aguja que habría llegado a los 100 metros.\n\nLa primera piedra se colocó el 19 de marzo de 1882, día de san José, con la presencia del obispo de Barcelona, José María Urquinaona. Gaudí, que había sido ayudante de Villar, asistió a la ceremonia. En la puerta de la calle Mallorca se colocó un pilar con la fecha, el escudo pontificio y una cruz. Las obras no empezaron hasta el 25 de agosto de 1883 y se adjudicaron al contratista Macari Planella i Roura."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien da por bueno el inicio oficial en 1882, pero se pregunta si la Sagrada Familia, la obra de Gaudí en Barcelona, no habría comenzado en el año 882 d. C."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "En 1890 una gran donación anónima animó a Gaudí a ampliar el proyecto y a levantar la fachada del Nacimiento, empezada en 1891; el novelista Julià Bretos la atribuye a Isabel Bolet, viuda de un comerciante de Sants."
+     "titulo": "Gaudí se hace cargo",
+     "cuando": "1883 – 1885",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1883 Villar renunció por desavenencias con Bocabella, que se hacía aconsejar por el arquitecto Joan Martorell. El proyecto se ofreció a Martorell, que lo rehusó, y luego a un joven Gaudí de 31 años, que se hizo cargo de las obras el 3 de noviembre de 1883. Gaudí había sido ayudante de Martorell y aún no había ejecutado grandes obras. Al asumir el proyecto lo modificó por completo, salvo la cripta ya construida, y le imprimió su estilo; no pudo cambiar la orientación porque los cimientos ya estaban hechos. El artículo inglés dice que Villar dimitió el 18 de marzo de 1883 y que Gaudí fue nombrado arquitecto director el 28 de marzo de 1884, aunque empezó a trabajar en noviembre de 1883.\n\nEl 19 de marzo de 1885 se celebró la primera misa en la capilla de San José de la cripta. Las obras de la cripta se prolongaron hasta 1891. La versión oficial de la ficha resume que Gaudí asumió el proyecto en 1883."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Rubén Avilés plantea si la obra no empezó en realidad en el año 882."
+     "titulo": "Quién pagó las obras",
+     "cuando": "1891 – 1909",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Como el templo se costeaba desde sus inicios con limosnas y donativos, las obras se ralentizaban o llegaban a pararse cuando faltaban aportaciones. En 1891 llegó un donativo importante de algo más de medio millón de pesetas, abonado en mensualidades entre 1891 y 1898, procedente de la última voluntad de la viuda Isabel Bolet; permitió iniciar la construcción de la fachada del Nacimiento. En 1905, con las obras casi paradas, el poeta Joan Maragall publicó «Una gracia de caridad» para pedir la colaboración del público. Desde 1895 la gestión pasó a la Junta Constructora del Templo Expiatorio de la Sagrada Familia, una fundación canónica creada para promover la obra con donativos e iniciativas privadas; su presidente nato es el arzobispo de Barcelona.\n\nEl artículo inglés subraya que la construcción se financió solo con donaciones privadas, sin apoyo de gobiernos ni fuentes oficiales de la Iglesia, y que hoy paga la obra el dinero de las entradas de los turistas, además de aceptarse donaciones privadas. El artículo español cuenta que entre 1908 y 1909 Gaudí construyó en los terrenos previstos para la fachada de la Gloria las Escuelas de la Sagrada Familia, inauguradas el 15 de noviembre de 1909, con un coste de 9000 pesetas que pagó él mismo."
+      }
+     ]
+    },
+    {
+     "titulo": "Después de Gaudí",
+     "cuando": "1915 – 2025",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1915 Gaudí se dedicó prácticamente en exclusiva a la Sagrada Familia. Cuando murió en 1926, menos de una cuarta parte de la obra estaba terminada. En julio de 1936 los anarquistas de la Federación Anarquista Ibérica incendiaron la cripta, entraron en el taller y destruyeron parte de los planos originales; en 1939 Francesc de Paula Quintana asumió la dirección y la construcción siguió con lo salvado y lo reconstruido a partir de planos y fotografías. La obra avanzó de forma intermitente en los años cincuenta, pasó la mitad en 2010 y en 2014 se preveía terminarla en 2026, centenario de la muerte de Gaudí, aunque la pandemia de covid-19 puso en riesgo ese calendario. La versión española añade que el 30 de octubre de 2025 el templo se convirtió en la iglesia más alta del mundo. La UNESCO incluyó en 2005 en el Patrimonio Mundial la parte construida por Gaudí: la fachada del Nacimiento y la cripta."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El inicio en 1882 está documentado por la propia basílica; no se ha hallado nada que apunte al año 882."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos leídos hoy presentan el inicio en 1882 como un dato documentado: la primera piedra se colocó el 19 de marzo de 1882 y se conmemoró con un pilar en la puerta de la calle Mallorca que lleva esa fecha. Ninguno menciona el año 882 ni aporta documento alguno de construcción anterior a 1881; en lo leído no hay respaldo para esa fecha, y la ficha la registra como una pregunta. Tampoco se ha encontrado hoy explicación de por qué se plantea el año 882.\n\nHay diferencias entre las fuentes que conviene revisar: la ficha antigua fechaba en 1890 una gran donación anónima, mientras que el artículo español de hoy la sitúa en 1891 y la atribuye a la última voluntad de la viuda Isabel Bolet; el viaje de Bocabella a Roma aparece en 1871 en español y en 1872 en inglés, y las fechas del relevo de Villar por Gaudí no coinciden entre el artículo español y el inglés. Queda abierto cuál de esas variantes procede de la documentación original."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -110712,17 +110900,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Bellamy salute",
       "url": "https://en.wikipedia.org/wiki/Bellamy_salute",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Pledge of Allegiance",
       "url": "https://en.wikipedia.org/wiki/Pledge_of_Allegiance",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Francis Bellamy",
       "url": "https://en.wikipedia.org/wiki/Francis_Bellamy",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -110736,29 +110924,77 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Cómo surgió",
-     "nivel": "hecho",
-     "texto": "Francis Bellamy, pastor bautista y socialista cristiano, redactó en agosto de 1892 la versión del juramento a la bandera que se impuso, para la revista infantil The Youth’s Companion; había una anterior, de 1887, del capitán George Balch, y la autoría de Bellamy se discute. James Upham, socio de la revista, ideó el gesto.\n\nSe estrenó el 21 de octubre de 1892, en las celebraciones escolares del cuarto centenario de la llegada de Colón, promovidas por la revista dentro de su campaña para llevar la bandera a las escuelas."
+     "titulo": "Antes del saludo: bandera, escuela e inmigración",
+     "cuando": "1885 – 1891",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los historiadores sitúan oleadas de juramentos patrióticos a la bandera después de la Guerra Civil estadounidense, cuando seguían vivas las tensiones sobre lealtades políticas, y en la década de 1880, con el aumento de la inmigración. Una versión anterior del juramento la creó el capitán George T. Balch, veterano de la Guerra Civil y después auditor del Consejo de Educación de Nueva York; su texto se recitó junto al de Bellamy hasta la Conferencia Nacional de la Bandera de 1923. La fuente lo fecha en 1885 en un lugar y en 1887 en otro.\n\nEn 1888 la revista infantil The Youth's Companion inició una campaña para vender banderas estadounidenses a las escuelas públicas como premio para captar suscripciones. James B. Upham, socio y editor de la revista, y Francis Bellamy hicieron de la promoción de la bandera no solo un negocio: dentro de la campaña «una bandera en cada escuela» convirtieron la revista en apoyo ferviente del movimiento. Hacia 1892 había vendido banderas a unas 26.000 escuelas. En 1891 Daniel Sharp Ford, dueño de la revista, había contratado a Bellamy para trabajar con su sobrino Upham en el departamento de premios."
+      }
+     ]
     },
     {
-     "titulo": "Cómo era",
-     "nivel": "hecho",
-     "texto": "Según el programa oficial, se empezaba con el saludo militar y, al decir «a mi bandera», la mano se extendía hacia ella con la palma hacia arriba. El artículo lo define, en cambio, como brazo extendido con la palma hacia abajo: las dos descripciones no coinciden."
+     "titulo": "El juramento de 1892: dos autores y una campaña",
+     "cuando": "1892",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Francis Bellamy (Mount Morris, Nueva York, 18 de mayo de 1855 – Tampa, 28 de agosto de 1931) era pastor bautista y socialista cristiano. Estudió Teología en la Universidad de Rochester; en 1891 lo obligaron a dejar su púlpito de Boston por predicar contra los males del capitalismo. Defendía la separación entre Iglesia y Estado y por eso no incluyó «under God» en su juramento. Redactó la versión conocida en agosto de 1892 y la revista la publicó el 8 de septiembre de ese año. El texto original prometía lealtad «a mi bandera y a la República que representa, una nación indivisible, con libertad y justicia para todos»; Bellamy lo diseñó para decirlo en unos quince segundos y descartó las palabras «igualdad» y «fraternidad».\n\nLa idea de aprovechar el cuarto centenario de la llegada de Colón fue de Upham, que quería vincular la venta de banderas a una gran celebración escolar. Bellamy fue puesto al frente de la operación, habló con superintendentes, gobernadores, congresistas y hasta con el presidente Benjamin Harrison, y logró el apoyo de la Asociación Nacional de Educación. Harrison proclamó el Columbus Day; el juramento se usó en las escuelas el 12 de octubre de 1892 y, según otra fuente, más de diez mil niños lo recitaron juntos el 21 de octubre. La autoría del texto se discute: hay una teoría que lo atribuye a un escolar de trece años de Kansas, Frank E. Bellamy, a partir de un concurso patriótico de 1890 y de un relato de prensa de mayo de 1892 sobre un acto escolar con un juramento casi idéntico."
+      }
+     ]
     },
     {
-     "titulo": "Por qué se abandonó",
-     "nivel": "hecho",
-     "texto": "Los fascistas italianos en la década de 1920 y después los nazis adoptaron un saludo parecido, atribuido a la antigua Roma. Algunas juntas escolares lo cambiaron, con resistencia de asociaciones patrióticas. La propaganda partidaria de intervenir en la guerra fotografió a aislacionistas como Lindbergh haciendo el saludo sin que se viera la bandera.\n\nEl Congreso aún codificó en junio de 1942 el gesto con la palma hacia arriba, y el 22 de diciembre de 1942 lo sustituyó por la mano sobre el corazón."
+     "titulo": "Cómo se hacía el saludo",
+     "cuando": "1892 – 1942",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Según el recuerdo de Bellamy recogido por la fuente, el gesto se le ocurrió a James B. Upham; Bellamy lo promovió y por eso acabó llevando su nombre. El programa oficial de la celebración escolar de 1892 lo describía así: a una señal, los alumnos, en filas y con las manos al costado, miraban la bandera; a otra señal, cada uno hacía el saludo militar, con la mano derecha levantada, la palma hacia abajo, alineada con la frente; recitaban el juramento y, al llegar a las palabras «a mi bandera», extendían el brazo derecho con la palma hacia arriba hacia la bandera hasta terminar, y bajaban la mano.\n\nPor eso las descripciones breves no se contradicen: el gesto empezaba con la palma hacia abajo, en la frente, y la extensión final mostraba la palma hacia arriba. La fuente sobre el saludo lo llama un gesto de mano tendida y palma hacia abajo, mientras la del juramento resume que empezaba con la palma hacia abajo y terminaba con la palma hacia arriba. Se usó con el juramento de 1892 a 1942."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Rubén Avilés recuerda que el saludo fascista deriva del romano y que en Estados Unidos existió el saludo Bellamy (1892-1942), anterior a nazis y fascistas."
+     "titulo": "Cuando el saludo se pareció al fascista",
+     "cuando": "años 1920 – 1941",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la década de 1920 los fascistas italianos adoptaron el saludo romano como símbolo de su pretensión de haber revitalizado Italia siguiendo el modelo de la antigua Roma. Un ritual semejante adoptaron los nazis alemanes, que dio lugar al saludo nazi. La semejanza con el saludo Bellamy hizo crecer la polémica en Estados Unidos: varias juntas escolares cambiaron el saludo y hubo una reacción contraria de la Asociación de la Bandera de Estados Unidos y de las Hijas de la Revolución Americana, que consideraban impropio que los estadounidenses tuvieran que cambiar su saludo tradicional porque unos extranjeros hubieran adoptado después uno parecido.\n\nEntre 1939 y el ataque a Pearl Harbor, los partidarios de intervenir en la guerra usaron el saludo como propaganda contra los aislacionistas. Entre ellos estaba el aviador Charles Lindbergh: las fotos en que parece hacer el saludo nazi lo muestran en realidad haciendo el saludo Bellamy. Su biógrafo A. Scott Berg explica que los propagandistas lo fotografiaban a él y a otros aislacionistas desde un ángulo que dejaba fuera la bandera estadounidense, de modo que el gesto resultara indistinguible del nazi. El saludo nazi no terminaba con la palma hacia arriba, como el de Bellamy."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura recuerda que el saludo fascista se hace derivar del romano y que en Estados Unidos existió el saludo Bellamy entre 1892 y 1942, anterior a los saludos nazi y fascista."
+      }
+     ]
+    },
+    {
+     "titulo": "Diciembre de 1942: el Congreso cambia el gesto",
+     "cuando": "1942",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 22 de junio de 1942, a instancias de la Legión Americana y de los Veteranos de Guerras Extranjeras, el Congreso aprobó la ley pública 77-623, que codificó la etiqueta para exhibir la bandera y recitar el juramento. Incluía un saludo con la palma extendida: de pie con la mano derecha sobre el corazón y, al decir «a la bandera», el brazo derecho extendido con la palma hacia arriba hacia la bandera hasta el final. El Congreso no debatió entonces la polémica por el parecido con el saludo fascista.\n\nEl 22 de diciembre de 1942 el Congreso enmendó el código de la bandera mediante la ley pública 77-829 y dispuso que el juramento se hiciera «de pie con la mano derecha sobre el corazón». Así se sustituyó el saludo Bellamy. La mano sobre el corazón se sigue usando hoy."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué vino después",
+     "cuando": "1943 – 1954",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1943 la Corte Suprema de Estados Unidos, en el caso West Virginia State Board of Education v. Barnette, revocó su sentencia de 1940 y declaró que los escolares no podían ser obligados a recitar el juramento. En 1954, el 14 de junio, el Congreso añadió las palabras «under God» al texto, y el presidente Dwight D. Eisenhower lo firmó. Francis Bellamy había muerto en 1931, antes del cambio de gesto. El saludo Bellamy ya no se usaba; el juramento y la mano sobre el corazón siguen presentes."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las fechas y la anterioridad constan. Que el saludo fuera realmente romano es una atribución; no se ha comprobado con fuentes antiguas."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes no coinciden en la fecha exacta del estreno. La del saludo dice que se demostró por primera vez el 21 de octubre de 1892, según las instrucciones publicadas por Bellamy para la celebración; la del juramento afirma que se usó en las escuelas el 12 de octubre de 1892 y que más de diez mil niños lo recitaron juntos el 21 de octubre.\n\nLa autoría del juramento es discutida: frente a la atribución a Francis Bellamy existe la teoría de Frank E. Bellamy, un escolar de Kansas, a partir de un texto casi idéntico fechado en abril de 1892. La atribución del gesto a Upham nace del recuerdo de Francis Bellamy, no de otra prueba independiente. Y que el saludo fascista proceda del romano es una atribución: la fuente sobre el saludo Bellamy dice que el saludo romano es un gesto atribuido falsamente a la Antigüedad; no se ha comprobado con fuentes antiguas."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -115253,6 +115489,21 @@ window.CRONO = {
       "titulo": "Britannica: Rudolf Steiner",
       "url": "https://www.britannica.com/print/article/565012",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (en): Rudolf Steiner",
+      "url": "https://en.wikipedia.org/wiki/Rudolf_Steiner",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (de): Rudolf Steiner",
+      "url": "https://de.wikipedia.org/wiki/Rudolf_Steiner",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (de): Goethe- und Schiller-Archiv",
+      "url": "https://de.wikipedia.org/wiki/Goethe-_und_Schiller-Archiv",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -115272,6 +115523,85 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién era",
+     "cuando": "1861 – 1882",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Rudolf Joseph Lorenz Steiner nació el 25 o el 27 de febrero de 1861 en Nieder-Kraliewitz, entonces Reino de Hungría dentro del Imperio austríaco y hoy Croacia, y murió el 30 de marzo de 1925 en Dornach (Suiza). Era hijo de un funcionario de ferrocarriles, estudió con beca en la Escuela Técnica Superior de Viena desde 1879, sobre todo matemáticas y ciencias naturales, y cerró sus estudios en 1883 sin examen final, entre otras razones por falta de dinero. Entre 1884 y 1890 trabajó en Viena como preceptor de los cuatro hijos de la familia Specht. Más tarde fue el fundador de la antroposofía."
+      }
+     ]
+    },
+    {
+     "titulo": "Editor de los escritos científicos de Goethe",
+     "cuando": "1882 – 1889",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1882 su profesor Karl Julius Schröer lo presentó a Joseph Kürschner, director de una nueva edición de las obras de Goethe, y este lo nombró editor de los escritos científicos: era una gran oportunidad para un estudiante sin credenciales académicas ni publicaciones previas. Entre 1882 y 1897 editó los textos científicos de Goethe en dos ediciones. En la colección Deutsche Nationallitteratur de Kürschner publicó cuatro volúmenes (1884, 1887, 1890 y 1897), con comentarios e introducciones explicativas. A la vez colaboró en ediciones completas de Schopenhauer, Jean Paul, Uhland y Wieland y escribió numerosos artículos para enciclopedias. En 1886 apareció su obra «Grundlinien einer Erkenntnistheorie der Goetheschen Weltanschauung», sobre la teoría del conocimiento de la concepción del mundo de Goethe."
+      }
+     ]
+    },
+    {
+     "titulo": "El encargo de Weimar y el archivo Goethe y Schiller",
+     "cuando": "1888 – 1896",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1888, gracias a su trabajo para la edición de Kürschner, Steiner recibió la invitación de trabajar como editor en el archivo Goethe de Weimar. El archivo lo había fundado en 1885 la gran duquesa Sofía de Sajonia-Weimar-Eisenach, heredera de los manuscritos de Goethe; en 1889, tras recibir el legado de Schiller, pasó a llamarse Goethe- und Schiller-Archiv. Su sede definitiva, un edificio levantado entre 1893 y 1896 según planos de Otto Minckert, se inauguró el 28 de junio de 1896 y costó unos 400.000 marcos, en su mayor parte aportados por el patrimonio privado de la gran duquesa.\n\nLa gran duquesa impulsó la edición de Weimar o Sophienausgabe, primera edición histórico-crítica completa de las obras de Goethe. El primer director del archivo fue Erich Schmidt, uno de los filólogos que reunió para la edición; en ella trabajaron unos sesenta investigadores y llegó a 143 volúmenes publicados entre 1887 y 1919. Steiner viajó por primera vez a Weimar del 24 de julio al 17 de agosto de 1889 para preparar su incorporación y desde el 30 de septiembre de 1890 trabajó en el archivo a las órdenes de Bernhard Suphan. Fue colaborador y editor, no director."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura lo sitúa en 1888, con 27 años, como responsable del archivo dedicado a Goethe y Schiller en Weimar."
+      }
+     ]
+    },
+    {
+     "titulo": "Su trabajo en la edición de Weimar",
+     "cuando": "1890 – 1897",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Por contrato, a Steiner le correspondieron la morfología, la mineralogía, la geología, la meteorología y los volúmenes «sobre ciencia natural en general». En la Sophienausgabe el encargo era sobre todo filología menuda. Intentó mostrar con el orden de los textos editados la evolución del pensamiento de Goethe. Los primeros volúmenes salieron bien recibidos y elogiados en algunas reseñas, y ayudaron a dar a conocer la obra científica de Goethe, hasta entonces visto sobre todo como poeta; otras críticas a su labor filológica fueron duras y le achacaron numerosos errores y descuidos porque no tenía la formación adecuada.\n\nEl puesto le dio un modesto sustento: 180 marcos al mes, algo más que el salario de un obrero cualificado, más 10 marcos por cada pliego impreso de los volúmenes que preparaba. En 1897 dejó Weimar y se trasladó a Berlín; su residencia fija en la ciudad se mantuvo hasta el 23 de junio de aquel año."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura añade que hacia 1897 ya no estaba allí, tras haber dedicado muchos años a custodiar aquel legado."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que le dejó Goethe",
+     "cuando": "1886 – 1897",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De su trabajo goetheano salieron dos libros propios: «La teoría del conocimiento implícita en la concepción del mundo de Goethe» (1886), que consideraba la base epistemológica de su obra posterior, y «La concepción del mundo de Goethe» (1897), además de introducciones y comentarios a cuatro volúmenes de los escritos científicos. En sus comentarios, escritos entre 1884 y 1897, presentó la ciencia de Goethe como fenomenológica, más atenta a la experiencia que a los modelos teóricos, y subrayó la metamorfosis de las plantas, el descubrimiento del hueso intermaxilar en el ser humano y la teoría del color como resultado de la polaridad entre luz y oscuridad, frente a la concepción analítica y corpuscular de Newton. Algunos autores califican esa ciencia goetheana de pseudociencia.\n\nEn 1891 la Universidad de Rostock le concedió el doctorado en filosofía por una tesis sobre el concepto del yo en Fichte. En 1894 publicó «Die Philosophie der Freiheit» («La filosofía de la libertad»), que vendió pocos ejemplares y no le abrió la carrera académica que esperaba."
+      }
+     ]
+    },
+    {
+     "titulo": "Después de Weimar",
+     "cuando": "1896 – 1925",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1896 Elisabeth Förster-Nietzsche le ofreció organizar el archivo Nietzsche en Naumburg y él rechazó la oferta. En 1897 Steiner dejó los archivos de Weimar y se trasladó a Berlín, donde fue director, copropietario y colaborador activo de la revista literaria «Magazin für Literatur». Más tarde fundó la antroposofía y desarrolló la pedagogía Waldorf, la agricultura biodinámica y la medicina antroposófica, entre otras aplicaciones de su pensamiento. La Wikipedia inglesa señala que muchas de sus ideas son pseudocientíficas. Murió el 30 de marzo de 1925 en Dornach."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La ficha oficial y los artículos leídos lo sitúan como colaborador y editor a las órdenes de Bernhard Suphan; el primer director del archivo fue Erich Schmidt. Ninguna fuente leída hoy lo presenta como director del centro en 1888. Los artículos discrepan levemente sobre el final: el inglés dice que permaneció en el archivo hasta 1896 y que salió en 1897, y el alemán fija su residencia en Weimar hasta el 23 de junio de 1897. Tampoco aparece en lo leído un nombramiento directivo a los 27 años."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -118002,17 +118332,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Tyndallization",
       "url": "https://en.wikipedia.org/wiki/Tyndallization",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Tindalización",
       "url": "https://es.wikipedia.org/wiki/Tindalizaci%C3%B3n",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): John Tyndall",
       "url": "https://en.wikipedia.org/wiki/John_Tyndall",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Encyclopedia.com: Bastian, Henry Charlton (artículo firmado por James E. Strick)",
@@ -118036,39 +118366,67 @@ window.CRONO = {
    "citas": [],
    "detalle": [
     {
-     "titulo": "El problema",
-     "nivel": "hecho",
-     "texto": "Hervir mata las bacterias activas, pero algunas forman esporas capaces de aguantar la ebullición y germinar después. Quien hervía un caldo y lo veía pudrirse podía creer que la vida había surgido en él."
+     "titulo": "Tyndall, el físico irlandés que estudió el polvo y los coloides",
+     "cuando": "1820 – 1876",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "John Tyndall nació el 2 de agosto de 1820 en Leighlinbridge, condado de Carlow, Irlanda, hijo de un agente de policía local, y murió el 4 de diciembre de 1893. Estudió en escuelas locales y trabajó para el Ordnance Survey; llegó a ser profesor de física de la Real Institución de Gran Bretaña, en Londres, entre 1853 y 1887. Su fama científica arrancó en la década de 1850 con el estudio del diamagnetismo. Investigó después la radiación infrarroja y las propiedades físicas del aire; en 1859 demostró la relación entre el dióxido de carbono atmosférico y lo que hoy se llama efecto invernadero. Escribió más de una docena de libros de divulgación científica y pronunció durante años conferencias demostrativas ante públicos muy amplios.\n\nEstudiando la dispersión de la luz por partículas en gases y líquidos, fenómeno hoy llamado efecto Tyndall, desarrolló el nefelómetro y otros aparatos que hacían visibles las propiedades de aerosoles y coloides con haces de luz concentrada sobre fondo oscuro. Fue el primero en observar y describir la termoforesis en aerosoles. Sus libros y conferencias le proporcionaron una posición económica holgada: no hay constancia de que poseyera patentes comerciales, y parte de lo que cobraba como asesor científico ocasional de organismos cuasigubernamentales lo donaba a fines benéficos. Su gira de conferencias por Estados Unidos en 1872 le reportó una suma considerable, que entregó de inmediato a un fideicomiso para fomentar la ciencia en América. Al morir dejó una fortuna de 22.122 libras."
+      }
+     ]
     },
     {
-     "titulo": "Cómo se descubrió",
-     "nivel": "hecho",
-     "texto": "Tyndall construyó una caja de madera con ventanas y untó sus paredes con glicerina: a los pocos días, el polvo se había pegado y el aire quedaba sin partículas visibles ni con luz intensa. En 1875 los caldos y la orina hervidos se conservaban meses dentro de ella y se pudrían en pocos días al aire corriente. En 1876 algunos se estropearon dentro de la caja. Averiguó que estaban contaminados con esporas secas procedentes del heno del laboratorio y, apoyándose en Ferdinand Cohn, sostuvo que esas formas sobrevivían al hervor."
+     "titulo": "El problema: hervir no bastaba y la caja de aire puro",
+     "cuando": "1875 – 1876",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hervir mata las bacterias activas, pero algunas forman endosporas capaces de resistir la ebullición y germinar después en nuevas bacterias. Quien hervía un caldo y a los pocos días lo veía pudrirse podía concluir que la vida había nacido allí de la nada. En el debate sobre la generación espontánea, Tyndall necesitaba aire libre de partículas. Construyó una caja cuadrada de madera con un par de ventanas de vidrio y untó por dentro las paredes y el suelo con glicerina, un jarabe pegajoso. Tras unos días de espera, el polvo y los gérmenes flotantes habían quedado adheridos a las paredes o depositados en el suelo pegajoso, y el aire de la caja aparecía limpio incluso bajo haces de luz intensos.\n\nHirvió caldos y orina y los dejó en aquel aire purificado y en aire corriente. En 1875 los del interior se conservaban meses, mientras los de fuera se putrefactaban en pocos días. En 1876, sin embargo, Tyndall no logró reproducir el resultado de forma constante: algunos caldos supuestamente esterilizados por calor se estropearon dentro de la caja. Investigando la causa, halló esporas bacterianas viables en caldos hervidos que creía estériles y averiguó que estaban contaminados con esporas secas procedentes del heno del laboratorio. Apoyándose en las investigaciones de Ferdinand Cohn, sostuvo que todas las bacterias mueren con el hervido simple salvo que hayan formado esporas capaces de sobrevivirlo, y se propuso encontrar el modo de acabar también con ellas."
+      }
+     ]
     },
     {
-     "titulo": "El método",
-     "nivel": "hecho",
-     "texto": "Se calienta la sustancia hasta el punto de ebullición, o poco menos, durante unos 15 minutos, tres días seguidos. Entre uno y otro se guarda húmeda y templada para que las esporas supervivientes germinen; ya convertidas en bacterias, el calentamiento siguiente las mata. Fue la primera manera eficaz conocida de eliminar las esporas."
+     "titulo": "El método: calentar, dejar germinar y repetir",
+     "cuando": "1877 según la ficha; 1887 según la Wikipedia en español",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El procedimiento que la ficha llama tindalización consiste en calentar la sustancia hasta el punto de ebullición o justo por debajo y mantenerla así unos quince minutos, tres días consecutivos. Entre un calentamiento y el siguiente se guarda húmeda y a temperatura templada, de modo que las esporas supervivientes germinan y se convierten en bacterias activas; el calor del día siguiente las mata. En ese ambiente favorable no se forman nuevas esporas a partir de las bacterias. Fue el primer método conocido eficaz contra las esporas bacterianas resistentes al calor y, en su época, sirvió para ratificar la teoría de los gérmenes frente a críticos cuyos experimentos fallaban por la misma causa.\n\nLa ficha fecha el método en 1877. La Wikipedia en español, en cambio, atribuye la idea a John Tyndall (1820-1893) en 1887; el artículo inglés no le da fecha. La diferencia se recoge más abajo.\n\nSí coinciden las fuentes en lo esencial: el nombre procede del inventor, el método se dirige contra las endosporas que resisten al calor y sigue usándose de manera ocasional."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien llama a Tyndall una especie de Pasteur británico y le atribuye la paternidad de la asepsia moderna. En la misma lectura se afirma que la tindalización elimina incluso las bacterias esporuladas que resisten el calor, que investigó los coloides y que figura entre los fundadores de una química materialista."
+      }
+     ]
     },
     {
-     "titulo": "Hoy",
-     "nivel": "hecho",
-     "texto": "Lo habitual es el autoclave: 121 °C a presión durante 15 minutos. La tindalización funciona bien en la práctica pero no se considera del todo fiable, porque alguna espora puede sobrevivir; se reserva para lo que no soporta la presión, como semillas o ciertos alimentos."
+     "titulo": "El peso en el debate: la lectura de James Strick",
+     "cuando": "1877 – 1880",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "El historiador James Strick sostiene que el hallazgo de las esporas suele presentarse como el experimento decisivo contra la generación espontánea, pero que esa lectura es en buena parte posterior. A su juicio, Tyndall tuvo que contradecir algunos de sus propios ensayos de 1875 y 1876, y pocos partidarios de Bastian se dieron por convencidos."
+      }
+     ]
     },
     {
-     "titulo": "Su peso en el debate, según Strick",
-     "nivel": "tesis",
-     "texto": "Para el historiador James Strick, el hallazgo de las esporas se suele tomar como el experimento decisivo contra la generación espontánea, pero esa lectura es en parte posterior: Tyndall tuvo que contradecir algunos de sus ensayos de 1875-1876 y pocos partidarios de Bastian se dieron por convencidos."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Artur Sala, Tyndall, al que llama el «Pasteur inglés», sería el padre de la asepsia moderna; la tindalización acaba incluso con las bacterias esporuladas. Añade que investigó los coloides y que figura entre los fundadores de la química materialista."
+     "titulo": "Hoy: el autoclave y los límites del método",
+     "cuando": "Siglo XX – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lo habitual hoy es el autoclave: calentar la sustancia a 121 °C durante quince minutos en un sistema a presión. Cuando falta equipo o el material no aguanta esa temperatura, se recurre a calor no presurizado, hasta unos 100 °C. La tindalización funciona bien en la práctica, pero no se considera del todo fiable: alguna espora puede sobrevivir y luego germinar y multiplicarse. Por eso no se usa a menudo; se reserva para lo que no soporta el calor presurizado, como semillas de plantas, la leche de cabra o ciertos materiales muy sensibles al calor."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La Wikipedia en español fecha el método en 1887; la versión de esta ficha, con una bibliografía médica, lo fecha en 1877, que encaja con los experimentos de 1875-1876. Parece una errata de aquella, sin confirmar. Tyndall era irlandés, no inglés. Lo de padre de la asepsia y de la química materialista no aparece en lo leído. Es una lectura de trabajo de Nexus, no un dato."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes no coinciden en la fecha: la ficha, con una bibliografía médica, data el método en 1877; la Wikipedia en español lo atribuye a 1887, y el artículo inglés no da año. La discrepancia parece una errata de la enciclopedia, pero no está confirmada. Tyndall era irlandés, no inglés, pese al apodo recogido en la ficha. Que se le pueda llamar padre de la asepsia moderna o fundador de una química materialista no aparece en los artículos leídos: son lecturas de divulgación sin respaldo comprobado. Tampoco se ha leído aquí la bibliografía médica original que sostiene 1877."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -122926,12 +123284,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Unión Interparlamentaria",
       "url": "https://es.wikipedia.org/wiki/Unión_Interparlamentaria",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Inter-Parliamentary Union",
       "url": "https://en.wikipedia.org/wiki/Inter-Parliamentary_Union",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Inter-Parliamentary Union (sitio oficial): History of the IPU",
+      "url": "https://www.ipu.org/about-ipu/history-ipu",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -122949,24 +123312,101 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Cómo nació",
-     "nivel": "hecho",
-     "texto": "La fundaron el francés Frédéric Passy y el británico William Randal Cremer como primer foro permanente de negociación política multilateral, con el arbitraje de conflictos como fin inicial. En la conferencia del 30 de junio de 1889 hubo ocho miembros: Austria-Hungría, Bélgica, Dinamarca, Francia, Italia, Liberia, España y Reino Unido; Estados Unidos asistió sin adherirse. Entonces participaban parlamentarios a título individual."
+     "titulo": "Antecedentes: parlamentarios por el arbitraje",
+     "cuando": "1870 – 1888",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La idea de reunir a parlamentarios de distintos países para resolver disputas por arbitraje ganaba terreno entre los pacifistas en las décadas de 1870 y 1880. El inglés William Randal Cremer nació en la pobreza, trabajó como carpintero y dirigente sindical y llegó a la Cámara de los Comunes en 1885. El francés Frédéric Passy procedía de una familia adinerada e influyente y era un economista respetado. Ambos promovían por separado el arbitraje entre naciones."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Cremer consiguió que 234 colegas diputados firmaran un documento que proponía un tratado de arbitraje con Estados Unidos y encabezó una delegación que lo presentó al presidente Grover Cleveland. El Congreso no lo aprobó, pero la visita dio alas a la causa: en junio de 1888 el Senado estadounidense aceptó la idea de recurrir al arbitraje con otros gobiernos siempre que fuera posible. Por su parte, Passy presentó en Francia una moción para que su Gobierno aprovechara toda mediación o arbitraje. Cremer le escribió entonces para reunirse e intercambiar puntos de vista."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El encuentro se celebró en el Grand Hotel de París el 31 de octubre de 1888. Acudieron nueve diputados británicos y veinticinco franceses; Passy presidió, y Cremer y Sir George Campbell fueron vicepresidentes. Concluyeron que un tratado de arbitraje entre Francia y Estados Unidos era más probable que uno angloestadounidense por los contenciosos de Irlanda y Canadá. Decidieron verse al año siguiente e invitar a parlamentarios partidarios del arbitraje de todo el mundo. Un comité organizó una conferencia en París para el 29 y el 30 de junio de 1889, aprovechando la Exposición Universal."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo después",
-     "nivel": "hecho",
-     "texto": "Intervino en la creación de la Corte Permanente de Arbitraje de La Haya y apoyó la Sociedad de Naciones y la ONU. Ocho de sus personalidades recibieron el Nobel de la Paz. Tuvo sede en Berna, Bruselas y Oslo, y en Ginebra desde 1921. Es observadora permanente en la Asamblea General de la ONU desde 2002.\n\nHoy reúne 183 parlamentos nacionales; algunos son de países que los índices no consideran democráticos."
+     "titulo": "La conferencia de París y el nacimiento de la Unión",
+     "cuando": "1888 – 1889",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al ver el modesto salón escogido para la conferencia, Cremer lo consideró poco adecuado y lo cambió por el Hotel Continental. En la cita se reunieron 55 diputados franceses, 28 británicos, cinco italianos y uno por cada parlamento de Bélgica, Dinamarca, Hungría, Liberia, España y Estados Unidos. En la segunda jornada acordaron celebrar una reunión cada año. La Conferencia Interparlamentaria —más tarde, Unión Interparlamentaria— nació oficialmente el 30 de junio de 1889; Passy fue elegido presidente y Cremer vicepresidente."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia inglesa cuenta ocho países miembros en la fundación —Austria-Hungría, Bélgica, Dinamarca, Francia, Italia, Liberia, España y Reino Unido— y precisa que Estados Unidos asistió sin adoptar formalmente el tratado de arbitraje. La historia oficial de la organización menciona a Hungría en lugar de Austria-Hungría. Pero en ambos relatos los participantes lo eran a título individual: los parlamentos nacionales como miembros llegarían después."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Al margen de la versión oficial, que la presenta como un foro de cooperación pacífica, hay quien fija en 1889, y en esta organización, el comienzo del globalismo contemporáneo. Esa lectura pone como fundador al diputado inglés William Randal Cremer y subraya que la sede permanente está en Ginebra."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Giuseppe Nocera, el globalismo moderno nace en 1889 con ella; destaca su corona de olivo, como en el Imperio romano y la ONU, y que concede estatus de observador a unas 70 organizaciones, entre ellas la Internacional Socialista."
+     "titulo": "Berna, Carnegie y el primer secretariado profesional",
+     "cuando": "1892 – 1933",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tres años después de la conferencia, la organización estableció en Berna su sede, la Oficina Interparlamentaria. Albert Gobat, premio Nobel de la Paz en 1902, fue secretario general voluntario hasta 1909. La sede pasó luego de Berna (1892–1911) a Bruselas (1911–1914), Oslo (1914–1920) y Ginebra, donde está desde 1921. La organización adoptó su nombre actual, Unión Interparlamentaria, en 1899."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Cremer impulsó el nombramiento de Christian Lange como primer secretario general profesional, cargo que ocupó entre 1909 y 1933. La historia oficial de la Unión atribuye a Andrew Carnegie haber dado a la entidad una base financiera más firme. No añade la cuantía de esa ayuda ni el nombre de otros financiadores."
+      }
+     ]
+    },
+    {
+     "titulo": "Arbitraje, premios Nobel y Sociedad de Naciones",
+     "cuando": "1899 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Unión tuvo un papel importante en la creación de la Corte Permanente de Arbitraje de La Haya en 1899. Sus llamamientos a favor de una institución internacional que vinculara a los gobiernos ayudaron, según su propia historia, a preparar el terreno de la Sociedad de Naciones (1919) y de las Naciones Unidas (1945). Ocho personalidades relacionadas con ella obtuvieron el premio Nobel de la Paz: Frédéric Passy (1901), Albert Gobat (1902), William Randal Cremer (1903), Fredrik Bajer (1908), Auguste Marie François Beernaert (1909), Henri La Fontaine (1913), Christian Lange (1921) y Ferdinand Buisson (1927)."
+      }
+     ]
+    },
+    {
+     "titulo": "De la Sociedad de Naciones a la ONU",
+     "cuando": "1945 – 2002",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la segunda mitad del siglo XX la Unión estrechó su relación con las Naciones Unidas. En 1995 celebró una sesión especial en el Salón de la Asamblea General por el cincuenta aniversario de la ONU, en la que se planteó una cooperación más estrecha. El 24 de julio de 1996 firmó con el secretario general un acuerdo que la Asamblea General ratificó después y que la reconocía como la organización mundial de los parlamentos. El 19 de noviembre de 2002 recibió el estatus de observador permanente en la Asamblea General."
+      }
+     ]
+    },
+    {
+     "titulo": "Parlamentos, presupuesto y lectura simbólica",
+     "cuando": "2001 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 2001 cualquier parlamento constituido conforme a las leyes de un Estado soberano, cuya población representa y en cuyo territorio funciona, puede solicitar la afiliación; la decisión de admitir o readmitir corresponde al Consejo Directivo. La Wikipedia inglesa da para 2025 un total de 183 parlamentos nacionales miembros y 15 asociados, en su mayoría regionales; la española habla de 178 parlamentos nacionales y 12 asambleas parlamentarias regionales asociadas. La propia Wikipedia inglesa advierte de que algunos Estados miembros no son democráticos según los índices al uso."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Asamblea, que se reúne dos veces al año, reúne a los parlamentarios designados por los miembros. El Consejo Directivo, con tres representantes por cada uno, elige al presidente para tres años, nombra al secretario general, aprueba cada año el programa y el presupuesto y fija la escala de contribuciones. El Comité Ejecutivo es el órgano administrativo y la Secretaría, dirigida por el secretario general, ejecuta el presupuesto, administra el patrimonio y ordena los pagos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Quienes ven en la Unión algo más que un foro parlamentario subrayan el simbolismo de su emblema: la corona de olivo se parecería a la que lucen el Imperio romano y la ONU. La misma lectura cuenta que unas setenta organizaciones tienen hoy estatus de observador ante la Unión; la Internacional Socialista figuraría en esa lista."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su papel en la formación de organismos internacionales consta. Que sea el origen de un plan es interpretación del autor. En lo leído no aparecen el logotipo ni la lista de observadores.\n\nPendiente: quién la financió en sus primeras décadas."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El papel de la Unión en la formación de organismos internacionales está documentado. En cambio, que su nacimiento sea el origen de un plan globalista es una interpretación que no comparte la versión académica. En los artículos consultados no aparecen el emblema descrito ni la lista de unas setenta organizaciones observadoras con la Internacional Socialista. Tampoco consta la cuantía de la aportación de Andrew Carnegie ni el detalle de la financiación de las primeras décadas: la historia oficial solo dice que colocó a la entidad sobre una base financiera más sólida."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -125730,12 +126170,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Unión Postal Universal",
       "url": "https://es.wikipedia.org/wiki/Uni%C3%B3n_Postal_Universal",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Universal Postal Union",
       "url": "https://en.wikipedia.org/wiki/Universal_Postal_Union",
-      "consultado": "2026-11-23"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -125749,29 +126189,77 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "El problema",
-     "nivel": "hecho",
-     "texto": "Los tratados postales bilaterales podían tardar años; el de Estados Unidos con Francia se negoció desde 1852, se firmó en 1857 y caducó. El director general de Correos estadounidense, Montgomery Blair, impulsó en 1863 un congreso en París que fijó principios sin llegar a acuerdo."
+     "titulo": "Los tratados postales bilaterales y el congreso de 1863",
+     "cuando": "1852 – 1863",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Antes de que existiera la unión, cada par de países que intercambiaba correo tenía que negociar su propio tratado postal. Si no había tratado que permitiera la entrega directa, las cartas pasaban por un país intermediario, y los acuerdos se solapaban. Los tratados podían tardar años: Estados Unidos redactó uno con Francia en 1852, pero las dos partes no se ponían de acuerdo en cómo dividir el franqueo interior; se firmó en 1857 y se dejó caducar. Cuando el nuevo ministro estadounidense en París, Elihu Washburne, llegó en 1869, comprobó que no había arreglo postal entre ambos países. Volvieron a canjear las ratificaciones en julio de 1874, tres meses antes de que la unión hiciera innecesario el tratado.\n\nEn 1853 Estados Unidos tenía tratado con Prusia, pero algunos Estados del sur de Alemania enviaban su correo a América vía Francia; sin tratado con Francia, las cartas viajaban en barcos británicos o belgas. El director general de Correos estadounidense, Montgomery Blair, impulsó un congreso postal internacional en París en 1863. Los delegados fijaron principios generales de cooperación postal, pero no cerraron un acuerdo; según la voz española, la conferencia reunió a quince delegados europeos y americanos y solo produjo acuerdos separados. La voz española cita entre los proyectos previos el de Rowland Hill para uniformar el tamaño de las cartas."
+      }
+     ]
     },
     {
-     "titulo": "El tratado de Berna",
-     "nivel": "hecho",
-     "texto": "La victoria alemana de 1870 despejó el camino. Con tarifas unificadas dentro del nuevo imperio, el director de Correos alemán, Heinrich von Stephan, convocó un congreso en 1874. El tratado de Berna, del 9 de octubre, firmado por 21 países, 19 europeos, creó la Unión General de Correos, con tarifa uniforme e igual trato para el correo extranjero y el interior. En 1878 tomó el nombre de Unión Postal Universal."
+     "titulo": "La unificación alemana y el Tratado de Berna",
+     "cuando": "1870 – 1874",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La victoria alemana en la guerra franco-prusiana despejó el obstáculo. Tras derrotar a Napoleón III en 1870, la Confederación de Alemania del Norte y los Estados del sur se unieron en el Imperio alemán. La Reichspost estableció una tarifa y un reglamento uniformes dentro del nuevo país, pero esa uniformidad terminaba en la frontera: el franqueo de Berlín a Nueva York variaba según el barco que cruzara el Atlántico. Para ordenar el correo internacional, el director general de Correos alemán, Heinrich von Stephan, convocó otro congreso en Berna. La voz española fecha la conferencia el 15 de septiembre de 1874.\n\nLos delegados aceptaron las propuestas de von Stephan y el Tratado de Berna se firmó el 9 de octubre de 1874. Nació la Unión General de Correos. El tratado lo firmaron 21 países, 19 de ellos europeos, y la membresía creció pronto con nuevas incorporaciones."
+      }
+     ]
     },
     {
-     "titulo": "Reparto de ingresos y ONU",
-     "nivel": "hecho",
-     "texto": "El tratado dejaba al país de origen todo el franqueo, suponiendo que cada carta traería respuesta; los flujos desiguales obligaron después a revisarlo. En 1948 pasó a ser agencia especializada de la ONU. Tiene hoy 192 miembros y sede en Berna."
+     "titulo": "Lo que estableció Berna: tarifa única y franqueo retenido",
+     "cuando": "1874 – 1924",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Tratado de Berna fijó una tarifa única para enviar una carta a cualquier parte del mundo y obligó a dar al correo extranjero el mismo trato que al interior. Cada país conservaba todo el dinero que recaudaba por el franqueo internacional, sin compensar al país que hacía la entrega. La idea era que cada carta provocara una respuesta y que los flujos se equilibraran; también dejó de hacer falta pegar sellos de los países por los que pasaba el envío, porque los sellos de los miembros se aceptaban en toda la ruta internacional.\n\nEl supuesto falló con otras clases de correo. En 1906 el servicio postal italiano entregaba 325 000 publicaciones periódicas enviadas desde otros países a Italia, mientras los editores italianos no enviaban ninguna al exterior. El sistema además animaba a reenviar el correo a través de otro país, que soportaba los costes de transporte hasta el destino final. El reenvío se prohibió en 1924, pero la unión no tomó medidas sobre los flujos desequilibrados hasta 1969."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Giuseppe Nocera cuenta que la unión fue absorbida por la ONU al terminar la Segunda Guerra Mundial y la cita como ejemplo del control de los servicios de correo."
+     "titulo": "Un nombre nuevo y la agencia de la ONU",
+     "cuando": "1878 – 1948",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el segundo congreso, en 1878, la organización tomó el nombre de Unión Postal Universal. El francés fue la única lengua oficial hasta que el inglés se añadió como lengua de trabajo en 1994. La mayoría de las publicaciones, incluida la revista Union Postale, salen en las seis lenguas oficiales de la ONU.\n\nTras la fundación de las Naciones Unidas, la UPU se convirtió en agencia especializada en 1948. La voz española precisa que el acuerdo entró en vigor el 1 de julio de 1948. Su sede está en Berna; la voz inglesa le atribuye 192 miembros (190 Estados y dos membresías conjuntas de territorios dependientes) y la española da 191 países. La voz española explica que la UPU fija tarifas y límites de peso y tamaño, establece las condiciones de aceptación de la correspondencia y regula materias como las sustancias infecciosas y radiactivas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una interpretación sostiene que la ONU absorbió a la UPU al concluir la Segunda Guerra Mundial y pone ese caso entre los ejemplos de cómo se controlan los servicios de correo."
+      }
+     ]
+    },
+    {
+     "titulo": "Las tarifas terminales y los flujos desequilibrados",
+     "cuando": "1969 – 1999",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El problema de los flujos desequilibrados se agravó con la descolonización: decenas de excolonias entraron en la UPU como Estados independientes, recibían más correo del que enviaban y pidieron cobrar por la entrega. En 1969 la UPU creó las tarifas terminales: cuando dos países tenían flujos desiguales, el que enviaba más correo pagaba una cuota al que recibía más, calculada por la diferencia de peso entre lo enviado y lo recibido. Como el consejo ejecutivo no logró en cinco años un sistema de costes, las tarifas se fijaron de manera arbitraria en medio franco oro (0,163 derechos de giro) por kilogramo. Desde 1969 se anuncia el 9 de octubre, Día Mundial del Correo, el mejor servicio postal del año.\n\nLas tarifas se triplicaron en 1974, hasta 1,5 francos oro, y volvieron a triplicarse en 1979, hasta 4,5; en 1984 subieron otro 45 %. Al ser fijas, los países de costes bajos que recibían más correo del que enviaban obtenían margen; entre ellos había tanto países en desarrollo como desarrollados, casos de Estados Unidos y Reino Unido. Como la cuota se pagaba por peso, las publicaciones periódicas pagaban tarifas mucho más altas que las cartas. En 1988 se añadió un cargo por pieza para encarecer el reenvío; en 1991 se adoptó un sistema de umbrales con tarifas distintas para cartas y publicaciones en países que recibieran al menos 150 toneladas al año, y en 1999 se establecieron tarifas específicas por país para los industrializados y más bajas para los países en desarrollo."
+      }
+     ]
+    },
+    {
+     "titulo": "Estados Unidos, China y la crisis de 2018–2019",
+     "cuando": "2010 – 2025",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 2010 Estados Unidos era emisor neto porque enviaba mercancías al exterior; ese año el Servicio Postal estadounidense obtuvo un superávit de 275 millones de dólares en el correo internacional. El sistema solo estaba abierto a servicios postales estatales, y las bajas tarifas terminales daban ventaja a USPS frente a operadores privados como DHL y FedEx. Para proteger sus beneficios, Estados Unidos votó con los países en desarrollo para mantener bajas las tarifas; Alemania y Noruega querían subirlas. El cálculo se volvió en contra: con el comercio electrónico Estados Unidos empezó a importar más por correo y en 2015 el Servicio Postal registró por primera vez un déficit neto en correo internacional, que subió a 80 millones de dólares en 2017. En 2016 la UPU aprobó un nuevo sistema de remuneración; el Departamento de Estado dijo que mejoraría la cobertura de costes de los paquetes procedentes de China y otros países en desarrollo, aunque el presidente de la Comisión Reguladora Postal discrepó.\n\nLa guerra comercial entre China y Estados Unidos desde 2018 puso el asunto en primera línea, porque enviar un paquete de China a Estados Unidos costaba menos que una carta local. La escala de desarrollo postal de la UPU clasificaba a Estados Unidos en el grupo I y a China en el grupo III, con México y Turquía, de modo que China pagaba tarifas terminales más bajas. El 17 de octubre de 2018 Estados Unidos anunció que saldría de la UPU en un año y fijaría sus propias tarifas.\n\nLa UPU convocó un congreso extraordinario del 24 al 26 de septiembre de 2019, el tercero de su historia. Se rechazó una propuesta de Estados Unidos y Canadá para autofijar de inmediato las tarifas y se aprobó por unanimidad un compromiso franco-alemán: tarifas autodeclaradas de hasta el 70 % de la tarifa postal interior y subidas de las tarifas de la UPU del 119 al 164 %, escalonadas entre 2021 y 2025. Los países que recibieran más de 75 000 toneladas de correo, entonces solo Estados Unidos, podían acogerse desde el 1 de julio de 2020 a tarifas autodeclaradas aceleradas a cambio de una «contribución» anual de 8 millones de dólares durante cinco años. El asesor de Trump, Peter Navarro, dijo que el acuerdo superaba el objetivo, pero negó que Estados Unidos comprara el trato con ese pago; el director de la UPU, Siva Somasundram, lo llamó decisión histórica para el multilateralismo."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El paso a la ONU en 1948 consta; «absorbida» es la palabra del autor para una relación de agencia especializada. La ficha no recoge qué control concreto describe.\n\nPendiente: las normas actuales de reparto de costes entre países."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La entrada de la UPU en la ONU está documentada como la de una agencia especializada, con acuerdo en vigor el 1 de julio de 1948. Llamarlo absorción es una interpretación; los textos leídos no concretan qué control sobre el correo se derivaría de esa relación ni quién lo ejercería.\n\nNo se han leído las normas vigentes de reparto de costes entre países: las voces consultadas llegan a las reformas de 2016 y al acuerdo de 2019, y no permiten describir el sistema actual. Tampoco coinciden las cifras de miembros: la voz inglesa da 192 y la española 191 países."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -130228,7 +130716,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Adolf Hitler",
       "url": "https://es.wikipedia.org/wiki/Adolf_Hitler",
-      "consultado": "2026-11-02"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Adolf Hitler",
+      "url": "https://en.wikipedia.org/wiki/Adolf_Hitler",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): William Randolph Hearst",
+      "url": "https://en.wikipedia.org/wiki/William_Randolph_Hearst",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -130253,24 +130751,85 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Dictador alemán de origen austriaco (Braunau, 1889 – Berlín, 1945), hijo de un agente de aduanas, Alois Hitler, hijo ilegítimo que llevó 39 años el apellido de su madre, Schicklgruber, hasta ser reconocido en 1876."
+     "titulo": "Orígenes y juventud",
+     "cuando": "1889 – 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Adolf Hitler nació el 20 de abril de 1889 en Braunau am Inn (Alta Austria), entonces Imperio austrohúngaro, y murió en Berlín el 30 de abril de 1945. Su padre, Alois Hitler, era agente de aduanas y había sido hijo ilegítimo: durante sus primeros treinta y nueve años llevó el apellido de su madre, Schicklgruber, hasta que en 1876 fue reconocido como hijo de Johann Georg Hiedler. Su madre, Klara Pölzl, era la tercera esposa de Alois y prima suya; de los seis hijos de la pareja solo Adolf y su hermana Paula llegaron a la edad adulta.\n\nDe joven quiso ser pintor y dejó los estudios secundarios a los dieciséis años sin título. Ya entonces era un nacionalista pangermano convencido."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura afirma que Hitler procedería, por la rama de su abuela, de la casa de los Rothschild, donde ella habría trabajado; lo da por un dato histórico que nadie habría rebatido."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Entró en 1919 en el Partido Obrero Alemán y lo dirigió desde 1921. Tras un golpe fallido en Múnich escribió en prisión parte de Mein Kampf. Canciller en 1933 y Führer desde 1934, estableció un régimen totalitario, inició la Segunda Guerra Mundial en 1939 y fue figura clave del Holocausto, el genocidio de unos 11 millones de personas, entre ellas judíos, gitanos, eslavos, personas con discapacidad, homosexuales y opositores. Se suicidó en 1945."
+     "titulo": "Del partido al umbral del poder",
+     "cuando": "1919 – 1933",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se afilió en 1919 al Partido Obrero Alemán, antecedente del Partido Nacionalsocialista, y en 1921 asumió su dirección. En 1923 fracasó su intento de tomar el poder con el golpe de la cervecería Bürgerbräukeller de Múnich; fue condenado a cinco años, salió en libertad ocho meses después, en 1924, y en prisión redactó la primera parte de «Mein Kampf».\n\nLa Gran Depresión de 1929 y el descontento por la derrota en la Primera Guerra Mundial y el Tratado de Versalles impulsaron su ascenso. En 1930 los nazis fueron la segunda fuerza del Parlamento y en 1932 la primera, aunque sin mayoría para gobernar. Desde 1931 Walther Funk le presentó a poderosos industriales y varias empresas empezaron a financiarlo, entre ellas la aseguradora Allianz; la mayoría de las empresas alemanas, sin embargo, se negaron a apoyarlo. Las maniobras de Franz von Papen y del general Kurt von Schleicher ante el presidente Paul von Hindenburg le abrieron el camino."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, descendería por su abuela de un linaje Rothschild; Hearst publicó artículos suyos, según Quigley; Hitler veía a Estados Unidos como principal país eugenésico y el Tercer Reich habría fracasado para que triunfara un cuarto. Hay más afirmaciones en «Según los autores»."
+     "titulo": "Canciller y dictador",
+     "cuando": "1933 – 1934",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 30 de enero de 1933 Hindenburg lo nombró canciller. Políticos conservadores como Papen e industriales ricos como Emil Kirdorf pensaron que podrían controlarlo; para la campaña de las elecciones del 5 de marzo, un grupo de industriales donó tres millones de marcos de la época después de que Hermann Göring les asegurara que probablemente serían las últimas elecciones en cien años.\n\nEl 27 de febrero de 1933 ardió el edificio del Reichstag; la autoría del incendio sigue sin estar clara, pero Hitler se benefició de él. Al día siguiente se aprobó un decreto de emergencia que suspendió la libertad de expresión, de prensa, de reunión y otros derechos fundamentales. Con la persecución de comunistas y socialdemócratas, la ley habilitante del 23 de marzo —aprobada por 441 votos contra 94— le dio poderes legislativos por cuatro años, incluso para apartarse de la Constitución. El 14 de julio se ilegalizaron todos los partidos salvo el nazi. A la muerte de Hindenburg, el 2 de agosto de 1934, Hitler se autoproclamó Führer y asumió la jefatura del Estado junto a la Cancillería. En la «Noche de los cuchillos largos» eliminó a rivales y colaboradores de su propio partido."
+      }
+     ]
+    },
+    {
+     "titulo": "La prensa que lo publicó: Hearst",
+     "cuando": "1933 – 1941",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la subida de Hitler al poder, William Randolph Hearst se convirtió en partidario del Partido Nazi: ordenó a sus periodistas publicar una cobertura favorable de la Alemania nazi y permitió que dirigentes nazis publicaran artículos en sus periódicos. Sus diarios difundieron sin réplica columnas de Hermann Göring, Alfred Rosenberg y el propio Hitler, además de Mussolini. En 1934, después de consultar con dirigentes judíos, Hearst fue a Berlín a entrevistar a Hitler; cuando este le preguntó por qué la prensa estadounidense lo entendía tan mal, Hearst respondió que los estadounidenses creían en la democracia y rechazaban la dictadura. Después de la Noche de los Cristales Rotos, en noviembre de 1938, la prensa de Hearst culpó a Hitler y a los nazis; en 1941, con motivo de la invasión nazi de la Unión Soviética, Hearst llamó a Hitler «salvador de Europa»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura afirma que en varios diarios de Hearst se publicaron textos firmados por Hitler y remite como fuente a Carroll Quigley y su libro «Tragedia y esperanza»."
+      }
+     ]
+    },
+    {
+     "titulo": "Eugenesia, rearme y control de la economía",
+     "cuando": "1933 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1934 Hitler nombró a Hjalmar Schacht ministro de Economía y al año siguiente plenipotenciario para la economía de guerra. La reconstrucción y el rearme se financiaron con bonos Mefo, impresión de dinero y la confiscación de bienes de personas detenidas como enemigas del Estado, entre ellas judíos; el desempleo bajó de seis millones en 1932 a menos de un millón en 1936. Los efectos negativos de la inflación se compensaron después con oro de las tesorerías de países anexionados y con oro confiscado a la población civil, en su mayoría judía.\n\nEl régimen aplicó medidas raciales y eugenésicas desde el principio: en abril de 1933 llamó al boicot contra los negocios judíos y promulgó leyes que excluían a los judíos de la administración pública y restringían su presencia en la abogacía, la medicina y las universidades. Las políticas eugenésicas tempranas de Hitler se dirigieron a niños con discapacidades físicas y del desarrollo en un programa de eutanasia infantil iniciado en 1939; autorizó además un programa paralelo para adultos institucionalizados con discapacidad grave, la Aktion T4, supervisado por Philipp Bouhler y Karl Brandt."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Hitler veía en Estados Unidos el modelo eugenésico por antonomasia y que trazaba un hilo entre las ligas de ese país y el nazismo. La misma lectura interpreta que el tercer Reich cayó para dejar paso a un cuarto."
+      }
+     ]
+    },
+    {
+     "titulo": "La guerra, el Holocausto y el final",
+     "cuando": "1939 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 1 de septiembre de 1939, con la invasión de Polonia, Hitler inició la Segunda Guerra Mundial en Europa. Bajo su dirección, las fuerzas alemanas y sus aliados ocuparon en 1941 buena parte de Europa, de África del Norte y de Asia hasta ser derrotados en 1945. Fue responsable del Holocausto, el exterminio sistemático de unos once millones de personas —entre ellas unos seis millones de judíos, además de eslavos, gitanos, personas con discapacidad, homosexuales, testigos de Jehová, socialistas, comunistas y opositores—, y de la muerte de al menos 55 millones de personas por su política de conquista y subyugación racial, en su mayor parte civiles.\n\nEn los últimos días, Berlín quedó rodeada por el Ejército Rojo. Hitler se casó con Eva Braun el 29 de abril de 1945 y al día siguiente, 30 de abril, se suicidó con ella en el búnker de la Cancillería; sus cadáveres fueron quemados. En su testamento político acusó a los judíos de provocar la guerra y atribuyó la derrota a los oficiales del Ejército."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Lo leído no menciona ningún antepasado Rothschild; que nadie lo haya refutado no sería prueba. Lo de los artículos concuerda con lo leído sobre Hearst, que publicó a dirigentes nazis.\n\nPendiente al seguir el dinero: quién financió al partido (ver Schacht)."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguno de los artículos leídos menciona antepasados Rothschild ni el supuesto empleo de la abuela; la genealogía que recogen se limita a Alois Hitler, hijo ilegítimo de Maria Schicklgruber y reconocido en 1876 como hijo de Johann Georg Hiedler. Que una afirmación no conste como refutada no la convierte en prueba.\n\nLo leído sí confirma que los diarios de Hearst publicaron columnas de Hitler y de otros dirigentes nazis; no se ha consultado a Carroll Quigley ni su libro. Tampoco aparece en los artículos leídos que Hitler llamara a Estados Unidos el principal país eugenésico, ni una relación de ligas estadounidenses con el nazismo, ni la idea de que el Tercer Reich fracasara para que triunfara un cuarto."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -133146,12 +133705,22 @@ window.CRONO = {
      {
       "titulo": "Freemasonry.bcy.ca: Russian masons",
       "url": "https://www.freemasonry.bcy.ca/texts/russia/russian_masons.html",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Anatoli Lunacharski",
       "url": "https://es.wikipedia.org/wiki/Anatoli_Lunacharski",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Anatoly Lunacharsky",
+      "url": "https://en.wikipedia.org/wiki/Anatoly_Lunacharsky",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): God-Building",
+      "url": "https://en.wikipedia.org/wiki/God-Building",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -133165,24 +133734,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Crítico, dramaturgo y político soviético (Poltava, 1875 – Menton, 1933), marxista desde los quince años; estudió en Zúrich."
+     "titulo": "Origen, formación y primeros destierros",
+     "cuando": "1875 – 1904",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Anatoli Vasílievich Lunacharski nació el 23 de noviembre de 1875 en Poltava, en el Imperio ruso, hoy Ucrania; la voz inglesa recoge también el 24. Fue dramaturgo, crítico literario, periodista y político comunista. Según la voz inglesa, era hijo de Alexandra Lunacharskaya y del consejero de Estado Alexander Antonov, y conservó el apellido y el patronímico del primer marido de su madre, el noble Vasili Lunacharski.\n\nSe hizo marxista a los quince años, en 1890. Desde 1894 estudió dos años en la Universidad de Zúrich, sin graduarse, con Richard Avenarius; allí conoció a Rosa Luxemburgo y Leo Jogiches y se unió al Partido Obrero Socialdemócrata de Rusia (POSDR). Volvió a Rusia en 1899; con María Uliánova, hermana de Lenin, reactivó el Comité de Moscú del partido hasta que los arrestaron. Después de nueva prisión fue desterrado; en el destierro se vinculó a Aleksandr Bogdánov, cuya hermana, Anna, casó en 1902. En 1903 el POSDR se dividió entre bolcheviques y mencheviques: Lunacharski intentó primero reconciliar a las dos alas y Bogdánov lo inclinó al bolchevismo. En 1904 se trasladó a Ginebra y llegó a ser uno de los colaboradores más activos de Lenin y redactor del primer periódico exclusivamente bolchevique, Vperiod."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Estuvo con los bolcheviques hasta 1905, se distanció de Lenin defendiendo unir marxismo y religión («construcción de Dios») y volvió en 1917. Comisario de Educación hasta 1929, impulsó la alfabetización, protegió teatros y artistas, fundó con Bogdánov el Proletkult y participó en un juicio teatral contra Dios. La reforma escolar fracasó."
+     "titulo": "La construcción de Dios y la ruptura con Lenin",
+     "cuando": "1905 – 1916",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la Revolución de 1905 volvió a Rusia, coeditó publicaciones bolcheviques como Novaya Zhizn y dio conferencias de arte y literatura; fue detenido y, tras sufrir graves cargos, huyó al extranjero en marzo de 1906. En 1908, cuando el partido se escindió entre los partidarios de Lenin y los de Bogdánov, Lunacharski apoyó a este último en un nuevo Vperiod. Escribió «Religión y socialismo» (1908–1911), donde sostuvo que Dios debía interpretarse como «la humanidad en el futuro»; de ahí le vino el calificativo de «constructor de Dios». La voz inglesa sobre la construcción de Dios explica que proponía una nueva religiosidad compatible con la ciencia, sin creencias sobrenaturales, que conservara la función moral y emocional de los rituales y símbolos y sustituyera a Dios por la humanidad y el ideal socialista. Lenin, que la consideraba una concesión al idealismo y a la reacción, la criticó en «Materialismo y empiriocriticismo» (1908) y la escuela quedó rechazada tras 1917.\n\nEn 1909 se reunió con Bogdánov y Máximo Gorki en la villa de este en Capri y allí abrieron una escuela para obreros socialistas rusos; en 1910 la escuela pasó a Bolonia y funcionó hasta 1911. En 1911 se instaló en París y fundó su propio Círculo de Cultura Proletaria. Al estallar la Primera Guerra Mundial adoptó una posición internacionalista y contraria a la guerra, lo que lo acercó a Lenin y a Trotski; en 1915 relanzó con Pável Lébedev-Polianski el periódico Vperiod con acento en la «cultura proletaria»."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, un documento del archivo del KGB lo da como miembro del Gran Oriente de Francia; le atribuye la frase «lo que necesitamos es odio»."
+     "titulo": "Regreso, Revolución de Octubre y el Narkomprós",
+     "cuando": "1917 – 1921",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la Revolución de Febrero de 1917 volvió a Rusia en un tren sellado, aunque no en el de Lenin. Ingresó en los Mezhraiontsy y, cuando estos se fusionaron con los bolcheviques en julio y agosto, se incorporó a ellos; era uno de sus oradores más populares. El 22 de julio fue detenido con Trotski acusado de incitar a las Jornadas de Julio y estuvo en la prisión de Kresti hasta septiembre.\n\nTriunfante la Revolución de Octubre, fue nombrado jefe del Comisariado del Pueblo de Educación (Narkomprós) en el primer Gobierno soviético; dirigió la Instrucción Pública entre 1917 y 1929. A los ocho días presentó la dimisión por el rumor de que los bolcheviques habían bombardeado la catedral de San Basilio al asaltar el Kremlin; la retiró dos días después. El 10 de noviembre de 1917 firmó un decreto que hacía de la enseñanza escolar un monopolio estatal en el ámbito local, sin que su departamento reclamara poder central sobre las escuelas; en diciembre ordenó poner las escuelas de la Iglesia bajo los sóviets locales. Se enfrentó al sindicato de maestros: en febrero de 1918, en el cuarto mes de huelga, mandó que todos los docentes se presentaran ante sus sóviets y se sometieran a reelección, y en marzo disolvió el sindicato y confiscó sus fondos. La oposición de los maestros le hizo abandonar su proyecto de autonomía escolar.\n\nImpulsó la escuela politécnica y la formación general igual para todos, aunque la oposición de Trotski y otros lo llevó a aceptar que la enseñanza especializada empezara en secundaria. En julio de 1918 propuso que los profesores universitarios fueran elegidos por siete años sin atender a sus títulos, que los cursos fueran gratuitos y que las instituciones las dirigieran consejos electos de profesores y alumnos; los académicos lo rechazaron. La voz española resume que sus intentos de reforma escolar, compartidos con Nadezhda Krúpskaya, fracasaron y que carecía de talento administrativo."
+      }
+     ]
+    },
+    {
+     "titulo": "Cultura, teatro y el juicio contra Dios",
+     "cuando": "1918 – 1923",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Una semana antes de la Revolución de Octubre convocó y presidió una conferencia de organizaciones culturales y educativas proletarias en la que se lanzó el movimiento artístico Proletkult, con Bogdánov como figura dirigente; en octubre de 1920 chocó con Lenin, que insistía en someterlo al control estatal. Creía en fomentar que las fábricas crearan literatura o arte, pero no compartía el rechazo al arte «burgués» de organizaciones como la RAPP. Impulsó los trenes y barcos de agitación, el constructivismo y los carteles de las Ventanas ROSTA; con su estímulo se abrieron 36 galerías de arte entre 1918 y 1921. Nacionalizó el cine y fundó la Escuela Estatal de Cine.\n\nEn el teatro promovió el Octubre Teatral y a artistas revolucionarios como Vsévolod Meyerhold, al que encargó la sección de teatro; protegió a Konstantín Stanislavski, a Aleksandr Taírov y al Teatro del Arte de Moscú, y a los teatros imperiales Bolshói y Mariinski. En 1919 participó en la creación del Teatro Dramático Bolshói con Gorki, Blok y María Andréyeva; en enero de 1922 protestó con energía cuando Lenin ordenó cerrar el Ballet Bolshói y consiguió que siguiera abierto. También defendió a escritores ajenos al experimentalismo y al régimen, como Borís Pasternak. La voz española señala que supervisó mejoras masivas en el grado de alfabetización y que salvó edificios históricos apelando a su valor arquitectónico.\n\nEn su tarea de comisario promovió un juicio teatral contra Dios por supuestos crímenes contra la humanidad. La voz española lo describe como un juicio de cinco horas con una Biblia en el banquillo, fiscales que presentaban pruebas y defensores designados por el Estado que pedían la absolución por demencia; Dios fue declarado culpable y el 17 de enero de 1918, a las 6:30 de la mañana, un piquete disparó cinco ráfagas de ametralladora contra el cielo de Moscú."
+      }
+     ]
+    },
+    {
+     "titulo": "El declive, la diplomacia y la muerte",
+     "cuando": "1927 – 1933",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Después de 1927 fue perdiendo el control de la política cultural frente a stalinistas como Leopold Averbakh. En abril de 1929 dimitió junto con Nadezhda Krúpskaya y otro alto cargo del Narkomprós, probablemente en desacuerdo con la reforma educativa; aunque se le rechazó la dimisión, en septiembre lo sustituyó Andréi Búbnov, partidario de Stalin. Pasó al Consejo de Instrucción del Comité Ejecutivo Central de la URSS y fue editor de la Enciclopedia de Literatura. Representó a la Unión Soviética en la Sociedad de Naciones entre 1930 y 1932. En 1933 fue nombrado embajador en España, cargo que no llegó a ocupar: murió en Menton, Francia, el 26 de diciembre de 1933. Sus cenizas se enterraron en la Necrópolis de la Muralla del Kremlin. Durante la Gran Purga de 1936–1938 su nombre fue borrado de la historia del partido y sus memorias prohibidas; en los años cincuenta y sesenta se recuperó su figura y se le dedicaron calles e instituciones.\n\nLa voz inglesa subraya que, pese a su influencia en la política cultural y educativa, sobre todo con Lenin vivo, no fue una figura poderosa: el revolucionario Nikolái Sujánov recoge que él mismo decía no tener influencia y que los grandes nombres de la revolución solían hablar de él con ironía o desdén."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Según una interpretación, un documento conservado en el archivo de la KGB lo sitúa como miembro del Gran Oriente de Francia; la misma lectura le atribuye la frase «lo que necesitamos es odio»."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo leído no aparecen la masonería ni la frase.\n\nPendiente: la referencia exacta del documento."
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La página freemasonry.bcy.ca, de la que la ficha ya tomaba la referencia, incluye a Lunacharski en una lista de «miembros notables» del Gran Oriente de Francia en Rusia y del Supremo Consejo del Gran Oriente de los Pueblos de Rusia, con la nota «Grand Orient of France», y lo identifica como ministro de Educación bolchevique. La propia página advierte de que la lista es un apéndice de un trabajo de interpretación, que las afirmaciones no están verificadas, que proceden de escritos de varios escritores rusos sin fuentes documentadas y que no presenta garantía de exactitud ni de masonería regular. La compila Andrei Priahin."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna de las tres voces de Wikipedia leídas menciona la masonería de Lunacharski ni la frase sobre el odio; tampoco la página sobre masones rusos cita un documento del archivo de la KGB. Queda sin comprobar la existencia y la referencia exacta de ese documento, y no se sabe si la inclusión en la lista basta para afirmar una pertenencia. Tampoco se han leído datos sobre su patrimonio, ingresos o financiación."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -136025,7 +136641,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Austin Osman Spare",
       "url": "https://es.wikipedia.org/wiki/Austin_Osman_Spare",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Austin Osman Spare",
+      "url": "https://en.wikipedia.org/wiki/Austin_Osman_Spare",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -136041,6 +136662,71 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Infancia y formación de un dibujante",
+     "cuando": "1886 – 1905",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Austin Osman Spare nació en Londres el 30 de diciembre de 1886, en Snow Hill, hijo de Philip Newton Spare, policía de la City londinense, y de Eliza Osman. Creció en Smithfield y después en Kennington, en una familia trabajadora. La Wikipedia española da como nacimiento el 31 de diciembre; la inglesa, el 30.\n\nDesde niño mostró inclinación por el dibujo: hacia los doce años tomaba clases nocturnas en la Lambeth School of Art. En 1900 entró como diseñador en un taller de vidrieras de Whitefriars Street, y dos visitantes recomendaron que recibiera una beca para el Royal College of Art. Estudió allí dibujo, pero disgustado con la enseñanza faltaba a clase y dejó la escuela en 1905 sin titulación. En mayo de 1904 expuso por primera vez en la biblioteca pública de Newington, en Walworth Road; su padre presentó en secreto dos dibujos suyos a la Royal Academy y uno fue aceptado en la exposición de verano, lo que convirtió a Spare, con diecisiete años, en el artista más joven de la muestra."
+      }
+     ]
+    },
+    {
+     "titulo": "El escándalo, Crowley y El libro del placer",
+     "cuando": "1905 – 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1905 escribió e ilustró su primer grimorio, Earth Inferno, que partía de la idea de Blavatsky de que la Tierra ya era el infierno y mezclaba teosofía, la Biblia, Dante y sus propias ideas sobre Zos y Kia. En octubre de 1907 su primera gran exposición, en la Bruton Gallery, lo hizo famoso por el escándalo: la prensa lo comparó con Aubrey Beardsley y describió su arte como excéntrico y grotesco. Publicó también dibujos satíricos en A Book of Satyrs.\n\nSe interesó por la teosofía y el esoterismo occidental. En julio de 1907 ingresó como séptimo miembro en la orden A∴A∴ de Aleister Crowley, con el nombre mágico Yihovaeum. Permaneció en ella hasta 1912 sin llegar a ser miembro pleno: rechazaba la jerarquía estricta y la magia ceremonial. Crowley lo tomó como protegido y publicó dibujos suyos en The Equinox. El rico promotor inmobiliario Pickford Waller fue uno de sus principales mecenas.\n\nEn 1911 se casó con Eily Gertrude Shaw. En 1913 publicó a su costa The Book of Pleasure (Self-Love): The Psychology of Ecstasy, donde expuso que el inconsciente es la fuente de la inspiración y de la magia y presentó los sigilos, glifos que condensan letras del alfabeto en un deseo. El libro se vendió mal y recibió una crítica tibia, que reconocía su técnica pero cuestionaba el contenido."
+      }
+     ]
+    },
+    {
+     "titulo": "La guerra, las revistas y la pobreza",
+     "cuando": "1916 – 1935",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1916 fundó con Frederick Carter la revista de arte Form, que duró poco. En 1917 fue reclutado por el Royal Army Medical Corps como camillero; después fue nombrado sargento interino y encargado de ilustrar el conflicto, y fue desmovilizado en 1919. En 1921 publicó The Focus of Life y reavivó Form; entre 1922 y 1924 editó la revista Golden Hind con Clifford Bax. En 1927 publicó a su costa, en cien copias, El anatema de Zos, un texto de escritura automática de tono nietzscheano.\n\nLos años veinte y principios de los treinta fueron de pobreza y escaso reconocimiento. En 1929 pensó en suicidarse. Poco después el surrealismo, interesado en el automatismo y el inconsciente, lo reivindicó como precursor; un periodista lo llamó «padre del surrealismo» y Spare aprovechó la moda para vender unas cartas de adivinación «surrealistas»."
+      }
+     ]
+    },
+    {
+     "titulo": "El regreso, la guerra y la muerte",
+     "cuando": "1936 – 1956",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1936, 1937 y 1938 volvió a exponer con éxito en Walworth Road y empezó a enseñar en su propia escuela de dibujo. Durante la Segunda Guerra Mundial quiso alistarse, pero lo rechazaron por edad. El 10 de mayo de 1941 una bomba destruyó su piso y toda su obra, y quedó temporalmente sin hogar.\n\nEn noviembre de 1947 su exposición de regreso en la Archer Gallery fue un éxito comercial. En 1949 conoció a Steffi Grant, que le presentó a su marido, Kenneth Grant; de ellos le vino un interés creciente por la brujería y nuevos manuscritos ocultistas. Ese mismo año su primera exposición en un pub del Walworth Road le reportó 250 guineas. En mayo de 1956 se le reventó el apéndice y fue ingresado en el South Western Hospital de Stockwell, donde le diagnosticaron además anemia, bronquitis, cálculos biliares e hipertensión. Murió allí el 15 de mayo de 1956, a los 69 años, y fue enterrado junto a su padre en St Mary's Church, en Ilford."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que dejó: sigilos y magia del caos",
+     "cuando": "1956 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras su muerte, su amigo Kenneth Grant mantuvo viva su memoria. Sus técnicas de sigilos y su «alfabeto del deseo» fueron adoptadas y divulgadas por Peter J. Carroll en Liber Null & Psychonaut, y se consideran una influencia clave en el movimiento de la magia del caos y en Thee Temple ov Psychick Youth. Su arte despertó de nuevo el interés a partir de los años setenta. En 2016 se le puso su nombre a una calle cerca de su antigua casa, en Elephant and Castle."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una recomendación entusiasta sitúa El libro del placer en el origen de la magia del caos y asegura que su responsable lo tradujo personalmente al castellano."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las dos versiones de Wikipedia difieren en la fecha de nacimiento: el 30 o el 31 de diciembre de 1886. Tampoco se ha leído una fuente independiente que confirme la traducción al castellano atribuida a quien recomienda la obra, ni que El libro del placer sea el primer texto de la magia del caos.\n\nLa Wikipedia española lo sitúa en la Orden de la Aurora Dorada, dato que la inglesa no menciona. No se ha comprobado si llegó a pertenecer a ella.\n\nLas fuentes leídas no permiten medir cuánto influyó en vida en otros ocultistas; la etiqueta de inspirador de la magia del caos es una valoración posterior a su muerte."
+      }
+     ]
+    }
+   ],
    "vista": "religion"
   },
   {
@@ -143054,7 +143740,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Dragutin Dimitrijević",
       "url": "https://es.wikipedia.org/wiki/Dragutin_Dimitrijevi%C4%87",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Dragutin Dimitrijević",
+      "url": "https://en.wikipedia.org/wiki/Dragutin_Dimitrijevi%C4%87",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Black Hand (Serbia)",
+      "url": "https://en.wikipedia.org/wiki/Black_Hand_(Serbia)",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -143072,24 +143768,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Coronel serbio (Belgrado, 1876 – Salónica, 1917), apodado Apis, del Estado Mayor."
+     "titulo": "Belgrado, la Academia Militar y el Estado Mayor",
+     "cuando": "1876 – 1901",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dragutin Dimitrijević nació en Belgrado el 17 de agosto de 1876 (5 de agosto del calendario juliano), cuando Serbia era aún un principado. Quedó huérfano de padre a los nueve años y cursó el bachillerato clásico en Niš antes de trasladarse a Belgrado. Apodado Apis, ingresó a los dieciséis años en la Academia Militar de Belgrado, se graduó en 1896 en el sexto puesto de su promoción y fue destinado como subteniente; en 1898 entró en la Escuela Superior de Guerra para oficiales de Estado Mayor, se licenció al año siguiente y pasó al Estado Mayor del Ejército serbio.\n\nDisgustado con el reinado de Alejandro Obrenović, con la escasez material del cuerpo de oficiales y con el matrimonio del rey con Draga Mašin en 1900, reunió en torno a sí a un grupo de jóvenes oficiales descontentos. El círculo comenzó a formarse en 1901, cuando Dimitrijević todavía era teniente."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Organizó desde 1901 una red de oficiales que en 1903 asesinó al rey Alejandro y a la reina Draga; fue herido y tratado como héroe, y la red sostuvo al nuevo rey. Dirigió la Mano Negra, presuntamente implicada en el atentado de Sarajevo. Fue ejecutado en 1917; en 1953 el Tribunal Supremo de Serbia lo declaró inocente por falta de pruebas."
+     "titulo": "El golpe de mayo de 1903",
+     "cuando": "1901 – 1905",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1901 el grupo planeó asesinar al rey Alejandro Obrenović y a la reina Draga Mašin durante el baile de cumpleaños de la reina, el 11 de septiembre; el plan fracasó. Dimitrijević siguió ampliando su círculo, que en dos años reunía ya un centenar de oficiales y había entrado en contacto con políticos civiles.\n\nEn la noche del 28 al 29 de mayo de 1903 (calendario juliano), unos treinta y ocho oficiales irrumpieron en el palacio real de Belgrado. Mataron a los dos monarcas y arrojaron sus cuerpos por el balcón del dormitorio; también perecieron el primer ministro, Dimitrije Cincar-Marković, y el ministro de la Guerra, Milovan Pavlović, y el ministro del Interior, Belímir Theodorović, resultó gravemente herido. Dimitrijević participó en el asalto, fue alcanzado por varios disparos en la entrada principal y estuvo a punto de morir desangrado; el nuevo rey, Pedro I Karađorđević, pagó de su bolsillo su operación.\n\nEl Parlamento serbio lo felicitó oficialmente y fue tratado como héroe nacional, aunque la brutalidad del ataque había despertado bastantes recelos. Él y su red de regicidas se convirtieron en el apoyo principal del nuevo monarca: en 1905, apenas recuperado y todavía con tres balas en el cuerpo, el rey lo eligió escolta de su hijo y príncipe heredero Jorge durante un viaje por Europa. Desde entonces y hasta la guerra, las intrigas de los regicidas fueron un factor importante de desestabilización de la política serbia; cuatro de ellos entraron en el primer gobierno provisional y el primer ministro Nikola Pašić intentó apartar de la responsabilidad, cuando pudo, a los oficiales implicados, con éxito limitado. Sus medidas, cuenta la fuente española, acabaron facilitando que Apis dominara casi por completo la red."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra lo presenta como jefe de la Mano Negra, organización secreta militar por la Gran Serbia."
+     "titulo": "La Mano Negra y la Gran Serbia",
+     "cuando": "1906 – 1913",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras varios mandos y puestos de Estado Mayor, Dimitrijević enseñó táctica en la Academia Militar y hacia 1906 viajó a Rusia y Alemania para estudiar los últimos programas militares. Su objetivo principal era liberar y reunir todas las regiones pobladas por serbios que seguían bajo dominio otomano o austrohúngaro, empeño que se avivó en 1908 con la anexión de Bosnia y Herzegovina. En las guerras balcánicas de 1912 y 1913 su planificación militar contribuyó a varias victorias serbias; en 1913 fue nombrado jefe de la inteligencia del Estado Mayor serbio.\n\nEn 1911 ayudó a fundar Ujedinjenje ili Smrt («Unificación o Muerte»), conocida como la Mano Negra, una sociedad conspirativa de oficiales que respaldaba la creación de una Gran Serbia. Dimitrijević, con el alias Apis, quedó al frente. La organización se inspiró en sociedades secretas alemanas e italianas, se estructuró en células de tres a cinco miembros y, hacia 1914, tenía cientos de afiliados, muchos de ellos oficiales del Ejército. Sus miembros ocuparon puestos importantes en el Ejército y el Gobierno e influyeron en nombramientos y políticas; el Gobierno serbio estaba bastante bien informado de sus actividades. Las relaciones con Pašić se enfriaron: la Mano Negra lo consideraba poco agresivo para la causa paneserbia y disputaba el control de los territorios anexionados en las guerras balcánicas. El asesinato político era una de sus herramientas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura lo sitúa al frente de la Mano Negra, sociedad secreta de militares que perseguía una Gran Serbia."
+      }
+     ]
+    },
+    {
+     "titulo": "Sarajevo y la crisis de julio",
+     "cuando": "1911 – 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1911 Dimitrijević organizó un intento de asesinato del emperador austríaco Francisco José. A comienzos de 1914 supo que tres jóvenes estudiantes serbios de Bosnia, encabezados por Gavrilo Princip, de diecinueve años, preparaban matar al heredero de los Habsburgo, el archiduque Francisco Fernando, durante su visita a Sarajevo. La Mano Negra les proporcionó armas y entrenamiento en Belgrado; el apoyo llegó a través del ferroviario Milan Ciganović, miembro de la organización, con la presunta aprobación de Dimitrijević. El superviviente Vaso Čubrilović declaró que las pistolas y bombas usadas en el atentado se las había entregado Dimitrijević a Princip en Belgrado y que pasaron la frontera de contrabando, junto con cápsulas de cianuro que no funcionaron como se esperaba.\n\nEl historiador Christopher Clark considera posible que Ciganović informara al primer ministro Nikola Pašić del complot, aunque se basa en pruebas indirectas. Se cree que Pašić, advertido, ordenó detener a los jóvenes que intentaran volver a Bosnia; las órdenes no se aplicaron y los tres llegaron a Bosnia, donde se unieron a otros conjurados reclutados por Danilo Ilić. El 28 de junio de 1914 Princip hirió de muerte a Francisco Fernando y a su esposa Sofía. El 23 de julio Austria-Hungría envió a Serbia un ultimátum de diez exigencias; Pašić aceptó todas menos la sexta, que pedía que una delegación austríaca participara en la investigación en territorio serbio. Tres días después Austria-Hungría declaró la guerra a Serbia.\n\nLa fuente inglesa sobre la Mano Negra afirma que, si Apis intervino, la decisión de matar al archiduque no fue sancionada por el pleno del Comité Ejecutivo y que su implicación sigue siendo objeto de disputa."
+      }
+     ]
+    },
+    {
+     "titulo": "El proceso de Salónica y la ejecución",
+     "cuando": "1916 – 1917",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1916 Dimitrijević fue ascendido a coronel poco antes de ser detenido, acusado de alta traición. El Gobierno serbio en el exilio consideraba que su negativa a transigir en el irredentismo sudeslavo amenazaba las negociaciones secretas de paz con Viena; el príncipe regente Alejandro y Pašić se propusieron deshacerse de él y de los principales dirigentes de la Mano Negra, ya oficialmente disuelta. Fue arrestado en diciembre de 1916 y juzgado por el asesinato del archiduque y por el intento de atentado contra el príncipe regente en septiembre de 1916.\n\nEl 23 de mayo de 1917, al término del proceso de Salónica, Dimitrijević y otros tres acusados confesaron su papel en el atentado contra el archiduque, según la fuente inglesa. Fue declarado culpable de alta traición y condenado a muerte. Pašić escribió a su enviado en Londres que Apis había admitido haber ordenado matar a Francisco Fernando. El 26 de junio de 1917 —24 de junio según la fuente española— un pelotón del Ejército serbio lo fusiló en Salónica. Sus últimas palabras, recogidas por la fuente inglesa, fueron «¡Viva Yugoslavia!»."
+      }
+     ]
+    },
+    {
+     "titulo": "La rehabilitación póstuma",
+     "cuando": "1953",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1953 Dimitrijević y los demás condenados fueron juzgados de nuevo a título póstumo por el Tribunal Supremo de Serbia y declarados inocentes por falta de pruebas. La fuente española dice que no había pruebas de su presunta participación en el complot del asesinato; la inglesa precisa que la inocencia se refiere a la acusación de conspirar contra el príncipe regente. Dimitrijević y sus compañeros están enterrados en el cementerio militar serbio de Zeitenlik."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La jefatura consta. Su responsabilidad en el atentado se da por no probada en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Su jefatura de la Mano Negra está documentada. Su responsabilidad en el atentado de Sarajevo no está cerrada: la fuente española subraya que la acusación no quedó probada y que el Supremo serbio lo declaró inocente en 1953 por falta de pruebas; la inglesa recoge que muchos estudiosos creen que sancionó y ayudó a organizar el atentado, que en 1917 confesó y que fue condenado por conspirar contra el archiduque. La fuente sobre la Mano Negra añade que, si intervino, la decisión no contó con el pleno del Comité Ejecutivo y que la implicación de Apis sigue discutida. Ninguna fuente leída hoy permite fijar el grado exacto de su participación."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -144292,12 +145041,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Eleanor_Roosevelt",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Eleanor Roosevelt",
       "url": "https://es.wikipedia.org/wiki/Eleanor_Roosevelt",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Universal Declaration of Human Rights",
+      "url": "https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -144319,24 +145073,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Escritora, activista y política estadounidense (Nueva York, 1884 – 1962), de las familias Roosevelt y Livingston, sobrina de Theodore Roosevelt; se educó en Londres con Marie Souvestre y se casó con su pariente Franklin en 1905."
+     "titulo": "Quién fue y de dónde venía",
+     "cuando": "1884 – 1905",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Anna Eleanor Roosevelt nació en Manhattan el 11 de octubre de 1884, hija de Anna Rebecca Hall y Elliott Roosevelt. Perteneció por nacimiento a dos familias adineradas de Nueva York, los Roosevelt y los Livingston, y era sobrina del presidente Theodore Roosevelt. Su madre murió en 1892 y su padre en 1894; se crió en casa de su abuela materna. Entre 1899 y 1902 se formó en Allenswood, un internado de Londres dirigido por Marie Souvestre, que la marcó.\n\nEn 1905 se casó con su pariente lejano Franklin Delano Roosevelt; el enlace se celebró el 17 de marzo y tuvo como invitado de honor a Theodore Roosevelt. Tuvieron seis hijos entre 1906 y 1916, uno de los cuales murió en la infancia."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Primera dama de 1933 a 1945, transformó el papel con conferencias, columnas y radio y defendió los derechos civiles. Delegada ante la ONU (1946-1952), presidió la Comisión de Derechos Humanos y tuvo un papel central en la Declaración Universal de 1948 junto a René Cassin y John Humphrey."
+     "titulo": "Primera dama: los medios, la calle y el dinero",
+     "cuando": "1933 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Franklin Roosevelt tomó posesión el 4 de marzo de 1933. Eleanor transformó un papel que hasta entonces se limitaba a la vida doméstica y a recibir invitados: fue la primera cónyuge presidencial que dio conferencias de prensa periódicas, escribió una columna diaria sindicada, «My Day», otra mensual en revista y presentó un programa semanal de radio. También fue la primera en hablar ante una convención nacional de partido, la demócrata de 1940. En su primer año en la Casa Blanca se propuso igualar el salario presidencial y obtuvo 75.000 dólares por conferencias y escritos, casi todo donado a obras benéficas; en 1941 cobraba 1.000 dólares por conferencia.\n\nUsó su posición para defender los derechos civiles de los afroamericanos y de otras minorías. En 1939 dimitió de las Hijas de la Revolución Americana cuando negaron un auditorio a Marian Anderson y ayudó a organizar el concierto de la cantante en el Lincoln Memorial. Visitó a los veteranos del Bonus Army en 1933, denunció el trato a los japoneses-estadounidenses tras Pearl Harbor y presionó a favor de admitir refugiados. En 1941 copresidió la Oficina de Defensa Civil, de la que dimitió por las presiones políticas, y durante la guerra viajó a Inglaterra y al Pacífico Sur."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, la ONU forjó los derechos humanos a través de fabianos, «la esposa de un presidente» y el hermano de Huxley."
+     "titulo": "La ONU y los derechos humanos",
+     "cuando": "1945 – 1948",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Franklin murió el 12 de abril de 1945. En diciembre, el presidente Harry S. Truman nombró a Eleanor Roosevelt delegada ante la Asamblea General de las Naciones Unidas. En abril de 1946 presidió la comisión preliminar de derechos humanos y conservó la presidencia cuando la Comisión de Derechos Humanos quedó establecida como órgano permanente en enero de 1947. Intervino de forma decisiva en la redacción de la Declaración Universal de los Derechos Humanos junto a René Cassin, John Peters Humphrey y otros.\n\nLa Wikipedia inglesa precisa que el Comité de Redacción estaba presidido por Roosevelt y que Humphrey, director de la División de Derechos Humanos de la ONU, fue su redactor principal; Cassin elaboró el primer borrador. En el comité también destacaron P. C. Chang, vicepresidente, y Charles Malik, relator, además de representantes de Australia, Chile, la Unión Soviética y Reino Unido. La Comisión aprobó el texto el 18 de junio de 1948 con doce votos a favor, ninguno en contra y cuatro abstenciones. La Asamblea General lo adoptó el 10 de diciembre de 1948 en el Palais de Chaillot de París: 48 países a favor, ninguno en contra, ocho abstenciones y dos delegaciones que no votaron. Roosevelt lo presentó como la «Carta Magna internacional de todos los hombres»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la ONU construyó los derechos humanos mediante una red de fabianos, la cónyuge de un mandatario estadounidense y el hermano de Huxley. Esa lectura no identifica documentos ni nombres concretos de la supuesta trama."
+      }
+     ]
+    },
+    {
+     "titulo": "Después de la Declaración",
+     "cuando": "1948 – 1962",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Roosevelt siguió como representante de Estados Unidos ante la Comisión de Derechos Humanos hasta 1953; dejó la presidencia de ese órgano en 1951. En 1961 el presidente John F. Kennedy la volvió a designar para la ONU y la puso al frente de la Comisión Presidencial sobre el Estatuto de la Mujer, su último cargo público. En 1962 murió en su casa de Manhattan, a los 78 años, de una insuficiencia cardiaca asociada al tratamiento con esteroides. Kennedy ordenó poner las banderas a media asta; Eleanor fue enterrada junto a su marido en Hyde Park. La ONU le concedió póstumamente en 1968 uno de sus primeros premios de derechos humanos."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su papel en la declaración consta, con otros redactores. En lo leído no aparecen fabianos ni Huxley."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguno de los tres artículos consultados menciona a fabianos ni a Huxley en relación con la ONU o con la Declaración. La redacción aparece atribuida a un comité con Humphrey, Cassin, Chang, Malik y otros, y a Roosevelt como presidenta, sin rastro de la red que describe la tesis. La ficha no aporta nombres, fechas ni documentos de esa supuesta intervención; tampoco se ha encontrado en lo leído prueba de que los fabianos o el entorno de Huxley dirigieran el proceso. La parte comprobada es la participación central de Roosevelt en la Comisión y en la consecución de apoyos para la Declaración."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -144659,12 +145446,17 @@ window.CRONO = {
      {
       "titulo": "Furr: nota sobre la conversación Stalin-Ludwig",
       "url": "https://msuweb.montclair.edu/~furrg/research/stalinludwig_missing_eng.html",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Emil Ludwig",
       "url": "https://es.wikipedia.org/wiki/Emil_Ludwig",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Emil Ludwig",
+      "url": "https://en.wikipedia.org/wiki/Emil_Ludwig",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -144678,24 +145470,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Escritor y biógrafo alemán de origen judío, nacionalizado suizo (Breslavia, 1881 – cerca de Ascona, 1948). Nació como Emil Cohn; su padre, oculista, logró cambiar el apellido. Estudió Derecho."
+     "titulo": "Quién fue: Emil Cohn, de Breslavia a la fama literaria",
+     "cuando": "1881 – 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Emil Ludwig nació el 25 de enero de 1881 en Breslavia, entonces capital de la Silesia prusiana del Imperio alemán y hoy en Polonia, y murió el 17 de septiembre de 1948 en Moscia, cerca de Ascona (Suiza). Su nombre era Emil Cohn, de resonancia judaica; su padre, un oculista eminente, consiguió de un paciente suyo, alto cargo imperial, que se lo cambiaran por el más germánico de Ludwig. Estudió Derecho, pero se inclinó por la escritura: empezó con novelas y obras de teatro y también trabajó como periodista. En 1906 se trasladó a Suiza. Durante la Primera Guerra Mundial fue corresponsal extranjero del Berliner Tageblatt en Viena y Estambul.\n\nSu autobiografía se tituló Los regalos de la vida. En 1920 publicó una biografía de Goethe y durante los años veinte alcanzó fama internacional con biografías populares que mezclaban hechos históricos y ficción con análisis psicológico: a la de Goethe siguieron la de Bismarck (1922-1924) y la de Jesús (1928), además de las de Beethoven, Napoleón y Mussolini. Su método convertía el retrato en una forma de arte: buscaba expresar el carácter del personaje, y él mismo decía que la biografía tenía tan poco que ver con la investigación histórica como con la novela histórica, que inventa escenas entre personajes con nombre histórico."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Corresponsal del Berliner Tageblatt en la Primera Guerra Mundial, se hizo famoso en los años veinte con biografías psicológicas (Goethe, Bismarck, Napoleón). Tras el asesinato de Rathenau reivindicó su judaísmo. Entrevistó a Mussolini y, en 1931, a Stalin. Suizo desde 1932, emigró a Estados Unidos en 1940; Goebbels consideraba peligrosos sus escritos."
+     "titulo": "Fama, método y afirmación judía",
+     "cuando": "1920 – 1932",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las biografías de Ludwig se vendieron masivamente fuera de Alemania y se tradujeron a muchos idiomas; gracias a ello fue uno de los pocos emigrados que conservaron ingresos mientras vivieron en Estados Unidos. Tras el asesinato antisemita de Walther Rathenau en 1922, Ludwig reivindicó por primera vez su judaísmo, que en su familia laica y alejada de la observancia no había tenido ocasión de mencionar. Como Einstein, empezó entonces a subrayar esa condición; él mismo lo formuló diciendo que era judío desde el asesinato de Rathenau. Entrevistó a Benito Mussolini y también a Mustafá Kemal Atatürk, cuyo encuentro apareció en la Wiener Freie Presse en marzo de 1930. En 1932 obtuvo la ciudadanía suiza."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra lo llama periodista judío y recoge su entrevista con Stalin."
+     "titulo": "La entrevista con Stalin del 13 de diciembre de 1931",
+     "cuando": "1931 – 1932",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 13 de diciembre de 1931 Emil Ludwig se reunió en el Kremlin con Iósif Stalin durante casi dos horas. Fue un encuentro entre el dirigente soviético y un escritor alemán ya célebre en toda Europa por sus biografías. La conversación se publicó en abril de 1932 en la revista Bolchevique, en 1938 como folleto y en 1951 en el decimotercer volumen de las Obras completas de Stalin; se conoce como «Conversación con el escritor alemán Emil Ludwig». Un extracto se incluyó en el libro de Stalin sobre Lenin, y Ludwig describió la entrevista en su propia biografía de Stalin, publicada en 1945."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien se refiere a él como un periodista judío y subraya, entre sus encuentros, el que mantuvo con Stalin."
+      }
+     ]
+    },
+    {
+     "titulo": "El fragmento suprimido: honorarios y mil marcos",
+     "cuando": "1931 – 1932 (documento editado en 1998)",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El texto que circuló de la conversación no estaba completo. Según el fragmento publicado en 1998 en la revista rusa Istoricheskii Arkhiv, preparado por M. A. Leushin y traducido al inglés por Grover Furr, Stalin editó personalmente la transcripción. El 8 de febrero de 1932 ordenó distribuir una copia mecanografiada a los miembros y candidatos del Politburó «para su información». Un pasaje fue trasladado al final y luego borrado de la copia que fue a la imprenta.\n\nEn ese pasaje, Stalin pregunta a Ludwig si piensa publicar la conversación. Ludwig responde que no como entrevista, pero que la usará de una u otra forma cuando escriba sobre él. Stalin quiere saber si recibirá honorarios; Ludwig dice que sí. Entonces Stalin le pide que done una pequeña parte de esos honorarios a un fondo de ayuda a los hijos de los obreros alemanes en paro, sin mencionar nunca que la petición viene de él. Ludwig acepta y se compromete a que el diplomático soviético Umanskii, que había asistido a la conversación como intérprete y taquígrafo, reciba en unas semanas un cheque de mil marcos. Ludwig sugiere que podría contarlo, porque en su opinión mejoraría la imagen de Stalin ante quienes lo ven como un zar cruel o un bandido noble. Stalin responde que considera indigno intentar cambiar la opinión de los enemigos y que no quiere que se sepa su propuesta. Ludwig agradece el gesto y lo aprecia como prueba de internacionalismo."
+      }
+     ]
+    },
+    {
+     "titulo": "Persecución nazi, exilio y últimos años",
+     "cuando": "1933 – 1948",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1933, cuando ya era hostigado por los nazis, Ludwig dio una conferencia en Barcelona. En 1940 emigró a Estados Unidos. Sus biografías seguían siendo populares y muy traducidas, y pudo vivir de sus ingresos durante el exilio. En Alemania, en cambio, Joseph Goebbels los consideraba particularmente peligrosos y lo mencionó en su diario. En 1936 aparecieron en forma de libro sus extensas entrevistas con Tomáš Masaryk, fundador y presidente de Checoslovaquia, bajo el título Defender of Democracy. En 1944 escribió una carta al New York Times en la que pedía a los aliados que amenazaran con represalias si Alemania seguía asesinando judíos. También pasó temporadas en la República Dominicana, en tertulias intelectuales en casa del matrimonio formado por Erwin Walter Palm y Hilde Domin.\n\nAl terminar la Segunda Guerra Mundial viajó a Alemania como periodista. En abril de 1945 localizó los ataúdes de Goethe y Schiller, que la policía local había sacado de Weimar tres meses antes. Después de la guerra regresó a Suiza y murió en Moscia, cerca de Ascona, el 17 de septiembre de 1948."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La entrevista con Stalin consta (13 de diciembre de 1931)."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El fragmento publicado por Furr recoge la promesa de Ludwig de enviar mil marcos a Umanskii para los hijos de los obreros alemanes en paro; ninguna de las fuentes leídas confirma que el dinero llegara a entregarse ni cómo se usó. Tampoco se ha leído íntegra la transcripción publicada de la entrevista: solo la nota sobre el fragmento suprimido y los datos que dan las enciclopedias. La etiqueta de «periodista judío» que recoge la ficha no coincide del todo con la descripción de los artículos, que lo presentan como escritor y biógrafo alemán de origen judío, nacionalizado suizo, que reivindicó esa condición a partir de 1922."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -145634,7 +146469,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (de): Stephan zu Schaumburg-Lippe",
       "url": "https://de.wikipedia.org/wiki/Stephan_zu_Schaumburg-Lippe",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -145648,24 +146483,75 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Príncipe alemán (Stadthagen, 1891 – Kempfenhausen, 1965), hijo del príncipe Jorge de Schaumburg-Lippe y hermano del último soberano, Adolfo II."
+     "titulo": "Un príncipe de la casa de Schaumburg-Lippe",
+     "cuando": "1891 – 1921",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Esteban Alejandro Víctor, príncipe de Schaumburg-Lippe, nació el 21 de junio de 1891 en Stadthagen. Era hijo de Jorge, príncipe —desde 1893 con el título de Fürst— de Schaumburg-Lippe (1846–1911) y de la princesa María Ana de Sajonia-Altenburgo. Procedía de la casa de Schaumburg-Lippe, una rama de la casa de Lippe, y era hermano menor del último príncipe reinante, Adolfo II (1883–1936)."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 4 de junio de 1921 se casó en Rastede con Ingeborg Alix de Oldenburgo (1901–1996), hija del último gran duque reinante de Oldenburgo, Federico Augusto. Tuvieron varios hijos, entre ellos María Alix, más tarde duquesa de Schleswig-Holstein, y Jorge-Moritz."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Militar y después diplomático: Sofía desde 1922, luego Roma, Río de Janeiro y Buenos Aires. Entró en el partido nazi en 1930 y en las SS, donde llegó a teniente coronel; fue vicejefe regional de la organización exterior del partido para Sudamérica. Bormann presionó para ascenderlo."
+     "titulo": "Militar y diplomático",
+     "cuando": "1907 – 1930",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Siguió una carrera militar clásica: en 1907 fue nombrado teniente y ascendió después a primer teniente y a capitán de caballería (Rittmeister). Desde la década de 1920 pasó al servicio diplomático: en 1922 figuraba como secretario de legación en la embajada alemana de Sofía; más tarde sirvió en Roma, Río de Janeiro y Buenos Aires. En octubre de 1930 ingresó en el NSDAP y más tarde también en las SS."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, la estancia San Ramón de Bariloche era suya."
+     "titulo": "Nazismo, SS y organización exterior del partido",
+     "cuando": "1930 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la organización exterior del NSDAP (Auslandsorganisation) para Sudamérica fue vicejefe regional (Vizegauleiter); su superior como jefe regional de la organización exterior era Gottfried Brandt. En 1936 fue nombrado consejero de legación de segunda clase. Martín Bormann presionó varias veces para que lo ascendieran de inmediato a consejero de legación de primera clase, porque, según su versión, el príncipe y su mujer eran representantes destacados en el extranjero. En 1937 alcanzó el grado de Sturmbannführer en las SS y en 1939 el de Obersturmbannführer. A finales de los años treinta dejó la Orden de San Juan, junto con su hermano Wolrad, por su pertenencia al partido."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia alemana lo describe, pese a su militancia, como menos activo políticamente que otros príncipes de Lippe, como su hermano Friedrich Christian, pero cercano a la ideología nazi: él y su esposa figuraban entre los representantes más destacados del sistema estatal nacionalsocialista dentro de la nobleza. No opuso resistencia política."
+      }
+     ]
+    },
+    {
+     "titulo": "Buenos Aires: pagos a los Perón y la estancia atribuida",
+     "cuando": "1941 – 1944",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En los interrogatorios posteriores a la Segunda Guerra Mundial reconoció que en 1941 había hecho, por encargo de la embajada alemana de Buenos Aires, pagos en dinero a Juan Perón, a Eva Perón y a funcionarios judiciales. En 1943 el Ministerio de Exteriores lo despidió por sus relaciones de parentesco; regresó al servicio en 1944."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que la estancia San Ramón, en Bariloche, pertenecía al príncipe Esteban de Schaumburg-Lippe."
+      }
+     ]
+    },
+    {
+     "titulo": "1945 y la posguerra",
+     "cuando": "1945 – 1965",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1945 fue adjunto de contrainteligencia (Abwehrbeauftragter) de los astilleros Thomsen & Co. de Boizenburg y en ese puesto dirigió el empleo de prisioneros de campos de concentración. Al terminar la guerra fue internado; quedó en libertad, a más tardar, en 1948 y no volvió a ser perseguido judicialmente. Se retiró a la vida privada y murió el 10 de febrero de 1965 en Kempfenhausen, junto al lago de Starnberg, a los 73 años."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su cargo nazi en Sudamérica y su paso por Buenos Aires constan. En lo leído no aparece la estancia.\n\nPendiente: registros de propiedad de Bariloche."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Su cargo en la organización exterior del partido y su paso por Buenos Aires y por los pagos están documentados en la biografía consultada. La estancia San Ramón no aparece en ella ni se ha hallado registro de propiedad que la vincule con el príncipe; la atribución procede de una lectura que no aporta aquí prueba documental. Tampoco consta el destino último del dinero que dijo haber entregado en 1941 ni qué uso le dieron sus destinatarios."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -145700,7 +146586,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: E. Douglas Hume",
       "url": "https://en.wikipedia.org/wiki/E._Douglas_Hume",
-      "consultado": "2026-11-12"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -145712,6 +146598,61 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1874 – 1919",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ethel Douglas Hume nació el 4 de mayo de 1874 en Batticaloa, en Ceilán (hoy Sri Lanka), y murió el 16 de julio de 1950. Se educó en Alemania, Italia y Londres. Vivió un año en Canadá y viajó por la península de Malaya, Japón, el norte de África y Europa; residió en Bristol, Japón, Escocia y, más tarde, en Essex. Se casó con Hedley Thomson.\n\nFue escritora y viajera, antiviviseccionista y defensora del bienestar animal. Antes de su libro más conocido publicó «The Globular Jottings of Griselda» (1907), «The Multiplicities of Una» (1911) y «Life's Primal Architects: An Essay on the Bacteriological Work of Antoine Béchamp» (1915), sobre el trabajo bacteriológico de Antoine Béchamp. En 1919 dio la conferencia «Hydrophobia and the Mad Dog Scare» para la London and Provincial Anti-Vivisection Society."
+      }
+     ]
+    },
+    {
+     "titulo": "El libro que acusó a Pasteur",
+     "cuando": "1923",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1923 publicó «Béchamp or Pasteur? A Lost Chapter in the History of Biology», un libro polémico que acusaba a Louis Pasteur de plagiar las teorías de Antoine Béchamp. La obra se basaba en manuscritos de Montague Leverson. Tuvo muchas ediciones y reimpresiones; en 1932 apareció otra edición y en 1989 se reeditó con el título «Pasteur Exposed: The False Foundations of Modern Science»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura concede a esa obra el mérito de haber rescatado del olvido la memoria de Béchamp."
+      }
+     ]
+    },
+    {
+     "titulo": "Cómo lo recibieron",
+     "cuando": "1924 – 1934",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las primeras reseñas no sabían que quien firmaba el libro era una mujer. En 1924, la revista Nature escribió que gran parte del trabajo de Béchamp seguía desacreditado como inexacto y que el libro aprovechaba buena parte de sus páginas para exponer sus propias posturas antimicrobianas y antivacunas. En 1928, William Fearon dijo que estaba escrito con un estilo algo irritable y que parecía preocuparse más por los defectos de Pasteur que por los méritos de Béchamp. En 1934, The Quarterly Review of Biology lo despachó como propaganda antiviviseccionista y antivacunas, e Isis lo presentó como un ataque a Pasteur para desacreditar la vacunación.\n\nEl historiador Gerald L. Geison escribió que el libro sí revela que Pasteur trató a Béchamp «muy mal», pero que no lo persuadía de que le hubiera plagiado en un sentido significativo. La voz inglesa recoge que la obra ha sido citada por defensores de la medicina alternativa y criticada por historiadores."
+      }
+     ]
+    },
+    {
+     "titulo": "Vacunas, gérmenes y bienestar animal",
+     "cuando": "1933 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Era contraria a las vacunas y negaba la teoría de los gérmenes. En 1933 afirmó que el cólera, la disentería y las infecciones intestinales eran prueba de malas condiciones sanitarias y de un mal abastecimiento de agua, no de la teoría de los gérmenes.\n\nFue antiviviseccionista y partidaria del bienestar animal. Era vegetariana y estuvo vinculada a la Bristol Vegetarian and Health Culture Society. En 1939 publicó «The Mind-Changers», que recorre la historia del cambio de la opinión pública sobre el trato a los animales con semblanzas de pioneros contra la crueldad."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Lo leído no respalda la acusación de plagio: el historiador citado solo concede que Pasteur trató mal a Béchamp y rechaza que hubiera plagio, y las reseñas de la época tachan el libro de propaganda. Tampoco se sabe qué contenían exactamente los manuscritos de Montague Leverson en que se basó ni se ha comprobado de forma independiente su explicación del cólera y de las demás enfermedades por el agua y el saneamiento.\n\nLa voz consultada no da cifras de ventas, ingresos ni financiación del libro o de su activismo: no se sabe quién ganó dinero con la obra ni cuánto pesó en la difusión de sus ideas."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -145801,7 +146742,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Eugene Meyer (financier)",
       "url": "https://en.wikipedia.org/wiki/Eugene_Meyer_%28financier%29",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -145817,6 +146758,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "De Los Ángeles a Wall Street",
+     "cuando": "1875 – 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Eugene Isaac Meyer nació el 31 de octubre de 1875 en Los Ángeles, en una familia judía de larga tradición rabina, y se crio en San Francisco. Estudió un año en la Universidad de California en Berkeley, que dejó sin terminar; luego se graduó en Yale en 1895 y obtuvo allí un doctorado en Derecho.\n\nTrabajó cuatro años en Lazard Frères, la casa donde su padre era socio, y la dejó en 1901 para instalarse por su cuenta. Fue un inversor y especulador exitoso y llegó a tener un asiento en la Bolsa de Nueva York; en 1915, con cuarenta años, su fortuna se estimaba en 40 millones de dólares.\n\nEn abril de 1918, un año después de la entrada de Estados Unidos en la Primera Guerra Mundial, quedó al frente de la War Finance Corporation, el organismo estatal de financiación de la guerra."
+      }
+     ]
+    },
+    {
+     "titulo": "La Reserva Federal y la crisis",
+     "cuando": "1920 – 1933",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1920 se asoció con William H. Nichols para fusionar cinco empresas químicas en la Allied Chemical & Dye Corporation. En 1927 el presidente Calvin Coolidge lo nombró presidente de la Federal Farm Loan Board, y en 1930 Herbert Hoover lo promovió a presidente de la Junta de la Reserva Federal, cargo que ocupó de 1930 a 1933.\n\nEn 1932 asumió además, durante medio año, la dirección de la nueva Reconstruction Finance Corporation, el intento de Hoover de auxiliar a las empresas con préstamos. Tras llegar Franklin D. Roosevelt a la presidencia, Meyer dimitió de la Reserva Federal el 10 de mayo de 1933.\n\nLa fuente inglesa recoge las críticas que recibió por no combatir la catástrofe económica de los primeros años treinta con estímulo monetario y por dejar que la crisis bancaria se desbordara. Entre sus críticos posteriores cita a los economistas Milton Friedman y Anna Schwartz, que le reprocharon no haber usado la Reserva para aliviar la Depresión."
+      }
+     ]
+    },
+    {
+     "titulo": "La compra del Washington Post",
+     "cuando": "1929 – 1946",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1929 ofreció 5 millones de dólares por el Washington Post y fue rechazado. En junio de 1933, tres semanas después de dejar la Reserva Federal, lo adquirió en una subasta de bancarrota por 825 000 dólares. El diario venía arruinado por los derroches de su propietario, Ned McLean, y por la Gran Depresión. Meyer no tenía experiencia periodística; estaba dispuesto a pujar hasta 2 millones, muy por encima de los demás, entre ellos William Randolph Hearst, y siguió la puja desde casa para no revelar su identidad. Su nombre se conoció el 13 de junio.\n\nPrometió mejorar el diario y dirigirlo con independencia; dijo que lo compraba él solo, sin influencia de «persona, grupo u organización alguna», para desmentir los rumores de que, siendo republicano, lo convertiría en altavoz de su partido. La prensa recibió la noticia con agrado, pero en la práctica Meyer tomó partido republicano en varios asuntos: se opuso al New Deal de Roosevelt, y esa postura se reflejó en los editoriales y en la información, sobre todo en lo relativo a la National Recovery Administration. Llegó a firmar con seudónimo una noticia de tono editorializante.\n\nDurante los veinte años siguientes puso de su bolsillo millones de dólares para mantener vivo un periódico que perdía dinero, mientras cuidaba su calidad. Hacia los años cincuenta el Washington Post ya era rentable de forma sostenida y ganaba reconocimiento por sus reportajes y editoriales. Como editor, Meyer intervino ocasionalmente en los artículos: su amistad con el embajador británico, Lord Lothian, le dio al diario una exclusiva sobre la relación de Eduardo VIII con Wallis Simpson."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura subraya el uso político del periódico: Meyer lo habría comprado para convertirlo en una tribuna de influencia capaz de impulsar la entrada de Estados Unidos en la Segunda Guerra Mundial."
+      }
+     ]
+    },
+    {
+     "titulo": "El Banco Mundial y los últimos años",
+     "cuando": "1946 – 1959",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En junio de 1946 el presidente Harry S. Truman nombró a Meyer, que tenía 70 años, primer presidente del Banco Mundial. Puso al frente del Washington Post a su yerno, Phil Graham. Al cabo de seis meses en el Banco Mundial regresó al diario y presidió la Washington Post Company hasta su muerte.\n\nMeyer falleció el 17 de julio de 1959, a los 83 años, en el Hospital de la Universidad George Washington, donde recibía tratamiento por una dolencia cardíaca y cáncer. Su hija Katharine Graham dirigió después el periódico, que permaneció en la familia durante el resto del siglo XX."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La fuente consultada hoy confirma la compra del Washington Post y su postura editorial contra el New Deal, pero no menciona una campaña del diario destinada a empujar a Estados Unidos a la Segunda Guerra Mundial ni permite comprobar que ese fuera el propósito de la compra. Tampoco aclara cuándo habría adoptado el periódico una línea intervencionista. El vínculo reivindicado entre Meyer y la entrada estadounidense en la guerra queda como una interpretación que las fuentes leídas hoy no permiten cerrar."
+      }
+     ]
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -146147,7 +147143,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Ezra Pound",
       "url": "https://es.wikipedia.org/wiki/Ezra_Pound",
-      "consultado": "2026-11-02"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Ezra Pound",
+      "url": "https://en.wikipedia.org/wiki/Ezra_Pound",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Eustace Mullins",
+      "url": "https://en.wikipedia.org/wiki/Eustace_Mullins",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -146168,24 +147174,85 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Poeta, ensayista y crítico estadounidense (Hailey, 1885 – Venecia, 1972), figura de la poesía modernista, formado en lenguas románicas."
+     "titulo": "Quién fue y sus primeros años",
+     "cuando": "1885 – 1908",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ezra Weston Loomis Pound nació en Hailey (Idaho) el 30 de octubre de 1885 y murió en Venecia el 1 de noviembre de 1972. Fue poeta, ensayista, músico y crítico estadounidense, figura central de la poesía modernista y autor de «The Cantos». Era hijo de Homer Loomis Pound e Isabel Weston. Con 18 meses se trasladó con su familia a Nueva York y luego a Pensilvania.\n\nEstudió en la Universidad de Pensilvania, pasó por el Hamilton College, donde se graduó en 1905, y regresó a Pensilvania, donde se graduó en lenguas románicas en 1906. Empezó un doctorado sobre Lope de Vega que no terminó. En septiembre de 1907 empezó a enseñar español y francés en el Wabash College, de donde lo despidieron en enero de 1908; en agosto de ese año se instaló en Londres."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Desde Londres, París e Italia impulsó a otros escritores y escribió los Cantos. Fascista ferviente y furibundo antisemita, admirador de Mussolini, emitió propaganda por la radio italiana durante la guerra. Acusado de traición en 1945, fue declarado enfermo mental y pasó doce años internado. Era contrario al capitalismo y culpaba de la guerra al capitalismo financiero."
+     "titulo": "Londres, el modernismo y otros escritores",
+     "cuando": "1908 – 1924",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Londres Pound se convirtió en una pieza clave del imagismo y del vorticismo. Como editor o animador literario ayudó a descubrir y a dar forma a la obra de H. D., Robert Frost, T. S. Eliot, Ernest Hemingway y James Joyce. Intervino en la publicación de «Retrato del artista adolescente» en 1914, de «La canción de amor de J. Alfred Prufrock» en 1915 y en la serialización de «Ulises» desde 1918. Revisó y editó «La tierra baldía» de su amigo T. S. Eliot. En 1915 empezó «The Cantos», que lo ocuparía durante décadas.\n\nSe casó con Dorothy Shakespear en 1914; mantuvo una larga relación con la violinista Olga Rudge, con quien tuvo una hija, Mary. En abril de 1921 se trasladó a París, donde frecuentó a Marcel Duchamp, Tristan Tzara, Fernand Léger y Gertrude Stein, y conoció a Hemingway en diciembre de ese año. En octubre de 1924 se fue a Italia, a Rapallo."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, animó a Eustace Mullins a «investigar el dinero», de donde salió un libro sobre la Reserva Federal; el hospital estaría ligado a MK Ultra y Mullins alteró documentos del FBI."
+     "titulo": "Italia, Mussolini y la crítica al dinero",
+     "cuando": "1924 – 1940",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Italia Pound se hizo fascista, admirador declarado de Benito Mussolini y antisemita furibundo. Consideraba que la Primera Guerra Mundial había sido causada por el capitalismo financiero, al que llamaba «usura», y atribuía esa usura a los judíos; confiaba en las ideas del crédito social de C. H. Douglas. En 1935 escribió el ensayo «What is Money For?», en el que criticaba la usura y abogaba por la moneda libre de Silvio Gesell.\n\nEn diciembre de 1932 pidió ver a Mussolini, con quien se reunió en Roma el 30 de enero de 1933. Le llevó un borrador de los «Cantos» y después escribió «The ABC of Economics» y «Jefferson and/or Mussolini» (1935), además de artículos en alabanza del dictador. Sus ideas económicas aparecieron en cientos de artículos y en los propios «Cantos»."
+      }
+     ]
+    },
+    {
+     "titulo": "La radio fascista, la traición y la detención",
+     "cuando": "1939 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre el 23 de enero de 1941 y el 28 de marzo de 1945 Pound grabó o compuso cientos de emisiones para la radio italiana, primero para EIAR (Radio Roma) y luego para la emisora de la República Social Italiana, un Estado títere de la Alemania nazi. Hablaba sobre todo en inglés y atacaba a Estados Unidos, a Franklin Roosevelt, a Churchill y a los judíos; elogiaba a Hitler y recomendaba la eugenesia. El servicio estadounidense de seguimiento de emisiones lo vigilaba y el 26 de julio de 1943 la Corte Federal del Distrito de Columbia lo acusó de traición en rebeldía.\n\nSegún el historiador Matthew Feldman, los archivos de Pound en Yale conservan recibos de 195 pagos del Ministerio italiano de Cultura Popular entre abril de 1941 y enero de 1944, por un total de 250.000 liras. En mayo de 1945 los partisanos italianos lo entregaron al ejército estadounidense. Pasó por un campo de prisioneros en Pisa, donde llegó a estar tres semanas en una jaula de acero al aire libre, y fue trasladado a Washington en noviembre de 1945."
+      }
+     ]
+    },
+    {
+     "titulo": "St. Elizabeths: los psiquiatras, los Cantos y Mullins",
+     "cuando": "1945 – 1958",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pound llegó a Washington el 18 de noviembre de 1945. Fue acusado formalmente el 27 de noviembre; tres psiquiatras nombrados por el tribunal, entre ellos Winfred Overholser, superintendente del hospital St. Elizabeths, lo declararon incapaz de ser juzgado. El 21 de diciembre ingresó en la sala de máxima seguridad Howard Hall de St. Elizabeths. Una vista del 13 de febrero de 1946 lo declaró de «mente insana» y nunca llegó a celebrarse el juicio por traición. Permaneció internado más de doce años, primero en celdas de seguridad y desde 1947 en salas más abiertas, como Cedar Ward y luego Chestnut Ward, donde podía leer, escribir y recibir visitantes.\n\nEn 1948 se publicaron los «Pisan Cantos» y en 1949 recibió el primer premio Bollingen de poesía, dotado con 1.000 dólares donados por la familia Mellon; el galardón causó una fuerte polémica y fue la última vez que la Biblioteca del Congreso administró ese premio. Ese mismo año conoció a Eustace Mullins, presentado por Dorothy Pound. Mullins, descrito como discípulo del poeta, lo visitó con frecuencia y fue durante un tiempo su secretario; en 1961 publicó la biografía «This Difficult Individual, Ezra Pound».\n\nEn el prólogo de «The Secrets of the Federal Reserve», recogido por Wikipedia, Mullins contó que en 1949, mientras visitaba a Pound, este le preguntó si había oído hablar de la Reserva Federal, le mostró un billete de diez dólares y le pidió que investigara en la Biblioteca del Congreso. El libro apareció en 1952 como «Mullins on the Federal Reserve», publicado por John Kasper y David Horton; en 1983 se amplió y pasó a titularse «Secrets of the Federal Reserve»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que Pound, ya internado, animó al joven Mullins a investigar el dinero y que de aquel consejo nació el libro de este sobre la Reserva Federal."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra versión asegura que St. Elizabeths estaba relacionado con MK Ultra, que Mullins creó un comité para liberar a Pound y que Ernie Lazar demostró que Mullins había manipulado papeles del FBI que luego reproducía."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura afirma que los «Cantos» sitúan en Eleusis el saber de los misterios y que este fue traicionado por unos sacerdotes que habrían hecho del Imperio romano un Imperio vaticano."
+      }
+     ]
+    },
+    {
+     "titulo": "La campaña por la libertad y los últimos años",
+     "cuando": "1958 – 1972",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1958 el poeta Archibald MacLeish contrató al abogado Thurman Arnold, que no cobró sus honorarios, para pedir la anulación de la acusación de 1945. El superintendente Overholser apoyó la solicitud con una declaración de que Pound era «permanente e incurablemente insano» y de que su reclusión no tenía fin terapéutico. El Departamento de Justicia no se opuso y el 7 de mayo de 1958 salió en libertad.\n\nLlegó a Nápoles el 9 de julio de 1958 y respondió a la prensa con el saludo fascista. Se instaló con su hija Mary en el castillo de Brunnenburg, en el Tirol del Sur, y después vivió con Olga Rudge en Rapallo y Venecia. Se hundió en una depresión, en 1966 le diagnosticaron trastorno bipolar y murió en Venecia el 1 de noviembre de 1972, a los 87 años."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su crítica a las finanzas consta, unida a su antisemitismo, que conviene tener presente al leer esa línea. En lo leído no aparecen Mullins ni MK Ultra."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La actividad fascista y antisemita de Pound, su internamiento y la amistad con Mullins están documentados. Los artículos leídos no mencionan que St. Elizabeths tuviera relación con MK Ultra, ni un comité de Mullins para liberar a Pound, ni las alteraciones de documentos del FBI que se atribuyen a Ernie Lazar. Tampoco aparece en ellos la lectura sobre Eleusis y el Imperio vaticano. El relato de que Pound encargó a Mullins investigar la Reserva Federal procede del prólogo que Mullins puso a su propio libro; es su testimonio, no una constancia independiente.\n\nLa ficha marca como dudosa la atribución a Pound de la frase «follow the money» o de un consejo en esos términos: recuerda que la expresión se popularizó en 1976 con la película «Todos los hombres del presidente», después de la muerte del poeta, y que el encargo solo lo cuenta Mullins. La crítica de Pound al capitalismo financiero iba acompañada de un antisemitismo explícito, como recogen las fuentes; leerla como una simple denuncia económica dejaría fuera esa parte central de su ideología."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -146420,7 +147487,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Félix Dzerzhinski",
       "url": "https://es.wikipedia.org/wiki/F%C3%A9lix_Dzerzhinski",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -146434,24 +147501,89 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Revolucionario soviético de origen polaco (1877 – Moscú, 1926), de la baja nobleza, educado en un catolicismo y nacionalismo intensos; de niño quiso ser sacerdote."
+     "titulo": "Quién fue: infancia, fe y ruptura",
+     "cuando": "1877 – 1896",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Feliks Edmundovich Dzerzhinski nació el 11 de septiembre de 1877 en la finca de la familia Dzerzhinovo, a unos quince kilómetros de la pequeña ciudad de Ivianets, en la región de Minsk, entonces Imperio ruso y hoy Bielorrusia. Su familia era de la baja nobleza polaca, con antepasados tártaros instalados en Polonia desde el siglo XVI. Su padre, Edmund-Rufin, graduado por la Universidad de San Petersburgo, había enseñado matemáticas y física en un gymnasium de Taganrog antes de regresar a la hacienda familiar en 1875, afectado de tuberculosis. Vivían con modestia, de la pensión del padre y del alquiler de parte de las tierras a los campesinos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Educado con sus siete hermanos en un ambiente de catolicismo intenso y de nacionalismo polaco, el joven Félix hizo suyos esos dos sentimientos con una fuerza que conservó toda la vida. De niño quiso ser sacerdote. Ingresó en 1887 en el gymnasium de Vilna, en plena represión de la cultura polaca tras el fracasado levantamiento de Enero de 1863: la lengua polaca estaba prohibida en las escuelas oficiales. Mantuvo la fe católica hasta 1894, cuando, con diecisiete años, la dejó al entrar en contacto con un círculo marxista del Partido Socialdemócrata Lituano. Aquel otoño ingresó en el partido y empezó a tratar de convertir a sus compañeros de instituto, para disgusto de los profesores. Fue alumno rebelde y en 1896 abandonó los estudios."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay una lectura que subraya su celo religioso juvenil hasta extremos: lo retrata como un católico exaltado, entusiasta de la Compañía de Jesús y dispuesto a ingresar en esa orden."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Dejó la fe en 1894 al conocer el marxismo, abandonó los estudios en 1896 y pasó once años preso entre fugas y destierros. En 1917 fundó la Checa, policía política del Terror Rojo. Al formarla se investigó una huelga de funcionarios que, según lo leído, financiaban industriales y banqueros."
+     "titulo": "Once años de cárcel, destierro y clandestinidad",
+     "cuando": "1896 – marzo de 1917",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras morir su madre en enero de 1896, con diecinueve años dejó el gymnasium y se hizo revolucionario profesional en el minúsculo Partido Socialdemócrata Lituano, de unos ciento cincuenta miembros. Se ganó fama de agitador y organizador, pero la policía empezó a vigilarlo y tuvo que salir de Vilna. En Kovno intentó formar una célula del partido y en julio de 1897 fue detenido tras ser denunciado por uno de los trabajadores de su círculo a cambio de dinero. Le cayeron tres años de destierro interior en Nolinsk, en la provincia de Viatka. Deportado allí en mayo de 1898, trabajó en una fábrica de tabaco y siguió agitando a los obreros; las autoridades lo enviaron más al norte, a la aldea de Kaigorodsk, de donde escapó en agosto de 1899.\n\nTuvo un papel destacado en la formación del Partido Socialdemócrata del Reino de Polonia y Lituania. Más pragmático que sus dirigentes en el exterior, y dispuesto a pactar con otras organizaciones socialistas, chocó con Rosa Luxemburgo y Leo Jogiches. Fue detenido en 1897, 1900, 1905, 1906, 1908 y 1912. De los veinte años que van de 1897 a 1917 pasó once en prisión o en destierro interior, y se fugó tres veces de otras tantas condenas a Siberia; las penas minaron su salud. Su último arresto, en Varsovia en septiembre de 1912, fue el más duro: pasó gran parte en aislamiento, como aprendiz de sastre y con grilletes, y acabó en la prisión de Butyrka, en Moscú. La Revolución de Febrero lo liberó la noche del 1 al 14 de marzo de 1917, muy débil y casi incapaz de caminar."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra lo presenta como católico fanático y admirador de los jesuitas, que quiso entrar en la orden."
+     "titulo": "De la Revolución de Octubre a la fundación de la Checa",
+     "cuando": "marzo – diciembre de 1917",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre febrero y octubre de 1917 alternó la agitación en Moscú y Petrogrado con periodos de enfermedad. Formó parte del Comité Militar Revolucionario de Petrogrado, que dirigió el derrocamiento del Gobierno provisional. Se le encargó la toma de la oficina central de correos y de telégrafos, que pasaron a la autoridad del Sóviet de Petrogrado en pocas horas sin víctimas. Después quedó a su cargo la seguridad del Instituto Smolny, sede del sóviet y del comité militar, y firmó órdenes de armamento de las milicias fieles, arresto de opositores y reorganización de la Guardia Roja.\n\nEl 6 de diciembre juliano (19 de diciembre gregoriano) de 1917 el Sovnarkom le pidió que formase una comisión especial para estudiar qué hacer ante las huelgas de funcionarios, que, respaldadas y financiadas por la burguesía, amenazaban con paralizar la Administración y que el Gobierno consideraba sabotaje. Al día siguiente Dzerzhinski presentó un informe de emergencia grave y exigió aplicar la «violencia revolucionaria» a los contrarrevolucionarios. El Comité Militar Revolucionario estaba a punto de disolverse y sus amplias competencias de seguridad iban a repartirse entre ministerios, algunos en manos de socialrrevolucionarios de izquierda. Para que esas tareas siguieran bajo control exclusivamente bolchevique y no quedara desprotegido el Sovnarkom se creó la Comisión Extraordinaria Panrusa para la Lucha contra la Contrarrevolución y el Sabotaje, la Checa. Nació con potestad solo para investigar presuntas actividades contrarrevolucionarias y aplicar algunas penas menores; Dzerzhinski fue elegido presidente por su experiencia en el comité militar, su energía, su capacidad de organización y su entrega al nuevo régimen."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Su primera misión fue precisamente esa huelga. En menos de dos semanas la Checa detuvo a sus cabecillas en Petrogrado. Dzerzhinski examinó personalmente el material incautado a la organización que la dirigía e interrogó a los detenidos: aparecieron planes para extender la huelga a todo el país y la financiación de industriales y banqueros. Desbaratada la organización, los arrestados salieron en libertad con la promesa de abandonar las actividades contrarias al Gobierno. Dzerzhinski había actuado con moderación salvo en un punto: mantuvo arrestados sin juicio a los sospechosos de dirigir la huelga, aunque la Checa no tenía potestad para ello. El comisario de Justicia socialrrevolucionario Isaac Steinberg intentó en vano controlar el organismo; Dzerzhinski, por su parte, se opuso a que entraran en él socialrrevolucionarios de izquierda, pero tuvo que ceder, y estos fueron siempre minoría."
+      }
+     ]
+    },
+    {
+     "titulo": "La Checa del Terror Rojo y la Lubianka",
+     "cuando": "1918 – 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 26 de febrero de 1918 la Checa realizó su primera ejecución ilegal, la de una pareja de extorsionistas, uno de los cuales se había hecho pasar por chequista. Dzerzhinski permitió la muerte y el permiso lo firmó la presidencia colegiada del organismo sin juzgar a los acusados. El asesinato tensó al Gobierno y Steinberg protestó de nuevo ante Lenin, que lo aceptó como necesario. Un portavoz de la Checa dijo que en sus seis primeros meses solo veintidós personas murieron por su acción; la cifra se debió más a la oposición de los socialrrevolucionarios, que exigían unanimidad para aprobar las penas de muerte, que a la moderación de su presidente. Esa oposición limitó las víctimas hasta que los socialrrevolucionarios de izquierda fueron expulsados del organismo en julio de 1918.\n\nLa noche del 10 de marzo de 1918 la Checa organizó la seguridad del traslado del Sovnarkom a Moscú. Dzerzhinski escogió como sede el antiguo edificio de una compañía de seguros en el número 2 de la calle Lubianka Bolshaya. La Lubianka se hizo pronto temible: su estructura la convertía en una cárcel ideal y en un fortín por el que desaparecieron numerosos sospechosos de oponerse al régimen. En su despacho, con un catre detrás de un biombo, trabajaba dieciséis o dieciocho horas diarias ordenando arrestos y ejecuciones o examinando pruebas, y esperaba de madrugada a las unidades que volvían de detener gente."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Con la guerra civil, iniciada en mayo de 1918, los bolcheviques impusieron el Terror Rojo y la Checa pasó a fusilar sin juicio a opositores reales o sospechosos. Dzerzhinski no ocultaba que las condenas dependían menos de delitos ciertos contra el Gobierno que de la filiación política del acusado y de su clase social: burgueses y aristócratas tenían casi asegurada la muerte. Se le atribuye la frase de que había que inculcar a todo ciudadano la sensación de que podía ser detenido y fusilado en cualquier momento y por cualquier motivo. La organización creció hasta abarcar casi todos los aspectos de la vida soviética y él siguió al frente hasta morir en 1926. Aceptó a menudo personal indeseable o inestable por la falta crónica de agentes fiables; a veces fusiló a los peores entre sus subordinados para atajar abusos y otras veces defendió a buenos agentes. Su ideal era el de hombres de «cabeza fría, corazón caliente y manos limpias», que no solía corresponderse con sus filas.\n\nA finales de enero de 1919 el Gobierno disolvió las checas de distrito, que concentraban los peores abusos por su escasa supervisión, y reorganizó las provinciales. Durante la guerra polaco-soviética, desde el 30 de julio de 1920 fue miembro del Comité Revolucionario Provisional de Polonia, el futuro Gobierno comunista polaco, y se encargó de eliminar espías y saboteadores en la retaguardia del Ejército. La derrota de Varsovia frustró el plan y regresó a Minsk; fue la última vez que estuvo en Polonia."
+      }
+     ]
+    },
+    {
+     "titulo": "Comisario de Transportes y jefe de la industria",
+     "cuando": "1921 – 1926",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Terminada la guerra civil, Dzerzhinski fue uno de los principales administradores económicos del país. En abril de 1921 se le nombró comisario de Transportes y se dedicó a reconstruir la red ferroviaria. Promovió además la construcción de hogares para niños huérfanos. Mantuvo discrepancias con Lenin, a quien reprochó olvidar la Revolución para ganarse la adhesión de judíos, polacos o ucranianos; Lenin le respondió acusándolo de «inútil chauvinismo ruso», aunque por lo general le obedeció. Nunca entró en el Politburó.\n\nPoco después de morir Lenin, en febrero de 1924, pasó a presidir el Consejo Supremo de la Economía Nacional, el organismo responsable de la industria. Defendió con firmeza la Nueva Política Económica y rechazó la industrialización a ultranza a costa del campesinado. Combatió por igual a los «economistas de izquierda» que querían extraer de la agricultura privada los recursos para la industria pesada y a los «comunistas de derecha» que preferían favorecer la agricultura y la industria ligera. Propuso un apoyo recíproco entre industria pesada y agricultura: expansión prioritaria de la industria metalúrgica que fabrica medios de producción agraria, aumento de la producción agrícola, venta del excedente en el extranjero y con ese dinero desarrollar la industria pesada. Incluso sus adversarios le reconocían capacidad de gestión. Tuvo diferencias económicas con Stalin y llegó a amenazar con dimitir. En sus últimos años sostuvo una violenta disputa contra la Oposición de Izquierda de León Trotski.\n\nMurió el 20 de julio de 1926, de un infarto cardíaco, poco después de pronunciar un discurso político, y fue enterrado en la Necrópolis de la Muralla del Kremlin."
+      }
+     ]
+    },
+    {
+     "titulo": "Cómo se le recuerda",
+     "cuando": "1926 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La figura de Dzerzhinski sigue dividiendo. Victor Serge lo elogió como «idealista a toda prueba y caballero implacable», y se le recuerda por un estilo de vida austero pese a los privilegios que podía tener como dirigente. Sus enemigos lo consideran responsable de represiones, arrestos y ejecuciones. En agosto de 1991, durante el intento de golpe de Estado fallido en la Unión Soviética, la multitud derribó su monumento en la plaza Lubianka de Moscú; después el Gobierno ruso de Vladímir Putin repuso su estatua en el Ministerio del Interior, y el Gobierno bielorruso erigió un monumento en su memoria. En Polonia las masas derribaron su estatua de Varsovia, se rebautizaron las calles que llevaban su nombre y la mayor parte de la historiografía polaca lo condena como traidor. El debate sobre su vida y su obra continúa entre organizaciones rusas, lituanas, polacas y bielorrusas."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La religiosidad juvenil y la vocación sacerdotal constan; que dejó la fe a los diecisiete también. En lo leído no aparecen los jesuitas."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La religiosidad juvenil y la vocación sacerdotal constan en la Wikipedia; que dejara la fe católica a los diecisiete años, también. En cambio, ninguno de los artículos leídos menciona a los jesuitas ni una posible vocación por entrar en la orden. El historial de la ficha conserva además una nota de revisión que menciona una caracterización como «judío»; el resumen de la entrada SEGUN no la recoge y la Wikipedia lo sitúa en una familia católica polaca, sin mencionar origen judío alguno. Son lecturas discrepantes sin respaldo en lo leído."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -149420,7 +150552,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Francisco Franco",
       "url": "https://es.wikipedia.org/wiki/Francisco_Franco",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Otto Skorzeny",
+      "url": "https://en.wikipedia.org/wiki/Otto_Skorzeny",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Spain during World War II",
+      "url": "https://en.wikipedia.org/wiki/Spain_during_World_War_II",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -149458,24 +150600,85 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Militar y dictador español (Ferrol, 1892 – Madrid, 1975)."
+     "titulo": "Quién fue: de Ferrol al golpe de 1936",
+     "cuando": "1892 – julio de 1936",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Francisco Franco Bahamonde nació en Ferrol (La Coruña) el 4 de diciembre de 1892 y murió en Madrid el 20 de noviembre de 1975. Su padre, Nicolás Franco Salgado-Araújo, era capitán de la Armada; su madre, María del Pilar Baamonde, venía de una familia con tradición naval.\n\nSu carrera militar quedó marcada por la guerra del Rif en Marruecos, donde ascendió hasta general en 1926 con 33 años. Durante la Segunda República dirigió la Academia Militar de Zaragoza y en el otoño de 1934 recibió la dirección de las operaciones para sofocar y reprimir el movimiento obrero armado que había proclamado la revolución social en Asturias; la insurrección y su represión dejaron más de 1500 muertos.\n\nTras el triunfo del Frente Popular en febrero de 1936, el Gobierno alejó de los centros de poder a los generales sospechosos de sedición y destinó a Franco a las Islas Canarias, a Tenerife. Estuvo implicado desde temprano en las tramas conspirativas, pero se mostró reticente y ambiguo; los conjurados lo llamaban despectivamente «Miss Canarias 1936» por sus vacilaciones."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Destinado en Canarias, se sumó en julio de 1936 al golpe de Sanjurjo y Mola contra la República al frente del Ejército de África; fracasado el golpe, empezó la guerra civil. Jefe del bando sublevado desde el 1 de octubre de 1936 y del partido único desde 1937, instauró tras ganar una dictadura con influencia de los totalitarismos alemán e italiano. Hubo una durísima represión, con víctimas que lo leído sitúa en torno a varios cientos de miles, y un gran exilio. En la guerra mundial pasó de neutral a no beligerante a instancias de Mussolini. Gobernó hasta su muerte."
+     "titulo": "El golpe, la guerra civil y el poder",
+     "cuando": "julio de 1936 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En julio de 1936 Franco se sumó al golpe de Estado dirigido por los generales José Sanjurjo y Emilio Mola contra el Gobierno de la Segunda República y se puso al frente del Ejército de África. El golpe fracasó y dio lugar a la guerra civil. Días después Sanjurjo murió en un accidente aéreo; el avance rápido de las tropas de Franco y la toma del Alcázar de Toledo le dieron el prestigio suficiente para convertirse en jefe indiscutible de los sublevados: fue designado jefe de Gobierno el 28 de septiembre de 1936, se autoproclamó jefe del Estado y fue investido jefe supremo del bando sublevado el 1 de octubre de 1936.\n\nDesde Tetuán procuró ayuda exterior. Envió emisarios a la Italia de Mussolini y a la Alemania de Hitler. El 27 de julio de 1936 llegaron a España los primeros aviones italianos, doce Savoia-Marchetti SM.81; el 25 de julio Hitler recibió a la delegación de Franco y decidió duplicar la ayuda, hasta veinte Junkers Ju-52, en la operación Fuego Mágico. Las ayudas se canalizaron en parte por empresas privadas creadas al efecto y, según la fuente, pasaban por Franco. Alemania e Italia fueron los apoyos exteriores que llevaron a los nacionalistas al poder; España quedó debiendo a Alemania 212 millones de dólares por suministros de material de la guerra civil.\n\nEn abril de 1937 se autoproclamó jefe nacional de la Falange Española Tradicionalista y de las Juntas de Ofensiva Nacional Sindicalista (FET y de las JONS), partido único surgido de la fusión de la Falange y de la Comunión Tradicionalista. Al terminar la guerra instauró una dictadura autoritaria, de rasgos semifascistas, con influencia clara de los totalitarismos alemán e italiano en la política laboral, la economía autárquica, la estética, los símbolos y el Movimiento Nacional."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, debía su victoria a Hitler y Mussolini, convirtió España en bastión del espionaje alemán y protegió a Skorzeny."
+     "titulo": "La dictadura y la Segunda Guerra Mundial",
+     "cuando": "1939 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El régimen de Franco se sostuvo sobre una fuerte represión, especialmente durante la guerra civil y los primeros años, dirigida sobre todo contra los partidarios de la República derrotada; a ella se sumó el exilio de centenares de miles de españoles. El total de víctimas mortales varía en torno a varios centenares de miles de personas, la mayoría muertas en campos de concentración, ejecuciones extrajudiciales o prisión.\n\nEn economía, el régimen impuso la autarquía. El rechazo de ofertas de crédito británicas y estadounidenses trajo escasez de alimentos y materias primas que, unida a la corrupción y al mercado negro, mantuvo la penuria hasta bien entrados los años cincuenta.\n\nDurante la Segunda Guerra Mundial, Franco mantuvo primero una política oficial de neutralidad y pasó a la no beligerancia a instancias de Mussolini. Colaboró sin embargo con el Eje: permitió escalas y aprovisionamiento de aviones y submarinos alemanes en territorio español y envió tropas a luchar junto a los alemanes en la Unión Soviética, la División Azul y la Escuadrilla Azul. Franco y Hitler se reunieron en Hendaya el 23 de octubre de 1940. La fuente sobre la España de la guerra sitúa el paso de la neutralidad estricta a la no beligerancia tras la caída de Francia en junio de 1940; Franco llegó a ofrecer a Hitler entrar en la guerra a cambio de un imperio colonial en África. Sus pretensiones sobre Marruecos y otros territorios chocaron con los planes alemanes y no hubo acuerdo en Hendaya.\n\nLa colaboración fue más allá de la diplomacia. España permitió que la Abwehr, la inteligencia militar alemana, operara en España y en el Marruecos español, a menudo con la cooperación del Gobierno nacionalista, y que la Gestapo actuara en el país; también dejó repostar a submarinos alemanes en puertos españoles y exportó wolframio y alimentos a Alemania. El wolframio, esencial para la industria armamentista, salió de minas de propiedad alemana en Galicia hasta agosto de 1944 y se pagó en gran parte con la deuda española contraída con Alemania. Los aliados presionaron con un embargo de petróleo en 1944 y Franco cedió: detuvo las exportaciones de wolframio y retiró la División Azul. La fuente recuerda que España fue luego hospitalaria con antiguos nazis, como Otto Skorzeny y Léon Degrelle."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que Franco debía su victoria a Hitler y Mussolini, que convirtió España en bastión del espionaje alemán y que protegió a Skorzeny."
+      }
+     ]
+    },
+    {
+     "titulo": "Posguerra, aislamiento y refugio nazi",
+     "cuando": "1945 – 1959",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la caída de Alemania e Italia, Naciones Unidas reprobó al régimen por su colaboración demostrada con el Eje: impidió el ingreso de España en la organización y recomendó retirar embajadores. En 1945 Franco retiró las banderas y símbolos nazis y fascistas de los organismos y apartó del Gobierno a los más significados defensores del Eje. España sufrió un relativo aislamiento internacional, roto sobre todo por la Argentina de Perón y el Portugal de Salazar. Estados Unidos retiró a su embajador en diciembre de 1945 y no lo repuso hasta 1951; Francia cerró la frontera en febrero de 1946 y rompió las relaciones económicas.\n\nUn informe de un subcomité de la ONU del 31 de mayo de 1946 afirmó que el régimen franquista había nacido gracias a la ayuda del Eje, tenía carácter fascista, había colaborado con él y después daba refugio a criminales de guerra, además de practicar una dura represión; lo calificó de amenaza potencial para la paz y la seguridad internacionales.\n\nDurante esos años el régimen prestó auxilio a numerosos prófugos nazis, fascistas y colaboracionistas de Vichy, como el general belga de las SS Léon Degrelle, el general italiano Gambara o el alemán Otto Skorzeny. Skorzeny, oficial de las SS austriaco conocido por el rescate de Mussolini en Gran Sasso, se escapó de un campo de internamiento en 1948, pasó por Baviera, Salzburgo y París y, tras la publicación de su foto en la prensa francesa en febrero de 1950, se instaló en Madrid con un pasaporte Nansen emitido por el Gobierno español. Allí montó una pequeña empresa de ingeniería. En 1953 era asesor militar de Nasser en Egipto. Murió de cáncer de pulmón en Madrid el 5 de julio de 1975, a los 67 años, sin renegar del nazismo. La fuente sobre la España de la guerra cita también entre los antiguos nazis acogidos a Darquier de Pellepoix, comisario de Asuntos Judíos de Vichy, y a Léon Degrelle.\n\nEn la Guerra Fría Estados Unidos, interesado en incluir a España en su línea defensiva, intentó meterla en la OTAN; la oposición británica lo forzó a firmar un tratado bilateral con bases militares estadounidenses en territorio español. El acuerdo supuso un triunfo para Franco. España ingresó en la ONU en 1955."
+      }
+     ]
+    },
+    {
+     "titulo": "Desarrollo económico, corrupción y sucesión",
+     "cuando": "1959 – 1969",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1959, con la entrada de los tecnócratas en el Gobierno y el abandono de la autarquía, se aprobó el Plan de Estabilización, supervisado por el FMI y la OCDE. España envió un memorando en el que se comprometía a adoptar las medidas necesarias para la solvencia y estabilidad de su economía a cambio de ayudas financieras. Durante los años sesenta creció a un ritmo medio del 7 %, solo superado por Japón, impulsada por la entrada de capital extranjero, el turismo y las remesas de los emigrantes; más de ochocientos mil españoles emigraron de forma permanente.\n\nEl régimen estuvo salpicado por casos de corrupción que implicaron a familiares de Franco, como su hermano Nicolás, su hermana Pilar y su yerno el marqués de Villaverde, además de políticos y amigos. La fuente cita el caso de Manufacturas Metálicas Madrileñas, en el que su hermano fue amnistiado por el Consejo de Ministros, y recuerda que la ausencia de libertad de prensa y la represión facilitaron el encubrimiento. En la reforma de Gobierno del último año de la década, casi todos los ministros eran conservadores católicos vinculados al Opus Dei, por lo que se llamó Gobierno monocolor; dentro del franquismo chocaban inmovilistas, continuistas y aperturistas.\n\nEn julio de 1969 Franco designó sucesor a Juan Carlos de Borbón con el título de príncipe de España. Juan Carlos juró fidelidad a los principios del Movimiento y las Cortes aprobaron la designación por 419 votos frente a 19. En su mensaje de Navidad de ese año Franco pronunció la frase «todo ha quedado atado y bien atado». Su entorno consideraba a Juan Carlos de carácter débil y con pocas capacidades políticas; él había consultado a Torcuato Fernández Miranda."
+      }
+     ]
+    },
+    {
+     "titulo": "Los últimos años y la muerte",
+     "cuando": "1969 – 1975",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 1 de octubre de 1971, al celebrarse el aniversario de su nombramiento como jefe del Estado, Franco dejó clara su intención de no retirarse. El 20 de diciembre de 1973 ETA asesinó a su presidente del Gobierno y principal apoyo, Luis Carrero Blanco; Franco comentó: «me han cortado el último lazo que me unía al mundo». Nombró presidente a Carlos Arias Navarro. Su salud se deterioró: entre julio y agosto de 1974 estuvo ingresado por una flebitis que se complicó con el párkinson, y mientras tanto Juan Carlos asumió interinamente la jefatura del Estado.\n\nEl 27 de septiembre de 1975 se ejecutaron las últimas penas de muerte del franquismo, cinco personas. El 1 de octubre Franco hizo su última aparición pública en la plaza de Oriente. El 15 de noviembre fue operado por tercera y última vez; murió a las 4:20 del 20 de noviembre de 1975 por un choque séptico tras una peritonitis. La noticia se difundió por Radio Nacional a las 6:15 y Carlos Arias Navarro pronunció a las diez el mensaje «Españoles, Franco ha muerto».\n\nTras su muerte, Juan Carlos fue proclamado rey aceptando los términos de la legislación franquista, y más tarde desempeñó un papel central en el desmantelamiento del régimen y en la creación de la legalidad democrática."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que en 1971 se aseguró a Vernon Walters que todo estaba atado, y que interesaba dejar un país estable y asegurar a los suyos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra lectura sostiene que las familias enriquecidas con su régimen dejaron la primera fila a cambio de seguir haciendo negocios."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La influencia de las potencias del Eje consta. En lo leído hoy no aparece Skorzeny; la versión oficial recoge que vivió en Madrid.\n\nPendiente al seguir el dinero: quién financió el golpe y la guerra."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La conversación de 1971 con Vernon Walters no figura en las fuentes consultadas. Sí consta que Franco dijo «todo ha quedado atado y bien atado» en su mensaje de Navidad de 1969 y que Juan Carlos fue designado sucesor ese año.\n\nTampoco consta un pacto explícito por el que las familias enriquecidas con el régimen renunciaran a la primera fila a cambio de seguir haciendo negocios. Lo leído documenta corrupción, fortunas y privilegios en el entorno familiar y político, no ese acuerdo.\n\nLa protección a Skorzeny está documentada en parte: el régimen acogió a nazis y el Gobierno español le facilitó el pasaporte Nansen para instalarse en Madrid. No consta que fuera una orden personal de Franco. La expresión «bastión del espionaje alemán» es una tesis: lo comprobado es que la Abwehr operó redes de espionaje y sabotaje con cooperación del Gobierno y que se permitió actuar a la Gestapo.\n\nSigue abierto el mapa completo de quién financió el golpe y la guerra. Lo leído menciona la financiación de la oligarquía financiera y los terratenientes a la conspiración, el cheque en blanco de Juan March para financiar el avión Dragon Rapide, la ayuda militar alemana e italiana y una deuda española con Alemania de 212 millones de dólares por material de la guerra. Las cifras de víctimas de la represión varían en torno a varios centenares de miles."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -151979,7 +153182,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/George_Sylvester_Viereck",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): National Renaissance Party (United States)",
+      "url": "https://en.wikipedia.org/wiki/National_Renaissance_Party_(United_States)",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -151993,24 +153201,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Poeta y periodista nacido en Múnich (1884-1962) y emigrado de niño a Estados Unidos; su padre fue diputado socialista, y corría el rumor de que este era hijo de Guillermo I."
+     "titulo": "Origen alemán y primeros éxitos literarios",
+     "cuando": "1884 – 1910",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "George Sylvester Viereck nació en Múnich el 31 de diciembre de 1884. Su padre, Louis Viereck, había nacido en Berlín en 1851; corría el rumor de que era hijo del emperador Guillermo I, aunque Louis von Prillwitz lo reconoció como hijo. Louis había militado en el Partido Socialista, fue expulsado de Berlín en 1878 y elegido diputado del Reichstag en 1884. La madre, Laura Viereck, había nacido en San Francisco. La familia emigró a Estados Unidos en 1896, cuando George tenía once años.\n\nDe adolescente ya escribía poesía. En 1904, todavía en la universidad, publicó su primer poemario con ayuda del crítico Ludwig Lewisohn; se graduó en el City College de Nueva York en 1906. En 1907 «Nineveh and Other Poems» le dio fama nacional y en 1910 publicó el superventas «Confessions of a Barbarian». Ese año cofundó y dirigió la revista literaria «The International», entre cuyos colaboradores estuvieron Blanche Shoemaker Wagstaff y Aleister Crowley. En 1911 dio conferencias sobre poesía estadounidense en la Universidad de Berlín."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Tras éxitos literarios fue propagandista proalemán. Entrevistó a Hitler, Freud, Foch, Mussolini y otros. Apoyó abiertamente a los nazis desde 1933 y en 1940 pagó a congresistas para difundir propaganda facilitada por la embajada alemana. Condenado por no registrarse como agente extranjero, cumplió casi cuatro años de prisión."
+     "titulo": "El propagandista proalemán de la Primera Guerra Mundial",
+     "cuando": "1911 – 1919",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Antes de la guerra Viereck ya era germanófilo. Editó «The Fatherland», semanario financiado por Alemania con una tirada declarada de 80.000 ejemplares, luego rebautizado «Viereck's American Weekly», y defendió el militarismo alemán. Tras el hundimiento del Lusitania por un submarino alemán, publicó un comunicado favorable al ataque. En cierta ocasión dejó en un tren de Manhattan un maletín con documentos del Gobierno alemán; un agente federal que lo seguía lo sustrajo y parte del contenido acabó en el New York World. Los papeles revelaron que entre los estadounidenses pagados por Alemania para influir en la opinión pública figuraba Viereck, y describían planes alemanes de sabotaje.\n\nTheodore Roosevelt, a quien el padre de Viereck había ayudado a llegar a la presidencia, le escribió una carta airada instándole a volver a Alemania. En agosto de 1918 una turba asaltó su casa de Mount Vernon y lo obligó a refugiarse en un hotel de Nueva York. En 1919 la Poetry Society of America lo expulsó."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, promovió con Thompson el National Renaissance Party de Madole."
+     "titulo": "Entrevistas europeas y regreso a la fama",
+     "cuando": "1920 – 1932",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En los años veinte trató de recuperar su carrera de escritor y de figura pública. En 1923 publicó «Rejuvenation: How Steinach Makes People Young», que atrajo la atención de Sigmund Freud y lo llevó a entrevistarlo en Viena. Después entrevistó a Adolf Hitler en Múnich; en los años siguientes hizo lo propio con el mariscal Foch, Georges Clemenceau, George Bernard Shaw, Oswald Spengler, Benito Mussolini, Henry Ford, Albert Einstein y otros. De Hitler dijo que era un «explosivo humano». También trabó amistad con Nikola Tesla."
+      }
+     ]
+    },
+    {
+     "titulo": "Adhesión al nazismo y propaganda en el Congreso",
+     "cuando": "1933 – 1940",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Aunque ya era conocido como propagandista proalemán, su apoyo a Hitler se hizo abierto. En 1933 viajó a Berlín para reunirse con el canciller; en 1934 habló ante unas 20.000 personas de los «Friends of the New Germany» en el Madison Square Garden, comparó a Hitler con Franklin Roosevelt y pidió simpatía hacia el nazismo sin necesidad de ser antisemitas. Sus amigos judíos lo apodaron «George Swastika Viereck»; él siguió promoviendo el nazismo.\n\nEn 1940 puso en marcha un entramado para pagar a miembros del Congreso por pronunciar discursos con propaganda que obtenía de la embajada alemana. Los discursos se insertaban en el registro parlamentario y los congresistas usaban su franquicia postal para reimprimir y enviar miles o millones de ejemplares a costa de los contribuyentes. Los principales parlamentarios implicados fueron el senador Ernest Lundeen y los representantes Hamilton Fish y Jacob Thorkelson."
+      }
+     ]
+    },
+    {
+     "titulo": "Cargos, juicio y prisión",
+     "cuando": "1941 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En octubre de 1941 Viereck fue imputado por infringir la Ley de Registro de Agentes Extranjeros a raíz de la editorial que había montado, Flanders Hall, en Scotch Plains, Nueva Jersey. En 1942 lo condenaron por no registrarse como agente extranjero del Estado alemán y le impusieron de dos a seis años de prisión. La Corte Suprema anuló la condena en 1943, pero ese mismo año lo declararon culpable de seis cargos y lo sentenciaron a uno a cinco años. Volvió a prisión el 31 de julio de 1943 y cumplió tres años y diez meses en la penitenciaría federal de Lewisburg (Pensilvania). Salió en libertad condicional el 17 de mayo de 1947."
+      }
+     ]
+    },
+    {
+     "titulo": "El National Renaissance Party y los últimos años",
+     "cuando": "1949 – 1962",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El National Renaissance Party (NRP) se fundó en enero de 1949 por Kurt Mertig, un organizador pronazi veterano del German-American Bund, mediante la fusión de varios grupos fascistas anteriores. Uno de los grupos fundadores fue el Animist Party, creado en 1945 por el joven James H. Madole, a quien Mertig traspasó pronto la dirección. En abril de 1953 el NRP creó un grupo de reflexión, el American Committee for the Advancement of Western Culture, bajo la dirección de H. Keith Thompson. El partido publicaba el «National Renaissance Bulletin».\n\nViereck no se retiró de la escritura: en 1952 publicó «Men Into Beasts», un libro de memorias sobre la vida en prisión. Murió el 18 de marzo de 1962 en el hospital Mount Holyoke de Holyoke, Massachusetts, a los 77 años. Tuvo dos hijos con Margaret Edith Hein, con quien se había casado en 1915: George, muerto en combate durante la Segunda Guerra Mundial, y Peter, poeta, historiador y teórico político conservador premiado con el Pulitzer."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que Viereck impulsó, junto a Thompson, el National Renaissance Party que dirigía James H. Madole."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su actividad pronazi está documentada. En lo leído no aparece ese partido."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos consultados documentan la actividad pronazi de Viereck y su condena, pero ninguno lo relaciona con el National Renaissance Party. El artículo de Wikipedia sobre el NRP menciona a H. Keith Thompson como director de un grupo de reflexión del partido desde abril de 1953; no dice que Thompson cofundara o promoviera el partido con Viereck, ni identifica al Thompson de la tesis. Tampoco se ha encontrado en lo leído prueba documental de esa colaboración. Lo comprobado es la trayectoria pronazi de Viereck, no la supuesta intervención conjunta en el NRP."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -154637,7 +155898,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Hans_F._K._G%C3%BCnther",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (de): Hans F. K. Günther",
+      "url": "https://de.wikipedia.org/wiki/Hans_F._K._G%C3%BCnther",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -154655,24 +155921,95 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Escritor alemán (Friburgo, 1891 – 1968), hijo de un músico, doctor en lingüística comparada en 1914."
+     "titulo": "Origen, formación y primera guerra",
+     "cuando": "1891 – 1919",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hans Friedrich Karl Günther nació el 16 de febrero de 1891 en Friburgo de Brisgovia, hijo del músico municipal Karl Wilhelm Günther y de Mathilde Katharina Agnes Kropff. Estudió lingüística comparada y germanística en la Universidad de Friburgo, asistió además a clases de zoología y geografía y oyó a Eugen Fischer; pasó el semestre de verano de 1911 en la Sorbona. Se doctoró en Filología en Friburgo con un trabajo sobre el origen del libro popular de Fortunato y sus hijos. La Wikipedia inglesa fecha el doctorado en 1914 y la alemana en 1915."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Se alistó como voluntario en la infantería, pero enfermó, estuvo hospitalizado y fue declarado no apto para el combate; sirvió entonces en la Cruz Roja. En 1919 aprobó el examen de acceso a la enseñanza secundaria y trabajó como profesor en prácticas, aunque se consideraba a sí mismo escritor político."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Teórico del racismo científico y la eugenesia, llamado «el papa de la raza»; su obra de 1929 popularizó el nordicismo y dividió a los europeos en supuestas razas. Himmler admiró sus escritos. Catedrático de teoría racial en Jena en 1930, afiliado nazi en 1932, enseñó en Berlín y Friburgo hasta 1945 y fue honrado por el régimen."
+     "titulo": "El publicista racial y sus lectores",
+     "cuando": "1919 – 1929",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Su primer libro después de la tesis fue «Ritter, Tod und Teufel. Der heldische Gedanke» (1919–1920), una reelaboración del romanticismo nacionalista alemán en forma de «nacionalismo biológico». Heinrich Himmler quedó muy impresionado por esa obra. Entre 1920 y 1922 Günther escribió, por encargo de su editor Julius Friedrich Lehmann, su obra principal, «Rassenkunde des deutschen Volkes». Hitler poseía cuatro ediciones, tres de ellas con dedicatoria de Lehmann; la de 1930, con un amplio apéndice sobre los judíos europeos, presenta muchas señales de uso."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1922 estudió en el Instituto Antropológico de la Universidad de Viena y trabajó en el museo etnológico de Dresde. Se hizo miembro del Deutschbund y, desde 1923, vivió con su segunda mujer, noruega, en Escandinavia. Recibió encargos científicos de la Universidad de Uppsala y del instituto estatal sueco de biología racial dirigido por Herman Lundborg; en Noruega conoció y apreció a Vidkun Quisling. En 1929 las dificultades económicas lo obligaron a volver a Alemania: en Dresde sobrevivía con media plaza docente."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1929 apareció «Kleine Rassenkunde des deutschen Volkes» («Breve ciencia racial del pueblo alemán»), una exposición divulgativa del nordicismo que la editorial vendió como «Volksgünther». La obra breve alcanzó los 145.000 ejemplares hasta 1935 y los 295.000 hasta 1942; la obra mayor había llegado a 16 ediciones y más de 50.000 ejemplares ya en 1933. En enero de ese mismo año de 1929 el Kampfbund für deutsche Kultur, fundado por Alfred Rosenberg, recomendaba sus escritos a sus miembros."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, asistió al encuentro fundacional de la Liga del Norte."
+     "titulo": "La cátedra de Jena y el ingreso en el partido",
+     "cuando": "1930 – 1932",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En mayo de 1930 Wilhelm Frick, primer ministro nazi de un Estado alemán y responsable de Educación en Turingia, le consiguió una cátedra creada expresamente para él en Jena, la de antropología social o ciencia racial. La designación se hizo contra la voluntad de la universidad. Günther no tenía, aparte del doctorado, ninguna otra credencial académica, lo que provocó protestas airadas de catedráticos de toda Alemania. Hitler y Hermann Göring asistieron a su lección inaugural; según la versión alemana, Hitler había sugerido crear una cátedra de «cuestiones raciales y ciencia racial»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1930 fue editor de la revista «Rasse. Monatsschrift der Nordischen Bewegung», publicada por el Nordischer Ring. En 1931 el joven vienés Karl Dannbauer lo agredió y lo hirió en un brazo; los nazis convirtieron el atentado en propaganda contra el marxismo. El 1 de mayo de 1932 Günther ingresó en el NSDAP con el número de miembro 1.185.391."
+      }
+     ]
+    },
+    {
+     "titulo": "Cátedras, honores y doctrina racial",
+     "cuando": "1933 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sus teorías se usaron en la política del Estado nazi, en particular en la Oficina de Política Racial, e influyeron directamente en la visión racial de Hitler. En junio de 1933 Frick lo nombró miembro de la Comisión de Expertos para la Población y la Política Racial, encargada de redactar legislación racial; los folletos raciales de las SS dependieron en gran medida de sus ideas. En 1935 fue catedrático ordinario de ciencia racial, biología de los pueblos y sociología rural en la Universidad de Berlín; en 1940 pasó a la Universidad de Friburgo, donde fue profesor y director de instituto hasta 1945."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Recibió honores del régimen: en 1935 compartió con Hanns Johst el primer premio de arte y ciencia del NSDAP; también le dieron la placa Rudolf Virchow y Hitler le concedió la medalla Goethe de arte y ciencia. Las wikipedias en inglés y alemán discrepan en las fechas de estas dos últimas: 1935 o 1937 para la placa, y 1940 o 1941 para la medalla. En marzo de 1941 acudió como invitado de honor a la apertura del Instituto para la Investigación de la Cuestión Judía de Alfred Rosenberg; según la Wikipedia inglesa, su único comentario registrado fue que la reunión era aburrida."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Sus teorías partían del nordicismo entonces difundido y se apoyaban en Arthur de Gobineau y Houston Stewart Chamberlain, además de en lecturas de Darwin y en el ambiente de Eugen Fischer. Günther dividió a los europeos en seis supuestas razas —nórdica, fálica, oriental, occidental, dinariana y báltica oriental—, puso la nórdica en la cima y propuso la «renordificación» del pueblo alemán. Escribió que los judíos eran una mezcla de varias razas y una amenaza para los nórdicos. Distinguía, no obstante, entre raza y pueblo, y rechazaba usar «ario» y «semita» como términos raciales. Los artículos lo describen como defensor del racismo científico y la eugenesia."
+      }
+     ]
+    },
+    {
+     "titulo": "Posguerra: internamiento, seudónimos y la Northern League",
+     "cuando": "1945 – 1968",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al terminar la guerra lo detuvieron las fuerzas de ocupación francesas y estuvo internado hasta 1948. En 1949 la cámara de desnazificación de Friburgo lo clasificó como «poco afectado»; tras un recurso, en 1951 lo declararon «simpatizante» y lo despidieron del servicio universitario, aunque pudo seguir publicando. No retiró sus teorías ni dejó de negar el Holocausto hasta su muerte. Publicó bajo los seudónimos Ludwig Winter y Heinrich Ackermann en revistas de extrema derecha como Nation Europa. En 1951 reeditó «Gattenwahl», sobre la elección de pareja; en «Der Begabungsschwund in Europa» (1959) atribuyó la decadencia de Europa a la supuesta natalidad excesiva de los poco dotados y propuso planificación familiar estatal. Murió en Friburgo el 25 de septiembre de 1968."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia alemana añade que, bajo seudónimo, fue miembro dirigente de la Northern League, activa internacionalmente y dedicada a la defensa de una supuesta raza nórdica."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una versión cuenta que el teórico racial apodado «el papa de la raza» estuvo presente cuando se constituyó la Liga del Norte."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su papel en la doctrina racial nazi está documentado; sus teorías carecen de validez. En lo leído no se ha localizado ese encuentro."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Su peso en la doctrina racial nazi está documentado; la Universidad de Friburgo llegó a defenderlo en su proceso de posguerra. En cambio, que asistiera al encuentro fundacional de la Liga del Norte no consta en las wikipedias en inglés y alemán: la alemana lo señala, sin fecha, como dirigente de la Northern League bajo seudónimo después de la guerra, lo que no equivale a haber fundado nada. Las fechas del doctorado y de algunas condecoraciones varían entre versiones. Sus jerarquías raciales y sus propuestas eugenésicas son racismo científico carente de validez."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -155218,12 +156555,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Harold Saxton Burr",
       "url": "https://en.wikipedia.org/wiki/Harold_Saxton_Burr",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Levin, «Harold Saxton Burr…», Biological Theory (2020)",
       "url": "https://doi.org/10.1007/s13752-020-00341-y",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): Robert O. Becker",
+      "url": "https://en.wikipedia.org/wiki/Robert_O._Becker",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -155235,6 +156577,71 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue",
+     "cuando": "1889 – 1915",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Harold Saxton Burr nació el 18 de abril de 1889 en Lowell (Massachusetts), hijo de Hanford Burr y Clara Saxton, y murió el 17 de febrero de 1973. Estudió en escuelas públicas y en la Technical High School de Springfield; en 1908 entró en la Sheffield Scientific School de Yale, donde se graduó en 1911. Ese mismo año se casó en Chicago con Jean Chandler, con quien tuvo un hijo, Peter.\n\nEn 1914 fue nombrado instructor de Anatomía en Yale y se doctoró en 1915 bajo la dirección de Ross Granville Harrison. Fue profesor auxiliar en 1919, asociado en 1926 y catedrático en 1929; llegó a ser catedrático E. K. Hunt de Anatomía en la Facultad de Medicina de Yale y permaneció como docente allí hasta 1958. Pasó la mayor parte de su vida en New Haven y fue también pintor aficionado de marinas y paisajes."
+      }
+     ]
+    },
+    {
+     "titulo": "Anatomía y primeros trabajos",
+     "cuando": "1916 – 1931",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1916 y 1956 publicó, solo o con otros, 93 artículos científicos. Sus primeros estudios se centraron sobre todo en el desarrollo de las meninges y otras estructuras nerviosas, a menudo en el amblystoma o salamandra larvaria. Fue investigador de bioelectricidad."
+      }
+     ]
+    },
+    {
+     "titulo": "El campo L",
+     "cuando": "1932 – 1942",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1932, observando la proliferación de células nerviosas en el amblystoma, propuso su «Teoría electrodinámica del desarrollo», por la que más se lo recuerda. En 1935 publicó, con F. S. C. Northrop, «La teoría electrodinámica de la vida», y con C. T. Lane, «Características eléctricas de los sistemas vivos». Burr es conocido por usar el voltímetro para detectar el potencial eléctrico del cuerpo, técnica que presentó en 1936 con Lane y L. F. Nims en un artículo sobre un microvoltímetro de tubo de vacío para medir fenómenos bioeléctricos.\n\nLlamó «campos L» a los campos bioeléctricos de los sistemas vivos. En 1942 midió la corriente que producía el maíz en crecimiento y escribió que la electricidad parecía tender un puente entre el mundo inanimado y la materia viva. Sus estudios contribuyeron a la detección eléctrica de células cancerosas, a la embriología experimental, a la neuroanatomía y a la regeneración y el desarrollo del sistema nervioso."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que Burr y Robert O. Becker tuvieron el atrevimiento de postular un sistema bioeléctrico corporal que la ciencia de Occidente habría pasado por alto."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué medía y qué prometía",
+     "cuando": "1940 – 1972",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sus estudios sobre la bioelectricidad de la ovulación y la menstruación llevaron con el tiempo a comercializar aparatos para indicar la fecundidad. Sus investigaciones sobre la electrodinámica de los árboles, hechas durante décadas, sugirieron una sincronización con los ciclos diurnos, lunares y anuales.\n\nEn 1962 publicó «The Nature of Man and the Meaning of Existence», un ataque a la filosofía materialista: sostenía que hay orden en el universo, unidad en el organismo y que el ser humano está dotado de alma. En 1972 apareció «Blueprint for Immortality», basado en trabajos de décadas, en el que afirmó que los campos electrodinámicos de todos los seres vivos pueden medirse y cartografiarse con voltímetros corrientes y que modelan y controlan el desarrollo, la salud y el estado de ánimo de cada organismo; los llamó campos de la vida o campos L. Comparó el campo L con la entelequia de Hans Driesch y el campo morfogenético de Hans Spemann y Paul Weiss, y lo usó para explicar la diferenciación celular y la forma de los organismos."
+      }
+     ]
+    },
+    {
+     "titulo": "La acogida y los continuadores",
+     "cuando": "1962 – 2008",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Según la escritora Ruby Khoo, recogida en Wikipedia, la teoría de Burr ha sido rechazada por «la mayoría de los científicos». La ficha oficial añade que, aun así, la bioelectricidad del desarrollo es hoy un campo activo. Su investigación la continuó Leonard J. Ravitz, médico que había trabajado con Burr en Yale y que escribió que la ovulación, la enfermedad y los cortes y arañazos pueden afectar a las lecturas del campo L. En 1973 se publicó «The Fields of Life. Our Links with the Universe».\n\nTambién investigador de la bioelectricidad, Robert O. Becker (1923–2008) fue un cirujano ortopédico estadounidense, profesor en el Upstate Medical Center de la Universidad del Estado de Nueva York en Siracusa y director de Cirugía Ortopédica del hospital de la Administración de Veteranos de esa ciudad. Mostró que los organismos vivos presentan una corriente continua de carga eléctrica medible desde la superficie del cuerpo y, en los años sesenta, que el hueso vivo genera potenciales piezoeléctricos; el uso de la electroterapia para favorecer la consolidación de fracturas no demostró ser eficaz. Estudió la regeneración en salamandras y ranas y el papel de los campos eléctricos, y publicó con Gary Selden «The Body Electric» (1985). Las reseñas del libro fueron dispares: desde el elogio de Library Journal hasta las que le atribuyeron errores científicos básicos o un nuevo vitalismo."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Burr midió voltajes en embriones, tejidos, maíz y árboles y propuso el campo L, pero los artículos leídos no ofrecen una confirmación independiente de que ese campo gobierne la forma, la salud o el ánimo de los seres vivos. La Wikipedia inglesa no menciona a Becker en la biografía de Burr, y la de Becker no menciona a Burr ni una colaboración entre ambos; tampoco consta que los dos presentaran juntos la idea de un sistema bioeléctrico. La ficha oficial sí señala que la bioelectricidad del desarrollo es hoy un campo activo, sin que eso valide las afirmaciones más amplias del campo L."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -157987,12 +159394,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Irving Langmuir",
       "url": "https://en.wikipedia.org/wiki/Irving_Langmuir",
-      "consultado": "2026-11-15"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Atomic hydrogen welding",
       "url": "https://en.wikipedia.org/wiki/Atomic_hydrogen_welding",
-      "consultado": "2026-11-15"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Irving Langmuir",
+      "url": "https://es.wikipedia.org/wiki/Irving_Langmuir",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -158003,6 +159415,71 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Origen y formación",
+     "cuando": "1881 – 1909",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Irving Langmuir nació en Brooklyn (Nueva York) el 31 de enero de 1881, hijo de Charles Langmuir y Sadie Comings, y fue el tercero de cuatro hermanos. Su hermano mayor, Arthur, químico investigador, le animó a observar la naturaleza y le ayudó a montar un pequeño laboratorio en su habitación. Estudió en Estados Unidos y en París (1892-1895), se graduó en 1898 en la Chestnut Hill Academy de Filadelfia y en 1903 se licenció en ingeniería metalúrgica por la Escuela de Minas de la Universidad de Columbia.\n\nEn 1906 se doctoró en Gotinga con una tesis sobre la recombinación parcial de gases disueltos al enfriarse. El artículo inglés dice que su director fue Friedrich Dolezalek; el español, que lo fue Walther Hermann Nernst. Después enseñó en el Stevens Institute of Technology de Hoboken (Nueva Jersey) hasta 1909, cuando entró en el laboratorio de investigación de General Electric en Schenectady. La versión oficial de la ficha lo llama químico y físico; el artículo inglés añade que era ingeniero metalúrgico."
+      }
+     ]
+    },
+    {
+     "titulo": "El hidrógeno atómico y la soldadura",
+     "cuando": "hacia 1905 – años veinte",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En General Electric, Langmuir mejoró la bomba de difusión y, con su colega Lewi Tonks, comprobó que llenar la bombilla con un gas inerte como el argón alargaba mucho la vida del filamento de tungsteno; también descubrió que enrollarlo en hélice apretada aumentaba su eficiencia. Su trabajo en química de superficies arrancó al observar que el hidrógeno molecular introducido en una bombilla de filamento de tungsteno se disociaba en hidrógeno atómico y formaba sobre la superficie de la bombilla una capa de un solo átomo de espesor.\n\nEl artículo español fecha en 1914 sus investigaciones sobre las lámparas de tungsteno; la versión oficial de la ficha sitúa hacia 1912-1915 el estudio del hidrógeno atómico y en los años veinte el desarrollo de la soldadura de hidrógeno atómico."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Langmuir descubrió en 1905 que el hidrógeno a 3500 °C se escinde en átomos y que al recombinarse desprende más energía de la que costó separarlos; esa misma lectura asegura que la física cuántica no supo explicarlo y que el hallazgo terminó siendo silenciado."
+      }
+     ]
+    },
+    {
+     "titulo": "La soldadura de hidrógeno atómico",
+     "cuando": "años veinte",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La soldadura de hidrógeno atómico (AHW) emplea un arco entre dos electrodos de tungsteno en una atmósfera protectora de hidrógeno. El arco rompe las moléculas de hidrógeno; el gas absorbe una gran cantidad de calor y, cerca del arco, a más de 6000 °C, queda en forma atómica. Cuando esos átomos llegan a una superficie relativamente fría, como la zona de soldadura, se recombinan en hidrógeno molecular y liberan la energía del enlace que se formó.\n\nLa llama alcanza entre 3400 y 4000 °C, frente a los 2800 °C de un soplete de oxihidrógeno, y basta para soldar tungsteno, que funde a 3422 °C. El hidrógeno actúa además como gas protector contra la oxidación y las impurezas, sin necesidad de fundente; el arco se mantiene independiente de la pieza y el metal de aporte puede usarse o no. La fuente lo presenta como el primer soldado de plasma de la historia. El procedimiento fue desplazado por la soldadura de arco metálico con gas, sobre todo por la disponibilidad de gases inertes baratos."
+      }
+     ]
+    },
+    {
+     "titulo": "Teoría atómica, superficies y el Nobel",
+     "cuando": "1916 – 1932",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1916 dedujo la isoterma de adsorción que lleva su nombre, según el artículo español, y en 1917 publicó un trabajo sobre la química de las películas de aceite que luego fue la base del Premio Nobel de Química de 1932. Sostuvo que las moléculas de aceite se orientan sobre el agua en una película de una molécula de grosor. En 1919 publicó «The Arrangement of Electrons in Atoms and Molecules», donde, a partir del átomo cúbico de Gilbert N. Lewis y de la teoría del enlace de Walther Kossel, expuso su teoría concéntrica de la estructura atómica. Mantuvo con Lewis una disputa de prioridad: la fuente inglesa reconoce que su presentación popularizó la teoría, pero da el crédito principalmente a Lewis; la española la llama teoría de Langmuir-Lewis.\n\nEn 1923 presidió el Institute of Radio Engineers, en 1924 inventó la sonda electrostática que mide la temperatura y la densidad del plasma —la sonda de Langmuir— y en 1927 asistió al quinto congreso Solvay. Con Katharine B. Blodgett estudió películas delgadas y monocapas. En 1932 recibió el Premio Nobel de Química «por sus descubrimientos e investigaciones en química de superficie»; ya en 1918 había obtenido la medalla Hughes de la Royal Society."
+      }
+     ]
+    },
+    {
+     "titulo": "Los últimos años",
+     "cuando": "1932 – 1957",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1932 y su jubilación en 1950 fue director adjunto del laboratorio de investigación de General Electric, según el artículo español. Hacia 1938 dirigió su interés a la ciencia de la atmósfera y la meteorología; refutó la pretensión de que la mosca ciervo volaba a más de 800 millas por hora y calculó que su velocidad era de unas 25 millas por hora. A partir de algas flotantes en el mar de los Sargazos describió la circulación superficial movida por el viento que hoy lleva su nombre. Durante la Segunda Guerra Mundial trabajó en sonar, pantallas de humo y sistemas para quitar el hielo a las alas de los aviones; con Vincent Schaefer ensayó con hielo seco y yoduro de plata para sembrar nubes. En 1953 acuñó el término «ciencia patológica» para investigaciones que parecen seguir el método científico pero están teñidas de sesgo inconsciente o de efectos subjetivos.\n\nSe casó en 1912 con Marion Mersereau (1883-1971) y adoptó dos hijos, Kenneth y Barbara. Murió de un infarto en Woods Hole (Massachusetts) el 16 de agosto de 1957, tras una breve enfermedad; su obituario salió en la primera página del New York Times. El artículo inglés lo describe como agnóstico y como aficionado al montañismo, al esquí, a pilotar su propio avión y a la música clásica."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos de Wikipedia leídos hoy no mencionan 1905 ni sitúan en ese año el descubrimiento del hidrógeno atómico: el inglés lo cuenta a partir de sus trabajos con filamentos de tungsteno en General Electric y la versión oficial de la ficha fecha sus estudios hacia 1912-1915 y la soldadura en los años veinte. El artículo sobre la soldadura describe que el arco rompe la molécula y que el hidrógeno absorbe una gran cantidad de calor, y que los átomos devuelven después la energía del enlace al recombinarse; no respalda que la energía liberada supere la empleada en disociar el gas. Tampoco consta en lo leído que la física cuántica no pudiera explicarlo ni que el asunto se silenciara. Queda abierto de dónde proceden esas afirmaciones."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -159170,6 +160647,16 @@ window.CRONO = {
       "titulo": "Edzard Ernst: Ita Wegman (150 años)",
       "url": "https://edzardernst.com/category/iscador/",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (en): Ita Wegman",
+      "url": "https://en.wikipedia.org/wiki/Ita_Wegman",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (it): Ita Wegman",
+      "url": "https://it.wikipedia.org/wiki/Ita_Wegman",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -159185,6 +160672,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Karawang, Zúrich y los primeros pasos",
+     "cuando": "1876 – 1911",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hendrika Maria Ita Wegman nació el 22 de febrero de 1876 en Karawang, al oeste de Java, primera hija de una familia colonial neerlandesa. De joven regresó a Europa, donde estudió gimnasia terapéutica y masaje. En 1902, con 26 años, conoció por primera vez a Rudolf Steiner.\n\nAños después inició los estudios de Medicina en la Universidad de Zúrich, una facultad que no discriminaba a las mujeres. Se diplomó como médica en 1911, con especialización en ginecología (medicina de la mujer)."
+      }
+     ]
+    },
+    {
+     "titulo": "El tratamiento con muérdago y la clínica de Arlesheim",
+     "cuando": "1917 – 1922",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1917 abrió consulta propia y desarrolló un tratamiento del cáncer con un extracto de muérdago, siguiendo indicaciones de Steiner. El primer remedio, que llamó Iscar, se transformó después en Iscador, empleado como terapia complementaria oncológica en Alemania y otros países y objeto de ensayos clínicos en Estados Unidos.\n\nEn 1919 compartía consulta con otras dos médicas. En 1920 compró terrenos en Arlesheim (Suiza) y al año siguiente inauguró allí el Instituto Clínico-Terapéutico (Klinisch-Therapeutisches Institut), el primer centro de medicina antroposófica, al que se fueron sumando médicos y que no dejó de crecer. Conocido hasta 2014 como Clínica Ita Wegman, pasó luego a llamarse Arlesheim Klinik.\n\nEn 1922 fundó en la misma localidad el Hogar Sonnenhof para niños con discapacidad intelectual y cofundó el laboratorio farmacéutico Weleda, que con el tiempo se convirtió en un productor notable de medicamentos y productos de salud."
+      }
+     ]
+    },
+    {
+     "titulo": "Steiner, la Sociedad Antroposófica y el libro común",
+     "cuando": "1923 – 1925",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Rudolf Steiner la llamó a formar parte del Consejo Ejecutivo de la reformada Sociedad Antroposófica, con sede en el Goetheanum de Dornach (Suiza), y Wegman dirigió además la Sección Médica de su centro de investigación. Juntos escribieron el que sería el último libro de Steiner, publicado en 1925: «Fundamentos de una ampliación del arte de curar» (más tarde, Extending Practical Medicine), que da base teórica a la nueva medicina. Parte de la obra se escribió mientras Wegman cuidaba a Steiner, ya enfermo terminal. En 1924 fundó la revista médica Natura.\n\nLa Wikipedia inglesa recoge que, mientras Steiner estaba casado con Marie Steiner-von Sivers, Wegman fue su amante, y que tras la muerte de él la Sociedad Antroposófica quedó dividida entre la viuda y ella."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien la presenta como la personalidad más destacada de la medicina antroposófica. En una transcripción divulgativa su apellido aparece deformado como «Ita Beckman»."
+      }
+     ]
+    },
+    {
+     "titulo": "La ruptura con la Sociedad y los últimos años",
+     "cuando": "1935 – 1943",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La fuente italiana fecha en 1935 la votación que la sacó del Consejo Ejecutivo de la Sociedad Antroposófica, a indicación de A. Steffen, y su apartamiento de las actividades de la Sociedad junto con Elisabeth Vreede y otros amigos y colaboradores; la inglesa sitúa esos problemas poco después de la apertura de la segunda casa en Ascona, en 1936. La fuente inglesa añade que a Wegman y a varios partidarios se les retiró la militancia en la Sociedad.\n\nEn 1936 abrió esa segunda casa en Ascona (Suiza). Su labor médica siguió adelante y viajó mucho para extender el movimiento, sobre todo por Países Bajos e Inglaterra. Murió en Arlesheim el 4 de marzo de 1943, a los 67 años."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las dos biografías consultadas discrepan en detalles: la inglesa sitúa el inicio de sus estudios de Medicina cinco años después de conocer a Steiner y la italiana, unos tres; también difieren sobre si el Consejo Ejecutivo la apartó en 1935 o algo más tarde. Ninguna explica las causas profundas del choque con la Sociedad. Sobre el Iscador, la Wikipedia inglesa afirma que no hay pruebas de que cure el cáncer ni mejore la calidad de vida de los pacientes, mientras la italiana lo presenta como tratamiento aprobado en Alemania y en ensayos clínicos en Estados Unidos. Las fuentes no permiten pronunciarse aquí sobre la eficacia de la medicina antroposófica."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -162642,6 +164184,16 @@ window.CRONO = {
       "titulo": "Encyclopedia.com: Watson, John B. (1878-1958)",
       "url": "https://encyclopedia.com/psychology/encyclopedias-almanacs-transcripts-and-maps/watson-john-b-1878-1958",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): John B. Watson",
+      "url": "https://en.wikipedia.org/wiki/John_B._Watson",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Little Albert experiment",
+      "url": "https://en.wikipedia.org/wiki/Little_Albert_experiment",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -162661,6 +164213,81 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Infancia y formación: de Carolina del Sur a Chicago",
+     "cuando": "1878 – 1908",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "John Broadus Watson nació el 9 de enero de 1878 en Travelers Rest, Carolina del Sur. Su padre, Pickens Butler Watson, era alcohólico y dejó a la familia para irse a vivir con dos mujeres indígenas cuando John tenía trece años. Su madre, Emma Kesiah, muy religiosa, se oponía a beber, fumar y bailar, y lo llamó John por un pastor bautista célebre, con la esperanza de que llegara a predicar el Evangelio. La educación religiosa severa que le dio le produjo una antipatía por la religión que conservó toda la vida; se hizo ateo. Para escapar de la pobreza, la madre vendió la granja y lo llevó a Greenville, Carolina del Sur. La Wikipedia inglesa recoge también que sostenía ideas racistas y que fue detenido por delitos de odio contra afroamericanos en la zona, de los que lo salvó la influencia de su madre en la iglesia bautista local.\n\nMal estudiante y arrestado dos veces en la escuela secundaria, una por pelear y otra por disparar un arma dentro del casco urbano, entró a los dieciséis años en la Universidad de Furman gracias a los contactos de su madre. Se consideraba poco sociable y a los veintiún años salió con un máster. Pasó un año como maestro y director de una escuela de una sola aula en Greenville; después fue admitido en la Universidad de Chicago tras solicitárselo a su presidente. Allí estudió filosofía con John Dewey y recibió la influencia de James Rowland Angell, Henry Herbert Donaldson y Jacques Loeb. Se doctoró en 1903 con una tesis, «Animal Education», sobre la relación entre la mielinización del cerebro y la capacidad de aprendizaje en ratas. Permaneció cinco años investigando la relación entre los sentidos y el aprendizaje. En 1908 le ofrecieron una plaza en la Universidad Johns Hopkins y fue ascendido de inmediato a jefe del departamento de psicología. Pronto lo atrajo la obra de Iván Pávlov, cuyos principios divulgó después en versión simplificada."
+      }
+     ]
+    },
+    {
+     "titulo": "El manifiesto conductista de 1913",
+     "cuando": "1913 – 1916",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1913 publicó el artículo «Psychology as the Behaviorist Views It», conocido como el manifiesto conductista. En él definía la psicología como rama experimental puramente objetiva de la ciencia natural, con el fin teórico de predecir y controlar la conducta. La introspección no tenía para él parte esencial en el método y negaba una frontera entre el hombre y el animal: la conducta humana, con toda su complejidad, era solo una parte del esquema total de investigación. Watson rechazaba que la psicología se ocupara de la conciencia: ni ella ni la introspección le parecían observables o fiables, y la psicología debía estudiar la conducta del individuo.\n\nSu proyecto ponía el acento en la conducta externa y en las reacciones ante cada situación, no en los estados mentales internos. Al principio rechazó la «ley del efecto» de Edward L. Thorndike por contener lo que juzgaba elementos subjetivos innecesarios. En 1913 entendía todavía el reflejo condicionado de Pávlov sobre todo como un mecanismo fisiológico de las secreciones glandulares; a partir de 1916 reconoció su alcance más general y lo llevó a su discurso como presidente de la Asociación Estadounidense de Psicología. Fue también presidente de la Sociedad del Sur de Filosofía y Psicología en 1915. El artículo de 1913 se considera el manifiesto de la escuela conductista."
+      }
+     ]
+    },
+    {
+     "titulo": "El experimento del pequeño Albert",
+     "cuando": "1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1920 Watson y su ayudante, la estudiante de posgrado Rosalie Rayner, llevaron a cabo el estudio del pequeño Albert en la Universidad Johns Hopkins. Los resultados se publicaron en el número de febrero de 1920 del Journal of Experimental Psychology. Watson partía de que el miedo de los niños a los ruidos fuertes es una respuesta innata e incondicionada y quería comprobar si, mediante el condicionamiento clásico, podía asociar ese ruido a un estímulo neutro hasta hacer que el niño temiera algo que antes no le daba miedo. Eligieron a un bebé de nueve meses de un hospital, al que llamaron Albert, y siguieron un procedimiento inspirado en los experimentos de Pávlov con perros.\n\nAntes del ensayo le presentaron una rata blanca, un conejo, un perro, un mono, máscaras, algodón, lana y periódicos ardiendo, entre otros objetos; no mostró miedo a ninguno. Lo sentaron en un colchón sobre una mesa y le dejaron jugar con una rata blanca de laboratorio. Cada vez que el niño tocaba la rata, los investigadores golpeaban detrás de él una barra de acero suspendida con un martillo. El ruido lo hacía llorar y asustarse. Tras varios emparejamientos, la sola vista de la rata le provocaba llanto y lo hacía alejarse arrastrándose. Después el miedo se extendió a otros objetos peludos: un conejo, un perro peludo, un abrigo de piel e incluso una máscara de Papá Noel con barba de algodón, aunque no a todo lo que tenía pelo. El propio Watson admitió en su artículo que el miedo provocado no era ni fuerte ni duradero. El estudio tenía un solo participante, sin grupo de control, y no se repitió.\n\nAlbert tenía alrededor de un año al terminar el ensayo. Su madre, que no había sido informada del todo, lo sacó del estudio antes de que pudiera revertirse el condicionamiento; se cree que el miedo a las cosas peludas pudo continuar después."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien cuenta el episodio como la prueba de que el psicólogo conductista y una colaboradora suya consiguieron inducir a propósito un miedo condicionado en un niño pequeño para comprobar si era posible hacerlo."
+      }
+     ]
+    },
+    {
+     "titulo": "El escándalo que le costó la cátedra",
+     "cuando": "1920 – 1921",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Watson estaba casado con Mary Ickes, hermana del periodista y luego político Harold L. Ickes, con quien había tenido dos hijos. Su mujer pidió el divorcio por la relación continuada de Watson con su estudiante Rosalie Rayner (1898-1935). Al registrar la habitación de Rayner encontró cartas de amor de Watson. El romance salió en primera plana de la prensa de Baltimore y la publicidad llevó a la Universidad Johns Hopkins a pedirle que dimitiera de su plaza universitaria en octubre de 1920. Tras finalizar el divorcio, Watson y Rayner se casaron en Nueva Jersey en 1921 y tuvieron dos hijos, William Rayner y James Broadus, criados según los principios conductistas que él predicaba. Rayner murió en 1935, con treinta y seis años. Ambos hijos intentaron suicidarse de mayores; William lo logró en 1954. La hija del primer matrimonio, Mary, también intentó suicidarse más tarde."
+      }
+     ]
+    },
+    {
+     "titulo": "De la universidad a la publicidad: los ingresos",
+     "cuando": "1920 – 1936",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gracias a los contactos de un colega académico, E. B. Titchener, Watson empezó a finales de 1920 a trabajar para la agencia de publicidad J. Walter Thompson. Aprendió el oficio desde abajo, incluso haciendo de vendedor de zapatos en unos grandes almacenes. En menos de dos años era vicepresidente de Thompson. Su sueldo de ejecutivo, sumado a los bonus de campañas exitosas, multiplicaba los ingresos que había tenido como profesor universitario. Dirigió campañas de gran visibilidad, sobre todo con productos de cuidado personal como las cremas Pond's. Se le atribuye haber popularizado la pausa del café con una campaña para Maxwell House; en cambio, la idea de que reintrodujo el anuncio testimonial es errónea, porque ya se usaba antes de que él entrara en el negocio.\n\nEn una campaña para la pasta de dientes Pebeco mostró a una mujer sensual que animaba a fumar tabaco mientras usara el dentífrico, y presentó la pasta no como producto de higiene o salud sino como forma de aumentar el atractivo sexual. Watson decía que no hacía aportaciones originales, sino que seguía la práctica corriente de la publicidad. Dejó de escribir para el gran público en 1936 y se jubiló de la publicidad hacia los sesenta y cinco años."
+      }
+     ]
+    },
+    {
+     "titulo": "Crianza conductista, últimos años y muerte",
+     "cuando": "1924 – 1958",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1924 expuso su doctrina en el libro Behaviorism. En 1928 publicó, con la ayuda de Rosalie Rayner, «Psychological Care of Infant and Child», una guía de crianza que trataba a los niños como pequeños adultos y advertía contra el exceso de amor y mimos maternos, porque consideraba que el cariño también se condiciona. Desaprobaba chuparse el dedo, la masturbación y la homosexualidad, y sostenía que las debilidades, miedos e inseguridades de los padres se graban en los hijos; en el debate entre naturaleza y crianza se alineó con la segunda. El libro vendió cien mil ejemplares en pocos meses y tuvo mucha influencia, aunque también fuertes críticas. Watson llegó a lamentar haber escrito sobre crianza, pues admitió que no sabía lo bastante para hacerlo bien. Su lema era «no más bebés, sino bebés mejor criados».\n\nLa frase que se le atribuye sobre una docena de niños sanos, de los que podría hacer cualquier especialista o incluso un ladrón, suele citarse fuera de contexto: en Behaviorism aparecía dentro de un argumento contra la eugenesia, y el propio Watson admitía ir más allá de sus datos. Años después, Mary Cover Jones, que había asistido a una de sus conferencias de fin de semana, consiguió reducir el miedo de otro niño, Peter, exponiéndolo poco a poco a un conejo; Watson figuraba como asesor y editor del trabajo, y aquel método anunciaba la desensibilización sistemática.\n\nWatson quemó sus cartas y papeles personales, con lo que privó a los historiadores de una fuente sobre los primeros años del conductismo. En 1957, poco antes de morir, recibió la Medalla de Oro de la Asociación Estadounidense de Psicología por sus contribuciones. Murió el 25 de septiembre de 1958, a los ochenta años, en el Centro Médico Columbia-Presbyterian de Manhattan, y fue enterrado en el cementerio de Willowbrook, en Westport, Connecticut."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La identidad del niño no está resuelta. En 2009 los psicólogos Hall P. Beck y Sharman Levinson propusieron que era Douglas Merritte, hijo de una nodriza del hospital, que murió de hidrocefalia congénita a los seis años y podía tener graves problemas de visión; otros investigadores objetaron que su archivo clínico lo da por completamente ciego, lo que no encaja con las películas. La alternativa es Albert Barger, fallecido en 2007 a los ochenta y siete años, cuya edad y desarrollo encajan con el informe. La Wikipedia inglesa recoge que las acusaciones de que Watson conociera una discapacidad del niño fueron contestadas en las mismas revistas que las publicaron. Tampoco hay certeza sobre si el miedo persistió ni sobre si la madre consintió plenamente. Un repaso crítico de 1979, el de Ben Harris, concluyó que el estudio tenía poco valor interpretable. El experimento no sería hoy admisible por razones éticas."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -163683,7 +165310,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Johnny Torrio",
       "url": "https://en.wikipedia.org/wiki/Johnny_Torrio",
-      "consultado": "2026-11-13"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Chicago Outfit",
+      "url": "https://en.wikipedia.org/wiki/Chicago_Outfit",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -163701,24 +165333,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Delincuente nacido en Irsina, Basilicata (1882-1957), emigrado de niño a Nueva York tras morir su padre ferroviario."
+     "titulo": "Infancia y primeros pasos",
+     "cuando": "1882 – 1909",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "John Donato Torrio nació el 20 de enero de 1882 en Irsina (entonces Montepeloso), en Basilicata, hijo de Tommaso Torrio y Maria Carluccio, naturales de Altamura (Apulia). Su padre, empleado de ferrocarriles, murió en un accidente de trabajo cuando el niño tenía dos años. En diciembre de 1884 emigró con su madre viuda y su familia a la calle James de Two Bridges, en el Lower East Side de Manhattan. Sus primeros empleos fueron de portero y vigilante. De adolescente se unió a una banda callejera con su vecino Robert Vanella y llegó a dirigirla; ahorró para abrir un salón de billar y desde allí extendió el juego y los préstamos usureros. La banda tenía negocios legales, pero sobre todo el «numbers game», apuestas, usura, robo de cargamentos, prostitución y tráfico de opio. Su talento para los negocios llamó la atención de Paul Kelly, jefe de la Five Points Gang. Al Capone, que trabajaba en el club de Kelly, admiraba su rapidez mental y lo tenía por mentor.\n\nEn 1909 se trasladó a Chicago; se cuenta que lo invitó «Big Jim» Colosimo para ayudarle a enfrentar a los extorsionistas de la Mano Negra. Llegó a lugarteniente principal de Colosimo y en 1914 era su subjefe."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "De portero pasó a jefe de banda, con juego, usura, prostitución y opio; fue mentor de Al Capone. Ayudó a levantar la organización de Chicago en los años veinte, sobrevivió a un atentado en 1925 y dejó el mando a Capone. En los años treinta propuso un sindicato nacional del crimen y aconsejó a Lucky Luciano."
+     "titulo": "Chicago: Colosimo y el negocio del alcohol",
+     "cuando": "1909 – 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "«Big Jim» Colosimo había centralizado el control del crimen en Chicago a principios del siglo XX y tenía profundos contactos políticos: fue capitán de distrito y recaudador de sobornos en el Levee District, con protección política general. Cuando en 1920 entró en vigor la Ley Seca, Torrio presionó para entrar en el negocio del alcohol, pero Colosimo se negó.\n\nEl 11 de mayo de 1920 Colosimo fue asesinado a tiros en su restaurante por un pistolero escondido en el guardarropa. La versión inglesa dice que el asesino fue probablemente Frankie Yale, cumpliendo un encargo de Torrio. Al Capone había llegado a Chicago en 1919, probablemente enviado por el jefe mafioso Frankie Yale para evitar represalias por violencia anterior en Nueva York, y empezó como portero y camarero del club Four Deuces; hacia 1924 su talento lo había convertido en mano derecha de Torrio."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Le llamaban «el Zorro» por su astucia. El funcionario del Tesoro Elmer Irey lo tuvo por «el mayor gánster de América» y escribió que era el más inteligente y el mejor de los hampones, «mejor» en talento y no en moral. Virgil W. Peterson, de la Chicago Crime Commission, dijo que sus dotes de organizador eran muy respetadas por los grandes jefes de Nueva York, y el periodista Herbert Asbury lo consideró el mejor organizador de los asuntos del hampa en la historia del crimen estadounidense."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, fue un «agente de los Torlonia» en la mafia estadounidense."
+     "titulo": "El imperio del alcohol y la guerra de bandas",
+     "cuando": "1920 – 1925",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al frente ya de la organización, Torrio dirigió una banda mayoritariamente italiana, la mayor de Chicago, con Capone como mano derecha. En 1920 impulsó un acuerdo entre la mayoría de las bandas de contrabandistas para formar un cartel a escala de la ciudad; la banda del North Side, dirigida por Dean O'Banion, formaba parte. Torrio prefería negociar territorios antes que entrar en guerras. En 1923, con el nuevo alcalde William Dever y más presión policial, la banda buscó base en los suburbios: Torrio ordenó a Capone tomar Cicero, donde corrompieron al gestor municipal Joseph Z. Klenha y abrieron decenas de burdeles, bares clandestinos y casas de juego. En las elecciones municipales del 1 de abril de 1924 intimidaron a la oposición y a los votantes; el hermano de Al, Frank Capone, murió tiroteado por la policía, pero Klenha ganó y la banda se aseguró impunidad local hasta los años treinta.\n\nEl choque con el North Side se agravó porque los hermanos Genna, aliados de Torrio, invadieron su territorio. En mayo de 1924 O'Banion le vendió su parte en una cervecería por medio millón de dólares y, el mismo día, la policía cerró el local; Torrio se sintió engañado y fue acusado de contrabando, delito reincidente con pena de cárcel obligatoria. El 10 de noviembre de 1924 O'Banion fue asesinado a tiros en su floristería, presumiblemente por orden de Torrio o con su consentimiento; los pistoleros habrían sido Frankie Yale, John Scalise y Albert Anselmi. A finales de ese año la banda de Torrio y Capone tenía entre 300 y 400 miembros, frente a unos 200 del North Side."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis del agente de los Torlonia",
+     "cuando": "años veinte",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta a Torrio como un hombre de confianza de los Torlonia dentro de la mafia estadounidense y como agente suyo en la organización del crimen de Estados Unidos."
+      }
+     ]
+    },
+    {
+     "titulo": "El atentado y el relevo",
+     "cuando": "1925 – 1928",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En enero de 1925 los pistoleros del North Side tirotearon el coche de Capone. Doce días después, el 24 de enero, Torrio y su mujer Anna fueron atacados a la puerta de su casa por Hymie Weiss, Vincent Drucci y Bugs Moran; Torrio recibió varios disparos y estuvo a punto de morir. Se recuperó, cedió de hecho el mando a Capone —que tenía 26 años— y se marchó a Nueva York. A finales de 1925 se trasladó a Italia con su mujer y su madre y dejó de tratar directamente los negocios de la mafia. Entregó a Capone un imperio criminal que ingresaba unos 70 millones de dólares al año (unos 1241 millones de 2024) procedentes del alcohol ilegal, el juego y la prostitución.\n\nEn 1928 volvió a Estados Unidos porque Benito Mussolini empezaba a presionar a la mafia italiana. Se le atribuye haber organizado un cártel flexible de contrabandistas de la Costa Este, los Big Seven, en el que participaron Lucky Luciano, Longy Zwillman, Joe Adonis, Frank Costello y Meyer Lansky, entre otros. También actuó como asesor de la mafia neoyorquina para formar la «Comisión»."
+      }
+     ]
+    },
+    {
+     "titulo": "El sindicato nacional y la caída",
+     "cuando": "1929 – 1957",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Torrio apoyó la creación de un organismo nacional que evitaría las guerras territoriales como las de Chicago y Nueva York. Su idea fue bien recibida y en mayo de 1929 se celebró en Atlantic City una conferencia celebrada por Torrio, Meyer Lansky, Lucky Luciano y Frank Costello de la que nació el Sindicato Nacional del Crimen. La entradilla del mismo artículo fecha en los años treinta la propuesta de Torrio, mientras que el cuerpo la sitúa en 1929; la versión oficial de la ficha se queda con 1929.\n\nEn 1936 fue acusado de evasión de impuestos sobre la renta y, tras varios recursos fallidos, entró en prisión en 1939; cumplió dos años. En 1940 una propiedad que compartía con Robert Vanella, Jack Cusick y Al Capone se subastó para pagar las deudas fiscales de Capone. Después vivió retirado. El 16 de abril de 1957 sufrió un infarto en Brooklyn mientras esperaba sentado en una barbería y murió unas horas después en un hospital cercano."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su origen italiano humilde consta. En lo leído no aparecen los Torlonia."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos de Wikipedia leídos hoy no mencionan a los Torlonia ni a la nobleza romana en relación con Torrio, así que no confirman ni desmienten esa lectura. Lo que documentan es un origen humilde en Basilicata, la emigración a Nueva York y una carrera criminal en Chicago y Nueva York; sus vínculos italianos comprobados son el nacimiento en Montepeloso y el regreso a Italia en 1925, hasta su vuelta a Estados Unidos en 1928. Queda por averiguar de dónde sale la atribución nobiliaria y qué documentos podrían sostenerla.\n\nHay además una discrepancia menor de fechas: el cuerpo del artículo sobre Torrio sitúa la conferencia de Atlantic City y la creación del Sindicato Nacional del Crimen en mayo de 1929, mientras que su entradilla dice que Torrio propuso el sindicato en los años treinta. Tampoco se detalla en lo leído qué fortuna personal conservó Torrio al entregar el mando."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -166919,12 +168604,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Karl_D%C3%B6nitz",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Karl Dönitz",
       "url": "https://es.wikipedia.org/wiki/Karl_Dönitz",
       "consultado": "2026-11-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Karl Dönitz",
+      "url": "https://es.wikipedia.org/wiki/Karl_D%C3%B6nitz",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (de): Karl Dönitz",
+      "url": "https://de.wikipedia.org/wiki/Karl_D%C3%B6nitz",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -166946,24 +168641,95 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Marino alemán (cerca de Berlín, 1891 – Aumühle, 1980), en submarinos desde 1916."
+     "titulo": "Origen y primera guerra",
+     "cuando": "1891 – 1919",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Karl Dönitz nació el 16 de septiembre de 1891 en Grünau, cerca de Berlín, hijo del ingeniero Emil Dönitz y de Anna Beyer. En 1910 ingresó en la Marina Imperial alemana y en 1913 fue nombrado Leutnant zur See. Al estallar la Primera Guerra Mundial sirvió en el crucero ligero Breslau en el Mediterráneo. En 1916 ascendió a Oberleutnant zur See y pidió el traslado a la fuerza de submarinos, efectivo el 1 de octubre de 1916. Pasó por la escuela de submarinistas de Flensburg-Mürwik y fue oficial de guardia en el U-39; en febrero de 1918 mandaba el UC-25 y el 2 de julio de 1918 el UB-68. El 4 de octubre, tras sufrir averías, se vio obligado a salir a la superficie y hundir su barco; fue capturado por los británicos y permaneció prisionero hasta 1919."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 27 de mayo de 1916 se había casado con la enfermera Ingeborg Weber. Tuvieron tres hijos: Ursula (1917), Klaus (1920) y Peter (1922)."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Mandó la Kriegsmarine desde 1943. El testamento de Hitler lo nombró presidente del Reich (30 de abril a 23 de mayo de 1945) y ordenó la rendición. En Núremberg fue condenado a diez años por crímenes contra la paz y de guerra, entre otras cosas por la guerra submarina ilimitada; salió en 1956."
+     "titulo": "La apuesta por la flota submarina",
+     "cuando": "1920 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la guerra siguió en la armada de la República de Weimar. Mandó torpederos y fue ascendiendo; en 1934 se le dio el mando del crucero Emden, con el que hizo un crucero de instrucción de un año. En 1935 la Reichsmarine pasó a llamarse Kriegsmarine y se le puso al mando de la flotilla de submarinos Weddigen, de tres unidades; el 1 de septiembre de 1935 fue ascendido a capitán de navío. En enero de 1936 fue nombrado jefe de los submarinos (Führer der U-Boote, desde 1939 Befehlshaber der U-Boote) y, según la Wikipedia alemana, fue la fuerza motriz del desarrollo de esa arma."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Dönitz prefirió muchos submarinos pequeños del tipo VII y desarrolló la táctica de los «grupos de lobos» para atacar convoyes. Al comenzar la Segunda Guerra Mundial disponía de solo 57 submarinos, de los cuales 27 podían alcanzar el Atlántico. En 1939 llegó a decir que podría ganar la guerra con 300 sumergibles. El rearme nazi había priorizado tierra y aire: entre 1933 y 1936 la marina recibió solo el 13 % del gasto total de armamento. Los astilleros produjeron 14 submarinos en 1935, 21 en 1936, uno en 1937 y 18 en 1939; en 1938 entraron en servicio nueve. Dönitz chocó con Hermann Göring, responsable del Plan Cuatrienal, que bloqueó sus intentos de elevar la producción."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, el testamento lo nombró presidente, y en 1943 dijo que los submarinos habían construido un paraíso inexpugnable para el Führer, origen de las especulaciones sobre Hitler vivo."
+     "titulo": "La batalla del Atlántico y el mando supremo",
+     "cuando": "1939 – 1943",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al estallar la Segunda Guerra Mundial, Dönitz dirigió la campaña de submarinos en la batalla del Atlántico con la táctica de las «manadas de lobos»: grupos de sumergibles coordinados por radio para atacar convoyes. En 1940 y 1941 obtuvieron grandes éxitos contra la navegación aliada y en marzo de 1943 llegaron a su mejor momento. En enero de 1943 fue ascendido a gran almirante y sustituyó a Erich Raeder al frente de la Kriegsmarine, sin dejar el mando de los submarinos. Se opuso a destinar sumergibles al Mediterráneo y siguió ordenando ataques contra convoyes. Desde mayo de 1943 los aliados, con mejor radar, aviación y descifrado, le arrebataron la iniciativa; Dönitz reconoció la derrota en el Atlántico y retiró temporalmente a sus grupos, aunque reanudó los ataques y mantuvo la ofensiva submarina hasta 1945."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La campaña fue devastadora: de unos 40.000 hombres que sirvieron en los submarinos alemanes murieron alrededor de 30.000, y se perdieron 648 submarinos, 429 de ellos con toda su tripulación. Sus dos hijos murieron en combate: Peter, en el U-954, el 19 de mayo de 1943, y Klaus, en la lancha rápida S-141, el 13 de mayo de 1944."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los artículos lo describen como nazi convencido y admirador de Hitler. La Wikipedia inglesa recuerda que en agosto de 1943 calificó de estúpido a quien creyera que podía hacerlo mejor que el Führer. Hitler le recompensó su lealtad con la sucesión."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien le atribuye estas palabras: en 1943, la flota submarina habría levantado para el Führer un refugio inexpugnable en algún otro rincón del globo. La misma versión conecta esa frase con las conjeturas que después circularon acerca de que Hitler no había muerto."
+      }
+     ]
+    },
+    {
+     "titulo": "El testamento y la rendición",
+     "cuando": "abril – mayo de 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 29 de abril de 1945 Hitler firmó su testamento: nombraba a Dönitz jefe del Estado con los títulos de presidente del Reich y comandante supremo de las Fuerzas Armadas, y a Joseph Goebbels canciller. Hitler se suicidó el 30 de abril. Según la Wikipedia alemana, Dönitz supo de su designación por un telegrama de Martin Bormann y el 1 de mayo comunicó por radio a los alemanes la muerte de Hitler, presentada como caída en combate, y anunció que la guerra continuaba en el este para salvar a Alemania del avance bolchevique. El Gobierno se trasladó a Flensburg-Mürwik y Dönitz intentó que la mayor parte posible de soldados y refugiados se rindiera a los aliados occidentales y no a la Unión Soviética."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 4 de mayo las fuerzas alemanas del noroeste se rindieron en Lüneburg; el 5 de mayo Dönitz envió a Hans-Georg von Friedeburg a negociar con Eisenhower. Ordenó prolongar las conversaciones todo lo posible para ganar tiempo, pero ante la exigencia aliada autorizó a Alfred Jodl a firmar la rendición incondicional en Reims en la madrugada del 7 de mayo, con efecto de cese de operaciones el 8 de mayo a las 23:01, hora de Europa central. Por insistencia de Stalin, Wilhelm Keitel repitió la firma en Berlín el 8 de mayo. El 23 de mayo los aliados disolvieron el Gobierno de Flensburg y detuvieron a Dönitz; su cargo había durado del 30 de abril al 23 de mayo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se subraya que fue la disposición testamentaria de Hitler, y no una elección, la que colocó a Dönitz en la presidencia del Reich durante esas tres semanas escasas."
+      }
+     ]
+    },
+    {
+     "titulo": "Núremberg y el último tramo",
+     "cuando": "1945 – 1980",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue juzgado como gran criminal de guerra en Núremberg. El tribunal lo absolvió del primer cargo, de conspiración, y lo declaró culpable de los otros dos: crímenes contra la paz y crímenes contra las leyes de la guerra. El 1 de octubre de 1946 lo condenó a diez años de prisión en Spandau. Entre las acusaciones estaba la guerra submarina sin restricciones: la sentencia consideró que sus órdenes de hundir sin aviso barcos neutrales en zonas delimitadas violaban el protocolo naval de 1936, pero no fijó la pena por ese motivo, porque también se probaron conductas semejantes de los aliados. También se le reprochó haber ordenado no rescatar supervivientes (órdenes de 1939 y 1942), lo que se consideró una infracción del tratado naval de Londres de 1936, aunque la pena no se basó en ello."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Salió de prisión el 1 de octubre de 1956 y se retiró a Aumühle, cerca de Hamburgo. Según la Wikipedia alemana, cobró la pensión de contralmirante, más de cuatro veces el salario medio de Alemania Occidental. Publicó sus memorias, «Diez años y veinte días» (1958), en las que se presentaba como militar apolítico y no responsable de los crímenes del régimen; los artículos señalan que esa imagen fue una leyenda y que siguió siendo un nazi convencido. Murió en Aumühle el 24 de diciembre de 1980, a los 89 años; su entierro, el 6 de enero de 1981, se celebró sin honores militares y se prohibió a los soldados acudir uniformados."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El nombramiento consta. La frase no aparece en lo leído.\n\nPendiente: su fuente original."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El nombramiento por testamento y la rendición están confirmados por las wikipedias en alemán, español e inglés. En cambio, la frase que se le atribuye de 1943 sobre un refugio inexpugnable preparado para el Führer no aparece en esos artículos y tiene visos de cita dudosa: no se ha localizado su fuente primaria. No consta así que Dönitz pronunciara esas palabras ni que de ellas arrancaran las conjeturas sobre un Hitler vivo. Tampoco se ha leído la sentencia original ni los archivos navales: lo anterior se basa en los artículos de Wikipedia consultados. La valoración de su condena sigue discutida; la Wikipedia española recoge, por ejemplo, las críticas de historiadores como Max Hastings a su empeño en prolongar la guerra."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -168961,7 +170727,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): León Trotski",
       "url": "https://es.wikipedia.org/wiki/Le%C3%B3n_Trotski",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Leon Trotsky",
+      "url": "https://en.wikipedia.org/wiki/Leon_Trotsky",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -168979,24 +170750,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Revolucionario y teórico ruso (Yánovka, 1879 – Ciudad de México, 1940), hijo de pequeños terratenientes judíos."
+     "titulo": "Quién fue: de Yánovka a la Revolución de 1905",
+     "cuando": "1879 – 1907",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lev Davídovich Bronstein, conocido como León Trotski, nació el 7 de noviembre de 1879 en la hacienda de Yánovka, en la gobernación de Jersón, quinto hijo de una pareja de pequeños terratenientes judíos. Su padre, analfabeto, había prosperado como granjero; su madre, más culta, se suscribió a una biblioteca y leía a los hijos. Aunque judíos, los padres no eran muy religiosos ni seguían estrictamente las tradiciones; el padre se declaraba ateo. A los nueve años, en 1888, lo enviaron a Odesa a casa de unos parientes, donde estudió en una escuela luterana de habla alemana y se hizo un lector voraz. En 1896, en Mykoláiv, se hizo socialista y frecuentó las tertulias de un jardinero checo, Franz Svigovsky; renunció a la asignación paterna y se fue a vivir con el grupo.\n\nEn la primavera de 1897 ayudó a fundar la Liga Obrera del Sur de Rusia, de unas ocho secciones y doscientos miembros, y editó su periódico Nuestra causa. La policía arrestó a veintiocho dirigentes en enero de 1898, entre ellos a Trotski. Tras casi dos años en prisión, lo condenaron sin juicio a cuatro años de destierro interior en Siberia. En la cárcel se casó en 1900 con una antigua compañera, Aleksandra Sokolóvskaya. En Ust-Kut, junto al Lena, leyó a Marx y escribió crítica literaria; allí coincidió con Feliks Dzerzhinski. En agosto de 1902 huyó en un carro de heno y luego en tren, con un pasaporte falso a nombre de Trotski tomado de un carcelero de Odesa. Pasó por Irkutsk, Samara, Viena, Zúrich y París y llegó a Londres en octubre de 1902.\n\nEn Londres conoció a Lenin, a Yuli Mártov y a Gueorgui Plejánov, editores de Iskra, y colaboró en el periódico. Su oratoria y sus artículos le dieron pronto renombre. En el Segundo Congreso del Partido Obrero Socialdemócrata de Rusia, en Londres en 1903, se alineó con los mencheviques contra Lenin en las cuestiones de programa y estatutos, y el congreso acabó dividiendo la organización en bolcheviques y mencheviques. En 1904 se declaró independiente de las facciones. Con Aleksandr Parvus desarrolló la teoría de la revolución permanente, que veía la revolución rusa como el primer eslabón de una revolución europea y ligaba su triunfo al apoyo del proletariado de los países más avanzados.\n\nVolvió a Rusia para la Revolución de 1905. Fue uno de los organizadores del Sóviet de San Petersburgo y su principal dirigente de hecho: redactó la mayoría de sus proclamas y mociones y editó su periódico, Izvestia. Con Parvus publicó el diario Nachalo. Tras cincuenta días, las tropas disolvieron el Sóviet en diciembre y Trotski fue detenido mientras presidía una sesión. Pasó unos diez meses en prisión, donde escribió 1905 y Resultados y perspectivas, y fue condenado a destierro perpetuo en Siberia. En 1907 escapó de Beriózov en un trineo, durante una semana y más de setecientos kilómetros hasta los Urales, y pasó a Finlandia. No regresó a Rusia hasta 1917."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "En el partido desde 1898, desterrado y fugado, presidió el sóviet de San Petersburgo en 1905 y el de Petrogrado en 1917. Organizó la Revolución de Octubre, negoció Brest-Litovsk y creó el Ejército Rojo (1918-1925), apoyando el Terror Rojo. Desplazado por Stalin, fue expulsado en 1929 y asesinado en México."
+     "titulo": "Exilio europeo y regreso en 1917",
+     "cuando": "1907 – abril de 1917",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Escapado de Rusia, asistió al V Congreso del partido en Londres en abril de 1907. Se instaló en Viena en el otoño, en un piso modesto con más libros que muebles, y se ganó la vida escribiendo en periódicos de muy distintas tendencias; sus principales ingresos venían de los artículos que publicaba en un diario liberal ruso. En 1908 nació su hijo Serguéi y en octubre de ese año empezó a dirigir el Pravda, periódico menchevique fundado en Ucrania, siempre en apuros financieros. Entre 1910 y 1912 fracasaron sus intentos de reconciliar a las facciones; se quedó sin fondos, viajó como corresponsal a los Balcanes y en 1912 rompió con Lenin, que lo llamó «Judas Trotski».\n\nAl estallar la Primera Guerra Mundial huyó de Viena a Suiza, pasó por París y Zúrich y mantuvo una posición intermedia entre el pacifismo de Mártov y la consigna de Lenin de convertir la guerra en guerra civil. En 1916 las autoridades francesas lo expulsaron a España; desde Barcelona tomó un barco a Estados Unidos y llegó a Nueva York en enero de 1917, donde se unió a la redacción de Novy Mir y dio conferencias. A finales de marzo, tras la Revolución de Febrero, partió hacia Rusia; los británicos lo detuvieron en Halifax y lo internaron en un campo de prisioneros para alemanes, del que salió tres semanas después, el 29 de abril, tras las protestas en Rusia."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra lo cita como masón y como quien habló de masones entre los bolcheviques en el IV Congreso de la Internacional."
+     "titulo": "1917: la Revolución de Octubre y el poder",
+     "cuando": "1917 – marzo de 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Trotski llegó a Petrogrado el 4 de mayo (17 de mayo gregoriano) de 1917 y se incorporó al Sóviet. Se ganó a los marinos de Kronstadt y se hizo célebre como orador. En julio ingresó en el partido bolchevique y en su comité central; tras el fracaso del golpe de Kornílov fue liberado de la prisión de Krestý, donde lo tenía detenido el Gobierno de Kérenski. El 23 de septiembre (6 de octubre) fue elegido presidente del Sóviet de Petrogrado. Cuando Lenin tuvo que ocultarse, asumió la jefatura del Comité Militar Revolucionario y desde allí fue uno de los organizadores decisivos de la Revolución de Octubre.\n\nA finales de 1917 era una de las figuras principales del partido. Lenin le propuso la presidencia del nuevo Gobierno, el Sovnarkom, pero Trotski la rechazó por su origen judío, que la oposición podía usar para desprestigiarlo. También rechazó la Comisaría de Interior, demasiado cansado, y aceptó la de Asuntos Exteriores. La Wikipedia española lo considera, junto con Lenin, una de las dos figuras más destacadas del Estado soviético entre 1917 y la muerte de Lenin en 1924.\n\nComo comisario de Asuntos Exteriores dirigió las negociaciones con los Imperios Centrales en Brest-Litovsk. Intentó prolongarlas a la espera de una revolución en Europa y, cuando los alemanes apretaron, se declaró partidario de abandonar la guerra sin firmar la paz. El gesto fracasó: los Imperios siguieron avanzando y el Gobierno soviético tuvo que aceptar condiciones más duras. Trotski dimitió y el Tratado de Brest-Litovsk lo firmó al final un representante de bajo rango. El 14 de marzo de 1918 fue nombrado comisario del pueblo para la Defensa y presidente de la Junta Suprema de Defensa, pese a no tener experiencia militar."
+      }
+     ]
+    },
+    {
+     "titulo": "El Ejército Rojo: cómo se construyó y a qué precio",
+     "cuando": "1918 – 1921",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cuando Trotski se hizo cargo de la Defensa, el Gobierno soviético apenas tenía una división regular, la de fusileros letones, unos pocos miles de guardias rojos y milicianos sin instrucción. Dos años y medio más tarde el Ejército Rojo contaba con cinco millones de hombres. Movilizó a la Guardia Roja e impuso el empleo de oficiales zaristas, que en 1918 eran tres cuartos de la oficialidad y de la administración militar; los supervisaba con comisarios políticos y los amenazaba con represalias contra sus familias, tomadas como rehenes. Creó además un cuerpo de oficiales nuevos a partir de suboficiales del viejo ejército y en el verano de 1918 ordenó levas, primero entre el proletariado urbano y luego entre los campesinos. Mantuvo la disciplina con medidas draconianas, como diezmar a las unidades desobedientes o desertoras. En junio de 1918 fue el principal testigo en el juicio sin garantías contra el almirante Alexéi Schastny, acusado de sabotaje y traición y ejecutado como advertencia a los oficiales zaristas.\n\nEn agosto de 1918, cuando los checoslovacos sublevados tomaron Kazán, marchó al frente en su tren blindado, que acabaría siendo su oficina ambulante durante los dos años y medio siguientes: llevaba radio, telégrafo, después aviones y automóviles, y a menudo periodistas. Logró recuperar Kazán y, al frente del Sóviet Militar Revolucionario, convirtió un conjunto de milicias en un ejército regular de obediencia central. Su creciente poder chocó con Stalin y el grupo del Décimo Ejército en Tsaritsyn; en octubre de 1918 reorganizó el mando del frente sur, exigió someter a Voroshílov a un general zarista y relevó a Stalin. La «oposición militar» lo acusó de apoyarse demasiado en oficiales zaristas y de maltratar a comisarios; en el VIII Congreso de 1919 lo respaldó Lenin. La ficha oficial y la Wikipedia señalan además que respaldó el Terror Rojo. En 1919 recibió la Orden de la Bandera Roja por su papel en la defensa de Petrogrado. La historiografía valora en lugar destacado su dirección del Ejército Rojo, aunque su defensa ideológica del Terror Rojo y la represión violenta de la rebelión de Kronstadt siguen siendo controvertidas."
+      }
+     ]
+    },
+    {
+     "titulo": "La posguerra, la Comintern y la caída",
+     "cuando": "1921 – 1929",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Acabada la guerra civil, Trotski se volcó en la reconstrucción económica y propuso aplicar al trabajo los mismos métodos que al ejército: la militarización del trabajo, con levas de trabajadores y conversión de ejércitos en unidades laborales. La propuesta recibió críticas de amplios sectores del partido y de los sindicatos. Como encargado de restaurar el tráfico ferroviario, tarea que desempeñó con notable éxito durante la guerra con Polonia, chocó con el Politburó por su intento de someter los sindicatos al Estado. En el X Congreso, celebrado mientras estallaba la rebelión de Kronstadt, defendió la dictadura del partido frente a la Oposición Obrera. El 5 de marzo de 1921 Trotski llegó a Petrogrado y exigió la rendición de los sublevados, que fueron aplastados a finales de mes con grandes bajas. Aceptó la moción secreta de Lenin que permitía expulsar a los opositores del partido. En 1922 Lenin propuso formar un bloque con él contra la burocracia creciente y le ofreció la vicepresidencia del Gobierno, que Trotski rechazó. Desde 1923 encabezó la Oposición de Izquierda, que pedía más industrialización, colectivización voluntaria y democratización interna del partido dentro de la Nueva Política Económica. La Wikipedia inglesa lo describe como figura central de la Internacional Comunista durante sus cuatro primeros congresos.\n\nMuerto Lenin en 1924, Stalin se impuso en la lucha por la dirección. Trotski fue expulsado del Politburó en 1926 y del partido en 1927, desterrado a Alma Atá en 1928 y expulsado de la Unión Soviética en 1929. La versión oficial del estalinismo lo convirtió en traidor y llegó a retocar fotografías para borrarlo; fue uno de los pocos rivales de Stalin que nunca fue rehabilitado."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura lo señala como masón y le atribuye haber hablado, en el IV Congreso de la Internacional Comunista (1922), de masones entre los bolcheviques."
+      }
+     ]
+    },
+    {
+     "titulo": "Exilio, Cuarta Internacional y asesinato",
+     "cuando": "1929 – 1940",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el exilio, primero en la isla turca de Büyükada, Trotski siguió criticando a Stalin y defendiendo la democratización del partido y del país. La persecución alcanzó a su familia: su hija Zinaída fue empujada al suicidio en Berlín en 1933; su primera esposa fue enviada a un campo de concentración y murió hacia 1938; su hijo Serguéi fue detenido en 1937 y murió en prisión; otro hijo, Lev Sedov, murió en extrañas circunstancias en una operación médica en Francia en 1938; su hermana Olga Kámeneva fue fusilada en 1941. Tras pasar por Francia y Noruega, donde escribió La revolución traicionada (1936), aceptó en 1936 el asilo del presidente mexicano Lázaro Cárdenas. Llegó a México el 9 de enero de 1937; lo recibió en Tampico la pintora Frida Kahlo y lo trasladaron en el tren presidencial El Olivo. Vivió en la Casa Azul de Coyoacán hasta romper políticamente con Diego Rivera en 1939, y entonces se mudó a la calle de Viena. En 1938 fundó la Cuarta Internacional como alternativa a la Internacional Comunista, después de que la toma del poder por Hitler en Alemania lo convenciera; sus partidos tuvieron escasa implantación y a menudo se dividieron en grupos minúsculos.\n\nEn mayo de 1940 sufrió un primer atentado en su casa de Coyoacán: un comando de unos veinte hombres armados, dirigido por Leopoldo Arenal Bastar, su hermano Luis Arenal Bastar y el pintor David Alfaro Siqueiros, entró con la complicidad de un guardaespaldas, el agente doble Robert Sheldon Hart, y disparó cerca de cuatrocientas veces. Siqueiros disparó contra la cama donde suponía que dormían Trotski y su mujer, Natalia Sedova, pero ambos se habían refugiado junto a la pared. El 20 de agosto de 1940 volvió a recibir a un visitante, Ramón Mercader, agente del NKVD que se hacía pasar por Jacques Mornard. Stalin había ordenado el asesinato; el jefe de la operación en México, Kótov, utilizó a los comunistas españoles Caridad y Ramón Mercader, madre e hijo. Ramón había entrado en México con el pasaporte de un brigadista canadiense muerto y se había ganado la confianza de la secretaria Silvia Ageloff. Mientras Trotski trabajaba en su despacho, Mercader lo golpeó por la espalda con un piolet. Trotski alcanzó a derribarlo y a avisar a los guardias; murió al día siguiente, el 21 de agosto de 1940, en un puesto de socorro de la Cruz Verde. Su asesino fue condenado a diecinueve años de prisión, salió libre en 1960 y la Unión Soviética le concedió el título de Héroe de la Unión Soviética."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo leído no aparece su militancia masónica.\n\nPendiente: el acta del IV Congreso (1922), donde se puede comprobar lo que se dijo sobre la masonería."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ni la Wikipedia en español ni la inglesa mencionan que Trotski fuera masón ni recogen el supuesto episodio del IV Congreso de la Internacional Comunista sobre masones entre los bolcheviques. La inglesa lo sitúa como figura central de los cuatro primeros congresos, pero no habla de masonería. Para comprobar la afirmación habría que consultar el acta de aquel congreso, de 1922, que no se ha leído; la militancia masónica queda sin respaldo en lo consultado. Las fechas de su salida del poder también admiten matices: la ficha resume que fue expulsado y exiliado en 1929, mientras la Wikipedia distingue la expulsión del Politburó (1926) y del partido (1927), el destierro a Alma Atá (1928) y la deportación fuera de la URSS (1929)."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -170027,7 +171851,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Louis T. McFadden",
       "url": "https://en.wikipedia.org/wiki/Louis_T._McFadden",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): McFadden Act",
+      "url": "https://en.wikipedia.org/wiki/McFadden_Act",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -170043,6 +171872,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "De Granville a la Cámara de Representantes",
+     "cuando": "1876 – 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Louis Thomas McFadden nació el 25 de julio de 1876 en Granville Center, en el condado de Bradford (Pensilvania), y se graduó en el Warner's Commercial College de Elmira (Nueva York). En 1892 entró a trabajar en el First National Bank de Canton (Pensilvania); fue elegido cajero en 1899 y presidió la entidad del 11 de enero de 1916 a 1925. Antes había sido tesorero de la Asociación de Banqueros de Pensilvania (1906-1907) y su presidente (1914-1915), y en 1914 las sociedades agrícolas del Estado lo designaron miembro del consejo del Pennsylvania State College.\n\nEn 1914 fue elegido representante republicano por Pensilvania para el sexagésimo cuarto Congreso y los nueve siguientes; tomó posesión en 1915. Entre 1920 y 1931, es decir, durante los congresos 66.º a 71.º, presidió la Comisión de Banca y Moneda de la Cámara de Representantes."
+      }
+     ]
+    },
+    {
+     "titulo": "La Ley McFadden de 1927",
+     "cuando": "1924 – 1927",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Su principal legado legislativo fue la Ley McFadden de 1927. La presentó por primera vez en el Congreso el 11 de febrero de 1924, se basó en las recomendaciones del ex contralor de la moneda Henry May Dawes y el presidente Calvin Coolidge la firmó el 25 de febrero de 1927.\n\nLa ley liberalizó las reglas de las sucursales bancarias para que los bancos nacionales pudieran abrirlas en la misma medida en que lo permitiera la ley estatal, prohibió la banca de sucursal entre Estados y procuró igualar la competitividad de los bancos nacionales con la de los estatales. Una enmienda extendió a perpetuidad la carta de la Reserva Federal. La Ley de Mejora de la Banca Interestatal y de Sucursales de 1994 derogó la prohibición de sucursales interestatales, pero mantuvo el control estatal sobre las sucursales dentro de cada Estado."
+      }
+     ]
+    },
+    {
+     "titulo": "El giro contra la Reserva Federal",
+     "cuando": "1931 – 1933",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con los años McFadden se convirtió en enemigo acérrimo de la Reserva Federal. Sostuvo que la habían creado y la manejaban intereses bancarios judíos que conspiraban para controlar económicamente Estados Unidos, una acusación antisemita sin base. En un discurso en la Cámara en diciembre de 1931 acusó a Paul Warburg, una de las fuerzas motoras de la Ley de la Reserva Federal, de haber «fabricado la Gran Depresión». El 10 de junio de 1932 intervino durante veinticinco minutos para acusar a la Reserva Federal de causar deliberadamente la Depresión.\n\nTras la expulsión de Washington de los veteranos del Bonus Army, que llamó «el mayor crimen de la historia moderna», propuso en 1932 el impeachment del presidente Herbert Hoover e introdujo una resolución con cargos de conspiración contra la Junta de Gobernadores de la Reserva Federal. La resolución de impeachment fue derrotada por 361 votos a 8 y se interpretó como una manifestación de confianza en Hoover. La prensa recogió que los republicanos lo repudiaron y le retiraron sus puestos en comisiones; el senador David A. Reed dijo que actuarían como si McFadden hubiera muerto. En 1933 presentó la Resolución 158 de la Cámara, con artículos de impeachment contra el secretario del Tesoro, dos de sus ayudantes, la Junta de la Reserva Federal y los directivos de los doce bancos regionales."
+      }
+     ]
+    },
+    {
+     "titulo": "Antisemitismo, derrota y muerte",
+     "cuando": "1934 – 1936",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1934 citó en la Cámara y en boletines a sus electores los Protocolos de los Sabios de Sion, afirmó que la Administración de Roosevelt estaba controlada por judíos y se opuso a que Henry Morgenthau Jr., que era judío, fuera secretario del Tesoro. La columna de Drew Pearson afirmó que una publicación de los Camisas Plateadas estadounidenses lo citaba abundantemente en apoyo de Hitler; el tabloide nazi Der Stürmer lo elogió y también lo hicieron publicaciones de William Dudley Pelley, jefe de los Camisas Plateadas.\n\nEn las elecciones de 1934 perdió su escaño a manos del demócrata Charles E. Dietrich por unos 2000 votos, la única vez que el distrito eligió a un demócrata entre 1912 y 1950. En enero de 1935 anunció una candidatura presidencial respaldada por el «Comité Nacional Republicano Independiente Cristiano-Gentil», con la consigna de mantener a los judíos fuera del control del Partido Republicano; no reunió apoyo y, al intentar recuperar su escaño, perdió la nominación ante el coronel Albert G. Rutherford.\n\nA finales de septiembre de 1936 estaba en Nueva York visitando a su esposa y a su hijo cuando enfermó en el hotel; murió poco después, el 1 de octubre, de una trombosis coronaria, en el Hospital for Ruptured and Crippled de Manhattan. Está enterrado en el cementerio de East Canton, en el condado de Bradford."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo considera un testigo privilegiado del funcionamiento bancario, que clamó contra la Reserva Federal como un entramado corrupto, responsable de originar y empeorar la Gran Depresión, y que murió en 1936 en unas circunstancias que presenta como poco claras."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Su carrera bancaria y política está documentada: fue banquero y presidió la comisión de Banca de la Cámara. La fuente consultada atribuye su fallecimiento a una trombosis coronaria y no recoge circunstancias sospechosas; ninguna prueba leída hoy sostiene la versión de una muerte extraña. Tampoco hay base para presentar su denuncia de la Reserva Federal como una descripción imparcial: su tesis sobre la creación y el control judíos es una teoría de conspiración antisemita. Queda sin resolver hasta qué punto su rechazo del banco central respondía a un análisis técnico y hasta qué punto a prejuicio y agravio político."
+      }
+     ]
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -178890,12 +180774,27 @@ window.CRONO = {
      {
       "titulo": "BPI: directivos actuales y anteriores",
       "url": "https://www.bis.org/about/formerofficials.htm",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Dodis: Paul Hechler",
       "url": "https://dodis.ch/P30856",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Bank for International Settlements",
+      "url": "https://en.wikipedia.org/wiki/Bank_for_International_Settlements",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (de): Bank für Internationalen Zahlungsausgleich",
+      "url": "https://de.wikipedia.org/wiki/Bank_f%C3%BCr_Internationalen_Zahlungsausgleich",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Deutsche Biographie: Hechler, Paul",
+      "url": "https://www.deutsche-biographie.de/pnd133481530.html",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -178909,19 +180808,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Su cargo",
-     "nivel": "hecho",
-     "texto": "La lista oficial del Banco de Pagos Internacionales lo recoge como subdirector general (Assistant General Manager) de mayo de 1935 a diciembre de 1945. Sucedió en ese puesto, por fechas, a Ernst Hülse, que figura de abril de 1930 a mayo de 1935.\n\nSu etapa coincide con el nazismo y toda la Segunda Guerra Mundial."
+     "titulo": "Quién fue",
+     "cuando": "1885 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Paul Hechler nació el 21 de julio de 1885 en Brandenburg an der Havel y falleció el 30 de diciembre de 1945 en Basilea, según los datos de la Deutsche Biographie. El repertorio Dodis le asigna los años 1885–1945 y lo registra en 1942 como directivo del Banco de Pagos Internacionales (BPI); una carta del 24 de diciembre de ese año lo llama «subdirector general» (Beigeordneter Generaldirektor) de la entidad. La Wikipedia alemana lo identifica como director del Reichsbank. La página oficial del BPI lo incluye entre los antiguos miembros de su dirección."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, era miembro del partido nazi y firmaba su correspondencia con «Heil Hitler»."
+     "titulo": "El Banco de Pagos Internacionales antes de la guerra",
+     "cuando": "1930 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El BPI se creó en 1930 como pieza del plan Young para gestionar las reparaciones alemanas de la Primera Guerra Mundial; tras la suspensión de esos pagos en 1931 se orientó a la cooperación entre bancos centrales, con depósitos, créditos y operaciones de oro y divisas. Era una sociedad constituida bajo derecho suizo, con acciones en manos también de particulares, aunque el voto en la junta general correspondía a los bancos centrales; gozaba de personalidad jurídica internacional, exenciones fiscales y de supervisión, y su alta dirección tenía estatus diplomático.\n\nEn 1938, tras la anexión de Austria por la Alemania nazi, el BPI tomó a su cargo el oro austriaco, y en 1939 colaboró en la transferencia de parte del oro checo a favor del Reich alemán después de la ocupación nazi. La Wikipedia inglesa cifra en 23 toneladas el oro checo que el BPI transfirió al Reichsbank en marzo de 1939 y recuerda que la operación fue autorizada por el Banco de Inglaterra y el Banco de Francia; la considera su acción más controvertida."
+      }
+     ]
+    },
+    {
+     "titulo": "Hechler, subdirector general del BPI",
+     "cuando": "1935 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La relación oficial de antiguos directivos del BPI registra a Paul Hechler como subdirector general (Assistant General Manager) desde mayo de 1935 hasta diciembre de 1945, y también como jefe del Departamento de Banca en el mismo periodo. Ocupó el puesto que antes había tenido Ernst Hülse, subdirector general entre abril de 1930 y mayo de 1935. La Wikipedia alemana precisa las fechas: del 13 de mayo de 1935 al 30 de diciembre de 1945, como sucesor de Hülse. Su etapa abarcó la consolidación del régimen nazi y toda la Segunda Guerra Mundial."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que Hechler pertenecía al partido nazi y que acostumbraba a cerrar sus cartas con la fórmula «Heil Hitler»."
+      }
+     ]
+    },
+    {
+     "titulo": "El BPI durante la Segunda Guerra Mundial",
+     "cuando": "1939 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al estallar la guerra en septiembre de 1939, el consejo del BPI decidió mantener el banco abierto, suspender sus reuniones y conservar una posición de neutralidad. La neutralidad resultaba cada vez más difícil porque sus operaciones beneficiaban a una Alemania financieramente aislada. Según la Wikipedia inglesa, el Reichsbank y los bancos centrales de países ocupados llegaron a controlar hasta el 67,4 % del capital con derecho a voto; el funcionario del Reichsbank Emil Puhl llamó al BPI «su única sucursal exterior real». Entre 1933 y 1945 pasaron por su consejo Walther Funk, Hermann Schmitz y Kurt von Schröder.\n\nEl volumen de negocio del banco cayó un 95 % en 1943 respecto a antes de la guerra, pero los intereses pagados por el Reichsbank llegaron a ser el 82 % de sus ingresos al terminar el conflicto; desde 1940 se abonaron en oro, en parte procedente del saqueo nazi. La Wikipedia alemana añade que el BPI tramitó durante la guerra las operaciones de divisas necesarias para el Reich y que cinco de sus directores fueron acusados más tarde de crímenes de guerra. En 1944 la conferencia de Bretton Woods recomendó su liquidación."
+      }
+     ]
+    },
+    {
+     "titulo": "Bretton Woods, el final de la guerra y su muerte",
+     "cuando": "1944 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La conferencia de Bretton Woods de 1944 recomendó liquidar el BPI lo antes posible. La propuesta encontró resistencias: según la Wikipedia inglesa, el delegado británico John Maynard Keynes se opuso y acudió a Henry Morgenthau para evitarla o aplazarla, aunque al día siguiente se aprobó; el asunto enfrentó a las delegaciones estadounidense y británica. En abril de 1945 el nuevo presidente de Estados Unidos, Harry S. Truman, puso fin a la participación de su país en el plan de liquidación, el Reino Unido suspendió el proceso y la decisión se revirtió oficialmente en 1948.\n\nEl mandato de Hechler terminó en diciembre de 1945, el mismo mes en que murió: falleció en Basilea el 30 de diciembre de 1945. La ficha destaca que su etapa como subdirector general coincidió con todo el conflicto."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Lo leído solo acredita el cargo y las fechas. La militancia y las firmas no se han comprobado.\n\nOjo: el clérigo William Hechler (1845-1931), cercano a Herzl, es otra persona.\n\nPendiente: el archivo del banco y el repertorio Dodis."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes consultadas acreditan el cargo, las fechas y el contexto del BPI en guerra. En cambio, ni la Wikipedia inglesa ni la alemana, ni la página oficial del BPI, ni la entrada de Dodis mencionan que Hechler militara en el partido nazi ni que firmara sus cartas con «Heil Hitler». Esa afirmación procede de una transcripción que escribe el nombre como «Porch Hetzler»; no se ha confirmado que esa grafía corresponda a Paul Hechler. Queda pendiente consultar el archivo del banco. La ficha advierte de que William Hechler (1845–1931), clérigo cercano a Herzl, es otra persona."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -179032,7 +180979,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Paul Niehans",
       "url": "https://en.wikipedia.org/wiki/Paul_Niehans",
-      "consultado": "2026-11-15"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Paul Niehans",
+      "url": "https://es.wikipedia.org/wiki/Paul_Niehans",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -179047,6 +180999,67 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Orígenes y formación",
+     "cuando": "1882 – 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Paul Niehans nació en Berna (Suiza) el 21 de noviembre de 1882, hijo de un médico. Empezó estudiando teología y luego pasó a medicina. En 1912 se incorporó al Ejército suizo y durante la Primera Guerra Mundial trabajó como médico. La versión oficial de la ficha lo describe como cirujano suizo; el artículo inglés añade que fue también escritor de textos médicos."
+      }
+     ]
+    },
+    {
+     "titulo": "El nacimiento de la celuloterapia",
+     "cuando": "1931 – años cincuenta",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1931 Niehans hizo la primera prueba de lo que llamó su «método» y luego se conocería como terapia de células frescas o celuloterapia. El tratamiento extrae células animales, sobre todo de oveja o de ganado bovino, secas o frescas, y las inyecta en los músculos de las personas. Niehans lo promocionó como cura para muchas enfermedades y dolencias: cáncer, anemia, diabetes, problemas cardíacos, homosexualidad, impotencia y disfunciones sexuales. También lo defendió como remedio para aumentar el tamaño de los senos.\n\nEl artículo inglés lo describe como una forma de medicina alternativa, y la versión oficial de la ficha habla de celuloterapia con células de órganos animales."
+      }
+     ]
+    },
+    {
+     "titulo": "La fama y el papa",
+     "cuando": "1931 – 1955",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Su clínica se hizo famosa por rumores no confirmados de que había tratado a celebridades y a líderes mundiales. En 1955 fue nombrado miembro de la Pontificia Academia de las Ciencias después de prestar sus servicios al papa Pío XII. La versión oficial de la ficha lo confirma y precisa que su fama creció por los tratamientos que se le atribuían a celebridades y al papa Pío XII. Ni la ficha ni los artículos leídos detallan la fecha ni la naturaleza exacta de esos tratamientos."
+      }
+     ]
+    },
+    {
+     "titulo": "La versión de los años cincuenta",
+     "cuando": "años cincuenta",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una explicación sitúa en la década de 1950 el desarrollo de la celuloterapia, basada en células de órganos de oveja, mono o vaca, y atribuye la fama de Niehans a haber tratado al papa Pío XII."
+      }
+     ]
+    },
+    {
+     "titulo": "Las pruebas y los riesgos",
+     "cuando": "1963 – 1971",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "No hay evidencia médica de que la terapia de células frescas sirva para ningún problema de salud. En 1963 la Sociedad Estadounidense contra el Cáncer investigó y no halló prueba alguna de que el tratamiento produjera un beneficio objetivo. Los expertos en salud la consideran una práctica charlatana y un método no comprobado. Ha habido varios casos de efectos adversos graves, incluidas muertes. En Estados Unidos y Suiza no está disponible legalmente por motivos de seguridad y falta de pruebas de eficacia, y la Organización Mundial de la Salud no reconoce su utilidad como tratamiento médico. La versión oficial de la ficha añade que puede provocar reacciones inmunitarias.\n\nNiehans murió en Montreux el 1 de septiembre de 1971."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes discrepan en parte de lo que afirma la tesis sobre los años cincuenta. Wikipedia fecha la primera prueba del método en 1931 y dice que las células proceden principalmente de oveja o de ganado bovino; no menciona al mono ni que se tomaran de órganos, sino que eran células animales. Tampoco afirma explícitamente que Niehans tratara personalmente al papa: dice que le prestó servicios y que fue nombrado académico en 1955, y que su clínica se hizo famosa por rumores no confirmados sobre celebridades y líderes mundiales.\n\nNinguna de las fuentes leídas aporta un ensayo clínico que respalde la celuloterapia; coinciden en que no hay pruebas de eficacia y sí riesgos graves. Queda por aclarar cómo se difundió la fama de Niehans y de dónde vino la historia de sus tratamientos a famosos y al papa."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -180857,7 +182870,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Pío XII",
       "url": "https://es.wikipedia.org/wiki/P%C3%ADo_XII",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Encyclopaedia Britannica: Pius XII",
@@ -180867,7 +182880,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Pope Pius XII",
       "url": "https://en.wikipedia.org/wiki/Pope_Pius_XII",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Pietro Tacchi Venturi",
+      "url": "https://en.wikipedia.org/wiki/Pietro_Tacchi_Venturi",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -180892,34 +182910,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Eugenio Pacelli (Roma, 1876 - Castel Gandolfo, 1958), de familia ligada a la Curia: su abuelo fue ministro con Pío IX y fundó L'Osservatore Romano, su padre decano de la Rota y su primo asesor financiero de León XIII."
+     "titulo": "Raíces romanas, estudios y carrera en la Curia",
+     "cuando": "1876 – 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Eugenio Maria Giuseppe Giovanni Pacelli nació en Roma el 2 de marzo de 1876, en una familia aristocrática de la llamada nobleza negra, con vínculos históricos con el papado. Su abuelo paterno, Marcantonio Pacelli, fue secretario segundo del Ministerio de Finanzas de los Estados Pontificios y luego secretario de Interior con Pío IX, y contribuyó a fundar L'Osservatore Romano; su padre fue deán de la Rota Romana; su primo Ernesto fue consultor financiero de León XIII, y su hermano Francesco, abogado canonista, negoció los Pactos de Letrán de 1929.\n\nFue ordenado sacerdote en 1899 y se doctoró en Filosofía y Sagrada Teología y en Derecho y Derecho canónico. En 1901 entró en la Congregación de Asuntos Eclesiásticos Extraordinarios, donde fue minutante y entre 1904 y 1916 ayudó al cardenal Pietro Gasparri en la codificación del derecho canónico. En 1914 era secretario de ese departamento."
+      }
+     ]
     },
     {
-     "titulo": "Diplomacia",
-     "nivel": "hecho",
-     "texto": "Como secretario de Estado firmó concordatos, entre ellos el de 1933 con la Alemania nazi, y pesó mucho en la redacción de Mit brennender Sorge (1937). Papa desde 1939."
+     "titulo": "Nuncio en Alemania y secretario de Estado",
+     "cuando": "1917 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Benedicto XV lo nombró nuncio apostólico en Baviera el 23 de abril de 1917 y lo consagró arzobispo titular de Sardes el 13 de mayo. Al no haber entonces nuncio en Prusia, actuó en la práctica como nuncio de toda Alemania. En 1920 fue designado nuncio en Alemania; tras el concordato bávaro de 1924 trasladó su nunciatura a Berlín, que dejó en diciembre de 1929. Ese mes fue creado cardenal; en febrero de 1930 sustituyó a Gasparri como secretario de Estado. En 1935 recibió además el cargo de camarlengo.\n\nComo secretario de Estado firmó concordatos con varios Estados: Baden (1932), Austria (1933), Alemania (1933), Yugoslavia (1935) y Portugal (1940). El Reichskonkordat con Alemania se firmó el 20 de julio y se ratificó el 10 de septiembre de 1933. Lo suscribieron Pacelli por la Santa Sede y Franz von Papen, vicecanciller de Hitler, por Alemania; Ludwig Kaas había negociado los primeros borradores con Papen. El régimen nazi buscaba con el acuerdo respetabilidad internacional y restar oposición interna de la Iglesia y del Partido de Centro; Pacelli quería asegurar la posición jurídica de la Iglesia.\n\nEn esos años el jesuita Pietro Tacchi Venturi fue enlace oficioso entre los papas Pío XI y Pío XII y Benito Mussolini. La Wikipedia inglesa lo presenta como un jesuita e historiador al que considera antisemita, uno de los artífices del Tratado de Letrán de 1929, y cuenta que en 1931 negoció el final del conflicto entre Pío XI y Mussolini por la Acción Católica.\n\nEn 1937 pidió a varios cardenales alemanes, entre ellos Michael von Faulhaber, que le ayudaran a preparar una protesta por las violaciones del concordato. El resultado fue la encíclica Mit brennender Sorge, fechada el 14 de marzo de 1937 y leída en los púlpitos alemanes el Domingo de Ramos; escrita en alemán y distribuida en secreto, condenaba el neopaganismo de la ideología nazi. Pío XI atribuyó su redacción a Pacelli. La fuente inglesa señala que la encíclica no denunció expresamente el antisemitismo y que en ella se repetía la acusación contra los judíos como «el pueblo destinado a crucificar a Cristo»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien da por cierto que el jesuita Pietro Tacchi Venturi escribió en marzo de 1937 a Eugenio Pacelli para informarle de las concesiones que había logrado de Mussolini."
+      }
+     ]
     },
     {
-     "titulo": "La guerra",
-     "nivel": "hecho",
-     "texto": "La oficina de información vaticana atendió millones de consultas sobre desaparecidos. En el mensaje de Navidad de 1942 aludió a la muerte de inocentes por su raza en términos generales. En 1945 el Congreso Judío Mundial y el rabino Herzog le agradecieron ayudas."
+     "titulo": "Papa en la guerra: neutralidad y diplomacia",
+     "cuando": "1939 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pacelli fue elegido papa el 2 de marzo de 1939, tras un cónclave de dos días y a la tercera votación; tomó el nombre de Pío XII y fue coronado diez días después. A la muerte de Pío XI, en febrero de 1939, había organizado la sede vacante como camarlengo.\n\nIntentó evitar la guerra y, al estallar, lo deploró en su primera encíclica, Summi Pontificatus (octubre de 1939). Mantenerse oficialmente neutral fue la línea del Vaticano durante todo el conflicto. Puso la Santa Sede al servicio de la ayuda a prisioneros y refugiados: a petición suya, la oficina de información que dirigía el monseñor Giovanni Battista Montini recibió entre 1939 y 1947 9 891 497 solicitudes y dio 11 293 511 respuestas sobre personas desaparecidas.\n\nTambién intervino en la diplomacia de la guerra. Dio cauce a contactos con generales alemanes opuestos a Hitler y avisó a los Aliados de la invasión prevista de los Países Bajos. En 1940, cuando el ministro de Asuntos Exteriores nazi, Joachim von Ribbentrop, le reprochó su parcialidad, le respondió con una lista de atrocidades y persecuciones religiosas contra cristianos y judíos en Alemania y Polonia. En 1942 estableció relaciones diplomáticas con el Japón imperial, lo que Roosevelt consideró un error de juicio."
+      }
+     ]
     },
     {
-     "titulo": "El debate",
-     "nivel": "hecho",
-     "texto": "Se le reprocha silencio público e inacción ante el exterminio de los judíos; sus defensores sostienen que actuó con diplomacia y ayuda discreta. La historiadora McGoldrick concluye que temía el bolchevismo y sentía afecto por Alemania, no por su régimen criminal."
+     "titulo": "La Shoá: las palabras públicas",
+     "cuando": "1939 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En su primera encíclica, Summi Pontificatus (1939), Pío XII había reiterado la condena católica de la persecución racial y antisemita. En 1939 nombró a académicos judíos para puestos vaticanos después de que las leyes raciales italianas los apartaran de sus cátedras. En septiembre de 1942 el monseñor Montini le escribió que las matanzas de judíos alcanzaban proporciones pavorosas; el enviado del presidente Roosevelt ante la Santa Sede, Myron Taylor, le transmitió ese mismo mes informes de la Agencia Judía para Palestina sobre el exterminio sistemático. El 10 de octubre la Secretaría de Estado contestó al representante estadounidense que las noticias de medidas severas contra los judíos habían llegado de otras fuentes, pero que no había podido verificar su exactitud.\n\nEn su mensaje radial de Navidad de 1942, la mayor parte dedicado en términos generales a los derechos humanos y a la sociedad civil, Pío XII mencionó al final a «los cientos de miles de personas que, sin culpa propia, a veces solo por su nacionalidad o su raza, han sido condenadas a muerte o a una lenta extinción». La fuente española señala que no nombró expresamente a los judíos como víctimas de los nazis. El Gobierno alemán vio en el discurso un ataque a su ideología y una defensa de los judíos; los diplomáticos aliados lo juzgaron insuficiente, y el historiador Michael Phayer sostuvo que no está claro a qué genocidio ni a cuáles víctimas se refería.\n\nPese a las peticiones de obispos y gobiernos, se negó a una condena pública específica. En enero de 1943 declinó denunciar la discriminación nazi contra los judíos tras las peticiones del presidente del Gobierno polaco en el exilio, Władysław Raczkiewicz, y del obispo Konrad von Preysing. A este le explicó en abril de 1943 que debía contener sus palabras para no empeorar la situación de las propias víctimas. La Santa Sede había recibido informes sobre deportaciones de judíos desde 1942."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra recoge que Tacchi Venturi le escribió en 1937 sobre concesiones de Mussolini."
+     "titulo": "La ayuda discreta y el choque de interpretaciones",
+     "cuando": "1943 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En septiembre de 1943, el gran rabino de Roma, Israel Zolli, acudió al Vaticano en busca de ayuda cuando los nazis exigían oro a la comunidad judía; la Santa Sede ofreció prestar 15 kilos, oferta que resultó innecesaria cuando los judíos obtuvieron una prórroga. Cuando las deportaciones desde Italia se veían inminentes, 477 judíos fueron escondidos en el propio Vaticano y otros 4238 en monasterios y conventos romanos; una quinta parte de los judíos de Roma fue deportada. El historiador Michael Phayer atribuye la iniciativa a diplomáticos alemanes en Roma y afirma que Pío XII cooperó, aunque no dio órdenes a las instituciones católicas para esconder judíos.\n\nEn Budapest, el nuncio Angelo Rotta presionó al Gobierno húngaro en marzo de 1944 para moderar su trato a los judíos y trabajó para rescatarlos. En 1944 Pío XII pidió a trece gobiernos latinoamericanos que aceptaran «pasaportes de emergencia».\n\nEl balance es objeto de disputa. Sus críticos le reprochan el silencio público y la falta de denuncia clara del exterminio; sus defensores sostienen que empleó la diplomacia y la ayuda discreta para salvar a miles de vidas y que los nazis lo consideraban un simpatizante aliado. La historiadora Patricia McGoldrick concluyó que Pío XII sentía un afecto genuino por Alemania, aunque no por el elemento criminal que había caído en sus manos, que temía al comunismo y que sus simpatías estaban con los Aliados y las democracias, sobre todo con Estados Unidos, donde se hallaba invertida buena parte de la riqueza financiera vaticana durante la guerra."
+      }
+     ]
+    },
+    {
+     "titulo": "Posguerra, anticomunismo y muerte",
+     "cuando": "1945 – 1958",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1945 el Congreso Judío Mundial agradeció la intervención de Pío XII con un generoso donativo al Vaticano, y el gran rabino de Israel, Yitzhak Herzog, le envió una bendición especial por sus esfuerzos para salvar vidas judías durante la ocupación nazi de Italia. El 29 de noviembre de 1945 recibió a unos ochenta delegados de prófugos judíos procedentes de campos de concentración en Alemania. Tras la guerra, Pío XII centró su labor en la ayuda material a Europa, la internacionalización de la Iglesia y el desarrollo de sus relaciones diplomáticas.\n\nSu anticomunismo se acentuó. En 1948 advirtió a los católicos italianos de que apoyar a candidatos comunistas en las elecciones de ese año les acarrearía la excomunión, e instó a Acción Católica a respaldar a la Democracia Cristiana; en 1949 autorizó a la Congregación para la Doctrina de la Fe a excomulgar a todo católico que militara en el Partido Comunista o lo apoyara. En 1956 condenó públicamente la Revolución húngara. En 1953 firmó un concordato con Franco y en 1954 otro con Trujillo. En 1946, con nuevos nombramientos internacionales, redujo la mayoría italiana del Colegio Cardenalicio.\n\nPío XII murió el 9 de octubre de 1958 en Castel Gandolfo, a los 82 años, por una insuficiencia cardíaca aguda causada por un infarto de miocardio. Lo sucedió Juan XXIII. Pablo VI abrió su causa de canonización en 1965 y Benedicto XVI lo declaró venerable el 19 de diciembre de 2009."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El juicio histórico sigue dividido; los archivos son decisivos y no se han examinado aquí."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El juicio sobre la actuación de Pío XII durante el Holocausto sigue dividido. La fuente inglesa resume dos posiciones: sus críticos le reprochan no haber denunciado públicamente el exterminio ni haber dado órdenes generales de esconder judíos; sus defensores sostienen que la diplomacia y la ayuda discreta salvaron miles de vidas y que los nazis lo veían como simpatizante aliado. Los archivos de su pontificado en el Archivo Secreto Vaticano se abrieron a los investigadores en marzo de 2020, pero la fuente española dice que su estudio por ahora no ha sido concluyente.\n\nLa carta de Tacchi Venturi de marzo de 1937 no aparece en los artículos consultados: el dedicado a él en la Wikipedia inglesa describe su papel de enlace con Mussolini, pero no menciona esa misiva ni las concesiones que habría obtenido. La afirmación queda pendiente de contraste documental. Tampoco las enciclopedias consultadas permiten zanjar qué sabía exactamente Pío XII en cada momento ni cuánto pesó su temor a las represalias en sus decisiones."
+      }
+     ]
     }
    ],
    "naturaleza": "logias",
@@ -181736,7 +183797,17 @@ window.CRONO = {
      {
       "titulo": "Dodis: Raffaele Pilotti",
       "url": "https://dodis.ch/P31555",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Bank for International Settlements",
+      "url": "https://en.wikipedia.org/wiki/Bank_for_International_Settlements",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Alessandro Roselli: Il governatore Vincenzo Azzolini 1931-1944 (Banca d'Italia, Collana storica, Saggi e ricerche 2)",
+      "url": "https://www.bancaditalia.it/pubblicazioni/collana-storica/saggi-ricerche/saggi-ricerche-02/CSBI-saggi-e-ricerche-02.pdf",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -181750,19 +183821,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Su cargo",
-     "nivel": "hecho",
-     "texto": "La lista oficial del Banco de Pagos Internacionales lo recoge, con la grafía «Rafaele Pilotti», como secretario general de abril de 1930, fundación del banco, a diciembre de 1951. Le sucedió Alberto Ferrari.\n\nOcupó el puesto veintiún años, a través del fascismo, la guerra y la posguerra."
+     "titulo": "Quién fue y cómo nació el banco",
+     "cuando": "1885 – abril de 1930",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Raffaele Pilotti nació en 1885 y murió en 1974. Así consta en la ficha que le dedica Dodis, el repertorio electrónico de documentos diplomáticos suizos, que lo registra como varón y le atribuye el cargo de secretario general del Banco de Pagos Internacionales (BIS). La ficha de Wexipedia lo describe como directivo italiano.\n\nEl BIS se constituyó formalmente en Roma el 27 de febrero de 1930 y abrió sus puertas en Basilea el 17 de mayo de ese año. Había nacido para gestionar el pago de las reparaciones alemanas de la Primera Guerra Mundial acordadas en el Plan Young, y sus estatutos se aprobaron en la Conferencia de La Haya de enero de 1930. La lista oficial de directivos del banco recoge a «Rafaele Pilotti», con una sola f, como secretario general desde abril de 1930 hasta diciembre de 1951. Le sucedió Alberto Ferrari."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Un relato que sigue la pista del banco lo cuenta entre sus dirigentes: habría sido el italiano que ocupó la secretaría general, y lo llama «Rafael Pilotti»."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, fue el secretario general italiano del banco."
+     "titulo": "El hombre de confianza de Azzolini en Basilea",
+     "cuando": "1931 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Alessandro Roselli, en su libro sobre Vincenzo Azzolini, gobernador de la Banca d'Italia entre 1931 y 1944, cuenta que la Banca d'Italia habría preferido en el puesto de secretario general del BIS a su delegado en Londres, Giuseppe Nathan. Sin embargo, la relación entre Pilotti y Azzolini se volvió intensa y de mutua estima: Pilotti le enviaba informes y lo llamaba por teléfono con frecuencia para explicarle cómo funcionaba un organismo tan nuevo como el banco de Basilea. En 1936 Azzolini propuso a Pilotti para dirigir el nuevo Ispettorato, el organismo de vigilancia bancaria, pero la candidatura elegida fue la de Baccaglini.\n\nEn esos años el banco perdió su tarea original: las reparaciones alemanas se suspendieron en 1931 y quedaron sin efecto tras el acuerdo de Lausana de 1932. El BIS se reorientó a la cooperación entre bancos centrales, con reuniones mensuales en Basilea y operaciones de depósito, crédito y oro. A comienzos de 1936 Pilotti hizo con Azzolini un inventario de los problemas de la institución y señaló que la dirección era demasiado numerosa y que no había trabajo para todos. En marzo de ese año pidió al gobernador una síntesis del comunicado sobre la nueva ley bancaria italiana, que la prensa suiza comentaba como socialización o nacionalización de la banca."
+      }
+     ]
+    },
+    {
+     "titulo": "El oro checoslovaco y la crisis de 1939",
+     "cuando": "marzo – diciembre de 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En marzo de 1939, después de que Alemania ocupara Bohemia y Moravia, el BIS puso a disposición del Reichsbank el oro de la reserva checoslovaca. El banco central checoslovaco ordenó retirar unas 23 toneladas de las cerca de 28 que el BIS custodiaba en el Banco de Inglaterra; el BIS ejecutó la orden sin oposición del Gobierno británico ni del Banco de Inglaterra, que sabían que el oro pertenecía al país invadido. El metal se envió a Bruselas, Ámsterdam y Berlín. La operación ha sido considerada la más controvertida del banco.\n\nSegún los informes que Pilotti transmitió a Azzolini y que recoge Roselli, la orden procedía de la propia dirección del banco central checoslovaco. Otra memoria reciente añade que esa dirección actuó bajo amenaza de pena de muerte por parte de los alemanes. Pilotti justificó por teléfono la orden del BIS ante las críticas que acusaban al banco de connivencia con el Eje. Sostuvo que en la campaña contra el BIS tenían interés «los antifascistas y los judíos» y que los ataques empezaban a tener carácter político.\n\nYa empezada la guerra, en septiembre de 1939, Pilotti informó a Azzolini de que Francia y Reino Unido preferían que el BIS permaneciera inactivo, mientras Alemania quería seguir usando sus servicios. El 18 de diciembre de 1939 el banco aprobó una declaración que reducía drásticamente su actividad en nombre de la neutralidad."
+      }
+     ]
+    },
+    {
+     "titulo": "La guerra: depósitos, oro y supervivencia",
+     "cuando": "1940 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con la guerra, la actividad del BIS se redujo sobre todo a operaciones con oro. A comienzos de 1940 Pilotti dejó constancia ante Azzolini de que ningún beligerante había objetado que el banco comprara o vendiera oro para el Reichsbank, un servicio que, a su juicio, Alemania no podría procurarse fácilmente por sí sola; Pilotti tampoco pensaba plantear la objeción. Esperaba que los alemanes valoraran cada vez más la función intermediaria del banco y observó que franceses y británicos se atenían a las restricciones mientras los alemanes querían aprovecharlo como agente con garantías y privilegios especiales.\n\nPilotti se opuso a que los países acreedores de Alemania retiraran sus «depósitos mínimos». Alegó que el banco, ya escaso de recursos, habría podido extinguirse y que se vería obligado a retirar los fondos invertidos en Italia, en particular créditos al Consorzio per sovvenzioni su valori industriali para financiar intervenciones en las crisis bancarias italianas y aligerar su carga sobre la Banca d'Italia. Dijo además que la retirada sería un acto netamente hostil a Alemania. En agosto de 1940 anotó que, si se cumplían los planes alemanes de posguerra, «no habrá lugar para el BIS».\n\nEn 1942 describió la calma como opresiva y las operaciones de oro como lo único que le quedaba al banco, hasta que el Banco Nacional Suizo las restringió y hubo que pactar un modus vivendi con él. En enero de 1942 Pilotti había acompañado a Azzolini a unas conversaciones en Berlín sobre cuestiones financieras. En agosto de 1943, tras la caída de Mussolini, estaba en Bettolle (Siena) y regresó a Basilea el día 2. Pocos días después, el codirector general Paul Hechler, que representaba a Alemania en la dirección del BIS, propuso trasladar a Suiza el oro italiano que garantizaba los créditos del banco en Italia; Azzolini lo consideró vergonzoso y se negó, mientras Pilotti intentaba explicarle la postura del BIS. El 6 de diciembre, ya bajo ocupación alemana de Roma, Pilotti se reunió en Roma con Azzolini para negociar la cesión de la parte del oro italiano que correspondía al BIS."
+      }
+     ]
+    },
+    {
+     "titulo": "La posguerra: salvación, relevo y muerte",
+     "cuando": "1946 – 1974",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1944 la Conferencia de Bretton Woods recomendó liquidar el BIS «lo antes posible». La propuesta contó con la oposición, entre otros, del británico John Maynard Keynes. En 1946 el banco registró pérdidas por primera vez en su historia y se reabrió la discusión entre británicos y estadounidenses sobre su disolución. En 1947 la Reserva Federal de Nueva York destacó sus iniciativas positivas y abogó por mantenerlo como lugar de encuentro de los bancos centrales.\n\nEl 13 de mayo de 1948 el BIS y los aliados acordaron en Washington que el banco cediera unas 3,7 toneladas de oro al Banco de Inglaterra y renunciara a otras reclamaciones. El BIS recuperó así su papel de club de banqueros centrales. Pilotti siguió como secretario general hasta diciembre de 1951; lo sucedió Alberto Ferrari. Murió en 1974."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El cargo consta. No se ha leído nada sobre su biografía.\n\nOjo: Massimo Pilotti (1879-1962), jurista que fue secretario general adjunto de la Sociedad de Naciones, es otra persona; no se ha comprobado si eran parientes."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna de las fuentes leídas da datos sobre la formación, la familia o la carrera de Pilotti antes de 1930, ni sobre su vida después de 1951. Tampoco se ha comprobado si tenía parentesco con Massimo Pilotti (1879-1962), jurista que fue secretario general adjunto de la Sociedad de Naciones; la ficha advierte de que no consta.\n\nLa lista oficial lo llama «Rafaele», Dodis escribe «Raffaele» y la transcripción que lo menciona lo llama «Rafael». No se ha aclarado cuál fue la grafía de su nombre.\n\nLos informes personales muestran sus opiniones y su papel de enlace con el gobernador italiano, pero no permiten saber cuánto pesó en las decisiones del consejo ni qué defendió ante los demás directores. Las fuentes leídas tampoco dicen si militó en el partido fascista."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -182668,12 +184787,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Richard_E._Byrd",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Richard Evelyn Byrd",
       "url": "https://es.wikipedia.org/wiki/Richard_Evelyn_Byrd",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): National Geographic Society",
+      "url": "https://es.wikipedia.org/wiki/National_Geographic_Society",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -182687,24 +184811,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Aviador, explorador y contraalmirante estadounidense (Winchester, 1888 – Boston, 1957)."
+     "titulo": "Quién fue: de Virginia a la Armada",
+     "cuando": "1888 – 1925",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Richard Evelyn Byrd Jr. nació el 25 de octubre de 1888 en Winchester (Virginia) y murió el 11 de marzo de 1957 en Boston. Era oficial de la Armada de Estados Unidos, aviador y explorador polar. Pertenecía a una familia de la élite virginiana: su hermano Harry F. Byrd fue gobernador de Virginia y senador federal durante décadas.\n\nEstudió dos años en el Instituto Militar de Virginia, pasó a la Universidad de Virginia y se graduó en la Academia Naval en 1912. En 1916 fue retirado del servicio por una lesión de tobillo, pero volvió durante la Primera Guerra Mundial y se calificó como aviador naval en 1918. En 1915 se había casado con Marie Ames, hija de un industrial acomodado; tuvieron cuatro hijos y llamó Marie Byrd Land a una región antártica en su honor. En 1925 mandó la unidad de aviación de la expedición de Donald B. MacMillan a Groenlandia, donde conoció al piloto Floyd Bennett y al noruego Bernt Balchen."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Afirmó haber sobrevolado el Polo Norte en 1926 con Floyd Bennett, lo que le dio fama y financiación; las dudas se confirmaron en 1996 al aparecer su diario, con anotaciones de sextante borradas y rehechas. En su expedición de 1928 estableció la base Little America, donde 42 hombres vivieron 14 meses, y sobrevoló el Polo Sur el 29 de noviembre de 1929. Invernó solo en 1934. Organizó la operación Highjump (1946-1947), maniobras para probar equipo y tropa en condiciones antárticas."
+     "titulo": "El Polo Norte: honores y sospechas",
+     "cuando": "1926 – 1927",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 9 de mayo de 1926 Byrd y Floyd Bennett intentaron sobrevolar el Polo Norte en un Fokker trimotor llamado Josephine Ford. El viaje lo financiaron la Ford Motor Company y John D. Rockefeller. Despegaron en Spitsbergen y estuvieron quince horas y cincuenta y siete minutos en el aire; afirmaron haber alcanzado el Polo. A su regreso Byrd fue recibido como héroe nacional: el Congreso lo ascendió a comandante y concedió la Medalla de Honor a ambos.\n\nEn 1927 intentó cruzar el Atlántico sin escalas para ganar el premio Orteig. Lindbergh se le adelantó el 21 de mayo; Byrd cruzó del 29 de junio al 1 de julio y, sin poder aterrizar en París, tomó tierra forzosamente en Ver-sur-Mer, en Francia, sin bajas.\n\nLas dudas sobre el Polo Norte empezaron pronto. En 1958 Bernt Balchen dijo que Bennett le había confesado meses después del vuelo que no habían llegado. Bennett, que murió en 1928, había confirmado la versión de Byrd en entrevistas y escritos. En 1996 se divulgó el diario de aquel vuelo: contenía lecturas de sextante borradas pero aún legibles que no coincidían con el informe mecanografiado que Byrd envió el 22 de junio a la National Geographic Society. El diario daba a las 7:07:10 una altura solar aparente de 19°25′30″, frente a 18°18′18″ del informe oficial. A partir de esos datos, Dennis Rawlins concluyó que Byrd voló alrededor del 80 % del camino, dio media vuelta por una fuga de aceite y falseó después el informe. Sus defensores alegan vientos favorables en ambos tramos; Rawlins lo rechaza. Si no llegó al Polo, el primer vuelo sobre él fue el del dirigible Norge el 12 de mayo de 1926."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano cuenta que, según la leyenda, Highjump fue una invasión rechazada por platillos nazis."
+     "titulo": "El Polo Sur y Little America",
+     "cuando": "1928 – 1930",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1928 inició su primera expedición antártica con dos barcos y tres aviones. Estableció en la barrera de hielo de Ross la base Little America, con laboratorios, talleres, almacenes, estación de radio y hospital, según la Wikipedia española. El 28 de noviembre de 1929 despegó el primer vuelo al Polo Sur y regreso, a bordo del Floyd Bennett, con Byrd, el piloto Bernt Balchen, el copiloto y radiotelegrafista Harold June y el fotógrafo Ashley McKinley. Tuvieron que arrojar depósitos vacíos y provisiones de emergencia para ganar altura; el vuelo duró 18 horas y 41 minutos y alcanzó el Polo el 29 de noviembre. La Wikipedia española precisa que en Little America vivieron 42 hombres durante catorce meses.\n\nEl Congreso lo ascendió a contralmirante el 21 de diciembre de 1929: con 41 años fue el almirante más joven de la historia de la Armada. Volvió a Estados Unidos el 18 de junio de 1930. La expedición recibió la medalla de oro de la American Geographical Society y se rodó la película With Byrd at the South Pole (1930). Byrd cultivó el apoyo de Franklin Roosevelt, Henry Ford, Edsel Ford, John D. Rockefeller Jr. y Vincent Astor, y bautizó accidentes antárticos con sus nombres."
+      }
+     ]
+    },
+    {
+     "titulo": "Los años treinta: aislamiento, ciencia y guerra",
+     "cuando": "1933 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En su segunda expedición (1933-1934) Byrd pasó cinco meses solo en la estación meteorológica Advance Base, a casi 200 kilómetros de Little America según la Wikipedia española. Una estufa mal ventilada le provocó una intoxicación por monóxido de carbono que casi lo mató; lo rescataron Thomas Poulter, E. J. Demas y Amory Waite. De aquella experiencia salió su autobiografía Alone. La expedición se financió en parte con sellos y sobres postales vendidos a coleccionistas: unos 150.000 envíos pasaron por la oficina postal antártica de Little America.\n\nSu tercera expedición (1939-1940), la primera financiada por el Gobierno de Estados Unidos, llevó el Snow Cruiser, que se averió. Byrd volvió al servicio activo en 1942 y fue asesor confidencial del almirante Ernest J. King; entre 1942 y 1945 sirvió en la Junta de Inspección de Bases de las Islas del Pacífico Sur. En 1943 dirigió una misión naval que inspeccionó islas del Pacífico por su valor para bases aéreas de defensa y de la aviación civil de posguerra."
+      }
+     ]
+    },
+    {
+     "titulo": "Highjump: la gran operación militar",
+     "cuando": "1946 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1946 el secretario de la Armada, James Forrestal, lo puso al frente del Proyecto de Desarrollos Antárticos, la Operación Highjump. Fue la mayor expedición antártica hasta la fecha, con más de 4.000 personas. La Fuerza de Tarea 68, mandada por el contralmirante Richard H. Cruzen, reunió trece buques de apoyo, además del buque insignia USS Mount Olympus y el portaaviones USS Philippine Sea, con seis helicópteros, seis hidroaviones, dos buques nodriza de hidroaviones y quince aviones más. La Wikipedia española describe la operación como una serie de maniobras militares destinadas a probar equipos y tropa en condiciones antárticas.\n\nLa flota llegó al mar de Ross el 31 de diciembre de 1946 y exploró desde el aire una superficie de casi la mitad de Estados Unidos, en la que se registraron diez cordilleras nuevas. El 5 de marzo de 1947 el diario chileno El Mercurio publicó una entrevista de Byrd en la que advertía de que Estados Unidos debía protegerse frente a la posibilidad de un ataque aéreo desde las regiones polares: decía que ya no podía confiarse en que los océanos y los polos garantizaran la seguridad. En 1948 la Armada produjo el documental The Secret Land, que ganó el Óscar al mejor documental."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La leyenda, presentada como tal, dice que la expedición fue un intento de invasión al que se opusieron platillos voladores nazis."
+      }
+     ]
+    },
+    {
+     "titulo": "Deep Freeze, muerte y memoria",
+     "cuando": "1955 – 1957",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1955-1956 Byrd fue nombrado jefe de la Operación Deep Freeze I de la Armada, dentro de la colaboración internacional del Año Geofísico Internacional (1957-1958). La operación estableció bases permanentes en McMurdo Sound, la bahía de las Ballenas y el Polo Sur. Fue su último viaje a la Antártida, adonde pasó solo una semana, y marcó el comienzo de una presencia militar permanente de Estados Unidos.\n\nByrd murió dormido de una enfermedad del corazón el 11 de marzo de 1957, a los 68 años, en su casa de Boston. Está enterrado en el Cementerio Nacional de Arlington. En vida recibió la Medalla de Honor y la Cruz de la Armada, entre otras condecoraciones, y la National Geographic Society le concedió su medalla Hubbard por el vuelo al Polo Norte."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Lo leído describe Highjump como maniobras militares. El propio autor lo presenta como leyenda."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La leyenda de los platillos nazis no aparece como hecho en ninguna fuente leída. La Wikipedia inglesa describe Highjump como una operación naval a gran escala y, en su apartado de cultura popular, solo recoge que Jacques Vallée alude a una «historia espuria» sobre agujeros en el polo atribuidos a Byrd; no menciona platillos volantes ni nazis. La Wikipedia española recoge otra leyenda: el escritor F. Amadeo Giannini publicó en 1957 un libro en el que afirmaba, sin pruebas, que Byrd había encontrado una entrada a un mundo subterráneo; señala que décadas de exploraciones no han hallado indicio alguno. La entrevista de 1947 sobre un ataque aéreo desde los polos pudo alimentar las leyendas, pero no se ha comprobado.\n\nEl vuelo al Polo Norte de 1926 sigue siendo discutido. El diario de 1996 no coincide con el informe oficial, pero no se ha leído una fuente que zanje el debate ni que establezca con certeza hasta dónde llegó Byrd.\n\nEl artículo inglés da por bueno el vuelo al Polo Sur de 1929 sin recoger dudas al respecto; no se ha leído una fuente independiente que lo revise."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -183955,12 +186132,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (fr): Roger Auboin",
       "url": "https://fr.wikipedia.org/wiki/Roger_Auboin",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "BIS: antiguos directivos del banco",
       "url": "https://www.bis.org/about/formerofficials.htm",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Bank for International Settlements",
+      "url": "https://en.wikipedia.org/wiki/Bank_for_International_Settlements",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Montagu Norman, 1st Baron Norman",
+      "url": "https://en.wikipedia.org/wiki/Montagu_Norman,_1st_Baron_Norman",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -183974,24 +186161,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Economista y alto funcionario francés (París, 1891 – 1974), formado en Derecho, filosofía y Ciencias Políticas; entró en el Consejo de Estado."
+     "titulo": "Quién fue: de París al Consejo de Estado",
+     "cuando": "1891 – 1937",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Roger Auboin nació en París el 15 de mayo de 1891 y murió en la misma ciudad el 16 de octubre de 1974. Economista y alto funcionario francés, estudió Derecho y Filosofía en la Sorbona y pasó por la École libre des sciences politiques. Aprobó la oposición al Consejo de Estado.\n\nCuando Camille Chautemps sustituyó a Léon Blum y el Ministerio de Economía Nacional, suprimido, se transformó en una secretaría general, Auboin la dirigió brevemente. Fue también cronista de L'Europe nouvelle, la publicación de Louise Weiss. Al morir era vicepresidente de la Société d'économie politique."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Jefe de gabinete de Painlevé (1925), asesor del Banco de Francia en Rumanía (1929-1932), columnista y breve responsable de economía. Director general del Banco de Pagos Internacionales de 1938 a 1958; participó en el coloquio Walter Lippmann. Según la fuente leída, autorizó el 15 de marzo de 1939 el traspaso al Reichsbank del oro checoslovaco depositado en Londres, mientras Checoslovaquia era invadida. En 1944 Londres y Washington decidieron suprimir el banco, que Keynes defendió; recuperó su situación en 1948."
+     "titulo": "El banco al que llegó en 1938",
+     "cuando": "1930 – 1938",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Banco de Pagos Internacionales (BPI) se creó en el marco de las negociaciones sobre las reparaciones alemanas de la Primera Guerra Mundial. Sus textos fundadores se aprobaron en La Haya el 20 de enero de 1930, se firmaron en Roma el 27 de febrero y la entidad abrió sus puertas en Basilea el 17 de mayo de 1930. Su primer director general fue el francés Pierre Quesnay.\n\nLa entidad tenía una naturaleza mixta: sociedad anónima constituida bajo derecho suizo y, a la vez, organización internacional de facto. Sus acciones podían estar en manos privadas, pero los derechos de voto y representación en la junta los ejercían los bancos centrales. Sus bienes y depósitos estaban inmunes frente a expropiaciones, requisas o restricciones a la exportación de oro, también en tiempo de guerra. Agotada la vía de las reparaciones tras el fracaso de la ratificación del acuerdo de Lausana de 1932, el banco se centró en la cooperación entre bancos centrales; a finales de los años treinta ayudó a varios de ellos a enviar parte de sus reservas de oro a Londres.\n\nAuboin fue nombrado director general en 1938 y ocupó el cargo hasta 1958, en sustitución de Quesnay. La ficha oficial precisa que su mandato corrió del 1 de enero de 1938 al 30 de septiembre de 1958. Participó además en el coloquio Walter Lippmann."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra lo cita como el director general francés del banco durante la guerra."
+     "titulo": "Marzo de 1939: el oro checoslovaco",
+     "cuando": "15 – 16 de marzo de 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En marzo de 1939, mientras Checoslovaquia era invadida por la Alemania nazi, el BPI transfirió al Reichsbank 23 toneladas de oro que guardaba por cuenta checoslovaca. El Banco de Inglaterra y el Banco de Francia, consultados con prisa, autorizaron la operación. Montagu Norman, gobernador del Banco de Inglaterra, la aprobó sin consultar al Tesoro británico y lo justificó con una frase recogida por la fuente: «No puedo imaginar ningún paso más impropio que llevar al Gobierno a los asuntos corrientes del BPI».\n\nLa Wikipedia francesa atribuye a Auboin haber autorizado el traspaso el 15 de marzo de 1939 y lo califica de grave error de interpretación; sitúa las pruebas en los archivos del BPI y, en parte, en los del Banco de Francia. La fuente inglesa describe la transferencia como la actuación más controvertida de la historia del banco. La biografía de Norman recoge que el historiador David Blaazer, a partir de memorandos internos del Banco de Inglaterra, estableció que Norman autorizó a sabiendas el paso del oro checoslovaco de la cuenta n.º 2 del BPI a la cuenta n.º 17, que sabía administrada por el Reichsbank; en diez días el dinero se había movido a otras cuentas."
+      }
+     ]
+    },
+    {
+     "titulo": "La guerra: un banco que siguió abierto",
+     "cuando": "1939 – 1944",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al estallar la Segunda Guerra Mundial en septiembre de 1939, el consejo del BPI decidió mantener abierta la entidad, suspender sus reuniones y guardar una postura neutral. La neutralidad fue difícil: con las conquistas alemanas, el Reichsbank y los bancos centrales de países ocupados llegaron a controlar el 67,4 % del capital con derecho a voto. El funcionario del Reichsbank Emil Puhl llamó al BPI su «único banco sucursal extranjero de verdad».\n\nEl volumen de negocio cayó un 95 % en 1943 respecto a antes de la guerra. Los intereses que pagaba el Reichsbank llegaron a aportar el 82 % de los ingresos del BPI al final del conflicto; desde 1940 se abonaban en oro, parte del cual procedía de saqueos nazis. Los gobiernos británico y estadounidense veían esas operaciones con creciente sospecha. Entre los consejeros del banco figuraron Walther Funk, Hermann Schmitz y el barón von Schröder; Puhl fue condenado más tarde en el juicio de Núremberg de los Ministerios."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura lo presenta como el director general francés del banco durante la guerra y consigna su apellido deformado como «O'Bohan»."
+      }
+     ]
+    },
+    {
+     "titulo": "Bretton Woods y la supervivencia del banco",
+     "cuando": "1944 – 1948",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En agosto de 1944, como represalia por su actuación, Londres y Washington decidieron suprimir el BPI. La conferencia de Bretton Woods recomendó en 1944 su liquidación «lo antes posible». La propuesta contó con el apoyo de la delegación estadounidense, entre ellos Harry Dexter White y el secretario del Tesoro Henry Morgenthau Jr., mientras John Maynard Keynes, jefe de la delegación británica, se opuso y llegó a pedir a Morgenthau que evitara o aplazara la disolución; al día siguiente fue aprobada.\n\nEl banco escapó finalmente de la liquidación, en parte gracias a la defensa de Maurice Frère, gobernador belga. En abril de 1945 el nuevo presidente estadounidense Harry S. Truman retiró la implicación de su país; el Gobierno británico suspendió la disolución y la decisión de liquidarlo se revocó oficialmente en 1948. La fuente francesa lo expresa diciendo que el BPI recuperó su soberanía en 1948. Auboin siguió al frente del banco hasta 1958."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El cargo consta.\n\nSobre el oro checoslovaco, lo leído atribuye la autorización a Auboin, y la biografía de Montagu Norman la atribuye a este; pueden ser pasos distintos de la misma operación. Merece contraste con los archivos del banco."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El reparto de responsabilidades en la operación del oro checoslovaco no queda cerrado con lo leído. La Wikipedia francesa atribuye la autorización a Auboin el 15 de marzo de 1939; la inglesa del BPI dice que la autorizaron el Banco de Inglaterra y el Banco de Francia, consultados con prisa, y la biografía de Norman establece que este aprobó a sabiendas el paso entre cuentas del BPI. Pueden ser pasos distintos de la misma operación; conviene contrastarlo con los archivos del banco.\n\nTampoco se han podido confirmar hoy su supuesto cargo de jefe de gabinete de Painlevé en 1925 ni el de asesor del Banco de Francia en Rumanía entre 1929 y 1932; no figuran en las fuentes consultadas. Su paso por el Consejo de Estado, L'Europe nouvelle y el coloquio Walter Lippmann sí aparece en la Wikipedia francesa."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -184310,7 +186540,7 @@ window.CRONO = {
      {
       "titulo": "Royal Rife (resumen enciclopédico)",
       "url": "https://en.wikipedia.org/wiki/Royal_Rife",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "PolitiFact, «There is no evidence that vibrational frequencies from Rife machines can cure cancer» (2022)",
@@ -184334,34 +186564,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Qué se sabe de él",
-     "nivel": "hecho",
-     "texto": "Nació en 1888 y murió el 5 de agosto de 1971, a los 83 años. Hay poca información fiable publicada sobre su vida. En los años treinta construyó microscopios compuestos, algunos con polarizadores, y filmó microbios a cámara rápida."
+     "titulo": "Quién fue",
+     "cuando": "1888 – años treinta",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Royal Raymond Rife nació el 16 de mayo de 1888 y murió el 5 de agosto de 1971, a los 83 años. Fue un inventor estadounidense y uno de los primeros cultivadores de la cinemicrografía de alta ampliación y cámara rápida. Se ha publicado poca información fiable sobre su vida y su trabajo.\n\nEn los años treinta construyó varios microscopios ópticos compuestos y, con una cámara de cine, filmó microbios a cámara rápida. Algunos de sus microscopios incluían polarizadores. Afirmaba ampliaciones de 17.000 aumentos o más, consideradas imposibles en su época."
+      }
+     ]
     },
     {
-     "titulo": "Los microscopios",
-     "nivel": "hecho",
-     "texto": "Afirmaba ampliaciones de 17.000 aumentos o más, consideradas imposibles para su época. Un informe del Instituto Smithsonian (el anual de 1944) describió uno de ellos y recogió que varios médicos habían quedado impresionados por la nitidez y los aumentos de otro. Según él y otros que los examinaron, al iluminar cada microbio con una longitud de onda concreta emitía un color propio, sin necesidad de teñirlo. Algunas de sus observaciones contradicen lo que hoy se sabe: que la bacteria del tifus pasaba a una forma mucho menor, o que en casi todos los tumores había un microbio de varias formas."
+     "titulo": "Lo que mostraban sus microscopios",
+     "cuando": "años treinta – 1944",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Un informe del Instituto Smithsonian (su anuario de 1944) describió uno de aquellos microscopios como equipado para iluminación transmitida y monocromática de haz oscuro, polarizada y de rendija ultra, además de con un dispositivo especial para cristalografía. Añadía que varios médicos habían asistido a una demostración de otro de los microscopios y habían quedado impresionados por su nitidez y su alto aumento.\n\nSegún Rife y otros científicos que examinaron los aparatos, al iluminar un microbio con una longitud de onda concreta de luz polarizada monocromática, distinta para cada tipo, el microbio —y solo él— emitía un color propio: turquesa para la bacteria de la fiebre tifoidea, rojo rubí para Mycobacterium leprae. Eso hacía las veces de tinción y permitía ver organismos difíciles de distinguir.\n\nAlgunas de sus observaciones contradicen lo que hoy se sabe: decía que la bacteria de la fiebre tifoidea se transformaba en una forma mucho menor y que casi todos los tumores cancerosos contenían un microbio con al menos cinco formas, una indistinguible de E. coli y otra semejante a un hongo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que Rife fue un autodidacta que en 1933 construyó un microscopio de cerca de seis mil piezas, con un aumento de entre 5.000 y 30.000 veces, y que vinculó el llamado «bacilo BX» con el cáncer."
+      }
+     ]
     },
     {
-     "titulo": "El «rayo»",
-     "nivel": "hecho",
-     "texto": "Aseguraba haber medido para cada microbio una «frecuencia mortal» y poder destruirlo con ondas de radio. En 1938 un diario de San Diego recogió que no llegaba a decir que curara el cáncer. Sus resultados fueron rechazados por las sociedades médicas y oncológicas estadounidenses. Él lo atribuyó a una conspiración de la medicina organizada y murió sin dinero."
+     "titulo": "El «rayo» y el rechazo de la medicina",
+     "cuando": "1931 – 1971",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Rife aseguraba haber documentado una «tasa oscilatoria mortal» para distintos organismos patógenos y poder destruirlos haciéndolos vibrar con ondas de radio de esa frecuencia concreta mediante un aparato que llamó «beam ray». En 1938 el San Diego Evening Tribune recogió que no llegaba a afirmar que curara el cáncer, aunque sí que podía «devitalizar organismos patógenos» en tejido vivo «con ciertas excepciones». Ya en 1931 había advertido contra los «falsificadores médicos» que prometían curar con «vibraciones» eléctricas y había dicho que su trabajo no respaldaba esas afirmaciones.\n\nSus conclusiones fueron rechazadas por la Asociación Médica Estadounidense (AMA), la Sociedad Estadounidense contra el Cáncer (ACS) y la ciencia predominante. Él atribuyó ese rechazo a una conspiración de la «medicina organizada» —la AMA, el Departamento de Salud Pública y otros— que habría «lavado el cerebro» e intimidado a sus colegas. Su esquela en el Daily Californian lo recordó muerto a los 83 años, sin dinero y amargado porque sus aparatos no lograron aceptación científica."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se cuenta también que se celebró en 1931 un banquete que proclamaba el final de las enfermedades. Se añade que una ofensiva de la «mafia» —con sustracciones, fuego en el laboratorio y ruina por sentencias judiciales— habría condenado sus hallazgos al olvido. Otra versión afirma que creó la Beam Ray Machine, un aparato que debía acabar con cada microbio haciéndolo resonar a la frecuencia que le atribuía."
+      }
+     ]
     },
     {
-     "titulo": "Los aparatos y el dinero",
-     "nivel": "hecho",
-     "texto": "El libro de Barry Lynes de 1987, «The Cancer Cure That Worked», revivió el interés; la Sociedad Estadounidense contra el Cáncer lo describe como un relato de estilo conspirativo imposible de verificar. Después se vendieron muchos «aparatos Rife». Un análisis de la revista Electronics Australia halló que uno típico, de 105 dólares australianos, era un circuito de pila de 9 voltios y poco más; otros se ofrecían entre 1.500 y 34.000. En EE. UU. ha habido condenas por fraude sanitario (1996, 2009) y se han atribuido muertes a abandonar el tratamiento para usarlos. Cancer Research UK sostiene que no hay prueba fiable de que sirvan contra el cáncer."
+     "titulo": "El libro que reavivó el negocio",
+     "cuando": "1987 – 1994",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1987 Barry Lynes publicó «The Cancer Cure That Worked», que sostenía que Rife había curado el cáncer y que una conspiración encabezada por la AMA lo había silenciado. La Sociedad Estadounidense contra el Cáncer considera esas tesis inverosímiles y describe el libro como propio de un teórico de la conspiración: cita nombres, fechas, hechos y lugares que dan apariencia de autenticidad a una mezcla de documentos históricos y especulaciones demasiado compleja para verificarla.\n\nTras el libro se vendieron muchos aparatos con el nombre de Rife como cura de enfermedades diversas, como el cáncer y el sida. Unos usaban ondas de radio; otros, corrientes eléctricas pulsadas o campos electromagnéticos pulsados. El análisis de la revista Electronics Australia encontró que uno típico costaba 105 dólares australianos y era un circuito rudimentario que producía una corriente pulsada muy pequeña a una frecuencia fija de unos 40 kHz: una pila de nueve voltios, cableado, un interruptor, un chip temporizador 555 y dos trozos de tubo de cobre como electrodos. Su diseño se parecía más al «zapper» de Hulda Clark que a los aparatos originales de Rife. La revista lo llamó «la punta de un enorme iceberg»: había aparatos más elaborados entre 1.500 y 34.000 dólares australianos.\n\nEn 1994 la revista de la ACS «CA: A Cancer Journal for Clinicians» publicó un artículo crítico con estos métodos y denunció que las máquinas Rife se vendían con esquemas de comercialización multinivel en pirámide. Un argumento clave de la venta era la idea, lanzada por el propio Rife, de que una conspiración impedía conocer la cura del cáncer."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Nacho López Cabanas, montó en 1933 un microscopio de unas seis mil piezas que ampliaba entre 5.000 y 30.000 veces, asoció el «bacilo BX» al cáncer, desarrolló la Beam Ray Machine y una campaña de la «mafia» (robos, incendio, quiebras) enterró sus inventos."
+     "titulo": "Condenas por fraude y advertencias sanitarias",
+     "cuando": "1996 – 2022",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Estados Unidos ha habido varias condenas por fraude sanitario. En un caso de 1996, los vendedores de un «aparato Rife» que decían curar numerosas enfermedades, entre ellas el cáncer y el sida, fueron condenados por fraude sanitario; el juez dijo que se dirigían a las personas más vulnerables, como los enfermos terminales, con falsas esperanzas. En algunos casos, enfermos de cáncer que dejaron la quimioterapia y usaron estos aparatos murieron. El matrimonio de Washington Donald y Sharon Brandt, que regentaba una clínica clandestina en su casa de Mount Vernon basada en los inventos de Rife, fue condenado a una breve pena de cárcel. En 2002 John Bryon Krueger, que dirigía la Royal Rife Research Society, fue condenado a doce años de prisión por su papel en un asesinato, además de a treinta meses simultáneos por vender aparatos Rife ilegalmente. En 2009 un tribunal estadounidense condenó a James Folsom por 26 delitos graves por vender aparatos Rife con los nombres NatureTronics, AstroPulse, BioSolutions, Energy Wellness y Global Wellness.\n\nLos aparatos Rife se clasifican dentro de las radiónicas, consideradas pseudomedicina. No están registrados por la Administración de Alimentos y Medicamentos (FDA) y se han relacionado con muertes de enfermos de cáncer; en Australia se ha culpado a las máquinas de la muerte de pacientes que habrían podido curarse con terapia convencional. En 2006 más de 300 personas asistieron en Seattle a la Conferencia Internacional de Salud Rife, donde se vendieron decenas de aparatos no registrados.\n\nCancer Research UK afirma que no hay pruebas fiables de que la máquina Rife funcione como cura del cáncer y que tampoco hay pruebas de que no haga daño. En 2000 el Sydney Morning Herald advirtió de que enfermos de cáncer habían muerto tras confiar en un aparato con componentes eléctricos de unos 15 dólares; decía que los científicos predominantes los condenaban por inútiles y que estaban prohibidos en al menos dos estados estadounidenses. Ninguna organización oncológica respalda las máquinas de Rife como tratamiento del cáncer."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Que hubo microscopios propios y que algunos observadores los elogiaron consta. En lo leído no aparecen réplicas que confirmen las ampliaciones ni la destrucción selectiva por frecuencia, ni pruebas de los robos o el incendio. No se han leído el informe Smithsonian original ni el libro de Lynes."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que Rife fabricó microscopios propios y que algunos médicos quedaron impresionados por ellos consta en el informe del Smithsonian recogido por Wikipedia. En cambio, lo leído hoy no ofrece réplicas independientes que confirmen sus ampliaciones ni la destrucción selectiva de microbios por resonancia; tampoco hay prueba del banquete de 1931, del «bacilo BX», de robos, del incendio del laboratorio o de las quiebras judiciales. De hecho, la reseña de 1931 recoge que Rife se distanciaba de quienes prometían curas por vibraciones eléctricas. No se han consultado el informe original del Instituto Smithsonian ni el libro de Barry Lynes."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -185637,12 +187904,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: R. A. Schwaller de Lubicz",
       "url": "https://en.wikipedia.org/wiki/R._A._Schwaller_de_Lubicz",
-      "consultado": "2026-11-15"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "National Library of Israel: Schwaller de Lubicz, R. A. (1887-1961)",
       "url": "https://www.nli.org.il/en/authorities/987007528258805171",
       "consultado": "2026-11-15"
+     },
+     {
+      "titulo": "Wikipedia (es): René Adolphe Schwaller de Lubicz",
+      "url": "https://es.wikipedia.org/wiki/René_Adolphe_Schwaller_de_Lubicz",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -185658,6 +187930,81 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Orígenes: química, alquimia y París",
+     "cuando": "1887 – 1919",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "René Adolphe Schwaller nació el 30 de diciembre de 1887 en Alsacia-Lorena y murió el 7 de diciembre de 1961. A los dieciocho años dejó la casa familiar, tras completar un aprendizaje de química farmacéutica con su padre, y se trasladó a París para estudiar química y física modernas. Desarrolló un interés por la alquimia: leyó a Paracelso y a Ramon Llull. También estudió pintura con Henri Matisse y se acercó a la teosofía y a la sinarquía de Saint-Yves d'Alveydre.\n\nEn 1919 el escritor, místico y diplomático lituano Oscar Vladislas de Lubicz Milosz le concedió el título «de Lubicz». Escribió también bajo el nombre místico Aor, que presentaba como luz de la mente superior."
+      }
+     ]
+    },
+    {
+     "titulo": "Los Veilleurs: ocultismo y política",
+     "cuando": "1919 – 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1919 fundó, con otros miembros de la Sociedad Teosófica, el grupo esotérico de derechas Affranchis, que publicó una revista mensual de arte y filosofía, L'Affranchi, y que presidía René Bruyez. El 23 de julio de 1919 el grupo se disolvió y lo sustituyó Les Veilleurs («los Vigilantes»), una organización de renovación espiritual y social dentro de una filosofía política mística. Su uniforme —camisa oscura, botas altas y pantalón de montar— se parecía al de las SA alemanas. El historiador Pierre Mariel sostiene que el joven Rudolf Hess perteneció a ella.\n\nLes Veilleurs difundieron un manifiesto en diciembre de 1919 y cartas llamadas «Apelaciones». La firmada por Aor iba dirigida «A los judíos» y les aconsejaba «volver a casa». El primer número de su revista, Veilleur, incluyó un artículo antisemita anónimo que ya había aparecido en una revista masónica de 1898. El artista André Vanden Broeck, su biógrafo, lo describió como antisemita. Joscelyn Godwin escribió que no fue lo bastante vengativo para persistir en el camino de Hess y Hitler, ni lo bastante humano para lamentar su contribución a las corrientes de su tiempo.\n\nSu biógrafo Érik Sablé rechaza las supuestas conexiones nazis como fingidas, infundadas y sin fundamento."
+      }
+     ]
+    },
+    {
+     "titulo": "Suhalia: laboratorio, arte y tarot",
+     "cuando": "1920 – 1927",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En los años veinte, con su esposa Isha, fundó en Suiza la Station Scientifique Suhalia, un centro que reunía laboratorios de física, química, microfotografía y fabricación de tinturas homeopáticas, observatorio astronómico, taller mecánico, carpintería, herrería, imprenta, tejeduría, alfombras, vidrio y un teatro. Allí publicó en 1926 L'Appel du Feu, donde su inspiración se encarna en la figura de Aor, y empezó a elaborar su filosofía de la evolución de la conciencia.\n\nEntre 1926 y 1927 creó un tarot egipcio de veinticinco cartas, al principio en blanco y negro, en parte copiado y en parte inspirado por pinturas de dioses egipcios. Colaboraron el pintor y músico italiano Elmiro Celli y Lucie Lamy, hija de Isha. No se descarta que Isha participara activamente en el diseño."
+      }
+     ]
+    },
+    {
+     "titulo": "Egipto: el templo de Luxor y la geometría sagrada",
+     "cuando": "años veinte – 1949",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Schwaller de Lubicz vivió doce años en Egipto, según las dos versiones de Wikipedia, y estudió en detalle los templos de Tebas. Junto al egiptólogo francés Alexandre Varille desarrolló una lectura simbolista del Egipto antiguo: sostenía que los templos se usaban para iniciaciones místicas y que su diseño expresaba una cosmovisión que unía religión, filosofía, arte y ciencia. Creía que los egipcios conocían la precesión axial y relacionaba las eras astrológicas de Géminis, Tauro y Aries con el dualismo, el toro Apis y el dios Amón.\n\nAfirmaba que la forma humana era la base de la arquitectura egipcia: equiparaba partes de los templos con partes del cuerpo, y su obra en tres volúmenes sobre el templo del hombre incluye un dibujo que compara el plano del templo de Luxor con un esqueleto humano. Pensaba que la civilización egipcia era mucho más antigua de lo que admite la cronología convencional. La ficha añade que su obra principal popularizó la idea de la geometría sagrada en el Egipto antiguo y que El templo del hombre interpreta la arquitectura egipcia en clave simbólica."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que catorce años en Luxor le habrían servido para tender un puente entre la tradición hermética y el Egipto faraónico mediante la tetrakis; además, lo considera más riguroso que Evola."
+      }
+     ]
+    },
+    {
+     "titulo": "Los últimos libros y la muerte",
+     "cuando": "1949 – 1963",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1949 publicó en El Cairo Le Temple dans l'homme; en 1951, Du symbole et de la symbolique; en 1957, Le Temple de l'homme, y en 1960, Propos sur ésotérisme et symbole. En 1961 vio la luz Le Roi de la Théocratie Pharaonique. Murió el 7 de diciembre de 1961. Su esposa Isha presentó en 1963 Le Miracle Égyptien, y en 1982 se publicaron sus estudios sobre los templos de Karnak.\n\nLa Wikipedia española registra ediciones castellanas de El templo en el hombre (Edaf, 2007), El milagro egipcio (Atalanta, 2023) y Esoterismo y simbolismo (Obelisco, 1981)."
+      }
+     ]
+    },
+    {
+     "titulo": "La acogida: egiptología oficial y alternativa",
+     "cuando": "1949 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La egiptología académica ignoró en general sus afirmaciones o las recibió con hostilidad. El egiptólogo Erik Hornung reconocía que su estudio del templo de Luxor contiene información útil para quien lo investigue hoy. Schwaller de Lubicz es una figura influyente en la llamada «egiptología alternativa»: muchos seguidores del Cuarto Camino de Gurdjieff encuentran paralelismos con sus escritos, y autores como John Anthony West, que defendió una gran antigüedad de la Esfinge de Guiza, y Naomi Ozaniec se inspiraron en él.\n\nLynn Picknett y Clive Prince sostienen que sus ideas estaban condicionadas por creencias previas, como la sinarquía y la teosofía. La Wikipedia inglesa añade que su figura ha inspirado teorías sobre el antiguo Egipto que desafían las conclusiones de la egiptología convencional."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las dos versiones de Wikipedia dicen que vivió doce años en Egipto y no mencionan la tetrakis, los catorce años ni la comparación con Evola. Ninguna fuente leída permite confirmar esos extremos de la lectura que lo ensalza.\n\nNo se ha leído una fuente que precise cuándo empezó su estancia en Egipto ni qué formación egiptológica reglada tuvo. Tampoco se ha aclarado el alcance de su relación con Rudolf Hess, que la Wikipedia atribuye al historiador Pierre Mariel.\n\nLa egiptología académica rechaza sus tesis simbolistas, pero no se ha leído una crítica detallada que mida qué parte de su observación del templo de Luxor se acepta como documentación útil."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -186991,12 +189338,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Stephen Samuel Wise",
       "url": "https://es.wikipedia.org/wiki/Stephen_Samuel_Wise",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Stephen Samuel Wise",
       "url": "https://en.wikipedia.org/wiki/Stephen_Samuel_Wise",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Anti-Defamation League",
+      "url": "https://en.wikipedia.org/wiki/Anti-Defamation_League",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -187010,34 +189362,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en Budapest en 1874 y llegado a Nueva York de niño, rabino reformista como su padre y abuelo, doctor por Columbia en 1901, fundó en 1907 la Sinagoga Libre tras rechazar un púlpito sin libertad de palabra."
+     "titulo": "Raíces, formación y primeros púlpitos",
+     "cuando": "1874 – 1907",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Stephen Samuel Wise nació el 17 de marzo de 1874 en Budapest, entonces Imperio austrohúngaro, hijo y nieto de rabinos. Su abuelo paterno, Joseph Hirsch Weiss, era rabino de Erlau (la actual Eger) y un erudito haredí muy conservador. Su padre, Aaron Wise, se había doctorado y ordenado en Europa y llegó a ser rabino jefe de la Congregación Rodeph Sholom de Nueva York, pasando de la ortodoxia al judaísmo reformista. Su abuelo materno, Móric Fischer de Farkasházy, había creado la empresa de porcelana de Herend; cuando el padre intentó sindicar la empresa, el abuelo dio a la familia billetes de ida a Nueva York. La familia emigró a Estados Unidos cuando Stephen era niño.\n\nEstudió en escuelas públicas, en el College of the City of New York y en Columbia College (licenciatura en 1892, cum laude), y se doctoró en la Universidad de Columbia: la voz inglesa da 1902 y la española y la ficha, 1901. Completó su formación rabínica y lo ordenó rabino Adolph Jellinek, de Viena, en 1893. Ese año fue rabino auxiliar y luego titular de la Congregación B'nai Jeshurun de Manhattan; en 1900 pasó a la Congregación Beth Israel de Portland (Oregón). En 1906 rompió con el judaísmo reformista establecido por la cuestión de la libertad del púlpito y en 1907 fundó la Sinagoga Libre, origen del movimiento de sinagogas libres."
+      }
+     ]
     },
     {
-     "titulo": "Activismo y poder",
-     "nivel": "hecho",
-     "texto": "Líder sionista, participó en la fundación de la NAACP, fue figura del Partido Demócrata y cercano a Roosevelt; ayudó a que el gobierno apoyara la Declaración Balfour y creó en 1922 un seminario rabínico."
+     "titulo": "Un sionista dentro del judaísmo reformista",
+     "cuando": "1897 – 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Wise fue un partidario temprano del sionismo político, algo atípico en el judaísmo reformista, que había sido no sionista desde que adoptó la Plataforma de Pittsburgh en 1885. En 1897 fundó la Federación Neoyorquina de Sociedades Sionistas, que llevó a la formación de la Federación de Sionistas Americanos (FAZ), antecedente de la Organización Sionista de América. En el Segundo Congreso Sionista (Basilea, 1898) fue delegado y secretario para el idioma inglés, y fue secretario honorario de la FAZ en estrecha colaboración con Theodor Herzl hasta la muerte de este en 1904.\n\nEn 1915 fue uno de los miembros fundadores del Comité Americano sobre las Atrocidades Armenias, que llegó a ser Near East Relief; la historiadora Claire Mouradian destaca su preocupación constante, a lo largo de treinta años, por dar a conocer la suerte de los armenios. En 1917 participó, junto a Louis Brandeis, Felix Frankfurter y otros, en el esfuerzo por convencer al presidente Woodrow Wilson de que aprobara la Declaración Balfour. En 1918 se reunió en el Independence Hall de Filadelfia el primer Congreso Judío Americano, culminación de un proyecto de organización sionista elegida democráticamente para representar a los judíos como grupo y no como individuos."
+      }
+     ]
     },
     {
-     "titulo": "El Holocausto",
-     "nivel": "hecho",
-     "texto": "El telegrama de Riegner (agosto de 1942) avisaba del plan de exterminio; el Departamento de Estado tardó meses en confirmarlo y Wise lo hizo público el 24 de noviembre. Se le criticó haber sido demasiado cauto y próximo al gobierno."
+     "titulo": "Instituciones, política y boicot nazi",
+     "cuando": "1922 – 1936",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1922 fundó el Instituto Judío de Religión, un centro neoyorquino para formar rabinos reformistas que se fusionó con el Hebrew Union College en 1950, un año después de su muerte. Ese mismo año fue uno de los fideicomisarios fundadores de Palestine Endowment Funds, Inc., junto con Julian Mack. En 1925 presidió Keren Hayesod mientras seguía trabajando para acercar el movimiento reformista al sionismo. Antes había sido secretario de la FAZ y, cuando esta se transformó en la Organización Sionista de América, ocupó en ella la presidencia y la vicepresidencia.\n\nFue delegado de Nueva York en la Convención Nacional Demócrata de 1924 y pronunció la oración de apertura de la sexta sesión, el 28 de junio; en 1928 apoyó activamente al candidato demócrata Al Smith. Fue amigo íntimo de Franklin D. Roosevelt, que le pedía consejo sobre la comunidad judía, y antes había servido de enlace con Wilson.\n\nCon la subida de Hitler al poder, Wise sostuvo que la opinión pública debía movilizarse contra los nazis y usó su influencia ante Roosevelt. En 1933, como presidente honorario del Congreso Judío Americano, encabezó los esfuerzos por un boicot judío a Alemania y declaró que ya no era hora de prudencia y cautela, sino de protestar. Instó a Washington a protestar ante Berlín; el secretario de Estado Cordell Hull emitió una declaración tibia que lamentaba los incidentes. En agosto de 1936, junto con Leo Motzkin y Nahum Goldmann, impulsó la creación del Congreso Judío Mundial para tener un organismo representativo más amplio frente al nazismo. Wise fue su presidente fundador hasta su muerte en 1949 y lo sucedió su amigo Nahum Goldmann."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "En 1922 fue uno de los fideicomisarios fundadores de Palestine Endowment Funds."
+     "titulo": "El telegrama de Riegner",
+     "cuando": "1942",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 8 de agosto de 1942, Gerhart M. Riegner, representante del Congreso Judío Mundial en Ginebra, envió a contactos diplomáticos británicos y estadounidenses el cable conocido como telegrama de Riegner. Avisaba de que en el cuartel general de Hitler se había discutido un plan para exterminar de una vez a los judíos de los países ocupados o controlados por Alemania, calculados entre tres millones y medio y cuatro millones, después de deportarlos y concentrarlos en el este. Riegner pidió que Wise conociera el contenido, pero el Departamento de Estado no se lo transmitió; Wise se enteró por otro cable directo de Riegner del 29 de agosto.\n\nWise pasó la advertencia a sus contactos del Gobierno y, según su política habitual, se abstuvo de hablar en público mientras el Departamento de Estado no lo verificara. Casi cuatro meses después, el subsecretario de Estado Sumner Welles le confirmó que la información era correcta. El 24 de noviembre de 1942 Wise celebró una conferencia de prensa en Washington y anunció que los nazis tenían un plan para exterminar a todos los judíos de Europa y que ya habían sido asesinados dos millones."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano dice que fundó la ADL en 1953 con la B'nai B'rith y que esta financiaba grupos antisemitas para vigilarlos."
+     "titulo": "Críticas, muerte y la acusación sobre la ADL",
+     "cuando": "1942 – 1953",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Wise fue criticado por judíos ortodoxos y conservadores, que lo veían demasiado cercano al Gobierno y demasiado cauteloso al aceptar y difundir los primeros informes del Holocausto. El estudioso del Holocausto David Kranzler escribió en 2002 que Wise protegía a su amigo Roosevelt a cualquier precio y que no reconoció a tiempo la amenaza para los judíos europeos; también lo acusó de obstaculizar los proyectos de rescate que no controlaba. El guionista Ben Hecht y el grupo Bergson, rivales de Wise por la influencia en la política estadounidense, chocaron con él por sus métodos, y el historiador Saul Friedländer dijo que Wise impidió el envío de paquetes de comida de judíos estadounidenses a la Polonia ocupada por miedo a que los Aliados lo interpretaran como ayuda al enemigo. Wise murió en Nueva York el 19 de abril de 1949, a los 75 años, y está enterrado en un mausoleo sin inscripción del cementerio Westchester Hills, en Hastings-on-Hudson."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Liga Antidifamación (ADL), según la voz inglesa que la trata, fue fundada a finales de septiembre de 1913 por la Orden Independiente B'nai B'rith, tras la condena de Leo Frank, y tuvo como primer dirigente a Sigmund Livingston; en 2009 se hizo independiente de B'nai B'rith. En los años treinta coordinó con el Comité Judío Americano la vigilancia de la German-American Bund y de sus aliados pronazis, y en muchos casos organizaciones comunitarias de defensa pagaron informantes para infiltrarse en esos grupos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una interpretación afirma que la ADL fue fundada en 1953 por B'nai B'rith y el rabino Wise, y que financiaba grupos antisemitas para tenerlos vigilados."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La ADL es de 1913 y Wise murió en 1949, así que la fecha no encaja; la financiación de grupos antisemitas no aparece en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La afirmación sobre la ADL no encaja con lo leído: la fundación documentada es de 1913, su primer dirigente fue Livingston y Wise murió en 1949. No aparece que Wise la fundara ni que financiara grupos antisemitas; lo que sí consta es la vigilancia de grupos pronazis en los años treinta, con informantes pagados por organizaciones comunitarias. No se ha comprobado de dónde procede la acusación.\n\nQueda por resolver la discrepancia sobre el año de su doctorado en Columbia: 1901 en la voz española y en la ficha, 1902 en la inglesa. Las voces leídas no dan cifras de los fondos que manejó el Congreso Judío Mundial ni del dinero que pasó por las instituciones que presidió."
+      }
+     ]
     }
    ],
    "naturaleza": "logias",
@@ -188204,7 +190593,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Thomas H. McKittrick",
       "url": "https://en.wikipedia.org/wiki/Thomas_H._McKittrick",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Bank for International Settlements",
+      "url": "https://en.wikipedia.org/wiki/Bank_for_International_Settlements",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -188218,24 +190612,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Banquero estadounidense (San Luis, 1889 – 1970), graduado en Harvard en 1911."
+     "titulo": "Quién fue: de San Luis a Ginebra",
+     "cuando": "1889 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Thomas Harrington McKittrick nació en San Luis (Misuri) en 1889. Se graduó en Harvard en 1911. En 1916 entró en el National City Bank, que lo destinó a ayudar a abrir una sucursal en Ginebra (Suiza); durante la Primera Guerra Mundial sirvió en la Fuerza Expedicionaria Estadounidense. En los años de entreguerras fue banquero en Lee, Higginson & Co."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Entró en 1916 en el National City Bank para abrir oficina en Ginebra, combatió en la Primera Guerra Mundial y trabajó en Lee, Higginson. Presidió el Banco de Pagos Internacionales durante la guerra; su relación estrecha con el Tercer Reich es polémica. El banco recibió del Reichsbank, como intereses, oro que después se demostró saqueado a los bancos centrales belga y neerlandés. Amigo de familia de Allen Dulles. En 1941 negó que el banco sirviera para eludir los controles contra el Eje. De 1946 a 1954 trabajó en el Chase National Bank."
+     "titulo": "El Banco de Pagos Internacionales",
+     "cuando": "1930 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Banco de Pagos Internacionales (BPI) es una institución financiera internacional propiedad de los bancos centrales de sus miembros, con sede en Basilea (Suiza). Se creó en 1930, es la institución financiera internacional más antigua y su propósito inicial era supervisar el pago de las reparaciones de la Primera Guerra Mundial. Su estatuto mezclaba rasgos de sociedad privada y de organización internacional pública: era una sociedad de responsabilidad limitada regida por el derecho suizo, pero gozaba de personalidad jurídica internacional, exenciones fiscales y de supervisión bancaria e inmunidad de sus fondos frente a expropiaciones o restricciones; los derechos de voto en la junta general correspondían exclusivamente a los bancos centrales.\n\nLas reparaciones se suspendieron primero en 1931 y cesaron en 1932; el banco se centró entonces en la cooperación entre bancos centrales. En marzo de 1939, tras la anexión alemana de Checoslovaquia, el BPI transfirió 23 toneladas de oro que custodiaba por cuenta checoslovaca al Reichsbank alemán; la operación, autorizada por el Banco de Inglaterra y el Banco de Francia, ha sido considerada su actuación más controvertida."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra lo señala como el presidente estadounidense del banco durante la guerra."
+     "titulo": "Presidente durante la Segunda Guerra Mundial",
+     "cuando": "enero de 1940 – 1946",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "McKittrick fue presidente del BPI desde enero de 1940, bajo la presidencia del consejo de Otto Niemeyer y Ernst Weber. El banco declaró su neutralidad en la Segunda Guerra Mundial y, desde septiembre de 1939, la junta directiva había decidido no reunirse mientras durara el conflicto y mantener una postura neutral en sus negocios. Las asambleas generales anuales siguieron celebrándose con voto por delegación de los bancos accionistas. Debido a las hostilidades en Francia, a pocos kilómetros de la sede de Basilea, McKittrick fue el único miembro de la asamblea que asistió a la reunión anual de mayo de 1940. Fue reelegido presidente en 1942."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura señala que un estadounidense, McKittrick, estuvo al frente del BPI mientras se libraba la guerra; en la transcripción que lo menciona su apellido aparece como «McIntyre»."
+      }
+     ]
+    },
+    {
+     "titulo": "El dinero de la guerra: oro del Reichsbank",
+     "cuando": "1940 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El volumen de negocio del BPI se hundió durante la guerra: en 1943 era un 95 % menor que antes del conflicto. Los intereses que pagaba el Reichsbank constituyeron la mayor parte de sus ingresos, hasta el 82 % al final de la guerra. Al principio se pagaban en moneda, pero desde 1940 se pagaron en oro. El Reichsbank lo obtenía en parte de botín nazi, y el oro confiscado a prisioneros o incautado en las victorias resultaba inaceptable como pago al BPI, que quedó bajo creciente sospecha de los gobiernos británico y estadounidense, menos de sus bancos centrales. Según el artículo sobre McKittrick, investigaciones posteriores mostraron que el oro recibido como intereses procedía en parte de reservas saqueadas a los bancos centrales de Bélgica y los Países Bajos.\n\nEn su apogeo, el Reichsbank y los bancos centrales de los países ocupados por los nazis llegaron a controlar el 67,4 % del capital con derecho a voto del BPI; el funcionario del Reichsbank Emil Puhl lo llamó su «única verdadera sucursal extranjera». Entre 1933 y 1945 pasaron por su junta directiva el dirigente nazi Walther Funk, Hermann Schmitz, director de IG Farben, y el barón von Schroeder, dueño del banco J. H. Stein, más tarde condenados por crímenes de guerra o contra la humanidad. Puhl fue el encargado de procesar el oro dental saqueado a víctimas de campos de concentración y fue condenado en el juicio de los Ministerios de Núremberg."
+      }
+     ]
+    },
+    {
+     "titulo": "Acusaciones, Dulles y Bretton Woods",
+     "cuando": "1941 – 1948",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1941 la revista Fortune afirmó que Alemania había tomado el control del BPI comprando acciones a otros accionistas. McKittrick negó que el banco sirviera para eludir los controles de fondos extranjeros que Estados Unidos había impuesto contra las potencias del Eje. Era amigo de familia de Allen Dulles, oficial de inteligencia estadounidense destinado también en Suiza durante la guerra, que más tarde dirigió la Agencia Central de Inteligencia.\n\nEn 1944 la conferencia de Bretton Woods recomendó liquidar el BPI lo antes posible. La propuesta encontró resistencias: la abolición era rechazada por el británico John Maynard Keynes, mientras que otros delegados europeos y estadounidenses, como Harry Dexter White y el secretario del Tesoro Henry Morgenthau Jr., la apoyaban. El banco se libró de la liquidación, en parte por la defensa que hizo de él el gobernador belga Maurice Frère; en abril de 1945 el nuevo presidente de Estados Unidos, Harry S. Truman, puso fin a la implicación estadounidense en el plan, el gobierno británico suspendió la disolución y en 1948 la decisión de liquidarlo se revirtió oficialmente."
+      }
+     ]
+    },
+    {
+     "titulo": "Después del banco",
+     "cuando": "1946 – 1970",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dejó la presidencia del BPI en junio de 1946. De 1946 a 1954 trabajó en el Chase National Bank, donde llegó a vicepresidente sénior y director. En los años cincuenta dirigió una misión de estudio del Banco Internacional de Reconstrucción y Fomento (Banco Mundial) en la India. Murió el 21 de enero de 1970 en Newton (Nueva Jersey), a los 90 años."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El cargo consta. La fuente leída da fechas incoherentes (hasta junio de 1943, con reelección en 1942); la versión oficial dice 1940-1946.\n\nLectura de trabajo de Nexus: oro saqueado y relación con la inteligencia estadounidense en el mismo despacho; merece seguirse."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El cargo de presidente consta en la ficha oficial y en los dos artículos leídos, pero las fechas no coinciden del todo: el artículo sobre McKittrick dice que presidió el banco desde 1940 hasta junio de 1943 y que fue reelegido en 1942; el del BPI da enero de 1940 – junio de 1946, igual que la ficha oficial. El artículo sobre McKittrick escribe «Reichstag» alemán donde el del BPI y la ficha oficial dicen Reichsbank. La transcripción que lo menciona lo llama «McIntyre».\n\nQue fuera amigo de la familia de Allen Dulles está documentado; no se ha leído ninguna fuente que pruebe que esa relación le diera poder o información dentro del banco. La ficha deja una lectura de trabajo sobre el oro saqueado y la inteligencia estadounidense en el mismo despacho: los artículos leídos no establecen ese vínculo."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -191223,35 +193670,141 @@ window.CRONO = {
      {
       "titulo": "Order of the Garter (Wikipedia, resultado de búsqueda)",
       "url": "https://en.wikipedia.org/wiki/Order_of_the_Garter",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Winston Churchill",
       "url": "https://es.wikipedia.org/wiki/Winston_Churchill",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Gallipoli campaign",
+      "url": "https://en.wikipedia.org/wiki/Gallipoli_campaign",
+      "consultado": "2026-12-20"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Político, militar y escritor británico (Blenheim, 1874 – Londres, 1965), descendiente del primer duque de Marlborough; su madre era hija del empresario estadounidense Leonard Jerome."
+     "titulo": "Quién fue: casa, estudios y primeros cargos",
+     "cuando": "1874 – 1911",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Winston Leonard Spencer-Churchill nació el 30 de noviembre de 1874 en el palacio de Blenheim, en Oxfordshire, y murió en Londres el 24 de enero de 1965. Era descendiente directo del primer duque de Marlborough; su padre, Lord Randolph Spencer-Churchill, fue diputado conservador por Woodstock, y su madre, Jennie, era hija del empresario estadounidense Leonard Jerome. La voz española describe a la familia como rica y aristocrática.\n\nEstudió en Harrow y, tras dos intentos fallidos, ingresó en la Academia Militar de Sandhurst en 1893. Fue oficial de caballería en la India, Sudán y la guerra de los bóers, y corresponsal de guerra; escribió libros sobre sus campañas. En 1900 fue elegido diputado conservador y en 1904 pasó al Partido Liberal. Fue presidente de la Junta de Comercio en el Gobierno de Asquith desde 1908 y ministro del Interior desde 1910, con reformas sociales y penitenciarias. El 24 de mayo de 1901 entró en la logia masónica londinense Studholme y llegó pronto a maestro masón, como antes su padre."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Orden de la Jarretera fue fundada por el rey Eduardo III; la fecha tradicional de su fundación es 1348, aunque la voz inglesa recoge también 1344 y otras fechas posibles. Es la orden de caballería más alta del sistema británico de honores. La voz consultada no la relaciona con los templarios."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una interpretación presenta a Churchill como descendiente de la alta nobleza, con miembros de su familia en la Orden de la Jarretera, a la que describe como sucesora de los templarios de Londres. Repasa la genealogía de los Marlborough, los Jerome-Vanderbilt, los Soames y los Spencer y atribuye a empresas, ONG y alianzas familiares con los Freud, los Murdoch o la Fundación Clinton la función de camuflar operaciones."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Militar y corresponsal, diputado casi sin interrupción de 1900 a 1964; pasó de conservador a liberal y volvió. Dirigió como primer lord del Almirantazgo la campaña de Galípoli, un desastre que le costó el cargo (la comisión no lo culpó personalmente). Primer ministro en 1940-45 y 1951-55 y Nobel de Literatura. En 1901 entró en una logia masónica de Londres y llegó a maestro. Se le critica por Dresde, la hambruna de Bengala y su visión imperial y comentarios racistas."
+     "titulo": "Galípoli, la Gran Guerra y el Imperio",
+     "cuando": "1911 – 1922",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En octubre de 1911 fue nombrado primer lord del Almirantazgo. Al estallar la Primera Guerra Mundial dirigió el esfuerzo naval británico. Impulsó el ataque contra Turquía en los Dardanelos: en marzo de 1915 una fuerza anglo-francesa intentó bombardear las defensas turcas y en abril comenzó el asalto de Galípoli con la Fuerza Expedicionaria del Mediterráneo, que incluía el cuerpo de Australia y Nueva Zelanda. La campaña fracasó; según la voz inglesa, tras ocho meses de combates hubo unas 250 000 bajas de cada bando y en enero de 1916 se retiró la fuerza de invasión, con victoria otomana. La voz inglesa añade que Churchill había propuesto el ataque naval basándose en parte en informes erróneos sobre las tropas otomanas.\n\nMuchos diputados, sobre todo conservadores, lo consideraron responsable; en mayo de 1915, al formarse el Gobierno de coalición, la entrada de los conservadores exigió su salida del Almirantazgo y pasó a canciller del Ducado de Lancaster. En noviembre de 1915 dimitió del Gobierno y sirvió en el frente. La comisión sobre los Dardanelos no lo culpó personalmente. En 1917 fue ministro de Municiones; en 1919, secretario de Estado para Guerra y Aire. En Irak, tras los choques con rebeldes kurdos, envió dos escuadrones a la zona y propuso equiparlos con gas mostaza para castigar a los nativos sin herirlos gravemente, según la voz española.\n\nEn febrero de 1921 fue secretario de Estado para las Colonias; participó en las negociaciones del tratado angloirlandés y fue responsable de reducir el coste de la ocupación en Oriente Medio, con la instalación de Fáysal I en Irak y su hermano Abdalá I en Jordania. Viajó a la Palestina del Mandato y, como partidario del sionismo, rechazó una petición árabe para prohibir la inmigración judía, aunque permitió restricciones temporales tras los disturbios de Jaffa de 1921. En noviembre de 1922 perdió su escaño en Dundee."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra lectura responsabiliza a Churchill de haber enviado a morir a unos ciento cincuenta mil soldados británicos en Galípoli (1915); sostiene que en 1920 ordenó reprimir con gas una rebelión de kurdos e iraquíes que dejó unos diez mil muertos, la primera vez que se gaseó a civiles, y que defendió esas armas frente a civiles de tribus llamadas «incivilizadas»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura recuerda que fue secretario de Estado para las Colonias en el Mandato de Palestina, cuando muchos sionistas emigraron gracias a la Declaración Balfour."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Rubén Avilés lo hace responsable de la hambruna de Bengala con unos 5 millones de muertos, de Galípoli, de gasear a civiles en Irak en 1920 y de Dresde, niega que sea suya la frase sobre los vencedores y recorre su genealogía hasta la Orden de la Jarretera."
+     "titulo": "Los años treinta y el liderazgo en la guerra",
+     "cuando": "1924 – 1944",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Volvió al Gobierno como canciller de la Hacienda entre 1924 y 1929; en 1925 restauró el patrón oro en la paridad anterior a la guerra, medida a la que la voz española atribuye deflación y desempleo. Fuera del Gobierno en los años treinta, advirtió contra el rearme alemán y el apaciguamiento. En 1931 se refirió a Gandhi como «un abogado sedicioso del Middle Temple, que ahora se hace pasar por un faquir».\n\nEl 10 de mayo de 1940, tras la invasión alemana de Bélgica, Luxemburgo y los Países Bajos, fue nombrado primer ministro en sustitución de Neville Chamberlain. Formó un gabinete de coalición y asumió él mismo el Ministerio de Defensa. A finales de mayo, con la fuerza expedicionaria británica en retirada en Dunkerque, varios ministros querían explorar una paz negociada; Churchill se impuso con la decisión de seguir luchando. El 13 de mayo había pronunciado en los Comunes su primer discurso como primer ministro, el de «sangre, esfuerzo, lágrimas y sudor». La voz española destaca que sus discursos prepararon al país para una guerra larga."
+      }
+     ]
+    },
+    {
+     "titulo": "Bengala: la hambruna de 1943",
+     "cuando": "1942 – 1944",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En mayo de 1942 los japoneses conquistaron Birmania, lo que redujo las importaciones de arroz birmano. A la guerra se sumaron las condiciones desordenadas en Bengala y Bihar, los monzones, un ciclón que devastó la región en octubre de 1942, inundaciones y enfermedades de los cultivos; el resultado fue la hambruna de Bengala de 1943. La voz española da alrededor de tres millones de fallecidos. Añade que el Gobierno de Churchill había priorizado el reparto de suministros vitales a las fuerzas armadas, que las políticas británicas pudieron contribuir a la hambruna e incluso exacerbarla y que su impacto relativo en la mortandad sigue siendo motivo de controversia.\n\nEn septiembre de 1943, ante los primeros informes, Churchill ordenó enviar de inmediato más de 130 000 toneladas de cereales de Irak y Australia a Bengala, cifra que a finales de año llegó a 200 000 toneladas. En octubre nombró virrey de la India a Lord Wavell y le encargó acabar con la hambruna. En febrero de 1944 telegrafió a Wavell: «Sin duda te ayudaré todo lo que pueda, pero no debes pedir lo imposible»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura culpa a Churchill de la muerte por hambre de unos cinco millones de bengalíes entre 1942 y 1944, porque habría desviado el arroz de Bengala hacia el frente; según ella, los precios se dispararon y murieron entre diez mil y doce mil personas al día."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura añade que ordenó matar a unos dos mil dirigentes de partidos indios después de prohibirlos, le atribuye dos frases despectivas pronunciadas ante el Parlamento y retrata a Gandhi como un masón al servicio de la Corona."
+      }
+     ]
+    },
+    {
+     "titulo": "Dresde y el final de la guerra",
+     "cuando": "1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Durante las noches del 13 al 15 de febrero de 1945, unos 1200 bombarderos británicos y estadounidenses atacaron Dresde, que estaba abarrotada de heridos y de refugiados que huían del frente oriental. Los ataques formaron parte de una campaña de bombardeo de área iniciada por Churchill en enero con la intención de acortar la guerra. Según la voz española, Churchill llegó a lamentar el bombardeo porque los primeros informes apuntaban a un número excesivo de víctimas civiles; una comisión independiente de 2010 confirmó entre 22 700 y 25 000 muertos. El 28 de marzo de 1945 decidió restringir el bombardeo de área y envió un memorando al general Ismay; la misma voz recoge que hay historiadores que ven en ese gesto un intento político de distanciarse de la polémica. El 8 de mayo de 1945 Churchill anunció la victoria sobre Alemania."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Según otra lectura, Churchill ordenó el ataque incendiario contra Dresde, una ciudad llena de civiles y sin interés estratégico, con más de cien mil muertos, cuando la guerra ya estaba casi terminada; de ahí concluye que la versión oficial de la guerra la escribió un «criminal, supremacista y genocida»."
+      }
+     ]
+    },
+    {
+     "titulo": "El Nobel, la frase de los vencedores y los últimos años",
+     "cuando": "1945 – 1965",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En las elecciones generales de julio de 1945 ganó el Partido Laborista de Clement Attlee y Churchill dejó el Gobierno; fue líder de la oposición. En 1946 pronunció el discurso del «telón de acero». Volvió a ser primer ministro entre 1951 y 1955. En 1953 recibió el Premio Nobel de Literatura. Dimitió en 1955 y siguió de diputado hasta las elecciones de 1964. Murió en Londres el 24 de enero de 1965 y recibió un funeral de Estado."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La ficha oficial señala que la frase «la historia la escriben los vencedores» no es suya y que su origen es incierto. Lo que Churchill dijo en la Cámara de los Comunes el 23 de enero de 1948 fue que convenía dejar el pasado a la historia, sobre todo porque él pensaba escribirla; no lo dijo al recibir el Nobel."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una interpretación sostiene que la sentencia según la cual la historia la escriben los vencedores procede de George Orwell, que la habría dejado tras la Guerra Civil española, y que más tarde se colgó a Churchill cuando recibió el Nobel de Literatura en 1953; lo que este dijo en esa ocasión habría sido otra frase, acerca de que sería él quien escribiera la historia."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo leído: la hambruna combina la pérdida del arroz birmano, un ciclón y la guerra, con críticas a su lentitud agravadas por las notas de Amery; Dresde, atacada por unos 1.200 bombarderos y llena de refugiados, formaba parte de una campaña que él impulsó y que luego lamentó.\n\nLas cifras del autor y el uso de gas en Irak no se han comprobado; hay fichas propias para esos hechos."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La atribución de la frase sobre los vencedores es dudosa: la ficha oficial dice que no consta como suya y que su origen es incierto, y la parte que la hace proceder de George Orwell tras la Guerra Civil española no se ha comprobado. No hay prueba de que la pronunciara al recibir el Nobel en 1953; la frase que se le atribuye en ese contexto no coincide con lo que dijo en los Comunes en 1948."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Otras dos frases atribuidas son dudosas. La que llama a los indios una raza inferior que se reproduce como conejos y tendrá que pagar las consecuencias se recogió de oídas en el diario de Amery (septiembre de 1942 y Consejo de Guerra de 1943) y se discute si fue una broma. La que pregunta, ante tanta muerte, cómo es que Gandhi no ha muerto ya solo consta en el diario del virrey Wavell (4 y 5 de julio de 1944), que cuenta un telegrama que no se ha localizado; hay historiadores que la niegan tal como se cita."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La frase sobre usar armas químicas contra civiles de tribus «incivilizadas» aparece citada con frecuencia en una nota de Churchill de 1919–1920, pero no se ha consultado el original y se discute si hablaba de gases lacrimógenos no letales. La voz española recoge su propuesta de gas mostaza en Irak; el alcance real de esa medida no está establecido."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Tampoco tienen respaldo en lo leído las cifras de cinco millones de muertos en Bengala, 150 000 británicos muertos en Galípoli, 10 000 muertos por gas en Irak o más de 100 000 muertos en Dresde; la ficha oficial considera más matizada la versión académica de Bengala, Galípoli, Irak y Dresde. No consta que ordenara matar a 2000 dirigentes indios: lo documentado es el encarcelamiento de casi toda la cúpula del Congreso en 1942. Tampoco consta que Gandhi fuera masón."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Sobre la familia, la ficha oficial dice que las acusaciones contra ONG y personas vivas no tienen respaldo en las fuentes consultadas; solo se recogen como afirmación de quien las sostiene. La voz inglesa de la Orden de la Jarretera la describe como orden de caballería fundada por Eduardo III, con 1348 como año tradicional, y no la vincula con los templarios; la ascendencia aristocrática, en cambio, sí está documentada."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -196223,12 +198776,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Nikola Tesla",
       "url": "https://en.wikipedia.org/wiki/Nikola_Tesla",
-      "consultado": "2026-11-15"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Cornell LII: Marconi Wireless Telegraph Co. of America v. United States, 320 U.S. 1 (1943)",
       "url": "https://www.law.cornell.edu/supremecourt/text/320/1",
-      "consultado": "2026-11-15"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Longitudinal wave",
+      "url": "https://en.wikipedia.org/wiki/Longitudinal_wave",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -196247,6 +198805,91 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Antecedentes: Maxwell, Hertz y la alta frecuencia",
+     "cuando": "1865 – 1899",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las ecuaciones de Maxwell predicen ondas electromagnéticas que, en el vacío, son estrictamente transversales: los campos eléctrico y magnético oscilan perpendiculares a la dirección de propagación. Los intentos de generalizar esas ecuaciones llevaron a Heaviside a concluir que no hay ondas electromagnéticas longitudinales en el espacio libre ni en medios homogéneos; la física actual mantiene esa conclusión.\n\nHeinrich Hertz demostró la existencia de la radiación electromagnética con experimentos entre 1886 y 1888. Nikola Tesla (1856–1943), ingeniero e inventor serbio-estadounidense, conoció esos trabajos en 1889 y los repitió y amplió. Su motor de inducción de corriente alterna, patentado en 1888 y licenciado por Westinghouse, le dio dinero y prestigio. Después experimentó con corrientes de alta frecuencia y alto voltaje: en 1891 patentó la bobina de Tesla, un transformador resonante de aire. En 1899 instaló una estación de experimentos en Colorado Springs.\n\nTesla sostuvo ideas propias frente a la física de su tiempo: creía que los rayos X eran ondas longitudinales y descartó las ondas de radio para sus planes de energía por suponer que viajarían en línea recta y se perderían en el espacio."
+      }
+     ]
+    },
+    {
+     "titulo": "La electricidad longitudinal: tesis y física",
+     "cuando": "1892 – 1905",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las ondas longitudinales son, en mecánica, aquellas en que el medio oscila en la misma dirección en que avanza la onda: el sonido o las ondas sísmicas P. En electromagnetismo, las ondas de plasma longitudinales son ondas de densidad de partículas cargadas, no ondas electromagnéticas. Pueden aparecer componentes longitudinales de los campos en medios birrefringentes o no homogéneos, en interfaces y en ondas de superficie como las de Zenneck. Algunos teóricos han propuesto un fotón con masa y un componente longitudinal en un vacío polarizado; la masa en reposo del fotón está muy cuestionada y es incompatible con el modelo estándar.\n\nLa Wikipedia inglesa de Tesla recoge alrededor de 300 patentes suyas en todo el mundo. Su patente 645.576, solicitada el 2 de septiembre de 1897 y concedida el 20 de marzo de 1900, describe un sistema de cuatro circuitos sintonizados, ideado sobre todo para transmitir energía mediante el aire enrarecido de las alturas como conductor, aunque el propio texto reconoce su uso para comunicaciones inalámbricas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que Tesla transmitía una electricidad longitudinal que atraviesa la materia y que la describió en patentes de 1892, 1897 y 1905. La misma lectura afirma que las ecuaciones de Maxwell tenían dos términos, uno transversal y otro longitudinal, y que el segundo se habría anulado para eliminar el éter."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Añade que, con alto voltaje y alta frecuencia, Tesla reducía la energía a pulsos longitudinales que viajarían por un hilo o por el suelo sin pérdida y sin repetidores."
+      }
+     ]
+    },
+    {
+     "titulo": "Wardenclyffe: el dinero de Morgan y el final",
+     "cuando": "1899 – 1905",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde los años noventa hasta 1906, Tesla dedicó gran parte de su tiempo y de su fortuna a transmitir energía sin cables. Para sus experimentos de Colorado Springs, John Jacob Astor IV invirtió 100.000 dólares y se convirtió en accionista mayoritario de la Nikola Tesla Company; la compañía eléctrica de El Paso le suministraba corriente alterna gratis.\n\nEn marzo de 1901 obtuvo 150.000 dólares de J. P. Morgan a cambio del 51 % de las patentes inalámbricas que llegara a generar, y proyectó la torre de Wardenclyffe en Shoreham (Nueva York), un transmisor intercontinental de comunicación y energía que quedó sin terminar por falta de fondos. En julio de 1901 amplió el plan para adelantarse al sistema de radio de Marconi. Ese diciembre Marconi transmitió la letra S entre Inglaterra y Terranova. En junio de 1902 Tesla trasladó su laboratorio a Wardenclyffe; el proyecto se detuvo en 1905. Tesla hipotecó la propiedad para pagar unas deudas de hotel que llegaron a 20.000 dólares y murió el 7 de enero de 1943 en Nueva York, a los 86 años."
+      }
+     ]
+    },
+    {
+     "titulo": "El pleito de las patentes de radio",
+     "cuando": "1915 – 1943",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1915 Tesla intentó demandar a la Marconi Company por infringir sus patentes de sintonía inalámbrica; el caso no prosperó. Durante la Primera Guerra Mundial, la Marconi estadounidense demandó a la alemana Telefunken y Tesla fue contratado como testigo durante dos años a 1000 dólares al mes; el pleito quedó baldío al entrar Estados Unidos en la guerra en 1917.\n\nEn un caso relacionado, la Marconi Wireless Telegraph Co. of America demandó al Gobierno de Estados Unidos por patentes infringidas durante la guerra. La Corte Suprema resolvió el 21 de junio de 1943 (Marconi Wireless Telegraph Co. of America v. United States, 320 U.S. 1) y reafirmó las patentes anteriores de Oliver Lodge, John Stone y Tesla. El Tribunal precisó que esa decisión no afectaba a la pretensión de Marconi de haber sido el primero en lograr la transmisión por radio; anuló las reclamaciones amplias de la patente de Marconi por haber sido anticipadas por Stone y dio por anticipado por Tesla el sistema de cuatro circuitos sintonizados. El litigio versaba sobre cuatro patentes de radio —de Marconi, Lodge y Fleming—, no sobre ondas longitudinales."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra lectura afirma que en 1919 la RCA demandó a Tesla y que este ganó el litigio al demostrar que su sistema no usaba la ionosfera, sino ondas longitudinales que viajaban por el suelo desde Bolinas hasta Wardenclyffe sin pérdida y que rebotaban varias veces contra la Tierra."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna de las fuentes consultadas menciona una demanda de la RCA contra Tesla en 1919 ni una victoria suya basada en ondas longitudinales. El litigio documentado es el de Marconi contra el Gobierno de Estados Unidos, resuelto en 1943 y ajeno a esa cuestión."
+      }
+     ]
+    },
+    {
+     "titulo": "Después de Tesla: las supuestas réplicas y las aplicaciones que se le atribuyen",
+     "cuando": "1943 – 2026",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que unos rusos de una universidad agraria replicaron la transmisión longitudinal de energía de Tesla para abastecer granjas en Siberia, que llegaron a 25 kilómetros y que el ministro de Energía ruso reconoció el éxito, aunque dijo que no era rentable."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura sostiene que las ondas longitudinales explicarían la radiestesia, las líneas ley, el efecto pirámide y la telepatía, y recomienda la obra «Scalar Waves», de Konstantin Meyl."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes consultadas hoy no recogen ni la universidad agraria rusa, ni la distancia de 25 kilómetros, ni las declaraciones del ministro de Energía; tampoco aportan prueba alguna de que las ondas longitudinales expliquen la radiestesia, las líneas ley, el efecto pirámide o la telepatía."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Queda por demostrar que existiera una «electricidad longitudinal» distinta de la electromagnética: la física describe las ondas electromagnéticas en el vacío como transversales, y las longitudinales conocidas son mecánicas o de plasma. Las patentes y experimentos de Tesla prueban actividad real, no una forma nueva de electricidad ni velocidades superlumínicas.\n\nNo aparece en lo leído una demanda de 1919 de la RCA contra Tesla, ni la réplica rusa a 25 kilómetros, ni evidencia aceptada de las aplicaciones que se le atribuyen. La posibilidad de un componente longitudinal en el electromagnetismo ha sido explorada por algunos teóricos, pero la masa del fotón que exigiría está muy cuestionada y es incompatible con el modelo estándar."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -196285,7 +198928,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Oudin coil",
       "url": "https://en.wikipedia.org/wiki/Oudin_coil",
-      "consultado": "2026-12-07"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Jacques-Arsène d'Arsonval",
+      "url": "https://en.wikipedia.org/wiki/Jacques-Ars%C3%A8ne_d%27Arsonval",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Diathermy",
+      "url": "https://en.wikipedia.org/wiki/Diathermy",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -196296,6 +198949,71 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién era d'Arsonval",
+     "cuando": "1851 – 1889",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Jacques-Arsène d'Arsonval nació el 8 de junio de 1851 en el castillo de La Borie, en La Porcherie (Haute-Vienne), y murió el 31 de diciembre de 1940. Médico, físico e inventor francés, ideó el galvanómetro de cuadro móvil que lleva su nombre y el amperímetro de termopar, y fue una figura importante de la electrofisiología.\n\nEstudió Medicina en Limoges y París, donde se doctoró en 1877. Entre 1873 y 1878 fue ayudante de Claude Bernard, uno de los fundadores de la fisiología experimental; después asistió a Charles-Édouard Brown-Séquard, cuyas clases daba, y en 1894 lo sustituyó como profesor del Collège de France. En 1892 pasó a dirigir el nuevo laboratorio de biofísica de esa institución, cargo que ocupó hasta 1910."
+      }
+     ]
+    },
+    {
+     "titulo": "El hallazgo de las corrientes de alta frecuencia",
+     "cuando": "1889 – 1892",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1889 d'Arsonval investigó los efectos fisiológicos de la corriente alterna en el cuerpo. Comprobó que, por encima de una frecuencia de varios miles de hercios, la corriente no provocaba las contracciones musculares ni la estimulación nerviosa del choque eléctrico, sino sensación de calor; el artículo sobre Oudin sitúa el umbral en unos 10 kHz y el de d'Arsonval en 5000 Hz. El hallazgo abrió la aplicación terapéutica de corrientes de alta frecuencia y dio origen a la electroterapia y, más tarde, a la diatermia. En 1890 realizó los primeros estudios sistemáticos y fundó el campo de la electroterapia de alta frecuencia; Nikola Tesla llegó de forma independiente a observaciones parecidas hacia 1890–1891."
+      }
+     ]
+    },
+    {
+     "titulo": "La darsonvalización y el resonador de Oudin",
+     "cuando": "1892 – 1900",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Para aplicar esas corrientes, d'Arsonval desarrolló un circuito resonante excitado por chispa que producía corrientes de 0,5 a 2 MHz, llamadas corrientes de d'Arsonval; su uso terapéutico se conoció como darsonvalización y se empleó después en diatermia. En 1893 el médico francés Paul Marie Oudin modificó el aparato añadiendo una segunda bobina grande, el resonador, conectada a una toma de la bobina pequeña de d'Arsonval. Las primeras versiones tenían las dos bobinas separadas; más tarde las acopló magnéticamente en el mismo soporte, formando un autotransformador de aire.\n\nLa bobina de Oudin generaba corriente alterna de muy alta tensión y baja intensidad, con frecuencias de 200 kHz a 5 MHz y potenciales de 50.000 a un millón de voltios. El aparato de d'Arsonval era bipolar; el de Oudin, unipolar, con un extremo a tierra. Se usaron electrodos de puntas para descargas en cepillo, tubos de vacío para aplicar corriente a la piel o a cavidades y camas de condensador para el cuerpo entero. El tratamiento no solía ser doloroso porque la corriente de radiofrecuencia no produce la sensación del choque, pero un arco continuo podía causar quemaduras dolorosas."
+      }
+     ]
+    },
+    {
+     "titulo": "Difusión, escuelas rivales y la promesa médica",
+     "cuando": "1890 – 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los aparatos de d'Arsonval y Oudin se popularizaron en Europa, mientras en Estados Unidos se usaba sobre todo el de Tesla-Thomson. En las primeras décadas del siglo XX hubo rivalidad entre ambas escuelas y debate en la literatura médica sobre si las corrientes de Tesla o las de Oudin eran mejores para cada dolencia; hacia 1920 se reconoció que eran muy parecidas. Los proveedores vendían equipos combinados de alta frecuencia, a menudo con rayos Röntgen. Por 1900 la corriente de alta frecuencia se aplicaba en experimentos contra una amplia variedad de dolencias; en 1899 el químico austriaco von Zaynek calculó la producción de calor en los tejidos según la frecuencia y propuso usarla para calentar en profundidad. El término diatermia se atribuye al médico alemán Karl Franz Nagelschmidt, que lo acuñó en 1907 según un lugar de la fuente y en 1908 según otro."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura entusiasta hace de aquel un gran periodo de la medicina: tendría aquellas corrientes por inofensivas y provechosas, y las vería instaladas en hospitales de París y exportadas."
+      }
+     ]
+    },
+    {
+     "titulo": "Diatermia moderna y declive del aparato",
+     "cuando": "1920 – 1940",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hasta la década de 1920 se usaron las ruidosas máquinas de chispa de Tesla y Oudin, limitadas a 0,1–2 MHz, la llamada diatermia de onda larga; la corriente se aplicaba con electrodos de contacto que podían quemar la piel. En los años veinte los tubos de vacío permitieron subir a 10–300 MHz (onda corta) y aplicar la energía mediante bobinas de inducción o placas de condensador aisladas del cuerpo, con menos riesgo de quemadura. Hacia los años treinta los osciladores de tubo de vacío sustituyeron a los circuitos de chispa en los equipos médicos de alta frecuencia; el campo pasó a la diatermia moderna y la bobina de Oudin quedó obsoleta. Hacia 1940 se ensayaban las microondas.\n\nLa diatermia actual se emplea en fisioterapia y en cirugía, y también en hipertermia oncológica; no está exenta de riesgos. La fuente recuerda que una estrella del béisbol, Dale Alexander, vio terminada su carrera por quemaduras graves sufridas en un tratamiento de diatermia. La bobina de Oudin se usó en diatermia médica y también en curanderismo, y las formas de electroterapia que representaba se consideran hoy obsoletas."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No consta en las fuentes consultadas que las corrientes se instalaran en hospitales de París ni un plan de exportación; sí consta que d'Arsonval trabajó en el Collège de France y que los aparatos de d'Arsonval y Oudin se hicieron populares en Europa. Tampoco se sostiene sin matices que fueran inofensivas: los artículos describen quemaduras por arco, quemaduras con electrodos de contacto y al menos un caso grave. Que curaran las muchas dolencias que se trataban no aparece acreditado.\n\nLas fuentes no coinciden en el umbral de frecuencia (5000 Hz en un artículo, 10 kHz en otros) ni en la fecha en que Nagelschmidt acuñó el término diatermia (1907 o 1908). Son diferencias menores, pero conviene no dar una cifra única como cerrada."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -196768,6 +199486,16 @@ window.CRONO = {
       "titulo": "Rudolf Steiner Archive: cronología de la antroposofía",
       "url": "https://wn.rudolfsteinerelib.org/Lectures/GA258/English/RSP1993/AntMov_chrono.html",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (en): Rudolf Steiner",
+      "url": "https://en.wikipedia.org/wiki/Rudolf_Steiner",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): The Philosophy of Freedom",
+      "url": "https://en.wikipedia.org/wiki/The_Philosophy_of_Freedom",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -196799,6 +199527,95 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue y cómo se formó",
+     "cuando": "1861 – 1888",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Rudolf Steiner nació el 25 o el 27 de febrero de 1861 en Donji Kraljevec, entonces en la región de Međimurje del Reino de Hungría, dentro del Imperio austríaco, y murió el 30 de marzo de 1925 en Dornach. Fue filósofo, estudioso de Goethe y esotérico. Su padre, Johann Steiner, dejó su puesto de guardabosques para casarse con Franziska Blie, criada de la casa Hoyos, y trabajaba como telegrafista del ferrocarril; llegó a jefe de estación."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Rudolf estudió en el Instituto Tecnológico de Viena con una beca: matemáticas, física, química, botánica, zoología y mineralogía, además de clases de literatura y filosofía como oyente. Antes ya había leído a Kant, Fichte y Schelling. En 1882 su profesor Karl Julius Schröer lo recomendó a Joseph Kürschner, director de una nueva edición de las obras de Goethe, y Kürschner le encargó editar los escritos científicos del poeta. En 1888, gracias a ese trabajo, pasó al archivo de Goethe en Weimar, donde permaneció hasta 1896; el empleo era mal pagado. En 1886 publicó su estudio sobre la teoría del conocimiento implícita en la concepción del mundo de Goethe, que él consideraba fundamento y justificación de su obra posterior."
+      }
+     ]
+    },
+    {
+     "titulo": "El doctorado y «Verdad y ciencia»",
+     "cuando": "1891 – 1892",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1891 Steiner obtuvo el doctorado en filosofía en la Universidad de Rostock con una tesis sobre el concepto del yo en Fichte, presentada a Heinrich von Stein. La publicó ampliada en 1892 como «Verdad y ciencia: preludio de una filosofía de la libertad», dedicada a Eduard von Hartmann."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En ese escrito sostenía que la filosofía de Kant, al afirmar que todo conocimiento es representación de una verdad esencial inaccesible a la conciencia humana, choca con la ciencia moderna, que supone que todo influjo puede hallarse en el mundo sensorial y mental al que tenemos acceso. Steiner veía en el más allá incognoscible de Kant un obstáculo para una visión filosófica satisfactoria."
+      }
+     ]
+    },
+    {
+     "titulo": "«La filosofía de la libertad»",
+     "cuando": "1894",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1894 publicó en alemán «Die Philosophie der Freiheit» («La filosofía de la libertad»), subtitulada «algunos resultados de la observación interior según el método de las ciencias naturales». El libro pregunta si los seres humanos son libres y en qué sentido. La primera parte examina el fundamento de la libertad en el pensamiento humano, la relación entre conocimiento y percepción y el papel de la reflexión en la formación del saber; la segunda desarrolla una ética que Steiner llama «individualismo ético». Una segunda edición revisada apareció en 1918."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura de esta obra sostiene que Steiner se opone al límite kantiano según el cual solo conocemos fenómenos: el pensamiento sería activo y participaría de lo real, y su teoría del conocimiento buscaría dar cabida a lo suprasensible."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura añade que su crítica alcanza también al cartesianismo, al empirismo inglés y al positivismo de Comte, y agrupa «Verdad y ciencia» y «La filosofía de la libertad» como los ensayos de esta etapa: el primero nacería de la tesis doctoral y el segundo se ocuparía de la libertad para actuar y escoger."
+      }
+     ]
+    },
+    {
+     "titulo": "Pensamiento activo y método de Goethe",
+     "cuando": "1894 – 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En su epistemología, Steiner sostiene que el conocimiento surge al unir la percepción, que muestra la apariencia exterior, con el concepto producido por el pensamiento. Según él, la división entre sujeto y objeto es una escisión que el conocer supera; el pensamiento no sería una actividad meramente subjetiva, sino algo que está más allá de sujeto y objeto. El pensar, afirma, puede reforzarse hasta penetrar lo que los sentidos no revelan."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia inglesa resume su base epistemológica en la concepción del mundo de Goethe, para quien el pensamiento es un órgano de percepción de las ideas, igual que el ojo lo es de los colores o el oído de los sonidos. Steiner mantuvo a lo largo de su obra el propósito de mostrar que no hay límites al conocimiento humano. En «La filosofía de la libertad» quiso fundar una ética del individuo libre: la acción libre nacería de la intuición individual y consciente, no de los instintos ni de mandatos morales abstractos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Desde una sensibilidad cercana al vitalismo romántico se sostiene que lo cualitativo pesa más que lo cuantitativo y que conocer es participar de manera activa, frente a la separación entre sujeto y objeto propia de la ciencia moderna. En esa línea se inscribe la lectura de Steiner."
+      }
+     ]
+    },
+    {
+     "titulo": "Recepción: ni cátedra ni corriente principal",
+     "cuando": "1894 – 1925",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Steiner esperaba que «La filosofía de la libertad» le diera una cátedra, pero no la obtuvo. La Wikipedia inglesa señala que el libro no tuvo la acogida que esperaba, aunque en inglés recibió reseñas relativamente favorables en revistas como Mind, The Philosophical Review y The Monist. El artículo lo describe como cultural y académicamente aislado; cita a Gary Lachman, para quien su reputación posterior como ocultista pudo restar atención a la obra, y recuerda que la filosofía dominante no lo cuenta entre sus corrientes principales."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Steiner siguió publicando y desde 1900 comenzó a exponer su ciencia espiritual, la antroposofía. Presentó «La filosofía de la libertad» como base filosófica de sus escritos posteriores y dijo que contenía, en forma filosófica, lo que luego desarrollaría como antroposofía."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que el pensamiento alcance lo real y lo suprasensible es una tesis filosófica, no un resultado comprobado experimentalmente: las fuentes leídas documentan cómo la formuló Steiner, no que sea verdadera. Su lugar en la historia de la filosofía es discutido; se le reconoce influencia en la antroposofía, pero no figura entre las corrientes académicas principales. No consta en lo leído la tirada del libro ni una medida de su influencia directa en la filosofía posterior."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
