@@ -23161,7 +23161,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Carbonari",
       "url": "https://en.wikipedia.org/wiki/Carbonari",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -23184,28 +23184,64 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quiénes eran",
-     "nivel": "hecho",
-     "texto": "Red informal de sociedades secretas revolucionarias activa en Italia desde hacia 1800 hasta 1831. Querían derribar el absolutismo y conseguir una constitución, monárquica o republicana, sin un programa concreto de gobierno, lo que permitió reunir a gente de tendencias distintas. Usaban el lenguaje del oficio de carbonero: «buenos primos», «barraca», y «paganos» para los de fuera."
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Una red informal de sociedades secretas divididas en pequeñas células. Querían acabar con el absolutismo y lograr una constitución, monárquica o republicana, sin un programa concreto. Hablaban como carboneros: «buenos primos», «barraca» y «paganos» para los de fuera; había aprendices y maestros, y un masón entraba directamente como maestro."
+      }
+     ],
+     "cuando": "hacia 1800-1831"
     },
     {
      "titulo": "Origen",
-     "nivel": "hecho",
-     "texto": "No está claro dónde nacieron. Se hicieron notar en el reino de Nápoles durante las guerras napoleónicas, primero contra la política de Murat y después contra Fernando I. Lo más probable es que fueran una rama de la masonería, dentro de la difusión de las ideas de la Revolución francesa. Documentos propios los remontaban a la Francia medieval y a Francisco I, algo que no se puede verificar."
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "No está claro dónde nacieron. Se hicieron notar en el reino de Nápoles, bajo Murat, y en los Estados Pontificios. Lo más probable es que fueran una rama de la masonería. Documentos propios los remontaban a la Francia medieval y a Francisco I, algo que no se puede verificar."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien los hace venir de Iberia, aunque se les suponga origen francés, y los pinta como católicos que defendían su fe y cuyos métodos se imitaron después."
+      }
+     ],
+     "cuando": "guerras napoleónicas"
     },
     {
      "titulo": "Las revoluciones",
-     "nivel": "hecho",
-     "texto": "Tras 1815 el movimiento se volvió patriótico y antiaustriaco. En julio de 1820 dos oficiales, Morelli y Silvati, iniciaron en Nápoles la revuelta que arrancó a Fernando I una constitución, y hubo después alzamiento en Piamonte. En 1821 un ejército de la Santa Alianza aplastó el movimiento.\n\nEn 1831 se alzaron en los Estados Pontificios y en Módena; Ciro Menotti fue traicionado por el duque Francisco IV y ejecutado. Fue el último gran intento. Su modelo se imitó en Francia, España y Portugal, y alimentó la unificación italiana."
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1814 la Iglesia prohibió las sociedades secretas; los calderari, católicos y legitimistas escindidos en 1813, fueron sus enemigos. En 1820 los oficiales Morelli y Silvati iniciaron en Nápoles la revuelta que arrancó una constitución a Fernando I, y en 1821 siguió el Piamonte. Los ejércitos austríacos las aplastaron y ese año Pío VII los excomulgó."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1831 se alzaron ciudades de los Estados Pontificios y Módena, donde Ciro Menotti fue traicionado por el duque Francisco IV y ejecutado."
+      }
+     ],
+     "cuando": "1814-1831"
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, fueron una organización secreta y revolucionaria de tintes masónicos que lanzó las primeras proclamas de la unificación. En otro pasaje los hace venir de Iberia, aunque se les suponga origen francés, y los pinta como católicos que defendían su fe y cuyos métodos se imitaron después."
+     "titulo": "La herencia",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Casi desaparecieron y muchos pasaron a la Joven Italia de Mazzini. El modelo pasó a Francia, España y Portugal."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se sostiene que lanzaron las primeras proclamas de la unificación de Italia, como organización secreta y revolucionaria de tintes masónicos."
+      }
+     ],
+     "cuando": "desde 1831"
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El carácter secreto, la afinidad masónica y el papel en la unificación concuerdan con lo leído. El origen ibérico no aparece, y el perfil de defensores de la fe no encaja con su presentación como oposición dura en los Estados Pontificios; había una secta católica rival, los Calderari, escindida de ellos en 1813.\n\nPendiente: de dónde toma el autor el origen ibérico."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El origen ibérico no aparece en lo leído, y el retrato de defensores de la fe no encaja con su anticlericalismo ni con las condenas papales."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -53758,7 +53794,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Double-slit experiment",
       "url": "https://en.wikipedia.org/wiki/Double-slit_experiment",
-      "consultado": "2026-11-12"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Physics World: The double-slit experiment",
@@ -53786,34 +53822,66 @@ window.CRONO = {
    "citas": [],
    "detalle": [
     {
-     "titulo": "Cómo se hace y qué se ve",
-     "nivel": "hecho",
-     "texto": "En la versión básica se ilumina con una luz coherente, por ejemplo un láser, una placa con dos rendijas paralelas y se observa una pantalla detrás. Si la luz fuera solo un chorro de partículas clásicas, aparecerían dos franjas, una frente a cada rendija. Lo que aparece es una serie de bandas brillantes y oscuras: un patrón de interferencia. Las ondas que salen de cada rendija se suman donde llegan en fase (bandas brillantes) y se anulan donde llegan en oposición de fase (bandas oscuras).\n\nLa geometría es sencilla. Con rendijas separadas una distancia d y luz de longitud de onda λ, los máximos aparecen en los ángulos que cumplen d·senθ = nλ, y la separación entre franjas a una distancia z de las rendijas es aproximadamente zλ/d. Con un ejemplo de la fuente: rendijas a 0,5 mm, láser de 0,6 μm y pantalla a 1 m, las franjas quedan a unos 1,2 mm una de otra. Si se tapa una rendija, la figura de interferencia desaparece y queda una sola mancha ancha; con las dos abiertas no se obtiene la suma de las dos manchas, sino franjas."
+     "titulo": "El montaje",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se ilumina con luz coherente una placa con dos rendijas y se mira una pantalla detrás. En vez de dos manchas aparecen franjas claras y oscuras: las ondas de cada rendija se suman en unos puntos y se anulan en otros. Si se tapa una rendija, las franjas desaparecen."
+      }
+     ]
     },
     {
-     "titulo": "De Young a las moléculas gigantes",
-     "nivel": "hecho",
-     "texto": "Thomas Young lo hizo con luz en 1801, en la Royal Society, y lo entendió como la prueba de que la luz es una onda y no un chorro de corpúsculos, como defendía la tradición de Newton frente a la de Hooke y Huygens. En su montaje original un haz estrecho se dividía con una tarjeta de unos 0,2 mm de ancho.\n\nLa historia cambia con la física del siglo XX. En 1927 Davisson y Germer mostraron que los electrones también se comportan como ondas. La doble rendija con electrones, tal como se presenta hoy, la hizo Claus Jönsson en 1961. En 1974 un grupo italiano dirigido por Pier Giorgio Merli lo consiguió electrón a electrón, y en 1989 un equipo japonés de Hitachi, dirigido por Akira Tonomura, lo repitió de forma concluyente. Después vinieron los átomos y las moléculas: el fulereno C60 en 2001, dos moléculas de 430 átomos en 2011 y moléculas de hasta 2000 átomos en 2019 (la mayor masa total citada es de unas 25.000 unidades de masa atómica). En 2018 un grupo de Milán, dirigido por Marco Giammarchi, lo logró con positrones, la antimateria del electrón, con un interferómetro de tipo Talbot-Lau.\n\nCada partícula llega a la pantalla como un punto. El patrón no está en ningún impacto concreto sino en la densidad de impactos que se va acumulando: tras unos pocos puntos parece ruido, tras miles se dibujan las franjas. Esa es la parte que no se puede explicar con la mecánica clásica: dónde cae cada partícula es inherentemente probabilístico."
+     "titulo": "De Young a las moléculas",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Thomas Young lo describió en 1801 como prueba de que la luz es una onda, frente a la teoría corpuscular de Newton. En 1927 Davisson y Germer, y por separado G. P. Thomson con Reid, mostraron que los electrones se comportan como ondas. Jönsson usó electrones y rendijas en 1961, y Merli, Missiroli y Pozzi vieron en 1974 formarse el patrón electrón a electrón."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Después se repitió con objetos mayores: moléculas de 60 carbonos en 1999 (con una red de difracción), antimateria en 2018 y moléculas de 2.000 átomos en 2019."
+      }
+     ],
+     "cuando": "1801-2019"
     },
     {
-     "titulo": "Mirar por qué rendija pasa",
-     "nivel": "hecho",
-     "texto": "Si se coloca un detector en las rendijas para saber por cuál pasa cada partícula, cada una se detecta en una sola rendija, como una partícula clásica, y el patrón de franjas desaparece. Es el principio de complementariedad: se puede observar un comportamiento de onda o uno de partícula, pero no los dos a la vez. Como experimento mental ya estaba en los debates de Bohr y Einstein; las realizaciones viables llegaron en la década de 1970, porque detectar un fotón suele destruirlo.\n\nNo es una cuestión de todo o nada. Un experimento de 1987 mostró que se puede obtener información parcial sobre el camino sin destruir la interferencia por completo: cuanto menos se perturba la partícula, más se conserva el patrón, aunque degradado.\n\nEl interferómetro de Mach-Zehnder es la versión reducida de lo mismo: en vez de una pantalla extendida hay solo dos caminos y dos detectores. Con los dos caminos libres, el fotón llega siempre a un detector concreto; si se bloquea un camino, o se detecta que el fotón pasó por él, los dos detectores se activan con probabilidad 1/2. De ahí se concluye que, entre los divisores de haz, el fotón no va por un camino o por el otro: está en una superposición de ambos."
+     "titulo": "Mirar por dónde pasa",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cada partícula llega como un punto y las franjas se dibujan al acumularse miles. Si un detector averigua por qué rendija pasa, las franjas desaparecen. Un experimento de 1987 mostró que con información parcial se conservan en parte. Si la información se borra, vuelven (borrador cuántico), y en los de elección retardada de Wheeler parece que decidir después cambia lo que ocurrió antes."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Feynman dijo que el experimento contiene el único misterio de la mecánica cuántica."
+      }
+     ]
     },
     {
-     "titulo": "Elección retardada y borrador cuántico",
-     "nivel": "hecho",
-     "texto": "Los experimentos de elección retardada de Wheeler muestran que se puede decidir si se extrae la información de «qué camino» después de que la partícula haya pasado por las rendijas, y que el resultado parece modificar con efecto retroactivo lo que ocurrió allí. Los experimentos del borrador cuántico muestran que si esa información se borra, o se hace inaccesible de forma permanente, el patrón de interferencia vuelve.\n\nUna versión casera, descrita en Scientific American, usa polarizadores: si se coloca uno delante de cada rendija, con los ejes perpendiculares entre sí, la interferencia desaparece, porque la polarización marca por qué rendija pasó la luz. Un tercer polarizador a 45° delante del detector borra esa marca y las franjas reaparecen. Con luz corriente esto también lo explica la teoría de ondas clásica; con pares de fotones entrelazados ya no hay explicación clásica."
+     "titulo": "Las lecturas",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La lectura habitual habla de superposición y dualidad onda-partícula. Hay otras, como la de De Broglie y Bohm, con una partícula que pasa por una rendija y una onda piloto que pasa por las dos, o la de muchos mundos. Gotas de aceite de silicona que rebotan sobre un líquido imitan a escala visible varios de estos efectos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores llaman catastrófica a la dualidad onda-partícula: con un éter por debajo el experimento, y también el efecto túnel, se explicarían de forma sencilla, porque la onda sería del medio y la partícula, la materia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Como apoyo citan experimentos de 2014 con gotas o bolas de silicona, donde el contacto con el soporte produciría a la vez la onda y la partícula. Añaden que el pensamiento afecta a la materia, pero que eso no tiene que ver con la cuántica, y atribuyen la «conciencia cuántica» a Deepak Chopra."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Artur Sala sostiene que la dualidad onda-partícula es una interpretación «catastrófica» de este experimento y que con un éter por debajo se explica de forma sencilla, igual que el efecto túnel, como defiende el físico Paco Vinagre. Cita como apoyo unos experimentos de 2014 con bolas de silicona sobre un soporte: según él, el éter, al tocar el soporte, generaría a la vez la onda y la partícula. Dice que esos trabajos, que conoció por Paco Vinagre, le resolvieron la extrañeza de la doble rendija. Añade que el pensamiento afecta a la materia, pero que eso no tiene que ver con la cuántica, y que la «conciencia cuántica» es una idea que atribuye a Deepak Chopra.\n\nEs su lectura, no una conclusión de la física aceptada. Que esos experimentos expliquen el caso cuántico es la parte que esta ficha no da por resuelta. Esta ficha no decide entre las dos: expone la tesis con su nombre y deja al lado la versión oficial."
-    },
-    {
-     "titulo": "Qué se sabe y qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Hay un acuerdo muy amplio sobre lo que predice la mecánica cuántica y sobre que las medidas lo confirman: franjas con muchas partículas, ninguna con detector en las rendijas, borrado de la información que devuelve las franjas. Feynman dijo que el experimento contiene «el único misterio» de la mecánica cuántica.\n\nLo que no está cerrado es qué significa. La lectura habitual habla de dualidad y de superposición; existe la interpretación de onda piloto de De Broglie y Bohm, minoritaria; y los autores de esta ficha proponen un éter. Desde esta ficha, la posición de Nexus es dejarlo abierto: no hay un experimento que, con la información reunida aquí, decida entre ellas, y se prefiere el «no se sabe» a llenarlo con una teoría, sea la oficial o la de enfrente. Es una hipótesis de Nexus sobre el estado de la cuestión, no un dato."
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las medidas confirman lo que predice la mecánica cuántica; lo que se discute es qué significa. Las gotas son un análogo, no prueban que haya un éter. Con lo reunido no hay un experimento que decida entre las interpretaciones."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -107944,9 +108012,73 @@ window.CRONO = {
       "titulo": "The National: What is the Rosetta Stone?",
       "url": "https://thenationalnews.com/world/2022/08/19/what-is-the-rosetta-stone-all-you-need-to-know-as-british-museum-faces-claim-from-egypt",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (en): Rosetta Stone",
+      "url": "https://en.wikipedia.org/wiki/Rosetta_Stone",
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "El hallazgo",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Napoleón invadió Egipto en 1798 con un cuerpo de sabios. En julio de 1799, al reforzar un fuerte junto a Rosetta, el teniente Bouchard halló una losa reutilizada como material de obra, con un mismo decreto en tres escrituras."
+      }
+     ],
+     "cuando": "1798-1799"
+    },
+    {
+     "titulo": "La rendición",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Napoleón había vuelto a Europa en 1799. En 1801 los británicos desembarcaron, vencieron en Alejandría y sitiaron allí al general Menou, que tenía la piedra. Menou se negó a entregar las colecciones y el general Hutchinson mantuvo el asedio hasta que cedió; los sabios conservaron parte, como los especímenes de historia natural."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Cómo pasó exactamente la piedra no está claro: los relatos de la época difieren."
+      }
+     ],
+     "cuando": "1801"
+    },
+    {
+     "titulo": "A Londres",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El coronel Turner la llevó en una fragata francesa capturada; llegó a Portsmouth en febrero de 1802 y antes de acabar el año estaba en el Museo Británico, con una inscripción que la declara capturada por el ejército británico."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo resume así: entre 1801 y 1803 se arrebataron a Napoleón las antigüedades egipcias para enviarlas al Museo Británico."
+      }
+     ],
+     "cuando": "1802"
+    },
+    {
+     "titulo": "Qué pasó después",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La primera traducción completa del texto griego es de 1803 y Champollion anunció su lectura de las escrituras egipcias en 1822. En 2003 Egipto, por medio de Zahi Hawass, pidió su devolución."
+      }
+     ],
+     "cuando": "desde 1803"
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Llamarlo botín, confiscación o entrega pactada depende del punto de vista: los franceses la habían tomado en una invasión y la cedieron en una rendición."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -130039,7 +130171,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Alessandro Torlonia, 2nd Prince of Civitella-Cesi",
       "url": "https://en.wikipedia.org/wiki/Alessandro_Torlonia,_2nd_Prince_of_Civitella-Cesi",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Treccani, Dizionario Biografico degli Italiani: Torlonia, Alessandro Raffaele",
@@ -130049,7 +130181,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (it): Fucino",
       "url": "https://it.wikipedia.org/wiki/Fucino",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): 1832 Rothschild loan to the Holy See",
+      "url": "https://en.wikipedia.org/wiki/1832_Rothschild_loan_to_the_Holy_See",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -130067,24 +130204,61 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Alessandro Raffaele Torlonia (1800-1886), príncipe de Civitella Cesi y del Fucino, hijo de Giovanni Torlonia y de Anna Maria Schultheiss."
+     "titulo": "La herencia",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Alessandro Raffaele Torlonia nació el 1 de enero de 1800, hijo de Giovanni Torlonia y de Anna Maria Schultheiss. En 1829 heredó una gran fortuna, sobre todo bancaria."
+      }
+     ],
+     "cuando": "1800-1829"
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Heredó en 1829 una gran fortuna, sobre todo bancaria, y la aumentó con el monopolio de la sal y el tabaco en las zonas de Roma y Nápoles. Amplió Villa Torlonia (1832-1842), negoció por la Santa Sede el préstamo con los Rothschild y pagó el desecamiento del lago Fucino, tras el que las familias cultivaron el lecho bajo la administración Torlonia; Víctor Manuel II le dio el título de príncipe del Fucino. Reunió una gran colección de escultura antigua."
+     "titulo": "Banca, sal y tabaco",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Aumentó la fortuna sobre todo con el monopolio de la sal y el tabaco en las zonas de Roma y Nápoles. En 1832 negoció directamente con James de Rothschild, por cuenta de la Santa Sede, un préstamo de 400.000 libras. Entre 1832 y 1842 amplió la villa familiar, Villa Torlonia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que, tras los acuerdos con los Rothschild de 1832, levantó en su villa un templo de Saturno."
+      }
+     ],
+     "cuando": "1829-1842"
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, tras los acuerdos con los Rothschild de 1832 construyó un templo de Saturno en su villa."
+     "titulo": "El lago Fucino",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entró en la sociedad creada para desecar el lago Fucino, compró las acciones cuando los demás se retiraron y quedó como único dueño. Las obras empezaron el 15 de febrero de 1854, emplearon unos 4.000 obreros al día y el lago se declaró desecado el 1 de octubre de 1878. Las tierras se cultivaron bajo la administración Torlonia y el rey le dio el título de príncipe del Fucino."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La obra tuvo pleitos: los pueblos del valle del Liri culparon a la compañía de empeorar las inundaciones."
+      }
+     ],
+     "cuando": "1854-1878"
+    },
+    {
+     "titulo": "La colección y el final",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Compró y excavó escultura antigua, adquirió Villa Albani en 1866 y abrió en 1875 un museo de acceso limitado; en 1884 la colección sumaba 620 obras. Murió en Roma el 7 de febrero de 1886."
+      }
+     ],
+     "cuando": "1866-1886"
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las obras en la villa y el acuerdo coinciden en fechas; en lo leído no se relaciona el templo con el préstamo.\n\nLectura de trabajo de Nexus: el monopolio de sal y tabaco es una pieza clave al seguir el dinero.\n\nContrastadas las fechas del desecamiento: las obras empezaron en 1854 y el lago se declaró desecado en 1878; Treccani fecha el empeño de Torlonia entre 1856 y 1878. El 1862-1873 de una fuente leída antes queda aislado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las obras de la villa y el préstamo coinciden en fechas, pero en lo leído nada relaciona el templo con el préstamo. El monopolio de la sal y el tabaco es la pista principal para seguir el dinero."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -202125,9 +202299,76 @@ window.CRONO = {
       "titulo": "CDC: Latent TB infection y enfermedad tuberculosa",
       "url": "https://www.cdc.gov/tb/publications/factsheets/general/ltbiandactivetb.htm",
       "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Wikipedia (en): History of tuberculosis",
+      "url": "https://en.wikipedia.org/wiki/History_of_tuberculosis",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Arsenic poisoning",
+      "url": "https://en.wikipedia.org/wiki/Arsenic_poisoning",
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "La peste blanca",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La tuberculosis alcanzó su máximo entre finales del XVIII y finales del XIX; en el XIX mató a cerca de un cuarto de la población adulta de Europa y golpeó más a los pobres de las ciudades."
+      }
+     ],
+     "cuando": "siglos XVIII-XIX"
+    },
+    {
+     "titulo": "Cómo se estableció el contagio",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se discutió durante siglos si era hereditaria o contagiosa. En 1865 Villemin la transmitió a conejos con material de enfermos, y en 1882 Koch identificó la bacteria Mycobacterium tuberculosis."
+      }
+     ],
+     "cuando": "1546-1882"
+    },
+    {
+     "titulo": "La tesis del arsénico",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la peste blanca fue una intoxicación por arsénico y no un contagio: carbón, pinturas y tintes de ropa y batas entonces; insecticidas, arroz y estelas de aviones hoy."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Según esta lectura, las bacterias cambian de forma para ayudar a eliminar el veneno, como el bombero que acude al incendio; la micobacteria está en muchos sanos con prueba de tuberculina positiva y solo cambia ante el arsénico, y lo mismo pasaría en las vacas por el arseniato del pienso y la paja."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué se sabe del arsénico",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Había pigmentos de arsénico, como el verde esmeralda, que envenenaban a artistas y artesanos, y el arsénico se acumula en el arroz. Aumenta el riesgo de cáncer de pulmón y de otros, y se han descrito efectos que debilitan las defensas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La tuberculosis la causa la bacteria. Muchas personas están infectadas sin enfermar, y el riesgo sube con el VIH, la desnutrición, la diabetes o el tabaco."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que el arsénico pueda debilitar a una persona no prueba que la tuberculosis sea arsénico: Villemin transmitió la enfermedad de un cuerpo a otro. En lo leído nada apoya el cambio de forma de la bacteria para eliminar el veneno. Atribuirla a un tóxico puede llevar a no tratar una infección curable."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
