@@ -10579,7 +10579,7 @@ window.CRONO = {
     "texto": "22 de noviembre de 1963",
     "fuente": "oficial"
    },
-   "resumen": "Kennedy fue asesinado en Dallas el 22 de noviembre de 1963.",
+   "resumen": "Kennedy fue asesinado en Dallas el 22 de noviembre de 1963. La Comisión Warren concluyó en 1964 que Lee Harvey Oswald actuó solo, mientras que el HSCA sostuvo en 1979 que probablemente hubo una conspiración; la película de Zapruder fue prueba esencial de la investigación y las conclusiones han sido discutidas y también respaldadas por estudios posteriores.",
    "segun": [
     {
      "autor": "guillermo-masarellano",
@@ -10644,6 +10644,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=v8AXJRSc0FU&t=5906s",
      "resumen": "Sostiene que Hoover imitó a los Minutemen de Nueva Orleans, grupo creado por Guy Banister, presentado como principal acusado del juicio de Garrison, para limpiar las calles de izquierdistas y homosexuales.",
      "contradice": []
+    },
+    {
+     "autor": "smiguel1",
+     "obra": "pistas-2026-11-20",
+     "ubicacion": "nota de captura, pistas por investigar",
+     "url": null,
+     "resumen": "Pista de SMiguel1: buscar fuente sobre la película de Zapruder, la Comisión Warren y la investigación posterior de la Cámara (1979), un caso que sigue abierto.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -10668,6 +10676,21 @@ window.CRONO = {
       "titulo": "Wikipedia: Asesinato de John F. Kennedy",
       "url": "https://es.wikipedia.org/wiki/Asesinato_de_John_F._Kennedy",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia: Warren Commission (en)",
+      "url": "https://en.wikipedia.org/wiki/Warren_Commission",
+      "consultado": "2026-11-22"
+     },
+     {
+      "titulo": "Wikipedia: Zapruder film (en)",
+      "url": "https://en.wikipedia.org/wiki/Zapruder_film",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Comisión Warren",
+      "url": "https://es.wikipedia.org/wiki/Comisi%C3%B3n_Warren",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -10678,7 +10701,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "John F. Kennedy, presidente número 35 de Estados Unidos, fue abatido a tiros el viernes 22 de noviembre de 1963 en la plaza Dealey de Dallas (Texas), hacia las 12:30 hora estándar del centro (18:30 UTC), mientras recorría la ciudad en un Lincoln Continental descapotable. Fue el cuarto presidente de EE. UU. asesinado en el cargo, después de Lincoln, Garfield y McKinley, y el octavo y último en morir en el cargo.\n\nEl Air Force One aterrizó en el aeropuerto Dallas Love a las 11:40. En el coche iban el gobernador de Texas, John Connally, y su esposa delante, y Kennedy y su esposa detrás. La comitiva entró en la plaza con seis minutos de retraso y, al girar de la calle Houston a la calle Elm, redujo la velocidad frente al edificio del Almacén de Libros Escolares de Texas. La Comisión Warren concluyó que hubo tres disparos: el primero no dio en el coche y probablemente rebotó en la acera, el segundo entró por la espalda de Kennedy y salió por su garganta, y el tercero, 4,8 segundos después del primero, le alcanzó la cabeza. El arma habría sido un fusil de cerrojo Carcano M91/38 italiano con mira telescópica. Abraham Zapruder filmó la escena y su película fue parte del material de prueba de la Comisión Warren."
+       "texto": "John F. Kennedy, presidente número 35 de Estados Unidos, fue abatido a tiros el viernes 22 de noviembre de 1963 en la plaza Dealey de Dallas (Texas), hacia las 12:30 hora estándar del centro (18:30 UTC), mientras recorría la ciudad en un Lincoln Continental descapotable. Fue el cuarto presidente de EE. UU. asesinado en el cargo, después de Lincoln, Garfield y McKinley, y el octavo y último en morir en el cargo.\n\nEl Air Force One aterrizó en el aeropuerto Dallas Love a las 11:40. En el coche iban el gobernador de Texas, John Connally, y su esposa delante, y Kennedy y su esposa detrás. La comitiva entró en la plaza con seis minutos de retraso y, al girar de la calle Houston a la calle Elm, redujo la velocidad frente al edificio del Almacén de Libros Escolares de Texas. Allí se produjeron los disparos."
       }
      ]
     },
@@ -10698,17 +10721,55 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Lee Harvey Oswald fue detenido ochenta minutos después del asesinato del policía de Dallas J. D. Tippit y acusado esa misma tarde de las dos muertes. Negó siempre haber disparado contra el presidente. Nunca fue juzgado: dos días después, mientras lo trasladaban custodiado por la policía, el gánster de Dallas Jack Ruby le disparó y lo mató. Ruby, dueño de salas de baile, era conocido por las autoridades desde 1947; según la Comisión Warren, tenía conexiones con la mafia y con políticos. Su crimen eliminó la posibilidad de un juicio con contradicción. La policía de Dallas recogió las pruebas en la escena y a las 22:30 del mismo día envió todo el material al cuartel general del FBI."
+       "texto": "Lee Harvey Oswald fue detenido ochenta minutos después del asesinato del policía de Dallas J. D. Tippit y acusado esa misma tarde de las dos muertes. Negó siempre haber disparado contra el presidente. Nunca fue juzgado: dos días después, el 24 de noviembre, mientras lo trasladaban custodiado por la policía, el gánster de Dallas Jack Ruby —dueño de un club nocturno y de salas de baile— le disparó y lo mató en el sótano de la comisaría de Dallas, ante las cámaras de la televisión nacional. Ruby era conocido por las autoridades desde 1947; según la Comisión Warren, tenía conexiones con la mafia y con políticos. Al matarlo, eliminó la posibilidad de un juicio público con contradicción; con la policía de Dallas desacreditada, la duda creció en la opinión pública y la Comisión Warren fue una consecuencia directa de aquel crimen. La policía de Dallas recogió las pruebas en la escena y a las 22:30 del mismo día envió todo el material al cuartel general del FBI."
       }
      ]
     },
     {
-     "titulo": "Las investigaciones oficiales",
-     "cuando": "diciembre de 1963 – 1998",
+     "titulo": "La Comisión Warren: creación y miembros",
+     "cuando": "25 – 29 de noviembre de 1963",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "El FBI completó la primera investigación: entregó su informe el 9 de diciembre de 1963, diecisiete días después, y concluyó que Oswald hizo los tres disparos. La Comisión Warren la creó el presidente Lyndon B. Johnson el 29 de noviembre de 1963 y la presidió el jefe de la Corte Suprema, Earl Warren. Su informe final se publicó en septiembre de 1964, diez meses después, y concluyó que no había pruebas persuasivas de una conspiración interna o exterior y que Oswald actuó solo.\n\nEl Comité Selecto de la Cámara de Representantes sobre Asesinatos (HSCA), creado en 1976, emitió su informe en 1979. Concluyó que Kennedy fue probablemente asesinado como resultado de una conspiración, que se hicieron cuatro disparos y que un segundo tirador disparó desde el montículo de hierba y falló. Criticó con dureza al FBI, la CIA, la Comisión Warren y el Servicio Secreto por su actuación. En 1998 la Junta de Revisión de Registros de Asesinatos (ARRB) seguía trabajando en la desclasificación por entregas."
+       "texto": "El nuevo presidente Lyndon B. Johnson, originario de Texas, afrontaba el riesgo de que su presidencia quedara debilitada por el descrédito de las autoridades texanas. Tras consultar, entre otros, al director del FBI, J. Edgar Hoover, creó una comisión presidencial por la orden ejecutiva n.º 11 130 del 29 de noviembre de 1963. El asesor Nicholas Katzenbach había recomendado tres días antes una comisión y afirmado que el público debía quedar convencido de que Oswald era el asesino y no tenía cómplices huidos. La vía presidencial evitó una investigación independiente del Congreso y la intervención del fiscal general Robert F. Kennedy.\n\nLa presidió el presidente de la Corte Suprema, Earl Warren, que al principio se negó por principio a servir al poder ejecutivo y aceptó por la presión de Johnson. La integraron congresistas de ambos partidos: Hale Boggs, demócrata de Luisiana; John Sherman Cooper, republicano de Kentucky; Gerald Ford, republicano de Míchigan; Richard Russell Jr., demócrata de Georgia; además del diplomático John J. McCloy, antiguo presidente del Banco Mundial, y Allen Dulles, antiguo director de la CIA despedido por Kennedy tras el fracaso de la invasión de Bahía de Cochinos. Entre los asesores estaba el futuro senador Arlen Specter."
+      }
+     ]
+    },
+    {
+     "titulo": "Los informes del FBI y de la Comisión Warren",
+     "cuando": "9 de diciembre de 1963 – 27 de septiembre de 1964",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El FBI completó la primera investigación: entregó su informe el 9 de diciembre de 1963, diecisiete días después del magnicidio, y concluyó que Oswald hizo los tres disparos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El informe final de la Comisión Warren, de 888 páginas, se entregó al presidente Johnson el 24 de septiembre de 1964 y se hizo público tres días después. Concluyó que los disparos salieron de una ventana del sexto piso del Texas School Book Depository y que solo hubo tres: el primero no dio en el coche y probablemente rebotó en la acera; el segundo entró por la espalda de Kennedy y salió por su garganta; y el tercero, 4,8 segundos después del primero, le alcanzó la cabeza. La misma bala que hirió al presidente en el cuello hirió al gobernador John Connally. El arma habría sido un fusil de cerrojo Carcano M91/38 italiano con mira telescópica y los disparos los hizo Lee Harvey Oswald.\n\nLa Comisión añadió que Oswald había matado al policía J. D. Tippit cuarenta y cinco minutos después del ataque, que Jack Ruby actuó solo al matarlo y que no hubo conspiración de Oswald ni de Ruby ni participación de ningún agente del Gobierno: Oswald actuó sin apoyo y por motivos personales. No halló pruebas persuasivas de una conspiración interna o exterior. La comisión fue criticada después por numerosos estudios; sus conclusiones también han sido respaldadas por estudios posteriores."
+      }
+     ]
+    },
+    {
+     "titulo": "La película de Zapruder",
+     "cuando": "22 de noviembre de 1963 – 1994",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Abraham Zapruder filmó la comitiva desde un pedestal de hormigón de la calle Elm, en la plaza Dealey, con una cámara doméstica Bell & Howell. La película es muda, en color y de 8 milímetros: 26,6 segundos y 486 fotogramas rodados a una media de 18,3 por segundo. Recoge el momento en que la comitiva gira hacia Elm y el disparo mortal en la cabeza (fotograma 313). La cámara sirvió de reloj para reconstruir la secuencia de los disparos y la película fue una prueba esencial para las audiencias de la Comisión Warren y para todas las investigaciones posteriores.\n\nLa revista Life compró los derechos a Zapruder: primero por 50.000 dólares y luego por 150.000 con todos los derechos, incluido el cinematográfico. Life publicó unas 30 imágenes en blanco y negro el 29 de noviembre de 1963. La película no se emitió en la televisión nacional de EE. UU. hasta el 6 de marzo de 1975, en el programa «Good Night America» de ABC, con la intervención de Robert Groden y Dick Gregory. En 1994 la Biblioteca del Congreso la incluyó en el Registro Nacional de Cine, la primera película amateur elegida."
+      }
+     ]
+    },
+    {
+     "titulo": "La investigación de la Cámara y las revisiones posteriores",
+     "cuando": "1975 – 1998",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La reacción pública a la emisión de 1975 llevó a la investigación Hart-Schweiker del Senado, que contribuyó a la comisión Church sobre los abusos de las agencias de inteligencia y, a su vez, a la creación del Comité Selecto de la Cámara de Representantes sobre Asesinatos (HSCA), creado en 1976. En su informe de 1979 el HSCA concluyó que Kennedy fue probablemente asesinado como resultado de una conspiración, sin identificarla: sostuvo que se hicieron cuatro disparos y que un segundo tirador disparó desde el montículo de hierba y falló. Se apoyó sobre todo en el análisis de una grabación acústica de la policía de Dallas (Dictabelt) que indicaba un cuarto disparo. Criticó con dureza al FBI, la CIA, la Comisión Warren y el Servicio Secreto por su actuación. Un panel de la Academia Nacional de Ciencias concluyó en 1982 que los datos acústicos fiables no respaldan un segundo tirador. En 1998 la Junta de Revisión de Registros de Asesinatos (ARRB) seguía trabajando en la desclasificación por entregas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien plantea el caso como sigue abierto y recomienda buscar fuentes sobre la película de Zapruder, la Comisión Warren y la investigación posterior de la Cámara de 1979."
       }
      ]
     },
@@ -10718,7 +10779,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "El asesinato sigue siendo objeto de especulación y de teorías conspirativas. Se ha estudiado repetidamente la posibilidad de que Oswald fuera un agente de la CIA, a partir de las revelaciones de Victor Marchetti. En 1967 el fiscal de Nueva Orleans Jim Garrison abrió su propia investigación, que Oliver Stone llevó al cine en 1991. En 1994 James Files se autoinculpó de haber disparado desde el montículo de hierba. E. Howard Hunt, miembro de la CIA, habría confesado en su lecho de muerte, según su hijo, que Lyndon B. Johnson fue el instigador intelectual; la viuda y otros hijos lo desmintieron, sugirieron que se manipuló la lucidez del enfermo para obtener dinero y el material fue considerado no concluyente por el Los Angeles Times."
+       "texto": "El asesinato sigue siendo objeto de especulación y de teorías conspirativas. Se ha estudiado repetidamente la posibilidad de que Oswald fuera un agente de la CIA, a partir de las revelaciones de Victor Marchetti. En 1967 el fiscal de Nueva Orleans Jim Garrison abrió su propia investigación, que Oliver Stone llevó al cine en 1991. En 1994 James Files se autoinculpó de haber disparado desde el montículo de hierba. E. Howard Hunt, miembro de la CIA, habría confesado en su lecho de muerte, según su hijo, que Lyndon B. Johnson fue el instigador intelectual; la viuda y otros hijos lo desmintieron, sugirieron que se manipuló la lucidez del enfermo para obtener dinero y el material fue considerado no concluyente por el diario Los Angeles Times."
       },
       {
        "nivel": "tesis",
@@ -10741,7 +10802,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Queda abierto, y es el centro del caso, si Oswald actuó solo. La Comisión Warren dijo que sí; el HSCA dijo que probablemente hubo conspiración y un segundo tirador. Las pruebas físicas —el número de disparos, la trayectoria de la llamada bala mágica, las fotos y radiografías desaparecidas— siguen discutiéndose. Para seguir el dinero y el poder harían falta los papeles de la CIA y del FBI sobre Oswald, sus viajes y su financiación, y los del entorno de Ruby; no se han consultado aquí los informes completos de la Comisión Warren ni del HSCA."
+       "texto": "Queda abierto, y es el centro del caso, si Oswald actuó solo: la Comisión Warren concluyó que sí y el HSCA que probablemente hubo conspiración y un segundo tirador. Las dos conclusiones oficiales, la de 1964 y la de 1979, no coinciden, y las pruebas físicas —el número de disparos, la trayectoria de la llamada bala mágica, las fotos y radiografías desaparecidas— siguen discutiéndose. La presencia de Allen Dulles, antiguo director de la CIA, en la comisión es un dato que alimenta las dudas, pero no prueba nada por sí solo. Para seguir el dinero y el poder harían falta los papeles de la CIA y del FBI sobre Oswald, sus viajes y su financiación, y los del entorno de Ruby; no se han consultado aquí los informes completos de la Comisión Warren ni del HSCA. La controversia sigue abierta."
       }
      ]
     }
@@ -10750,10 +10811,6 @@ window.CRONO = {
     {
      "id": "memorando-cia-1967",
      "nota": "Despacho de la CIA de 1967 sobre los críticos del informe Warren."
-    },
-    {
-     "id": "comision-warren-zapruder-1964",
-     "nota": "Comisión Warren (1964) y película de Zapruder sobre este hecho."
     },
     {
      "id": "lee-harvey-oswald",
@@ -10774,9 +10831,16 @@ window.CRONO = {
     {
      "id": "ley-de-registros-jfk-1992",
      "nota": "Documentación oficial."
+    },
+    {
+     "id": "john-f-kennedy",
+     "nota": "Presidente asesinado."
     }
    ],
    "estado": "aprobado",
+   "alias": [
+    "comision-warren-zapruder-1964"
+   ],
    "naturaleza": "conflictos-belicos",
    "vista": "politica"
   },
@@ -33737,142 +33801,6 @@ window.CRONO = {
    "vista": "economia"
   },
   {
-   "id": "comision-warren-zapruder-1964",
-   "tipo": "hecho",
-   "titulo": "La Comisión Warren y la película de Zapruder (1963-1964)",
-   "carril": "politica-economia",
-   "temas": [],
-   "fecha": {
-    "desde": 1964,
-    "aprox": false,
-    "texto": "informe del 24 de septiembre de 1964"
-   },
-   "resumen": "Comisión presidencial que en 1964 concluyó que Oswald mató a Kennedy y actuó solo, y película doméstica de Zapruder, prueba esencial de la investigación. Las conclusiones han sido discutidas y también respaldadas por estudios posteriores.",
-   "segun": [
-    {
-     "autor": "smiguel1",
-     "obra": "pistas-2026-11-20",
-     "ubicacion": "nota de captura, pistas por investigar",
-     "url": null,
-     "resumen": "Pista de SMiguel1: buscar fuente sobre la película de Zapruder, la Comisión Warren y la investigación posterior de la Cámara (1979), un caso que sigue abierto.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "La Comisión Warren, creada por el presidente Johnson el 29 de noviembre de 1963 y presidida por el juez Earl Warren, presentó su informe de 888 páginas el 24 de septiembre de 1964: concluyó que Lee Harvey Oswald mató a Kennedy y actuó solo, y que Jack Ruby actuó solo al matar a Oswald. Sus conclusiones han sido discutidas y también respaldadas por estudios posteriores. La película de Zapruder, muda y en 8 mm, rodada el 22 de noviembre de 1963 en Dealey Plaza (26,6 segundos, 486 fotogramas), fue prueba esencial para la comisión y para todas las investigaciones posteriores; en 1994 entró en el Registro Nacional de Cine de EE. UU. La comisión de la Cámara de 1979 (HSCA) llegó a otra conclusión, que se recoge en la ficha del asesinato.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Warren Commission (en)",
-      "url": "https://en.wikipedia.org/wiki/Warren_Commission",
-      "consultado": "2026-11-22"
-     },
-     {
-      "titulo": "Wikipedia: Zapruder film (en)",
-      "url": "https://en.wikipedia.org/wiki/Zapruder_film",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Wikipedia (es): Comisión Warren",
-      "url": "https://es.wikipedia.org/wiki/Comisi%C3%B3n_Warren",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Wikipedia (en): Warren Commission",
-      "url": "https://en.wikipedia.org/wiki/Warren_Commission",
-      "consultado": "2026-11-27"
-     },
-     {
-      "titulo": "Wikipedia (en): Zapruder film",
-      "url": "https://en.wikipedia.org/wiki/Zapruder_film",
-      "consultado": "2026-12-20"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "asesinato-kennedy",
-     "nota": "Hecho que investigó; incluye la comisión de 1979 y la Academia de Ciencias."
-    },
-    {
-     "id": "john-f-kennedy",
-     "nota": "Presidente asesinado."
-    },
-    {
-     "id": "memorando-cia-1967",
-     "nota": "Despacho de la CIA sobre sus críticos."
-    }
-   ],
-   "estado": "borrador",
-   "naturaleza": "gobiernos",
-   "detalle": [
-    {
-     "titulo": "Antecedentes: el crimen y la muerte de Oswald",
-     "cuando": "22 – 24 de noviembre de 1963",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "John F. Kennedy fue asesinado en Dallas el 22 de noviembre de 1963. Dos días después, el 24 de noviembre, el dueño de un club nocturno Jack Ruby mató a tiros a Lee Harvey Oswald, el acusado, en el sótano de la comisaría de Dallas, ante las cámaras de la televisión nacional. Sin juicio público y con la policía de Dallas desacreditada, la duda creció en la opinión pública, y la Comisión Warren fue una consecuencia directa de ese crimen."
-      }
-     ]
-    },
-    {
-     "titulo": "La Comisión Warren: creación y miembros",
-     "cuando": "25 – 29 de noviembre de 1963",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El nuevo presidente Lyndon B. Johnson, originario de Texas, afrontaba el riesgo de que su presidencia quedara debilitada por el descrédito de las autoridades texanas. Tras consultar, entre otros, al director del FBI, J. Edgar Hoover, creó una comisión presidencial por la orden ejecutiva n.º 11 130 del 29 de noviembre de 1963. El asesor Nicholas Katzenbach había recomendado tres días antes una comisión y afirmado que el público debía quedar convencido de que Oswald era el asesino y no tenía cómplices huidos. La vía presidencial evitó una investigación independiente del Congreso y la intervención del fiscal general Robert F. Kennedy.\n\nLa presidió el presidente de la Corte Suprema, Earl Warren, que al principio se negó por principio a servir al poder ejecutivo y aceptó por la presión de Johnson. La integraron congresistas de ambos partidos: Hale Boggs, demócrata de Luisiana; John Sherman Cooper, republicano de Kentucky; Gerald Ford, republicano de Míchigan; Richard Russell Jr., demócrata de Georgia; además del diplomático John J. McCloy, antiguo presidente del Banco Mundial, y Allen Dulles, antiguo director de la CIA despedido por Kennedy tras el fracaso de la invasión de Bahía de Cochinos. Entre los asesores estaba el futuro senador Arlen Specter."
-      }
-     ]
-    },
-    {
-     "titulo": "El informe y sus conclusiones",
-     "cuando": "24 – 27 de septiembre de 1964",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El informe final, de 888 páginas, se entregó al presidente Johnson el 24 de septiembre de 1964 y se hizo público tres días después. Concluyó que los disparos salieron de una ventana del sexto piso del Texas School Book Depository, que solo hubo tres, que la misma bala que hirió al presidente en el cuello hirió al gobernador John Connally y que los disparos los hizo Lee Harvey Oswald. Añadió que Oswald había matado al policía J. D. Tippit cuarenta y cinco minutos después del ataque, que Jack Ruby actuó solo al matarlo y que no hubo conspiración de Oswald ni de Ruby ni ningún agente del Gobierno implicado: Oswald actuó sin apoyo y por motivos personales. La comisión fue criticada después por numerosos estudios."
-      }
-     ]
-    },
-    {
-     "titulo": "La película de Zapruder",
-     "cuando": "22 de noviembre de 1963 – 1994",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Abraham Zapruder filmó la comitiva desde un pedestal de hormigón de la calle Elm, en la plaza Dealey, con una cámara doméstica Bell & Howell. La película es muda, en color y de 8 milímetros: 26,6 segundos y 486 fotogramas rodados a una media de 18,3 por segundo. Recoge el momento en que la comitiva gira hacia Elm y el disparo mortal en la cabeza (fotograma 313). La cámara sirvió de reloj para reconstruir la secuencia de los disparos y la película fue una prueba esencial para las audiencias de la Comisión Warren y para todas las investigaciones posteriores.\n\nLa revista Life compró los derechos a Zapruder: primero por 50.000 dólares y luego por 150.000 con todos los derechos, incluido el cinematográfico. Life publicó unas 30 imágenes en blanco y negro el 29 de noviembre de 1963. La película no se emitió en la televisión nacional de EE. UU. hasta el 6 de marzo de 1975, en el programa «Good Night America» de ABC, con la intervención de Robert Groden y Dick Gregory. En 1994 la Biblioteca del Congreso la incluyó en el Registro Nacional de Cine, la primera película amateur elegida."
-      }
-     ]
-    },
-    {
-     "titulo": "La investigación de la Cámara y el caso abierto",
-     "cuando": "1975 – 1979",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "La reacción pública a la emisión de 1975 llevó a la investigación Hart-Schweiker del Senado, que contribuyó a la comisión Church sobre los abusos de las agencias de inteligencia y, a su vez, a la creación a finales de los setenta del Comité Selecto de la Cámara sobre Asesinatos (HSCA). En su informe de 1979 el HSCA concluyó que Kennedy fue probablemente víctima de una conspiración, conclusión que no coincide con la de la Comisión Warren."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien plantea el caso como sigue abierto y recomienda buscar fuentes sobre la película de Zapruder, la Comisión Warren y la investigación posterior de la Cámara de 1979."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "Las dos conclusiones oficiales, la de 1964 y la de 1979, no coinciden. La presencia de Allen Dulles, antiguo director de la CIA, en la comisión es un dato que alimenta las dudas, pero no prueba nada por sí solo. No se han leído aquí los textos completos de ambos informes."
-      }
-     ]
-    }
-   ],
-   "vista": "politica"
-  },
-  {
    "id": "comite-church-1975",
    "tipo": "hecho",
    "titulo": "El Comité Church investiga a los servicios de inteligencia (1975-1976)",
@@ -33968,15 +33896,11 @@ window.CRONO = {
    "conexiones": [
     {
      "id": "asesinato-kennedy",
-     "nota": "Reabrió el caso."
+     "nota": "Reabrió el caso y revisó las conclusiones de la Comisión Warren."
     },
     {
      "id": "asesinato-de-martin-luther-king-1968",
      "nota": "El otro caso."
-    },
-    {
-     "id": "comision-warren-zapruder-1964",
-     "nota": "Revisó sus conclusiones."
     }
    ],
    "estado": "aprobado",
@@ -37728,20 +37652,25 @@ window.CRONO = {
     "texto": "18 de septiembre de 1814 – 9 de junio de 1815",
     "hasta": 1815
    },
-   "resumen": "Las potencias vencedoras de Napoleón rehacen las fronteras de Europa y restauran las monarquías.",
+   "resumen": "El Congreso de Viena (18 de septiembre de 1814 – 9 de junio de 1815) fue la gran conferencia internacional que reorganizó Europa tras la derrota de Napoleón. Las potencias vencedoras restauraron monarquías, redibujaron fronteras y buscaron un equilibrio de poder; de él salieron la Confederación Germánica, el Congreso de Polonia y una nueva ordenación de Italia y de las posesiones coloniales.",
    "segun": [],
    "oficial": {
-    "resumen": "El Congreso de Viena se reunió del 18 de septiembre de 1814 al 9 de junio de 1815 para restablecer fronteras tras la derrota de Napoleón y asegurar un equilibrio de poder. Sus principios fueron la legitimidad monárquica y ese equilibrio; el impulsor principal fue Metternich.",
+    "resumen": "El Congreso de Viena se reunió entre el 18 de septiembre de 1814 y el 9 de junio de 1815 para restablecer las fronteras de Europa y asegurar un equilibrio de poder tras la derrota de Napoleón. Lo impulsó el austríaco Metternich, con Castlereagh por el Reino Unido y Talleyrand por la Francia vencida; las decisiones principales las tomaron Austria, Rusia, Prusia y el Reino Unido. Se inspiró en la legitimidad monárquica y el equilibrio de poder. Supuso la restauración de las monarquías, la creación de la Confederación Germánica, un reino de Polonia bajo el zar, el engrandecimiento de Prusia y Austria y la unión de los Países Bajos del norte y del sur. Su orden, defendido por la Santa Alianza y el Concierto de Europa, se mantuvo hasta la Primera Guerra Mundial, aunque no impidió las oleadas revolucionarias del siglo XIX.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Congreso de Viena",
       "url": "https://es.wikipedia.org/wiki/Congreso_de_Viena",
-      "consultado": "2026-11-29"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "EBSCO Research Starters: Congress of Vienna",
       "url": "https://www.ebsco.com/research-starters/history/congress-vienna/",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Wikipedia (en): Congress of Vienna",
+      "url": "https://en.wikipedia.org/wiki/Congress_of_Vienna",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -37749,30 +37678,127 @@ window.CRONO = {
    "conexiones": [
     {
      "id": "guerras-napoleonicas",
-     "nota": "Hecho relacionado."
+     "nota": "La derrota de Napoleón al final de esas guerras abrió el Congreso de Viena."
+    },
+    {
+     "id": "napoleon-bonaparte",
+     "nota": "Su derrota y exilio en Elba permitieron la reunión; su regreso marcó los Cien Días."
     },
     {
      "id": "santa-alianza-1815",
-     "nota": "Hecho relacionado."
+     "nota": "Alianza de Rusia, Austria y Prusia para defender el orden restaurado en Viena."
+    },
+    {
+     "id": "batalla-de-waterloo-1815",
+     "nota": "La derrota final de Napoleón llegó nueve días después de firmarse el Acta Final."
+    },
+    {
+     "id": "fernando-vii",
+     "nota": "Se negó a firmar el Acta Final hasta 1817."
     }
    ],
    "estado": "aprobado",
    "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Quién marcó la línea",
-     "nivel": "hecho",
-     "texto": "Metternich y el británico Castlereagh quisieron que los monarcas garantizaran el orden y sofocaran el liberalismo; la idea agradó al zar Alejandro I."
+     "titulo": "Antecedentes: la Europa posterior a Napoleón",
+     "cuando": "1814",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la derrota de Napoleón Bonaparte y su exilio en la isla de Elba, las potencias coaligadas se reunieron en Viena para reorganizar Europa. Buscaban restablecer las fronteras anteriores a la Revolución francesa y garantizar la paz mediante un equilibrio entre las grandes potencias. El príncipe Klemens von Metternich, ministro de Exteriores de Austria, fue el principal impulsor, junto con el británico lord Castlereagh. Sus principios fueron la legitimidad de las monarquías y el equilibrio de poder; el conservadurismo político dominó el Congreso y se propuso frenar el liberalismo y el nacionalismo revolucionario."
+      }
+     ]
     },
     {
-     "titulo": "Acta Final",
-     "nivel": "hecho",
-     "texto": "Los cambios territoriales y las alianzas se recogieron en un Acta Final firmada nueve días antes de Waterloo. Fernando VII se negó a firmarla hasta 1817."
+     "titulo": "Cómo se negoció: conferencias, comités y salones",
+     "cuando": "1814–1815",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Congreso no fue una asamblea plenaria permanente: los asuntos se negociaban en conferencias bilaterales y comités, y el acta general se redactó al final. Las cenas y bailes de Viena fueron un escenario importante de la diplomacia, hasta el punto de que circuló la burla de que «el Congreso baila, pero no avanza». Acudieron delegados de casi todos los Estados europeos, excepto el Imperio otomano, además de corporaciones, la Iglesia y grupos de interés. Las cuatro potencias vencedoras —Austria, Rusia, Prusia y Reino Unido— llevaron el peso de las decisiones; Francia, aunque derrotada, consiguió entrar en el grupo de grandes potencias gracias a Talleyrand."
+      }
+     ]
     },
     {
-     "titulo": "Principios y resultado",
-     "nivel": "hecho",
-     "texto": "La fuente resume los principios en legitimidad, seguridad y compensación; hubo fuertes disputas sobre Polonia y nació la Confederación Germánica bajo presidencia austriaca."
+     "titulo": "Los protagonistas",
+     "cuando": "1814–1815",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Junto a Metternich y Castlereagh —sustituido en parte por el duque de Wellington— estuvieron el zar Alejandro I de Rusia, acompañado por Nesselrode y Razumovski; el rey Federico Guillermo III de Prusia, con Hardenberg y Guillermo de Humboldt; y el emperador Francisco I de Austria. Por la Francia de Luis XVIII intervino Charles Maurice de Talleyrand. España estuvo representada por Pedro Gómez Labrador, marqués de Labrador, con escasa capacidad de influencia. También hubo comitivas alemanas, portuguesas, del Papado, de Suiza y de San Marino, entre otras."
+      }
+     ]
+    },
+    {
+     "titulo": "La disputa por Polonia y Sajonia",
+     "cuando": "1814–1815",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El asunto más complejo fue el reparto de Polonia y Sajonia. Rusia quería la mayor parte del antiguo Ducado de Varsovia y Prusia, todo el reino de Sajonia, cuyo rey había sido aliado de Napoleón. Austria y el Reino Unido temían que Rusia y Prusia se hicieran demasiado fuertes. Talleyrand acercó a Francia a ambas y el 3 de enero de 1815 las tres potencias firmaron un tratado defensivo. El pulso se resolvió por compromiso: Rusia obtuvo la mayor parte de Polonia como reino bajo el zar (la llamada Polonia del Congreso), Prusia recibió parte de Sajonia y Cracovia quedó como ciudad libre bajo protección conjunta. Las fuentes consultadas discrepan en el porcentaje de Sajonia que se quedó Prusia."
+      }
+     ]
+    },
+    {
+     "titulo": "El Acta Final y los Cien Días",
+     "cuando": "9 de junio de 1815",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Acta Final se firmó el 9 de junio de 1815, nueve días antes de la batalla de Waterloo, y recogió los tratados separados. La suscribieron Austria, Francia, Portugal, Prusia, Rusia, Suecia-Noruega y Reino Unido; España lo hizo más tarde, en 1817. El regreso de Napoleón desde Elba en marzo de 1815 no interrumpió las negociaciones, aunque Wellington tuvo que marchar al frente durante los Cien Días. Después de la derrota definitiva de Napoleón, las potencias impusieron a Francia un segundo tratado de París en noviembre de 1815, con nuevas cesiones, indemnizaciones y guarniciones extranjeras."
+      }
+     ]
+    },
+    {
+     "titulo": "Europa central: Alemania, Polonia y Rusia",
+     "cuando": "1815",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Alemania se simplificó: de casi trescientos estados del desaparecido Sacro Imperio Romano Germánico pasó a una Confederación Germánica de 38 o 39 estados, presidida por Austria; las fuentes consultadas difieren en la cifra. Rusia se quedó con la mayor parte del Ducado de Varsovia como Reino de Polonia, además de Finlandia y Besarabia. Prusia obtuvo la Pomerania sueca, Renania, Westfalia y parte de Sajonia, y Austria recuperó el Tirol, Salzburgo, Lombardía y el Véneto, Dalmacia y las Provincias Ilirias. Varios príncipes de la casa de Habsburgo recibieron Toscana, Módena y Parma."
+      }
+     ]
+    },
+    {
+     "titulo": "Italia, Países Bajos y Suiza",
+     "cuando": "1815",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Italia, Austria se consolidó como potencia dominante. El rey de Cerdeña recuperó el Piamonte y obtuvo Génova; los Estados Pontificios volvieron al Papa, salvo Aviñón y el Condado Venesino, y el Reino de las Dos Sicilias pasó de nuevo a los Borbones. Los antiguos Países Bajos austríacos se unieron a las provincias holandesas en el Reino Unido de los Países Bajos, bajo la casa de Orange, como barrera frente a Francia. Suiza recibió Ginebra y el Cantón del Valais y se reconoció su neutralidad. Dinamarca perdió Noruega, que se unió a Suecia, y recibió en compensación el ducado de Lauenburgo."
+      }
+     ]
+    },
+    {
+     "titulo": "Ultramar, comercio y la posición de Francia",
+     "cuando": "1815",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Reino Unido conservó Malta, Ceilán, la colonia del Cabo, Heligoland, Mauricio y otras posesiones, lo que reforzó su dominio de las rutas marítimas. Francia perdió las conquistas de la etapa napoleónica; el primer tratado de París la había devuelto a las fronteras de 1792 y el de noviembre de 1815 le impuso condiciones más duras. El Acta Final prohibió la trata de esclavos y garantizó la libre navegación de varios ríos, entre ellos el Rin y el Danubio. Portugal obtuvo el reconocimiento de sus derechos sobre Brasil como Reino Unido de Portugal, Brasil y Algarve."
+      }
+     ]
+    },
+    {
+     "titulo": "España y Portugal",
+     "cuando": "1814–1817",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La España de Fernando VII quedó al margen de las grandes decisiones. Pedro Gómez Labrador pidió ayuda para recuperar Luisiana y sostener la guerra en las colonias americanas, y apoyo para los Borbones de Parma, pero las potencias no se lo concedieron. España se negó a firmar el Acta Final hasta 1817, cuando aceptó el tratado accesorio de París. Portugal consiguió que se reconociera su dominio sobre Brasil. El artículo CV del Acta Final reconocía el derecho portugués sobre Olivenza; España nunca la devolvió."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto: el balance del Congreso",
+     "cuando": "Siglo XIX – XXI",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los historiadores discrepan sobre la valoración del Congreso. Unos destacan que el orden de Viena evitó una guerra general entre las potencias europeas hasta 1914 y que fue un precedente del Concierto de Europa; otros subrayan que consagró una restauración reaccionaria que ignoró las aspiraciones nacionales y liberales, y que las revoluciones de 1820, 1830 y 1848 pusieron a prueba ese orden. También se discute cuánto puede compararse con las organizaciones internacionales posteriores, como la Sociedad de Naciones o la ONU."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -61563,22 +61589,30 @@ window.CRONO = {
   {
    "id": "gates-fundacion-vacunas-acusaciones",
    "tipo": "hecho",
-   "titulo": "Acusaciones a la Fundación Gates por sus vacunas en África y la India",
+   "titulo": "Bill Gates y la Fundación Gates: vacunas, población y acusaciones de esterilización",
    "carril": "politica-economia",
    "temas": [
     "ciencia-saber"
    ],
    "fecha": null,
-   "resumen": "Verificadores (AFP, Science Feedback, Africa Check, Snopes) consideran falsas las acusaciones de esterilización: las vacunas del tétanos de Kenia no contienen la hormona hCG que decían.",
+   "resumen": "Verificadores (AFP, Science Feedback, Africa Check y Snopes) consideran falsas las acusaciones de esterilización: las vacunas del tétanos de Kenia no contenían la hormona hCG que decían. En una charla TED de febrero de 2010, Bill Gates dijo que con mejor sanidad y vacunas se podría reducir el crecimiento de la población en un 10-15 %; PolitiFact y AAP explican que se refería a bajar el ritmo de crecimiento al caer la mortalidad infantil y, con ella, la natalidad, no a reducir la población existente.",
    "segun": [
     {
      "autor": "jorge-guerra",
      "obra": "la-farmafia",
      "ubicacion": "transcripción .txt, línea 17",
      "url": "https://www.youtube.com/watch?v=64WAnqNgjls",
-     "resumen": "Según el autor, Gates dona dinero para comprar vacunas a empresas en las que tiene intereses e invierte en Bayer y Monsanto; le atribuye además esterilizaciones masivas de mujeres africanas sin su consentimiento, la creación de un terreno para experimentar con la población de África y la prohibición de sus vacunas en la India.",
+     "resumen": "Según el autor, Bill Gates es un defensor de la reducción de la población mundial y dona dinero para comprar vacunas a empresas en las que tiene intereses e invierte en Bayer y Monsanto; le atribuye además esterilizaciones masivas de mujeres africanas sin su consentimiento, la creación de un terreno para experimentar con la población de África y la prohibición de sus vacunas en la India.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "ruben-ndm",
+     "obra": "web-ndm-1",
+     "ubicacion": "artículo «Agentes de la Corona británica» (14-07-2021)",
+     "url": null,
+     "resumen": "Dice que Gates declara el mundo superpoblado y propone vacunas para frenar el crecimiento de la población, y que financia vacunas mortales.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -61633,121 +61667,7 @@ window.CRONO = {
       "titulo": "Bill & Melinda Gates Foundation Trust: formulario 990-PF de 2007 (copia archivada)",
       "url": "https://web.archive.org/web/2012id_/http://www.gatesfoundation.org/about/Documents/2007-trust-form-990-pf-public-disclosure.pdf",
       "consultado": "2026-12-20"
-     }
-    ]
-   },
-   "conexiones": [
-    {
-     "id": "gates-vacunas-poblacion-2010",
-     "nota": "La charla TED de 2010 que el vídeo reproduce."
-    },
-    {
-     "id": "financiacion-privada-oms",
-     "nota": "Papel de la Fundación Gates en la OMS."
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "La Fundación Gates",
-     "cuando": "1994 – 2000",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "La Fundación Gates es una fundación privada estadounidense creada por Bill Gates y Melinda French Gates, con sede en Seattle. Se constituyó en 1994 como William H. Gates Foundation y se lanzó en 2000. Es una de las fundaciones benéficas más ricas del mundo: a 31 de diciembre de 2025 tenía 91 000 millones de dólares en activos. Sus objetivos declarados son mejorar la salud y reducir la pobreza extrema en el mundo y ampliar la educación y el acceso a la tecnología en Estados Unidos."
-      }
-     ]
-    },
-    {
-     "titulo": "Las vacunas que financia",
-     "cuando": "2002 – 2022",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En mayo de 2002 la fundación compró acciones de las farmacéuticas Johnson & Johnson, Merck y Pfizer. En 2003 donó 27 millones de dólares al programa de vacunas infantiles de PATH, entre otras partidas sanitarias. En enero de 2005 dio 750 millones a la Alianza GAVI; entre 2016 y 2020 aportó a GAVI 1553 millones, y en la cumbre de vacunas de junio de 2020 prometió 1600 millones para los cinco años siguientes, casi el 20 % del total. En septiembre de 2016 dio 17,25 millones a Pfizer para desarrollar una vacuna contra el estreptococo del grupo B, renovada en 2022.\n\nLa enciclopedia atribuye a las campañas de vacunación financiadas por Gates una caída del 90 % de las muertes por sarampión en África desde 2000. Desde 2017 la fundación apoya también la Coalición para las Innovaciones en Preparación ante Epidemias (CEPI)."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Las inversiones en Bayer y Monsanto constan en declaraciones fiscales y en prensa. El formulario 990-PF de la Fundación Gates de 2005 registra 32 400 acciones de Bayer AG con un valor de mercado de 1 348 693 dólares, y el del Gates Foundation Trust de 2007 registra 57 319 acciones de Bayer AG por 5 240 218 dólares. En 2010 el periódico The Guardian informó de que el fideicomiso había comprado 500 000 acciones de Monsanto por unos 23 millones de dólares. No se ha comprobado si la Fundación mantiene esas inversiones en la actualidad."
-      }
-     ]
-    },
-    {
-     "titulo": "Las acusaciones",
-     "cuando": "Siglo XXI",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Bill Gates y los proyectos de su fundación han sido objeto de numerosas teorías conspirativas que circulan por redes sociales. Se le ha acusado de intentar despoblar el mundo, de distribuir vacunas dañinas o poco éticas y de implantar microchips que violan la privacidad. La afirmación de que la vacunación forzosa serviría para despoblar la Tierra circuló en 2011 a partir de una cita mal atribuida a Gates; la teoría de los microchips se difundió en 2020 y, según una encuesta de YouGov de ese año, un 28 % de los estadounidenses la creía."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sostiene que Gates dona dinero para comprar vacunas a empresas en las que tiene intereses e invierte en Bayer y Monsanto. La misma versión le atribuye esterilizaciones masivas de mujeres africanas sin su consentimiento, la creación de un terreno para experimentar con la población de África y la prohibición de sus vacunas en la India."
-      }
-     ]
-    },
-    {
-     "titulo": "Qué se ha comprobado",
-     "cuando": "2011 – 2026",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Las páginas consultadas califican esas acusaciones de teorías conspirativas sin fundamento: la enciclopedia inglesa dice que Gates ha sido acusado de forma increíble de despoblar el mundo, distribuir vacunas dañinas o poco éticas e implantar microchips. Las compras de acciones de Johnson & Johnson, Merck y Pfizer en 2002 están documentadas, y también las donaciones a GAVI, PATH y Pfizer para vacunas."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Science Feedback revisó las acusaciones. La vacuna contra el tétanos de las campañas financiadas por la Fundación no contenía hCG. El origen del rumor fue un pequeño ensayo clínico realizado en India en 1994 para desarrollar una vacuna anticonceptiva que unía la gonadotropina coriónica humana (hCG) a una toxina tetánica modificada; aquel ensayo se vinculó erróneamente a las campañas de vacunación contra el tétanos en Kenia. Unos kits de embarazo, inadecuados para medir la hCG en vacunas, dieron falsos positivos; un análisis de laboratorio con una técnica más adecuada no halló hCG en la vacuna.\n\nSobre el virus del papiloma humano (VPH), la revisión señala que las vacunas Gardasil y Cervarix no eran experimentales cuando se realizó el estudio de PATH en India en 2009, que las muertes investigadas no se relacionaron con la vacuna y que el Gobierno indio absolvió a las organizaciones implicadas y nunca demandó ni prohibió a PATH ni a la Fundación Gates; PATH recibió una advertencia por no gestionar adecuadamente el consentimiento ético."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "Las verificaciones leídas desmienten la acusación de esterilización: la vacuna contra el tétanos de las campañas en Kenia no contenía hCG y la acusación procede de un ensayo anticonceptivo distinto mal relacionado con ella. Sobre el VPH, el estudio de PATH en India no prohibió ni demandó a la Fundación, aunque PATH fue advertida por irregularidades en el consentimiento. Las fuentes no confirman que las donaciones a vacunas se hicieran para beneficiar a empresas en las que la Fundación tuviera intereses ni la creación de un terreno para experimentar con la población de África; esa motivación sigue sin respaldo en lo leído. Las inversiones en Bayer y Monsanto existieron al menos en 2005-2010, pero no se ha comprobado si siguen vigentes ni se ha establecido un vínculo causal con las donaciones a vacunas."
-      }
-     ]
-    }
-   ],
-   "naturaleza": "banca",
-   "vista": "economia"
-  },
-  {
-   "id": "gates-vacunas-poblacion-2010",
-   "tipo": "hecho",
-   "titulo": "Gates y las vacunas para reducir el crecimiento de la población",
-   "carril": "politica-economia",
-   "temas": [
-    "ciencia-saber"
-   ],
-   "fecha": {
-    "desde": 2010,
-    "fuente": "oficial"
-   },
-   "resumen": "En una charla TED de febrero de 2010 sobre emisiones de CO2, Bill Gates dijo que con mejor sanidad y vacunas se podría reducir el crecimiento de la población en un 10-15 %.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "web-ndm-1",
-     "ubicacion": "artículo «Agentes de la Corona británica» (14-07-2021)",
-     "url": null,
-     "resumen": "Dice que Gates declara el mundo superpoblado y propone vacunas para frenar el crecimiento de la población, y que financia vacunas mortales.",
-     "contradice": []
-    },
-    {
-     "autor": "jorge-guerra",
-     "obra": "la-farmafia",
-     "ubicacion": "transcripción .txt, línea 17",
-     "url": "https://www.youtube.com/watch?v=64WAnqNgjls",
-     "resumen": "Según el autor, Bill Gates es un reconocido defensor e impulsor de la reducción de la población mundial, y el vídeo incluye a continuación un audio suyo en ese sentido.",
-     "contradice": [],
-     "coincide": []
-    }
-   ],
-   "oficial": {
-    "resumen": "En una charla TED de febrero de 2010 sobre emisiones de CO2, Bill Gates dijo que con mejor sanidad y vacunas se podría reducir el crecimiento de la población en un 10-15 %. Las verificaciones (PolitiFact, AAP) explican que se refería a bajar el ritmo de crecimiento al caer la mortalidad infantil y con ella la natalidad, no a reducir la población existente.",
-    "fuentes": [
+     },
      {
       "titulo": "PolitiFact (11-10-2021)",
       "url": "https://politifact.com/factchecks/2021/oct/11/blog-posting/bill-gates-didnt-say-he-wanted-use-vaccines-reduce/",
@@ -61759,34 +61679,17 @@ window.CRONO = {
       "consultado": "2026-11-14"
      },
      {
-      "titulo": "Bill Gates didn’t say he wanted to use vaccines to reduce the population – PolitiFact",
-      "url": "https://politifact.com/factchecks/2021/oct/11/blog-posting/bill-gates-didnt-say-he-wanted-use-vaccines-reduce/",
-      "consultado": "2026-11-27"
-     },
-     {
-      "titulo": "Bill Gates vaccination TedTalk hasn't been 'scrubbed' | AAP",
-      "url": "https://www.aap.com.au/factcheck/bill-gates-vaccination-tedtalk-hasnt-been-scrubbed/",
-      "consultado": "2026-11-27"
-     },
-     {
-      "titulo": "Wikipedia (en): Bill Gates",
-      "url": "https://en.wikipedia.org/wiki/Bill_Gates",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia (en): Gates Foundation",
-      "url": "https://en.wikipedia.org/wiki/Gates_Foundation",
-      "consultado": "2026-12-19"
-     },
-     {
       "titulo": "Wikipedia (en): Demographic transition",
       "url": "https://en.wikipedia.org/wiki/Demographic_transition",
       "consultado": "2026-12-19"
      }
     ]
    },
-   "citas": [],
    "conexiones": [
+    {
+     "id": "financiacion-privada-oms",
+     "nota": "Papel de la Fundación Gates en la OMS."
+    },
     {
      "id": "nssm-200-1974",
      "nota": ""
@@ -61810,21 +61713,43 @@ window.CRONO = {
     },
     {
      "titulo": "Bill Gates: de Microsoft a la filantropía",
-     "cuando": "1955 – 2000",
+     "cuando": "1955 – 2026",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "William Henry Gates III nació el 28 de octubre de 1955 en Seattle (Washington). En 1975 cofundó con su amigo de infancia Paul Allen la empresa de software Microsoft. Tras la salida a bolsa de 1986 y la subida de la acción, en 1987 se convirtió en el multimillonario más joven del mundo, con 31 años; fue el hombre más rico según Forbes en 18 de los 24 años transcurridos entre 1995 y 2017 y el primero en superar los 100.000 millones de dólares, en 1999. Según Forbes, en noviembre de 2026 su fortuna era de 121.200 millones y ocupaba el puesto 17 del mundo.\n\nDirigió Microsoft como consejero delegado durante 25 años; en 2000 lo sustituyó Steve Ballmer. Fue presidente y presidente del consejo desde la constitución de la sociedad en 1981, arquitecto jefe de software hasta 2008, dejó la presidencia del consejo en 2014 y el consejo en 2020. En 2000 creó con su entonces esposa Melinda French Gates la fundación que lleva sus nombres, la mayor organización benéfica privada del mundo, que ambos copresidieron hasta 2024. Tras el divorcio pasó a llamarse Gates Foundation y él quedó como único presidente. En una entrevista de la BBC en 2025 dijo que sus donaciones benéficas sumaban 100.000 millones de dólares, 60.000 millones de ellos a la fundación."
+       "texto": "William Henry Gates III nació el 28 de octubre de 1955 en Seattle (Washington). En 1975 cofundó con su amigo de infancia Paul Allen la empresa de software Microsoft. Tras la salida a bolsa de 1986 y la subida de la acción, en 1987 se convirtió en el multimillonario más joven del mundo, con 31 años; fue el hombre más rico según Forbes en 18 de los 24 años transcurridos entre 1995 y 2017 y el primero en superar los 100.000 millones de dólares, en 1999. Según Forbes, en noviembre de 2026 su fortuna era de 121.200 millones y ocupaba el puesto 17 del mundo.\n\nDirigió Microsoft como consejero delegado durante 25 años; en 2000 lo sustituyó Steve Ballmer. Fue presidente y presidente del consejo desde la constitución de la sociedad en 1981, arquitecto jefe de software hasta 2008, dejó la presidencia del consejo en 2014 y el consejo en 2020. En 2000 creó con su entonces esposa Melinda French Gates la fundación que lleva sus nombres, que ambos copresidieron hasta 2024. Tras el divorcio pasó a llamarse Gates Foundation y él quedó como único presidente. En una entrevista de la BBC en 2025 dijo que sus donaciones benéficas sumaban 100.000 millones de dólares, 60.000 millones de ellos a la fundación."
       }
      ]
     },
     {
-     "titulo": "La Fundación Gates: dinero y poder en la salud global",
-     "cuando": "2000 – 2026",
+     "titulo": "La Fundación Gates",
+     "cuando": "1994 – 2026",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En 2000 Gates y su entonces esposa combinaron tres fundaciones familiares y donaron acciones valuadas en 5000 millones de dólares para crear la Bill & Melinda Gates Foundation. En 1994 ya había creado con acciones de Microsoft la William H. Gates Foundation. La entidad se centró en salud, educación y pobreza, con áreas como desarrollo global, salud global, Estados Unidos y políticas públicas y promoción. Hasta 2013 se la identificó como la mayor fundación caritativa del mundo, con activos de más de 34.600 millones de dólares; el artículo de la fundación la sitúa al 31 de diciembre de 2025 como la quinta más rica del mundo, con 91.000 millones. Warren Buffett, gran donante desde 2006, aportó unos 48.000 millones hasta 2025 y en 2026 puso fin a su relación con la entidad.\n\nLa fundación concede ayudas a programas de vacunación y a la lucha contra el sida, la tuberculosis, la malaria y la poliomielitis: destinó 750 millones de dólares a la alianza GAVI en enero de 2005; entre 2016 y 2020 aportó a GAVI 1553 millones y fue su segundo contribuyente, y en junio de 2020 prometió 1600 millones, algo menos del 20 % del total, para los cinco años siguientes. En el periodo contable que cita el artículo, la fundación aportó el 45 % de los fondos de ONG de la Organización Mundial de la Salud, es decir, el 12 % de su gasto operativo total, lo que suscitó dudas sobre su posible influencia en la OMS. También apoya la planificación familiar y la anticoncepción: hasta 2013 había dado 71 millones a Planned Parenthood y organizaciones afiliadas; en 2014 Melinda Gates dijo que la entidad había decidido no financiar abortos y centrarse en la planificación familiar. En 2007 el Los Angeles Times criticó que invirtiera sus activos en empresas acusadas de agravar la pobreza o la contaminación, o de no vender medicamentos a países en desarrollo; la fundación anunció una revisión que luego canceló y mantuvo su política de máximo rendimiento."
+       "texto": "La Fundación Gates es una fundación privada estadounidense creada por Bill Gates y Melinda French Gates, con sede en Seattle. En 1994 Gates había creado con acciones de Microsoft la William H. Gates Foundation; en 2000 él y su entonces esposa combinaron tres fundaciones familiares y donaron acciones valuadas en 5000 millones de dólares para crear la Bill & Melinda Gates Foundation, que se lanzó ese año. Es una de las fundaciones benéficas más ricas del mundo: hasta 2013 se la identificó como la mayor fundación caritativa del mundo, con activos de más de 34.600 millones de dólares, y el artículo sobre la fundación la sitúa al 31 de diciembre de 2025 como la quinta más rica del mundo, con 91.000 millones. Sus objetivos declarados son mejorar la salud y reducir la pobreza extrema en el mundo y ampliar la educación y el acceso a la tecnología en Estados Unidos. La entidad se centró en salud, educación y pobreza, con áreas como desarrollo global, salud global, Estados Unidos y políticas públicas y promoción."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Warren Buffett, gran donante desde 2006, aportó unos 48.000 millones de dólares hasta 2025 y en 2026 puso fin a su relación con la entidad. La fundación concede ayudas a programas de vacunación y a la lucha contra el sida, la tuberculosis, la malaria y la poliomielitis. En el periodo contable que cita el artículo, la fundación aportó el 45 % de los fondos de ONG de la Organización Mundial de la Salud, es decir, el 12 % de su gasto operativo total, lo que suscitó dudas sobre su posible influencia en la OMS. También apoya la planificación familiar y la anticoncepción: hasta 2013 había dado 71 millones de dólares a Planned Parenthood y organizaciones afiliadas; en 2014 Melinda Gates dijo que la entidad había decidido no financiar abortos y centrarse en la planificación familiar. En 2007 el Los Angeles Times criticó que invirtiera sus activos en empresas acusadas de agravar la pobreza o la contaminación, o de no vender medicamentos a países en desarrollo; la fundación anunció una revisión que luego canceló y mantuvo su política de máximo rendimiento."
+      }
+     ]
+    },
+    {
+     "titulo": "Las vacunas que financia y sus inversiones",
+     "cuando": "2002 – 2022",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En mayo de 2002 la fundación compró acciones de las farmacéuticas Johnson & Johnson, Merck y Pfizer. En 2003 donó 27 millones de dólares al programa de vacunas infantiles de PATH, entre otras partidas sanitarias. En enero de 2005 destinó 750 millones de dólares a la alianza GAVI; entre 2016 y 2020 aportó a GAVI 1553 millones y fue su segundo contribuyente, y en la cumbre de vacunas de junio de 2020 prometió 1600 millones para los cinco años siguientes, algo menos del 20 % del total. En septiembre de 2016 dio 17,25 millones a Pfizer para desarrollar una vacuna contra el estreptococo del grupo B, renovada en 2022."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La enciclopedia atribuye a las campañas de vacunación financiadas por Gates una caída del 90 % de las muertes por sarampión en África desde 2000. Desde 2017 la fundación apoya también la Coalición para las Innovaciones en Preparación ante Epidemias (CEPI)."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Las inversiones en Bayer y Monsanto constan en declaraciones fiscales y en prensa. El formulario 990-PF de la Fundación Gates de 2005 registra 32 400 acciones de Bayer AG con un valor de mercado de 1 348 693 dólares, y el del Gates Foundation Trust de 2007 registra 57 319 acciones de Bayer AG por 5 240 218 dólares. En 2010 el periódico The Guardian informó de que el fideicomiso había comprado 500 000 acciones de Monsanto por unos 23 millones de dólares. No se ha comprobado si la Fundación mantiene esas inversiones en la actualidad."
       }
      ]
     },
@@ -61834,7 +61759,11 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En una charla TED de febrero de 2010 titulada «Innovating to zero!», centrada en la energía y las emisiones de CO2, Gates habló del crecimiento de la población: dijo que el mundo iba de 6800 millones a unos 9000 millones de personas y que, haciendo un gran trabajo en nuevas vacunas, sanidad y salud reproductiva, se podría rebajar esa cifra quizá un 10 o un 15 %. El resumen oficial de la ficha lo formula así: con mejor sanidad y vacunas se podría reducir el crecimiento de la población en un 10-15 %. La intervención completa dura unos 27 minutos y las verificaciones de 2021 y 2024 la daban por disponible en la web de TED y en YouTube.\n\nPolitiFact (11 de octubre de 2021) y AAP FactCheck (6 de noviembre de 2024), fuentes citadas por la ficha, explican que Gates se refería a bajar el ritmo de crecimiento de la población al caer la mortalidad infantil y, con ella, la natalidad, no a reducir la población existente. La propia ficha recoge que Gates y su fundación venían defendiendo que menos mortalidad infantil lleva a las familias a tener menos hijos. Las verificaciones añaden que Gates y Melinda French Gates lo han repetido después: Gates sostuvo en 2011 y en 2018 que al mejorar la salud y bajar la mortalidad las familias eligen tener menos hijos, y Melinda Gates escribió en la carta anual de 2018 que, cuando más niños pasan de los cinco años y las madres pueden decidir si y cuándo tener hijos, la población no sube sino que baja."
+       "texto": "En una charla TED de febrero de 2010 titulada «Innovating to zero!», centrada en la energía y las emisiones de CO2, Gates habló del crecimiento de la población: dijo que el mundo iba de 6800 millones a unos 9000 millones de personas y que, haciendo un gran trabajo en nuevas vacunas, sanidad y salud reproductiva, se podría rebajar esa cifra quizá un 10 o un 15 %. Dicho de otro modo, con mejor sanidad y vacunas se podría reducir el crecimiento de la población en un 10-15 %. La intervención completa dura unos 27 minutos y las verificaciones de 2021 y 2024 la daban por disponible en la web de TED y en YouTube."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "PolitiFact (11 de octubre de 2021) y AAP FactCheck (6 de noviembre de 2024) explican que Gates se refería a bajar el ritmo de crecimiento de la población al caer la mortalidad infantil y, con ella, la natalidad, no a reducir la población existente. Gates y su fundación venían defendiendo que menos mortalidad infantil lleva a las familias a tener menos hijos. Las verificaciones añaden que Gates y Melinda French Gates lo han repetido después: Gates sostuvo en 2011 y en 2018 que al mejorar la salud y bajar la mortalidad las familias eligen tener menos hijos, y Melinda Gates escribió en la carta anual de 2018 que, cuando más niños pasan de los cinco años y las madres pueden decidir si y cuándo tener hijos, la población no sube sino que baja."
       }
      ]
     },
@@ -61844,15 +61773,19 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "El artículo sobre Gates recoge que él y los proyectos de su fundación han sido objeto de numerosas teorías de la conspiración difundidas en Facebook y otros lugares: se le ha acusado, de forma que el artículo califica de inverosímil, de intentar despoblar el mundo, de distribuir vacunas dañinas o contrarias a la ética y de implantar microchips que violan la privacidad. Esas teorías ganaron influencia durante la pandemia de COVID-19. Preguntado por ellas, Gates dijo que a alguna gente le tienta la explicación sencilla de culpar a un malvado en vez de a factores biológicos y que no sabe por qué alguien creería que quiere vigilarlo con microchips.\n\nEn abril de 2021, durante la pandemia, Gates fue criticado por sugerir que las farmacéuticas conservaran las patentes y la propiedad intelectual de las vacunas contra la COVID-19; se opuso a la exención de los derechos de propiedad intelectual (TRIPS). Su fundación animó a la Universidad de Oxford a asociarse con una gran empresa en lugar de ceder los derechos de su vacuna, como esta había anunciado; Oxford acabó asociándose con AstraZeneca. Los críticos temían que eso impidiera a las naciones pobres acceder a suficientes vacunas. Gates sostuvo que lo que limitaba el acceso no era la propiedad intelectual, sino el tiempo necesario para los protocolos de seguridad y la dificultad de transferir la producción de vacunas con garantías a nuevas instalaciones."
+       "texto": "Bill Gates y los proyectos de su fundación han sido objeto de numerosas teorías conspirativas difundidas por redes sociales, como Facebook, y otros lugares. Se le ha acusado, de forma que el artículo sobre Gates califica de inverosímil, de intentar despoblar el mundo, de distribuir vacunas dañinas o poco éticas y de implantar microchips que violan la privacidad. Esas teorías ganaron influencia durante la pandemia de COVID-19. La afirmación de que la vacunación forzosa serviría para despoblar la Tierra circuló en 2011 a partir de una cita mal atribuida a Gates; la teoría de los microchips se difundió en 2020 y, según una encuesta de YouGov de ese año, un 28 % de los estadounidenses la creía. Preguntado por ellas, Gates dijo que a alguna gente le tienta la explicación sencilla de culpar a un malvado en vez de a factores biológicos y que no sabe por qué alguien creería que quiere vigilarlo con microchips."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En abril de 2021, durante la pandemia, Gates fue criticado por sugerir que las farmacéuticas conservaran las patentes y la propiedad intelectual de las vacunas contra la COVID-19; se opuso a la exención de los derechos de propiedad intelectual (TRIPS). Su fundación animó a la Universidad de Oxford a asociarse con una gran empresa en lugar de ceder los derechos de su vacuna, como esta había anunciado; Oxford acabó asociándose con AstraZeneca. Los críticos temían que eso impidiera a las naciones pobres acceder a suficientes vacunas. Gates sostuvo que lo que limitaba el acceso no era la propiedad intelectual, sino el tiempo necesario para los protocolos de seguridad y la dificultad de transferir la producción de vacunas con garantías a nuevas instalaciones."
       },
       {
        "nivel": "tesis",
-       "texto": "Hay quien afirma que Gates declara que el mundo está superpoblado y que propone vacunas para frenar el crecimiento de la población."
+       "texto": "Hay quien afirma que Gates declara que el mundo está superpoblado y que propone vacunas para frenar el crecimiento de la población. En esa misma lectura se le acusa de financiar vacunas mortales."
       },
       {
        "nivel": "tesis",
-       "texto": "En esa misma lectura se le acusa de financiar vacunas mortales."
+       "texto": "Hay quien sostiene que Gates dona dinero para comprar vacunas a empresas en las que tiene intereses e invierte en Bayer y Monsanto. La misma versión le atribuye esterilizaciones masivas de mujeres africanas sin su consentimiento, la creación de un terreno para experimentar con la población de África y la prohibición de sus vacunas en la India."
       },
       {
        "nivel": "tesis",
@@ -61861,18 +61794,35 @@ window.CRONO = {
      ]
     },
     {
+     "titulo": "Qué se ha comprobado",
+     "cuando": "2011 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las páginas consultadas califican esas acusaciones de teorías conspirativas sin fundamento: la enciclopedia inglesa dice que Gates ha sido acusado de forma increíble de despoblar el mundo, distribuir vacunas dañinas o poco éticas e implantar microchips. Las compras de acciones de Johnson & Johnson, Merck y Pfizer en 2002 están documentadas, y también las donaciones a GAVI, PATH y Pfizer para vacunas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Science Feedback revisó las acusaciones. La vacuna contra el tétanos de las campañas financiadas por la Fundación no contenía hCG. El origen del rumor fue un pequeño ensayo clínico realizado en India en 1994 para desarrollar una vacuna anticonceptiva que unía la gonadotropina coriónica humana (hCG) a una toxina tetánica modificada; aquel ensayo se vinculó erróneamente a las campañas de vacunación contra el tétanos en Kenia. Unos kits de embarazo, inadecuados para medir la hCG en vacunas, dieron falsos positivos; un análisis de laboratorio con una técnica más adecuada no halló hCG en la vacuna.\n\nSobre el virus del papiloma humano (VPH), la revisión señala que las vacunas Gardasil y Cervarix no eran experimentales cuando se realizó el estudio de PATH en India en 2009, que las muertes investigadas no se relacionaron con la vacuna y que el Gobierno indio absolvió a las organizaciones implicadas y nunca demandó ni prohibió a PATH ni a la Fundación Gates. El estudio, que contaba con apoyo de la Fundación Gates, fue suspendido por irregularidades en el consentimiento y PATH recibió una advertencia por no gestionar adecuadamente el consentimiento ético."
+      }
+     ]
+    },
+    {
      "titulo": "Lo que queda abierto",
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Los artículos de Wikipedia leídos no mencionan la charla TED de febrero de 2010 ni transcriben el audio que le atribuyen las tesis. La ficha y las verificaciones de PolitiFact y AAP confirman la frase y la interpretan como una bajada del ritmo de crecimiento por la menor mortalidad infantil y la consiguiente caída de la natalidad, no como una reducción de la población existente."
+       "texto": "Las fuentes no confirman que las donaciones a vacunas se hicieran para beneficiar a empresas en las que la Fundación tuviera intereses ni la creación de un terreno para experimentar con la población de África; esa motivación sigue sin respaldo en lo leído. Las inversiones en Bayer y Monsanto existieron al menos en 2005-2010, pero no se ha comprobado si siguen vigentes ni se ha establecido un vínculo causal con las donaciones a vacunas."
       },
       {
        "nivel": "hipotesis",
-       "texto": "Tampoco hay en lo leído apoyo a que Gates financie vacunas mortales; el artículo biográfico de Wikipedia califica esas acusaciones de infundadas. Queda sin comprobar el contenido del audio aludido; las verificaciones sí reproducen la frase y su contexto, aunque el alcance exacto de las cifras depende de la charla completa."
+       "texto": "Los artículos de Wikipedia leídos no mencionan la charla TED de febrero de 2010 ni transcriben el audio que le atribuyen las tesis. Las verificaciones de PolitiFact y AAP confirman la frase y la interpretan como una bajada del ritmo de crecimiento por la menor mortalidad infantil y la consiguiente caída de la natalidad, no como una reducción de la población existente. Tampoco hay en lo leído apoyo a que Gates financie vacunas mortales; el artículo biográfico de Wikipedia califica esas acusaciones de infundadas. Queda sin comprobar el contenido del audio aludido; las verificaciones sí reproducen la frase y su contexto, aunque el alcance exacto de las cifras depende de la charla completa."
       }
      ]
     }
+   ],
+   "alias": [
+    "gates-vacunas-poblacion-2010"
    ],
    "naturaleza": "banca",
    "vista": "economia"
@@ -62473,7 +62423,7 @@ window.CRONO = {
      "nota": "Universidad regida por la orden."
     },
     {
-     "id": "jesuitas-direccion-cia",
+     "id": "jesuitas-control-instituciones-eeuu",
      "nota": "Por ella pasaron varios directores de la CIA."
     },
     {
@@ -79640,7 +79590,7 @@ window.CRONO = {
     "religion"
    ],
    "fecha": null,
-   "resumen": "Tesis según la cual los jesuitas dirigen, mediante exalumnos y profesores infiltrados, la Presidencia y la Corte Suprema de EE. UU., la Reserva Federal, la CIA, la banca y los grandes organismos internacionales.",
+   "resumen": "Tesis según la cual los jesuitas dirigen, mediante exalumnos y profesores infiltrados, la Presidencia y la Corte Suprema de EE. UU., la Reserva Federal, la CIA, la banca y los grandes organismos internacionales. Varios responsables de la CIA sí estudiaron en universidades jesuitas, pero eso no implica pertenecer a la orden ni que esta dirija la agencia.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -79648,6 +79598,14 @@ window.CRONO = {
      "ubicacion": "párr. 3",
      "url": "https://www.youtube.com/watch?v=k1Hu1RZCK-0",
      "resumen": "Enumera una larga cadena de instituciones que, a su juicio, la orden maneja con antiguos alumnos colocados en ellas: desde la jefatura del Estado y el tribunal supremo hasta la Reserva Federal, la CIA, la NASA, la banca de inversión, la distribución minorista y los grandes organismos financieros internacionales.",
+     "contradice": []
+    },
+    {
+     "autor": "ruben-ndm",
+     "obra": "video-regimiento-militar-roma",
+     "ubicacion": "párr. 2",
+     "url": "https://www.youtube.com/watch?v=k1Hu1RZCK-0",
+     "resumen": "Enumera una serie de responsables de la agencia que habrían pasado por aulas jesuitas —Gates, Tenet, Panetta, Morell, Petraeus y Brennan— y añade que Clapper dio clases en Washington.",
      "contradice": []
     }
    ],
@@ -79678,123 +79636,7 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Antonin Scalia",
       "url": "https://en.wikipedia.org/wiki/Antonin_Scalia",
       "consultado": "2026-12-20"
-     }
-    ]
-   },
-   "conexiones": [
-    {
-     "id": "compania-de-jesus",
-     "nota": "La tesis es sobre la orden."
-    },
-    {
-     "id": "georgetown-universidad",
-     "nota": "Universidad jesuita citada como centro de la red."
-    },
-    {
-     "id": "jesuitas-direccion-cia",
-     "nota": "Caso concreto de la misma tesis."
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "Los primeros ataques",
-     "cuando": "1551 – 1612",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "La primera acusación conspirativa contra los jesuitas de la que hay constancia es un sermón del fraile agustino George Browne en 1551, cuando la orden acababa de fundarse. Browne avisó de que los jesuitas se presentarían con la forma de quienes los escuchaban para conocer sus intenciones y llegar a los consejos de los príncipes. El dominico Melchor Cano difundió menos de una década después otra advertencia contra la sociedad.\n\nEn 1612 se publicó en Cracovia la «Monita secreta», editada por el exjesuita Jerome Zahorowski, que atribuía a la orden instrucciones ocultas para ganar poder temporal y espiritual."
-      }
-     ]
-    },
-    {
-     "titulo": "Juramentos falsos y leyes",
-     "cuando": "1689 – 1872",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "La obra «Foxes and Firebrands», de Robert Ware, difundió en 1689 un supuesto juramento secreto de los jesuitas; su autor fue desenmascarado después como falsificador. En Inglaterra se prohibió pertenecer a la orden, con penas que llegaban a la muerte.\n\nEn Alemania las acusaciones alimentaron el Kulturkampf. La Ley Jesuítica de 1872, respaldada por Otto von Bismarck, obligó a disolver sus casas, les prohibió la mayoría de sus funciones religiosas y permitió negar la residencia a sus miembros. Algunas disposiciones se retiraron en 1904 y la ley no se derogó hasta 1917."
-      }
-     ]
-    },
-    {
-     "titulo": "La acusación en Estados Unidos",
-     "cuando": "1835 – 1928",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "La literatura antijesuita circulaba en Estados Unidos ya a comienzos del siglo XIX. En 1835 Samuel B. Morse acusó a los jesuitas de ser agentes austriacos enviados para desestabilizar la democracia. En 1851 el libro «The Female Jesuit» recogía el viejo juramento falsificado y lo presentaba como prueba de que colocaban a jóvenes católicas en familias protestantes para espiarlas.\n\nEn 1928 Mitchell Haney Wilcoxon sostuvo que los jesuitas estaban detrás del asesinato de Abraham Lincoln, dentro de un plan mayor contra la democracia estadounidense. En tiempos más recientes se les ha atribuido también el asesinato de John F. Kennedy."
-      }
-     ]
-    },
-    {
-     "titulo": "El Titanic y la Reserva Federal",
-     "cuando": "1910 – 1913",
-     "partes": [
-      {
-       "nivel": "tesis",
-       "texto": "Una versión moderna sostiene que los jesuitas provocaron el hundimiento del Titanic para eliminar a tres empresarios que se oponían a la creación de un banco central estadounidense, la Reserva Federal. Según ese relato, J. P. Morgan habría construido el barco por orden de los jesuitas y el capitán Edward Smith sería coadjutor temporal de la orden; el padre Francis Browne le habría transmitido la orden de navegar a toda velocidad entre el hielo. Los tres adversarios, Benjamin Guggenheim, Isidor Straus y John Jacob Astor IV, murieron en el naufragio. Tras él habría desaparecido la oposición a la Reserva Federal, creada en diciembre de 1913, y los jesuitas habrían tenido fondos para lanzar una guerra europea ocho meses después."
-      }
-     ]
-    },
-    {
-     "titulo": "Del nazismo a Kennedy",
-     "cuando": "1930 – 1963",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En los años treinta el partido nazi utilizó las teorías conspirativas para reducir la influencia de los jesuitas, que tenían colegios y trabajo con jóvenes. Un panfleto de Hubert Hermanns advirtió contra su «poder oscuro»; los nazis los declararon «parásitos públicos» y fueron perseguidos, internados y a veces asesinados."
-      }
-     ]
-    },
-    {
-     "titulo": "La acusación contemporánea",
-     "cuando": "Siglo XX – XXI",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Que algunos dirigentes estadounidenses estudiaron en universidades jesuitas está documentado. Bill Clinton se graduó en Georgetown en 1968; Donald Trump estudió en Fordham desde 1964 y se trasladó a la escuela Wharton en su tercer año, y el juez Antonin Scalia se graduó en Georgetown en 1957.\n\nLa Compañía de Jesús es una orden religiosa dirigida por un superior general, elegido por la Congregación General y confirmado por el papa. En Estados Unidos tiene lazos históricos con 27 universidades, pero su implicación en la administración de cada una varía: en septiembre de 2018, quince de las 27 tenían presidentes laicos no jesuitas."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sostiene que la Compañía de Jesús dirige una larga cadena de instituciones mediante antiguos alumnos colocados en ellas. La cadena empezaría en la jefatura del Estado y el Tribunal Supremo de Estados Unidos y llegaría a la Reserva Federal, la CIA y la NASA, a la banca de inversión y a la distribución minorista, y a los grandes organismos financieros internacionales."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "Que haya antiguos alumnos de universidades jesuitas en altos cargos se puede comprobar caso por caso y en algunos casos consta, como los de Bill Clinton, Donald Trump y Antonin Scalia. Que la orden los dirija para actuar como red no tiene prueba en las fuentes leídas; las fuentes de referencia consultadas describen estas acusaciones como teorías conspirativas."
-      }
-     ]
-    }
-   ],
-   "naturaleza": "gobiernos",
-   "vista": "politica"
-  },
-  {
-   "id": "jesuitas-direccion-cia",
-   "tipo": "hecho",
-   "titulo": "Directores de la CIA educados por jesuitas",
-   "carril": "politica-economia",
-   "temas": [],
-   "fecha": null,
-   "resumen": "Varios directores de la CIA sí estudiaron en universidades jesuitas: George Tenet se graduó en la Escuela de Servicio Exterior de Georgetown, Leon Panetta en la Universidad de Santa Clara y John Brennan en Fordham.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "video-regimiento-militar-roma",
-     "ubicacion": "párr. 2",
-     "url": "https://www.youtube.com/watch?v=k1Hu1RZCK-0",
-     "resumen": "Enumera una serie de responsables de la agencia que habrían pasado por aulas jesuitas —Gates, Tenet, Panetta, Morell, Petraeus y Brennan— y añade que Clapper dio clases en Washington.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Varios directores de la CIA sí estudiaron en universidades jesuitas: George Tenet se graduó en la Escuela de Servicio Exterior de Georgetown, Leon Panetta en la Universidad de Santa Clara y John Brennan en Fordham. Robert Gates se graduó en William & Mary, pero se doctoró en Georgetown en 1974. David Petraeus se graduó en West Point; en Georgetown hizo una estancia como becario militar en 1994-1995. Tener un título de una universidad jesuita no implica pertenecer a la orden ni que esta dirija la agencia.",
-    "fuentes": [
+     },
      {
       "titulo": "Wikipedia: Director of the Central Intelligence Agency",
       "url": "https://en.wikipedia.org/wiki/Director_of_the_Central_Intelligence_Agency",
@@ -79844,63 +79686,97 @@ window.CRONO = {
    },
    "conexiones": [
     {
-     "id": "georgetown-universidad",
-     "nota": "Varios de los citados pasaron por ella."
+     "id": "compania-de-jesus",
+     "nota": "La tesis es sobre la orden."
     },
     {
-     "id": "compania-de-jesus",
-     "nota": "La tesis es que la orden controla la agencia."
+     "id": "georgetown-universidad",
+     "nota": "Universidad jesuita citada como centro de la red."
     }
    ],
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "La dirección de la agencia",
-     "cuando": "1946 – 1947",
+     "titulo": "Los primeros ataques",
+     "cuando": "1551 – 1612",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "La figura del director de la Agencia Central de Inteligencia (CIA) es un cargo establecido por ley que encabeza la agencia, integrada en la comunidad de inteligencia de Estados Unidos. El director responde ante el director de inteligencia nacional, es propuesto por el presidente y necesita la confirmación por mayoría del Senado.\n\nEl puesto de director de inteligencia central se creó en 1946 bajo Harry S. Truman. La Ley de Seguridad Nacional de 1947 creó la CIA y definió las funciones de su director."
+       "texto": "La primera acusación conspirativa contra los jesuitas de la que hay constancia es un sermón del fraile agustino George Browne en 1551, cuando la orden acababa de fundarse. Browne avisó de que los jesuitas se presentarían con la forma de quienes los escuchaban para conocer sus intenciones y llegar a los consejos de los príncipes. El dominico Melchor Cano difundió menos de una década después otra advertencia contra la sociedad.\n\nEn 1612 se publicó en Cracovia la «Monita secreta», editada por el exjesuita Jerome Zahorowski, que atribuía a la orden instrucciones ocultas para ganar poder temporal y espiritual."
       }
      ]
     },
     {
-     "titulo": "George Tenet: Georgetown y la CIA",
-     "cuando": "1953 – 2004",
+     "titulo": "Juramentos falsos y leyes",
+     "cuando": "1689 – 1872",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "George John Tenet nació el 5 de enero de 1953 en Flushing, Nueva York, hijo de inmigrantes griegos. En 1976 se graduó en la Escuela de Servicio Exterior de Georgetown con el título de Bachelor of Science in Foreign Service y en 1978 obtuvo un máster en Asuntos Internacionales en Columbia.\n\nFue director de inteligencia central de julio de 1997 a julio de 2004, el segundo mandato más largo de la agencia por detrás de Allen Dulles, y sirvió bajo dos presidentes de partidos opuestos. En febrero de 2008 pasó a ser director gerente del banco de inversión Allen & Company."
+       "texto": "La obra «Foxes and Firebrands», de Robert Ware, difundió en 1689 un supuesto juramento secreto de los jesuitas; su autor fue desenmascarado después como falsificador. En Inglaterra se prohibió pertenecer a la orden, con penas que llegaban a la muerte.\n\nEn Alemania las acusaciones alimentaron el Kulturkampf. La Ley Jesuítica de 1872, respaldada por Otto von Bismarck, obligó a disolver sus casas, les prohibió la mayoría de sus funciones religiosas y permitió negar la residencia a sus miembros. Algunas disposiciones se retiraron en 1904 y la ley no se derogó hasta 1917."
       }
      ]
     },
     {
-     "titulo": "Leon Panetta: Santa Clara y la CIA",
-     "cuando": "1960 – 2011",
+     "titulo": "La acusación en Estados Unidos",
+     "cuando": "1835 – 1928",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Leon Edward Panetta nació el 28 de junio de 1938 en Monterey, California, hijo de inmigrantes italianos. Entró en Santa Clara University en 1956 y se graduó con matrícula de honor en 1960 en Ciencias Políticas; en 1963 obtuvo el título de Derecho en la Escuela de Derecho de Santa Clara.\n\nFue diputado federal por California entre 1977 y 1993, director de la Oficina de Gestión y Presupuesto entre 1993 y 1994 y jefe de gabinete de la Casa Blanca entre 1994 y 1997. Dirigió la CIA de 2009 a 2011, bajo Barack Obama, y supervisó la operación que mató a Osama bin Laden. En 2011 pasó a ser secretario de Defensa, cargo que ocupó hasta 2013."
+       "texto": "La literatura antijesuita circulaba en Estados Unidos ya a comienzos del siglo XIX. En 1835 Samuel B. Morse acusó a los jesuitas de ser agentes austriacos enviados para desestabilizar la democracia. En 1851 el libro «The Female Jesuit» recogía el viejo juramento falsificado y lo presentaba como prueba de que colocaban a jóvenes católicas en familias protestantes para espiarlas.\n\nEn 1928 Mitchell Haney Wilcoxon sostuvo que los jesuitas estaban detrás del asesinato de Abraham Lincoln, dentro de un plan mayor contra la democracia estadounidense. En tiempos más recientes se les ha atribuido también el asesinato de John F. Kennedy."
       }
      ]
     },
     {
-     "titulo": "Otros responsables de la agencia",
-     "cuando": "1965 – 1977",
+     "titulo": "El Titanic y la Reserva Federal",
+     "cuando": "1910 – 1913",
      "partes": [
       {
-       "nivel": "hecho",
-       "texto": "Robert Gates se graduó en William & Mary en 1965 y se doctoró en Georgetown en 1974. David Petraeus salió de West Point en 1974 y en 1994-1995 completó en Georgetown una estancia como becario militar, que no era un título. John Brennan se graduó en Fordham en 1977."
+       "nivel": "tesis",
+       "texto": "Una versión moderna sostiene que los jesuitas provocaron el hundimiento del Titanic para eliminar a tres empresarios que se oponían a la creación de un banco central estadounidense, la Reserva Federal. Según ese relato, J. P. Morgan habría construido el barco por orden de los jesuitas y el capitán Edward Smith sería coadjutor temporal de la orden; el padre Francis Browne le habría transmitido la orden de navegar a toda velocidad entre el hielo. Los tres adversarios, Benjamin Guggenheim, Isidor Straus y John Jacob Astor IV, murieron en el naufragio. Tras él habría desaparecido la oposición a la Reserva Federal, creada en diciembre de 1913, y los jesuitas habrían tenido fondos para lanzar una guerra europea ocho meses después."
       }
      ]
     },
     {
-     "titulo": "La tesis de las aulas jesuitas",
+     "titulo": "Del nazismo a la creación de la CIA",
+     "cuando": "1930 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En los años treinta el partido nazi utilizó las teorías conspirativas para reducir la influencia de los jesuitas, que tenían colegios y trabajo con jóvenes. Un panfleto de Hubert Hermanns advirtió contra su «poder oscuro»; los nazis los declararon «parásitos públicos» y fueron perseguidos, internados y a veces asesinados.\n\nLa figura del director de la Agencia Central de Inteligencia (CIA) es un cargo establecido por ley que encabeza la agencia, integrada en la comunidad de inteligencia de Estados Unidos. El director responde ante el director de inteligencia nacional, es propuesto por el presidente y necesita la confirmación por mayoría del Senado.\n\nEl puesto de director de inteligencia central se creó en 1946 bajo Harry S. Truman. La Ley de Seguridad Nacional de 1947 creó la CIA y definió las funciones de su director."
+      }
+     ]
+    },
+    {
+     "titulo": "La formación de los responsables citados",
+     "cuando": "1938 – 2007",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Leon Edward Panetta nació el 28 de junio de 1938 en Monterey, California, hijo de inmigrantes italianos. Entró en Santa Clara University en 1956 y se graduó con matrícula de honor en 1960 en Ciencias Políticas; en 1963 obtuvo el título de Derecho en la Escuela de Derecho de Santa Clara.\n\nGeorge John Tenet nació el 5 de enero de 1953 en Flushing, Nueva York, hijo de inmigrantes griegos. En 1976 se graduó en la Escuela de Servicio Exterior de Georgetown con el título de Bachelor of Science in Foreign Service y en 1978 obtuvo un máster en Asuntos Internacionales en Columbia.\n\nRobert Gates se graduó en William & Mary en 1965 y se doctoró en Georgetown en 1974. David Petraeus salió de West Point en 1974 y en 1994-1995 completó en Georgetown una estancia como becario militar, que no era un título. John Brennan se graduó en Fordham en 1977.\n\nMichael Morell se licenció en Economía por la Universidad de Akron y obtuvo un máster en Economía en Georgetown. James Clapper estudió en la Universidad de Maryland y en la Universidad de St. Mary's de Texas, y en el curso 2006-2007 ocupó en Georgetown la cátedra distinguida de Práctica de la Inteligencia. Georgetown es una universidad privada jesuita de Washington D. C., la capital del país."
+      }
+     ]
+    },
+    {
+     "titulo": "De la formación a los cargos de dirección",
+     "cuando": "1977 – 2017",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Leon Panetta fue diputado federal por California entre 1977 y 1993, director de la Oficina de Gestión y Presupuesto entre 1993 y 1994 y jefe de gabinete de la Casa Blanca entre 1994 y 1997. George Tenet fue director de inteligencia central de julio de 1997 a julio de 2004, el segundo mandato más largo de la agencia por detrás de Allen Dulles, y sirvió bajo dos presidentes de partidos opuestos. En febrero de 2008 Tenet pasó a ser director gerente del banco de inversión Allen & Company.\n\nPanetta dirigió la CIA de 2009 a 2011, bajo Barack Obama, y supervisó la operación que mató a Osama bin Laden. En 2011 pasó a ser secretario de Defensa, cargo que ocupó hasta 2013.\n\nMichael Morell fue director adjunto de la CIA entre 2010 y 2013 y dos veces director interino. James Clapper fue director de inteligencia nacional de 2010 a 2017."
+      }
+     ]
+    },
+    {
+     "titulo": "La acusación contemporánea",
      "cuando": "Siglo XX – XXI",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Michael Morell, director adjunto de la CIA entre 2010 y 2013 y dos veces director interino, se licenció en Economía por la Universidad de Akron y obtuvo un máster en Economía en Georgetown. James Clapper, director de inteligencia nacional de 2010 a 2017, estudió en la Universidad de Maryland y en la Universidad de St. Mary's de Texas, y en el curso 2006-2007 ocupó en Georgetown la cátedra distinguida de Práctica de la Inteligencia. Georgetown es una universidad privada jesuita de Washington D. C., la capital del país."
+       "texto": "Que algunos dirigentes estadounidenses estudiaron en universidades jesuitas está documentado. Bill Clinton se graduó en Georgetown en 1968; Donald Trump estudió en Fordham desde 1964 y se trasladó a la escuela Wharton en su tercer año, y el juez Antonin Scalia se graduó en Georgetown en 1957.\n\nLa Compañía de Jesús es una orden religiosa dirigida por un superior general, elegido por la Congregación General y confirmado por el papa. En Estados Unidos tiene lazos históricos con 27 universidades, pero su implicación en la administración de cada una varía: en septiembre de 2018, quince de las 27 tenían presidentes laicos no jesuitas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la Compañía de Jesús dirige una larga cadena de instituciones mediante antiguos alumnos colocados en ellas. La cadena empezaría en la jefatura del Estado y el Tribunal Supremo de Estados Unidos y llegaría a la Reserva Federal, la CIA y la NASA, a la banca de inversión y a la distribución minorista, y a los grandes organismos financieros internacionales."
       },
       {
        "nivel": "tesis",
@@ -79913,10 +79789,13 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "El paso de Tenet por Georgetown, el de Panetta por Santa Clara y el de Brennan por Fordham constan, igual que el doctorado de Gates en Georgetown, la estancia de Petraeus, que no fue un título, el máster de Morell en Georgetown y las clases de Clapper en esa misma universidad en el curso 2006-2007. Que alguien estudie o enseñe en una universidad jesuita no prueba que pertenezca a la orden ni que esta dirija la agencia."
+       "texto": "El paso de Tenet por Georgetown, el de Panetta por Santa Clara y el de Brennan por Fordham constan, igual que el doctorado de Gates en Georgetown, la estancia de Petraeus, que no fue un título, el máster de Morell en Georgetown y las clases de Clapper en esa misma universidad en el curso 2006-2007. Que alguien estudie o enseñe en una universidad jesuita no prueba que pertenezca a la orden ni que esta dirija la agencia.\n\nQue haya antiguos alumnos de universidades jesuitas en altos cargos se puede comprobar caso por caso y en algunos casos consta, como los de Bill Clinton, Donald Trump y Antonin Scalia. Que la orden los dirija para actuar como red no tiene prueba en las fuentes leídas; las fuentes de referencia consultadas describen estas acusaciones como teorías conspirativas."
       }
      ]
     }
+   ],
+   "alias": [
+    "jesuitas-direccion-cia"
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
@@ -88290,11 +88169,7 @@ window.CRONO = {
    "conexiones": [
     {
      "id": "asesinato-kennedy",
-     "nota": "El despacho respondía a las críticas del informe Warren."
-    },
-    {
-     "id": "comision-warren-zapruder-1964",
-     "nota": "Es la comisión cuyos críticos trata."
+     "nota": "El despacho respondía a las críticas del informe Warren y a la comisión cuyos críticos trata."
     }
    ],
    "estado": "borrador",
@@ -89164,13 +89039,13 @@ window.CRONO = {
   {
    "id": "modelo-negocio-farmaceutico-clientes-recurrentes",
    "tipo": "hecho",
-   "titulo": "El modelo de negocio farmacéutico: síntomas, patentes y clientes recurrentes",
+   "titulo": "El modelo de negocio farmacéutico: síntomas, patentes, cáncer y clientes recurrentes",
    "carril": "politica-economia",
    "temas": [
     "ciencia-saber"
    ],
    "fecha": null,
-   "resumen": "El gasto sanitario de EE. UU. fue el 18,3 % del PIB en 2021 (19,7 % en 2020 y 17,6 % en 2019), según los CMS.",
+   "resumen": "El gasto sanitario de EE. UU. fue el 18,3 % del PIB en 2021 (19,7 % en 2020 y 17,6 % en 2019), según los CMS; un estudio de 2020 estimó en 985 millones de dólares la mediana del coste de desarrollar un fármaco. La quimioterapia y la radioterapia dañan también células sanas de crecimiento rápido y pueden causar efectos secundarios graves, como neutropenia, y a veces un segundo cáncer años después; los médicos sopesan esos riesgos con el beneficio.",
    "segun": [
     {
      "autor": "jorge-guerra",
@@ -89196,6 +89071,24 @@ window.CRONO = {
      "ubicacion": "transcripción .txt, línea 11",
      "url": "https://www.youtube.com/watch?v=64WAnqNgjls",
      "resumen": "Sostiene que para que la FDA apruebe un remedio hay que probar años de investigación que cuestan de 20 a 100 millones de dólares y presentarlos sin patente, lo que, dice, no compensa a ninguna empresa porque otros pueden copiar el producto.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "la-farmafia",
+     "ubicacion": "transcripción .txt, línea 15",
+     "url": "https://www.youtube.com/watch?v=64WAnqNgjls",
+     "resumen": "Según el autor, la radiación es carcinógena y mutagénica, la quimioterapia mata glóbulos blancos y deja al cuerpo más expuesto a más cáncer, y la cirugía puede causar sangrado interno que ayuda a las células tumorales a extenderse. Añade que la industria del cáncer supera los 110 mil millones de dólares al año en EE. UU., que un paciente típico gasta más de 100 mil y que la FDA no ha aprobado ningún agente no tóxico o no patentado.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "la-farmafia",
+     "ubicacion": "transcripción .txt, línea 15",
+     "url": "https://www.youtube.com/watch?v=64WAnqNgjls",
+     "resumen": "Atribuye a James Watson, premio Nobel, la opinión de que el combate oficial contra el cáncer sería un engaño de principio a fin.",
      "contradice": [],
      "coincide": []
     }
@@ -89267,6 +89160,71 @@ window.CRONO = {
       "titulo": "PNAS (2018): «Contribution of NIH funding to new drug approvals 2010–2016» (Galkina Cleary et al.)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5878010/",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "KidsHealth (Nemours): Chemotherapy & Radiation Side Effects",
+      "url": "https://kidshealth.org/en/parents/side-effects.html",
+      "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "ASCO Post (2013): James Watson sobre el cáncer metastásico",
+      "url": "https://ascopost.com/issues/july-25-2013/co-discoverer-of-dna-double-helix-james-watson-phd-offers-a-new-theory-on-cancer-progression",
+      "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "NBC News (2013): James Watson slams 'war against cancer'",
+      "url": "https://www.nbcnews.com/news/amp/wbna50409109",
+      "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Canadian Cancer Society: Second cancers",
+      "url": "https://cancer.ca/en/treatments/side-effects/second-cancers",
+      "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "American Cancer Society: Second cancers in adults, riesgos del tratamiento",
+      "url": "https://www.cancer.org/treatment/treatments-and-side-effects/physical-side-effects/second-cancers-in-adults/treatment-risks.html",
+      "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): Chemotherapy",
+      "url": "https://en.wikipedia.org/wiki/Chemotherapy",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Radiation therapy",
+      "url": "https://en.wikipedia.org/wiki/Radiation_therapy",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): War on cancer",
+      "url": "https://en.wikipedia.org/wiki/War_on_cancer",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Instituto Nacional del Cáncer de EE. UU.: Cancer Trends Progress Report, «Financial Burden of Cancer Care» (revisado en abril de 2025)",
+      "url": "https://progressreport.cancer.gov/after/economic_burden",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "American Cancer Society (23-09-2024): «High Healthcare Spending and Out-of-Pocket Burden for Working-age Patients Newly Diagnosed With Cancer, Latest Research Suggests»",
+      "url": "https://pressroom.cancer.org/releases?item=1357",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "FDA: Orange Book, IMATINIB MESYLATE, solicitud abreviada ANDA 078340",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_No=078340&Appl_Type=A",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "FDA: Generic Drug Facts",
+      "url": "https://www.fda.gov/drugs/generic-drugs/generic-drug-facts",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "FDA: Think It Through: Managing the Benefits and Risks of Medicines",
+      "url": "https://www.fda.gov/drugs/information-consumers-and-patients-drugs/think-it-through-managing-benefits-and-risks-medicines",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -89276,20 +89234,40 @@ window.CRONO = {
      "atribuida_a": "«Thomas States» (¿Thomas Steitz, Nobel de Química 2009?)",
      "verificacion": "dudosa",
      "fuente": "El vídeo da el nombre deformado y ninguna obra; no se ha encontrado la frase en las fuentes consultadas Contrastador (28-11-2026): revisada y no localizada en fuente abierta; queda como atribución dudosa (REGLAS §2.4)."
+    },
+    {
+     "resumen": "James Watson habría dicho que la lucha contra el cáncer es un fraude completo",
+     "atribuida_a": "James Watson",
+     "verificacion": "dudosa",
+     "fuente": "Watson criticó la «guerra contra el cáncer» en Open Biology (9-1-2013) y en entrevistas; no se ha encontrado esa frase ni la palabra «fraude»"
     }
    ],
    "conexiones": [
     {
-     "id": "tratamientos-oficiales-cancer-critica",
-     "nota": "Mismo argumento sobre el cáncer."
-    },
-    {
      "id": "oms-fundacion-1948",
      "nota": "El autor sitúa a la OMS como parte del mismo sistema."
+    },
+    {
+     "id": "sociedad-americana-del-cancer-1913",
+     "nota": "Misma crítica a las instituciones del cáncer."
+    },
+    {
+     "id": "acidificacion-medio-cancer",
+     "nota": "Otra tesis alternativa sobre el cáncer ya en el repositorio."
     }
    ],
    "estado": "aprobado",
    "detalle": [
+    {
+     "titulo": "La guerra contra el cáncer",
+     "cuando": "1971 – siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La «guerra contra el cáncer» la lanzó en 1971 el presidente estadounidense Richard Nixon para buscar una cura mediante más investigación. El Acta Nacional del Cáncer se firmó el 23 de diciembre de 1971 y pretendía mejorar el conocimiento de la biología del cáncer y desarrollar tratamientos más eficaces, como las terapias dirigidas, hasta erradicarlo como gran causa de muerte.\n\nPese a avances notables en algunos tumores, como la leucemia infantil, el cáncer en general sigue siendo una causa importante de muerte, lo que ha alimentado la percepción de que no se avanza lo suficiente. La financiación federal fue creciendo: el Instituto Nacional del Cáncer pasó de unos 2,8 millones de dólares en 1946 a más de 1400 millones en 1972, y en 2009 la administración Obama destinó miles de millones a la investigación oncológica."
+      }
+     ]
+    },
     {
      "titulo": "El cáncer y otras enfermedades crónicas",
      "cuando": "1975 – 2026",
@@ -89301,6 +89279,26 @@ window.CRONO = {
       {
        "nivel": "hecho",
        "texto": "El NHS británico describe el autismo como una diferencia en el desarrollo del cerebro, no como una enfermedad: dice que no tiene tratamiento ni cura, aunque hay formas de manejarlo y de recibir apoyo, y que no está causado por vacunas ni medicamentos. Sobre la gripe, el NHS señala que a menudo se cura sola y que los antibióticos no funcionan; los CDC indican que los antivirales recetados pueden aliviar los síntomas y acortar la enfermedad alrededor de un día si se empiezan en los dos primeros días, además de reducir algunas complicaciones. Existen vacunas antigripales anuales."
+      }
+     ]
+    },
+    {
+     "titulo": "Cómo actúan la quimioterapia y la radioterapia",
+     "cuando": "Siglo XX – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La quimioterapia usa fármacos citotóxicos que interfieren en la división celular o dañan el ADN. Se administra por vía sistémica, llega a todo el cuerpo y puede darse con intención curativa, o solo para prolongar la vida o aliviar síntomas. Su eficacia varía mucho según el tumor y el estadio: puede ser curativa en algunas leucemias, ineficaz en algunos tumores cerebrales o innecesaria en la mayoría de los cánceres de piel no melanomatosos.\n\nComo los fármacos atacan también células normales que se dividen rápido, las de la médula ósea, el aparato digestivo y el folículo piloso, producen efectos secundarios frecuentes: supresión de la médula con disminución de glóbulos y defensas, mucositis y caída del pelo. La radioterapia aplica radiación ionizante que daña el ADN de las células tumorales; los haces se dirigen desde varios ángulos para dar más dosis al tumor y menos a los tejidos sanos, y el tratamiento se fracciona para que las células normales se recuperen."
+      }
+     ]
+    },
+    {
+     "titulo": "Riesgos reconocidos: segundos cánceres y toxicidad",
+     "cuando": "Siglo XX – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la quimioterapia o la radioterapia puede aparecer una neoplasia secundaria. La más frecuente es la leucemia mieloide aguda secundaria, sobre todo tras alquilantes o inhibidores de la topoisomerasa. Los supervivientes de cáncer infantil tienen más de trece veces más probabilidades de desarrollar una neoplasia secundaria en los treinta años siguientes al tratamiento, aunque no todo el exceso se atribuye a la quimioterapia.\n\nLa radiación es una causa potencial de cáncer y se observan segundas neoplasias en algunos pacientes; se calcula que la radioterapia es la causa de una pequeña minoría de ellos. El riesgo combinado de glioblastoma o astrocitoma inducido por radiación en los quince años posteriores a la radioterapia inicial está entre el 0,5 % y el 2,7 %. También hay efectos tardíos cardiovasculares, pulmonares y nerviosos, en general dependientes de la dosis."
       }
      ]
     },
@@ -89319,6 +89317,20 @@ window.CRONO = {
      ]
     },
     {
+     "titulo": "El coste del cáncer, los genéricos y la FDA",
+     "cuando": "2015 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Instituto Nacional del Cáncer de EE. UU. estimó el coste nacional atribuible al cáncer en 190 200 millones de dólares en 2015 y lo proyectó en 208 900 millones para 2020 (dólares de 2020), incluidos los servicios médicos y los medicamentos orales con receta. Para el conjunto de los tumores, el gasto médico medio anualizado por paciente fue de 43 516 dólares en el primer año tras el diagnóstico, 5518 en los años intermedios y 109 727 en el último año de vida; los medicamentos orales supusieron, en promedio, 1874, 1041 y 4372 dólares en esas mismas fases. Son costes atribuibles a la enfermedad, no ingresos de la industria.\n\nUn estudio de la Sociedad Americana del Cáncer con 31 179 adultos de 22 a 63 años diagnosticados en Colorado entre 2012 y 2021 encontró un gasto total mediano en los seis meses siguientes al diagnóstico de 59 022 dólares para quienes tenían un seguro privado no-HMO, 26 887 para Medicaid y 19 152 para Medicare Advantage. En el primer grupo, el gasto de su bolsillo fue de 3582 dólares (unos 511 al mes). La mayor parte del gasto correspondió a atención médica."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La FDA sí ha aprobado medicamentos oncológicos sin patente: el 3 de diciembre de 2015 aprobó una versión genérica del imatinib mesilato (solicitud abreviada ANDA 078340), cuyas presentaciones figuran después como discontinuadas en el Orange Book. La agencia exige a los genéricos los mismos estándares de calidad, seguridad y eficacia que al medicamento original. No tiene una categoría de fármacos «no tóxicos»: explica que todos los medicamentos, con o sin receta, tienen riesgos y beneficios y que considera seguro un medicamento cuando sus beneficios superan sus riesgos conocidos."
+      }
+     ]
+    },
+    {
      "titulo": "El gasto sanitario de Estados Unidos",
      "cuando": "2019 – 2022",
      "partes": [
@@ -89329,8 +89341,8 @@ window.CRONO = {
      ]
     },
     {
-     "titulo": "La tesis del negocio de los síntomas",
-     "cuando": "Actualidad",
+     "titulo": "La tesis: el negocio de los síntomas y del cáncer",
+     "cuando": "Siglo XXI",
      "partes": [
       {
        "nivel": "tesis",
@@ -89342,11 +89354,19 @@ window.CRONO = {
       },
       {
        "nivel": "tesis",
-       "texto": "Añade que para que la FDA apruebe un remedio hay que presentar años de investigación que cuestan entre 20 y 100 millones de dólares y hacerlo sin patente, lo que según esta versión no compensa a ninguna empresa porque otros pueden copiar el producto."
+       "texto": "Según esa misma lectura, la radiación es carcinógena y mutagénica, la quimioterapia mata glóbulos blancos y deja al organismo más expuesto a más cáncer, y la cirugía puede causar un sangrado interno que ayuda a las células tumorales a extenderse. Añade que la industria del cáncer supera los 110 000 millones de dólares al año en Estados Unidos, que un paciente típico gasta más de 100 000 y que la agencia reguladora estadounidense, la FDA, no ha aprobado ningún agente no tóxico o no patentado."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma tesis añade que para que la FDA apruebe un remedio hay que presentar años de investigación que cuestan entre 20 y 100 millones de dólares y hacerlo sin patente, lo que según esta versión no compensa a ninguna empresa porque otros pueden copiar el producto."
       },
       {
        "nivel": "tesis",
        "texto": "De forma dudosa se atribuye a un premio Nobel de Química de 2009 la afirmación de que los laboratorios privados solo investigan fármacos que haya que tomar de por vida, y no prevención ni curas. La atribución no se ha podido verificar en fuentes abiertas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma corriente atribuye a James Watson, premio Nobel, la opinión de que el combate oficial contra el cáncer sería un engaño de principio a fin."
       }
      ]
     },
@@ -89355,10 +89375,21 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "El gasto sanitario oficial es mayor que el 15 % del PIB que cita la tesis, y las estimaciones de coste de desarrollo leídas superan ampliamente la horquilla de 20 a 100 millones de dólares. Que el sistema evite curar no se desprende de las fuentes consultadas: la supervivencia del cáncer ha mejorado mucho y la diabetes tipo 1 y el asma, aunque no tienen cura, se controlan con tratamiento. El NHS señala que el autismo no es una enfermedad y no tiene cura, y que la gripe suele pasar sola; los antivirales recetados pueden acortar la gripe alrededor de un día. Que la ausencia de cura en el autismo o la gripe responda a un plan industrial no está respaldado por lo leído. La FDA no exige patentes para aprobar un fármaco, y hay constancia de que dinero público de los NIH financió investigación asociada a todos los nuevos fármacos aprobados entre 2010 y 2016. Tampoco se ha comprobado que esas organizaciones controlen las noticias médicas."
+       "texto": "El gasto sanitario oficial es mayor que el 15 % del PIB que cita la tesis, y las estimaciones de coste de desarrollo leídas superan ampliamente la horquilla de 20 a 100 millones de dólares. Sobre el cáncer, el Instituto Nacional del Cáncer de EE. UU. proyectó para 2020 unos 208 900 millones de dólares de coste nacional atribuible a la enfermedad, no de ingresos de la industria, y el gasto medio anualizado por paciente solo superó los 100 000 dólares en el último año de vida (109 727), no en el primer año (43 516). La FDA no exige patentes para aprobar un fármaco; sí ha aprobado medicamentos oncológicos genéricos sin patente y no hay una categoría regulatoria de fármacos «no tóxicos». Hay constancia de que dinero público de los NIH financió investigación asociada a todos los nuevos fármacos aprobados entre 2010 y 2016."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Que el sistema evite curar no se desprende de las fuentes consultadas: la supervivencia del cáncer ha mejorado mucho y la diabetes tipo 1 y el asma, aunque no tienen cura, se controlan con tratamiento. El NHS señala que el autismo no es una enfermedad y no tiene cura, y que la gripe suele pasar sola; los antivirales recetados pueden acortar la gripe alrededor de un día. Que la ausencia de cura en el autismo o la gripe responda a un plan industrial no está respaldado por lo leído, y tampoco se ha comprobado que esas organizaciones controlen las noticias médicas."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Que la quimioterapia y la radioterapia pueden dañar células sanas y provocar segundos cánceres está documentado, sobre todo con dosis altas y combinaciones. Tampoco se ha comprobado que la cirugía extienda el tumor por sangrado. La frase atribuida a James Watson no aparece en los artículos consultados; que los tratamientos tengan efectos tóxicos no demuestra por sí solo que sean un fraude."
       }
      ]
     }
+   ],
+   "alias": [
+    "tratamientos-oficiales-cancer-critica"
    ],
    "naturaleza": "banca",
    "vista": "economia"
@@ -94303,7 +94334,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "gates-vacunas-poblacion-2010",
+     "id": "gates-fundacion-vacunas-acusaciones",
      "nota": ""
     },
     {
@@ -122429,7 +122460,7 @@ window.CRONO = {
    },
    "conexiones": [
     {
-     "id": "tratamientos-oficiales-cancer-critica",
+     "id": "modelo-negocio-farmaceutico-clientes-recurrentes",
      "nota": "Misma crítica a los tratamientos oficiales del cáncer."
     }
    ],
@@ -130113,202 +130144,6 @@ window.CRONO = {
     }
    ],
    "vista": "politica"
-  },
-  {
-   "id": "tratamientos-oficiales-cancer-critica",
-   "tipo": "hecho",
-   "titulo": "Crítica a la cirugía, la quimioterapia y la radiación contra el cáncer",
-   "carril": "ciencia-saber",
-   "naturaleza": "teoria-alternativa",
-   "temas": [
-    "politica-economia"
-   ],
-   "fecha": null,
-   "resumen": "La crítica de un autor a los tratamientos oficiales del cáncer, la quimioterapia y la radiación, por sus efectos tóxicos y su negocio. La quimioterapia y la radiación dañan también células sanas de crecimiento rápido, como las sanguíneas, y pueden causar efectos secundarios graves, como neutropenia, y a veces un segundo cáncer años después; los médicos sopesan esos riesgos con el beneficio.",
-   "segun": [
-    {
-     "autor": "jorge-guerra",
-     "obra": "la-farmafia",
-     "ubicacion": "transcripción .txt, línea 15",
-     "url": "https://www.youtube.com/watch?v=64WAnqNgjls",
-     "resumen": "Según el autor, la radiación es carcinógena y mutagénica, la quimioterapia mata glóbulos blancos y deja al cuerpo más expuesto a más cáncer, y la cirugía puede causar sangrado interno que ayuda a las células tumorales a extenderse. Añade que la industria del cáncer supera los 110 mil millones de dólares al año en EE. UU., que un paciente típico gasta más de 100 mil y que la FDA no ha aprobado ningún agente no tóxico o no patentado.",
-     "contradice": [],
-     "coincide": []
-    },
-    {
-     "autor": "jorge-guerra",
-     "obra": "la-farmafia",
-     "ubicacion": "transcripción .txt, línea 15",
-     "url": "https://www.youtube.com/watch?v=64WAnqNgjls",
-     "resumen": "Atribuye a James Watson, premio Nobel, la opinión de que el combate oficial contra el cáncer sería un engaño de principio a fin.",
-     "contradice": [],
-     "coincide": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: la crítica de un autor a los tratamientos oficiales del cáncer, la quimioterapia y la radiación, por sus efectos tóxicos y su negocio. La quimioterapia y la radiación dañan también células sanas de crecimiento rápido, como las sanguíneas, y pueden causar efectos secundarios graves, como neutropenia, y a veces un segundo cáncer años después; los médicos sopesan esos riesgos con el beneficio. James Watson criticó la «guerra contra el cáncer» (2013, en Open Biology) por la falta de curas para el cáncer metastásico y por el conservadurismo de la investigación, pero no la calificó de «fraude completo». Las afirmaciones sobre la cirugía, el coste medio por paciente y la ausencia de agentes no tóxicos aprobados no se han contrastado con fuente sanitaria en esta pasada. Cobertura oficial: la Sociedad Canadiense del Cáncer y la ACS reconocen que la radioterapia y la quimioterapia pueden tener efectos carcinógenos y causar segundos cánceres (leucemia, mama, pulmón, tiroides), con riesgo ligado a la dosis, la edad y la combinación; aun así son tratamientos de eficacia demostrada, y la supervivencia a 5 años de todos los cánceres juntos llegó al 70 % (ACS 2026). La afirmación sobre la cirugía, el gasto de 110.000 millones y que la FDA no apruebe nada no tóxico o sin patente no se han contrastado.",
-    "fuentes": [
-     {
-      "titulo": "KidsHealth (Nemours): Chemotherapy & Radiation Side Effects",
-      "url": "https://kidshealth.org/en/parents/side-effects.html",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "ASCO Post (2013): James Watson sobre el cáncer metastásico",
-      "url": "https://ascopost.com/issues/july-25-2013/co-discoverer-of-dna-double-helix-james-watson-phd-offers-a-new-theory-on-cancer-progression",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "NBC News (2013): James Watson slams 'war against cancer'",
-      "url": "https://www.nbcnews.com/news/amp/wbna50409109",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "Canadian Cancer Society: Second cancers",
-      "url": "https://cancer.ca/en/treatments/side-effects/second-cancers",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "American Cancer Society: Second cancers in adults, riesgos del tratamiento",
-      "url": "https://www.cancer.org/treatment/treatments-and-side-effects/physical-side-effects/second-cancers-in-adults/treatment-risks.html",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "ACS: Cancer Statistics, 2026",
-      "url": "https://pressroom.cancer.org/cancer-statistics-report-2026",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "Wikipedia (en): Chemotherapy",
-      "url": "https://en.wikipedia.org/wiki/Chemotherapy",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Wikipedia (en): Radiation therapy",
-      "url": "https://en.wikipedia.org/wiki/Radiation_therapy",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Wikipedia (en): War on cancer",
-      "url": "https://en.wikipedia.org/wiki/War_on_cancer",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Instituto Nacional del Cáncer de EE. UU.: Cancer Trends Progress Report, «Financial Burden of Cancer Care» (revisado en abril de 2025)",
-      "url": "https://progressreport.cancer.gov/after/economic_burden",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "American Cancer Society (23-09-2024): «High Healthcare Spending and Out-of-Pocket Burden for Working-age Patients Newly Diagnosed With Cancer, Latest Research Suggests»",
-      "url": "https://pressroom.cancer.org/releases?item=1357",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "FDA: Orange Book, IMATINIB MESYLATE, solicitud abreviada ANDA 078340",
-      "url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_No=078340&Appl_Type=A",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "FDA: Generic Drug Facts",
-      "url": "https://www.fda.gov/drugs/generic-drugs/generic-drug-facts",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "FDA: Think It Through: Managing the Benefits and Risks of Medicines",
-      "url": "https://www.fda.gov/drugs/information-consumers-and-patients-drugs/think-it-through-managing-benefits-and-risks-medicines",
-      "consultado": "2026-12-20"
-     }
-    ]
-   },
-   "citas": [
-    {
-     "resumen": "James Watson habría dicho que la lucha contra el cáncer es un fraude completo",
-     "atribuida_a": "James Watson",
-     "verificacion": "dudosa",
-     "fuente": "Watson criticó la «guerra contra el cáncer» en Open Biology (9-1-2013) y en entrevistas; no se ha encontrado esa frase ni la palabra «fraude»"
-    }
-   ],
-   "conexiones": [
-    {
-     "id": "sociedad-americana-del-cancer-1913",
-     "nota": "Misma crítica a las instituciones del cáncer."
-    },
-    {
-     "id": "modelo-negocio-farmaceutico-clientes-recurrentes",
-     "nota": "Mismo argumento: tratar síntomas es más rentable que curar."
-    },
-    {
-     "id": "acidificacion-medio-cancer",
-     "nota": "Otra tesis alternativa sobre el cáncer ya en el repositorio."
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "La guerra contra el cáncer",
-     "cuando": "1971 – siglo XXI",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "La «guerra contra el cáncer» la lanzó en 1971 el presidente estadounidense Richard Nixon para buscar una cura mediante más investigación. El Acta Nacional del Cáncer se firmó el 23 de diciembre de 1971 y pretendía mejorar el conocimiento de la biología del cáncer y desarrollar tratamientos más eficaces, como las terapias dirigidas, hasta erradicarlo como gran causa de muerte.\n\nPese a avances notables en algunos tumores, como la leucemia infantil, el cáncer en general sigue siendo una causa importante de muerte, lo que ha alimentado la percepción de que no se avanza lo suficiente. La financiación federal fue creciendo: el Instituto Nacional del Cáncer pasó de unos 2,8 millones de dólares en 1946 a más de 1400 millones en 1972, y en 2009 la administración Obama destinó miles de millones a la investigación oncológica."
-      }
-     ]
-    },
-    {
-     "titulo": "Cómo actúan la quimioterapia y la radioterapia",
-     "cuando": "Siglo XX – XXI",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "La quimioterapia usa fármacos citotóxicos que interfieren en la división celular o dañan el ADN. Se administra por vía sistémica, llega a todo el cuerpo y puede darse con intención curativa, o solo para prolongar la vida o aliviar síntomas. Su eficacia varía mucho según el tumor y el estadio: puede ser curativa en algunas leucemias, ineficaz en algunos tumores cerebrales o innecesaria en la mayoría de los cánceres de piel no melanomatosos.\n\nComo los fármacos atacan también células normales que se dividen rápido, las de la médula ósea, el aparato digestivo y el folículo piloso, producen efectos secundarios frecuentes: supresión de la médula con disminución de glóbulos y defensas, mucositis y caída del pelo. La radioterapia aplica radiación ionizante que daña el ADN de las células tumorales; los haces se dirigen desde varios ángulos para dar más dosis al tumor y menos a los tejidos sanos, y el tratamiento se fracciona para que las células normales se recuperen."
-      }
-     ]
-    },
-    {
-     "titulo": "Riesgos reconocidos: segundos cánceres y toxicidad",
-     "cuando": "Siglo XX – XXI",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Tras la quimioterapia o la radioterapia puede aparecer una neoplasia secundaria. La más frecuente es la leucemia mieloide aguda secundaria, sobre todo tras alquilantes o inhibidores de la topoisomerasa. Los supervivientes de cáncer infantil tienen más de trece veces más probabilidades de desarrollar una neoplasia secundaria en los treinta años siguientes al tratamiento, aunque no todo el exceso se atribuye a la quimioterapia.\n\nLa radiación es una causa potencial de cáncer y se observan segundas neoplasias en algunos pacientes; se calcula que la radioterapia es la causa de una pequeña minoría de ellos. El riesgo combinado de glioblastoma o astrocitoma inducido por radiación en los quince años posteriores a la radioterapia inicial está entre el 0,5 % y el 2,7 %. También hay efectos tardíos cardiovasculares, pulmonares y nerviosos, en general dependientes de la dosis."
-      }
-     ]
-    },
-    {
-     "titulo": "Costes, genéricos y la FDA",
-     "cuando": "2015 – 2026",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El Instituto Nacional del Cáncer de EE. UU. estimó el coste nacional atribuible al cáncer en 190 200 millones de dólares en 2015 y lo proyectó en 208 900 millones para 2020 (dólares de 2020), incluidos los servicios médicos y los medicamentos orales con receta. Para el conjunto de los tumores, el gasto médico medio anualizado por paciente fue de 43 516 dólares en el primer año tras el diagnóstico, 5518 en los años intermedios y 109 727 en el último año de vida; los medicamentos orales supusieron, en promedio, 1874, 1041 y 4372 dólares en esas mismas fases. Son costes atribuibles a la enfermedad, no ingresos de la industria.\n\nUn estudio de la Sociedad Americana del Cáncer con 31 179 adultos de 22 a 63 años diagnosticados en Colorado entre 2012 y 2021 encontró un gasto total mediano en los seis meses siguientes al diagnóstico de 59 022 dólares para quienes tenían un seguro privado no-HMO, 26 887 para Medicaid y 19 152 para Medicare Advantage. En el primer grupo, el gasto de su bolsillo fue de 3582 dólares (unos 511 al mes). La mayor parte del gasto correspondió a atención médica."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "La FDA sí ha aprobado medicamentos oncológicos sin patente: el 3 de diciembre de 2015 aprobó una versión genérica del imatinib mesilato (solicitud abreviada ANDA 078340), cuyas presentaciones figuran después como discontinuadas en el Orange Book. La agencia exige a los genéricos los mismos estándares de calidad, seguridad y eficacia que al medicamento original. No tiene una categoría de fármacos «no tóxicos»: explica que todos los medicamentos, con o sin receta, tienen riesgos y beneficios y que considera seguro un medicamento cuando sus beneficios superan sus riesgos conocidos."
-      }
-     ]
-    },
-    {
-     "titulo": "La tesis: toxicidad, negocio y fraude",
-     "cuando": "Siglo XXI",
-     "partes": [
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sostiene que la radiación es carcinógena y mutagénica, que la quimioterapia mata glóbulos blancos y deja al organismo más expuesto a más cáncer, y que la cirugía puede causar un sangrado interno que ayuda a las células tumorales a extenderse. Añade que la industria del cáncer supera los 110 000 millones de dólares al año en Estados Unidos, que un paciente típico gasta más de 100 000 y que la agencia reguladora estadounidense, la FDA, no ha aprobado ningún agente no tóxico o no patentado.\n\nLa misma corriente atribuye a James Watson, premio Nobel, la opinión de que el combate oficial contra el cáncer sería un engaño de principio a fin."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "Que la quimioterapia y la radioterapia pueden dañar células sanas y provocar segundos cánceres está documentado, sobre todo con dosis altas y combinaciones. Sobre las cifras, el Instituto Nacional del Cáncer de EE. UU. proyectó para 2020 unos 208 900 millones de dólares de coste nacional atribuible al cáncer, no de ingresos de la industria, y el gasto medio anualizado por paciente solo superó los 100 000 dólares en el último año de vida (109 727), no en el primer año (43 516). La FDA sí ha aprobado medicamentos oncológicos genéricos sin patente y no hay una categoría regulatoria de fármacos «no tóxicos». Tampoco se ha comprobado que la cirugía extienda el tumor por sangrado. La frase atribuida a James Watson no aparece en los artículos consultados; que los tratamientos tengan efectos tóxicos no demuestra por sí solo que sean un fraude."
-      }
-     ]
-    }
-   ],
-   "vista": "ciencia"
   },
   {
    "id": "tregua-de-ratisbona-1684",
@@ -155451,7 +155286,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "comision-warren-zapruder-1964",
+     "id": "asesinato-kennedy",
      "nota": "La presidió."
     }
    ],
@@ -175100,7 +174935,7 @@ window.CRONO = {
      "nota": "Fue quien disparó."
     },
     {
-     "id": "comision-warren-zapruder-1964",
+     "id": "asesinato-kennedy",
      "nota": "Investigó su actuación."
     }
    ],
@@ -178704,10 +178539,6 @@ window.CRONO = {
    "conexiones": [
     {
      "id": "asesinato-kennedy",
-     "nota": ""
-    },
-    {
-     "id": "comision-warren-zapruder-1964",
      "nota": "Comisión Warren que investigó su asesinato."
     }
    ],
@@ -193250,7 +193081,7 @@ window.CRONO = {
    },
    "conexiones": [
     {
-     "id": "tratamientos-oficiales-cancer-critica",
+     "id": "modelo-negocio-farmaceutico-clientes-recurrentes",
      "nota": "El autor lo vincula con la supresión de terapias alternativas del cáncer."
     }
    ],
@@ -215138,7 +214969,7 @@ window.CRONO = {
      "nota": "Otra tesis alternativa sobre el cáncer de mama y la metástasis, de Ignacio Román."
     },
     {
-     "id": "tratamientos-oficiales-cancer-critica",
+     "id": "modelo-negocio-farmaceutico-clientes-recurrentes",
      "nota": "Críticas a los tratamientos oficiales del cáncer en la misma línea de cuestionar la oncología convencional."
     },
     {
@@ -215202,7 +215033,7 @@ window.CRONO = {
      "nota": "Usa el pleomorfismo para explicar el metabolismo tumoral."
     },
     {
-     "id": "tratamientos-oficiales-cancer-critica",
+     "id": "modelo-negocio-farmaceutico-clientes-recurrentes",
      "nota": "Crítica a los tratamientos oficiales."
     }
    ],
@@ -238295,39 +238126,6 @@ window.CRONO = {
      "oposiciones": []
     }
    },
-   "comision-warren-zapruder-1964": {
-    "fecha": "1964-09-24",
-    "pos": {
-     "Sol": "1°Lib",
-     "Mercurio": "15°Vir",
-     "Venus": "17°Leo",
-     "Marte": "5°Leo",
-     "Júpiter": "25°Tau",
-     "Saturno": "29°Acu",
-     "Urano": "11°Vir",
-     "Neptuno": "15°Esc",
-     "Plutón": "14°Vir"
-    },
-    "aspectos": [
-     {
-      "a": "Urano",
-      "b": "Plutón",
-      "aspecto": "conjunción",
-      "orbe": 2.8
-     },
-     {
-      "a": "Neptuno",
-      "b": "Plutón",
-      "aspecto": "sextil",
-      "orbe": 1.3
-     }
-    ],
-    "sin_pluton": false,
-    "luna": {
-     "pos": "7°Tau",
-     "oposiciones": []
-    }
-   },
    "compania-francesa-indias-orientales-1664": {
     "fecha": "1664-08-27",
     "pos": {
@@ -248274,7 +248072,6 @@ window.CRONO = {
      "familia-gambino",
      "farmaceuticas-condenas-eeuu",
      "fundacion-bill-y-melinda-gates-1994",
-     "gates-vacunas-poblacion-2010",
      "gatt-1947",
      "genocidio-armenio-1915",
      "genocidio-camboyano-1975",
@@ -248536,7 +248333,6 @@ window.CRONO = {
      "operacion-mangosta-1961",
      "orden-ejecutiva-11110-1963",
      "ley-de-derechos-civiles-1964",
-     "comision-warren-zapruder-1964",
      "numero-911-emergencias-1968",
      "asesinato-de-robert-kennedy-1968",
      "festival-altamont-1969",
