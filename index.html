@@ -294,8 +294,14 @@ button, input, select { font: inherit; color: inherit; }
 .det-cuando { margin-left: 8px; font: 500 12px var(--f-ui); color: var(--tenue); }
 .det-parte { margin: 0 0 10px; padding-left: 10px; border-left: 3px solid var(--linea); }
 .det-parte .pill { display: inline-block; margin-bottom: 4px; }
-.det-parte.det-tesis { border-left-color: var(--tenue); }
+/* Colores de nivel: los mismos que las píldoras de Controversias (controversias.js). */
+.det-parte.det-hecho, .pill.det-nivel-hecho { --nivel-color: #2f7a3f; }
+.det-parte.det-tesis, .pill.det-nivel-tesis { --nivel-color: #2b68ad; }
+.det-parte.det-smiguel, .pill.det-nivel-smiguel { --nivel-color: #9c7212; }
+.det-parte.det-hipotesis, .pill.det-nivel-hipotesis { --nivel-color: #8a4670; }
+.det-parte.det-hecho, .det-parte.det-tesis, .det-parte.det-smiguel, .det-parte.det-hipotesis { border-left-color: var(--nivel-color); }
 .det-parte.det-hipotesis { border-left-style: dashed; }
+.pill.det-nivel-hecho, .pill.det-nivel-tesis, .pill.det-nivel-smiguel, .pill.det-nivel-hipotesis { color: var(--nivel-color); }
 .cols { display: grid; gap: 16px; }
 @container (min-width: 500px) { .cols { grid-template-columns: 1fr 1fr; } }
 .col h3, .bloque h3 { margin: 0 0 8px; font-size: 11px; text-transform: uppercase; letter-spacing: .1em; color: var(--tenue); font-weight: 600; }
@@ -808,13 +814,13 @@ window.PESTANA_RUTA = p => ({ eje: "#/eje", espana: "#/espana", anual: "#/transi
 window.PESTANAS = activa => `<nav class="t-nav">${[["eje", "Eje principal"], ["ciencia", "Eje controversial"], ["espana", "Eje castellano"], ["anual", "Calendario"], ["mapa", "Tránsitos"]].filter(([p]) => p !== "eje" && p !== "anual" && (p !== "mapa" || window.VER_TRANSITOS) && (p !== "ciencia" || window.VER_CONTROVERSIAS) && (p !== "espana" || window.VER_CASTELLANO))
   .map(([p, n]) => `<a href="${window.PESTANA_RUTA(p)}" class="${p === activa ? "on" : ""}">${n}</a>`).join("")}</nav>`;
 </script>
-<script src="cielo-datos.js?v=20261220201600"></script>
-<script src="cielo.js?v=20261220201600"></script>
-<script src="datos.js?v=20261220201600"></script>
-<script src="transitos-datos.js?v=20261220201600"></script>
-<script src="transitos.js?v=20261220201600"></script>
-<script src="controversias.js?v=20261220201600"></script>
-<script src="paginas.js?v=20261220201600"></script>
+<script src="cielo-datos.js?v=20261220203618"></script>
+<script src="cielo.js?v=20261220203618"></script>
+<script src="datos.js?v=20261220203618"></script>
+<script src="transitos-datos.js?v=20261220203618"></script>
+<script src="transitos.js?v=20261220203618"></script>
+<script src="controversias.js?v=20261220203618"></script>
+<script src="paginas.js?v=20261220203618"></script>
 <script>
 (() => {
 const D = window.CRONO;
@@ -1064,8 +1070,8 @@ function detalleHTML(f) {
   const parrafos = t => String(t || "").split(/\n\s*\n/).map(p => `<p>${esc(p.trim())}</p>`).join("");
   const etiqueta = p => NIVEL_DET[p.nivel] || "";
   const sec = s => Array.isArray(s.partes)
-    ? `<div class="det-sec"><h4>${esc(s.titulo || "")}${s.cuando ? `<span class="det-cuando">${esc(s.cuando)}</span>` : ""}</h4>${s.partes.map(p => `<div class="det-parte det-${esc(p.nivel || "")}"><span class="pill">${esc(etiqueta(p))}</span>${parrafos(p.texto)}</div>`).join("")}</div>`
-    : `<div class="det-sec"><h4>${esc(s.titulo || "")}${NIVEL_DET[s.nivel] ? `<span class="pill">${NIVEL_DET[s.nivel]}</span>` : ""}</h4>${parrafos(s.texto)}</div>`;
+    ? `<div class="det-sec"><h4>${esc(s.titulo || "")}${s.cuando ? `<span class="det-cuando">${esc(s.cuando)}</span>` : ""}</h4>${s.partes.map(p => `<div class="det-parte det-${esc(p.nivel || "")}"><span class="pill det-nivel-${esc(p.nivel || "")}">${esc(etiqueta(p))}</span>${parrafos(p.texto)}</div>`).join("")}</div>`
+    : `<div class="det-sec"><h4>${esc(s.titulo || "")}${NIVEL_DET[s.nivel] ? `<span class="pill det-nivel-${esc(s.nivel)}">${NIVEL_DET[s.nivel]}</span>` : ""}</h4>${parrafos(s.texto)}</div>`;
   return `<section class="detalle"><h3>En detalle</h3>${d.map(sec).join("")}</section>`;
 }
 // Sello de coincidencia (REGLAS §2.5) y aviso de discrepancia (§2.3)

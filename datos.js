@@ -4812,6 +4812,26 @@ window.CRONO = {
      ]
     }
    ]
+  },
+  {
+   "id": "maximo-sandin",
+   "nombre": "Máximo Sandín",
+   "obras": [
+    {
+     "id": "biologia-en-situacion-esquizofrenica",
+     "titulo": "La biología en situación esquizofrénica, con Máximo Sandín (extracto)",
+     "tipo": "video",
+     "fecha": "2025-05-04",
+     "duracion": "1 h 54 min",
+     "url": "https://www.youtube.com/watch?v=Le_6fnpnh90",
+     "referencia": "Canal de YouTube Plural-21. Entrevista realizada por Alish (Alícia Ninou) en 2010; publicada como extracto el 4-5-2025. Título, canal, fecha y duración leídos en YouTube el 20-12-2026. Transcripción con minutos y descripción pegadas por SMiguel1 el 20-12-2026; el modelo de transcripción no consta.",
+     "resumen": "Entrevista de Alícia Ninou (Alish) a Máximo Sandín, doctor en Biología y profesor de Evolución Humana en la Universidad Autónoma de Madrid. Según Sandín, el darwinismo no es una teoría científica consistente sino una creencia al servicio del orden económico y social; propone una «otra biología» en la que bacterias y virus, integrados en los genomas, serían los motores de los cambios de organización por estrés ambiental, y critica la eugenesia, el determinismo genético, la medicina antiviral y las vacunas. Repasa también el viaje del Beagle, el X Club, la genética, el cáncer, el sida y la docencia universitaria.",
+     "estado": "en-proceso"
+    }
+   ],
+   "ambito": [
+    "ciencia"
+   ]
   }
  ],
  "fichas": [
