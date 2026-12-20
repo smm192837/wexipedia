@@ -4007,11 +4007,12 @@ window.CRONO = {
      "fecha": "2024-01-25",
      "duracion": "3 h 44 min",
      "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0",
-     "referencia": "Canal «Saliendo De La Caverna»; con Vicente Miró (no registrado).",
-     "resumen": "Programa de Saliendo de la Caverna sobre el Imperio británico. Según Guerra: el capital y los agentes venecianos (Contarini, Zorzi, Sarpi) pasaron a Inglaterra, provocaron el cisma y gestaron las compañías y la banca, vía Ámsterdam; los jesuitas actúan en los dos bandos y forman a las élites. Vicente Miró, no registrado como autor, defiende causas múltiples y el peso de la psicología anglosajona.",
+     "referencia": "Canal «Saliendo De La Caverna»; con Vicente Miró.",
+     "resumen": "Programa de Saliendo de la Caverna sobre el Imperio británico. Según Guerra: el capital y los agentes venecianos (Contarini, Zorzi, Sarpi) pasaron a Inglaterra, provocaron el cisma y gestaron las compañías y la banca, vía Ámsterdam; los jesuitas actúan en los dos bandos y forman a las élites. Vicente Miró defiende causas múltiples y el peso de la psicología anglosajona.",
      "estado": "procesada",
      "con": [
-      "pit-saliendo-de-la-caverna"
+      "pit-saliendo-de-la-caverna",
+      "vicente-miro"
      ]
     }
    ]
@@ -4558,11 +4559,12 @@ window.CRONO = {
      "fecha": "2024-01-25",
      "duracion": "3 h 44 min",
      "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0",
-     "referencia": "Canal «Saliendo De La Caverna»; con Vicente Miró (no registrado).",
-     "resumen": "Programa de Saliendo de la Caverna sobre el Imperio británico. Según Guerra: el capital y los agentes venecianos (Contarini, Zorzi, Sarpi) pasaron a Inglaterra, provocaron el cisma y gestaron las compañías y la banca, vía Ámsterdam; los jesuitas actúan en los dos bandos y forman a las élites. Vicente Miró, no registrado como autor, defiende causas múltiples y el peso de la psicología anglosajona.",
+     "referencia": "Canal «Saliendo De La Caverna»; con Vicente Miró.",
+     "resumen": "Programa de Saliendo de la Caverna sobre el Imperio británico. Según Guerra: el capital y los agentes venecianos (Contarini, Zorzi, Sarpi) pasaron a Inglaterra, provocaron el cisma y gestaron las compañías y la banca, vía Ámsterdam; los jesuitas actúan en los dos bandos y forman a las élites. Vicente Miró defiende causas múltiples y el peso de la psicología anglosajona.",
      "estado": "procesada",
      "con": [
-      "jorge-guerra"
+      "jorge-guerra",
+      "vicente-miro"
      ]
     }
    ]
@@ -4741,6 +4743,27 @@ window.CRONO = {
      "resumen": "Guillermo Mas entrevista a Javier Torrox sobre su libro «Tiranicidio» (Manuscritos, 2026). Según el autor, el tiranicidio es el último paso del derecho de resistencia; repasa a Salisbury, Bartolo, Mariana, Suárez, Cervantes, Quevedo, Azpilcueta y Donoso, y sostiene que todo poder sin freno es tiránico. Lee el manifiesto de Palantir como oferta de una tiranía encubierta.",
      "con": [
       "guillermo-masarellano"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vicente-miro",
+   "nombre": "Vicente Miró",
+   "obras": [
+    {
+     "id": "imperio-britanico-saliendo-caverna",
+     "titulo": "El Imperio británico: auge, decadencia y caída (Saliendo de la Caverna)",
+     "tipo": "video",
+     "fecha": "2024-01-25",
+     "duracion": "3 h 44 min",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0",
+     "referencia": "Canal «Saliendo De La Caverna»; con Vicente Miró.",
+     "resumen": "Programa de Saliendo de la Caverna sobre el Imperio británico. Según Guerra: el capital y los agentes venecianos (Contarini, Zorzi, Sarpi) pasaron a Inglaterra, provocaron el cisma y gestaron las compañías y la banca, vía Ámsterdam; los jesuitas actúan en los dos bandos y forman a las élites. Vicente Miró defiende causas múltiples y el peso de la psicología anglosajona.",
+     "estado": "procesada",
+     "con": [
+      "jorge-guerra",
+      "pit-saliendo-de-la-caverna"
      ]
     }
    ]
@@ -6172,7 +6195,24 @@ window.CRONO = {
     "texto": "1534 (nueva acta en 1558)"
    },
    "resumen": "Ley del Parlamento inglés que hizo al rey jefe supremo de la Iglesia de Inglaterra en lugar del papa.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "vicente-miro",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "16:14",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=974s",
+     "resumen": "Según el autor, antes del cisma, el acta que restringía las apelaciones, promovida por Cranmer, cortó el lazo jurídico con Roma; «imperio» significaba entonces autosuficiencia frente al papado.",
+     "contradice": []
+    },
+    {
+     "autor": "vicente-miro",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "31:44",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=1904s",
+     "resumen": "Según el autor, Enrique VII empezó a convertir un parlamento de delegados con mandato imperativo en uno dócil, que en 1533 ya era la voz del rey.",
+     "contradice": []
+    }
+   ],
    "oficial": {
     "resumen": "Las Actas de Supremacía son dos leyes del Parlamento de Inglaterra del siglo XVI. La de 1534 declaró a Enrique VIII y a sus sucesores jefes supremos de la Iglesia de Inglaterra, en sustitución del papa. María I la derogó, y en 1558 una nueva acta dio a Isabel I y sus sucesores el título de supremo gobernador de la Iglesia.",
     "fuentes": [
@@ -6284,7 +6324,16 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Leyes de los parlamentos de Inglaterra y Escocia que aplicaron el Tratado de Unión y crearon el Reino de Gran Bretaña el 1 de mayo de 1707.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "vicente-miro",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "1:13:11",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=4391s",
+     "resumen": "Según el autor, la Unión de 1707 fue la mayor prevaricación de la historia parlamentaria: Inglaterra pagó a parlamentarios escoceses para que entregaran su parlamento.",
+     "contradice": []
+    }
+   ],
    "oficial": {
     "resumen": "El Acta de Unión de 1707 fue una serie de leyes aprobadas por los parlamentos de los reinos de Inglaterra y Escocia para implementar el Tratado de Unión entre ambos países. Dichas leyes entraron en vigor el 1 de mayo de 1707 y resultaron en la creación del Reino de Gran Bretaña.",
     "fuentes": [
@@ -8254,6 +8303,14 @@ window.CRONO = {
      "ubicacion": "26:16",
      "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=1576s",
      "resumen": "Según el autor, Gasparo Contarini envió a Francesco Zorzi, que buscó en la Biblia la justificación del divorcio de Enrique VIII; a su juicio el cisma lo provocó el interés veneciano. Añade que De harmonia mundi sembró en Inglaterra las primeras semillas de la masonería. Vicente Miró, en el mismo programa, no ve documentación de que la influencia veneciana fuera decisiva.",
+     "contradice": []
+    },
+    {
+     "autor": "vicente-miro",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "16:14",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=974s",
+     "resumen": "Según el autor, antes del cisma, el acta que restringía las apelaciones, promovida por Cranmer, cortó el lazo jurídico con Roma; «imperio» significaba entonces autosuficiencia frente al papado.",
      "contradice": []
     }
    ],
@@ -13275,6 +13332,14 @@ window.CRONO = {
      "ubicacion": "1:21:07",
      "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=4867s",
      "resumen": "Según el autor, el modelo veneciano de banca con capital privado pasó primero al Banco de Ámsterdam y de ahí, con la casa de Orange y la Revolución Gloriosa (monarquía parlamentaria), al Banco de Inglaterra.",
+     "contradice": []
+    },
+    {
+     "autor": "vicente-miro",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "1:25:52",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=5152s",
+     "resumen": "Según el autor, el modelo del Banco de Inglaterra no vino de Holanda, sino del banco central sueco.",
      "contradice": []
     }
    ],
@@ -32835,6 +32900,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
      "resumen": "Según Pit, que cita a John Robinson (Pruebas de una conspiración): tras la expulsión, los jesuitas se reciclaron con Prusia y Rusia e infiltraron la masonería francesa a través de los Illuminati (1776-1789). Guerra lo sostiene, con la duda de si fue «definitivo» o coyuntural.",
      "contradice": []
+    },
+    {
+     "autor": "vicente-miro",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "2:12:09",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=7929s",
+     "resumen": "Según el autor, los jesuitas fueron la columna de la misión que llevó sacerdotes clandestinos a Inglaterra y los entrenaron para responder con equívocos, técnica que la mentalidad inglesa acabó asimilando.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -37497,7 +37570,16 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Ley suprema de Estados Unidos, adoptada el 17 de septiembre de 1787 por la Convención de Filadelfia y ratificada por los estados.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "vicente-miro",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "1:35:51",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=5751s",
+     "resumen": "Según el autor, Estados Unidos se inventó como nación tras la guerra, con Hamilton y Washington, y la Constitución se redactó a puerta cerrada por una élite, al modo calvinista (en el programa da el año 1782).",
+     "contradice": []
+    }
+   ],
    "oficial": {
     "resumen": "La Constitución de los Estados Unidos es la ley suprema de Estados Unidos de América. Fue adoptada en su forma original el 17 de septiembre de 1787 por la Convención de Filadelfia y luego ratificada por el pueblo en convenciones en cada estado federado en nombre de «Nosotros, el Pueblo». No se trataba de referendos populares, sino de asambleas estatales. Los primeros nueve estados que la aprobaron tardaron diez meses; el primero fue Delaware, el 7 de diciembre de 1787, con voto unánime de 30-0. Es la constitución federal más antigua en vigor en el mundo.",
     "fuentes": [
@@ -48683,7 +48765,16 @@ window.CRONO = {
     "texto": "24 de marzo de 1829"
    },
    "resumen": "El Parlamento británico permite a los católicos ocupar escaño y deroga las últimas leyes penales contra ellos.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "vicente-miro",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "10:45",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=645s",
+     "resumen": "Según el autor, tras la emancipación de los católicos en 1829 los ingleses temieron la cultura católica y, en época victoriana, imitaron a los imperios católicos, en especial al español.",
+     "contradice": []
+    }
+   ],
    "oficial": {
     "resumen": "La ley de 1829, aprobada por el Parlamento el 24 de marzo y sancionada el 13 de abril, derogó las últimas leyes penales contra los católicos y les permitió sentarse en el Parlamento. Fue fruto de la campaña de Daniel O'Connell, que había ganado un escaño por Clare que no podía ocupar.",
     "fuentes": [
@@ -62633,7 +62724,16 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Serie de conflictos internacionales por Silesia y por la supremacía colonial en América del Norte y la India.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "vicente-miro",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "1:30:47",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=5447s",
+     "resumen": "Según el autor, las Trece Colonias se rebelaron contra un sistema que les prohibía pasar los Apalaches y tener metalurgia, y porque tras la guerra de los Siete Años se les pidió pagarla.",
+     "contradice": []
+    }
+   ],
    "oficial": {
     "resumen": "La guerra de los Siete Años fue una serie de conflictos internacionales entre principios de 1756 y finales de 1763 por el control de Silesia y la supremacía colonial en América del Norte y la India. Por un lado estaban Prusia, Hannover y Gran Bretaña con sus colonias americanas y, más tarde, Portugal; por el otro, Sajonia, Austria, Francia, Rusia, Suecia y España (esta última desde 1761). Respecto a la guerra de sucesión austríaca cambiaron las coaliciones, y el conflicto de Silesia y la rivalidad franco-británica siguieron siendo las claves.",
     "fuentes": [
@@ -64053,6 +64153,14 @@ window.CRONO = {
      "ubicacion": "1:44:39",
      "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=6279s",
      "resumen": "Según el autor, siguiendo a Julio González y Rodolfo Terragno, quienes más impulsaron la independencia de las Trece Colonias fueron Francia y después España.",
+     "contradice": []
+    },
+    {
+     "autor": "vicente-miro",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "1:30:47",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=5447s",
+     "resumen": "Según el autor, las Trece Colonias se rebelaron contra un sistema que les prohibía pasar los Apalaches y tener metalurgia, y porque tras la guerra de los Siete Años se les pidió pagarla.",
      "contradice": []
     }
    ],
@@ -68850,6 +68958,22 @@ window.CRONO = {
      "ubicacion": "12:49",
      "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=769s",
      "resumen": "Según el autor, el primero en inculcar en la corte de Isabel I la idea de expansión más allá de las islas fue John Dee.",
+     "contradice": []
+    },
+    {
+     "autor": "vicente-miro",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "5:17",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=317s",
+     "resumen": "Según el autor, Inglaterra ha estado siempre obsesionada con la idea de imperio, desde las leyendas artúricas y sobre todo con Enrique VIII, pero nunca formó un imperio unificado, sino sistemas de dominación.",
+     "contradice": []
+    },
+    {
+     "autor": "vicente-miro",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "10:45",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=645s",
+     "resumen": "Según el autor, tras la emancipación de los católicos en 1829 los ingleses temieron la cultura católica y, en época victoriana, imitaron a los imperios católicos, en especial al español.",
      "contradice": []
     }
    ],
@@ -105548,6 +105672,14 @@ window.CRONO = {
      "resumen": "Lo menciona, junto al Banco de Ámsterdam, como antecedente de la banca central.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "vicente-miro",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "1:25:52",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=5152s",
+     "resumen": "Según el autor, el modelo del Banco de Inglaterra no vino de Holanda, sino del banco central sueco.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -151563,6 +151695,14 @@ window.CRONO = {
      "ubicacion": "12:25–12:58",
      "url": "https://www.youtube.com/watch?v=BpQlRD-iPSw&t=745s",
      "resumen": "Según Iru Landucci, se le presenta como materialista cuando era hermético, cabalista e iniciado.",
+     "contradice": []
+    },
+    {
+     "autor": "vicente-miro",
+     "obra": "imperio-britanico-saliendo-caverna",
+     "ubicacion": "52:19",
+     "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=3139s",
+     "resumen": "Según el autor, Polonia-Lituania, refugio de sectas protestantes, influyó en Inglaterra, y Newton estaba afiliado a la de los hermanos polacos.",
      "contradice": []
     }
    ],
