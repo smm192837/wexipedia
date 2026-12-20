@@ -808,13 +808,13 @@ window.PESTANA_RUTA = p => ({ eje: "#/eje", espana: "#/espana", anual: "#/transi
 window.PESTANAS = activa => `<nav class="t-nav">${[["eje", "Eje principal"], ["ciencia", "Eje controversial"], ["espana", "Eje castellano"], ["anual", "Calendario"], ["mapa", "Tránsitos"]].filter(([p]) => p !== "eje" && p !== "anual" && (p !== "mapa" || window.VER_TRANSITOS) && (p !== "ciencia" || window.VER_CONTROVERSIAS) && (p !== "espana" || window.VER_CASTELLANO))
   .map(([p, n]) => `<a href="${window.PESTANA_RUTA(p)}" class="${p === activa ? "on" : ""}">${n}</a>`).join("")}</nav>`;
 </script>
-<script src="cielo-datos.js?v=20261220154311"></script>
-<script src="cielo.js?v=20261220154311"></script>
-<script src="datos.js?v=20261220154311"></script>
-<script src="transitos-datos.js?v=20261220154311"></script>
-<script src="transitos.js?v=20261220154311"></script>
-<script src="controversias.js?v=20261220154311"></script>
-<script src="paginas.js?v=20261220154311"></script>
+<script src="cielo-datos.js?v=20261220154500"></script>
+<script src="cielo.js?v=20261220154500"></script>
+<script src="datos.js?v=20261220154500"></script>
+<script src="transitos-datos.js?v=20261220154500"></script>
+<script src="transitos.js?v=20261220154500"></script>
+<script src="controversias.js?v=20261220154500"></script>
+<script src="paginas.js?v=20261220154500"></script>
 <script>
 (() => {
 const D = window.CRONO;

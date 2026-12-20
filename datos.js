@@ -38781,7 +38781,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (it): Costituzione siciliana del 1812",
       "url": "https://it.wikipedia.org/wiki/Costituzione_siciliana_del_1812",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -38799,29 +38799,61 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Cómo surgió",
-     "nivel": "hecho",
-     "texto": "Fernando de Borbón se refugió en Palermo en 1798 y de nuevo en 1806, huyendo de los franceses. En 1810 pidió dinero al Parlamento siciliano, que dio poco y reclamó una constitución.\n\nArbitró lord William Bentinck, representante británico, cuya flota protegía la isla. El rey, antes que firmar, nombró regente a su hijo Francisco en enero de 1812; Bentinck asumió el mando militar."
+     "titulo": "Antecedentes",
+     "cuando": "1798 – 1812",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fernando de Borbón huyó de los franceses a Palermo en 1798 y de nuevo en 1806. En 1810 pidió dinero al Parlamento siciliano, que dio lo justo y reclamó una constitución. Arbitró lord William Bentinck, emisario británico, cuya flota protegía la isla. El rey, antes que firmar, nombró regente a su hijo Francisco en enero de 1812, y Bentinck recibió el mando militar."
+      }
+     ]
     },
     {
-     "titulo": "Qué se aprobó",
-     "nivel": "hecho",
-     "texto": "La redactó el abad Paolo Balsamo por encargo de los jefes reformistas, los príncipes de Castelnuovo y de Belmonte. Quiso conservar las leyes antiguas del país tomando como guía el modelo británico, descartando el francés y el de Cádiz por demasiado democráticos. El Parlamento la aprobó el 18 de julio y el regente la promulgó el 10 de agosto de 1812."
+     "titulo": "El texto",
+     "cuando": "julio y agosto de 1812",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los príncipes de Castelnuovo y Belmonte encargaron la redacción al abad Paolo Balsamo, que quiso conservar las leyes del país guiándose por el modelo británico y descartó el francés y el de Cádiz por demasiado democráticos. El Parlamento la aprobó el 18 de julio y el regente la promulgó el 10 de agosto. Creaba una Cámara de los Comunes elegida por censo y una Cámara de los Pares; el rey, católico obligatoriamente, conservaba el veto."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores destacan que el conde Giuseppe Gaetani y Landolina, diputado por voluntad de Bentinck, participó en la redacción, y que se adoptó el derecho común inglés."
+      }
+     ]
+    },
+    {
+     "titulo": "Quién ganó",
+     "cuando": "1812",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Suprimió los feudos y las jurisdicciones señoriales, pero dejó las tierras en propiedad libre a las mismas familias, sin las cargas que debían al rey. Los barones salieron reforzados: de los feudos se pasó a los latifundios, y por eso habían apoyado el cambio."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura atribuye a esta abolición del feudalismo y al modelo inglés el desarrollo de la mafia."
+      }
+     ]
     },
     {
      "titulo": "Cómo acabó",
-     "nivel": "hecho",
-     "texto": "Fernando evitó aplicarla al recuperar el poder en 1814, dejó de convocar el Parlamento tras volver a Nápoles en 1815 y en diciembre de 1816 suprimió el Reino de Sicilia al fundirlo en las Dos Sicilias. Cayó en desuso sin derogación formal. El Parlamento la proclamó de nuevo en la revuelta de 1820, sofocada ese año y el siguiente."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, el conde Giuseppe Gaetani y Landolina, diputado por voluntad de Bentinck, participó en su redacción; con ella se abolió el feudalismo y se adoptó el common law inglés, y a eso atribuye el desarrollo de la mafia."
+     "cuando": "1814 – 1849",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fernando evitó aplicarla desde 1814, dejó de convocar el Parlamento al volver a Nápoles en 1815 y en diciembre de 1816 fundió los dos reinos en el de las Dos Sicilias: cayó en desuso sin derogación formal. La revuelta de 1820 la recuperó, hasta que las tropas napolitanas y luego las austriacas restauraron el absolutismo. En 1848 Sicilia se dio otro estatuto, que duró menos de un año."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La influencia británica y de Bentinck consta. El artículo leído habla de un modelo inglés adaptado, no de adoptar el common law, y no menciona a Gaetani ni la mafia.\n\nPendiente: el texto de la constitución y estudios sobre la relación entre el fin del feudalismo y la violencia privada en el campo siciliano."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La influencia británica y el refuerzo de los grandes propietarios constan. La fuente habla de un modelo inglés adaptado, no de adoptar su derecho común, y no menciona a Gaetani ni a la mafia. Para probar ese vínculo harían falta estudios sobre la violencia privada en el campo siciliano."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -101758,7 +101790,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Church of the Holy Sepulchre",
       "url": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Patriarcado de Jerusalén: The Holy Edicule",
@@ -101779,29 +101811,61 @@ window.CRONO = {
    },
    "detalle": [
     {
-     "titulo": "Un edificio muy rehecho",
-     "nivel": "hecho",
-     "texto": "La iglesia, del siglo IV, fue incendiada en 614, reconstruida en 630, dañada por nuevos incendios en los siglos IX y X, destruida en 1009 y reconstruida antes y durante las cruzadas."
+     "titulo": "La iglesia antigua",
+     "cuando": "h. 326 – 1149",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La tradición sitúa allí la crucifixión y la tumba de Jesús desde el siglo IV. Hacia 326 Constantino mandó sustituir un templo pagano por una iglesia, consagrada en 335. Los persas la incendiaron en 614 y Heraclio la rehízo en 630. Sufrió terremotos e incendios en los siglos IX y X, y el califa al-Hakim ordenó demolerla en 1009. Se reconstruyó hacia 1048 por acuerdo con los bizantinos, y los cruzados la unificaron bajo un solo techo en 1149."
+      }
+     ]
     },
     {
-     "titulo": "1808-1810",
-     "nivel": "hecho",
-     "texto": "El incendio de 1808 destruyó el edículo anterior. La inscripción de la fachada declara que se rehízo desde los cimientos en marzo de 1810, con limosnas de los griegos ortodoxos, siendo patriarca Policarpo."
+     "titulo": "Llaves y reparto",
+     "cuando": "1187 – 1757",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Saladino confió las llaves y la puerta a dos familias musulmanas, que siguen haciéndolo. El reparto del templo entre las iglesias cristianas se rige por el llamado Statu Quo, apoyado en un decreto otomano de 1757."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que 1453, la toma de Constantinopla por Mehmet II, equivale a una fecha de 1260 y que ese sultán es Mahoma; y que la Jerusalén de Palestina se creó en el siglo XVI y la ocuparon sus seguidores entre 1650 y 1700."
+      }
+     ]
+    },
+    {
+     "titulo": "Incendio y reconstrucción",
+     "cuando": "1808 – 1810",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1808 un incendio dañó gravemente el templo, hundió la cúpula de la rotonda y destrozó el exterior del edículo que cubre la tumba. El arquitecto Nikolaos Komnenos de Mitilene reconstruyó ambos en 1809-1810, en el barroco otomano de la época."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Para esa misma lectura, el Santo Sepulcro cristiano se construye entonces, después de que Napoleón fuera derrotado en Egipto y Siria."
+      }
+     ]
     },
     {
      "titulo": "Seguir el dinero y el poder",
-     "nivel": "hecho",
-     "texto": "El templo lo comparten varias iglesias según acuerdos casi inalterados desde hace más de 160 años, y dos familias musulmanas guardan y abren la puerta. La restauración de 2016-2017 costó unos cuatro millones de dólares, en buena parte del World Monuments Fund, de Mica Ertegün y del rey Abdalá II."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, la Jerusalén de Palestina se crea en el siglo XVI y el Santo Sepulcro cristiano se construye en 1810, tras la caída de Napoleón en Egipto y Siria, por Nikolaos Komnenos."
+     "cuando": "1853 – 2017",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Un decreto del sultán fijó en 1852-1853 el reparto de propiedades entre las comunidades, que exige consenso hasta para cambios menores. El edículo acabó sostenido con vigas desde 1947. Se restauró en 2016-2017 por unos cuatro millones de dólares, con dinero del World Monuments Fund, de Mica Ertegün y del rey Abdalá II de Jordania."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "1810 es una reconstrucción de una iglesia documentada desde el siglo IV. La tesis de una Jerusalén creada en el XVI no tiene apoyo en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Lo de 1810 fue la reconstrucción de una iglesia documentada desde el siglo IV. La tesis de una Jerusalén creada en el siglo XVI no tiene apoyo en lo leído."
+      }
+     ]
     }
    ],
    "vista": "religion"
@@ -134145,7 +134209,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en inglés): August Belmont",
       "url": "https://en.wikipedia.org/wiki/August_Belmont",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -134163,24 +134227,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Banquero y político (1813-1890) nacido en Alzey en una familia judía; estudió en Fráncfort en una escuela fundada por Mayer Amschel Rothschild."
+     "titulo": "Con los Rothschild",
+     "cuando": "1813 – 1837",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Aron Belmont, llamado August, nació en Alzey el 8 de diciembre de 1813 en una familia judía destacada. Estudió en Fráncfort en el Philanthropin, escuela fundada por Mayer Amschel Rothschild, y entró de aprendiz en la casa Rothschild, con la que su abuela estaba emparentada por matrimonio."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Entró de aprendiz en la casa Rothschild. En 1837, camino de Cuba para proteger sus intereses, supo en Nueva York que el agente estadounidense había quebrado y asumió por su cuenta la agencia, que lo hizo rico: pagos, dividendos, noticias, cambio y préstamos. En 1847 gestionó 3 millones de dólares de la indemnización a México. Fue gran donante demócrata, ministro en los Países Bajos con Pierce, implicado en el manifiesto de Ostende sobre Cuba y presidente del comité nacional demócrata (1860-1872), contra Lincoln."
+     "titulo": "Banquero en Nueva York",
+     "cuando": "1837 – 1847",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1837, de camino a Cuba para proteger intereses de los Rothschild, supo en Nueva York, en pleno pánico, que el agente de la casa había quebrado, y se estableció por su cuenta como agente: pagos, dividendos, noticias, cambio, préstamos y depósitos. Se hizo muy rico. En 1847 transfirió para el Gobierno 3 millones de dólares de la indemnización a México."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, los jesuitas contaron con el patrocinio de Edwin de León y del «banquero masón» Belmont para desmantelar los reinos europeos y convertirlos en repúblicas."
+     "titulo": "Política y diplomacia",
+     "cuando": "1844 – 1857",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se casó con Caroline Slidell Perry, y por ella y por John Slidell se volvió gran donante demócrata. Franklin Pierce lo envió a los Países Bajos (1853-1857). Propuso comprar Cuba presionando a España, también mediante los bancos europeos que tenían su deuda, y pidió un fondo secreto para sobornos; estuvo ligado al manifiesto de Ostende."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que los jesuitas contaron con el patrocinio de Edwin de León y de este «banquero masón» para desmantelar los reinos europeos y convertirlos en repúblicas."
+      }
+     ]
+    },
+    {
+     "titulo": "Al frente del Partido Demócrata",
+     "cuando": "1860 – 1890",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Presidió el comité nacional demócrata de 1860 a 1872 y dirigió la campaña del ala norte contra Lincoln, pero apoyó a la Unión en la guerra. Sus adversarios lo acusaban de traer millones de los Rothschild; el Chicago Tribune le atribuyó en 1864 compras de bonos del Sur, y hay versiones opuestas sobre su papel. Murió el 24 de noviembre de 1890."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La conexión Rothschild y la influencia política constan. En lo leído no hay jesuitas, masonería ni un plan sobre monarquías europeas.\n\nLectura de trabajo de Nexus: en Cuba coinciden intereses bancarios y diplomacia; es un hilo que se puede seguir."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La relación con los Rothschild y su peso político constan, y en Cuba se juntan banca y diplomacia. En lo leído no hay jesuitas, masonería ni un plan sobre las monarquías europeas."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -189208,6 +189305,16 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Catastrofismo",
       "url": "https://es.wikipedia.org/wiki/Catastrofismo",
       "consultado": "2026-11-24"
+     },
+     {
+      "titulo": "Wikipedia (en): Catastrophism",
+      "url": "https://en.wikipedia.org/wiki/Catastrophism",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Georges Cuvier",
+      "url": "https://en.wikipedia.org/wiki/Georges_Cuvier",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -189223,6 +189330,71 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Antecedentes",
+     "cuando": "siglos XVIII y 1796",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Buena parte de los naturalistas dudaba de que alguna especie se hubiera extinguido, y la geología intentaba conciliar el relato bíblico de la creación y el diluvio con lo que se observaba. En 1796 Cuvier comparó esqueletos de elefantes actuales y fósiles y defendió que eran especies distintas y desaparecidas."
+      }
+     ]
+    },
+    {
+     "titulo": "Las revoluciones del globo",
+     "cuando": "1812",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En sus «Recherches sur les ossemens fossiles» (1812) estableció la extinción como hecho y la explicó por catástrofes repentinas, como grandes inundaciones. Tras ellas, decía, nuevas formas llegaban desde otras regiones. En sus escritos científicos evitó la especulación religiosa y no invocó una nueva creación, aunque era luterano devoto."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que la escuela francesa de Cuvier y Lamarck ya explicaba que, tras una catástrofe, pueden surgir especies nuevas en el embrión de las anteriores, y que esa biología bien encaminada se perdió con el darwinismo."
+      }
+     ]
+    },
+    {
+     "titulo": "Uso británico",
+     "cuando": "1813 – 1830",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Gran Bretaña, donde pesaba la teología natural, Robert Jameson tradujo su introducción y le añadió notas que identificaban la última revolución con el diluvio bíblico; William Buckland buscó pruebas geológicas de ese diluvio."
+      }
+     ]
+    },
+    {
+     "titulo": "Contra la transformación de las especies",
+     "cuando": "1830 – 1832",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cuvier combatió las ideas evolutivas de Lamarck y de Geoffroy Saint-Hilaire, con quien debatió en 1830: sostenía que las formas fósiles aparecen de golpe y no cambian hasta extinguirse. En su elogio de Lamarck ridiculizó su teoría. Su prestigio frenó la especulación transformista hasta Darwin."
+      }
+     ]
+    },
+    {
+     "titulo": "Caída y regreso",
+     "cuando": "1830 – 1991",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Lyell, siguiendo a Hutton, defendió cambios lentos a lo largo de un tiempo inmenso, y de 1850 a 1980 la geología fue sobre todo uniformitarista. En 1980 los Álvarez propusieron el impacto de un asteroide al final del Cretácico, y en 1991 se identificó el cráter de Chicxulub: hoy se admiten catástrofes dentro de los procesos naturales."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La idea de especies nuevas nacidas en el embrión de otras no era de Cuvier, que rechazaba toda transformación; juntarlo en eso con Lamarck no encaja con lo leído. Que hoy esté demostrada tampoco aparece."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -201140,7 +201312,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Theory of Colours (Goethe)",
       "url": "https://en.wikipedia.org/wiki/Theory_of_Colours",
-      "consultado": "2026-11-15"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "«Göttingen und Goethes Farbenlehre», Biblioteca Estatal y Universitaria de Göttingen",
@@ -201160,6 +201332,55 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Antecedentes",
+     "cuando": "1704 – 1793",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Newton había mostrado en su «Óptica» (1704) que la luz blanca se descompone en colores al pasar por un prisma. Goethe, que llegó al asunto desde la pintura, miró por un prisma una pared blanca, vio que seguía blanca y que el color solo aparecía junto a lo oscuro, y concluyó que la enseñanza newtoniana era falsa. En 1793 ya había escrito contra ella."
+      }
+     ]
+    },
+    {
+     "titulo": "La obra",
+     "cuando": "1810",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "«Zur Farbenlehre» reúne experimentos sobre sombras de colores, refracción y aberración cromática. Para Goethe la oscuridad no es la ausencia de luz sino su polo contrario: el color nace del encuentro de ambas. A través de un medio turbio, la luz se ve amarilla y la oscuridad azul. Le interesaba cómo se percibe el color, más que su análisis matemático."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores la presentan como complemento de la de Newton: el color surgiría del combate entre luz y oscuridad, y habría unos colores de la oscuridad, el magenta y el amarillo, que Newton ignoró."
+      }
+     ]
+    },
+    {
+     "titulo": "Recepción",
+     "cuando": "siglos XIX y XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tuvo sobre todo influencia en el arte: Runge, Turner, los prerrafaelitas, Hilma af Klint y Kandinsky. Muchos físicos la rechazaron, pero la trataron Schopenhauer, Helmholtz, Wittgenstein y Heisenberg, entre otros. Su explicación del espectro de Newton falla, porque la mezcla óptica de azul y amarillo da blanco y no verde. Experimentos recientes del físico Matthias Rang han mostrado la simetría entre espectros de luz y de sombra que Goethe señaló."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que los científicos siguen sin estudiarla, y que las sombras de colores muestran que una sombra puede reconstruirse y revelar el color de origen, algo que la óptica convencional no explicaría y que exigiría una componente longitudinal de la luz."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las observaciones sobre percepción conservan interés. La componente longitudinal de la luz no aparece en lo leído: las sombras de color se suelen explicar por la adaptación y el contraste de la visión."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
