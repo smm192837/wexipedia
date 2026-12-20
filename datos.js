@@ -74614,7 +74614,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Edward Jenner",
       "url": "https://es.wikipedia.org/wiki/Edward_Jenner",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Jorge III del Reino Unido",
@@ -74624,7 +74624,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Edward Jenner",
       "url": "https://en.wikipedia.org/wiki/Edward_Jenner",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -74643,43 +74643,69 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "La viruela y la variolización",
-     "nivel": "hecho",
-     "texto": "En tiempos de Jenner la viruela mataba en torno al 10 % de la población mundial, y hasta el 20 % en ciudades y pueblos. Contra ella se usaba la variolización: infectar a propósito con material de un enfermo, porque la viruela se pasaba una sola vez. Lady Mary Wortley Montagu la importó a Gran Bretaña en 1721 tras verla en Constantinopla, y en 1766 Daniel Bernoulli analizó los datos de mortalidad para demostrar su eficacia. Tenía riesgos graves y los inoculados podían contagiar a otros.\n\nEl propio Jenner fue inoculado de niño; el artículo español cuenta que a los ocho años, con cuarentena de cuarenta días en un establo."
-    },
-    {
-     "titulo": "Antes de Jenner",
-     "nivel": "hecho",
-     "texto": "La idea de que la viruela de las vacas protege no empezó con él. John Fewster lo advirtió en 1768, y a partir de 1770 al menos cinco personas en Inglaterra y Alemania la probaron con éxito, entre ellas el agricultor de Dorset Benjamin Jesty, que la aplicó en su familia en la epidemia de 1774, y Plett en 1791. En Francia, Rabaut-Pommier hizo observaciones parecidas en 1780. Jenner pudo conocer lo de Jesty.\n\nLa historia de que a Jenner le dio la idea el cutis sin marcas de las lecheras sale de una especulación de su biógrafo John Baron y, según la versión inglesa, parece un mito; la española la cuenta como conocimiento común del que partió."
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La viruela mataba en torno al 10 % de la población mundial, hasta el 20 % en las ciudades. Se combatía con la variolización, contagiar a propósito con material de un enfermo, que Lady Mary Wortley Montagu llevó a Gran Bretaña en 1721; tenía riesgos graves."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La idea de que la viruela de las vacas protege no empezó con Jenner: Fewster la advirtió en 1768 y al menos cinco personas la probaron antes, entre ellas el agricultor Benjamin Jesty en 1774."
+      }
+     ],
+     "cuando": "siglo XVIII"
     },
     {
      "titulo": "Quién era",
-     "nivel": "hecho",
-     "texto": "Nacido en Berkeley (Gloucestershire) el 17 de mayo de 1749, hijo del vicario, quedó huérfano a los cinco años. A los trece entró de aprendiz de un cirujano, en 1770 se formó en Londres con John Hunter, desde 1773 ejerció en su pueblo y en 1792 obtuvo el doctorado en medicina en St Andrews. Entró en la Royal Society por su estudio sobre el cuco, publicado en 1788."
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nacido en Berkeley el 17 de mayo de 1749, hijo del vicario, fue aprendiz de cirujano, se formó en Londres con John Hunter y ejerció en su pueblo. La historia de las lecheras de piel sin marcas sale de su biógrafo John Baron y parece un mito."
+      }
+     ],
+     "cuando": "1749-1796"
     },
     {
-     "titulo": "El experimento de 1796",
-     "nivel": "hecho",
-     "texto": "El 14 de mayo de 1796 inoculó a James Phipps, de ocho años, hijo de su jardinero, con pus de las ampollas de la mano de la lechera Sarah Nelmes, contagiada por la vaca Blossom. El niño tuvo fiebre y malestar. El 1 de julio le inoculó material de viruela, y más adelante otra vez, sin que enfermara. Su aportación propia fue comprobar así la inmunidad y mostrar que el pus protector podía pasarse de persona a persona.\n\nLa Royal Society no publicó su primer texto. En 1798, tras más casos, publicó la «Investigación» con 23 casos, entre ellos su hijo Robert, de once meses. La versión inglesa dice que algunas conclusiones eran correctas y otras erróneas."
+     "titulo": "El experimento",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 14 de mayo de 1796 inoculó a James Phipps, de ocho años, hijo de su jardinero, con pus de la lechera Sarah Nelmes. En julio le puso material de viruela y no enfermó. Su aportación fue demostrar así la inmunidad y que el pus protector podía pasar de persona a persona. En 1798 publicó su «Investigación» con 23 casos, entre ellos su hijo Robert, de once meses; unas conclusiones eran correctas y otras no."
+      }
+     ],
+     "cuando": "1796-1798"
     },
     {
-     "titulo": "Resistencia, difusión y límites",
-     "nivel": "hecho",
-     "texto": "La profesión médica tardó en aceptar el método y hubo oposición; una sátira de 1802 dibujaba a los vacunados con partes de vaca creciéndoles en el cuerpo. La vacuna se extendió por Europa; entre 1803 y 1806 la expedición española de Francisco Javier de Balmis la llevó a América, Filipinas, Macao y China, y Napoleón hizo vacunar a sus tropas.\n\nLa protección no resultó absoluta: desde 1811 Jenner observó en Londres bastantes casos de viruela en vacunados, aunque mucho más leves. En 1840 el Gobierno británico prohibió la variolización y ofreció la vacuna gratis."
+     "titulo": "Difusión, dinero y reconocimiento",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los médicos tardaron en aceptarla. La expedición de Balmis (1803-1806) la llevó a América y Asia. El Parlamento le dio 10.000 libras en 1802 y 20.000 más tras el aval del Colegio de Médicos (1807; la cronología en español pone 1806). Se hizo maestro masón en diciembre de 1802. Desde 1811 vio casos de viruela en vacunados, mucho más leves. Murió en 1823."
+      }
+     ],
+     "cuando": "1798-1823"
     },
     {
-     "titulo": "Dinero y reconocimiento",
-     "nivel": "hecho",
-     "texto": "Dedicado a la vacunación, dejó en buena parte su consulta. Con apoyo de colegas y del rey, el Parlamento le concedió 10.000 libras en 1802 y otras 20.000 tras confirmar el Colegio de Médicos su eficacia (1807 según el texto; su propia cronología en español pone 1806). Presidió desde 1803 una sociedad para difundir la vacuna, que cerró en 1809, y en 1808 se creó con ayuda pública un instituto nacional de vacunación del que se apartó. Se hizo maestro masón en diciembre de 1802 y en 1821 fue nombrado médico extraordinario de Jorge IV. Murió el 26 de enero de 1823.\n\nLa viruela se declaró erradicada en 1980 según la versión inglesa; la española pone 1979."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, Jenner, masón, probó su mezcla en su hijo de diez meses en 1790, que quedó con retraso; vacunó a John Baker en 1798, que murió, y a una embarazada que perdió el bebé."
+     "titulo": "Las acusaciones",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Jenner, masón, probó su mezcla en su hijo de diez meses en 1790, que quedó con retraso; que vacunó en 1798 a un tal John Baker, que murió, y a una embarazada que perdió el bebé."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Constan su pertenencia a la masonería, desde 1802, y la inclusión en 1798 de su hijo Robert. Su hijo mayor, Edward, nació en 1789 y murió en 1810. Los artículos leídos no recogen una inoculación en 1790 ni mencionan a John Baker ni a una embarazada."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las fuentes confirman que Jenner fue masón, desde 1802, y que incluyó en su publicación a un hijo de once meses: Robert, nacido en 1797. Su hijo mayor, Edward, nació en 1789 y en 1790 habría tenido alrededor de un año. Los dos artículos leídos hoy no recogen una inoculación en 1790 ni mencionan a John Baker o a una embarazada.\n\nPara comprobarlo hay que leer la «Investigación» de 1798 y las notas o la biografía de Baron. Es una hipótesis de trabajo de Nexus, no un dato."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Para resolverlo hay que leer la «Investigación» de 1798 y la biografía de Baron. La erradicación de la viruela aparece fechada en 1980 en una versión y en 1979 en otra."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -80857,12 +80883,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Marianne",
       "url": "https://es.wikipedia.org/wiki/Marianne",
-      "consultado": "2026-11-25"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (fr): Marianne",
       "url": "https://fr.wikipedia.org/wiki/Marianne",
-      "consultado": "2026-11-25"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -80881,28 +80907,59 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Qué es",
-     "nivel": "hecho",
-     "texto": "Marianne es la figura alegórica de la República Francesa: una mujer con gorro frigio que representa la libertad, la igualdad y la fraternidad. El nombre lo usaron tanto partidarios como adversarios de la República."
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Marianne es la personificación de la República Francesa: una mujer con gorro frigio que representa libertad, igualdad y fraternidad. Un decreto del 22 de septiembre de 1792 impuso una mujer con ese gorro en los sellos de la República; la figura de la libertad con gorro frigio venía de la Antigüedad."
+      }
+     ],
+     "cuando": "desde 1792"
     },
     {
-     "titulo": "Primera aparición",
-     "nivel": "hecho",
-     "texto": "La primera vez que consta como símbolo de la República es en una canción en occitano, La garisou de Marianno, compuesta por el zapatero y poeta Guillaume Lavabre, de Puylaurens, probablemente en octubre de 1792, pocos días después de proclamarse la República. La relación entre la canción y el símbolo no se estableció hasta 1976."
+     "titulo": "La primera vez que se oye el nombre",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La primera aparición conocida como símbolo es una canción en occitano, «La garisou de Marianno», del zapatero y poeta Guillaume Lavabre, de Puylaurens, escrita probablemente en octubre de 1792. La relación entre la canción y el símbolo no se estableció hasta 1976."
+      }
+     ],
+     "cuando": "octubre de 1792"
     },
     {
-     "titulo": "Se discute de dónde viene el nombre",
-     "nivel": "hecho",
-     "texto": "La historiadora Florence Gauthier propone una referencia a Juan de Mariana (1536-1624), jesuita español de la Escuela de Salamanca que enseñó en París entre 1569 y 1574 y defendió que el poder viene del pueblo y que es legítimo resistir al tirano, incluso matándolo. Los partidarios del Antiguo Régimen habrían llamado «marianos» a los revolucionarios.\n\nEl historiador Maurice Agulhon es más prudente: Marie-Anne era un nombre muy común en medios populares, usado primero como mote de burla contra la República. Propone también otro origen posible, más culto: Mariamne, esposa de Herodes. No se pronuncia por ninguno."
+     "titulo": "De dónde viene el nombre",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La historiadora Florence Gauthier propone que podría aludir a Juan de Mariana (1536-1624), jesuita de la Escuela de Salamanca que enseñó en París entre 1569 y 1574 y defendió la soberanía popular y el derecho a resistir al tirano, hasta matarlo; sus ideas habrían influido en las Declaraciones de 1789 y 1793. Una versión añade que los contrarrevolucionarios llamaban «marianos» a los revolucionarios."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Maurice Agulhon es más prudente: Marie-Anne era un nombre muy común en medios populares y se usó primero como mote despectivo contra la República. Apunta además un posible origen culto, Mariamne, esposa de Herodes, y no se decide."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores dan por buena la derivación del jesuita Mariana y añaden, citando a otro historiador, que los adversarios de la República usaban «marianos» como insulto."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, siguiendo a Florence Gauthier, el nombre procede del jesuita Juan de Mariana, y los adversarios de la República usaban «marianos» como término despectivo, según otro historiador que cita (la transcripción dice «Emil Apolis»; sin comprobar)."
+     "titulo": "Qué vino después",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El nombre lo acabaron usando partidarios y adversarios. La imagen se fijó a lo largo del siglo XIX, sirvió para la sátira política desde la libertad de prensa de 1881 y desde 1970 ha tomado rasgos de actrices y figuras conocidas."
+      }
+     ],
+     "cuando": "siglos XIX-XXI"
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La tesis tiene una autora académica detrás y la versión francesa la presenta en condicional, como una posibilidad. Convive con la explicación del nombre popular; ninguna está probada.\n\nPendientes: el texto de Gauthier, el libro de Agulhon Marianne au combat y comprobar quién es el historiador que la transcripción deja ilegible."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna de las dos explicaciones está probada. El artículo en español presenta la derivación del jesuita sin matices; el francés, como hipótesis. No se ha identificado al segundo historiador citado sobre los «marianos»."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -132562,12 +132619,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Fellowship of the New Life",
       "url": "https://en.wikipedia.org/wiki/Fellowship_of_the_New_Life",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Antonio Rosmini",
       "url": "https://es.wikipedia.org/wiki/Antonio_Rosmini",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Antonio Rosmini-Serbati",
+      "url": "https://en.wikipedia.org/wiki/Antonio_Rosmini-Serbati",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Thomas Davidson (philosopher)",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Davidson_(philosopher)",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -132582,28 +132649,60 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Conde, sacerdote y filósofo nacido en Rovereto en 1797, ordenado en 1821 tras estudiar en Padua, amigo de Manzoni en Milán; fundó en 1828 el Instituto de la Caridad y murió en Stresa en 1855."
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Antonio Rosmini-Serbati nació en Rovereto, en el Tirol austriaco, en 1797. Estudió en Padua y se ordenó en 1821. En 1828 fundó cerca de Domodossola el Instituto de la Caridad, que se extendió por Italia e Inglaterra. Manzoni lo admiraba. Su filosofía pone la idea del ser como luz innata de la razón."
+      }
+     ],
+     "cuando": "1797-1828"
     },
     {
-     "titulo": "Choque con Roma",
-     "nivel": "hecho",
-     "texto": "Dos obras suyas, sobre una constitución según la justicia social y sobre las cinco llagas de la Iglesia, entraron en el Índice; aceptó la decisión. Fue beatificado en 2007."
+     "titulo": "Política y Roma",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1848 Carlos Alberto de Piamonte lo envió a Roma para atraer al papa contra Austria; buscaba una confederación italiana presidida por el pontífice. Pío IX huyó y se distanció de él."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Sus obras «Las cinco llagas de la Iglesia» y «La constitución según la justicia social» levantaron oposición, sobre todo entre los jesuitas, y en 1849 entraron en el Índice. Se sometió y se retiró a Stresa, donde murió en 1855."
+      }
+     ],
+     "cuando": "1848-1855"
     },
     {
-     "titulo": "La Sociedad Fabiana",
-     "nivel": "hecho",
-     "texto": "La Fellowship of the New Life, de la que se escindieron los fabianos, la fundó en Londres en 1883 el escocés Thomas Davidson."
+     "titulo": "Condena y rehabilitación",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "León XIII condenó cuarenta proposiciones suyas en 1887. En 1998 Juan Pablo II lo citó entre los grandes pensadores cristianos, en 2001 Doctrina de la Fe dio por no suyo el sentido condenado y en 2007 fue beatificado."
+      }
+     ],
+     "cuando": "1887-2007"
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra lo ve afín a los jesuitas e inspirador de los fabianos."
+     "titulo": "Rosmini y los fabianos",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El escocés Thomas Davidson estudió a Rosmini en Italia, publicó en 1882 un libro sobre su sistema y, muy influido por él, fundó en Londres en 1883 la Fellowship of the New Life. De ella salió en 1884 la Sociedad Fabiana, más política; Davidson no simpatizaba con el fabianismo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores lo presentan como sacerdote afín a los jesuitas, rodeado y asesorado por ellos, e ideólogo o inspirador del fabianismo."
+      }
+     ],
+     "cuando": "1882-1884"
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En los pasajes leídos no se desarrolla cuánto influyó Rosmini en Davidson."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La cadena Rosmini, Davidson, Fellowship está documentada, pero es indirecta: no hay en lo leído un Rosmini fabiano (murió casi treinta años antes). La cercanía a los jesuitas choca con que ellos encabezaran la oposición a sus obras."
+      }
+     ]
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -175686,12 +175785,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Peter Jan Beckx",
       "url": "https://en.wikipedia.org/wiki/Peter_Jan_Beckx",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Peter Jan Beckx",
       "url": "https://es.wikipedia.org/wiki/Peter_Jan_Beckx",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -175709,29 +175808,61 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en Zichem en 1795, huérfano de padre y de familia muy pobre, estudió con ayuda de benefactores, se ordenó en 1819 y entró en la Compañía en Hildesheim."
+     "titulo": "Origen y formación",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nació en Zichem el 8 de febrero de 1795, dos meses después de morir su padre, en una familia muy pobre. Estudió con ayuda de benefactores, se ordenó en Malinas en 1819 y ocho meses después entró en la Compañía de Jesús en Hildesheim."
+      }
+     ],
+     "cuando": "1795-1826"
     },
     {
-     "titulo": "Carrera",
-     "nivel": "hecho",
-     "texto": "Capellán de los duques de Anhalt-Köthen, convertidos en 1825; luego en Viena, durante años el único jesuita, negoció colegios en Graz, Innsbruck y Linz, enseñó derecho canónico en Roma y dirigió el teologado de Lovaina."
+     "titulo": "Capellán y negociador",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue capellán de los duques de Anhalt-Köthen, convertidos en 1825, y desde 1830 vivió en Viena, donde durante años fue el único jesuita y negoció colegios en Graz, Innsbruck y Linz. Enseñó derecho canónico en Roma, dirigió el teologado de Lovaina y en 1852 volvió a Viena como provincial."
+      }
+     ],
+     "cuando": "1825-1853"
     },
     {
-     "titulo": "General",
-     "nivel": "hecho",
-     "texto": "Vigésimo segundo prepósito general desde 1853 hasta su muerte en Roma en 1887."
+     "titulo": "General de la Compañía",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Elegido el 2 de julio de 1853 en la primera votación, gobernó treinta años. La Compañía fue expulsada de España, Nápoles, Alemania, Francia y Roma, y él llevó la sede a Fiésole. Aun así, el número de jesuitas se dobló, abrió misiones y revistas, dio más peso a las ciencias en los colegios."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Bajo su mandato se impuso el ultramontanismo: «La Civiltà Cattolica», muy próxima a Pío IX, defendió los Estados Pontificios, el Syllabus y la supremacía del papa; cuestionar el poder temporal era tabú."
+      }
+     ],
+     "cuando": "1853-1883"
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra lo presenta, como «Peter Beck», controlando a Marx."
+     "titulo": "Retirada y muerte",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1883 pidió un vicario con derecho a sucederle, Anton Anderledy, y dejó de hecho el cargo. Murió en Roma en 1887, con 92 años."
+      }
+     ],
+     "cuando": "1883-1887"
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En las biografías leídas no aparece relación alguna con Marx."
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien lo presenta como el jesuita que controlaba a Marx."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Las biografías leídas hoy no mencionan a Marx. No se sabe de dónde sale esa relación."
+      }
+     ]
     }
    ],
    "naturaleza": "logias",
@@ -176012,7 +176143,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Pope Pius IX",
       "url": "https://en.wikipedia.org/wiki/Pope_Pius_IX",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -176039,33 +176170,64 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Mastai-Ferretti (Senigallia, 1792 - Roma, 1878), primer futuro papa que pisó América. Elegido en 1846 como reformista, se volvió cada vez más conservador tras la revolución y su vuelta en 1850."
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Giovanni Maria Mastai-Ferretti nació en Senigallia el 13 de mayo de 1792. Fue arzobispo de Spoleto desde 1827, donde ganó fama de liberal al lograr un perdón general tras la revuelta de 1831. El cónclave de 1846 lo eligió como salida moderada a un empate entre facciones."
+      }
+     ],
+     "cuando": "1792-1846"
     },
     {
-     "titulo": "Poder y doctrina",
-     "nivel": "hecho",
-     "texto": "Condenó el liberalismo y la separación de Iglesia y Estado, reforzó el poder de la Curia y definió la infalibilidad en el Vaticano I. Perdió Roma en 1870 y vio confiscar bienes de la Iglesia."
+     "titulo": "El papa reformista y la ruptura",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Empezó con una amnistía a los presos políticos, abrió el gueto de Roma y en 1848 dio un estatuto a sus Estados. Ese año se negó a hacer la guerra a Austria, su primer ministro Rossi fue asesinado y huyó a Gaeta. Proclamada la República Romana, excomulgó a sus participantes; volvió en 1850 convertido en un conservador."
+      }
+     ],
+     "cuando": "1846-1850"
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Su llamamiento revivió en todo el mundo el Óbolo de San Pedro."
+     "titulo": "Doctrina y poder",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Definió la Inmaculada Concepción (1854), condenó el liberalismo y la modernidad en el Syllabus (1864) y en el Vaticano I quedó definida la infalibilidad papal (1870). Concentró el poder en Roma y en la Curia."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1858 su policía quitó a sus padres judíos a Edgardo Mortara, de seis años, porque una criada decía haberlo bautizado."
+      }
+     ],
+     "cuando": "1854-1870"
     },
     {
-     "titulo": "El caso Mortara",
-     "nivel": "hecho",
-     "texto": "En 1858 la policía pontificia quitó a sus padres judíos a Edgardo Mortara, de seis años, porque una criada decía haberlo bautizado."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra lo sitúa en el centro de la nobleza negra y del origen de una campaña contra masones y judíos."
+     "titulo": "Perder el Estado y seguir el dinero",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1860 Víctor Manuel II se quedó con casi todo su territorio y el 20 de septiembre de 1870 tomó Roma. Pío IX se declaró prisionero en el Vaticano; el pleito no se cerró hasta los pactos de Letrán de 1929. Su petición de ayuda revivió en todo el mundo el Óbolo de San Pedro. Murió en 1878 y fue beatificado en 2000, con críticas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sitúa en él el centro de la llamada nobleza negra, las familias que siguieron a su lado tras 1870."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura sostiene que la pérdida del poder temporal hizo temer por la supervivencia del catolicismo y desató una campaña contra masones y judíos que continuaría hoy en internet."
+      }
+     ],
+     "cuando": "1860-1878"
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La pérdida del poder temporal y el antijudaísmo de su entorno constan; la continuidad hasta internet es del autor."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La pérdida del poder temporal y el caso Mortara constan. Ninguna fuente leída hoy define así la nobleza negra ni documenta la continuidad de aquella campaña hasta hoy."
+      }
+     ]
     }
    ],
    "naturaleza": "logias",
