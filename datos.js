@@ -75999,17 +75999,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Historia de los judíos en Italia",
       "url": "https://es.wikipedia.org/wiki/Historia_de_los_jud%C3%ADos_en_Italia",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): History of the Jews in Italy",
       "url": "https://en.wikipedia.org/wiki/History_of_the_Jews_in_Italy",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (it): Storia degli ebrei in Italia",
       "url": "https://it.wikipedia.org/wiki/Storia_degli_ebrei_in_Italia",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -76027,24 +76027,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "De Napoleón a la Restauración",
-     "nivel": "hecho",
-     "texto": "La política religiosa de Napoleón emancipó a los judíos de Italia y quebró el poder de los papas. La restauración devolvió parte de las antiguas restricciones."
+     "titulo": "Los judíos en Italia antes de la emancipación",
+     "cuando": "Antigüedad – 1796",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los judíos vivían en Italia desde la Antigüedad romana; la comunidad de Roma es una de las más antiguas que se mantienen sin interrupción. En la Edad Moderna, tras la expulsión de España en 1492 y las expulsiones del sur de Italia, la península quedó dividida en Estados con normas distintas. En los Estados Pontificios, el papa Paulo IV creó en 1555 el gueto de Roma con la bula Cum nimis absurdum y les obligó a llevar un distintivo amarillo; también se les separó en guetos en otros lugares, como Venecia. En el siglo XVIII seguían sujetos a restricciones."
+      }
+     ]
     },
     {
-     "titulo": "1848-1870",
-     "nivel": "hecho",
-     "texto": "La revolución de 1848 les trajo grandes ventajas y, aunque los Estados Pontificios se restauraron a comienzos de 1849, las persecuciones del pasado habían desaparecido en buena parte. El último gran atropello fue el caso de Edgardo Mortara, en Bolonia, en 1858.\n\nEn 1859 la mayor parte de los Estados Pontificios pasó al reino de Víctor Manuel II; en Roma y sus alrededores la opresión duró hasta el fin del poder papal, el 20 de septiembre de 1870. La versión inglesa recoge que los judíos apoyaron con fervor el Risorgimento y se identificaban como nacionalistas italianos."
+     "titulo": "Napoleón y la Restauración",
+     "cuando": "1796 – 1847",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Napoleón emancipó a los judíos de Italia, como a los de Francia; en 1807 el Sanedrín reunido en París tuvo dos vicepresidentes italianos. Al caer Napoleón, el papa Pío VII restauró la Inquisición, les quitó libertades y los confinó de nuevo en guetos; en Roma volvieron a ser obligados a escuchar sermones proselitistas. En 1829 abrió en Padua el primer Colegio Rabínico Italiano, con Samuel David Luzzatto entre sus maestros."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, pese a ser una minoría muy reducida fueron quienes más empujaron la unificación, porque fuera del Piamonte los Estados católicos les negaban sitio; reconoce que estaban divididos entre la república de Mazzini y la monarquía de Saboya, y se pregunta si pesó más la hostilidad al catolicismo o la discriminación sufrida."
+     "titulo": "1848: la revolución y el Estatuto Albertino",
+     "cuando": "1848 – 1857",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La revolución de 1848 trajo grandes ventajas a los judíos italianos; aunque los Estados Pontificios se restauraron cuatro meses después, a comienzos de 1849, las persecuciones y violencias anteriores habían desaparecido en gran medida. En el Piamonte el Estatuto Albertino (1848) supuso su emancipación. En Venecia, el presidente de la República de San Marcos, Daniele Manin, procedía de una familia judía convertida al cristianismo en 1759; su ministro de Finanzas, Isacco Maurogonato Pesaro, lo fue durante la guerra contra Austria de 1848."
+      }
+     ]
+    },
+    {
+     "titulo": "1859–1870: la unificación y la plena emancipación",
+     "cuando": "1858 – 1870",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1858 el caso de Edgardo Mortara en Bolonia fue el último gran episodio de persecución contra los judíos de Italia. En 1859 la mayor parte de los Estados Pontificios pasó al reino de Italia de Víctor Manuel II. Los judíos participaron con gran energía en las campañas de 1859, 1866 y 1870 y sacrificaron vidas y bienes; sus nombres figuran en los monumentos junto a los de los soldados cristianos caídos. La opresión papal en Roma duró hasta el final del dominio pontificio, el 20 de septiembre de 1870, cuando los judíos obtuvieron la plena emancipación.\n\nEntre las figuras destacadas están Isaac Artom, secretario y amigo de Cavour; Salomone Olper, después rabino mayor de Turín y amigo y consejero de Mazzini; el historiador Samuele Romanin y el poeta Salomone Fiorentino, recordados en Venecia y Florencia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que, pese a ser una minoría muy reducida, los judíos italianos fueron quienes más empujaron la unificación: fuera del Piamonte los Estados católicos les negaban sitio en la sociedad. La misma lectura reconoce que estaban divididos entre la república mazziniana y la monarquía saboyana y se pregunta si pesó más la hostilidad al catolicismo o la discriminación sufrida."
+      }
+     ]
+    },
+    {
+     "titulo": "Los judíos en el Reino de Italia",
+     "cuando": "1870 – 1938",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la unificación muchos judíos ocuparon puestos en la administración y en la vida cultural. El primer ministro Luigi Luzzatti (1910) fue uno de los primeros jefes de Gobierno judíos no convertidos; Ernesto Nathan fue alcalde de Roma entre 1907 y 1913; Giuseppe Ottolenghi fue ministro de la Guerra en 1902-1903. En 1902 había seis senadores judíos de 350 y en 1920 eran diecinueve. Hacia 1890 la comunidad judía italiana tenía unos 45 945 miembros; en vísperas de la Primera Guerra Mundial eran unos 35 000 sobre una población de 38 millones. Unos 5000 judíos italianos fueron movilizados en la Primera Guerra Mundial. Las leyes raciales fascistas de 1938 rompieron después esa igualdad."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Constan el apoyo al Risorgimento y la mejora de su situación con él, lo que da un motivo suficiente sin necesidad de suponer enemistad religiosa. En lo leído no hay nada que permita decir que fueron el grupo que más empujó.\n\nPendiente: cifras de participación comparadas con otros grupos."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos leídos documentan la participación judía en el Risorgimento y la mejora de su situación. Pero no hay datos comparados que permitan decir que fueron el grupo que más empujó la unificación, ni cifras de participación de otros grupos. Si pesó más la hostilidad al catolicismo o la discriminación sufrida sigue siendo una pregunta abierta."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -80947,7 +80990,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): The Communist Manifesto",
       "url": "https://en.wikipedia.org/wiki/The_Communist_Manifesto",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Karl Marx",
@@ -80963,6 +81006,16 @@ window.CRONO = {
       "titulo": "Wikipedia (de): Karl Marx",
       "url": "https://de.wikipedia.org/wiki/Karl_Marx",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (es): Manifiesto del Partido Comunista",
+      "url": "https://es.wikipedia.org/wiki/Manifiesto_del_Partido_Comunista",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Clinton Roosevelt",
+      "url": "https://en.wikipedia.org/wiki/Clinton_Roosevelt",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -80984,34 +81037,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El encargo",
-     "nivel": "hecho",
-     "texto": "En la primavera de 1847 Marx y Engels entraron en la Liga de los Justos, que pasó a ser la Liga de los Comunistas. En su primer congreso, en junio, se encargó a Engels un credo; redactó un borrador de preguntas y respuestas. En noviembre propuso a Marx cambiarlo por un manifiesto que contara algo de historia, y el segundo congreso, en Londres, debatió el programa durante diez días."
+     "titulo": "Los antecedentes: de la Liga de los Justos a la Liga de los Comunistas",
+     "cuando": "1847",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la primavera de 1847 Marx y Engels entraron en la Liga de los Justos, una organización obrera, que cambió de nombre por el de Liga de los Comunistas. En su primer congreso, del 2 al 9 de junio, se encargó a Engels un documento de programa en forma de catecismo, con preguntas y respuestas: primero una confesión de fe comunista y después los Principios del comunismo (octubre de 1847), de 25 preguntas. El 23 de noviembre Engels escribió a Marx para proponer cambiar el catecismo por un manifiesto, porque hacía falta «cierta dosis de historia».\n\nEl segundo congreso de la Liga se reunió en Londres del 29 de noviembre al 8 de diciembre de 1847. Marx y Engels asistieron; tras diez días de debates, la Liga adoptó un programa más combativo y les encargó redactar el manifiesto."
+      }
+     ]
     },
     {
-     "titulo": "La redacción",
-     "nivel": "hecho",
-     "texto": "Marx, de vuelta en Bruselas, lo fue retrasando entre conferencias y artículos, hasta que la Liga le puso un plazo. Se escribió en seis o siete semanas; Engels figura como coautor, pero la versión final es de Marx."
+     "titulo": "La redacción: Engels, Marx y el plazo de la Liga",
+     "cuando": "1847 – 1848",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De vuelta en Bruselas, Marx fue retrasando el trabajo entre conferencias y artículos para la prensa. La Liga le puso un plazo el 24 o 26 de enero de 1848: quería el manuscrito para el 1 de febrero. Marx terminó el texto en seis o siete semanas; se conserva una sola página de borrador. Aunque Engels figura como coautor, la versión final la escribió solo Marx. Ambos habían desarrollado juntos las ideas y Engels había redactado el catecismo previo.\n\nClinton Roosevelt (1804–1898), político y abogado de Nueva York, publicó en 1841 The Science of Government, Founded on Natural Law; el libro se reimprimió en 1955 con el título Roosevelt's Communist Manifesto y un comentario de Emmanuel M. Josephson. Solo se conocen dos ejemplares originales."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que el Manifiesto nace en 1848 «supuestamente» escrito por Marx, tras una serie de precedentes católicos. La misma lectura sospecha que Marx tomó mucho de un tratado de 1841 del estadounidense Clinton Roosevelt sobre el gobierno basado en el derecho natural, que habría hallado en el Museo Británico «por indicaciones»."
+      }
+     ]
     },
     {
-     "titulo": "La publicación",
-     "nivel": "hecho",
-     "texto": "Salió a finales de febrero de 1848, en alemán, 23 páginas, publicado sin nombre de autor por la Asociación Educativa de Obreros Comunistas, en Londres. Anunciaba ediciones en varias lenguas; ese año hubo traducciones polaca, danesa y sueca, y la inglesa llegó en 1850. Coincidió con las revoluciones de 1848."
+     "titulo": "La publicación: un folleto anónimo de 23 páginas",
+     "cuando": "1848 – 1850",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Manifiesto se publicó a finales de febrero de 1848 en Londres, en alemán, como un folleto de 23 páginas titulado Manifest der kommunistischen Partei, con cubierta verde oscura y sin nombre de autor. Lo publicó la Asociación Educativa de Obreros Comunistas. La Wikipedia española fecha la primera edición el 21 de febrero; la inglesa dice «a finales de febrero».\n\nSe anunciaron ediciones en inglés, francés, alemán, italiano, flamenco y danés, pero al principio solo salió en alemán. Se reimprimió tres veces y se publicó por entregas en el Deutsche Londoner Zeitung. Pronto hubo traducciones al polaco, danés y sueco; la inglesa de Helen Macfarlane apareció en 1850 en el Red Republican, y su introductor, George Julian Harney, reveló por primera vez la identidad de los autores."
+      }
+     ]
     },
     {
-     "titulo": "Cuándo se instaló Marx en Londres",
-     "nivel": "hecho",
-     "texto": "Las fuentes no dan lo mismo. La versión inglesa sobre Marx dice que se trasladó a Londres a comienzos de junio de 1849. La alemana cuenta que primero volvió a París y que, un mes después, se le obligó a elegir entre quedar confinado en Bretaña o salir de Francia, y entonces marchó a Londres. La versión oficial da agosto de 1849, compatible con este segundo relato.\n\nAntes había estado en Londres a finales de 1847, en el congreso de la Liga."
+     "titulo": "Qué dice el Manifiesto",
+     "cuando": "1848",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El texto tiene un preámbulo y cuatro capítulos: «Burgueses y proletarios», «Proletarios y comunistas», «Literatura socialista y comunista» y «Actitud de los comunistas ante los otros partidos de la oposición». Empieza con «Un espectro recorre Europa: el espectro del comunismo» y termina con «¡Proletarios de todos los países, uníos!». Sostiene que «la historia de toda sociedad hasta ahora existente es la historia de la lucha de clases» y que la burguesía, al desarrollar las fuerzas productivas, engendra a sus propios enterradores: el proletariado.\n\nDefiende la abolición de la propiedad privada burguesa, propone diez medidas de transición y critica a las demás corrientes socialistas. En 1872 Marx y Engels reconocieron que algunas de esas medidas habían quedado anticuadas."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, el Manifiesto nace en 1848 «supuestamente» escrito por Marx, tras precedentes católicos, y se sospecha que Marx tomó mucho de un tratado de 1841 de Clinton Roosevelt, hallado en el Museo Británico «por indicaciones»."
+     "titulo": "Del olvido a la fama mundial",
+     "cuando": "1848 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras el fracaso de las revoluciones de 1848 el folleto cayó casi en el olvido durante los años cincuenta y sesenta. Resurgió en los años setenta, cuando Marx dirigía la Primera Internacional y tras su defensa de la Comuna de París; en el juicio a los líderes socialdemócratas alemanes en 1872 la acusación leyó el Manifiesto en el tribunal y eso permitió publicarlo legalmente. Aquel año salió la nueva edición alemana, la primera con el título abreviado Das Kommunistische Manifest. Entre 1871 y 1873 hubo más de nueve ediciones en seis idiomas; en las décadas siguientes se publicó en cientos de ediciones y en unas treinta lenguas.\n\nTras la Revolución de Octubre de 1917 en Rusia, el primer Estado socialista lo tomó como lectura obligatoria; se imprimieron grandes tiradas y entró en los planes de estudio. Se calcula que ha vendido unos 500 millones de ejemplares y es uno de los libros más vendidos de la historia. Sus profecías más conocidas, como la revolución mundial inminente, han sido muy criticadas; también se ha dicho que es un documento de su época."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El proceso documentado, con borradores de Engels y encargo de la Liga, explica de dónde sale el texto. En lo leído no aparece Clinton Roosevelt, y Marx redactó en Bruselas, no en Londres.\n\nPendiente: comparar los dos textos."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El proceso documentado, con los borradores de Engels, el encargo de la Liga y el plazo de enero, explica de dónde sale el texto. En las fuentes leídas no aparecen Clinton Roosevelt ni unos precedentes católicos entre las influencias del Manifiesto, y Marx lo redactó en Bruselas, no en el Museo Británico. Que tomara materiales de Roosevelt sigue siendo una sospecha sin prueba en lo leído; el libro de Roosevelt existió y se reimprimió en 1955 con el título Roosevelt's Communist Manifesto."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -134285,7 +134371,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Arthur Balfour",
       "url": "https://es.wikipedia.org/wiki/Arthur_Balfour",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Arthur Balfour",
+      "url": "https://en.wikipedia.org/wiki/Arthur_Balfour",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Balfour Declaration",
+      "url": "https://en.wikipedia.org/wiki/Balfour_Declaration",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -134299,24 +134395,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Político y aristócrata escocés (1848-1930), de formación filosófica; sobrino de lord Salisbury por su madre. Estudió en Eton y Cambridge."
+     "titulo": "De Whittingehame a Cambridge",
+     "cuando": "1848 – 1874",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Arthur James Balfour nació el 25 de julio de 1848 en Whittingehame House, East Lothian (Escocia), hijo mayor de James Maitland Balfour y lady Blanche Gascoyne-Cecil; su tío materno era lord Salisbury. Estudió en Eton y en el Trinity College de Cambridge, donde se graduó en ciencias morales entre 1866 y 1869. De formación filosófica, publicó en 1879 Una defensa de la duda filosófica y nunca se casó.\n\nEn 1874 fue elegido diputado conservador por Hertford. En 1878 fue secretario privado de su tío lord Salisbury y lo acompañó al Congreso de Berlín. En 1885 fue presidente de la Junta de Gobierno Local y en 1886 secretario para Escocia."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Diputado desde 1874, secretario de su tío, secretario para Irlanda (1887-1891), primer ministro (1902-1905), en cuyo mandato llegó la Entente Cordiale, primer lord del Almirantazgo (1915) y ministro de Exteriores (1916-1919). En 1917 firmó la declaración, dirigida a lord Rothschild, de apoyo a un hogar nacional judío en Palestina."
+     "titulo": "Secretario para Irlanda y primer ministro",
+     "cuando": "1887 – 1905",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1887 Salisbury lo nombró secretario jefe para Irlanda. Aplicó con dureza el Acta de Crímenes; tras la matanza de Mitchelstown, donde la policía mató a tres personas, los nacionalistas irlandeses lo llamaron «sangriento Balfour». Se opuso a la autonomía irlandesa y combinó la represión con la venta de tierras a los arrendatarios. En 1891 pasó a ser líder de la Cámara de los Comunes y primer lord del Tesoro.\n\nEn julio de 1902 sucedió a su tío como primer ministro. En su mandato se aprobaron la Ley de Educación de 1902 y la Ley de Compra de Tierras de Irlanda de 1903, se creó el Comité de Defensa Imperial y se firmó la Entente Cordiale con Francia en 1904. La reforma arancelaria de Joseph Chamberlain dividió a su partido; Balfour dimitió en diciembre de 1905 y perdió su escaño en las elecciones de enero de 1906. Volvió al Parlamento y siguió como líder de la oposición hasta 1911, cuando dimitió tras la crisis del Acta Parlamentaria."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra lo presenta como el ministro sionista que en noviembre de 1917 hizo esa declaración."
+     "titulo": "Vuelta al Gobierno y la Gran Guerra",
+     "cuando": "1915 – 1916",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En mayo de 1915 entró en el Gobierno de coalición de H. H. Asquith como primer lord del Almirantazgo, sustituyendo a Winston Churchill. En diciembre de 1916, con el nuevo Gobierno de Lloyd George, fue ministro de Asuntos Exteriores; no formó parte del pequeño gabinete de guerra y a menudo quedó fuera de las decisiones internas. En abril de 1917 dirigió la misión británica a Estados Unidos (la misión Balfour) para preparar la cooperación en la guerra."
+      }
+     ]
+    },
+    {
+     "titulo": "La Declaración Balfour",
+     "cuando": "1917 – 1919",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Balfour conocía al líder sionista Chaim Weizmann desde 1906 y se fue acercando al sionismo; en 1905 había respaldado la Ley de Extranjería, que restringía la inmigración judía de Europa del Este. En 1917, durante la Primera Guerra Mundial, el Gobierno británico preparó una declaración de apoyo al sionismo. Balfour firmó una carta fechada el 2 de noviembre de 1917 dirigida a lord Walter Rothschild, dirigente de la comunidad judía británica, para que la transmitiera a la Federación Sionista de Gran Bretaña e Irlanda.\n\nEl texto, de 67 palabras, prometía apoyo al «establecimiento en Palestina de un hogar nacional para el pueblo judío» y añadía dos cláusulas de salvaguarda: los derechos civiles y religiosos de las comunidades no judías de Palestina y los derechos y el estatus político de los judíos en otros países. La prensa lo publicó el 9 de noviembre de 1917. Palestina era entonces un territorio otomano con una minoría judía pequeña y una mayoría árabe abrumadora, musulmana en su mayoría."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El texto no lo escribió solo Balfour: fue el resultado de varios borradores y negociaciones entre sionistas y miembros del Gobierno. Balfour pidió en junio a Rothschild y a Chaim Weizmann que redactaran una declaración pública; lord Milner y Amery hicieron cambios sustanciales, incluida la reducción a «en Palestina» y las cláusulas de salvaguarda. Quién fue su redactor principal sigue discutiéndose entre los historiadores. En el Gobierno hubo oposición: el judío antisionista Edwin Montagu, secretario de Estado para la India, sostuvo que la política era antisemita en sus resultados; también se opusieron representantes de la comunidad judía británica. No hubo representación de la población árabe local."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura lo presenta como el ministro sionista británico que en noviembre de 1917 hizo la declaración de apoyo a un hogar judío en Palestina."
+      }
+     ]
+    },
+    {
+     "titulo": "Los años veinte y la muerte",
+     "cuando": "1919 – 1930",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1919 se retiró del Foreign Office tras la Conferencia de Versalles, pero siguió en el Gobierno como lord presidente del Consejo. En 1921-1922 representó al Imperio británico en la Conferencia Naval de Washington. En 1922 recibió el título de conde de Balfour. En 1925 volvió al Gabinete como lord presidente del Consejo hasta 1929. En 1926 se conoció la Declaración Balfour de 1926, que proclamó la igualdad de los dominios con el Reino Unido y preparó el Estatuto de Westminster de 1931.\n\nMurió el 19 de marzo de 1930 en Fishers Hill House, en Woking, en casa de su hermano Gerald; tenía 81 años. A petición suya no hubo funeral público; lo enterraron en Whittingehame. Con 28 años de servicio gubernamental tuvo una de las carreras ministeriales más largas de la política británica moderna, solo superada por Winston Churchill. Se dice que gastó una gran fortuna heredada."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La declaración consta. En lo leído no se describen sus convicciones sionistas previas.\n\nPendiente: quién redactó y negoció el texto."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La declaración consta como documento oficial británico, pero las fuentes no atribuyen a Balfour solo su autoría: el texto salió de varios borradores y negociaciones con sionistas y miembros del Gabinete. Las motivaciones del Gobierno se discuten: la propaganda en la guerra, la simpatía sincera y el cálculo imperial sobre Suez y la India aparecen mezcladas. Tampoco está claro si las promesas hechas a los árabes en la correspondencia McMahon-Hussein contradecían la declaración; las fuentes lo señalan como controversia."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -185004,6 +185147,16 @@ window.CRONO = {
       "titulo": "Historical Marker Database: Electrical Innovation (Thomas Edison National Historical Park)",
       "url": "https://www.hmdb.org/m.asp?m=136093",
       "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Thomas Edison",
+      "url": "https://es.wikipedia.org/wiki/Thomas_Edison",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Thomas Edison",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Edison",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -185015,6 +185168,81 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Infancia, sordera y telégrafo",
+     "cuando": "1847 – 1876",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Thomas Alva Edison nació el 11 de febrero de 1847 en Milan (Ohio) y creció en Port Huron (Míchigan), séptimo y último hijo de Samuel Edison y Nancy Matthews Elliott. Aprendió sobre todo con su madre y leyendo; solo fue unos meses a la escuela. A los doce años empezó a tener problemas de oído y quedó completamente sordo de un oído y con muy poca audición en el otro.\n\nVendió periódicos y verduras en los trenes y llegó a publicar su propio semanario, Grand Trunk Herald. De telegrafista pasó a inventor: en 1869 patentó un registrador de votos y se instaló en Nueva York. En 1874 vendió el telégrafo cuádruple por 30 000 dólares y con ese dinero montó en 1876 su laboratorio de Menlo Park, el primero industrial de investigación. Para entonces tenía una fábrica en Newark con más de cien empleados."
+      }
+     ]
+    },
+    {
+     "titulo": "Menlo Park: el fonógrafo y el método de trabajo",
+     "cuando": "1876 – 1879",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1876 Edison desarrolló un micrófono de carbón para mejorar el teléfono de Alexander Graham Bell, con dinero de Western Union. En 1877 inventó el fonógrafo, que grabó primero sobre papel de estaño enrollado en un cilindro; la sorpresa del público fue tal que le llamaron «el mago de Menlo Park». El fonógrafo no se explotó comercialmente hasta los años ochenta, cuando apareció un instrumento rival de Bell y Tainter.\n\nDetrás de la figura de Edison había un equipo. La Wikipedia española recoge la crítica de que sus méritos se exageraron: el laboratorio funcionaba como una fábrica de inventos en equipo y Edison registraba como propias patentes sobre ideas ajenas o pequeñas mejoras."
+      }
+     ]
+    },
+    {
+     "titulo": "La bombilla y la red eléctrica",
+     "cuando": "1878 – 1882",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1878 Edison trabajó en un sistema de luz eléctrica para sustituir el gas. No fue el primero en hacer una bombilla incandescente: las anteriores duraban muy poco o exigían mucha corriente. Él probó filamentos de cartón carbonizado, hierbas y bambú. El 4 de noviembre de 1879 presentó la patente de su lámpara de filamento de carbono, concedida en enero de 1880; después comprobó que el bambú carbonizado duraba más de 1200 horas.\n\nFormó la Edison Electric Light Company en Nueva York con J. P. Morgan & Co., la familia Vanderbilt y otros inversores. En 1882 puso en marcha en Pearl Street una central de vapor de 600 kW que daba 110 voltios de corriente continua; antes había encendido otra en Holborn Viaduct, en Londres. La red neoyorquina llegó pronto a 508 abonados con 10 164 lámparas. Edison no vendía solo bombillas: vendía un sistema completo de generadores, cables, contadores y distribución."
+      }
+     ]
+    },
+    {
+     "titulo": "La guerra de las corrientes y la creación de General Electric",
+     "cuando": "1882 – 1892",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En los años ochenta la corriente alterna de Westinghouse, con transformadores, se podía llevar lejos por cables más baratos; la continua de Edison no llegaba más allá de una milla (1,6 km) de la central. Edison atacó la corriente alterna por peligrosa, con campañas públicas junto a Harold P. Brown que incluyeron la electrocución de animales y el apoyo a la silla eléctrica. A finales de 1887 Edison Electric tenía 121 centrales de continua frente a 68 de Westinghouse y 22 de Thomson-Houston, todas de alterna.\n\nEn 1892 J. P. Morgan fusionó Edison General Electric con Thomson-Houston y creó General Electric; los hombres de Thomson-Houston se quedaron al mando. Edison, que había ganado mucho con la operación, quedó fuera del negocio de la iluminación. La corriente alterna se impuso como estándar."
+      }
+     ]
+    },
+    {
+     "titulo": "Cine, minas, cemento y rayos X",
+     "cuando": "1887 – 1915",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1887 trasladó su laboratorio a West Orange, un complejo más de diez veces mayor. Desde 1888 él y William Kennedy Laurie Dickson trabajaron en una cámara de cine; la patente del kinetógrafo es de 1897 y buena parte del mérito es de Dickson. En 1891 presentaron el kinetoscopio, un visor para mirar películas cortas, y su estudio rodó unas 1200 películas entre 1894 y 1911. En 1908 organizó la Motion Picture Patents Company, el trust del cine.\n\nTambién desarrolló la fluoroscopia; la abandonó tras dañar la vista de sus ayudantes, los hermanos Clarence y Charles Dally, y Clarence murió por la exposición a los 39 años. Su proyecto de minas de hierro fue ruinoso, le hizo perder mucho dinero y lo acercó a la bancarrota; después entró en el cemento. En 1914 un incendio destruyó 13 edificios de su fábrica de West Orange: hubo un muerto y daños por 1,5 millones de dólares. En 1915 presidió la Junta de Consulta Naval de Estados Unidos."
+      }
+     ]
+    },
+    {
+     "titulo": "La batería de níquel-hierro y el final",
+     "cuando": "1899 – 1931",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1899 Edison empezó a buscar una batería recargable para coches eléctricos. Tras probar 10 000 combinaciones de electrodos y soluciones se quedó con el níquel y el hierro. El sueco Waldemar Jungner trabajaba en un diseño parecido, y Edison obtuvo patentes en Estados Unidos y Europa en 1901 y fundó la Edison Storage Battery Company. Las primeras baterías se vendieron para coches eléctricos, pero hubo una llamada a revisión total porque perdían potencia tras varios ciclos. El níquel-hierro maduró hacia 1910, cuando el coche de gasolina se imponía y la batería de plomo-ácido estaba asentada; nunca fue muy exitoso.\n\nHenry Ford, amigo de Edison, le prestó 1,1 millones de dólares para seguir investigando. Un acumulador de níquel-hierro de su empresa estuvo relacionado con una explosión de hidrógeno en el submarino USS E-2 en enero de 1916, que mató a cinco hombres. Más tarde Edison buscó caucho vegetal. En 1926 cedió la presidencia de Thomas A. Edison, Inc. a su hijo Charles y murió el 18 de octubre de 1931 en Glenmont, West Orange. La noche del 21 de octubre se apagaron luces en Estados Unidos durante un minuto, a petición del presidente Herbert Hoover."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que sus baterías de níquel-hierro eran capaces de durar 50 años."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas no recogen que sus baterías duraran 50 años: la inglesa las llama eficientes y duraderas, pero también dice que el níquel-hierro no tuvo mucho éxito y que no llegó a los coches. La fecha de la batería madura varía: la versión oficial da 1903 y la Wikipedia inglesa da 1910; la patente es de 1901. Tampoco está resuelta la autoría de muchos inventos: el laboratorio y sus colaboradores participaban en ellos."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -187893,12 +188121,27 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: William Wynn Westcott",
       "url": "https://en.wikipedia.org/wiki/William_Wynn_Westcott",
-      "consultado": "2026-11-13"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): William Wynn Westcott",
       "url": "https://es.wikipedia.org/wiki/William_Wynn_Westcott",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Hermetic Order of the Golden Dawn",
+      "url": "https://en.wikipedia.org/wiki/Hermetic_Order_of_the_Golden_Dawn",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Aleister Crowley",
+      "url": "https://en.wikipedia.org/wiki/Aleister_Crowley",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Internet Sacred Text Archive: W. Wynn Westcott, Numbers, Their Occult Power and Mystic Virtues (1911), cap. «Eleven»",
+      "url": "https://archive.sacred-texts.com/eso/nop/nop18.htm",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -187919,29 +188162,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Médico forense británico nacido en 1848 en Leamington, masón desde 1871 y estudioso de la cábala desde 1880; jefe supremo de la Societas Rosicruciana in Anglia y activo en la teosofía."
+     "titulo": "Médico, masón y cabalista",
+     "cuando": "1848 – 1887",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "William Wynn Westcott nació el 17 de diciembre de 1848 en Leamington, Warwickshire (Inglaterra), y era médico. En 1871 entró en la masonería: tres años después era maestro de su logia y llegó a ser maestro de la logia de investigación Quatuor Coronati (1893-1894). En 1879 se trasladó a Hendon y en 1880 empezó a estudiar la cábala y se unió a la Societas Rosicruciana in Anglia (SRIA), sociedad rosacruz y masónica. En 1882 conoció a Samuel Liddell Mathers."
+      }
+     ]
     },
     {
-     "titulo": "La Golden Dawn",
-     "nivel": "hecho",
-     "texto": "La cofundó con Mathers y Woodman; la fuente en español la fecha en 1887 y el templo de Londres es de 1888. En 1896 dejó la actividad pública porque se juzgaba incompatible con su cargo de forense de la Corona."
+     "titulo": "La fundación de la Golden Dawn",
+     "cuando": "1887 – 1890",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Según los registros de la orden, en febrero de 1886 el reverendo A. F. A. Woodford le pasó los manuscritos cifrados (Cipher Manuscripts), que Westcott descifró en 1887. Eran los documentos fundacionales de la Orden Hermética de la Aurora Dorada (Golden Dawn), escritos en inglés con la cifra de Trithemius, con los rituales de grados y un plan de estudios de cábala hermética, astrología, tarot, geomancia y alquimia. Westcott pidió ayuda a Mathers, que a su vez llamó a William Robert Woodman. Los tres, masones y de la SRIA, fundaron la orden; Westcott fue el impulsor inicial.\n\nEn octubre de 1887 Westcott dijo haber mantenido correspondencia con una condesa alemana, Anna Sprengel, que le habría autorizado a crear el templo. En 1888 se fundó el templo Isis-Urania de Londres, con Woodman, Westcott y Mathers. La orden admitía a las mujeres en igualdad de condiciones que los hombres, a diferencia de la masonería y de la SRIA. En 1890 cesó de repente su supuesta correspondencia con Sprengel, que según él había muerto."
+      }
+     ]
     },
     {
-     "titulo": "Final",
-     "nivel": "hecho",
-     "texto": "Se trasladó a Sudáfrica en 1918 y murió en Durban en 1925."
+     "titulo": "Los números y la teosofía",
+     "cuando": "1890 – 1891",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1890 publicó Numbers: Their Occult Power and Mystic Virtues. En el capítulo dedicado al once escribe que ese número tenía «mala reputación entre todos los pueblos»; que los cabalistas lo veían como la esencia de lo pecaminoso, dañino e imperfecto frente a la perfección del diez; y que a los diez sefirot oponían los once sefirot inversos, símbolos de destrucción, violencia, derrota y muerte. Una segunda edición de 1902 se incorporó a su Collectanea Hermetica.\n\nEn 1891 fundó la logia Adelphi de la Sociedad Teosófica en Londres y, al morir Woodman, pasó a ser Supremo Mago de la SRIA."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano dice que Crowley se formó a su lado y que Westcott trata el 11 como cifra del pecado en su libro sobre números."
+     "titulo": "El alejamiento de la orden",
+     "cuando": "1896 – 1897",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1896 Westcott abandonó su participación pública en la Golden Dawn por las presiones que le creaba su cargo de médico forense de la Corona (coroner), considerado incompatible con la orden. La historia de la Golden Dawn data su ruptura en 1896 o 1897. Se especuló con que unos papeles ocultistas perdidos en un coche de caballos revelaron su vinculación a la orden y que se le dio a elegir entre renunciar a ella o dejar el cargo. Continuó al frente de la SRIA y más tarde estuvo relacionado con la Stella Matutina, una escisión de la Golden Dawn."
+      }
+     ]
+    },
+    {
+     "titulo": "Crowley y la tesis del maestro",
+     "cuando": "1898 – 1900",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Aleister Crowley fue iniciado en la Golden Dawn el 18 de noviembre de 1898 y tomó el nombre de Frater Perdurabo. Lo formaron en magia ceremonial Samuel Liddell MacGregor Mathers y Allan Bennett. Cuando quiso pasar al Segundo Orden, la logia de Londres se lo negó; Mathers lo admitió entonces en el grado de Adepto Menor en París. En 1900 Crowley y su amante Elaine Simpson intentaron tomar el Vault of the Adepts de la logia londinense y un tribunal dio la razón a la logia. Westcott ya se había apartado de la Golden Dawn en 1896-1897, antes de que Crowley ingresara."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que Crowley se formó en la Golden Dawn junto a Westcott y que este, en su libro sobre los números, habla del 11 como cifra de lo pecaminoso y de los once sefirot inversos."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años y legado",
+     "cuando": "1900 – 1925",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Westcott se retiró como forense después de 1910 y en 1918 emigró a la Unión Sudafricana; murió en Durban el 30 de julio de 1925. La Golden Dawn, con sus rituales y su estructura de grados, se convirtió en una de las mayores influencias del ocultismo occidental del siglo XX. Sus enseñanzas se publicaron en cuatro volúmenes entre 1937 y 1940 por Israel Regardie. También inspiraron la wica y la Thelema de Crowley."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El libro no se ha consultado, ni consta en lo leído una relación directa de maestro a discípulo."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos no dan por probada la existencia de Anna Sprengel ni la autorización de los «jefes secretos»: los presentan como afirmaciones de Westcott. Tampoco hay una relación directa de maestro a discípulo con Crowley: cuando este entró en 1898, Westcott ya estaba fuera. La obra sobre los números sí existe y el pasaje sobre el 11 aparece en la edición de 1911."
+      }
+     ]
     }
    ],
    "naturaleza": "ocultismo",
