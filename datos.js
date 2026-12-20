@@ -13902,17 +13902,27 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Banco de Italia",
       "url": "https://es.wikipedia.org/wiki/Banco_de_Italia",
-      "consultado": "2026-11-18"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Banca Romana scandal",
       "url": "https://en.wikipedia.org/wiki/Banca_Romana_scandal",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (it): Banca d'Italia",
       "url": "https://it.wikipedia.org/wiki/Banca_d'Italia",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Banco di Santo Spirito",
+      "url": "https://en.wikipedia.org/wiki/Banco_di_Santo_Spirito",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): UniCredit",
+      "url": "https://en.wikipedia.org/wiki/UniCredit",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -13929,34 +13939,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antes: seis bancos emisores",
-     "nivel": "hecho",
-     "texto": "Italia no tenía banco central. En 1874 se autorizó a seis bancos a emitir billetes, dos públicos y cuatro privados vigilados. Uno era la Banca Romana, fundada por inversores franceses y belgas bajo Gregorio XVI y banco oficial de los Estados Pontificios desde 1850. En 1887 cinco de los emisores superaban su límite legal y se sabía; frenar el crédito en plena especulación inmobiliaria se consideraba imposible."
+     "titulo": "Los seis bancos emisores",
+     "cuando": "1861 – 1892",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cuando Italia se unificó en 1861, seis institutos regionales tenían derecho a emitir papel moneda: dos públicos (Banco di Napoli y Banco di Sicilia) y cuatro privados vigilados por el Estado, entre ellos la Banca Romana, que procedía del banco de los Estados Pontificios. La ley de 1874 confirmó ese oligopolio. En los años ochenta, con el auge de la construcción en Roma, cinco de los seis bancos superaron los límites legales de emisión; el Gobierno lo sabía y no quiso frenar el crédito."
+      }
+     ]
     },
     {
      "titulo": "El escándalo de la Banca Romana",
-     "nivel": "hecho",
-     "texto": "La burbuja estalló en 1887. Una inspección de 1889 halló graves irregularidades, el 91 % de los activos sin liquidez y billetes con numeración duplicada. A finales de 1892 el diputado Colajanni leyó el informe en el Parlamento. La comisión confirmó en enero de 1893 que circulaban 135 millones de liras frente a 75 permitidos, y que se había pagado a políticos para campañas y periódicos.\n\nEl gobernador Tanlongo fue detenido y absuelto en 1894; acusó de cobrar dinero a Giolitti. El caso arrastró al gobierno de Giolitti y salpicó a Crispi."
+     "cuando": "1889 – 1893",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En junio de 1889 una inspección halló graves irregularidades: el 91 % de los activos era ilíquido y se habían impreso billetes con numeración duplicada. El informe se ocultó. A finales de 1892 el diputado Napoleone Colajanni lo divulgó en el Parlamento. La comisión pericial confirmó el 18 de enero de 1893 que circulaban 135 millones de liras frente a los 75 permitidos, además de deudas incobrables y pagos a políticos para campañas y periódicos. El gobernador Bernardo Tanlongo fue detenido; el escándalo salpicó a Giovanni Giolitti y a Francesco Crispi."
+      }
+     ]
     },
     {
-     "titulo": "La creación",
-     "nivel": "hecho",
-     "texto": "La ley de agosto de 1893 liquidó la Banca Romana y fusionó la Banca Nazionale del Regno con la Banca Nazionale Toscana y la Banca Toscana di Credito en el Banco de Italia, que empezó a operar el 1 de enero de 1894. Quedó emitiendo junto a los bancos de Nápoles y de Sicilia. Según la versión inglesa, la reforma buscaba sobre todo resolver deprisa el problema y tapar el escándalo."
+     "titulo": "Nace el Banco de Italia",
+     "cuando": "1893 – 1894",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La ley de 10 de agosto de 1893 (n.º 449) mandó liquidar la Banca Romana y fusionar la Banca Nazionale nel Regno con la Banca Nazionale Toscana y la Banca Toscana di Credito para crear el Banco de Italia. La asamblea de accionistas aprobó la constitución el 5 de octubre de 1893, el estatuto salió el 20 de diciembre y el banco abrió el 1 de enero de 1894. Nació como sociedad con estatutos privados; solo los bancos de Nápoles y Sicilia conservaron la emisión de billetes. La versión inglesa del escándalo dice que la reforma buscaba sobre todo resolver deprisa el problema y tapar el escándalo."
+      }
+     ]
     },
     {
-     "titulo": "Propiedad actual",
-     "nivel": "hecho",
-     "texto": "Es un ente de derecho público con capital repartido en cuotas que solo pueden tener bancos, aseguradoras, fundaciones, entidades de previsión y fondos de pensiones italianos; desde la reforma de 2013-2014 ningún socio vota ni cobra por encima del 3 %. Algunos ven un conflicto de intereses, porque entre los partícipes hay bancos a los que vigila. En 2015 tenía 2.451,8 toneladas de oro."
+     "titulo": "De banco emisor a banco central",
+     "cuando": "1926 – 2015",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1926 una reforma le dio el monopolio de la emisión de billetes y la supervisión bancaria, y en 1928 se creó el cargo de gobernador. La ley bancaria de 1936 lo declaró instituto de derecho público y reservó sus participaciones a entidades de relevancia pública. Después de la Segunda Guerra Mundial se convirtió en parte del Eurosistema y, desde 1999, aplica la política monetaria del Banco Central Europeo; su función principal pasó a ser la supervisión bancaria y financiera. En 2015 poseía 2.451,8 toneladas de oro."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, UniCredit, heredero del Banco del Santo Spirito, tiene más del 18 % del Banco de Italia, que es un banco central de propiedad privada y el tercer mayor poseedor de oro."
+     "titulo": "Quién posee el Banco de Italia",
+     "cuando": "2013 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Banco de Italia es un ente de derecho público. Su capital está repartido entre bancos, aseguradoras, fundaciones y fondos de pensiones italianos. Una ley de 2013-2014 fijó un tope del 3 % por socio: lo que supere ese porcentaje no da derecho a voto y, pasados 24 meses, tampoco dividendos. En la lista de mayo de 2023 el mayor partícipe era UniCredit, con el 5 %, seguido por Inarcassa, ENPAM y la Cassa Forense, con cerca del 4,93 % cada uno, e Intesa Sanpaolo, con el 4,91 %. Algunos ven un conflicto de interés porque los socios son también bancos a los que el Banco vigila."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que UniCredit, heredero del Banco del Santo Spirito, tiene más del 18 % del Banco de Italia, que sería un banco central de propiedad privada y el tercer mayor poseedor de oro."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Hay partícipes privados, pero con el tope del 3 % un 18 % no daría voto ni dividendo por encima de ese límite; la cifra puede ser anterior a la reforma y no se ha comprobado. La relación de UniCredit con el Santo Spirito tampoco.\n\nPendiente: la lista actual de partícipes."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "UniCredit nació en 1998 de la fusión de Credito Italiano y Unicredito. La cadena que la une al Banco di Santo Spirito existe, pero es indirecta: el Banco di Santo Spirito se fusionó con la Cassa di Risparmio di Roma y con el Banco di Roma; Banca di Roma dio lugar a Capitalia en 2002 y UniCredit la adquirió en 2007. La ficha oficial recuerda que el Banco de Italia es un organismo de derecho público y que su gobierno es independiente. En la lista de 2023 UniCredit tenía el 5 %, no más del 18 %. Las fuentes leídas no confirman ni un 18 % ni que sea un banco central privado. La versión oficial dice que es la tercera reserva de oro del mundo."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -18517,12 +18560,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Nickel–iron battery",
       "url": "https://en.wikipedia.org/wiki/Nickel%E2%80%93iron_battery",
-      "consultado": "2026-11-12"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Batería de níquel-hierro",
       "url": "https://es.wikipedia.org/wiki/Bater%C3%ADa_de_n%C3%ADquel-hierro",
-      "consultado": "2026-11-24"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Waldemar Jungner",
+      "url": "https://en.wikipedia.org/wiki/Waldemar_Jungner",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -18534,6 +18582,79 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Los inventores: Jungner y Edison",
+     "cuando": "1898 – 1902",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ernst Waldemar Jungner nació el 19 de junio de 1869 en el condado de Västra Götaland (Suecia), hijo de pastores; su padre murió cuando tenía trece años. Estudió química, matemáticas, astronomía, botánica, geología y latín en Uppsala y siguió cursos en el Real Instituto de Tecnología de Estocolmo. Según su biografía, en 1898 ideó la batería recargable de níquel-hierro, la de níquel-cadmio y la de plata-cadmio alcalina. El artículo sobre la batería de níquel-hierro, en cambio, fecha en 1899 la invención de la de níquel-cadmio y cuenta que Jungner probó a sustituir el cadmio por hierro, incluso al 100 %. Encontró que la ventaja de la versión de hierro era el menor coste, pero también tenía menor eficiencia de carga y más desprendimiento de hidrógeno, por lo que la abandonó. Tenía patentes suecas y alemanas de 1897 y 1899 para esa versión."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Thomas Edison patentó y comercializó la batería de níquel-hierro en Estados Unidos en 1901; entre sus patentes figuran la estadounidense 678.722 (1901) y la alemana 157.290 (1901). La ofreció para automóviles eléctricos como el Detroit Electric y el Baker Electric y la proclamó muy superior a las de plomo y ácido. En 1900 Jungner fundó la empresa Accumulator Aktiebolaget Jungner; mantuvo con Edison una larga disputa de patentes que ganó el estadounidense por disponer de mayores recursos financieros, lo que dañó a la firma sueca. Esta sobrevivió como Nya Accumulator Aktiebolaget Jungner en 1904; Jungner dejó la dirección aunque siguió como asesor. En 1907 patentó diseños de pila de combustible y murió de neumonía el 30 de agosto de 1924."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué es y por qué es tan robusta",
+     "cuando": "1899 – 1903",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La batería de níquel-hierro (NiFe) es recargable. Las placas positivas llevan oxihidróxido de níquel(III) y las negativas hierro; el electrolito es hidróxido de potasio, al que se añade a veces hidróxido de litio para mejorar el rendimiento. Los materiales activos van en tubos de acero niquelados o en bolsas perforadas. En las placas originales de Edison, el óxido de hierro se prensaba en bolsas de acero finamente perforado y niquelado, y el hidróxido de níquel se cargaba en tubos junto a escamas de níquel puro para dar conductividad."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Su tensión en circuito abierto es de 1,4 voltios y baja a 1,2 en descarga; para cargarla hacen falta al menos 1,6 voltios por celda. El electrolito no se consume y su densidad no indica el estado de carga. Tolera sobrecargas, descargas profundas y cortocircuitos y puede durar muchísimo: en usos de respaldo, con carga continua, supera los veinte años. La durabilidad se debe a la baja solubilidad de los reactivos, que frena la formación de cristales de hierro; lo mismo hace que cargue y descargue despacio. No conviene cargarla con una fuente de tensión constante, porque puede sufrir embalamiento térmico. Tiene poca energía específica, mala retención de carga y coste de fabricación alto, lo que explica que otras baterías la desplazaran. No contiene plomo ni cadmio, frente a las de plomo-ácido y níquel-cadmio."
+      }
+     ]
+    },
+    {
+     "titulo": "Fabricación, coches eléctricos y cohetes",
+     "cuando": "1903 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Edison fabricó la batería con beneficios de forma aproximada entre 1903 y 1972 en la Edison Storage Battery Company de West Orange (Nueva Jersey). Al principio sus baterías tenían bastante más densidad de energía que las de plomo-ácido de la época y se recargaban en la mitad de tiempo, pero rendían mal con el frío y costaban más. Edison se decepcionó porque no se adoptó para arrancar motores de combustión y porque los coches eléctricos dejaron de fabricarse pocos años después. El trabajo de Jungner fue casi desconocido en Estados Unidos hasta los años cuarenta. Una batería NiFe de 50 voltios fue la fuente principal de corriente continua del cohete alemán V-2 durante la Segunda Guerra Mundial, junto a dos de 16 voltios para cuatro giroscopios; una versión menor se usó en el V-1. En 1928, durante la misión de rescate de Umberto Nobile en el polo Norte, se lanzaron baterías desde un avión para alimentar la radio de la expedición y solo funcionó la NiFe de Jungner."
+      }
+     ]
+    },
+    {
+     "titulo": "Usos industriales, declive y la tesis de la ocultación",
+     "cuando": "1945 – 1975",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la segunda mitad del siglo XX la batería se usó mucho en señalización ferroviaria, carretillas elevadoras y energía de reserva, en capacidades de 5 a 1.250 amperios-hora. Las locomotoras eléctricas del metro de Londres y algunos vagones del metro de Nueva York (R62A) llevaron NiFe. La Edison Storage Battery Company fue vendida en 1972 a Exide Battery Corporation, que retiró el producto en 1975."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que no hace falta eludir ningún principio físico para almacenar mucha energía; que las baterías alcalinas de níquel-hierro de Edison duraban hasta cincuenta años y que fueron ocultadas deliberadamente. Esta lectura las considera, junto a las placas solares, la mejor energía para el hogar."
+      }
+     ]
+    },
+    {
+     "titulo": "Nuevo auge: redes aisladas y battolysers",
+     "cuando": "1975 – 2023",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Aunque muchos fabricantes históricos dejaron de producirla, han aparecido empresas nuevas en varios países. La tecnología ha recuperado popularidad en aplicaciones fuera de la red eléctrica, donde la carga diaria la hace adecuada. En 1991 la empresa heredera NiFe Jungner se integró en Saft Groupe. También se investiga como «battolyser»: cuando una batería de níquel-hierro o de plomo está cargada del todo empieza a producir hidrógeno, lo que antes se veía como desventaja y hoy se estudia para combinar almacenamiento eléctrico y electrólisis en coches de pila de combustible y depósitos de hidrógeno. Battolyser es marca registrada de la empresa surgida de la Universidad de Delft; en 2023 instaló su primer sistema a escala industrial en la central de gas RWE Magnum de Delfzijl."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas confirman la gran robustez y larga vida de la batería de níquel-hierro, pero no la cifra de cincuenta años ni una ocultación deliberada: el artículo en inglés habla de más de veinte años en usos de respaldo y documenta que otras tecnologías la desplazaron por su baja energía específica, su carga lenta y su coste. No hay en lo leído rastro de que se suprimiera a propósito; al contrario, se fabricó hasta 1972 y vuelve a producirse en varios países. Tampoco se detalla en las fuentes consultadas el rendimiento doméstico que le atribuye la tesis. Queda sin resolver si las dos fechas de invención (1898 o 1899) reflejan patentes distintas."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -75941,17 +76062,18 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Universidad Sofía",
-      "url": "https://es.wikipedia.org/wiki/Universidad_Sofía"
+      "url": "https://es.wikipedia.org/wiki/Universidad_Sofía",
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Sophia University",
       "url": "https://en.wikipedia.org/wiki/Sophia_University",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Kirishitan",
       "url": "https://en.wikipedia.org/wiki/Kirishitan",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -75959,29 +76081,97 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "La presencia jesuita arranca con Francisco Javier en 1549, quien ya quería fundar una universidad en la capital; después vinieron la prohibición del siglo XVII y la vuelta tras la apertura Meiji."
+     "titulo": "1549: Francisco Javier y la primera expansión",
+     "cuando": "1543 – 1587",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los portugueses llegaron a Japón en 1543 y la actividad misionera católica comenzó en serio hacia 1549, sobre todo de la mano de jesuitas patrocinados por Portugal hasta que franciscanos y dominicos, con patrocinio español, consiguieron entrar. Francisco Javier, Cosme de Torres y Juan Fernández fueron los primeros en llegar a Kagoshima con el propósito de llevar el cristianismo y el catolicismo. Hacia 1600 habían trabajado en Japón 95 jesuitas: 57 portugueses, 20 españoles y 18 italianos. En su apogeo se calcula que hubo unos 300.000 cristianos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los jesuitas preferían influir primero en los poderosos y dejar que la fe bajara luego al pueblo; evitaban sospechas y no predicaban a los plebeyos sin permiso de los señores locales. Varios daimios se hicieron cristianos y muchos de sus súbditos los siguieron. Oda Nobunaga, que murió a mitad de la unificación de Japón, favoreció al misionero jesuita Luís Fróis y toleró en general el cristianismo, aunque no tuvo una política destacada; hacia 1579, en pleno auge, había unos 130.000 conversos."
+      }
+     ]
     },
     {
-     "titulo": "La universidad",
-     "nivel": "hecho",
-     "texto": "La Compañía abrió en Tokio en 1913 una escuela especial, que obtuvo rango universitario en 1928, el primer centro católico que lo logró en Japón. Es la Universidad Sofía (Jōchi), privada, con sede en Yotsuya."
+     "titulo": "1587–1614: de la tolerancia a la prohibición",
+     "cuando": "1587 – 1614",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cuando Toyotomi Hideyoshi reunificó Japón, desconfió de la religión extranjera. El incidente del San Felipe, en que el capitán de un barco español naufragado dijo que los misioneros preparaban la conquista, aumentó sus recelos. El 24 de julio de 1587 promulgó el Edicto de Expulsión de los Jesuitas, con once artículos; prohibía la actividad misionera y decía, entre otras cosas, que no se vendiera japoneses a los portugueses. Los jesuitas de Nagasaki pensaron resistir con las armas, pero no lo hicieron. El decreto no se aplicó con rigor; los dominicos, franciscanos y agustinos predicaban abiertamente y Hideyoshi temió que los plebeyos con lealtades divididas formaran rebeliones. En 1597 mandó ejecutar a los 26 mártires de Japón. Tras su muerte en 1598 la persecución se relajó."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El shogunato Tokugawa decidió prohibir el catolicismo. La declaración de «expulsión de todos los misioneros de Japón», redactada por el monje zen Konchiin Suden y publicada en 1614 bajo el nombre del segundo shogun, Hidetada, fue la primera norma integral de control de los kirishitan. Decía que los cristianos causaban desorden y contradecían las normas del gobierno; se aplicó plenamente y se convirtió en una de las leyes fundamentales del shogunato. Ese mismo año el bakufu obligó a todos los súbditos a inscribirse en un templo budista local, requisito anual desde 1666. La causa inmediata fue el incidente Okamoto Daihachi, un fraude que implicó a un vasallo católico de Ieyasu, pero pesaban también el miedo a una invasión ibérica y las medidas contra el clan Toyotomi. El establecimiento budista quedó encargado de certificar la ortodoxia mediante el sistema terauke."
+      }
+     ]
     },
     {
-     "titulo": "Peso actual",
-     "nivel": "hecho",
-     "texto": "Se la cuenta entre las tres mejores universidades privadas del país, con unos 12.000 estudiantes de grado y más de 1.300 de posgrado según la fuente en inglés. La fuente en español incluye entre sus personas destacadas al general jesuita Adolfo Nicolás."
+     "titulo": "1614–1873: persecución, clandestinidad y retorno",
+     "cuando": "1614 – 1873",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A mediados del siglo XVII el shogunato ordenó expulsar a los misioneros europeos y ejecutar a los conversos, lo que acabó con el cristianismo público. Se colocaron tablones con prohibiciones y se usaron los fumi-e, imágenes de Cristo o de la Virgen que la gente debía pisar; quien se resistía podía ser torturado y ejecutado. En 1637 estalló la rebelión de Shimabara, liderada por el joven cristiano Amakusa Shirō Tokisada y con unos 27.000 participantes; surgió de la miseria y la opresión y adoptó tono religioso. Fue aplastada; unos 400 japoneses fueron deportados oficialmente a Macao o Manila y miles se marcharon presionados. Los que quedaron pasaron a la clandestinidad como «cristianos ocultos» (kakure kirishitan), transmitiendo oraciones y bautismos de forma oral."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Japón se vio forzado a abrirse con Matthew Perry en 1853 y en 1858 el tratado Harris permitió residir a extranjeros; aun así seguir la fe estaba prohibido. En 1865 algunos habitantes de Urakami, cerca de Nagasaki, confesaron al sacerdote francés Bernard Petitjean que sus familias habían conservado la fe kirishitan durante casi 250 años sin sacerdotes europeos. Las persecuciones continuaron hasta 1867 y al principio del reinado de Meiji, cuando varios miles de personas fueron exiliadas; la presión de Europa y Estados Unidos llevó al gobierno a levantar la prohibición en 1873. Muchos exiliados volvieron y comenzaron la catedral de Urakami, terminada en 1895. Decenas de miles de kirishitan sobrevivían en zonas cercanas a Nagasaki; unos volvieron a la Iglesia católica y otros siguieron como kakure kirishitan."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, al no poder cristianizar Japón, los jesuitas alteraron el rumbo de sus dinastías y a comienzos del XX manejaron a uno de sus líderes."
+     "titulo": "1903–1913: el proyecto de una universidad católica",
+     "cuando": "1903 – 1913",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La idea de una universidad jesuita en Japón se remontaba a Francisco Javier, que en sus cartas expresó el deseo de fundar una en el país; durante el período kirishitan la Iglesia había creado colegios y seminarios. Solo más de cuatrocientos años después, en 1903, llegaron a Japón tres sacerdotes jesuitas europeos para continuar la misión y ayudar a fundar la universidad. Uno de ellos, el alemán Joseph Dahlmann, llegó desde la India y escuchó a católicos japoneses que deseaban un centro católico que fuera base cultural y espiritual de la misión. Dahlmann envió una propuesta al papa Pío X y en 1905 tuvo una audiencia privada; el papa prometió asignar a la Compañía de Jesús la creación y administración de una universidad católica. Ese año el obispo William H. O'Connell fue enviado como embajador especial ante el emperador Meiji y se informó de las orientaciones del Ministerio de Educación japonés. En la 25.ª Congregación General de la Compañía de Jesús, en septiembre de 1906, Pío X ordenó por escrito a los jesuitas crear una universidad católica en Japón; los delegados lo aprobaron por unanimidad."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La Universidad de Sofía de Tokio fue establecida oficialmente en 1913 como escuela especial por la Compañía de Jesús. Abrió con los departamentos de Literatura Alemana, Filosofía y Comercio, bajo su fundador, el padre Hermann Hoffmann (1864–1937), primer presidente oficial. El nombre japonés Jōchi Daigaku se traduce como «Universidad de la Gran Sabiduría»; el nombre Sofía procede del griego sophia, sabiduría. La escuela obtuvo el rango de universidad en 1928 y fue la primera universidad católica de Japón."
+      }
+     ]
+    },
+    {
+     "titulo": "1913–1945: una universidad católica bajo presión del Estado",
+     "cuando": "1913 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1932 un grupo de estudiantes se negó a saludar a los muertos de guerra en el santuario Yasukuni ante un agregado militar japonés, por considerar que violaba sus creencias. El agregado fue retirado, lo que dañó la reputación de la universidad ante el gobierno imperial. El arzobispo de Tokio intervino y permitió a los estudiantes católicos saludar a los caídos; después muchos estudiantes y el propio Hoffmann participaron en ritos en Yasukuni. En 1936 la Congregación para la Evangelización de los Pueblos publicó la instrucción Pluries Instanterque, que animaba a los católicos a asistir a los santuarios sintoístas como gesto patriótico; el Vaticano la reeditó en 1951. Hermann Heuvers fue el segundo presidente, de 1937 a 1941."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que, al no haber podido cristianizar Japón, los jesuitas alteraron el rumbo de sus dinastías para convertir el país en lo que fue después de la Segunda Guerra Mundial, y que a comienzos del siglo XX manejaron a uno de sus líderes."
+      }
+     ]
+    },
+    {
+     "titulo": "Después de 1945: crecimiento, prestigio y vida actual",
+     "cuando": "1945 – 2022",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la posguerra Sofía creció en departamentos, profesores y alumnos y creó programas de intercambio; ya en 1935 había estudiantes suyos en la Universidad de Georgetown. En 1973 nació su colegio universitario de dos años y en 1976 el Sophia Community College. En 2006 se creó la Facultad de Artes Liberales y en 2019 el papa Francisco visitó la universidad, la primera visita papal en 38 años. La universidad tiene nueve facultades de grado y diez escuelas de posgrado; el artículo en inglés cifra sus alumnos en 12.080 de grado y 1.357 de posgrado, más de 13.900 en total, y el español en más de 10.000 de grado y 1.000 de posgrado. Recibe estudiantes de 77 países y tiene convenios con unas 400 universidades de 81 países; en 2022 alrededor del 9 % del alumnado era extranjero."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El campus principal está en Yotsuya (barrio de Chiyoda, Tokio), con unos 25 edificios modernos, y la universidad tiene otros campus. Se la considera una de las tres mejores universidades privadas de Japón junto con Keiō y Waseda, con una admisión muy selectiva y una tasa de aceptación típica del 34 %. En el ranking de Times Higher Education de Japón de 2021 figura en el puesto 18; en el QS mundial de 2023, entre el 801 y el 1000. Entre sus egresados destacan el primer ministro Morihiro Hosokawa y el general jesuita Adolfo Nicolás, Superior General de la Compañía de Jesús; entre sus profesores, Sadako Ogata."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Consta la obra educativa. No se ha hallado respaldo para el manejo de la dinastía ni se identifica al líder."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Consta la obra educativa de los jesuitas en Japón y su regreso tras la apertura de Meiji, con la fundación de la Universidad Sofía en 1913. Ninguna fuente leída hoy respalda que alteraran el rumbo de las dinastías japonesas ni que a comienzos del siglo XX manejaran a un dirigente del país; no se identifica a ningún líder en ese sentido. Lo documentado en esos años es más bien lo contrario: una universidad católica que tuvo que negociar con el Estado y el Ejército japoneses, como muestra el conflicto de Yasukuni de 1932 y la instrucción vaticana de 1936. Queda abierto qué papel tuvo la Compañía de Jesús en la política japonesa de la posguerra, cuestión sobre la que las fuentes consultadas no dicen nada."
+      }
+     ]
     }
    ],
    "naturaleza": "logias",
@@ -79683,7 +79873,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): The Book of the Law",
       "url": "https://en.wikipedia.org/wiki/The_Book_of_the_Law",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -79700,29 +79890,79 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El relato",
-     "nivel": "tesis",
-     "texto": "Según Crowley, todo empezó el 16 de marzo de 1904 con un ritual en la Cámara del Rey de la Gran Pirámide, junto a su esposa Rose Kelly; un ser sobrehumano, Aiwass, le habría dictado el libro en El Cairo los días 8, 9 y 10 de abril, una hora cada día."
+     "titulo": "Los prolegómenos: la Gran Pirámide",
+     "cuando": "16 – 23 de marzo de 1904",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Según el relato de Crowley, todo comenzó el 16 de marzo de 1904, cuando intentó mostrar los silfos, mediante el ritual sin nombre, a su esposa, Rose Edith Kelly, en la Cámara del Rey de la Gran Pirámide de Guiza. Rose, que no mostraba interés por la magia, pareció entrar en un trance ligero y repitió: «Te están esperando». El 18 de marzo, tras invocar a Tot, mencionó por su nombre a Horus como el que aguardaba a Crowley; este, escéptico, la interrogó sobre Horus y ella respondió con acierto sin haber estudiado el tema, según su marido.\n\nComo prueba, Crowley la llevó al Museo de Bulaq y le pidió que señalara una imagen de Horus. Rose pasó junto a otras representaciones y, al otro lado de la sala, reconoció a Horus en la estela de Ankh-ef-en-Khonsu, la número 666, que después se llamaría «Estela de la Revelación». El 20 de marzo Crowley invocó a Horus «con gran éxito». Entre el 23 de marzo y el 8 de abril mandó traducir los jeroglíficos de la estela, y Rose le reveló que su informante no era Horus, sino su mensajero, Aiwass."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La versión que Crowley sostuvo sitúa el origen del libro en ese ritual del 16 de marzo de 1904 en la Cámara del Rey, junto a su esposa Rose Kelly: un ser sobrehumano, Aiwass, le habría dictado el texto en El Cairo los días 8, 9 y 10 de abril, una hora cada día."
+      }
+     ]
     },
     {
-     "titulo": "El texto",
-     "nivel": "hecho",
-     "texto": "Tiene tres capítulos atribuidos a Nuit, Hadit y Ra-Hoor-Khuit; Rose Kelly corrigió dos frases del manuscrito. Es el libro central de Thelema; Crowley le cambió el título de Liber L a Liber AL en 1921. Su precepto principal es «haz lo que quieras»."
+     "titulo": "El dictado: tres días, tres capítulos",
+     "cuando": "7 – 10 de abril de 1904",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 7 de abril, según Crowley, Rose le dio sus instrucciones: durante tres días debía entrar en el «templo» y escribir lo que oyera entre el mediodía y la una. El «templo» era el salón de estar del piso de su luna de miel, cerca del Museo de Bulaq, en El Cairo. Crowley dijo haber escrito Liber AL vel Legis los días 8, 9 y 10 de abril de 1904, en tres capítulos de una hora cada uno, comenzados al mediodía. Los tres capítulos se presentan como palabras de Nuit, Hadit y Ra-Hoor-Khuit. Rose Edith Kelly corrigió dos frases del manuscrito.\n\nCrowley describió la voz de Aiwass como procedente de detrás de su hombro izquierdo, apasionada y apresurada, de timbre profundo, musical y expresivo, sin acento. Al principio escribió que era «un excelente ejemplo de escritura automática»; después insistió en que no era solo eso: decía que se parecía a una voz real que le hablaba. Por eso rechazó la autoría en el sentido habitual. También le resultó al principio contrario al libro y a su mensaje, y el manuscrito, tras sacar algunas copias, se extravió y quedó olvidado varios años."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Para Crowley, el dictado marcaba la llegada de una nueva etapa en la evolución espiritual de la humanidad, el «eón de Horus»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta el libro como la obra fundamental de Crowley, hermética y críptica, nacida de su contacto en El Cairo con una entidad designada con la fórmula IWAS («yo soy, yo fui»), y aconseja leer antes sus Confesiones y Magick Without Tears."
+      }
+     ]
     },
     {
-     "titulo": "Qué anuncia",
-     "nivel": "tesis",
-     "texto": "Para Crowley marcaba una nueva etapa de la humanidad, el «eón de Horus»."
+     "titulo": "Qué dice el libro y cómo se publicó",
+     "cuando": "1904 – 1925",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Liber AL vel Legis, sub figura CCXX, es el texto sagrado central de Thelema. Consta de tres capítulos, atribuidos a Nuit, Hadit y Ra-Hoor-Khuit. Su título técnico dice que fue entregado por XCIII=418 a DCLXVI: 93 es el valor de Thelema y de Aiwass, y 666 el número de Crowley como la Gran Bestia. El título original era Liber L vel Legis; Crowley lo cambió por Liber AL vel Legis en 1921. Su precepto principal es «haz tu voluntad: será toda la ley», completado por «amor es la ley, amor bajo voluntad».\n\nLa primera edición oficial data de 1909, dentro de ΘΕΛΗΜΑ, colección de libros sagrados publicada en privado en Londres por la A∴A∴; el libro ocupaba el tercer volumen. En 1912 se publicó el facsímil del manuscrito en The Equinox (I, 7) y en 1913 apareció en The Equinox (I, 10). Crowley escribió comentarios al libro; en 1925, en Túnez, publicó «El comentario» en una edición de solo 11 ejemplares firmada como Ankh-f-n-khonsu. Louis Wilkinson preparó después de su muerte la versión editada de los comentarios, publicada como The Law is for All."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien saca del Libro de la Ley que el 11 es el número sagrado del nuevo eón."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano cuenta que Crowley contacta en El Cairo con la entidad y canaliza su obra fundamental, hermética y críptica, y saca de ella que el 11 es el número sagrado del nuevo eón."
+     "titulo": "El manuscrito perdido y encontrado",
+     "cuando": "1947 – 1984",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al morir Crowley en 1947, el manuscrito original pasó a Karl Germer, albacea de su testamento y cabeza de la Ordo Templi Orientis. Cuando Germer murió no se halló rastro entre sus papeles. En 1984, Tom Whitmore, nuevo dueño de una casa de Berkeley (California), registró los trastos que había dejado el anterior inquilino en el sótano y encontró, entre documentos y recortes sobre los asuntos de Germer, un sobre con el manuscrito de The Book of the Law. Whitmore donó los papeles a la O.T.O.\n\nLa versión final del libro contiene texto que no figuraba en la escritura original, numerosos cambios pequeños de ortografía y estrofas de la Estela de la Revelación insertadas en el texto."
+      }
+     ]
+    },
+    {
+     "titulo": "Lecturas: qabalah, psicología y crítica",
+     "cuando": "1912 – siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Crowley dedicó buena parte de su vida a comentar Liber AL, y sus seguidores consideran que su interpretación es, en gran medida, asunto de cada lector. Para descifrarlo empleó la qabalah hermética y su método numerológico, la gematría; más tarde, en 1976, James Lees presentó la English Qaballa, un sistema basado en el alfabeto inglés que también se aplicó al libro.\n\nEntre los estudiosos, el exsecretario de Crowley Israel Regardie lo interpretó en clave psicológica y puso en duda que Rose fuera tan ajena a la magia como sostenía su marido; Lawrence Sutin afirma que el texto refleja el subconsciente de Crowley más que una revelación divina; Charles R. Cammell lo vio como expresión de su personalidad; Joshua Gunn adujo las semejanzas de estilo con la poesía de Crowley; Marco Pasi lo relacionó con el pensamiento de Nietzsche; y Richard Kaczynski lo situó en su contexto histórico y psicológico. Wouter J. Hanegraaff destaca su influencia en movimientos esotéricos posteriores."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El dictado no puede comprobarse: solo consta el testimonio de Crowley. El propio Crowley escribió que surgían dudas serias sobre el método por el que obtuvo el libro. La Britannica no se pudo abrir."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El dictado no puede comprobarse: solo consta el testimonio de Crowley. Él mismo escribió que habían surgido «dudas muy serias» sobre el método por el que obtuvo el libro, aunque sostenía que el estudio del texto las disipaba. No se sabe si Aiwass fue una entidad independiente o un producto de su mente. La entrada de Britannica citada en la ficha no se pudo abrir."
+      }
+     ]
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -109016,17 +109256,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Standard Oil",
       "url": "https://en.wikipedia.org/wiki/Standard_Oil",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): John D. Rockefeller",
       "url": "https://en.wikipedia.org/wiki/John_D._Rockefeller",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Flexner Report",
       "url": "https://en.wikipedia.org/wiki/Flexner_Report",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Rockefeller Foundation",
@@ -109044,29 +109284,101 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El monopolio del petróleo",
-     "nivel": "hecho",
-     "texto": "Standard Oil se fundó en 1870 y en 1882 se organizó como trust. Creció comprando competidores, cerrando los que consideraba ineficientes y con rebajas de los ferrocarriles, que investigó Nueva York en 1879. En 1904 controlaba el 91 % del refino y el 85 % de las ventas finales. En 1911 el Tribunal Supremo ordenó dividirla en 34 sociedades."
+     "titulo": "Quién fue y cómo entró en el petróleo",
+     "cuando": "1839 – 1870",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "John Davison Rockefeller Sr. nació el 8 de julio de 1839 en Richford (Nueva York), segundo de seis hijos de William A. Rockefeller, vendedor ambulante que se presentaba como «médico botánico» y vendía elixires, y de Eliza Davison, bautista devota. Su padre, bígamo y estafador, abandonó a la familia hacia 1855. A los dieciséis años entró como auxiliar de contabilidad en la firma Hewitt & Tuttle de Cleveland (septiembre de 1855), donde aprendió el negocio del transporte y de los descuentos a los grandes cargadores. En 1859 se asoció con Maurice B. Clark y George W. Gardner para comerciar productos agropecuarios; en 1863 el grupo construyó una refinería de petróleo en Cleveland. En febrero de 1865 Rockefeller compró por 72.500 dólares la parte de los hermanos Clark y creó Rockefeller & Andrews; en 1867 se sumó Henry M. Flagler y la firma pasó a llamarse Rockefeller, Andrews & Flagler. El 10 de enero de 1870 se convirtió en la Standard Oil Company de Ohio, con un capital de un millón de dólares."
+      }
+     ]
     },
     {
-     "titulo": "El dinero en la medicina",
-     "nivel": "hecho",
-     "texto": "Rockefeller fundó en 1901 el Instituto Rockefeller de Investigación Médica, creó en 1903 el General Education Board y en 1913 la Fundación Rockefeller, a la que dio 182 millones de dólares, centrada en salud pública, formación médica y artes; financió escuelas de salud pública como las de Johns Hopkins y Harvard. La dotación de la fundación protegió además parte de su fortuna del impuesto de sucesiones."
+     "titulo": "La construcción del monopolio",
+     "cuando": "1870 – 1904",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Standard Oil creció aumentando las ventas y comprando competidores: cerraba las refinerías que consideraba ineficientes y conservaba las demás. En 1872 Rockefeller se sumó a la South Improvement Company, que le habría dado rebajas por sus envíos y bonificaciones por el petróleo de sus rivales; cuando se conoció, los competidores lograron que Pensilvania le retirara la concesión y no se envió petróleo con ese acuerdo. Aun así, en menos de dos meses absorbió o destruyó a la mayoría de los refineros de Cleveland, y en 1874 se entendió con Charles Pratt y Henry H. Rogers, que acabaron siendo sus socios. En 1877 venció a la Pennsylvania Railroad en una guerra de precios y la obligó a venderle sus intereses petroleros. La investigación Hepburn, abierta en 1879 por el legislativo de Nueva York, sacó a la luz las rebajas ferroviarias que recibía Standard."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 2 de enero de 1882, 41 inversores agruparon en fideicomiso (trust) las acciones de 40 compañías bajo nueve administradores; el trust se valoró en 70 millones de dólares. En 1890 la Sherman Antitrust Act declaró ilegales los pactos que restringieran el comercio; Ohio demandó a Standard y el 21 de marzo de 1892 su Tribunal Supremo disolvió el trust, que se reorganizó en veinte compañías independientes. En 1899 la Standard Oil Company of New Jersey adquirió las acciones de las otras diecinueve y se convirtió en sociedad tenedora. En 1904 controlaba el 91 % del refino de petróleo y el 85 % de las ventas finales en Estados Unidos. Entre 1882 y 1906 repartió 548,4 millones de dólares en dividendos."
+      }
+     ]
     },
     {
-     "titulo": "El informe Flexner (1910)",
-     "nivel": "hecho",
-     "texto": "Abraham Flexner lo escribió para la Fundación Carnegie, por encargo en 1908 del consejo de educación médica. Pidió exigencias más altas y enseñanza ajustada a la ciencia establecida, y concluyó que sobraban escuelas y médicos. Entre 1910 y 1935 cerraron o se fusionaron más de la mitad de las facultades.\n\nLas escuelas de homeopatía, medicina ecléctica, naturopatía y otras tuvieron que dejar esos estudios o perder acreditación y apoyo, y casi todas cerraron. Rockefeller dio muchos millones a universidades y hospitales para acompañar el cambio. La calidad media de los médicos subió; se critica que cerrara casi todas las facultades para negros y redujera mucho la presencia de mujeres."
+     "titulo": "Filantropía y medicina: institutos, escuelas y fundaciones",
+     "cuando": "1884 – 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Rockefeller empezó a dar parte de sus ingresos a los dieciséis años y convirtió la filantropía en una actividad sistemática; desde 1891 lo aconsejó Frederick Taylor Gates y desde 1897 también su hijo. En 1884 financió el Seminario Bautista Femenino de Atlanta para mujeres afroamericanas (después Spelman College). Dio 80 millones de dólares a la Universidad de Chicago y en 1903 creó el General Education Board para promover la enseñanza en todos los niveles, especialmente las escuelas de estudiantes negros del Sur. En 1901 fundó el Instituto Rockefeller de Investigación Médica de Nueva York, que en 1965 pasó a llamarse Universidad Rockefeller y reivindica 23 premios Nobel. En 1909 creó la Rockefeller Sanitary Commission, que acabó erradicando la anquilostomiasis en el sur rural de Estados Unidos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1913 creó la Fundación Rockefeller, a la que dio 182 millones de dólares, dedicada a la salud pública, la formación médica y las artes. Dotó la Facultad de Higiene y Salud Pública de Johns Hopkins, la primera de su clase, e impulsó el Peking Union Medical College en China. En 1918 añadió la Laura Spelman Rockefeller Memorial Foundation para las ciencias sociales, que luego se integró en la Fundación Rockefeller. En total donó unos 530 millones de dólares. Su fortuna personal, mientras tanto, siguió creciendo: en 1913 se estimaba en 900 millones de dólares, el 2,3 % del PIB estadounidense."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, Rockefeller, «sionista» y primer multimillonario de EE. UU., controlaba el 90 % del refino; con la petroquímica y las vitaminas se vio que muchos fármacos podrían salir del petróleo y, como todo se podía patentar, vio la ocasión de monopolizar petróleo, química y medicina. Hacia 1910 la medicina sería poco rentable, con la mayor tasa de suicidios entre médicos y pocas enfermedades crónicas."
+     "titulo": "La tesis del plan: petróleo, química y medicina",
+     "cuando": "1900 – 1913",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta a Rockefeller como «sionista» y primer multimillonario de Estados Unidos y sostiene que, con Standard Oil, controlaba el 90 % del refino. Según esta lectura, hacia 1900 la ciencia descubrió la petroquímica y las vitaminas: la baquelita, de 1907, habría sido el primer plástico salido del petróleo, y se pensó que muchos medicamentos podían obtenerse del crudo. Como todo se podía patentar, Rockefeller habría visto ahí la ocasión de monopolizar a la vez el petróleo, la química y la medicina."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura sostiene que hacia 1910 la medicina se estaba volviendo poco rentable porque se descubría que vitaminas, minerales, hongos y tinturas podían prevenir o curar casi todo; que los médicos tenían la mayor tasa de suicidios por pobreza y escaso estatus, y que entonces las enfermedades crónicas eran raras."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El artículo biográfico describe a Rockefeller como un bautista devoto y abstemio, que donaba a su iglesia y a instituciones bautistas. Standard Oil desarrolló más de 300 productos derivados del petróleo, del alquitrán a la pintura, la vaselina o el chicle, y tuvo como filial entre 1908 y 1911 Chesebrough Manufacturing, la empresa que inventó y producía la vaselina. La versión oficial de la ficha precisa que la baquelita (1907, Leo Baekeland) se hizo con fenol derivado del alquitrán de hulla y formaldehído, y fue el primer plástico totalmente sintético, no derivado del petróleo. Rockefeller se convirtió en el primer «billionaire» estadounidense el 28 de septiembre de 1916."
+      }
+     ]
+    },
+    {
+     "titulo": "El informe Flexner y el cierre de escuelas",
+     "cuando": "1904 – 1935",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1904 la American Medical Association creó su Council on Medical Education con el propósito de reformar la enseñanza médica. En 1908 ese consejo contrató con la Carnegie Foundation for the Advancement of Teaching una encuesta sobre las escuelas de Estados Unidos y Canadá; el presidente de la fundación, Henry Pritchett, encargó el trabajo a Abraham Flexner, que no era médico, científico ni profesor de medicina, sino licenciado en artes y dueño de una escuela con ánimo de lucro en Louisville. Flexner visitó las 155 escuelas médicas de Norteamérica y publicó el informe en 1910, conocido como Boletín número 4 de la Carnegie Foundation."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El informe exigía más requisitos de acceso y graduación, enseñanza conforme a la ciencia convencional, cuatro años de carrera, profesorado a tiempo completo, control de la enseñanza clínica en hospitales, universidades detrás de las facultades y más regulación estatal. Proponía reducir las escuelas de 155 a 31 y el número de médicos mal formados. Denostó la medicina alternativa —homeopatía, eclecticismo, naturopatía, electroterapia, quiropráctica— y dijo a las facultades que impartían esas disciplinas que las retiraran o perdieran la acreditación y el apoyo económico; casi todas acabaron cerrando. Entre 1910 y 1935 se cerraron o fusionaron más de la mitad de las facultades médicas de Estados Unidos: se pasó de 160 instituciones que concedían títulos de médico en 1904 (más de 28.000 estudiantes) a 85 en 1920 (13.800) y 66 en 1935. Rockefeller dio muchos millones a facultades y hospitales y su General Education Board financió la aplicación de las recomendaciones."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El informe tuvo efectos positivos en la formación científica y en la calidad media de los médicos, pero se le critica por el racismo y el sexismo institucionales: propuso cerrar todas las facultades de medicina para estudiantes negros menos dos (quedaron Howard y Meharry), sostenía que los médicos negros debían tratar solo a pacientes negros y dedicarse a la higiene más que a la cirugía, y afirmó que las mujeres mostraban cada vez menos inclinación a estudiar medicina. El artículo recoge que se atribuye al informe la casi eliminación de mujeres en la profesión entre 1910 y 1970; las escuelas osteopáticas, en cambio, se adaptaron y sobrevivieron."
+      }
+     ]
+    },
+    {
+     "titulo": "La ruptura de Standard Oil y la fortuna",
+     "cuando": "1906 – 1916",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1906 el Gobierno federal y varios estados abrieron causas contra el trust; una condena contra Standard Oil of Indiana y una multa de 29,24 millones de dólares fueron anuladas en apelación. La periodista Ida Tarbell había documentado en 1904 el espionaje, las guerras de precios y las tácticas de la empresa. El 15 de mayo de 1911 el Tribunal Supremo de Estados Unidos declaró a Standard Oil of New Jersey culpable de violar la Sherman Antitrust Act y ordenó su disolución. Las fuentes no coinciden en el número de compañías: el artículo sobre Rockefeller y la versión oficial de la ficha hablan de 34; el artículo sobre Standard Oil dice 39. La cuota de refino había bajado: el artículo sobre Standard Oil la sitúa en el 64 % en 1911 (frente al 70 % en 1906) y el de Rockefeller habla de un 70 % del mercado refinado y solo un 14 % del crudo estadounidense."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Rockefeller se había retirado de la gestión en 1896–1897, aunque conservaba la presidencia nominal y era el mayor accionista. Poseía más de una cuarta parte de las acciones cuando la ruptura y recibió, como los demás accionistas, participaciones proporcionales en todas las compañías escindidas. Lejos de arruinarlo, la disolución le reportó enormes ganancias: en los diez años siguientes el valor conjunto de las empresas se multiplicó por cinco y su fortuna personal se elevó a unos 900 millones de dólares. Las familias dueñas de Standard reinvirtieron los dividendos en ferrocarriles, gas y electricidad, acero y otras industrias."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La cuota del refino es aproximadamente correcta. El dinero de Rockefeller en la medicina y la desaparición de escuelas alternativas tras 1910 están documentados, aunque el informe lo encargó y publicó el entorno de Carnegie. En lo leído no consta un plan para monopolizar fármacos derivados del petróleo, ni que fuera sionista, ni los datos sobre suicidios.\n\nLectura de trabajo de Nexus: este es el punto donde seguir el dinero puede dar más: qué facultades y laboratorios recibieron fondos, con qué condiciones y qué patentes salieron. Pendiente: los archivos del General Education Board."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La cuota del 90 % del refino es aproximadamente correcta para el momento de máximo dominio (más del 90 % al final de los años 1870; 91 % en 1904), pero en 1911 ya había bajado al 64–70 %. El dinero de Rockefeller en la medicina y la desaparición de las escuelas alternativas tras 1910 están documentados; el informe Flexner, sin embargo, lo encargó y publicó el entorno de Carnegie y no consta que Rockefeller lo concibiera como parte de un plan. En lo leído hoy no hay respaldo para presentarlo como sionista, para un plan unificado de monopolio de petróleo, química y medicina, para las tasas de suicidio de los médicos ni para el relato de las vitaminas; la vitamina B12 se aisló después de 1910. La baquelita tampoco salió del petróleo. Queda por estudiar, con los archivos del General Education Board, qué facultades y laboratorios recibieron fondos, con qué condiciones y qué patentes resultaron."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -114523,12 +114835,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia — Pilgrims Society",
       "url": "https://en.wikipedia.org/wiki/Pilgrims_Society",
-      "consultado": "2026-11-13"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "The Pilgrims of Great Britain: Timeline",
       "url": "https://www.pilgrimsociety.org/timeline",
       "consultado": "2026-12-04"
+     },
+     {
+      "titulo": "Wikipedia (en): Harry Brittain",
+      "url": "https://en.wikipedia.org/wiki/Harry_Brittain",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -114561,29 +114878,87 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Fundación",
-     "nivel": "hecho",
-     "texto": "Sociedad angloestadounidense fundada el 16 de julio de 1902 por Harry Brittain para promover, en palabras del diplomático Joseph Choate, la buena voluntad y la paz entre Estados Unidos y Gran Bretaña. La primera reunión informal británica reunió a Brittain, Charles Rolls y dos militares; la rama estadounidense se reunió por primera vez en el Waldorf Astoria de Nueva York el 13 de enero de 1903."
+     "titulo": "El fundador: Harry Brittain",
+     "cuando": "1873 – 1902",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Harry Ernest Brittain nació en Ranmoor (Sheffield) el 24 de diciembre de 1873, hijo de W. H. Brittain. Estudió en Repton, Rossall y el Worcester College de Oxford, se formó en comercio en Sheffield y fue llamado a la abogacía en el Inner Temple en 1897, aunque no ejerció. Se pasó al periodismo: fue ayudante de William Ingram, director del Illustrated London News, y después trabajó para Arthur Pearson, fundador del Daily Express, en The Standard y el Evening Standard.\n\nIntentó fomentar relaciones más estrechas entre Estados Unidos y Gran Bretaña y con ese fin fundó la Pilgrims Society en 1902. La dirigió durante diecisiete años, primero como secretario honorario y luego como presidente, hasta que dimitió en 1918 por sus obligaciones parlamentarias; pasó a ser vicepresidente sénior y único «Pilgrim Emeritus». En 1909 organizó la primera Conferencia Imperial de Prensa y fundó la Empire Press Union, más tarde Commonwealth Press Union. Fue diputado conservador por Acton de 1918 a 1929, recibió la KBE en 1918 y la CMG en 1924, y murió en Westminster el 9 de julio de 1974 a los cien años."
+      }
+     ]
     },
     {
-     "titulo": "Quiénes y para qué",
-     "nivel": "hecho",
-     "texto": "Funcionó como canal semioficial entre los dos gobiernos en un momento de acercamiento de las élites. Conectó a familias como Astor, Du Pont, Rockefeller, Carnegie, Morgan y Vanderbilt con la nobleza y la realeza británicas, con bancos y grupos de prensa. Los primeros socios estadounidenses eran casi todos blancos protestantes de la costa este."
+     "titulo": "La fundación y las dos ramas",
+     "cuando": "1902 – 1903",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Pilgrims Society se fundó el 16 de julio de 1902. En palabras del diplomático estadounidense Joseph Choate, se creó para promover la buena voluntad, el compañerismo y la paz duradera entre Estados Unidos y Gran Bretaña. La primera reunión informal de los Pilgrims de Gran Bretaña reunió al general Joseph Wheeler, al coronel Bryan Mahon —más tarde general—, a Charles Rolls y a Harry Brittain. La primera reunión de los Pilgrims de Estados Unidos se celebró en el hotel Waldorf Astoria de Nueva York el 13 de enero de 1903.\n\nHacia finales del siglo XIX las dos naciones de habla inglesa vivían un gran acercamiento y hacía falta una mayor coordinación entre las élites de los dos lados del Atlántico; la sociedad pudo actuar como canal semioficial entre los dos gobiernos. Conectó a familias influyentes de Estados Unidos —los Astor, Du Pont, Rockefeller, Carnegie, Morgan y Vanderbilt— con la nobleza y la realeza británicas. También estaban representados importantes bancos y medios de comunicación británicos. Casi todos los primeros socios estadounidenses eran blancos, anglosajones y protestantes de la costa este, unidos por su socialización común en las hermandades universitarias de Yale o Harvard; en el lado británico ocurría algo parecido con Oxford y Cambridge. La sociedad se solapaba con otros clubes y asociaciones sociales de la costa este. Las ramas británica y estadounidense tenían membresía recíproca. Las ideas de abrir más ramas en ciudades como Liverpool no se llevaron a cabo; los centros de actividad eran Nueva York y Londres, con banquetes opulentos y reuniones periódicas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sitúa, en cambio, la fundación el 11 de julio de 1902 en el hotel Waldorf Astoria de Nueva York, con ramas británica y estadounidense dominadas por los Astor."
+      }
+     ]
     },
     {
-     "titulo": "Miembros y actos",
-     "nivel": "hecho",
-     "texto": "Han sido socios, entre otros, Kissinger, Thatcher, Volcker, Shultz y Henry Luce; la familia real, los secretarios de Estado y los embajadores suelen serlo por razón del cargo. Ofrece cenas de bienvenida a cada embajador estadounidense en Londres, y Churchill habló en ella en marzo de 1941."
+     "titulo": "De la Gran Guerra al apaciguamiento",
+     "cuando": "1914 – 1941",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Durante la Primera Guerra Mundial, la Pilgrims Society apoyó la entrada de Estados Unidos en la guerra mediante la «diplomacia pública». En 1921, aliados de las familias Morgan, Warburg y Rockefeller, vinculadas a los Pilgrims, fundaron el Council on Foreign Relations. En el periodo de entreguerras la actividad de la sociedad quedó limitada por el aislacionismo estadounidense y la Gran Depresión. Muchos pilgrims estadounidenses y británicos apoyaron la política de apaciguamiento hacia la Alemania de Hitler y en algunos casos incluso simpatizaron con la idea de ver el fascismo como un «dique» contra el comunismo. La situación cambió con el estallido de la Segunda Guerra Mundial y el bombardeo alemán de Gran Bretaña, que suscitó expresiones de solidaridad de los pilgrims estadounidenses con los británicos. El 18 de marzo de 1941, Winston Churchill pronunció ante la sociedad en Londres un discurso en el que trató de presentar la entrada de Estados Unidos en la guerra y la victoria sobre el Eje como inevitables."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que los Peregrinos defendían la neutralidad de Estados Unidos en la Segunda Guerra Mundial hasta Pearl Harbor y propugnaban una alianza angloamericana y germánica. También hay quien sostiene que Thomas Corbally fue reclutado por los servicios secretos británicos en el hotel Waldorf Astoria, sede de reuniones de la sociedad."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, se fundó el 11 de julio de 1902 en Nueva York con ramas dominadas por los Astor, defendió la neutralidad hasta Pearl Harbor y una alianza angloamericana y germánica, y tuvo entre sus miembros a los hermanos Dulles; admite que no hay pruebas de que Trump pertenezca."
+     "titulo": "La Guerra Fría: una red al servicio de la alianza atlántica",
+     "cuando": "1945 – 1977",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al terminar la Segunda Guerra Mundial y comenzar la Guerra Fría, las prioridades de los encuentros de los Pilgrims cambiaron: ahora eran contener el comunismo y crear una Europa unida. La sociedad quedó más dominada por su rama estadounidense, que a su vez estaba menos dominada por la vieja élite protestante de la costa este. En 1977 se permitió por primera vez a las mujeres asistir a sus actos.\n\nDurante la Guerra Fría asistieron a sus reuniones muchos conservadores importantes de ambos lados del Atlántico. Por el lado estadounidense, Henry Kissinger, Caspar Weinberger, Alexander Haig y George Shultz, que desempeñaron papeles importantes en las administraciones de Nixon y Reagan. Por el británico, Margaret Thatcher y el secretario general de la OTAN Peter Carington, sexto barón de Carrington, lo que subraya la importancia de la red para las relaciones angloestadounidenses durante la Guerra Fría. Entre los socios que cita el artículo figuran también Douglas Fairbanks Jr., Henry Luce, Paul Volcker, Thomas Kean y Walter Cronkite. Los miembros de la familia real inmediata, los secretarios de Estado estadounidenses y los embajadores de Estados Unidos en la Corte de San Jacobo suelen ser admitidos como socios por razón de su cargo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien asegura que Allen Dulles, al que presenta como fundador de la CIA, figuraba con seguridad entre los miembros de la Sociedad de los Peregrinos, igual que su hermano John Foster."
+      }
+     ]
+    },
+    {
+     "titulo": "De 1977 a hoy: centenario y las tesis sobre Trump",
+     "cuando": "1977 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 2002 la Pilgrims Society celebró su centenario en el palacio de St James en presencia de la reina Isabel II y del príncipe Carlos. La sociedad sigue celebrando cenas de bienvenida para cada nuevo embajador de Estados Unidos en el Reino Unido y su patrón es el rey Carlos III."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien expone como teoría propia que Donald Trump pertenece hoy a la Sociedad de los Peregrinos y anuncia que su exposición irá hacia esa conclusión; hacia el final reconoce que no hay pruebas de su pertenencia y que solo ve indicios en la religión, su abuela y los rescates."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que la familia Mellon es de las fundadoras de los Peregrinos, que colaboró con Trump en International Resorts y que el banco Bank of New York Mellon rescató a Trump."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien da por miembro confirmado de los Peregrinos a Rex Tillerson, a quien describe como amigo de Putin, y lo presenta como secretario de Estado de Trump en 2016 y solo un año."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La composición de élite y el papel de canal entre gobiernos constan. La fecha y el lugar de fundación que da el autor no coinciden con lo leído, y no aparecen los Dulles ni la postura sobre Alemania.\n\nPendiente: las listas de socios de los años treinta."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La composición de élite y el papel de canal semioficial entre los gobiernos consta en la Wikipedia en inglés. En cambio, ninguna fuente leída prueba que la sociedad sea un poder oculto que dirija la política mundial. Los hermanos Dulles no figuran en la lista de socios que cita el artículo, ni tampoco Corbally, los Mellon, Tillerson o Trump.\n\nLa fecha y el lugar de fundación de la ficha (11 de julio de 1902) no coinciden con la Wikipedia en inglés, que da el 16 de julio de 1902 y sitúa la primera reunión estadounidense en el Waldorf Astoria el 13 de enero de 1903; tampoco dice que los Astor dominaran las ramas. El artículo sí recoge que muchos socios apoyaron el apaciguamiento hacia la Alemania de Hitler y que algunos simpatizaron con el fascismo como dique contra el comunismo, pero no que la sociedad defendiera la neutralidad hasta Pearl Harbor ni una alianza angloamericana y germánica."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -115299,12 +115674,12 @@ window.CRONO = {
      {
       "titulo": "Marxists Internet Archive: entrevista con Emil Ludwig",
       "url": "https://www.marxists.org/reference/archive/stalin/works/1931/dec/13a.htm",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Gregorio Pietro Agagianian",
       "url": "https://en.wikipedia.org/wiki/Gregorio_Pietro_Agagianian",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (es): Gregorio Pedro XV Agagianian",
@@ -115314,7 +115689,17 @@ window.CRONO = {
      {
       "titulo": "Marxists Internet Archive: Joseph Stalin, biografía breve (Moscú, 1947), capítulo I",
       "url": "https://www.marxists.org/reference/archive/stalin/biographies/1947/stalin/01.htm",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Tbilisi Theological Seminary",
+      "url": "https://en.wikipedia.org/wiki/Tbilisi_Theological_Seminary",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Early life of Joseph Stalin",
+      "url": "https://en.wikipedia.org/wiki/Early_life_of_Joseph_Stalin",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -115347,34 +115732,79 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El ingreso",
-     "nivel": "hecho",
-     "texto": "Stalin dejó la escuela en 1894 y ganó una plaza gratuita en el seminario teológico de Tiflis, ortodoxo. Detestaba la rutina de oraciones y clases; un compañero escribió que se sentían presos."
+     "titulo": "El seminario ortodoxo de Tiflis (1817–1893)",
+     "cuando": "1817 – 1893",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El seminario teológico de Tiflis funcionó de 1817 a 1919 dentro de la Iglesia ortodoxa rusa, en la exarquía de Georgia. Enseñaba teología ortodoxa y retórica, con eslavo eclesiástico, historia, matemáticas, literatura, francés y alemán. Desde 1872 se prohibió usar el georgiano en la enseñanza y toda la instrucción debía ser en ruso. No era jesuita: era un centro ortodoxo. El calificativo «jesuítico» lo empleó Stalin más tarde para describir su régimen interno."
+      }
+     ]
     },
     {
-     "titulo": "Rebeldía y salida",
-     "nivel": "hecho",
-     "texto": "Entró en una organización secreta, Mesame Dasi, donde conoció a socialistas. Salió en mayo de 1899: el libro de conducta dice que fue expulsado por poco fiable políticamente, él sostuvo que fue por hacer propaganda marxista, y su madre dio otra versión."
+     "titulo": "De la escuela de Gori al seminario (1893–1894)",
+     "cuando": "1893 – 1894",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Iósif Stalin nació en Gori (Georgia) en diciembre de 1878. Era hijo de Besarion, zapatero, y de Ekaterine «Keke», limpiadora; la familia pasó apuros económicos. En julio de 1893 pasó sus exámenes y sus maestros lo recomendaron al seminario de Tiflis. Su madre lo acompañó a la ciudad, alquilaron una habitación y Stalin solicitó una beca. Lo admitieron como medio pensionista, con una tasa reducida de 40 rublos al año, que seguía siendo una suma importante para la familia y que probablemente completaron amigos. Se matriculó oficialmente en agosto de 1894 y se unió a unos 600 aspirantes a sacerdote; era tres años mayor que la mayoría de los estudiantes de primer curso. Un benefactor, Yakobi «Koba» Egnatashvili, pagó sus estudios en el seminario."
+      }
+     ]
     },
     {
-     "titulo": "Lo que dijo sobre los jesuitas",
-     "nivel": "hecho",
-     "texto": "En la entrevista con Emil Ludwig explicó que se hizo revolucionario por protesta contra el régimen humillante y los «métodos jesuíticos» del seminario; reconoció a los jesuitas constancia y método, pero reprochó el espionaje y la intromisión en las conciencias."
+     "titulo": "Los años de seminario: lecturas, poesía y rebeldía (1894–1899)",
+     "cuando": "1894 – 1899",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el seminario obtuvo buenas notas y estudió literatura rusa, historia, matemáticas, latín, griego, canto religioso y Sagrada Escritura, además de teología. Para completar sus ingresos cantaba en un coro y su padre a veces le pedía el dinero. La disciplina era estricta y rusificadora: los sacerdotes prohibían hablar georgiano y exigían el ruso. Stalin, orgulloso de ser georgiano, escribió poesía en esa lengua y publicó cinco poemas con el seudónimo «Soselo» en el periódico Iveria; años después algunos los elogiaron como clásicos menores de la poesía georgiana.\n\nCon el tiempo perdió interés por los estudios y sus notas bajaron. Se dejó crecer el pelo como protesta; los registros del centro recogen quejas de que se declaraba ateo, charlaba en clase, llegaba tarde a las comidas y se negaba a quitarse el sombrero ante los monjes. Lo encerraban repetidamente en una celda. Leyó a Zola, Nekrasov, Gogol, Chéjov, Tolstói, Saltykov-Shchedrin, Schiller, Maupassant, Balzac y Thackeray; le marcó la novela de Chernishevski «¿Qué hacer?». Del protagonista de «El parricida», de Aleksandr Kazbegi, tomó el apodo «Koba». Leyó «El capital» de Marx, intentó aprender alemán y empezó a acudir a reuniones clandestinas de obreros. Conoció a Silibistro «Silva» Yibladze, fundador del grupo socialista georgiano Mesame Dasi («Tercer Grupo»), y publicó un poema en el periódico de este, Kvali. Le atrajeron los escritos de un marxista que firmaba «Tulin»: era Vladimir Lenin."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una versión cuenta que Stalin coincidió en el seminario de Tiflis con el futuro cardenal Gregorio Pedro Agagianian."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Agagianian nació en Akhaltsikhe en 1895 y en 1906 se trasladó a Roma para estudiar en la Universidad Pontificia Urbaniana; fue ordenado sacerdote en 1917. Cuando Stalin salió del seminario, en 1899, tenía tres años. La Wikipedia inglesa añade que Agagianian pasó antes por el seminario ortodoxo ruso de Tiflis, pero por edad es imposible que ambos coincidieran allí como estudiantes."
+      }
+     ]
     },
     {
-     "titulo": "Agagianian",
-     "nivel": "hecho",
-     "texto": "Gregorio Pedro Agagianian nació en Ajaltsije en 1895, estudió en un seminario de Tiflis y en Roma, y llegó a cardenal."
+     "titulo": "La salida: versiones encontradas (1899)",
+     "cuando": "1899",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La ficha fecha la salida en mayo de 1899. Según el libro de conducta del seminario, Stalin fue expulsado por poco fiable políticamente; él sostuvo que fue por hacer propaganda marxista, y su madre dio otra versión. La Wikipedia inglesa («Early life of Joseph Stalin») dice que se marchó en abril de 1899, al terminar el curso, y que nunca volvió aunque el centro le animó a regresar; añade que con los años adornó la salida diciendo que lo habían expulsado por actividades revolucionarias. El artículo sobre el seminario afirma que fue expulsado en 1899 tras faltar a los exámenes finales. La biografía soviética de 1947 dice que lo expulsaron el 29 de mayo de 1899 por propaganda marxista. Fecha y motivo, por tanto, no son unánimes.\n\nEn octubre de 1899 empezó a trabajar como meteorólogo en el observatorio de Tiflis, un puesto nocturno de veinte rublos al mes que, según su biógrafo Robert Service, fue su único empleo estable hasta después de la Revolución de Octubre."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra cuenta que Stalin coincidió allí con Agagianian y cita a Aleksándrov (1947) sobre el «régimen jesuítico»."
+     "titulo": "La entrevista con Ludwig y la biografía de 1947 (1931–1947)",
+     "cuando": "1931 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 13 de diciembre de 1931 Stalin concedió una entrevista al periodista alemán Emil Ludwig. Le dijo que se había incorporado al movimiento revolucionario a los quince años, en grupos ilegales de marxistas rusos de Transcaucasia. Preguntado por qué se había rebelado, respondió que sus padres no lo habían tratado mal; que fue en el seminario teológico donde se alzó contra el «régimen humillante» y los «métodos jesuíticos». Añadió que reconocía a los jesuitas método y perseverancia, pero que la base de su proceder era el espionaje y la intromisión en las conciencias, y puso como ejemplo los registros de sus cajas al volver a las habitaciones."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una versión atribuye a una biografía de 1947, firmada por G. F. Aleksándrov, que el «régimen jesuítico» del seminario encendió en Stalin una protesta ardiente y que a los quince años se hizo revolucionario."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La biografía breve de Stalin difundida en 1947 a nombre del Instituto Marx-Engels-Lenin —consultada en el Marxists Internet Archive— sí dice que el «régimen jesuítico» del seminario despertó en él una protesta ardiente y que a los quince años se hizo revolucionario. Pero la página consultada no nombra a Aleksándrov. La ficha marca la atribución de esa cita a G. F. Aleksándrov como dudosa: se recogió sin enlace y no se ha localizado en fuente abierta."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Agagianian tenía tres años cuando Stalin salió, así que no coincidieron como seminaristas. «Jesuítico» es un calificativo de Stalin sobre un centro ortodoxo."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El paso de Stalin por el seminario ortodoxo de Tiflis entre 1894 y 1899 está comprobado, igual que la existencia de Gregorio Pedro Agagianian. Pero la coincidencia entre ambos es imposible por fechas: Agagianian tenía tres años cuando Stalin salió del seminario. La expresión «métodos jesuíticos» es de Stalin y se aplica a un centro ortodoxo, no a los jesuitas. La frase sobre el «régimen jesuítico» que lo hizo revolucionario a los quince años figura en la biografía soviética de 1947, pero la página no nombra a Aleksándrov; la atribución a él es dudosa. Tampoco hay acuerdo sobre la fecha y el motivo de la salida: abril o mayo de 1899, expulsión por propaganda marxista, por faltar a los exámenes o marcha voluntaria al terminar el curso. La ficha añade que la madre dio otra versión, que no detalla."
+      }
+     ]
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -118248,12 +118678,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Thelema",
       "url": "https://es.wikipedia.org/wiki/Thelema",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Thelema",
       "url": "https://en.wikipedia.org/wiki/Thelema",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -118266,29 +118696,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "La palabra y Rabelais",
-     "nivel": "hecho",
-     "texto": "«Thelema» es voluntad en griego. La Hypnerotomachia Poliphili tiene un personaje Thelemia e influyó en Rabelais, que imaginó en Gargantúa una abadía de Thélème cuya única regla era hacer lo que se quisiera. En el XVIII Francis Dashwood puso la máxima en la puerta de su club de Medmenham."
+     "titulo": "La palabra: de Grecia a Rabelais",
+     "cuando": "Antigüedad – siglo XVIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "«Thelema» (θέλημα) es una palabra griega que significa voluntad o deseo. Aparece en la Septuaginta y en el Nuevo Testamento, donde suele designar la voluntad de Dios, y también en escritos cristianos primitivos. En el siglo V, Agustín de Hipona escribió «Ama y haz lo que quieras». En el Renacimiento, la Hypnerotomachia Poliphili, de Francesco Colonna, incluye un personaje llamado Thelemia, que representa la voluntad o el deseo; la obra influyó en François Rabelais, que en el siglo XVI dio el nombre de Thélème a una abadía ficticia de Gargantúa y Pantagruel. Su única regla era «haz lo que quieras» («fay çe que vouldras»).\n\nA mediados del siglo XVIII, sir Francis Dashwood inscribió la máxima en una puerta de su abadía de Medmenham y la adoptó como lema de los Monjes de Medmenham, más conocidos como Club del Fuego Infernal. Hay poca evidencia directa de lo que este club practicaba o creía; las acusaciones de rituales satánicos de Nathaniel Wraxall (1815) fueron despachadas como rumores.\n\nEl biógrafo de Crowley Lawrence Sutin sostiene que Rabelais no fue precursor de Thelema: su abadía sería una utopía satírica de raíz cristiana. Crowley, en cambio, afirmó en The Antecedents of Thelema (1926) que Rabelais había formulado la ley y predicho en cifra su vida y el libro que recibiría. Rabelais figura entre los santos de la Ecclesia Gnostica Catholica."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien recuerda que el lema «haz lo que quieras» viene de Rabelais y que tiene once sílabas en inglés."
+      }
+     ]
     },
     {
-     "titulo": "Crowley",
-     "nivel": "hecho",
-     "texto": "En 1904 afirmó recibir el Libro de la Ley y sobre él fundó un movimiento religioso y filosófico cuyo centro es descubrir y seguir la «verdadera voluntad». Toma sus principales deidades de la mitología egipcia, con Nuit como la más alta."
+     "titulo": "Crowley y el Libro de la Ley",
+     "cuando": "1875 – 1904",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Aleister Crowley (1875–1947) fue un escritor, místico y ocultista inglés. En 1904, durante su luna de miel en El Cairo con su esposa Rose, dijo haber recibido de una entidad no corpórea llamada Aiwass el Libro de la Ley (Liber AL vel Legis), que escribió en tres capítulos, uno por día, del 8 al 10 de abril, entre el mediodía y la una. Años después identificó a Aiwass con su Santo Ángel Guardián. El libro contiene las máximas «haz tu voluntad: será toda la ley» y «amor es la ley, amor bajo voluntad», y la idea de que cada hombre y cada mujer es una estrella.\n\nSu sistema toma los dioses principales de la mitología egipcia: Nuit, diosa del cielo nocturno, es la deidad suprema; Hadit es el punto infinitamente pequeño y su consorte; Ra-Hoor-Khuit, forma de Horus, representa el Sol y las energías activas de la magia. Aparecen además Hoor-paar-kraat, Babalon y Therion."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien destaca que «voluntad» y «amor» suman 93 en gematría, número con el que los thelemitas se saludan y se despiden."
+      }
+     ]
     },
     {
-     "titulo": "La orden",
-     "nivel": "hecho",
-     "texto": "En 1912 Theodor Reuss, jefe de la Ordo Templi Orientis, acusó a Crowley de publicar un secreto de magia sexual de la orden; acabó iniciándolo en su grado máximo."
+     "titulo": "La doctrina: voluntad verdadera, magia y fiestas",
+     "cuando": "1904 – 1913",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El centro de Thelema es descubrir y seguir la «voluntad verdadera», entendida como propósito divino e individual distinto de los deseos ordinarios del yo. Según Crowley, la fórmula «haz tu voluntad» no es un llamado al hedonismo, sino a cumplir ese propósito, al que identificó con el Santo Ángel Guardián de cada persona. Crowley definió la magia como «la ciencia y el arte de hacer que ocurra un cambio conforme a la voluntad» y recomendó el yoga, los rituales, la eucaristía y la magia sexual. Escribió la Misa Gnóstica (Liber XV) en 1913; es el rito central de la Ordo Templi Orientis. Sus seguidores celebran, entre otras fechas, el 8, 9 y 10 de abril como fiesta de los tres días de escritura del Libro de la Ley.\n\nCrowley desarrolló además sus reglas de conducta en Liber OZ, Deber y Liber II. Los thelemitas usan abreviaturas numerológicas en sus saludos: «93» para la primera máxima y «93 93/93» para la segunda, porque las palabras griegas thelema (‘voluntad’) y agape (‘amor’) suman 93 con el método de la isopsefía."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano explica que «voluntad» y «amor» suman 93 en gematría, saludo de los thelemitas, y que el lema viene de Rabelais y tiene once sílabas en inglés."
+     "titulo": "Las órdenes: A∴A∴, O.T.O. y la Abadía de Thelema",
+     "cuando": "1906 – 1923",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1906 Crowley y George Cecil Jones cofundaron la A∴A∴, destinada a enseñar el sistema graduado expuesto en The Equinox. En 1912, Theodor Reuss, gran maestre de la Ordo Templi Orientis (O.T.O.), visitó a Crowley en Londres y le acusó de haber publicado el secreto de su Soberano Santuario de la Gnosis, un ritual de magia sexual. Crowley le convenció de que no sabía nada del secreto; Reuss lo inició entonces en el grado máximo, lo que en la práctica lo convirtió en jefe de la sede inglesa, y Crowley adoptó el nombre mágico de Bafomet. La O.T.O. adoptó el Libro de la Ley como escritura central en los años veinte.\n\nEn 1920 Crowley estableció cerca de Cefalú (Sicilia) la Abadía de Thelema, en la Villa Santa Bárbara, como lugar de experimentación mágica. Allí vivió con Leah Hirsig y Ninette Shumway. La muerte de Frederick Loveday por beber agua contaminada atrajo a las autoridades italianas, que lo expulsaron de Sicilia; la prensa británica lo llamó «el hombre más malvado del mundo»."
+      }
+     ]
+    },
+    {
+     "titulo": "Después de Crowley",
+     "cuando": "1941 – siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la muerte de Crowley, la O.T.O. se convirtió en la principal transmisora del pensamiento thelémico. En 1941 el ingeniero y químico estadounidense Jack Parsons, junto con su primera esposa, Helen Northrup, ingresó en la Agape Lodge, la rama californiana de la O.T.O.; en 1942 sustituyó a Wilfred Talbot Smith al frente de la logia. Parsons realizó el «trabajo de Babalon» y escribió Liber 49, que presentó como un cuarto capítulo del Libro de la Ley.\n\nEl inglés Kenneth Grant (1924–2011) fundó con su esposa Steffi la Typhonian Ordo Templi Orientis, después llamada Typhonian Order. En noviembre de 1976 James Lees presentó su English Qaballa, un sistema de numerología del alfabeto inglés deducido de una página del manuscrito de Liber AL, y fundó la orden O∴A∴A∴. La estadounidense Nema Andahadna (1939–2018) dijo haber canalizado en 1974 el libro Liber Pennae Praenumbra y desarrolló la Maat Magick. Otras organizaciones que asumieron la Ley de Thelema son la Fraternitas Saturni, la Sociedad de Thelema y la Logia Horus-Maat."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El antecedente de Rabelais consta. El valor de las correspondencias numéricas es doctrina interna."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El antecedente de Rabelais consta como texto literario, pero los historiadores discrepan de su relación con Thelema: el biógrafo Lawrence Sutin niega que Rabelais fuera precursor y Crowley sostenía que había predicho en cifra su obra. El valor de las correspondencias numéricas es doctrina interna: no hay comprobación independiente de que «voluntad» y «amor» deban sumar 93. Que el Libro de la Ley fuera dictado por Aiwass no puede comprobarse; solo consta el testimonio de Crowley."
+      }
+     ]
     }
    ],
    "naturaleza": "ocultismo",
@@ -133126,6 +133598,11 @@ window.CRONO = {
       "titulo": "«The Extracellular Matrix and Ground Regulation» (North Atlantic Books): 1899-1982",
       "url": "https://bookmanbookstore.indielite.org/book/9781556436888",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (es): Alfred Pischinger",
+      "url": "https://es.wikipedia.org/wiki/Alfred_Pischinger",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -133137,6 +133614,61 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue y su formación",
+     "cuando": "1899 – 1923",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Alfred Pischinger nació en 1899 y murió en 1982 o 1983, según la fuente: la Wikipedia en español da 1982 y la biografía académica citada en la ficha, 1983. La entrada de Wikipedia lo describe como médico, histólogo y embriólogo austríaco, considerado uno de los fundadores de la histoquímica y creador del concepto de sistema básico o tercer sistema. Se doctoró en Medicina en la Universidad de Graz en 1923. Se formó en morfología y embriología con Rabl, en química fisiológica con Bethe y en química coloidal con Mollendorf."
+      }
+     ]
+    },
+    {
+     "titulo": "La carrera en Graz y Viena",
+     "cuando": "1933 – 1970",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Continuó su trabajo en el Departamento de Histología y Embriología de la Universidad de Graz y empezó a enseñar en ella en 1933. En 1958 se convirtió en jefe del Departamento de Histología y Embriología de la Universidad de Viena, donde permaneció hasta su jubilación en 1970.\n\nLa ficha indica que una biografía académica de 2017, publicada en Annals of Anatomy, estudia su carrera durante el nacionalsocialismo y la posguerra."
+      }
+     ]
+    },
+    {
+     "titulo": "La matriz extracelular",
+     "cuando": "1948 – 1966",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Según la Wikipedia en español, en 1948 Pischinger empezó a describir el papel del tejido conjuntivo o matriz extracelular que rodea a la célula. Hasta entonces se había considerado un simple tejido de relleno y sostén; él sostuvo que en él se realizan funciones básicas como el intercambio de agua, oxígeno y electrolitos, la regulación ácido-alcalina de los radicales libres y los sistemas de defensa inespecíficos. La misma entrada añade que los capilares no acaban dentro de la célula, sino que llevan el oxígeno y los nutrientes al tejido conectivo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta a Pischinger como alguien que estudió a fondo la matriz extracelular y comprobó que no era un simple elemento de sostén, sino un componente dinámico de todos los procesos fisiológicos, hasta proponer la tríada de capilar, matriz extracelular y célula como unidad básica de la vida."
+      }
+     ]
+    },
+    {
+     "titulo": "El sistema de regulación de base",
+     "cuando": "1966 – 1975",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Wikipedia en español recoge que en 1966 abrió nuevas perspectivas en patogenia y oncología al sostener que en ese tejido se fragua el comienzo de cualquier enfermedad mediante un proceso que llamó acidificación, producido por los radicales libres; añade que rehabilitó la efectividad de terapias antiguas contra el cáncer como la hidroterapia, la balneoterapia y la fitoterapia.\n\nLa ficha le atribuye la obra «Das System der Grundregulation» (1975), que continuó Hartmut Heine, y señala que se usa sobre todo en medicina alternativa."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes no coinciden en el año de la muerte: la Wikipedia en español da 1982 y la ficha, a partir de una biografía académica de 2017, da 1983. Tampoco se ha comprobado hoy en una fuente independiente el alcance clínico de sus tesis: la ficha clasifica su sistema como teoría alternativa, mientras que la entrada de Wikipedia lo presenta como descubrimientos médicos; ninguna de las dos fuentes leídas hoy aporta ensayos clínicos que validen la acidificación como origen de cualquier enfermedad ni las terapias que enumera. La ficha menciona una biografía académica que estudia su carrera durante el nacionalsocialismo y la posguerra, pero no se ha leído hoy, así que no consta qué papel tuvo entonces."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -133180,7 +133712,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Allen Dulles",
       "url": "https://es.wikipedia.org/wiki/Allen_Dulles",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Allen Dulles",
+      "url": "https://en.wikipedia.org/wiki/Allen_Dulles",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -133202,24 +133739,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Abogado y jefe de inteligencia estadounidense (Watertown, 1893 – Washington, 1969), hermano menor de John Foster Dulles."
+     "titulo": "Hijo de un pastor, abogado y diplomático",
+     "cuando": "1893 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Allen Welsh Dulles nació el 7 de abril de 1893 en Watertown (Nueva York), uno de los cinco hijos de un pastor presbiteriano; su hermano mayor, John Foster Dulles, sería secretario de Estado. Se graduó en Princeton, enseñó en la India y entró en el servicio diplomático en 1916. En 1921, mientras estaba destinado en Estambul, ayudó a demostrar que Los protocolos de los sabios de Sion eran una falsificación. Después estudió Derecho, trabajó en el bufete Sullivan & Cromwell, fue directivo del Council on Foreign Relations y asesor jurídico de delegaciones en la Sociedad de Naciones.\n\nEn los años treinta viajó a Alemania y se entrevistó con Hitler y Goebbels; más tarde encabezó en su bufete una iniciativa para cerrar la oficina de Berlín y ayudó a algunos judíos alemanes a escapar."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Fue directivo del bufete Sullivan & Cromwell y consejero y accionista de la financiera británica Schroders. En la OSS desde Suiza obtuvo documentos del diplomático alemán antinazi Fritz Kolbe. Primer director civil de la CIA durante más de ocho años: golpes en Guatemala e Irán, operación Paperclip para llevarse científicos y proyectos nazis, programa MK Ultra y el fracaso de Bahía de Cochinos. Después formó parte de la comisión Warren."
+     "titulo": "La OSS en Berna y la Operación Sunrise",
+     "cuando": "1942 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1942 la OSS lo envió a Berna como jefe de estación. Allí dirigió la recogida de información sobre la Alemania nazi, con contactos entre exiliados alemanes y resistentes antinazis. El diplomático alemán Fritz Kolbe le pasó documentos sobre espías y proyectos de aviones; Dulles lo consideró su mejor fuente. También mantuvo contactos con grupos de la resistencia austriaca.\n\nEn marzo de 1945 participó en la Operación Sunrise, negociaciones secretas para la rendición local de fuerzas alemanas en el norte de Italia. Historiadores han criticado que ofreciera protección al general de las SS Karl Wolff y que ello creara tensiones con la Unión Soviética."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, de la Orden de Malta, contrató a exnazis en Egipto y figuraba en la Sociedad de los Peregrinos como su hermano."
+     "titulo": "De la OSS a la dirección de la CIA",
+     "cuando": "1945 – 1953",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Al disolverse la OSS en 1945 pasó por la vida privada y por el Consejo de Relaciones Exteriores; en 1948 fue asesor jefe del candidato republicano Thomas E. Dewey. En 1951 entró en la CIA como subdirector de Planes y en 1953, con Eisenhower en la presidencia, se convirtió en el primer director civil de la Agencia Central de Inteligencia, creada en 1947. Duró más de ocho años, el mandato más largo de un director.\n\nBajo su dirección la CIA participó en la Operación Paperclip, de reclutamiento de científicos alemanes, y desarrolló el programa MK Ultra de control mental. También se llevaron a cabo los golpes de Estado de 1953 en Irán (Operación Ajax), contra el primer ministro Mohammad Mosaddeq, y de 1954 en Guatemala, contra el presidente Jacobo Árbenz. La Wikipedia española menciona los intereses petroleros en Irán y los vínculos con la United Fruit Company en Guatemala; la inglesa señala que la pertenencia de Dulles al consejo de la United Fruit no está tan clara."
+      }
+     ]
+    },
+    {
+     "titulo": "Bahía de Cochinos y la salida",
+     "cuando": "1960 – 1961",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En abril de 1961, bajo el nuevo presidente John F. Kennedy, la CIA apoyó la invasión de bahía de Cochinos por exiliados cubanos; fracasó en menos de 72 horas. Dulles y su equipo fueron obligados a dimitir. Kennedy le dio la Medalla de Seguridad Nacional en noviembre de 1961 y su carta de renuncia se publicó ese mismo mes. La Wikipedia española recoge la versión de que Kennedy obstruyó la operación; la inglesa dice que Dulles la llamó «el peor día de mi vida»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura lo presenta como miembro de la Orden de Malta que, al frente de la inteligencia estadounidense, contrató a exnazis en Egipto. La misma lectura asegura que, con su hermano John Foster, figuraba con seguridad entre los miembros de la Sociedad de los Peregrinos."
+      }
+     ]
+    },
+    {
+     "titulo": "La Comisión Warren y los últimos años",
+     "cuando": "1963 – 1969",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En noviembre de 1963, tras el asesinato de John F. Kennedy, el presidente Lyndon B. Johnson lo nombró uno de los siete miembros de la Comisión Warren. Se ha criticado su designación por posible conflicto de interés, ya que Kennedy lo había destituido; la enciclopedia recuerda que hay historiadores que dudan de su imparcialidad. Dulles murió en Washington el 29 de enero de 1969, a los 75 años, de gripe complicada con neumonía, y está enterrado en Baltimore."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El reclutamiento de personal del régimen nazi mediante Paperclip está en lo leído; lo de Egipto, la Orden de Malta y los Peregrinos no aparece.\n\nLectura de trabajo de Nexus: abogado de grandes finanzas, consejero de banca y jefe de la inteligencia en la misma persona."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La versión oficial de la ficha subraya que Dulles era presbiteriano, hijo de un pastor, y que no consta su pertenencia a la Orden de Malta, que es católica. En lo leído no aparecen ni los exnazis contratados en Egipto ni la Sociedad de los Peregrinos. Sí consta la Operación Paperclip y el reclutamiento de científicos alemanes; sobre la United Fruit y su supuesto interés, las fuentes difieren. Tampoco era el fundador de la CIA, sino su primer director civil."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -144986,7 +145566,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Ehrenfried Pfeiffer",
       "url": "https://en.wikipedia.org/wiki/Ehrenfried_Pfeiffer",
-      "consultado": "2026-11-16"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "AnthroWiki: Ehrenfried Pfeiffer",
@@ -145011,6 +145591,75 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Quién fue y su formación",
+     "cuando": "1899 – 1925",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ehrenfried Erwin Pfeiffer nació el 19 de febrero de 1899 y murió el 30 de noviembre de 1961. La Wikipedia en inglés lo presenta como científico y edafólogo alemán, defensor destacado de la agricultura biodinámica, antroposofista y discípulo de Rudolf Steiner; la ficha añade que era químico.\n\nEn 1920 empezó a trabajar con Steiner para desarrollar e instalar una iluminación especial de escena para las representaciones de euritmia del primer Goetheanum. Tras la muerte de Steiner en 1925 trabajó en el laboratorio privado de investigación del Goetheanum, en Dornach (Suiza)."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una serie de sesiones sobre Steiner le dedica la sesión 31 a repasar su vida y su obra."
+      }
+     ]
+    },
+    {
+     "titulo": "La agricultura biodinámica",
+     "cuando": "1924 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la Sección de Ciencias Naturales del Goetheanum coordinó la prueba y el desarrollo del curso de agricultura que Steiner dio en 1924, una empresa internacional. Fue director de la granja biodinámica experimental de Loverendale, en Domburg (Países Bajos), de unas 800 acres, creada para llevar a cabo parte de los estudios agrícolas del laboratorio del Goetheanum.\n\nSu libro «Bio-Dynamic Farming and Gardening» se publicó en 1938 a la vez en al menos cinco idiomas: inglés, alemán, neerlandés, francés e italiano. En 1933 visitó por primera vez Estados Unidos para dar conferencias sobre agricultura biodinámica en Threefold Farm, en Spring Valley (Nueva York). En 1939, meses antes de que estallara la Segunda Guerra Mundial, dirigió la primera conferencia de biodinámica de Gran Bretaña, la Betteshanger Summer School and Conference, en la finca del lord Northbourne en Kent. El artículo considera ese encuentro el eslabón entre la agricultura biodinámica y la agricultura orgánica, porque al año siguiente Northbourne publicó su manifiesto «Look to the Land», donde acuñó el término «organic farming»."
+      }
+     ]
+    },
+    {
+     "titulo": "La cristalización sensible y la cromatografía circular",
+     "cuando": "años treinta – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pfeiffer desarrolló con Erika Sabarth dos métodos antroposóficos de formación de imágenes: la cristalización con cloruro de cobre y la cromatografía circular o con filtro redondo. En la primera se deja evaporar una disolución de cloruro de cobre con la muestra y se lee el dibujo de los cristales comparándolo con patrones conocidos; en la cromatografía se interpretan igual los patrones de los cromatogramas. Ambos métodos exigen mucha práctica para leerse.\n\nEl artículo explica que Pfeiffer usó la cristalización con cloruro de cobre como prueba sanguínea para detectar cáncer. Gracias a ese trabajo fue invitado en 1937 al Hahnemann Medical College de Filadelfia; el 8 de junio de 1939 esa institución le concedió un doctorado honoris causa en Medicina."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Se le cita junto a María Thun como quien desarrolló la cristalización sensible y la cromatografía de suelos a partir de la semilla que dejó Steiner."
+      }
+     ]
+    },
+    {
+     "titulo": "A Estados Unidos: Kimberton y Chester",
+     "cuando": "1938 – 1956",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1938 ayudó a formar la Biodynamic Farming and Gardening Association en Estados Unidos. En 1940 emigró a ese país desde Suiza con su esposa Adelheid y sus hijos Christoph y Wiltraud, huyendo del avance de las tropas alemanas por Francia. En Kimberton (Pensilvania), Alaric Myrin le dio la oportunidad de crear una granja biodinámica modelo y un programa de formación; Pfeiffer enseñó en la Kimberton Farm School desde finales de los años treinta. Allí impulsó la asociación biodinámica y su revista y conoció a J. I. Rodale, fundador de la revista «Organic Gardening and Farming»; el artículo dice que los problemas personales de Pfeiffer acabaron con la etapa de Kimberton. Después compró una granja en Chester (Nueva York).\n\nEstudió química y en 1956 fue profesor de nutrición. Escribió sobre los peligros de los pesticidas y del DDT, y Rachel Carson lo consultó cuando preparaba «Silent Spring»."
+      }
+     ]
+    },
+    {
+     "titulo": "Los últimos años y el legado",
+     "cuando": "1956 – 1961",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1961 sufrió en su casa de Spring Valley (Nueva York) una serie de infartos y murió tras varios días; su esposa se hizo cargo después de la granja de Chester.\n\nEl artículo destaca su trabajo pionero en compostaje: investigó la preparación y el uso de compost biodinámico e inventó el BD Compost Starter. Durante años asesoró en compostaje a instalaciones municipales, sobre todo en Oakland (California), y a países del Caribe, Europa y Extremo Oriente; un proyecto fracasó porque el compost resultante no se repartía bien con los fertilizantes habituales."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna de las fuentes leídas hoy presenta una validación clínica independiente de la cristalización con cloruro de cobre como prueba de cáncer; el artículo de Wikipedia lo describe como el uso que Pfeiffer le dio al método, y la ficha advierte de que no es una prueba diagnóstica validada. Tampoco se ha leído hoy la AnthroWiki que la ficha cita como segunda fuente. La fecha de nacimiento tiene variantes en algunas fuentes (30 de enero), aunque la mayoría y el artículo consultado dan el 19 de febrero."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -146327,6 +146976,16 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Ernst Jünger",
       "url": "https://es.wikipedia.org/wiki/Ernst_J%C3%BCnger",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (es): Ernst Jünger",
+      "url": "https://es.wikipedia.org/wiki/Ernst_Jünger",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): On the Marble Cliffs",
+      "url": "https://en.wikipedia.org/wiki/On_the_Marble_Cliffs",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -146340,24 +146999,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Novelista, filósofo nacionalista, militar y entomólogo alemán (Heidelberg, 1895 – Riedlingen, 1998), hijo de un químico y empresario acomodado."
+     "titulo": "Infancia, estudios y Legión Extranjera (1895–1914)",
+     "cuando": "1895 – 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ernst Jünger nació en Heidelberg el 29 de marzo de 1895, el mayor de seis hijos del ingeniero químico Ernst Georg Jünger y de Karoline Lampl. Su padre se enriqueció en la minería de potasa. Estudió en Hannover, Brunswick, Rehburg y Wunstorf, y en septiembre de 1909 pasó una temporada como alumno de intercambio en Buironfosse (Francia). Con su hermano Friedrich Georg se unió en 1911 al movimiento juvenil Wandervogel; publicó su primer poema en noviembre de ese año.\n\nEn 1913 estudiaba en el gimnasio de Hamelín. En noviembre viajó a Verdún y se alistó por cinco años en la Legión Extranjera Francesa, con la intención de llegar al norte de África. Estuvo en un campo de entrenamiento de Sidi Bel Abbès (Argelia), desertó y llegó a Marruecos, donde lo capturaron y lo devolvieron al campamento. Seis semanas después lo expulsaron por la intervención del Ministerio de Asuntos Exteriores alemán y se libró de ser procesado. En el viaje de vuelta su padre le dijo que las gestiones habían costado una suma enorme. Fue enviado a un internado de Hannover."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Huyó de joven a la Legión Extranjera, combatió en la Primera Guerra Mundial y recibió la Pour le Mérite; sus memorias, Tempestades de acero (1920), le dieron fama. Escribió contra el liberalismo y la República de Weimar pero rechazó acercarse a los nazis. Capitán en el París ocupado, en 1943 se había vuelto contra el nazismo; salió del ejército en 1944 tras quedar implicado indirectamente en la conjura contra Hitler. Su hijo murió en un batallón penal."
+     "titulo": "La Primera Guerra Mundial y «Tempestades de acero» (1914–1923)",
+     "cuando": "1914 – 1923",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 1 de agosto de 1914, al estallar la Primera Guerra Mundial, se alistó como voluntario por un año en el 73.º Regimiento de Fusileros Hannoverianos, de la 19.ª División. Fue herido por primera vez en abril de 1915; en noviembre de 1915 se le nombró teniente. Combatió en el Somme y en Cambrai, ascendió a capitán en la primavera de 1917 y sufrió siete heridas en total. En enero de 1917 recibió la Cruz de Hierro de Primera Clase. El 25 de agosto de 1918 fue herido de un disparo en el pulmón cerca de Favreuil. El 22 de septiembre, mientras lo atendían en Hannover, le comunicaron que se le concedía la Pour le Mérite, la más alta condecoración militar del Imperio alemán, por recomendación de su comandante de división. Fue uno de los once jefes de compañía de infantería que la recibieron.\n\nDurante toda la guerra llevó un diario que fue la base de «Tempestades de acero», publicado por su cuenta en 1920 y que lo hizo famoso. Después sirvió como teniente en el ejército de la República de Weimar hasta su desmovilización en 1923; estudió biología marina, zoología, botánica y filosofía y llegó a ser un entomólogo conocido."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, no tiene sentido llamar traidores a quienes, como él, se apartaron del Tercer Reich, porque este no era alternativa al gran capital."
+     "titulo": "Entreguerras: nacionalismo y distancia del nazismo (1923–1939)",
+     "cuando": "1923 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1925 se casó con Gretha von Jeinsen, con quien tuvo dos hijos, Ernst Jr. y Alexander. En los años de Weimar criticó la democracia liberal, que dijo odiar «como una peste», y publicó «El trabajador» (1932), donde pedía una sociedad activista dirigida por guerreros-trabajadores-eruditos. También escribió «Sobre el dolor» (1934). Su prestigio de héroe de guerra lo convirtió en un aliado codiciado por el partido nazi, pero rechazó sus avances: en 1927, al mudarse a Berlín, rechazó un escaño en el Reichstag ofrecido por el NSDAP; en 1930 denunció la represión del movimiento agrario Landvolkbewegung por Hitler; el Völkischer Beobachter lo atacó en 1932; tras la llegada de Hitler al poder rechazó otro escaño y la dirección de la Academia Alemana de Literatura; en 1934 pidió que no se publicara nada suyo en el periódico nazi y se negó a hablar por la radio de Goebbels. Él y su hermano abandonaron la organización de veteranos de su regimiento cuando expulsaron a los judíos. La Gestapo registró su casa varias veces.\n\nEn 1939 publicó «Sobre los acantilados de mármol», novela corta en forma de parábola sobre la destrucción de una sociedad agrícola serena por un orden dictatorial. Unos la leen como parábola del nacionalsocialismo, con el guardabosques como Göring; otros, como advertencia contra el comunismo y Stalin. No fue censurada al principio, quizá por su reputación entre la derecha, y en 1942 la censuró la Gestapo. Jünger nunca la presentó como un acto de resistencia: dijo que era un zapato que le servía a varios pies."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que llamar traidores a quienes, como Jünger, se apartaron del Tercer Reich carece de sentido, porque el régimen nazi no representaba una alternativa al gran capital."
+      }
+     ]
+    },
+    {
+     "titulo": "Capitán en el París ocupado y ruptura con el régimen (1939–1944)",
+     "cuando": "1939 – 1944",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la Segunda Guerra Mundial sirvió como capitán. En el frente occidental de 1939 rescató a un soldado herido y recibió la Cruz de Hierro de Segunda Clase. Después fue asignado a una oficina de inteligencia y censura de correo en París; frecuentó los salones literarios y trató a Picasso, Jean Cocteau, Jean Paulhan, Henry de Montherlant, Marcel Jouhandeau y Louis-Ferdinand Céline. En sus diarios parisinos anotó que Céline se asombraba de que los soldados alemanes no estuvieran disparando, ahorcando y exterminando judíos. El 7 de junio de 1942 escribió que al ver la estrella amarilla en tres niñas sintió vergüenza de llevar uniforme de oficial alemán; consideraba inaceptable el trato discriminatorio a los judíos franceses. Pasó información sobre transportes inminentes con un riesgo que consideró aceptable; según el artículo, eso salvó vidas judías. También le ordenaron supervisar la ejecución de un desertor alemán y asistió, según su diario, con «espíritu de basta curiosidad».\n\nEstuvo en los márgenes del complot del 20 de julio de 1944. El 6 de junio de 1944 llegó tarde al cuartel general de Rommel en La Roche-Guyon; allí se habló de «Der Friede» («La paz»), un plan de paz de treinta páginas que había escrito en 1943 y que proponía entregar a los Aliados tras la muerte o caída de Hitler, con una Europa unida. Solo se vio envuelto de forma periférica y en agosto de 1944 fue expulsado del ejército en vez de ejecutado. Su hijo mayor, Ernst Jr., cadete de la Kriegsmarine, fue condenado a un batallón penal y cayó en Italia el 29 de noviembre de 1944."
+      }
+     ]
+    },
+    {
+     "titulo": "Posguerra y consagración (1945–1998)",
+     "cuando": "1945 – 1998",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Acabada la guerra, estuvo bajo sospecha por su pasado nacionalista; las fuerzas de ocupación británicas le prohibieron publicar en Alemania durante cuatro años porque se negó a someterse a los procedimientos de desnazificación. «La paz» se publicó en el extranjero en 1948 y marcó el final de su intervención en política. Cuando los comunistas alemanes amenazaron su seguridad en 1945, Bertolt Brecht les ordenó dejarlo en paz. Rehabilitado en los años cincuenta, pasó a ser una figura destacada de la literatura de Alemania Occidental. En 1965 publicó su obra completa en diez volúmenes, ampliada a dieciocho entre 1978 y 1983. Publicó más de cincuenta libros y recibió distinciones como el Premio Goethe en 1982. Sus críticos siguieron reprochándole haber glorificado la guerra en sus primeros libros. Murió en Riedlingen el 17 de febrero de 1998, a los 102 años, cuando era el último ganador vivo de la Pour le Mérite militar."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su distanciamiento consta. La valoración sobre el gran capital es interpretación del autor."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Su distanciamiento del nazismo consta en hechos: rechazó cargos y honores, se negó a publicar en el órgano del partido, la Gestapo registró su casa y acabó expulsado del ejército en 1944. Pero el significado de esa distancia se discute: el propio Jünger negó que «Sobre los acantilados de mármol» fuera un manifiesto de resistencia, y algunos críticos sostienen que su literatura nacionalista y militarista hizo atractivo el nazismo. La idea de que el Tercer Reich no era una alternativa al gran capital es una interpretación, no un dato comprobado en las fuentes leídas; en ellas no aparece un análisis de su relación con el gran capital."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -152385,7 +153087,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Gavrilo Princip",
       "url": "https://es.wikipedia.org/wiki/Gavrilo_Princip",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Atentado de Sarajevo",
+      "url": "https://es.wikipedia.org/wiki/Atentado_de_Sarajevo",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Joven Bosnia",
+      "url": "https://es.wikipedia.org/wiki/Joven_Bosnia",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -152407,24 +153119,83 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Serbobosnio (Obljaj, 1894 – Terezín, 1918), de una familia con nueve hijos de los que murieron seis."
+     "titulo": "Bosnia austrohúngara y primeros años (1878–1910)",
+     "cuando": "1878 – 1910",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1878, tras la guerra ruso-turca, el Tratado de Berlín dejó Bosnia y Herzegovina bajo administración de Austria-Hungría, aunque nominalmente siguió perteneciendo al Imperio otomano. La anexión formal se produjo en 1908 e incentivó la movilización de nacionalistas serbios y bosnios; en 1913 Austria-Hungría impuso el estado de emergencia y la ley marcial en Bosnia y prohibió las organizaciones culturales serbias.\n\nGavrilo Princip nació el 25 de julio de 1894 en Obljaj, junto a Bosansko Grahovo, en una familia serbobosnia ortodoxa. Fue el segundo de los nueve hijos de Petar y Marija: seis murieron en la infancia. Sus padres eran campesinos pobres, arrendatarios (kmeti) de unas 1,6 hectáreas que debían entregar un tercio de los ingresos al dueño musulmán; el padre completaba lo que ganaba transportando correo y pasajeros por las montañas. Petar había luchado en la rebelión herzegovina de 1875."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Princip empezó la escuela primaria en 1903, a los nueve años. A los trece se trasladó a Sarajevo: su hermano mayor, Jovan, pensó en matricularlo en una escuela militar austrohúngara, pero cambió de idea y pagó su matrícula en una escuela de comercio con el dinero que sacaba acarreando troncos. Tras tres años pasó a un gimnasio. En 1910 quedó impresionado por Bogdan Žerajić, un revolucionario serbobosnio que había intentado matar al gobernador Marijan Varešanin y luego se suicidó; años después diría que fue su primer modelo."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "En 1911 entró en la Joven Bosnia, que buscaba separar Bosnia de Austria-Hungría y unirla a Serbia. Quiso alistarse en las guerrillas serbias del mayor Tankosić, miembro de la Mano Negra, y fue rechazado por su estatura. A los 19 años asesinó al archiduque y a su esposa. En el juicio se declaró nacionalista yugoslavo. Condenado a veinte años, murió de tuberculosis en prisión."
+     "titulo": "Joven Bosnia, la Mano Negra y Mazzini (1911–1913)",
+     "cuando": "1911 – 1913",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1911 Princip se unió a la Joven Bosnia (Mlada Bosna), movimiento fundado en mayo de ese año en Bosnia y Herzegovina por jóvenes estudiantes, sobre todo serbios, pero también musulmanes y croatas. Quería romper con el dominio austrohúngaro y unir Bosnia a Serbia o integrarla en un Estado nacional yugoslavo. Como las autoridades prohibían clubes y organizaciones estudiantiles, sus miembros se reunían en secreto para hablar de literatura, ética y política.\n\nEn 1912 Princip fue expulsado de la escuela tras participar en una protesta contra las autoridades austrohúngaras. Recorrió a pie unos 280 kilómetros hasta Belgrado para ofrecerse como voluntario en las guerrillas serbias que luchaban contra los otomanos al mando del mayor Vojislav Tankosić, miembro de la Mano Negra. Lo rechazaron por su baja estatura, igual que el propio Tankosić. De vuelta en Bosnia, pasó meses yendo y viniendo entre Sarajevo y Belgrado; allí conoció a Živojin Rafajlović, uno de los fundadores de la Organización Chetnik serbia, que lo envió con otros quince miembros de la Joven Bosnia al centro de entrenamiento de Vranje. Allí practicó tiro, manejo de bombas y sable."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una versión sitúa a Princip como miembro de la «Joven Serbia», presentada como una de las organizaciones revolucionarias de Mazzini. Otra lo coloca desde su juventud en la Joven Bosnia y más tarde en la Mano Negra de Dragutin Dimitrijević, empeñada en construir una Gran Serbia."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguno de los tres artículos de la Wikipedia en español leídos menciona una «Joven Serbia» ni vincula a Princip con Mazzini. El artículo sobre la Joven Bosnia la describe inspirada por el romanticismo alemán, el anarquismo, el socialismo revolucionario ruso, Dostoievski, Nietzsche y la batalla de Kosovo. Las fuentes sí confirman su militancia en la Joven Bosnia y su contacto con Tankosić, dirigente de la Mano Negra, pero no que Princip fuera iniciado en esa sociedad secreta."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra lo hace miembro de la «Joven Serbia», grupo de Mazzini, desde joven en la Joven Bosnia y después en la Mano Negra de Dimitrijević, y cuenta que disparó cuando el coche se detuvo."
+     "titulo": "La conspiración y el camino de las armas (1913 – junio de 1914)",
+     "cuando": "1913 – junio de 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En la primavera de 1914, poco después de Pascua, tres serbobosnios residentes en Belgrado —Princip, Trifko Grabež y Nedeljko Čabrinović— se acercaron al exguerrillero Milan Ciganović para llegar al mayor Tankosić. Según sus testimonios en el juicio, Tankosić les entregó, directamente o por medio de Ciganović, seis granadas, cuatro pistolas semiautomáticas Browning, munición, dinero, cápsulas de cianuro y un mapa con la posición de la guardia; les dio instrucciones y les enseñó a disparar. El propio Tankosić confirmó después al periodista e historiador Luciano Magrini que les había dado bombas y pistolas y que los había entrenado.\n\nSegún la Wikipedia en español, al mando de los conspiradores militares estaban el coronel Dragutin Dimitrijević «Apis», jefe del espionaje serbio, su brazo derecho Vojislav Tankosić y el espía Rade Malobabić. El mismo artículo afirma que Tankosić armó y entrenó a los ejecutores y que Malobabić les dio acceso a las rutas clandestinas que usaban los agentes serbios para infiltrar espías y armas en Austria-Hungría."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El grupo de Belgrado salió hacia Bosnia el 28 de mayo en barco por el Sava. La ruta pasó por Šabac y Loznica, con la connivencia de mandos fronterizos serbios, cruzó la frontera la noche del 1 de junio y llegó a Tuzla el 3. Las armas quedaron escondidas en una caja de azúcar y el 14 de junio Danilo Ilić las llevó a Sarajevo. Allí Ilić, antiguo maestro y empleado de banca, dirigía a la Joven Bosnia y repartió las armas entre los conjurados la víspera. El grupo se desplegó a lo largo del recorrido previsto para la comitiva imperial.\n\nLa responsabilidad última es discutida. Un informe de la organización Narodna Odbrana llegó al primer ministro interino Nikola Pašić con nombres de la trama, entre ellos el de Tankosić; la acusación principal del juicio se dirigió contra círculos oficiales del Reino de Serbia, que lo negó. El tribunal de Sarajevo declaró probada la colaboración de la Narodna Odbrana y de ciertos círculos militares serbios, pero la responsabilidad oficial del Gobierno de Serbia no pudo probarse."
+      }
+     ]
+    },
+    {
+     "titulo": "El atentado del 28 de junio de 1914",
+     "cuando": "28 de junio de 1914",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "El relato que se hace del magnicidio refiere que, al quedarse inmóvil el automóvil, el joven disparó y mató al archiduque y a su mujer."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El archiduque Francisco Fernando y su esposa Sofía llegaron a Sarajevo el 28 de junio de 1914. Su coche era el tercero de seis. Poco después de las diez, cuando pasaba la comitiva, el estudiante Nedeljko Čabrinović lanzó una granada contra el vehículo; el conductor aceleró, la bomba explotó bajo el cuarto coche e hirió a varios de sus ocupantes. El archiduque pronunció su discurso en el Ayuntamiento y decidió visitar a los heridos en el hospital. El gobernador Oskar Potiorek ordenó volver por el muelle Appel, pero olvidó avisar al conductor, Leopold Lojka. Este giró por error hacia una calle lateral donde estaba Princip, frente a una tienda de comestibles. Al frenar y empezar a dar marcha atrás, el motor se caló y la caja de cambios se bloqueó.\n\nPrincip se acercó y disparó dos veces a quemarropa con una pistola FN Modelo 1910 del calibre 7,65. La primera bala le entró al archiduque en el cuello y la segunda a Sofía en el abdomen. Ambos murieron poco después. Princip dijo en el juicio que lamentaba la muerte de la duquesa, que su intención había sido matar a Potiorek y que estaba orgulloso de lo que había hecho."
+      }
+     ]
+    },
+    {
+     "titulo": "Juicio, condena y muerte (octubre de 1914 – abril de 1918)",
+     "cuando": "octubre de 1914 – 28 de abril de 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Princip fue detenido en el acto. El juicio de Sarajevo se celebró del 12 al 23 de octubre de 1914 y la sentencia se dictó el 28 de octubre. Allí se declaró «nacionalista yugoslavo» y partidario de unir a todos los eslavos meridionales en un Estado libre de Austria; preguntado por el método, respondió: «Por medio del terror». Tenía menos de veinte años —le faltaban veintisiete días—, así que la ley austrohúngara no le permitía la pena de muerte; recibió la condena máxima, veinte años de prisión.\n\nEstuvo incomunicado y encadenado en la fortaleza de Terezín, con tuberculosis; en 1916 le amputaron el brazo derecho y un intento de ahorcamiento fracasó. El psiquiatra militar Martin Pappenheim lo entrevistó varias veces en 1916. Princip creía que la guerra habría estallado igualmente sin él y decía no sentirse responsable de la catástrofe. Murió el 28 de abril de 1918, desnutrido y debilitado, con unos cuarenta kilos. Su cuerpo fue enterrado sin nombre; en 1920 lo exhumaron y lo llevaron junto a los de otros «héroes de Vidovdan» a una capilla de Sarajevo."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La pertenencia a la Joven Bosnia y el contacto con un miembro de la Mano Negra constan. La organización de Mazzini no era la suya: la inspiración es otra cosa (ver la ficha de la Joven Italia)."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El atentado precipitó la crisis de julio: Austria-Hungría declaró la guerra a Serbia el 28 de julio de 1914 y el conflicto se extendió. Lo que hicieron los ejecutores está documentado en gran parte por sus declaraciones y por los juicios. Quedan abiertos, en cambio, el alcance real de la conspiración y quién dio la orden última: las fuentes consultadas oscilan entre la Mano Negra y la inteligencia militar serbia.\n\nTampoco hay respaldo, en lo leído, para incluir a Princip en la «Joven Serbia» de Mazzini ni para afirmar sin más que perteneciera a la Mano Negra: consta su militancia en la Joven Bosnia y su trato con Tankosić y otros agentes. Su recuerdo sigue dividido entre quienes lo celebran como héroe nacional, sobre todo en Serbia, y quienes lo consideran un terrorista, en buena parte de Bosnia."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -154720,7 +155491,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Gregorio Pietro Agagianian",
       "url": "https://en.wikipedia.org/wiki/Gregorio_Pietro_Agagianian",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Encyclopedia.com: Agagianian",
@@ -154730,7 +155501,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Gregorio Pedro XV Agagianian",
       "url": "https://es.wikipedia.org/wiki/Gregorio_Pedro_XV_Agagianian",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -154744,29 +155515,81 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Nacido en Ajaltsije en 1895, estudió en Tiflis y Roma, se ordenó en 1917 y dirigió a los armenios católicos de Tiflis hasta que se impuso el poder bolchevique; de 1921 a 1932 enseñó en Roma."
+     "titulo": "Orígenes y formación (1895–1917)",
+     "cuando": "1895 – 1917",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gregorio Pedro XV Agagianian nació con el nombre de Ghazaros Aghajanian en Akhaltsikhe (Ajaltsije), en la gobernación de Tiflis del Imperio ruso, hoy en Georgia. La Wikipedia inglesa da como fecha el 15 de septiembre de 1895; la española, el 18 de septiembre. Su familia formaba parte de la minoría armenia católica de la región; sus padres fueron Harutiun Aghajanian e Iskuhi Sarukhanian. Su padre murió cuando él tenía cinco años. Tuvo un hermano, Petros, telegrafista, y una hermana, Elizaveta, viuda de un oficinista; ambos vivían en la Unión Soviética.\n\nCursó la educación primaria en la escuela Karapetian de Akhaltsikhe. Después pasó por el seminario ortodoxo ruso de Tiflis y en 1906, con unos once años, se trasladó a Roma para estudiar en la Universidad Pontificia Urbaniana. Su rendimiento llamó la atención de Pío X. Fue ordenado sacerdote en Roma en 1917."
+      }
+     ]
     },
     {
-     "titulo": "Cargos",
-     "nivel": "hecho",
-     "texto": "Patriarca armenio católico desde 1937, revitalizó una Iglesia muy dañada por el genocidio armenio; cardenal en 1946, prefecto de Propaganda Fide (1958-1970), moderador del Vaticano II y papable en 1958 y 1963."
+     "titulo": "Sacerdote en Tiflis y profesor en Roma (1917–1937)",
+     "cuando": "1917 – 1937",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ordenado sacerdote, volvió a Tiflis: ejerció su ministerio hasta 1921 y desde 1919 fue párroco de la comunidad armenia católica de la ciudad. En 1921, después de que el Ejército Rojo invadiera la República Democrática de Georgia, se marchó a Roma; según sus propias palabras, los bolcheviques no lo detuvieron porque tenían muchas otras cosas que hacer. A finales de 1921 entró como profesor y vicerrector del Pontificio Colegio Armenio de Roma; entre 1922 y 1932 fue también profesor de la Universidad Pontificia Urbaniana. En 1932 pasó a ser rector del Colegio Armenio y en 1935 fue nombrado obispo titular de Comana de Armenia. La Wikipedia española lo sitúa entre 1921 y 1932 como profesor del Pontificio Ateneo de Propaganda Fide y del Colegio Armenio."
+      }
+     ]
     },
     {
-     "titulo": "Unión Soviética",
-     "nivel": "hecho",
-     "texto": "Se le tenía por buen conocedor del país; tenía familia allí y en 1962 su hermana viajó a Roma gracias a una intervención de Jruschov."
+     "titulo": "Patriarca de Cilicia y la Iglesia tras el genocidio (1937–1946)",
+     "cuando": "1937 – 1946",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 30 de noviembre de 1937 fue elegido patriarca de Cilicia de los armenios católicos por el sínodo de su Iglesia; Pío XI confirmó la elección el 13 de diciembre y tomó el nombre de Gregorio Pedro XV. La Iglesia armenia católica había quedado muy dañada por el genocidio armenio; según el historiador Rouben Paul Adalian, con su «astuta gestión» recuperó prestigio en la diáspora. Como patriarca tenía jurisdicción eclesiástica inmediata sobre unos 18.000 católicos armenios del Líbano. Según el artículo inglés, intervino como representante del Vaticano para que la localidad armenia de Kessab quedara dentro de Siria cuando Turquía se anexionó el Estado de Hatay en 1939. En sus cartas pastorales denunció el régimen comunista en Armenia y habló de la «amarga realidad y miseria material» de la Armenia soviética."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra dice que coincidió con Stalin y que como cardenal habría controlado los campos de Siberia."
+     "titulo": "Cardenal, papable y la acusación sobre los campos (1946–1958)",
+     "cuando": "1946 – 1958",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 18 de febrero de 1946 Pío XII lo creó cardenal con el título de San Bartolomé en la Isla. En marzo de ese año fue el primer cardenal que celebró una misa de rito armenio en la Capilla Sixtina. En junio de 1958 fue nombrado miembro del Santo Oficio. En 1950 publicó una carta pastoral en la revista Avetik en la que acusó a la Iglesia apostólica armenia de haber roto con su propia tradición al rechazar el Concilio de Calcedonia y abrazar lo que llamó herejía miafisita; el artículo inglés recoge que la polémica unió momentáneamente a las dos facciones de la Iglesia apostólica armenia en su contra. En 1954 inauguró la iglesia armenia católica de Anjar, en el Líbano, y fundó allí un hogar para niños huérfanos.\n\nEl 18 de junio de 1958 fue nombrado pro-prefecto de la Sagrada Congregación de Propaganda Fide. En el cónclave de ese año, tras la muerte de Pío XII, era considerado papable: la prensa lo presentó como el principal rival no italiano del cardenal Angelo Roncalli, que resultó elegido y tomó el nombre de Juan XXIII. Según el historiador Massimo Faggioli y la prensa de la época quedó en segundo lugar; Roncalli dijo después que los nombres de ambos subían y bajaban como dos garbanzos en una olla. También circuló la especie, sin confirmación, de que pudo haber sido elegido y haber renunciado."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una versión lo hace compañero de Stalin en el seminario de Tiflis, lo presenta como cabeza de la Iglesia católica armenia y como candidato al papado, y sostiene que, ya revestido de la púrpura cardenalicia, habría llegado a administrar los campos de exterminio siberianos durante el régimen de Stalin."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La etapa de patriarca y su condición de papable están documentadas. La coincidencia con Stalin no es posible: Agagianian nació en 1895 y llegó a Roma en 1906, mientras que Stalin salió del seminario de Tiflis en 1899. Ninguno de los dos artículos de Wikipedia consultados menciona los campos de Siberia, ni un cargo de Agagianian en la administración soviética, ni relación alguna con Stalin. Al contrario, lo describen como el principal experto de la Iglesia sobre el comunismo y la Unión Soviética y como un crítico del régimen: en 1946 se opuso a que los católicos armenios de Oriente Medio fueran repatriados a la Armenia soviética, y a principios de los años cincuenta la publicación oficial de la Iglesia apostólica armenia en la Armenia soviética lo atacó duramente. Después de la muerte de Stalin las relaciones mejoraron."
+      }
+     ]
+    },
+    {
+     "titulo": "Propaganda Fide y el Concilio Vaticano II (1958–1965)",
+     "cuando": "1958 – 1965",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Propaganda Fide asumió el cargo de pro-prefecto el 23 de junio de 1958 y el 18 de julio de 1960 se convirtió en prefecto. La congregación bajo su dirección tenía 27 personas de personal y su jurisdicción comprendía unos 31 millones de católicos, 3 millones de catecúmenos, 78 archidiócesis, 197 vicariatos apostólicos, 114 prefecturas, seis abadías independientes y tres misiones independientes; supervisaba además a 25.000 sacerdotes misioneros, 10.000 hermanos legos y más de 60.000 monjas. La Wikipedia inglesa le atribuye gran parte de la liberalización de las políticas de la Iglesia en los países en desarrollo. Fijó su residencia permanente en Roma en 1958 y viajó mucho por las zonas misioneras: presidió en Manila la Primera Conferencia de Obispos del Lejano Oriente (diciembre de 1958), visitó Taiwán en febrero de 1959 y Japón en mayo de 1959, y en 1961 estuvo en Irlanda con motivo del año patriciano.\n\nEn el Concilio Vaticano II (1962–1965) fue uno de los cuatro moderadores que dirigieron los debates, junto con Leo Joseph Suenens, Julius Döpfner y Giacomo Lercaro. Era el único de los cuatro que procedía de la Curia y representaba a las Iglesias católicas orientales. Tuvo un papel especial en la preparación del decreto misionero «Ad gentes» y de la constitución «Gaudium et spes»."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años, cónclave de 1963 y muerte (1962–1971)",
+     "cuando": "1962 – 1971",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 25 de agosto de 1962 dejó el gobierno pastoral del patriarcado para dedicarse a sus deberes en el Vaticano. Ese año su hermana Elizaveta, que vivía en la Unión Soviética, viajó a Roma con una intervención del primer ministro soviético Nikita Jruschov; la visita se preparó con negociaciones diplomáticas. En el cónclave de 1963 volvió a ser considerado uno de los favoritos; salió elegido Giovanni Battista Montini, que tomó el nombre de Pablo VI. Según el sitio de la Iglesia católica armenia, corrió el rumor de que Agagianian había sido elegido y había rechazado el cargo. Dos periodistas italianos, Andrea Tornielli (1993) y Giovanni Bensi (2013), especularon con que el servicio de inteligencia militar italiano (SIFAR) difundió antes del cónclave que su hermana tenía vínculos con las autoridades soviéticas para impedir su elección. El 19 de octubre de 1970 renunció como prefecto y el 22 de octubre fue nombrado cardenal-obispo de Albano. Murió de cáncer en Roma el 16 de mayo de 1971. Su causa de beatificación se abrió oficialmente el 28 de octubre de 2022."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "No consta ninguna relación con los campos; y por edad no pudo ser compañero de seminario de Stalin. Su causa de canonización se abrió en 2022."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los cargos eclesiásticos de Agagianian y su candidatura al papado constan. En cambio, no hay rastro en las fuentes leídas de que tuviera mando sobre los campos de exterminio de Siberia ni de relación con Stalin; por edad, la coincidencia en el seminario es imposible. Quedan pequeñas discrepancias de fecha entre las dos versiones de Wikipedia: el nacimiento el 15 o el 18 de septiembre de 1895, y la ordenación sacerdotal el 23 de diciembre o el 23 de noviembre de 1917. Que su hermana visitara Roma en 1962 está documentado; las acusaciones de vínculos soviéticos y la mano de los servicios de inteligencia italianos en 1963 son especulaciones periodísticas, no hechos probados."
+      }
+     ]
     }
    ],
    "naturaleza": "logias",
@@ -156677,7 +157500,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Heinrich Himmler",
       "url": "https://es.wikipedia.org/wiki/Heinrich_Himmler",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -156695,24 +157518,77 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Dirigente nazi (Múnich, 1900 – Luneburgo, 1945), de familia católica conservadora de clase media; estudió Agricultura."
+     "titulo": "Quién fue y su formación",
+     "cuando": "1900 – 1923",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Heinrich Luitpold Himmler nació en Múnich el 7 de octubre de 1900, en una familia católica conservadora de clase media. Sus padres fueron el profesor Gebhard Himmler y Anna Maria Heyder, católica devota; tuvo dos hermanos. Estudió en un Gymnasium de Landshut, donde su padre era vicedirector. En 1915 comenzó su entrenamiento como cadete y en diciembre de 1917 fue destinado al batallón de reserva del 11.º Regimiento Bávaro; cuando la guerra terminó, en noviembre de 1918, seguía en instrucción, por lo que no llegó a combatir. Entre 1919 y 1922 estudió Agronomía en la Technische Hochschule de Múnich. Se afilió al Partido Nazi en agosto de 1923, con el número 14.303, y el 9 de noviembre de 1923 participó en el Putsch de la Cervecería."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Cadete al final de la Primera Guerra Mundial, entró en el partido en 1923, participó en el golpe de Múnich y se unió a las SS en 1925. Jefe de las SS desde 1929, las llevó de 290 hombres a cerca de un millón, controló la Gestapo y creó el sistema central de campos de concentración; jefe de policía en 1936 y ministro del Interior en 1943. Criminal de guerra y uno de los principales responsables del Holocausto, se suicidó tras ser capturado."
+     "titulo": "Ascenso en las SS",
+     "cuando": "1924 – 1933",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras el golpe trabajó como secretario y asistente de propaganda del partido y, a finales de 1924, se puso al frente de su oficina en la Baja Baviera. Se unió a las SS en 1925 con el número 168; en 1926 fue SS-Gauführer de la Baja Baviera y en enero de 1929, tras la renuncia de Erhard Heiden, Hitler lo nombró Reichsführer-SS. En 1930 las SS habían pasado de 290 hombres a unos 3000; en 1931 nombró a Reinhard Heydrich jefe de su nuevo servicio de información, el SD, y en 1933 contaban ya con 52.000 miembros. Ese año el gobernador de Baviera, Franz Ritter von Epp, lo nombró jefe de la policía de Múnich, y Himmler puso a Heydrich al mando del departamento de policía política."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Hitler lo desheredó en su testamento del 29 de abril de 1945."
+     "titulo": "La policía, los campos y el poder",
+     "cuando": "1933 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En marzo de 1933 Himmler creó el primer campo de concentración oficial, Dachau, y en junio puso al frente a Theodor Eicke. A finales de 1934 las SS controlaban todos los campos y se creó para gestionarlos la división SS-Totenkopfverbände. El 20 de abril de 1934 Hermann Göring le cedió el control de la Gestapo y Hitler lo nombró jefe de todas las fuerzas de policía de Alemania salvo las de Prusia; el 22 de abril Heydrich pasó a dirigir la Gestapo. En la Noche de los Cuchillos Largos, entre el 30 de junio y el 2 de julio de 1934, las SS asesinaron junto a otros jerarcas a los principales dirigentes de las SA; desde el 20 de julio de 1934 la organización solo respondía ante Hitler. El 17 de junio de 1936 Hitler decretó la unificación de todas las fuerzas policiales del Reich y nombró a Himmler jefe de la Policía alemana; aunque en teoría seguía subordinado al ministro del Interior, Wilhelm Frick, en la práctica la policía quedó en la órbita de las SS. En septiembre de 1939 formó la Oficina Central de Seguridad del Reich (RSHA), con Heydrich al frente, que integraba la policía de seguridad y el SD. Las Waffen-SS, la rama militar de las SS, llegaron a tener unas 38 divisiones durante la guerra. En 1943 fue nombrado ministro del Interior del Reich."
+      }
+     ]
+    },
+    {
+     "titulo": "La guerra y el exterminio",
+     "cuando": "1939 – 1944",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con la autorización de Hitler y bajo la dirección de Himmler y Heydrich, los Einsatzgruppen de las SS asesinaron a miles de comunistas, judíos y considerados indeseables en la Unión Soviética. En diciembre de 1941 Hitler resolvió que los judíos de Europa iban a ser «exterminados»; en la conferencia de Wannsee, el 20 de enero de 1942, Heydrich expuso los planes de la «solución final» y dijo que Hitler había puesto a Himmler al frente. Tras el asesinato de Heydrich en junio de 1942, Himmler asumió la dirección de la RSHA y aceleró la Aktion Reinhard, con los campos de exterminio de Bełżec, Sobibór y Treblinka. Bajo sus órdenes se amplió Auschwitz con cámaras de gas, donde las víctimas morían con el pesticida Zyklon B. Al final de la guerra, alrededor de 5,5 millones de judíos habían sido asesinados por el régimen nazi; la introducción de la entrada habla de unos seis millones y añade entre 250.000 y 500.000 romaníes y varios millones de civiles soviéticos, polacos y yugoslavos, con un total de víctimas civiles entre once y catorce millones. La entrada lo llama el principal arquitecto del Holocausto.\n\nEn el plano económico, Himmler creó una economía paralela bajo el paraguas de las SS. En 1940 el administrador Oswald Pohl estableció las Deutsche Wirtschaftsbetriebe, un holding dependiente de la Oficina Central de Economía y Administración de las SS con cooperativas de vivienda, fábricas y casas editoriales; el artículo dice que Pohl no tuvo escrúpulos en explotarlas para obtener beneficios personales, mientras que Himmler fue más honesto en asuntos de dinero y negocios.\n\nDespués del atentado contra Hitler del 20 de julio de 1944, Himmler formó una comisión que arrestó a más de 7000 sospechosos y sus poderes aumentaron: fue nombrado jefe del Ejército de Reserva y, además de ministro del Interior, plenipotenciario general para la Administración; controló también los prisioneros de guerra y el sistema penal de la Wehrmacht."
+      }
+     ]
+    },
+    {
+     "titulo": "Los mandos militares y las negociaciones de paz",
+     "cuando": "1944 – 23 de abril de 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "A finales de 1944 Hitler le dio el mando del Grupo de Ejércitos Alto Rin y el 25 de enero de 1945 el del Grupo de Ejércitos Vístula, pese a su falta de experiencia militar; el general Heinz Guderian calificó el nombramiento de «idiotez». Himmler apenas funcionó: rara vez salía de su tren, trabajaba pocas horas y a mediados de febrero estaba de baja en un sanatorio de Hohenlychen. El 20 de marzo Hitler lo sustituyó por Gotthard Heinrici.\n\nEn la primavera de 1945, con la guerra perdida, abrió negociaciones de paz por su cuenta con los aliados occidentales a través de su masajista Felix Kersten y del conde sueco Folke Bernadotte, presidente de la Cruz Roja Sueca. El 21 de abril se reunió con Norbert Masur, del Congreso Judío Mundial, y de esas conversaciones salió la liberación de unas 20.000 personas en la operación «Autobuses Blancos»; durante la entrevista Himmler mintió sobre los hornos crematorios y las cuotas de supervivencia. El 23 de abril se reunió con Bernadotte en el consulado sueco de Lübeck, se presentó ante él como dirigente provisional de Alemania, afirmó que Hitler estaría muerto en los días siguientes y le pidió que transmitiera a Eisenhower el deseo alemán de rendirse solo en el Oeste. Llegó a ofrecerse como ministro de Policía de la ocupación estadounidense; Eisenhower lo rechazó y lo llamó el mayor criminal de guerra de la Alemania nazi."
+      }
+     ]
+    },
+    {
+     "titulo": "El testamento, la captura y el suicidio",
+     "cuando": "28 de abril – 23 de mayo de 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 28 de abril de 1945 la BBC difundió, citando a Reuters, que Himmler intentaba negociar la paz con los aliados occidentales. Hitler, que lo tenía por su hombre más leal, lo consideró la peor traición y ordenó su arresto; su cuñado Hermann Fegelein fue fusilado. En su testamento del 29 de abril, un día antes de suicidarse, Hitler declaró traidores a Himmler y a Göring, despojó a Himmler de todos sus puestos en el partido y en la administración del Estado, lo expulsó del partido y lo condenó a muerte en ausencia. Himmler se ofreció a Karl Dönitz como segundo al mando en Flensburg, pero Dönitz rechazó repetidamente sus ofrecimientos y el 6 de mayo lo destituyó de todos sus cargos.\n\nHimmler intentó esconderse con la identidad del sargento Heinrich Hitzinger: se afeitó el bigote, se rasuró la cabeza y se puso un parche negro en un ojo. El 21 de mayo fue detenido junto a dos ayudantes en un control de antiguos prisioneros de guerra soviéticos y llevado a varios campos; el 23 de mayo llegó al campamento de interrogatorio de Luneburgo, donde reveló quién era. Al examinarlo, el doctor Wells le vio algo en la boca e intentó sacárselo; Himmler mordió la cápsula de cianuro que llevaba y murió casi en el acto. Su cuerpo fue fotografiado y enterrado en un lugar desconocido del Brezal de Luneburgo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una versión sostiene que Hitler lo desheredó en su testamento del 29 de abril de 1945."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La expulsión en el testamento no se ha comprobado en los pasajes leídos hoy."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La Wikipedia en español confirma que el testamento del 29 de abril de 1945 lo declaró traidor, lo despojó de todos sus cargos, lo expulsó del partido y lo condenó a muerte en ausencia; no aparece en el pasaje leído la palabra «desheredó» ni consta si hubo un desheredamiento patrimonial. Esa literalidad queda por comprobar en el documento original. Tampoco se ha leído hoy la otra fuente que cita la ficha ni la biografía de Himmler que menciona el artículo."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -156905,7 +157781,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Heinrich Müller",
       "url": "https://es.wikipedia.org/wiki/Heinrich_Müller",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -156923,24 +157799,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Policía alemán (Múnich, 1900 – desaparecido en Berlín en mayo de 1945), piloto en la Primera Guerra Mundial."
+     "titulo": "Quién fue y sus primeros años",
+     "cuando": "1900 – 1933",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Heinrich Müller nació en Múnich el 28 de abril de 1900. Fue piloto durante la Primera Guerra Mundial y, tras ser desmovilizado, se incorporó a la policía de Múnich durante la República de Weimar. Muy pronto se hizo conocido como un hábil investigador anticomunista que no solía respetar las normas legales para conseguir sus objetivos. Combatió a los nazis con virulencia, lo que le trajo grandes problemas para ser admitido en el partido antes de 1939. Después de la toma del poder por los nazis, Heinrich Himmler y Reinhard Heydrich fueron consolidando las unidades de policía regionales en una policía secreta del Estado, la Gestapo. Müller ingresó en las SS en 1934 con el número 107.043."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "En la policía de Múnich fue investigador anticomunista poco respetuoso con la ley y combatió a los nazis; aun así entró en las SS en 1934 y, apoyado por Heydrich, dirigió la Gestapo desde 1939. Obligado a afiliarse al partido ese año, fue responsable de la represión de judíos, minorías y oposición. Varios jerarcas lo detestaban."
+     "titulo": "Jefe de la Gestapo",
+     "cuando": "1934 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Comenzó una carrera rápida como oficial de policía. Al crearse en 1939 la Oficina Central de Seguridad del Reich (RSHA), fue nombrado jefe de la Sección IV, la Gestapo. Se vio obligado a afiliarse al Partido Nazi el 30 de mayo de 1939, con el número 4.583.199, porque Himmler se lo exigió para seguir en el cargo; al día siguiente fue condecorado con la Orden de la Sangre. La decisión se criticó porque Müller había estado en el bando contrario durante el golpe de 1923 y los jerarcas lo creían implicado en la muerte de catorce militantes nacionalsocialistas. Hermann Göring y Rudolf Hess lo detestaban, y Himmler tampoco le profesaba simpatía, pero Heydrich lo consideraba un funcionario nato, decidido a servir al poder establecido fuera cual fuera su signo, y logró imponer su nombramiento."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, que sigue a Manning, ayudó a Bormann a escapar a Argentina, y su equipo sirvió también a Gaddafi."
+     "titulo": "La policía del terror y la guerra",
+     "cuando": "1939 – 1944",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Como jefe de la Gestapo, Müller fue responsable de implantar la represión contra los judíos y otras minorías y de perseguir a la oposición democrática y comunista. Adolf Eichmann, que dirigía la Oficina de Reasentamiento Judío de la Gestapo, fue su subordinado directo; una vez empezada la Segunda Guerra Mundial, ambos fueron elementos clave para catalizar la deportación y el exterminio de los judíos de Europa. Estuvo implicado en la emisora de Gleiwitz, dentro de la Operación Tannenberg, en la que se simuló un enfrentamiento con soldados polacos para justificar la invasión de Polonia, y en el incidente de Venlo, que desmanteló buena parte de la red de inteligencia británica en Europa. Fue ascendido a Gruppenführer (general de división) de las SS el 9 de noviembre de 1941.\n\nParticipó en la conferencia de Wannsee del 20 de enero de 1942, convocada para coordinar la «solución final» del problema judío en Europa. Firmó el «Decreto Bala» del 2 de marzo de 1944, que autorizaba a disparar contra los prisioneros que intentaran escapar, y autorizó la tortura de los oficiales de la Wehrmacht implicados en el atentado contra Hitler del 20 de julio de 1944; en octubre de ese año Hitler le concedió la Cruz de Caballero de la Cruz del Servicio de Guerra con espadas. Dirigió operaciones de inteligencia y contraespionaje, y su éxito más sonado fue desmantelar la red de espionaje soviética «Orquesta Roja» en Berlín, cuyos agentes en parte capturó y volvió a su servicio para enviar informes falsos a la URSS."
+      }
+     ]
+    },
+    {
+     "titulo": "Los últimos días",
+     "cuando": "finales de 1944 – 29 de abril de 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hacia finales de la guerra, Müller seguía creyendo en la derrota de los aliados y pensaba que la batalla de las Ardenas de diciembre de 1944 permitiría a los nazis recuperar París. Fue visto por última vez el 29 de abril de 1945, cuando coordinaba el interrogatorio y la ejecución del general de división SS Hermann Fegelein en el búnker de Berlín. Desapareció y se declaró su muerte en mayo de 1945, pero su cuerpo no fue hallado en su tumba."
+      }
+     ]
+    },
+    {
+     "titulo": "La búsqueda de su paradero y las versiones",
+     "cuando": "1945 – años noventa",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En los años siguientes se dijo que Müller se había enrolado en la NKVD soviética y que había muerto en 1952 en Moscú. Se publicaron supuestos interrogatorios según los cuales había estado en poder de la CIA en 1947, pero algunos expertos los consideraron manipulados. Otra versión lo hizo capturado por los soviéticos y torturado hasta la muerte, sin confirmación oficial. En los años noventa circuló la idea de que había huido a la Argentina y de que un grupo de élite del ejército checoslovaco lo secuestró y ejecutó en los años sesenta, como había ocurrido con Adolf Eichmann; Simón Wiesenthal lo denunció y aportó pruebas.\n\nEl profesor Johannes Tuchel, director del memorial de la resistencia alemana, cree saber dónde está enterrado. Según un certificado de defunción, Müller murió en los últimos días de la guerra cerca de la sede de la Luftwaffe; los documentos muestran «casi con certeza» que fue enterrado en agosto de 1945 en el jardín de esa sede y que sus restos se llevaron al cementerio judío de Grosse Hamburger Strasse. Efraim Zuroff, del Centro Simón Wiesenthal en Jerusalén, pidió cautela y dijo que solo una prueba de ADN confirmaría que fue enterrado en Berlín.\n\nEntre los testimonios posteriores, su amante berlinesa Anne Schmid lo vio por última vez el 24 de abril de 1945. Heinz Pannwitz, uno de sus ayudantes en Berlín, capturado por los soviéticos y liberado en 1957, aseguró haber visto y examinado el cadáver de Müller en el subterráneo de Berlín con dos disparos en la espalda; su testimonio nunca se tuvo en cuenta. Su secretaria, Barbara Hellmuth, tampoco volvió a saber de él."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una versión, que se apoya en Manning, sostiene que Müller ayudó a Martin Bormann a escapar a Argentina."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "También se afirma que el equipo de Müller sirvió a Gaddafi."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La muerte de Bormann en Berlín está confirmada por ADN, según su ficha, así que esa huida no se sostiene. Sobre su propio destino no se encontró cadáver. Lo de Gaddafi no aparece en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna de las dos versiones que atribuyen a Müller una huida a Sudamérica o un servicio posterior a Gaddafi aparece en la Wikipedia en español leída hoy. Esa entrada solo recoge una teoría de los años noventa según la cual huyó a la Argentina y murió secuestrado por un comando checoslovaco, sin vincularla con Bormann. Sobre su propio cadáver, el artículo da como hipótesis más documentada que fue enterrado en Berlín en agosto de 1945, pero no hay confirmación por ADN. El detalle anterior de la ficha daba por confirmada con ADN la muerte de Bormann en Berlín, lo que no encaja con la huida; hoy no se ha consultado la ficha de Bormann."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -157729,6 +158652,16 @@ window.CRONO = {
       "titulo": "Wikipedia: Hermann Göring",
       "url": "https://es.wikipedia.org/wiki/Hermann_Göring",
       "consultado": "2026-11-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Hermann Göring",
+      "url": "https://es.wikipedia.org/wiki/Hermann_G%C3%B6ring",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): German Antarctic Expedition (1938–1939)",
+      "url": "https://en.wikipedia.org/wiki/German_Antarctic_Expedition_(1938%E2%80%931939)",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -157746,24 +158679,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Político y aviador alemán (Rosenheim, 1893 – Núremberg, 1946), as de la Primera Guerra Mundial y criminal de guerra nazi."
+     "titulo": "As de la aviación y adicto a la morfina",
+     "cuando": "1893 – 1932",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hermann Wilhelm Göring nació el 12 de enero de 1893 en Rosenheim (Baviera), hijo de un antiguo oficial de caballería que había sido gobernador de la colonia alemana de África del Sudoeste. En la Primera Guerra Mundial pasó de la infantería a la aviación: llegó a derribar 22 aviones, recibió la Pour le Mérite y en 1918 fue el último comandante de la escuadrilla de Richthofen. Se afilió al Partido Nacionalsocialista en 1922. Herido en el putsch de la cervecería de 1923, se hizo adicto a la morfina."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "En el partido desde 1922, fue herido en el golpe de 1923 y quedó adicto a la morfina. Ministro en 1933, fundó la Gestapo, mandó la Luftwaffe desde 1935 y, al frente del plan cuatrienal, puso la economía al servicio de la guerra; segundo hombre del régimen hacia 1940. Condenado a muerte en Núremberg por conspiración, crímenes contra la paz, de guerra y contra la humanidad, se suicidó antes de la ejecución."
+     "titulo": "El hombre fuerte del régimen nazi",
+     "cuando": "1933 – 1935",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cuando Hitler fue canciller en enero de 1933, Göring fue nombrado ministro sin cartera, ministro del Interior de Prusia y comisario de aviación del Reich. El 30 de noviembre de 1933 creó la Gestapo, la policía secreta prusiana, con Rudolf Diels al frente. Participó en la represión de las SA en la noche de los cuchillos largos de 1934. En 1935 se reconoció oficialmente la existencia de la Luftwaffe, la aviación militar alemana, con Göring al frente."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, autorizó la expedición alemana a la Antártida de 1938-1939."
+     "titulo": "La Luftwaffe, el Plan Cuatrienal y la Antártida",
+     "cuando": "1936 – 1941",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 18 de octubre de 1936 Hitler nombró a Göring plenipotenciario del Plan Cuatrienal, un programa para dirigir la economía alemana hacia el rearme; para entonces ya controlaba la aviación y la policía secreta. En 1940, tras la victoria sobre Francia, fue ascendido a mariscal del Reich (Reichsmarschall), el rango más alto de la Wehrmacht. La Guerra relámpago le dio prestigio, pero la Luftwaffe no logró doblegar a la Royal Air Force en la batalla de Inglaterra.\n\nLa expedición alemana a la Antártida de 1938-1939 fue ordenada por el comisario del Plan Cuatrienal, Hermann Göring. La dirigió el capitán de la Kriegsmarine Alfred Ritscher, salió de Hamburgo en el Schwabenland en diciembre de 1938 y exploró la costa de la Antártida entre enero y febrero de 1939. Cartografió la región que llamaron Nueva Suabia y buscó bases para la caza de ballenas y la pesca."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que Göring autorizó la expedición alemana a la Antártida de 1938-39."
+      }
+     ]
+    },
+    {
+     "titulo": "El declive y el saqueo",
+     "cuando": "1942 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Durante la guerra, la Luftwaffe no logró evitar el bombardeo aliado de las ciudades alemanas ni el cerco de Stalingrado. Göring se retiró de la dirección militar y política y dedicó cada vez más tiempo a comprar propiedades y obras de arte, muchas robadas a víctimas judías del Holocausto. En 1945 fue expulsado del Partido y se entregó voluntariamente al ejército estadounidense antes de que lo capturaran los soviéticos."
+      }
+     ]
+    },
+    {
+     "titulo": "Núremberg y la muerte",
+     "cuando": "1945 – 1946",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Göring fue juzgado en el proceso de Núremberg y declarado culpable de conspiración, crímenes contra la paz, crímenes de guerra y crímenes contra la humanidad. El 1 de octubre de 1946 fue condenado a morir en la horca, pero se suicidó con cianuro la noche anterior a la ejecución, el 15 de octubre de 1946."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su control de la economía hace plausible que pasara por él, pero en lo leído hoy no aparece la expedición."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El artículo español sobre Göring no menciona la expedición antártica; el artículo inglés de la expedición la atribuye a una orden del comisario del Plan Cuatrienal, Hermann Göring. La existencia del viaje, su carácter científico y económico y el mando de Ritscher constan en esa fuente; no se ha leído hoy la documentación original de la orden."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -163981,7 +164957,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Johann_von_Leers",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Deutsche Biographie",
@@ -163991,7 +164967,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Johann von Leers",
       "url": "https://en.wikipedia.org/wiki/Johann_von_Leers",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -164005,24 +164981,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Jurista y propagandista alemán (Vietlübbe, 25-1-1902 – 5-3-1965), estudió Derecho en Berlín, Kiel y Rostock y trabajó como agregado en el Ministerio de Exteriores. Fue uno de los ideólogos importantes del Tercer Reich, conocido por sus polémicas antijudías."
+     "titulo": "Quién fue: de Mecklemburgo al partido nazi",
+     "cuando": "1902 – 1929",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Johann von Leers nació el 25 de enero de 1902 en Vietlübbe, en el gran ducado de Mecklemburgo-Schwerin. Estudió Derecho en las universidades de Berlín, Kiel y Rostock y llegó a trabajar como agregado en el Ministerio de Exteriores alemán. Militó en la Liga Vikinga, en los Freikorps y después en Adler und Falke; durante la República de Weimar se implicó en la política völkisch e ingresó en el Partido Nazi en 1929. A finales de los años veinte era el principal crítico de política exterior del ala strasserista del partido y un firme detractor de Alfred Rosenberg."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Pasó por los Freikorps y otros grupos nacionalistas, entró en el partido nazi en 1929 y en 1933 Goebbels lo llamó al Ministerio de Propaganda; publicó 27 libros entre 1933 y 1945, enseñó en la Universidad de Jena y llegó a Sturmbannführer honorario de las Waffen-SS. En 1945 huyó a Italia, donde vivió cinco años, y en 1950 pasó a Argentina, donde siguió haciendo propaganda en la revista nazi «Der Weg». Después se trasladó a Egipto con ayuda del muftí de Jerusalén, Haj Amin al-Husseini, se convirtió al islam, tomó el nombre de Omar Amin y fue asesor político del departamento de información con Naguib y Nasser."
+     "titulo": "En el Tercer Reich: propaganda y cátedra",
+     "cuando": "1933 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la llegada de los nazis al poder en 1933, Joseph Goebbels lo llamó al Ministerio de Propaganda, donde se dedicó a difundir la propaganda del partido y escribió 27 libros entre 1933 y 1945. Ese mismo año firmó el «Gelöbnis treuester Gefolgschaft», el juramento de fidelidad a Adolf Hitler. Partidario de la realpolitik, abogó por una política exterior sin criterio racial basada en relaciones y alianzas; en 1934, 1936 y 1937 redactó los memorandos que eximieron a las minorías raciales no judías de las leyes raciales del Reich. En 1936 fue comisionado en las Waffen-SS como SS-Untersturmführer y llegó a Sturmbannführer honorario; fue profesor en la Universidad de Jena y hablaba cinco idiomas, entre ellos el neerlandés y el japonés.\n\nEn diciembre de 1942 publicó en Die Judenfrage un artículo antisemita en el que presentaba al islam como una religión que había impedido la «conquista» de Arabia por los judíos; el texto lo recoge el historiador Jeffrey Herf."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Von Leers, acogido en El Cairo, se convirtió al islam con el nombre de Omar Amin."
+     "titulo": "La huida: Italia y Argentina",
+     "cuando": "1945 – años 1950",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1945 huyó de Alemania a Italia, donde vivió cinco años, y en 1950 emigró a Argentina, donde siguió con su actividad propagandística como colaborador de Der Weg, publicación nazi fundada en Buenos Aires en 1947. Llegó a ser editor de esa revista y elogió a Francis Parker Yockey y su libro Imperium (1948). La periodista y escritora sueca Elisabeth Åsbrink, en su libro 1947: When Now Begins, describe la ruta que el líder fascista sueco Per Engdahl organizó para sacar a nazis de Europa a través de Malmö; Engdahl decía haber salvado así a unos 4000 nazis, y entre los que ayudó estuvo von Leers, que llegó a Buenos Aires y editó allí un periódico que sirvió de canal de comunicación entre los nazis de Europa y los de América Latina."
+      }
+     ]
+    },
+    {
+     "titulo": "Egipto: Omar Amin, asesor de Naguib y Nasser",
+     "cuando": "años 1950 – 1965",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El gran muftí de Jerusalén, Haj Amin al-Husseini, lo convenció para trasladarse a Egipto, con la ayuda de su amigo Hassan Awas Fakoussa, dirigente palestino residente en Egipto. Allí se convirtió al islam y adoptó el nombre de Omar Amin; fue asesor político del Departamento de Información bajo Muhammad Naguib y Gamal Abdel Nasser, llegó a dirigir la unidad de propaganda «israelí» del presidente Nasser y el Instituto para el Estudio del Sionismo, y fue mentor de Ahmed Huber y conocido de Otto Ernst Remer. Murió en Egipto el 5 de marzo de 1965, a los 63 años; sus restos volvieron a Alemania a costa del Gobierno egipcio y en junio de 1965 recibieron sepultura en Schutterwald con un funeral islámico."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien destaca que, acogido en El Cairo, se convirtió al islam y adoptó el nombre de Omar Amin."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La conversión, el nombre y la acogida en Egipto coinciden con lo leído. No consta en los pasajes leídos quién pagaba sus publicaciones en Argentina y Egipto."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La conversión, el nombre y la acogida en Egipto coinciden con lo leído. En cambio, los pasajes consultados no dicen quién pagaba sus publicaciones en Argentina ni en Egipto, ni precisan la fecha exacta de su traslado desde Argentina a Egipto."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -174489,12 +175498,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Martin Bormann",
       "url": "https://es.wikipedia.org/wiki/Martin_Bormann",
-      "consultado": "2026-11-02"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "USHMM, Holocaust Encyclopedia: Martin Bormann",
       "url": "https://encyclopedia.ushmm.org/content/en/article/martin-bormann",
       "consultado": "2026-12-04"
+     },
+     {
+      "titulo": "Wikipedia (en): Martin Bormann",
+      "url": "https://en.wikipedia.org/wiki/Martin_Bormann",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Ratlines (World War II)",
+      "url": "https://en.wikipedia.org/wiki/Ratlines_(World_War_II)",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -174511,24 +175530,133 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Dirigente nazi (Wegeleben, 1900 – Berlín, 1945). Miembro de un Freikorps, gerente de una finca y preso cerca de un año por el asesinato de Walter Kadow, con Rudolf Höss."
+     "titulo": "Quién fue: de Wegeleben a la militancia nazi",
+     "cuando": "1900 – 1933",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Martin Ludwig Bormann nació el 17 de junio de 1900 en Wegeleben, en el entonces Reino de Prusia, hijo de Theodor Bormann, empleado de correos, y de Antonie Bernhardine Mennong. La familia era luterana y su padre murió cuando él tenía tres años. En junio de 1918 se alistó como artillero en el 55.º Regimiento de Artillería de Campaña; no llegó a combatir y fue desmovilizado en febrero de 1919. Trabajó en un molino de piensos y llegó a gerente de una gran hacienda en Mecklemburgo, donde se afilió a una asociación de terratenientes antisemita y, en 1922, a los Freikorps de Gerhard Roßbach como jefe de sección y tesorero."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 17 de marzo de 1924 fue condenado a un año de prisión como cómplice de su amigo Rudolf Höss —después comandante de Auschwitz— en el asesinato del maestro Walther Kadow, al que los perpetradores creían delator del saboteador Albert Leo Schlageter. Salió en febrero de 1925, pasó por el Frontbann y en 1927 ingresó en el NSDAP con el número 60.508. En 1928 se trasladó a Múnich y trabajó en la oficina de seguros de las SA; en 1930 creó el Hilfskasse der NSDAP, un fondo de auxilio administrado por él cuyos pagos decidía a discreción. El fondo fue también fuente de financiación del partido y en 1932 recaudaba tres millones de marcos al año. Entre 1928 y 1930 fundó además el Cuerpo Automovilístico Nacionalsocialista."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "En el partido desde 1927 y en las SS desde 1937; llevó el seguro del partido, fue jefe de personal de Hess y, tras el vuelo de este en 1941, dirigió la cancillería del partido. Secretario de Hitler, controlaba el acceso y la información. Murió al intentar huir de Berlín en mayo de 1945; sus restos, hallados en 1972, se confirmaron por ADN en 1998 según la versión oficial de la ficha."
+     "titulo": "A la sombra de Hess y de Hitler",
+     "cuando": "1933 – 1941",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la toma del poder nazi en enero de 1933 abandonó la administración del fondo y el 1 de julio de 1933 fue nombrado jefe de personal de la oficina de Rudolf Hess, el adjunto del Führer; fue además secretario personal de Hess hasta mayo de 1941. El 10 de octubre de 1933 Hitler lo nombró Reichsleiter y en noviembre fue elegido diputado del Reichstag. Desde junio de 1934 formaba parte del círculo íntimo de Hitler y lo acompañaba a todas partes con informes y resúmenes de asuntos y peticiones."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1935 se encargó de las reformas del Berghof, la residencia de Hitler en Obersalzberg, y fue comprando fincas colindantes hasta reunir unos diez kilómetros cuadrados; dirigió la construcción de la Kehlsteinhaus o «Nido del Águila», regalo por el 50.º cumpleaños de Hitler en 1939. Como secretario personal controlaba el flujo de información y el acceso al Führer: revisaba expedientes y decidía nombramientos, organizó el congreso de Núremberg de 1938 y acompañó a Hitler a Austria y a los Sudetes. Hitler le entregó el control de sus finanzas personales. Bormann creó el Fondo Adolf Hitler para la Economía Alemana, que recaudaba dinero de los industriales; parte se repartía entre dirigentes del partido, pero la mayor parte quedaba para uso personal de Hitler. Se afilió a las SS el 1 de enero de 1937 y en 1938 Heinrich Himmler le concedió el número 555 como antiguo combatiente."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El 10 de mayo de 1941 Hess voló en solitario al Reino Unido para negociar la paz; fue arrestado. Hitler abolió el puesto de adjunto del Führer el 12 de mayo de 1941 y asignó sus funciones a Bormann con el título de jefe de la Parteikanzlei (Cancillería del Partido). Desde entonces era responsable de todos los nombramientos del partido y solo respondía ante Hitler; por decreto del 29 de mayo de 1941 sustituyó también a Hess en el Consejo de Ministros para la Defensa del Reich, de seis miembros, con rango de ministro sin cartera. Sus allegados lo llamaban la «Eminencia parda»."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, dio luz verde en 1944 a una fuga de capitales a Buenos Aires, y según Paul Manning escapó a Argentina disfrazado de jesuita, con ayuda de Müller y cientos de empresas tapadera."
+     "titulo": "El poder y el exterminio",
+     "cuando": "1941 – 1944",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 12 de abril de 1943 Hitler lo nombró oficialmente su secretario personal, aunque de hecho ya controlaba todos los asuntos internos; ese año se creó el Comité de los Tres (Hans Lammers, Wilhelm Keitel y Bormann) para centralizar la economía de guerra. Se reunió once veces entre enero y agosto y fracasó frente a la resistencia de Goebbels, Göring y Speer. Bormann fue uno de los principales defensores de las medidas más duras contra los judíos, los pueblos conquistados y los prisioneros. Firmó el decreto del 31 de mayo de 1941 que extendía las leyes de Núremberg a los territorios anexionados del Este; el del 9 de octubre de 1942, que mandaba resolver la «cuestión judía» ya no por emigración sino por la «fuerza implacable en los campos especiales del Este», y el del 1 de julio de 1943, que dio a Adolf Eichmann poderes absolutos sobre los judíos, bajo la Gestapo. El historiador Richard J. Evans estima que el régimen exterminó entre 5,5 y 6 millones de judíos, dos tercios de la población judía europea."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Frente a los eslavos, Bormann se opuso a introducir el derecho penal alemán en el Este y logró un código separado con ley marcial para polacos y judíos; el edicto del 4 de diciembre de 1941 permitía castigos físicos y pena de muerte hasta por delitos leves. Apoyó la línea dura de Erich Koch en Ucrania y, tras visitar granjas colectivas de Vínnitsa, advirtió a Alfred Rosenberg de que poblaciones eslavas sanas y fértiles podían ser un peligro; escribió que los eslavos debían trabajar para Alemania y que, en lo que no hicieran falta, podían morir. Compartió con Himmler la responsabilidad del Volkssturm, milicia creada el 18 de octubre de 1944 con hombres de 16 a 60 años; unos 175.000 murieron en el frente oriental sin influir en el avance soviético."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Fue también uno de los principales impulsores de la campaña contra las iglesias cristianas. Decretó que ningún clérigo entrara en el partido y que los clérigos con cargos del partido fueran expulsados; fracasó en cerrar las facultades de Teología, pero limitó a dos horas semanales la enseñanza religiosa y logró retirar los crucifijos de las aulas. A Albert Speer le dijo que no se reservara terrenos para iglesias en la remodelación de Berlín. En 1941 el obispo católico de Münster, Clemens August von Galen, protestó públicamente contra la persecución y contra el programa T4 de eutanasia no voluntaria; Bormann y otros pidieron ahorcarlo, pero Hitler y Goebbels lo descartaron por miedo a que se convirtiera en mártir."
+      }
+     ]
+    },
+    {
+     "titulo": "Seguir el dinero: cuentas, oro y valijas hacia Argentina",
+     "cuando": "1943 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En mayo de 1943 el funcionario de las SS Walter Schellenberg pactó en secreto con los militares argentinos que los nazis no fueran arrestados en el país y se estableció un sistema de intercambio de valijas diplomáticas entre ambos regímenes. El golpe nacionalista de junio de ese año abrió el camino a Juan Perón."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El artículo inglés sobre las ratlines recoge que las riquezas obtenidas del saqueo de víctimas del Holocausto se depositaron en una cuenta del Reichsbank a nombre falso de «Max Heiliger»; hacia 1944 sumaban millones de marcos y a ellas se añadían envíos a la Cancillería del Reich vinculada a Bormann. El mismo artículo atribuye al oficial de las SS Otto Skorzeny haber facilitado la transferencia internacional de esos fondos, que supuestamente se depositaron a nombre de la futura esposa de Perón, Eva. Según The New York Times, el Departamento de Estado de EE. UU. informó en 1945 de que las fortunas personales de dirigentes nazis llegaron a Buenos Aires por valija diplomática; menciona más de 20 millones de dólares de Hermann Göring y un submarino cargado de botín."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el 10 de agosto de 1944, en el hotel Maison Rouge de Estrasburgo, Bormann dio luz verde a una fuga de capitales que habría llevado más de 6.000 millones de dólares a Buenos Aires. La misma lectura añade que Otto Skorzeny viajó entre España y Argentina para recuperar oro del que se habría apropiado Eva Perón."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Tras la rendición alemana del 8 de mayo de 1945, el capitán del submarino U-530 se entregó a la Armada argentina en Mar del Plata el 10 de julio sin poder explicar una travesía de dos meses ni la falta de documentación habitual; el U-977 hizo lo propio en Buenos Aires a mediados de agosto con la esperanza de encontrar refugio."
+      }
+     ]
+    },
+    {
+     "titulo": "El final en el búnker",
+     "cuando": "enero – mayo de 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 16 de enero de 1945 Hitler trasladó su cuartel general al Führerbunker de Berlín, adonde lo acompañó Bormann con su secretaria Else Krüger y otros, y allí permanecieron hasta el final. La batalla de Berlín empezó el 16 de abril; el 19 el Ejército Rojo comenzaba a rodear la ciudad. En la madrugada del 29 de abril de 1945 Bormann, Wilhelm Burgdorf, Goebbels y Hans Krebs firmaron como testigos el testamento y última voluntad de Hitler, que lo llamó «mi más fiel camarada del Partido» y lo nombró albacea. Esa noche Hitler se casó con Eva Braun en una ceremonia civil a la que asistió Bormann. Al día siguiente ambos se suicidaron."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Según los últimos deseos de Hitler, Bormann fue nombrado ministro del Partido, lo que confirmaba su posición al frente de la organización; Karl Dönitz fue designado presidente del Reich y Goebbels jefe de Gobierno y canciller. Hitler no nombró sucesor al título de Führer. Goebbels y su mujer Magda se suicidaron el 1 de mayo, y el 2 de mayo el general Helmuth Weidling rindió Berlín al general soviético Vasili Chuikov."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Hacia las 23:00 del 1 de mayo de 1945 Bormann salió del búnker con el médico de las SS Ludwig Stumpfegger, el jefe de las Juventudes Hitlerianas Artur Axmann y el piloto Hans Baur, uno de los grupos que intentaban romper el cerco. Llevaba una copia del testamento. Fueron por el túnel del metro hasta la estación de Friedrichstraße y salieron a la superficie. Varios miembros del partido intentaron cruzar el río Spree junto al puente Weidendammer, protegidos por un tanque Tigre; el vehículo fue alcanzado y Bormann y Stumpfegger cayeron al suelo. Tras un tercer intento cruzaron y Bormann, Stumpfegger y Axmann caminaron junto a la vía hacia la estación Lehrter. Axmann se separó, topó con una patrulla soviética y, al volver, dijo haber visto dos cuerpos en un puente; no tuvo tiempo de comprobar cómo habían muerto. Como los soviéticos no encontraron el cuerpo, su paradero quedó en duda muchos años."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una versión del final afirma que Bormann regresó al búnker con Hitler el 16 de enero de 1945 y que en el testamento del 29 de abril Hitler expulsó a Himmler, nombró sucesor a Bormann, presidente del Reich a Dönitz y canciller a Goebbels, que poco después se suicidó con su familia."
+      }
+     ]
+    },
+    {
+     "titulo": "La huida, los rumores y las redes nazis",
+     "cuando": "1945 – 1975",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Ante la falta de pruebas de su muerte, el Tribunal Militar Internacional lo juzgó en ausencia desde el 20 de noviembre de 1945, como permitía el artículo 12 de su estatuto. Se le acusó de conspirar para una guerra de agresión, de crímenes de guerra y de crímenes contra la humanidad. Su defensor, Friedrich Bergold, no logró que se le absolviera por estar ya muerto ni rebatir las acusaciones; Bormann fue condenado en 1946 a morir en la horca por crímenes de guerra y contra la humanidad, absuelto del cargo de conspiración. Durante años se lo vio en Argentina, España y otros lugares; su chófer Jakob Glas aseguró haberlo visto en Múnich en julio de 1946. El gobierno de Alemania Occidental ofreció en 1964 una recompensa de 100.000 marcos alemanes; en 1971 declaró terminada la búsqueda, aunque en noviembre de 1972 se llegó a asegurar que había sido localizado en Argentina. Reinhard Gehlen afirmó en sus memorias que Bormann fue espía soviético y que escapó a Moscú, y Simon Wiesenthal creía que vivía en Sudamérica."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Las llamadas ratlines fueron sistemas de rutas de escape de nazis y colaboradores desde 1945. Las dos principales iban de Alemania a España y de allí a Argentina, o de Alemania a Roma, Génova y Sudamérica; las impulsaron eclesiásticos como el obispo austriaco Alois Hudal y el sacerdote croata Krunoslav Draganović y algunas oficinas del Comité Internacional de la Cruz Roja. Según el artículo, los nazis pagaron a funcionarios argentinos desde alrededor de 1943 para que protegieran a sus agentes, lo que ayudó al ascenso de Perón, cuyo régimen montó además rutas por Escandinavia y Suiza. Se calcula que hasta 9.000 criminales de guerra nazis y colaboradores huyeron a Argentina (hasta 5.000), Brasil (hasta 2.000) y Chile (hasta 1.000). Desde 1945 Estados Unidos utilizó esas rutas para sacar de Austria a posibles activos de la Guerra Fría, entre ellos el jefe de la Gestapo Klaus Barbie. Adolf Eichmann llegó a Argentina en 1950 y Josef Mengele en 1949. Otto Skorzeny escapó en 1948 de un campo de internamiento, se refugió en España, viajó numerosas veces a Argentina como guardaespaldas de Eva Perón y murió en España en 1975."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El mismo artículo añade que el régimen de Perón colaboró con la red de Draganović y aportó al menos un millón de francos suizos a otras rutas por Escandinavia y Suiza, y que Perón dijo después que había ayudado a tantos dirigentes nazis como pudo como reacción a los juicios de Núremberg, que consideraba una vergüenza. En mayo de 2025, United Press International informó de que los archivos publicados indicaban que los nazis podrían haber sobornado al gobierno de Perón con 200 millones de dólares en oro, parte supuestamente entregada en submarino y luego a Eva Perón, con dinero manejado por «banqueros» alemanes entre los que se citaba a Rodolfo Freude."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Bormann no murió en Berlín: habría escapado a Argentina disfrazado de sacerdote jesuita, ayudado por Heinrich Müller, jefe de la Gestapo, y habría contado con 750 empresas tapadera repartidas por el mundo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma corriente afirma que Otto Skorzeny trabajó para el Reich, Mussolini, la CIA y el Mossad y que, junto a Bormann, habría trabajado por un cuarto Reich con el oro nazi, la operación «Vuelo del Águila» y una red que habría dado forma a una internacional fascista conectada con las potencias occidentales."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La identificación por ADN descarta la huida personal. La fuga de capitales es una cuestión distinta y no se ha comprobado en lo leído.\n\nPendiente: los informes aliados sobre capitales alemanes en Argentina."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La identificación por ADN de los restos hallados en Berlín descarta que Bormann huyera personalmente. La fuga de capitales es otra cuestión: en lo leído hoy no consta que se celebrara la reunión de Estrasburgo del 10 de agosto de 1944, ni que salieran más de 6.000 millones de dólares hacia Buenos Aires, ni que Bormann dirigiera después una red de 750 empresas o un cuarto Reich. Las fuentes recogen indicios y acusaciones sobre cuentas y oro nazi en Argentina, pero no permiten darlos por probados. Queda pendiente el examen de los informes aliados sobre capitales alemanes en Argentina."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -178791,17 +179919,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Otto_Abetz",
-      "consultado": "2026-11-04"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Otto Abetz",
       "url": "https://es.wikipedia.org/wiki/Otto_Abetz",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Otto Abetz",
       "url": "https://en.wikipedia.org/wiki/Otto_Abetz",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -178815,24 +179943,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Diplomático y funcionario nazi alemán (Schwetzingen, 26-3-1903 – 5-5-1958), hijo de un administrador de fincas; fue profesor de arte y animó encuentros juveniles franco-alemanes antes de la guerra."
+     "titulo": "Quién fue: de profesor de arte a la propaganda franco-alemana",
+     "cuando": "1903 – 1934",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Otto Friedrich Abetz nació en Schwetzingen el 26 de marzo de 1903, hijo de un administrador de fincas que murió cuando él tenía trece años. Se graduó en Karlsruhe, donde llegó a ser profesor de arte en una escuela de niñas; la Wikipedia en español añade que estudió en el Liceo Clásico y en la Academia de Bellas Artes de Karlsruhe, que fue profesor de dibujo e historia del arte y que en 1927 dirigió las Asociaciones de Juventudes de Karlsruhe.\n\nApoyó al partido nazi en 1931, aunque su afiliación formal llegó en 1937, el mismo año en que pidió ingresar en el servicio exterior alemán; la Wikipedia en español sitúa su entrada en la diplomacia en 1935. En su juventud fundó con Jean Luchaire un grupo cultural franco-alemán para jóvenes, el congreso de Sohlberg, que reunía a jóvenes de todas las profesiones, clases y tendencias y se convocaba en la Selva Negra, estaciones de esquí, hogueras y albergues; de ahí nació el Círculo de Sohlberg, refundado en 1934 como Comité France-Allemagne, con Pierre Drieu la Rochelle y Jacques Benoist-Mechin entre sus miembros. Se casó en 1932 con Susanne de Bruyker, secretaria francesa de Luchaire. Entre 1934 y 1939 publicó con Fritz Bran la revista Cahiers franco-allemands, destinada a difundir la ideología nazi en los medios intelectuales franceses, y asesoró a Baldur von Schirach en asuntos de Francia."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Apoyó al partido nazi desde 1931, se afilió en 1937 y representó a Alemania en París desde 1938; fue expulsado de Francia en 1939 tras acusaciones de sobornar a periodistas. Embajador en la Francia ocupada de 1940 a 1944, negoció con Vichy y tuvo un papel importante en la persecución y deportación de judíos. Detenido en octubre de 1945, un tribunal francés lo condenó a 20 años; salió en abril de 1954 y murió en un accidente en la autopista."
+     "titulo": "París antes de la guerra: propaganda y expulsión",
+     "cuando": "1935 – 1939",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1938 representó a Alemania en París. En 1938 asistió a la Conferencia de Múnich, donde se ocupó de informar y distraer a periodistas franceses, y en 1939 se afilió a la logia masónica «Goethe». Fue expulsado de Francia en junio de 1939 tras las acusaciones de haber sobornado a dos directores de periódicos franceses para que escribieran artículos progermanos; el escándalo fue mayor porque la mujer del ministro de Exteriores Georges Bonnet era amiga íntima de los dos directores, y la prensa francesa especuló con que Bonnet hubiera recibido sobornos de Abetz, aunque nunca apareció prueba firme. La Wikipedia en español relaciona la expulsión con la declaración de guerra de Francia a Alemania. Trabajó también en la puesta en marcha de una política de colaboración con su amigo, el periodista Jean Luchaire."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Guillermo Mas Arellano, Abetz dijo en octubre de 1945 que Hitler no había muerto."
+     "titulo": "Embajador en la Francia ocupada",
+     "cuando": "1940 – 1942",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la caída de Varsovia estuvo en el séquito de Hitler y le sirvió de traductor. Volvió a Francia en junio de 1940, tras la ocupación alemana, y Ribbentrop lo destinó a la embajada de París. En noviembre de 1940, a los 37 años, fue nombrado embajador en la embajada alemana de París, cargo que ocupó hasta julio de 1944; fue también responsable de los quintacolumnistas franceses a través de la unidad especial de Ribbentrop en el servicio exterior. Aconsejaba a la administración militar alemana y se encargaba de los asuntos con el Gobierno de Vichy; en mayo de 1941 negoció los Protocolos de París para ampliar el acceso alemán a instalaciones militares francesas.\n\nSu objetivo principal era conseguir la colaboración completa de los franceses mediante negociaciones con Pierre Laval y el almirante Darlan; con el tiempo su función abarcó la sociedad, las artes, la industria, la educación y sobre todo la propaganda. Consiguió que Pierre Drieu la Rochelle dirigiera La Nouvelle Revue française. Además de la embajada, adquirió el castillo de Chantilly; Louis-Ferdinand Céline lo llamó en broma «rey Otto I». Como representante del Gobierno alemán, con rango de SS-Standartenführer, creó el Instituto Alemán que dirigía Karl Epting: treinta mil personas se inscribieron en sus cursos de alemán y por sus conciertos pasaron músicos como Herbert von Karajan y la Filarmónica de Berlín. La Wikipedia en español dice que lo eligió el propio Hitler y que favoreció las actitudes de colaboracionismo de los franceses; la inglesa considera sus creencias antisemitas un factor clave en esa elección. Tras la ocupación de toda Francia el 11 de noviembre de 1942, Ribbentrop lo llamó en noviembre; Abetz supuso después que lo consideraba demasiado francófilo."
+      }
+     ]
+    },
+    {
+     "titulo": "El expolio artístico y la deportación de los judíos",
+     "cuando": "1940 – 1944",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la directiva de Hitler del 30 de junio de 1940, Ribbentrop encargó a Abetz el saqueo de todos los objetos de arte, públicos, privados y sobre todo de propiedad judía. Abetz comunicó a la Wehrmacht que la embajada estaba «encargada de la incautación de obras de arte francesas... y del inventario y la incautación de las obras de propietarios judíos». El 17 de septiembre de 1940 Hitler permitió participar al Einsatzstab Rosenberg, que lo desplazó; el Gobierno de Pétain protestó a finales de octubre, cuando ya se acumulaba tanto material en el Louvre que se decidió buscar más espacio.\n\nPropuso deportar a los judíos apátridas a la zona no ocupada de Francia y después a los campos de exterminio del Este. Tuvo un papel destacado en las deportaciones, dirigidas tanto a los refugiados judíos extranjeros como a los judíos nacidos en Francia, sobre todo tras la ocupación de la zona sur. El 2 de julio de 1942, en un telegrama, abogó por deportar a 40.000 judíos de Francia a Auschwitz, con medidas integrales en las zonas ocupada y no ocupada. La Wikipedia en español destaca su papel en la organización de las deportaciones desde Francia hacia los campos de exterminio y su relación con el campo de internamiento de Drancy."
+      }
+     ]
+    },
+    {
+     "titulo": "Caída, juicio y muerte",
+     "cuando": "1944 – 1958",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Abetz dejó Francia en septiembre de 1944 con la retirada de los ejércitos alemanes. Las autoridades aliadas lo detuvieron en la Selva Negra en octubre de 1945. Al anunciarse su detención, el diario France Soir le atribuyó haber dicho que Adolf Hitler «ciertamente no está muerto» y que «volvería». Un tribunal francés lo condenó a 20 años de prisión por crímenes contra la humanidad; la Wikipedia en español precisa que fue el Tribunal Militar de París el que lo condenó en julio de 1949 a 20 años de trabajos forzados por crímenes de guerra, y la introducción del artículo inglés afirma que fue juzgado en los juicios de Núremberg y condenado por crímenes de guerra y contra la humanidad. Salió de la prisión de Loos el 17 de abril de 1954. Murió el 5 de mayo de 1958 en la autopista Colonia-Ruhr, cerca de Langenfeld, al incendiarse su coche en un accidente; su mujer murió también. Según el artículo, falló la dirección y la causa última del accidente no se pudo determinar del todo; el coche le había sido regalado poco antes por un francés."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta como declaración de Abetz, en octubre de 1945, que Hitler no había muerto."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El artículo recoge que, al anunciar su detención, el diario «France Soir» le atribuyó que Hitler «ciertamente no está muerto» y que volvería: consta la declaración publicada, no que fuera cierta. El mismo artículo dice en la introducción que fue juzgado en Núremberg y más abajo que lo condenó un tribunal francés; la versión oficial dice tribunal militar francés."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que Abetz participara en el expolio artístico y en la deportación de los judíos está documentado en las dos Wikipedias. La declaración sobre Hitler consta solo como atribución periodística: el diario France Soir se la atribuyó al anunciar su detención y el artículo no verifica que fuera cierta.\n\nLas fuentes no coinciden en el tribunal: la introducción del artículo inglés dice que lo juzgaron los tribunales de Núremberg y más abajo que lo condenó un tribunal francés; la Wikipedia en español y la versión oficial hablan del Tribunal Militar de París en 1949. La española vincula la expulsión de 1939 a la declaración de guerra y la inglesa la fecha en junio de 1939. Tampoco coinciden del todo las fechas de afiliación al partido (1931 según la española; apoyo en 1931 y alta formal en 1937 según la inglesa) ni la entrada en el servicio diplomático (1935 según la española)."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -181647,30 +182818,82 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Per Jacobsson",
       "url": "https://en.wikipedia.org/wiki/Per_Jacobsson",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Per Jacobsson",
+      "url": "https://es.wikipedia.org/wiki/Per_Jacobsson",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Banco de Pagos Internacionales",
+      "url": "https://es.wikipedia.org/wiki/Banco_de_Pagos_Internacionales",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Per Jacobsson Foundation: Mr. Per Jacobsson's Biography",
+      "url": "https://www.perjacobsson.org/bio.htm",
+      "consultado": "2026-12-20"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Economista sueco (Tanum, 1894 – 1963), hijo de un veterinario; estudió Derecho y Economía en Upsala, influido por Wicksell."
+     "titulo": "Tanum, Upsala y los primeros empleos (1894–1920)",
+     "cuando": "1894 – 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Per Jacobsson nació el 5 de febrero de 1894 en Tanum (Bohuslän, Suecia), hijo de Carl Julius Jacobsson, veterinario, y de Emma Kristina Jacobsson, de soltera Melander. La familia se trasladó a Västerås, donde estudió en la escuela secundaria Rudbeckianska. De 1912 a 1919 pasó por la Universidad de Upsala: empezó con economía, estadística y sociología, luego se orientó al Derecho y obtuvo dos títulos en 1917 y 1919. Recibió la influencia de Knut Wicksell y, en sus años de estudiante, trató a Gustav Cassel, David Davidson y Eli Heckscher. Tuvo empleos muy variados: investigador de una comisión sobre la economía sueca de posguerra, ayudante en un tribunal de apelación, empleado del Ministerio de Hacienda, profesor auxiliar en la Escuela de Montes y articulista."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una interpretación lo cuenta entre los primeros defensores del federalismo europeo."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "En 1920 entró en la secretaría de la Sociedad de Naciones por recomendación de Cassel, a petición de Marcus Wallenberg padre. Primer economista jefe del Banco de Pagos Internacionales (1931-1956) y director gerente del Fondo Monetario Internacional desde 1956 hasta su muerte."
+     "titulo": "La Sociedad de Naciones y el regreso a Suecia (1920–1931)",
+     "cuando": "1920 – 1931",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En abril de 1920 entró como funcionario internacional en la Secretaría de la Sociedad de Naciones, en el órgano económico-financiero que pocos años después se conocería como Organización Económica y Financiera. Trabajó para su Comité Financiero y llegó a ser su secretario. Según la Wikipedia inglesa, Marcus Wallenberg padre pidió a Gustav Cassel que recomendara a un sueco para la Secretaría, y Cassel propuso a Jacobsson.\n\nEl comité asistía a países y ciudades en dificultades económicas de posguerra, con alta inflación. Su método era visitar la capital, estudiar la situación y redactar un informe con recomendaciones: recortes del gasto, subida de ingresos y creación o refuerzo de un banco central independiente; además se organizaban préstamos para cubrir los déficits mientras se aplicaban las medidas presupuestarias. El artículo lo considera un antecedente de los estudios por país y del préstamo condicionado del FMI. Jacobsson participó en el proceso de la Ciudad Libre de Danzig (1921) y de Austria y Hungría (desde 1922); a estos dos últimos se les prestaron 90 millones de libras, que se devolvieron en 1926 y cuyos presupuestos se equilibraron en 1927.\n\nEn la Sociedad de Naciones trabajó también en datos comparables del gasto armamentístico de los países, publicado como suplemento de The Economist en octubre de 1929; siguió como experto externo en el informe para la Conferencia Mundial de Desarme que se reunió por primera vez en febrero de 1932. Después de dejar la Secretaría regresó a Suecia: de enero de 1929 a julio de 1930 trabajó en la Comisión Sueca de Defensa Económica y de julio de 1930 a septiembre de 1931 fue asesor económico de la empresa industrial Kreuger and Toll."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra lo presenta como fundador de la red de tecnócratas que circula entre el Banco de Pagos, el Fondo y los bancos centrales, y temprano defensor del federalismo europeo."
+     "titulo": "El Banco de Pagos Internacionales (1931–1956)",
+     "cuando": "septiembre de 1931 – octubre de 1956",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1931, tras su paso por Kreuger and Toll, pasó al Banco de Pagos Internacionales (BPI), con sede en Basilea. La ficha oficial lo hace asesor económico del banco desde septiembre de 1931 hasta octubre de 1956; la Wikipedia inglesa lo llama su primer economista jefe desde 1931 hasta 1956, y la biografía de la Fundación Per Jacobsson dice que en 1931 se puso al frente de su Departamento Monetario y Económico. El BPI se había creado en 1930 y era una entidad propiedad de los bancos centrales, conocida como «el banco de los bancos centrales», que no rendía cuentas a ningún gobierno.\n\nJacobsson desempeñó un papel clave en la identidad institucional del BPI. Escribió sus informes anuales, que se convirtieron en lectura obligada en los medios bancarios centrales y económicos internacionales. La fundación añade que fue miembro de la Comisión Bancaria Irlandesa, cuyo informe llevó a la creación del Banco Central de Irlanda; que hizo investigaciones especiales sobre Austria, Francia, Alemania, Italia, los Países Bajos y el área de la libra esterlina; y que en 1952 impulsó la creación del Centro de Basilea para la Investigación Económica y Financiera."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura lo tiene por el creador de una red de técnicos que va del BPI al Fondo Monetario Internacional y a los bancos centrales."
+      }
+     ]
+    },
+    {
+     "titulo": "Director gerente del Fondo Monetario Internacional (1956–1963)",
+     "cuando": "1956 – 5 de mayo de 1963",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1956 fue nombrado director gerente del Fondo Monetario Internacional (FMI). La ficha y la Wikipedia en español datan su acceso en noviembre de 1956 (el 21 de noviembre, según la versión española); la inglesa y la Fundación Per Jacobsson dicen que asumió el cargo en diciembre. Lo dirigió hasta su muerte. La Fundación destaca que bajo su mandato el Fondo aumentó mucho su actividad financiera y su autoridad e influencia, y le atribuye un papel destacado en la convertibilidad de las principales monedas europeas y en el aumento de los recursos del Fondo.\n\nSe había casado en 1921 con Violet Nye, empleada de la Sociedad de Naciones, y tuvieron tres hijas. Murió en Londres el 5 de mayo de 1963 y fue enterrado en la sección sueca del cementerio de Brookwood. En 1964 se creó la Fundación Per Jacobsson para honrar su memoria; patrocina conferencias, muchas en las reuniones anuales del FMI y del Banco Mundial."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Su trayectoria por tres organismos consta, y la recomendación ligada a los Wallenberg. En lo leído no aparece su federalismo.\n\nPendiente: sus escritos sobre Europa."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Su paso por la Sociedad de Naciones, el BPI y el FMI está documentado, igual que la recomendación de Cassel ligada a Marcus Wallenberg y el peso de sus informes anuales. En cambio, ninguno de los textos leídos hoy menciona que defendiera el federalismo europeo ni que se propusiera crear una red de tecnócratas; son lecturas que no quedan confirmadas. Tampoco consta en lo leído cuál era su patrimonio personal. Queda una discrepancia de fecha: noviembre o diciembre de 1956 para su llegada al FMI."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -195872,9 +197095,100 @@ window.CRONO = {
       "titulo": "Armstrong y otros (1999): mortalidad por infecciosas en EE. UU. en el siglo XX, JAMA",
       "url": "https://pubmed.ncbi.nlm.nih.gov/9892452/",
       "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Wikipedia (en): Epidemiological transition",
+      "url": "https://en.wikipedia.org/wiki/Epidemiological_transition",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Thomas McKeown (physician)",
+      "url": "https://en.wikipedia.org/wiki/Thomas_McKeown_(physician)",
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "Antes del siglo XX: agua, alcantarillado y nutrición",
+     "cuando": "siglo XIX – 1930",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La teoría de la transición epidemiológica, que describe el paso de unas causas de muerte a otras, recuerda que en Europa Occidental y Norteamérica la mortalidad se redujo a la mitad durante el siglo XIX gracias a los sistemas de alcantarillado cerrados y al agua limpia de las compañías públicas, con especial beneficio para los niños y para las mujeres adolescentes y en edad reproductiva. La mejor alimentación, fruto de una producción de alimentos más estable, permitió resistir mejor las infecciones. Entre los avances médicos, el artículo sitúa el inicio de la vacunación en los primeros años del siglo XIX y el descubrimiento de la penicilina a mediados del XX, que condujeron respectivamente a una caída amplia y drástica de la mortalidad por enfermedades antes graves como la viruela y la sepsis."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El caso de la tuberculosis es el ejemplo que más usó Thomas McKeown. Su mortalidad bajó de 365 por 100.000 habitantes en 1861 a 33,1 por 100.000 cuando se introdujeron la estreptomicina, primer antibiótico eficaz, en 1947, y la vacuna BCG en 1954: un 91 % menos. En 2014 estaba por debajo de 0,2 por 100.000. La estreptomicina evitó el 51 % de las muertes por tuberculosis entre 1948 y 1971, pero en conjunto los antibióticos y la vacunación solo explican un 3,2 % de la reducción de la mortalidad tuberculosa desde el siglo XIX, según la fuente."
+      }
+     ]
+    },
+    {
+     "titulo": "La mortalidad del siglo XX: de 797 a 36",
+     "cuando": "1900 – 1980",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Estados Unidos la mortalidad por enfermedades infecciosas pasó de 797 muertes por 100.000 habitantes en 1900 a 36 en 1980. La versión oficial de la ficha subraya que buena parte de esa caída ocurrió antes de las vacunas y de los antibióticos. El artículo sobre McKeown recoge que ya en 1955 inmunólogos estadounidenses habían mostrado que la mortalidad por varias infecciosas había descendido tanto desde 1900 que la reducción atribuible a las vacunas era marginal y la debida a los antibióticos no se podía demostrar; McKeown encontró resultados parecidos para Inglaterra y Gales: cuando llegaron los tratamientos, la mortalidad por esas enfermedades ya era muy baja."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que, antes de que las vacunas se generalizaran en el siglo XX, la mortalidad y la incidencia de las enfermedades infecciosas ya habían caído entre un 91 % y un 98 %, y remite para ello a informes oficiales de Estados Unidos, Reino Unido y Alemania y a un informe del Instituto de Salud Carlos III. La misma lectura afirma que después subieron de forma exponencial las enfermedades crónicas y las llamadas autoinmunes."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis de McKeown: la nutrición antes que la medicina",
+     "cuando": "1955 – 1988",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Thomas McKeown (1912–1988), médico, epidemiólogo e historiador de la medicina británico, nació en Portadown (Irlanda del Norte), estudió fisiología en la Universidad de Columbia Británica, se doctoró en McGill y en Oxford, se graduó en medicina en Londres en 1942 y fue profesor de medicina social en Birmingham de 1945 a 1977. Fue consultor de la Organización Mundial de la Salud, de la Josiah Macy Foundation, del Commonwealth Fund y de la Fundación Rockefeller. A lo largo de más de treinta años, entre 1955 y poco antes de morir, sostuvo que el crecimiento de la población desde finales del siglo XVIII se debió sobre todo a la mejora de la economía y de la alimentación, más que a la higiene, la sanidad pública o la medicina. Lo expuso en varios libros, como The Modern Rise of Population (1976) y The Role of Medicine (1976); es la llamada «tesis de McKeown»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "McKeown cuestionó la eficacia de las medidas de salud pública, incluidas las reformas sanitarias, la vacunación y la cuarentena, y sostuvo que las medidas curativas tuvieron poco que ver con el descenso de la mortalidad hasta bien entrado el siglo XX. Otros investigadores matizaron su tesis. El economista Angus Deaton le reconoce como fundador de la medicina social y considera que sus planteamientos, actualizados, siguen siendo útiles, pero advierte de que centrarse solo en la comida no explica del todo la caída de la mortalidad infantil y deja de lado el control directo de las enfermedades. El artículo recoge que muchos historiadores consideran que la nutrición fue indispensable pero no suficiente y que, desde finales del siglo XIX, también fueron importantes mejores viviendas, agua potable, alcantarillado, vacunación y educación sanitaria. McKeown aceptó en su último libro, de 1988, ese papel de la salud pública en el siglo XX. Otros críticos más duros han llegado a decir que su tesis está «ampliamente desacreditada», mientras sus defensores la reivindican."
+      }
+     ]
+    },
+    {
+     "titulo": "La transición epidemiológica: Omran y sus revisiones",
+     "cuando": "1971 – 2004",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1971 Abdel Omran formuló la teoría de la transición epidemiológica, que describe cambios en fecundidad, esperanza de vida, mortalidad y causas principales de muerte. Distingue tres fases: la de pestilencias y hambre, con mortalidad alta y fluctuante y esperanza de vida de 20 a 40 años; la de pandemias en retirada, con mortalidad que baja, esperanza de vida que sube de 30 a 50 años y crecimiento de población sostenido; y la de enfermedades degenerativas y provocadas por el hombre, con mortalidad baja y estable y predominio de enfermedades cardiovasculares, cáncer, violencia, accidentes y abuso de sustancias; la esperanza de vida supera los 50 años. Barrett y otros añadieron en 1998 dos fases: una de caída de la mortalidad cardiovascular, envejecimiento y enfermedades emergentes, y otra de búsqueda de calidad de vida con desigualdades persistentes."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El artículo señala que la mejora de la nutrición y de los sistemas sanitarios, las vacunas y los antibióticos hicieron caer la mortalidad, y que el descenso de la mortalidad sin el de la fecundidad produce el envejecimiento de la población. Añade que la transición no es homogénea: Preston construyó en 1976 el primer modelo estadístico amplio con tablas de vida de 43 poblaciones; McMichael y otros subrayan en 2004 que cada país la vive a su ritmo y que algunos retrocedieron por el VIH o por la crisis soviética; Murray y López (1996) y Salomon y Murray (2002) matizan las causas. En conjunto, la literatura reciente confirma que la caída de la mortalidad total es general y que fue acompañada de un aumento de las enfermedades no transmisibles, pero que el patrón depende del país y no hay una teoría única."
+      }
+     ]
+    },
+    {
+     "titulo": "McKinlay y los CDC: cuánto explicó la medicina",
+     "cuando": "1977 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1977 McKinlay y McKinlay estimaron que las medidas médicas explicaron solo una parte pequeña del descenso de la mortalidad: alrededor del 3,5 % en las cinco enfermedades con un efecto visible. Aceptaban que las vacunas son útiles para contener una enfermedad cuando ya es poco frecuente. La versión oficial de la ficha añade que los CDC atribuyen el control de las enfermedades a la mejora del saneamiento y de la higiene, a los antibióticos y a la vacunación infantil universal."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El artículo sobre la transición epidemiológica atribuye a la vacunación iniciada en el siglo XIX y a la penicilina del XX una reducción drástica de la mortalidad por viruela y sepsis, y sitúa la higiene y la nutrición entre los determinantes socioeconómicos, no médicos, de la caída en Occidente. El artículo sobre McKeown recuerda que un estudio neerlandés vio un efecto pequeño de la penicilina en la mortalidad total, aunque aceleró la caída de muertes por ciertas infecciones bacterianas."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas no permiten comprobar las cifras del 91 % al 98 % para la mortalidad y, por separado, para la incidencia de las infecciosas antes de la vacunación masiva, ni los informes de Estados Unidos, Reino Unido, Alemania y el Instituto de Salud Carlos III que se citan como respaldo. Tampoco ofrecen datos sobre un aumento exponencial posterior de las enfermedades crónicas y autoinmunes. Sí está documentado que buena parte de la caída de la mortalidad infecciosa precedió a vacunas y antibióticos y que la medicina curativa explica poco; no lo está que las vacunas fueran inútiles: las fuentes las consideran útiles para contener enfermedades ya poco frecuentes y les atribuyen, con la penicilina, un papel en la caída de la mortalidad por viruela y sepsis. La tesis de McKeown sigue discutida: se le critica haber minimizado la higiene y la sanidad pública, y su énfasis en la nutrición no excluye, según Deaton, el control directo de las enfermedades. Cuánto pesó cada factor depende del país y del periodo."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -202435,12 +203749,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Perpetual motion",
       "url": "https://en.wikipedia.org/wiki/Perpetual_motion",
-      "consultado": "2026-11-12"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Zero-point energy",
       "url": "https://en.wikipedia.org/wiki/Zero-point_energy",
-      "consultado": "2026-11-12"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "RationalWiki: Thomas E. Bearden (resume sus tesis)",
@@ -202473,6 +203787,65 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "El movimiento perpetuo: de la Edad Media a las máquinas «sobreunitarias»",
+     "cuando": "Edad Media – siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El movimiento perpetuo es el de los cuerpos que siguen moviéndose indefinidamente en un sistema sin perturbaciones. Una máquina de movimiento perpetuo es una máquina hipotética que hace trabajo sin fuente externa de energía; la historia de estos diseños se remonta a la Edad Media. Durante milenios no estuvo claro si eran posibles hasta que las teorías modernas de la termodinámica mostraron que no lo son. Los proponentes actuales suelen llamarlos «over unity» (sobreunidad)."
+      }
+     ]
+    },
+    {
+     "titulo": "Por qué la física lo considera imposible",
+     "cuando": "siglo XIX – 1915",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La física sostiene que una máquina así violaría la primera ley de la termodinámica (conservación de la energía), la segunda, o ambas. Las leyes se aplican a sistemas de cualquier tamaño: una máquina que toma energía de una fuente finita no puede funcionar para siempre, porque la fuente se agota. Las máquinas de primera especie producen trabajo sin aporte de energía; las de segunda convierten espontáneamente calor en trabajo; las de tercera pretenden eliminar por completo la fricción, lo que se considera imposible. El artículo añade que la eficiencia de los motores reales es siempre menor que la de Carnot y que ninguna máquina alcanza el cien por cien.\n\nEl teorema de Noether, demostrado en 1915, liga la conservación de la energía a la invariancia temporal de las leyes físicas; las observaciones astronómicas indican que esas leyes se han mantenido estables durante miles de millones de años. La termodinámica está tan bien establecida que los físicos descartan en bloque las propuestas de movimiento perpetuo. Incluso los ingenios que aprovechan diferencias de presión o de temperatura solo lo parecen: tienen una fuente de energía y se agotan."
+      }
+     ]
+    },
+    {
+     "titulo": "Patentes, dinero y sospechas",
+     "cuando": "siglos XIX – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Oficina de Patentes y Marcas de Estados Unidos (USPTO) niega las patentes de máquinas de movimiento perpetuo que no vengan acompañadas de un modelo que funcione. La Oficina británica considera que los procesos o artículos que operan de manera claramente contraria a leyes físicas bien establecidas, como las máquinas de movimiento perpetuo, carecen de aplicación industrial. La clasificación europea de patentes tiene una clase propia para los supuestos «perpetua mobilia». El artículo advierte de que una patente concedida no demuestra que el invento funcione.\n\nAñade que, pese a estar despreciadas como pseudociencia, estas máquinas son objeto de teorías conspirativas que dicen que empresas o gobiernos las ocultan porque perderían el control económico de una fuente de energía barata."
+      }
+     ]
+    },
+    {
+     "titulo": "La energía del vacío y la propuesta de eludir el segundo principio",
+     "cuando": "siglo XX – siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La mecánica cuántica incluye en muchas formulaciones una energía de fondo que llena el espacio vacío: la energía del punto cero o energía del vacío, que se usa para explicar efectos como las partículas virtuales y el efecto Casimir. La comunidad científica considera pseudociencia la pretensión de aprovechar esa energía para obtener trabajo útil: los inventores han propuesto varios métodos, ninguno se ha hallado viable, ninguna afirmación de extracción ha sido validada y no hay pruebas de que pueda usarse en violación de la conservación de la energía. Las mediciones de los dispositivos que dicen extraerla no muestran extracción alguna.\n\nLa ficha atribuye a Tom Bearden la idea de que Heaviside y Lorentz recortaron las ecuaciones de Maxwell para ocultar esa energía, y señala que otros, como Martin Gardner, criticaron sus afirmaciones sobre la energía del vacío."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el segundo principio podría eludirse si todos los sistemas fueran abiertos y estuvieran lejos del equilibrio; según esta versión, unas descargas bruscas en condensadores y bobinas sacarían energía del punto cero. Para que funcionara haría falta una energía no herciana, longitudinal, capaz de atravesar la materia como hacen los neutrinos; y los términos de energía del vacío de las ecuaciones se habrían recortado a raíz de Lorentz."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma corriente reconoce la influencia de Tom Bearden y de un artículo suyo de siete páginas sobre sistemas que eludirían el segundo principio."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna de las fuentes leídas hoy describe un aparato concreto que haya producido más energía de la que recibe ni una medición independiente que lo confirme; los artículos de Wikipedia consultados no mencionan a Bearden, a Heaviside ni a Lorentz en relación con esta propuesta, y no se ha leído hoy la fuente que la ficha cita sobre Bearden. El artículo sobre la energía del punto cero recoge propuestas teóricas de extracción de energía de un solo baño térmico sin contradecir expresamente las leyes de la termodinámica, pero no presenta ningún dispositivo validado."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
