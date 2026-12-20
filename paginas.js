@@ -37,7 +37,7 @@
     ["#/relato-espana", "España", "Su historia contada de corrido, época a época."],
     ["#/relatos", "Relatos", "La historia general de corrido, de la Antigüedad a hoy."]
   ];
-  document.head.insertAdjacentHTML("beforeend", `<style>.pie-proyecto { max-width: 820px; margin: 0 auto; padding: 0 18px 60px; font-size: 13px; line-height: 1.6; color: var(--tenue); } .pie-proyecto a { color: var(--acento); }</style>`);
+  document.head.insertAdjacentHTML("beforeend", `<style>.pie-proyecto { max-width: 820px; margin: 0 auto; padding: 0 18px 60px; font-size: 13px; line-height: 1.6; color: var(--tenue); } .pie-proyecto a { color: var(--acento); } .saludo { margin: 0; width: 100%; padding: 8px 18px 2px; text-align: center; font: italic 19px var(--f-lectura); color: var(--tinta); }</style>`);
   const escena = document.getElementById("escena");
   if (escena) escena.insertAdjacentHTML("beforeend", `<nav class="puertas" aria-label="Más secciones">${PUERTAS.map(([h, t, d]) =>
     `<a class="puerta" href="${h}"><b>${t}</b><span>${d}</span></a>`).join("")}</nav>
@@ -47,6 +47,12 @@
       <p><strong>Derechos de autor.</strong> Las obras, vídeos y textos citados pertenecen a sus autores y editores. Aquí se resumen con palabras propias y se citan fragmentos breves con su referencia; no sustituyen a la obra original. Los textos tomados o adaptados de Wikipedia se comparten bajo la licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Si tienes derechos sobre algún contenido y quieres que se corrija o se retire, se atenderá.</p>
     </footer>`);
 
+  // Saludo del día encima del eje (20-12-2026): la fecha es la del dispositivo, cambia sola.
+  const sw = document.getElementById("sw");
+  if (sw) {
+    const hoy = new Date().toLocaleDateString("es-ES", { weekday: "long", day: "numeric", month: "long", year: "numeric" }).replace(",", "");
+    sw.insertAdjacentHTML("afterend", `<p class="saludo">Bienvenido. Hoy es ${esc(hoy)}.</p>`);
+  }
   // Cuántas fichas recogen algo de cada autor: se cuenta al pintar, sobre los datos compilados.
   const cuantas = id => (D.fichas || []).filter(f => (f.segun || []).some(s => s.autor === id)).length;
   const a = id => { const x = (D.autores || []).find(y => y.id === id), n = cuantas(id);
