@@ -36351,48 +36351,6 @@ window.CRONO = {
    "vista": "politica"
   },
   {
-   "id": "conquistas-de-alejandro-magno",
-   "tipo": "hecho",
-   "titulo": "Las conquistas de Alejandro Magno",
-   "carril": "politica-economia",
-   "naturaleza": "conflictos-belicos",
-   "temas": [],
-   "fecha": {
-    "desde": -335,
-    "texto": "336-323 a. C.",
-    "fuente": "oficial",
-    "hasta": -322
-   },
-   "resumen": "El rey de Macedonia dedicó casi todo su reinado a una campaña por Asia y Egipto, y a los treinta años dominaba desde el mar Jónico hasta el noroeste de la India.",
-   "segun": [],
-   "oficial": {
-    "resumen": "El rey de Macedonia dedicó casi todo su reinado a una campaña por Asia y Egipto, y a los treinta años dominaba desde el mar Jónico hasta el noroeste de la India.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia (es): Alejandro Magno",
-      "url": "https://es.wikipedia.org/wiki/Alejandro_Magno",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Encyclopaedia Britannica (resumen): Las conquistas de Alejandro Magno",
-      "url": "https://www.eb.com/summary/Alexander-the-Great",
-      "consultado": "2026-12-20"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "imperio-aquemenida",
-     "nota": "Relacionado."
-    }
-   ],
-   "estado": "aprobado",
-   "solo_oficial": true,
-   "nueva": true,
-   "vista": "politica"
-  },
-  {
    "id": "consejo-de-las-americas-1963",
    "tipo": "hecho",
    "titulo": "Council of the Americas (1963)",
@@ -56866,48 +56824,6 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
-  },
-  {
-   "id": "galileo-galilei-ciencia",
-   "tipo": "hecho",
-   "titulo": "Galileo y la nueva astronomía",
-   "carril": "ciencia-saber",
-   "naturaleza": "ciencia",
-   "temas": [],
-   "fecha": {
-    "desde": 1609,
-    "texto": "1609-1642",
-    "fuente": "oficial",
-    "hasta": 1642
-   },
-   "resumen": "Galileo mejoró el telescopio, hizo observaciones decisivas y apoyó la revolución de Copérnico.",
-   "segun": [],
-   "oficial": {
-    "resumen": "Galileo mejoró el telescopio, hizo observaciones decisivas y apoyó la revolución de Copérnico.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia (es): Galileo Galilei",
-      "url": "https://es.wikipedia.org/wiki/Galileo_Galilei",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Stanford Encyclopedia of Philosophy: Galileo y la nueva astronomía",
-      "url": "https://plato.stanford.edu/entries/galileo/",
-      "consultado": "2026-12-20"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "heliocentrismo",
-     "nota": "Relacionado."
-    }
-   ],
-   "estado": "aprobado",
-   "solo_oficial": true,
-   "nueva": true,
-   "vista": "ciencia"
   },
   {
    "id": "garduna",
@@ -78451,43 +78367,6 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
-   "id": "luis-xiv-rey-sol",
-   "tipo": "hecho",
-   "titulo": "El reinado del Rey Sol",
-   "carril": "politica-economia",
-   "naturaleza": "gobiernos",
-   "temas": [],
-   "fecha": {
-    "desde": 1643,
-    "texto": "1643-1715",
-    "fuente": "oficial",
-    "hasta": 1715
-   },
-   "resumen": "Luis XIV reinó 72 años, símbolo del absolutismo en Europa, y gobernó en persona desde 1661.",
-   "segun": [],
-   "oficial": {
-    "resumen": "Luis XIV reinó 72 años, símbolo del absolutismo en Europa, y gobernó en persona desde 1661.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia (es): Luis XIV de Francia",
-      "url": "https://es.wikipedia.org/wiki/Luis_XIV_de_Francia",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Château de Versailles: El reinado del Rey Sol",
-      "url": "https://en.chateauversailles.fr/discover/history/great-characters/louis-xiv",
-      "consultado": "2026-12-20"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [],
-   "estado": "aprobado",
-   "solo_oficial": true,
-   "nueva": true,
-   "vista": "politica"
-  },
-  {
    "id": "lunes-negro-1987",
    "tipo": "hecho",
    "titulo": "El lunes negro de 1987",
@@ -94223,43 +94102,6 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
-   "id": "pedro-el-grande",
-   "tipo": "hecho",
-   "titulo": "Pedro el Grande moderniza Rusia",
-   "carril": "politica-economia",
-   "naturaleza": "gobiernos",
-   "temas": [],
-   "fecha": {
-    "desde": 1682,
-    "texto": "1682-1725",
-    "fuente": "oficial",
-    "hasta": 1725
-   },
-   "resumen": "Pedro I occidentalizó y amplió Rusia hasta convertirla en una de las grandes potencias europeas.",
-   "segun": [],
-   "oficial": {
-    "resumen": "Pedro I occidentalizó y amplió Rusia hasta convertirla en una de las grandes potencias europeas.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia (es): Pedro I de Rusia",
-      "url": "https://es.wikipedia.org/wiki/Pedro_I_de_Rusia",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Encyclopedia.com: Pedro el Grande moderniza Rusia",
-      "url": "https://encyclopedia.com/people/history/russian-soviet-and-cis-history-biographies/peter-i-russia",
-      "consultado": "2026-12-20"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [],
-   "estado": "aprobado",
-   "solo_oficial": true,
-   "nueva": true,
-   "vista": "politica"
-  },
-  {
    "id": "pedro-i-reforma-calendario-1700",
    "tipo": "hecho",
    "titulo": "Pedro I cambia el calendario ruso (1700)",
@@ -98288,43 +98130,6 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
-   "vista": "ciencia"
-  },
-  {
-   "id": "psicoanalisis-freud",
-   "tipo": "hecho",
-   "titulo": "Freud funda el psicoanálisis",
-   "carril": "ciencia-saber",
-   "naturaleza": "ciencia",
-   "temas": [],
-   "fecha": {
-    "desde": 1896,
-    "texto": "hacia 1896",
-    "fuente": "oficial",
-    "aprox": true
-   },
-   "resumen": "Práctica terapéutica y de investigación de la vida psíquica fundada por el neurólogo austríaco Sigmund Freud.",
-   "segun": [],
-   "oficial": {
-    "resumen": "Práctica terapéutica y de investigación de la vida psíquica fundada por el neurólogo austríaco Sigmund Freud.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia (es): Psicoanálisis",
-      "url": "https://es.wikipedia.org/wiki/Psicoan%C3%A1lisis",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Internet Encyclopedia of Philosophy: Freud funda el psicoanálisis",
-      "url": "https://iep.utm.edu/page/freud",
-      "consultado": "2026-12-20"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [],
-   "estado": "aprobado",
-   "solo_oficial": true,
-   "nueva": true,
    "vista": "ciencia"
   },
   {
@@ -127007,6 +126812,11 @@ window.CRONO = {
       "titulo": "Stanford Encyclopedia of Philosophy: Aristotle",
       "url": "https://plato.stanford.edu/entries/aristotle/",
       "consultado": "2026-12-01"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica (resumen): Las conquistas de Alejandro Magno",
+      "url": "https://www.eb.com/summary/Alexander-the-Great",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -127018,6 +126828,10 @@ window.CRONO = {
     {
      "id": "aristoteles-preceptor-de-alejandro-magno",
      "nota": "Sus años de formación."
+    },
+    {
+     "id": "imperio-aquemenida",
+     "nota": "Relacionado."
     }
    ],
    "detalle": [
@@ -127036,6 +126850,9 @@ window.CRONO = {
    "citas": [],
    "estado": "aprobado",
    "solo_oficial": true,
+   "alias": [
+    "conquistas-de-alejandro-magno"
+   ],
    "vista": "politica"
   },
   {
@@ -144295,6 +144112,11 @@ window.CRONO = {
       "titulo": "R. Naylor, «Paolo Sarpi and the first Copernican tidal theory», British Journal for the History of Science (2014)",
       "url": "https://core-prod.cambridgecore.org/core/journals/british-journal-for-the-history-of-science/article/paolo-sarpi-and-the-first-copernican-tidal-theory/FDED9596963A15D9C40A7ACACF069768",
       "consultado": "2026-11-13"
+     },
+     {
+      "titulo": "Stanford Encyclopedia of Philosophy: Galileo y la nueva astronomía",
+      "url": "https://plato.stanford.edu/entries/galileo/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -144307,6 +144129,10 @@ window.CRONO = {
     {
      "id": "isaac-newton",
      "nota": ""
+    },
+    {
+     "id": "heliocentrismo",
+     "nota": "Relacionado."
     }
    ],
    "estado": "aprobado",
@@ -144392,6 +144218,9 @@ window.CRONO = {
       }
      ]
     }
+   ],
+   "alias": [
+    "galileo-galilei-ciencia"
    ],
    "vista": "ciencia"
   },
@@ -163106,6 +162935,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Louis XIV",
       "url": "https://en.wikipedia.org/wiki/Louis_XIV",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Château de Versailles: El reinado del Rey Sol",
+      "url": "https://en.chateauversailles.fr/discover/history/great-characters/louis-xiv",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -163189,6 +163023,9 @@ window.CRONO = {
       }
      ]
     }
+   ],
+   "alias": [
+    "luis-xiv-rey-sol"
    ],
    "vista": "politica"
   },
@@ -171686,6 +171523,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Peter the Great",
       "url": "https://en.wikipedia.org/wiki/Peter_the_Great",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Encyclopedia.com: Pedro el Grande moderniza Rusia",
+      "url": "https://encyclopedia.com/people/history/russian-soviet-and-cis-history-biographies/peter-i-russia",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -171771,6 +171613,9 @@ window.CRONO = {
       }
      ]
     }
+   ],
+   "alias": [
+    "pedro-el-grande"
    ],
    "vista": "politica"
   },
@@ -177473,6 +177318,16 @@ window.CRONO = {
       "titulo": "«Sigmund Freud», Encyclopaedia Britannica",
       "url": "https://www.britannica.com/biography/Sigmund-Freud",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (es): Psicoanálisis",
+      "url": "https://es.wikipedia.org/wiki/Psicoan%C3%A1lisis",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Internet Encyclopedia of Philosophy: Freud funda el psicoanálisis",
+      "url": "https://iep.utm.edu/page/freud",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -177492,6 +177347,9 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "alias": [
+    "psicoanalisis-freud"
+   ],
    "vista": "ciencia"
   },
   {
