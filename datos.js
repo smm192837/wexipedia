@@ -5265,39 +5265,67 @@ window.CRONO = {
       "titulo": "Wikipedia: Maria Schicklgruber",
       "url": "https://es.wikipedia.org/wiki/Maria_Schicklgruber",
       "consultado": "2026-11-25"
+     },
+     {
+      "titulo": "Wikipedia (en): Alois Hitler",
+      "url": "https://en.wikipedia.org/wiki/Alois_Hitler",
+      "consultado": "2026-12-20"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Cómo surgió",
-     "nivel": "hecho",
-     "texto": "Alois Hitler (nacido Alois Schicklgruber; Zwettl, Imperio austriaco, 6 de junio de 1837 - Leonding, Imperio austrohúngaro, 3 de enero de 1903) fue un funcionario de aduanas austríaco, padre de Adolf Hitler. Nacido hijo de una campesina soltera de 42 años, Maria Anna Schicklgruber, cuyo familia había vivido en la zona por generaciones. Después de bautizado en Döllersheim, el espacio para el nombre del padre en el certificado de bautismo se dejó en blanco y el sacerdote escribió «Ilegítimo»."
+     "titulo": "Un hijo sin padre",
+     "cuando": "1837 – 1855",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Alois nació el 7 de junio de 1837, hijo de Maria Schicklgruber, campesina soltera de 42 años; en el bautismo se dejó en blanco el nombre del padre. Ella se casó con Johann Georg Hiedler cuando el niño tenía cinco años y murió cuando tenía nueve. Alois pasó a la granja del hermano de este, Johann Nepomuk, y a los trece se fue a Viena de aprendiz de zapatero."
+      }
+     ]
     },
     {
-     "titulo": "Carrera",
-     "nivel": "hecho",
-     "texto": "En 1855, a los 18 años, Alois se unió a los guardias fronterizos del Ministerio de Hacienda austríaco en la administración pública. Cinco años después alcanzó el rango de Finanzwach Oberaufseher (Suboficial). En 1864, tras entrenamiento especial y algunos exámenes, había avanzado notablemente y estaba sirviendo en Linz. Más tarde se convirtió en inspector de aduanas en Braunau am Inn en 1875. Aun así no podía ascender más en su carrera funcionarial ya que carecía de los grados escolares y académicos exigidos."
+     "titulo": "Funcionario y cambio de apellido",
+     "cuando": "1855 – 1876",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1855 entró en el cuerpo de aduanas y fue ascendiendo. En 1876, ante el párroco de Döllersheim y con tres parientes de testigos, declaró hijo suyo a su padrastro, ya muerto, y el apellido quedó escrito «Hitler»."
+      }
+     ]
     },
     {
-     "titulo": "Cambio de apellido",
-     "nivel": "hecho",
-     "texto": "Como joven funcionario de aduanas, utilizó su apellido de nacimiento Schicklgruber, pero a mediados de 1876, a los 39 años y bien establecido en su carrera, pidió permiso para usar el de su padrastro. Se presentó ante un párroco en Döllersheim y afirmó que su padre era Johann Georg Hiedler, quien se había casado con su madre y ahora quería legitimar su apellido paterno. Tres familiares aparecieron con él en calidad de testigos, uno de ellos fue Johann Nepomuk Hüttler, el hijo legal. El sacerdote accedió a modificar los registros, las autoridades civiles procesaron automáticamente la decisión de la Iglesia, y Alois Schicklgruber tenía un nuevo apellido: «Alois Hitler»."
+     "titulo": "Las pesquisas",
+     "cuando": "1920 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En los años veinte circularon rumores sobre un origen judío, entre ellos que Maria había servido en casa de un barón Rothschild en Viena. Las SS investigaron en 1931 y no hallaron antepasados judíos. Tras la guerra, Hans Frank, antiguo abogado de Hitler, sostuvo que ella había cocinado en Graz para una familia Frankenberger y que el padre pudo ser el hijo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores dan por dato histórico no refutado que la abuela trabajó en casa de los Rothschild y que Hitler descendería de ese linaje."
+      }
+     ]
     },
     {
-     "titulo": "Padre biológico",
-     "nivel": "tesis",
-     "texto": "Los historiadores han analizado a tres candidatos como el padre biológico de Alois: Johann Georg Hiedler, Johann Nepomuk Hüttler y Leopold Frankenberger. En este último caso, Hitler descendería de una supuesta familia judía. La mayoría de los historiadores, sin embargo, están convencidos de que el padre de Alois fue Johann Georg Hiedler, quien era su padrastro y después de su muerte cedió legalmente su apellido."
+     "titulo": "Los historiadores",
+     "cuando": "desde 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Kershaw y Hamann descartan la historia de Frankenberger, sin documentos que la apoyen. Se han propuesto como padre a Hiedler, a su hermano Nepomuk y al propio Frankenberger; Maser se inclina por Nepomuk. Un artículo de Leonard Sax discutió en 2019 que no hubiera judíos en Graz, y Richard J. Evans respondió que eso no prueba nada sobre quién fue el padre."
+      }
+     ]
     },
     {
-     "titulo": "Matrimonios e hijos",
-     "nivel": "hecho",
-     "texto": "El 7 de enero de 1885 contrajo matrimonio con su sobrina o sobrina segunda (dependiendo de a quién se considere su padre legítimo) Klara Pölzl, con quien tuvo seis hijos, de los cuales solo dos de ellos llegaron a la edad adulta: Adolf y Paula Hitler. Hijos de Alois: Alois Hitler Jr. (1882-1956), Angela Hitler (1883-1949), Gustav Hitler (1885-87), Ida Hitler (1886-88), Otto Hitler (1887-87), Adolf Hitler (1889-1945), Edmund Hitler (1894-1900) y Paula Hitler (1896-1960)."
-    },
-    {
-     "titulo": "Retiro y muerte",
-     "nivel": "hecho",
-     "texto": "En febrero de 1895, Alois compró una parcela de 3,6 hectáreas en Hafeld, cerca de Lambach, aproximadamente a 30 millas (48 km) al suroeste de Linz. Se mudó con su familia a la granja y se retiró el 25 de junio de ese mismo año, a los 58 años, tras 40 años en el servicio de aduanas. Encontró difícil la agricultura, perdió dinero y se redujo el valor de la propiedad. En la mañana del 3 de enero de 1903, Alois se dirigió a la Gasthaus Wiesinger como usualmente lo hacía para beber su copa matutina de vino. Allí sufrió un colapso, fue llevado a la habitación adyacente y allí falleció probablemente de un derrame pleural, a los 65 años."
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La identidad del padre de Alois sigue sin saberse. Del empleo en casa de los Rothschild solo consta que fue un rumor; no hay prueba de él."
+      }
+     ]
     }
    ],
    "conexiones": [
@@ -20307,9 +20335,59 @@ window.CRONO = {
       "titulo": "IEC: La historiografia del romanticisme",
       "url": "https://publicacions.iec.cat/repository/pdf/00000372\\00000031.pdf",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (en): Próspero de Bofarull y Mascaró",
+      "url": "https://en.wikipedia.org/wiki/Próspero_de_Bofarull_y_Mascaró",
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "Formación",
+     "cuando": "1777 – 1814",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Próspero de Bofarull nació en Reus en 1777, estudió Derecho en Cervera y Huesca y fue liberal moderado."
+      }
+     ]
+    },
+    {
+     "titulo": "Al frente del Archivo",
+     "cuando": "1814 – 1849",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1814 dirigió el Archivo de la Corona de Aragón, hasta 1840 y de nuevo de 1844 a 1849. Reorganizó un archivo que llevaba mucho tiempo casi abandonado."
+      }
+     ]
+    },
+    {
+     "titulo": "El libro",
+     "cuando": "1836",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1836, no en 1838, publicó «Los condes de Barcelona vindicados», junto con una cronología y genealogía de los reyes de España como soberanos de su marca. Abrieron la investigación seria sobre los soberanos catalanes y aportaron muchos datos desconocidos; con los años algunos estudiosos los han visto incompletos y con errores cronológicos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que probablemente parte de la historia de los reyes de España se escribió en Barcelona sobre documentos imperiales manipulados."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las deficiencias señaladas en la obra no son lo mismo que una manipulación de documentos: en lo leído no consta ninguna prueba de esto último."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -72893,17 +72971,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Howard Vyse",
       "url": "https://en.wikipedia.org/wiki/Howard_Vyse",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Diary of Merer",
       "url": "https://en.wikipedia.org/wiki/Diary_of_Merer",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Khufu",
       "url": "https://en.wikipedia.org/wiki/Khufu",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Great Pyramid of Giza",
+      "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -72914,6 +72997,51 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "A golpe de pólvora",
+     "cuando": "1835 – 1837",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Howard Vyse, militar británico, llegó a Egipto en 1835 y en 1837 exploró Guiza con el ingeniero John Perring, usando pólvora. Sobre la cámara del rey había una cámara de descarga conocida desde 1765; Vyse sospechó que había más y abrió paso a otras cuatro. El italiano Caviglia le disputó la idea del hallazgo."
+      }
+     ]
+    },
+    {
+     "titulo": "Las pintadas",
+     "cuando": "1837",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En aquellas cámaras, hasta entonces inaccesibles, había en pintura roja líneas, señales y nombres de cuadrillas de obreros que incluyen el del faraón, como «Amigos de Keops», y variantes como Jnum-Keops. Sirvieron para identificar a Keops con el Suphis de Manetón y situar la pirámide en la IV dinastía. En las cámaras hay además pintadas de los siglos XIX y XX."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores ponen como ejemplo de trampa que los egiptólogos habrían tomado por prueba una pintada de alguien que entró en la pirámide y que además la escribió mal."
+      }
+     ]
+    },
+    {
+     "titulo": "Los papiros de Merer",
+     "cuando": "2013",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En Wadi al-Jarf, junto al mar Rojo, una misión francesa halló el diario de un capataz llamado Merer, de los años finales del reinado de Keops. Anota el transporte en barco de caliza de Tura a Guiza y nombra la pirámide «Horizonte de Keops»."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La atribución ya no descansa solo en las pintadas. La tesis de la falsificación no concreta qué pintada ni qué falta de escritura, y los artículos leídos hoy no recogen esa acusación."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -75654,12 +75782,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Young Italy",
       "url": "https://en.wikipedia.org/wiki/Young_Italy",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (it): Giovine Italia",
       "url": "https://it.wikipedia.org/wiki/Giovine_Italia",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (it): Giovine Europa",
@@ -75695,29 +75823,61 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Cómo surgió",
-     "nivel": "hecho",
-     "texto": "Mazzini, exiliado tras ser procesado en Piamonte por pertenecer a la Carbonería, escribió en junio de 1831 al rey Carlos Alberto pidiéndole que unificara Italia. Sin respuesta, fundó la Giovine Italia en Marsella en julio de 1831.\n\nSacaba lecciones del fracaso carbonario: programas contradictorios, falta de coordinación y confianza en príncipes o en la ayuda francesa. Buscaba una república italiana unida mediante la insurrección popular. Sus miembros usaban apodos medievales y prestaban juramento."
+     "titulo": "Después de los carbonarios",
+     "cuando": "1830 – 1831",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Mazzini, procesado en Piamonte por pertenecer a la Carbonería, eligió el exilio y llegó a Marsiglia, donde trató con el grupo de Filippo Buonarroti y con los sansimonianos. Concluyó que las sectas carbonarias fracasaban por programas contradictorios y falta de coordinación. En junio de 1831 pidió al rey Carlos Alberto que unificara Italia; al no lograrlo, fundó en julio la Joven Italia."
+      }
+     ]
     },
     {
-     "titulo": "Auge y fracasos",
-     "nivel": "hecho",
-     "texto": "Reunió unos 60.000 miembros hacia 1833. El complot de ese año en Saboya y Piamonte se descubrió antes de empezar y hubo detenciones y ejecuciones, entre las víctimas Jacopo Ruffini. En febrero de 1834 fracasó la expedición de Saboya y el movimiento desapareció unos años; reapareció en Inglaterra en 1838. Mazzini lo disolvió en 1848 para crear otras organizaciones.\n\nGaribaldi se unió hacia 1833 y tuvo que huir condenado a muerte."
+     "titulo": "Juramento e insurrecciones",
+     "cuando": "1831 – 1834",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Quería una república italiana unida mediante el levantamiento popular. Los miembros usaban apodos medievales y juraban; hacia 1833 eran unos 60.000. El complot de 1833 en Saboya y Piamonte se descubrió antes de empezar, con detenciones y ejecuciones. En 1834 fracasaron la invasión de Saboya y el levantamiento de Génova; Garibaldi huyó condenado a muerte."
+      }
+     ]
     },
     {
      "titulo": "La red europea",
-     "nivel": "hecho",
-     "texto": "Se integró en la Joven Europa, junto con asociaciones como la Joven Alemania, la Joven Polonia o la Joven Suiza. El pacto de la Joven Europa se firmó en Berna el 15 de abril de 1834, según la versión italiana, y la alemana da el mismo año; la inglesa dice 1835. Esta última cita además a la Joven Bosnia serbobosnia, de comienzos del siglo XX, como inspirada en el modelo."
+     "cuando": "1834 – 1848",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La organización se integró en la Joven Europa, junto a la Joven Alemania, la Joven Polonia, la Joven Suiza y otras. Mazzini fue expulsado de Suiza y se refugió en Inglaterra, donde la Joven Italia reapareció en 1838; en 1841 tuvo una sede en Nueva York. La disolvió en mayo de 1848."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores destacan que el modelo de las células «Joven» se copió en media Europa: Alemania, Suiza, Rusia o Bosnia."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, Mazzini organizó células con el nombre de Joven Italia y el modelo se copió en media Europa, siempre con el apelativo «Joven»; presenta a la «Joven Serbia» del atentado de Sarajevo como uno de sus grupos revolucionarios."
+     "titulo": "La sombra en Bosnia",
+     "cuando": "siglo XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Joven Bosnia, movimiento revolucionario serbio de la Bosnia ocupada a comienzos del siglo XX, se inspiró en aquella red."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta a la «Joven Serbia» del atentado de Sarajevo como uno de los grupos revolucionarios de Mazzini."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La difusión del modelo consta. Sobre Bosnia, lo leído habla de inspiración, no de una rama de la organización de Mazzini, fallecido décadas antes del atentado de 1914."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La inspiración consta, pero no una rama de la organización de Mazzini, que había muerto décadas antes del atentado de 1914. De Rusia no dice nada lo leído."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -81312,15 +81472,25 @@ window.CRONO = {
     },
     {
      "titulo": "Los años de Marx",
-     "cuando": "1830 – 1835",
+     "cuando": "1830 – 1832",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Marx, bautizado luterano en 1824, estudió en casa con su padre hasta 1830, cuando entró en el instituto. El director, Hugo Wyttenbach, amigo de su padre, había contratado a muchos humanistas liberales, lo que irritaba al gobierno conservador local. En 1832 la policía registró la escuela y halló que circulaba literatura liberal; las autoridades la consideraron sediciosa, impusieron cambios y sustituyeron a parte del profesorado. Marx salió en 1835 y se fue a la Universidad de Bonn."
+       "texto": "Marx, bautizado luterano en 1824, estudió en casa con su padre hasta 1830, cuando entró en el instituto. El director, Hugo Wyttenbach, amigo de su padre, había contratado a muchos humanistas liberales, lo que irritaba al gobierno conservador local."
       },
       {
        "nivel": "tesis",
        "texto": "Algunos autores lo presentan como un alumno corriente y llaman al instituto una alta escuela jesuita."
+      }
+     ]
+    },
+    {
+     "titulo": "El registro policial",
+     "cuando": "1832 – 1835",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1832 la policía registró la escuela y halló que circulaba literatura liberal; las autoridades la consideraron sediciosa, impusieron cambios y sustituyeron a parte del profesorado. Marx salió en 1835 y se fue a la Universidad de Bonn."
       }
      ]
     },
@@ -97889,6 +98059,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Monarquía de Julio",
       "url": "https://es.wikipedia.org/wiki/Monarqu%C3%ADa_de_Julio",
       "consultado": "2026-11-24"
+     },
+     {
+      "titulo": "Wikipedia (en): Auguste Comte",
+      "url": "https://en.wikipedia.org/wiki/Auguste_Comte",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -97904,6 +98079,55 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Comte antes del «Curso»",
+     "cuando": "1798 – 1826",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Auguste Comte nació en Montpellier el 19 de enero de 1798, entró en la Escuela Politécnica de París y rompió con el catolicismo y la monarquía de su familia. Desde 1817 fue secretario de Saint-Simon, que lo marcó mucho, hasta que rompieron en 1824. Quería remediar con una doctrina social basada en la ciencia el desorden que dejó la Revolución. En 1826 fue internado por una crisis mental."
+      }
+     ]
+    },
+    {
+     "titulo": "La filosofía positiva",
+     "cuando": "1830 – 1844",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1830 y 1842 publicó el «Curso de filosofía positiva»: los primeros tomos trataban de las ciencias ya existentes y los últimos anunciaban una ciencia de la sociedad. Su ley de los tres estados dice que el pensamiento pasa de lo teológico a lo metafísico y de ahí a lo positivo, basado en la observación y la razón."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores lo ven como la culminación de un camino que viene de Descartes, Hume y Kant hacia una ciencia en la que todo es materia y azar."
+      }
+     ]
+    },
+    {
+     "titulo": "La religión de la Humanidad",
+     "cuando": "1844 – 1857",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue amigo de John Stuart Mill. Tras enamorarse de Clotilde de Vaux, que murió en 1846, desarrolló una «religión de la Humanidad» sin Dios, con su propio calendario; Mill distinguía un Comte bueno, el del «Curso», y otro malo. Murió en París el 5 de septiembre de 1857."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien opone el positivismo y el materialismo al estudio de la vida en la vida que atribuye a la alquimia y la espagiria, y sostiene que la ciencia moderna sirve al poder y no al conocimiento."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Comte limita el conocimiento a lo observable; en lo leído no aparece que sostuviera que todo es materia y azar. Su religión de la Humanidad muestra además que no dejó fuera lo ritual. La crítica sobre ciencia y poder es una valoración que las fuentes no dirimen."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
