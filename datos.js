@@ -136687,7 +136687,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Bram Stoker",
       "url": "https://es.wikipedia.org/wiki/Bram_Stoker",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Bram Stoker",
+      "url": "https://en.wikipedia.org/wiki/Bram_Stoker",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -136699,6 +136704,71 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Infancia y formación",
+     "cuando": "1847 – 1878",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Abraham Stoker, conocido como Bram, nació el 8 de noviembre de 1847 en Clontarf, cerca de Dublín, tercero de siete hijos de un funcionario del castillo de Dublín y de una madre aficionada a los relatos de fantasmas. Estuvo casi postrado en cama hasta los siete años por una enfermedad no identificada; se recuperó y estudió en el Trinity College de Dublín entre 1864 y 1870, donde destacó en atletismo y en las sociedades de debate. Se graduó en 1870.\n\nTrabajó como funcionario mientras estudiaba. Fue crítico teatral del Dublin Evening Mail desde 1871; en diciembre de 1876 escribió una elogiosa crítica de Hamlet con Henry Irving, que lo invitó a cenar y lo hizo su amigo. En diciembre de 1878 se casó con Florence Balcombe y se mudó a Londres para ser gerente del Lyceum Theatre de Irving."
+      }
+     ]
+    },
+    {
+     "titulo": "El Lyceum y la vida en Londres",
+     "cuando": "1878 – 1897",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el Lyceum fue secretario y gerente de negocios de Irving durante unos 25 años, encargado de pagar al personal, gestionar la taquilla y las giras y atender la prensa. En 1879 nació su único hijo, Irving Noel. Acompañó a Irving en ocho giras por Estados Unidos entre 1883 y 1904; conoció a Walt Whitman, Mark Twain, Arthur Conan Doyle y Theodore Roosevelt, y fue amigo de Hall Caine.\n\nEn 1882 se lanzó al Támesis para rescatar a un hombre que se hundía; el hombre murió. En 1890 se hizo abogado, aunque nunca ejerció. En 1891 fundó con el editor William Heinemann una biblioteca de libros ingleses que fracasó en 1893 y le costó dinero; en 1892 fue miembro fundador de la Sociedad Literaria Irlandesa de Londres. Publicó cuentos y novelas como The Snake's Pass (1891) y los relatos de terror The Dualitists (1887) y The Judge's House (1891)."
+      }
+     ]
+    },
+    {
+     "titulo": "Drácula",
+     "cuando": "1890 – 1897",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Stoker empezó a tomar notas para Drácula en 1890; la más antigua fechada es del 8 de marzo de ese año. Investigó en la biblioteca de Whitby en el verano de 1890 y sobre todo en la London Library, y reunió 124 páginas de notas. En febrero de 1892 tenía un esquema de 27 capítulos. Escribió la mayor parte del manuscrito durante sus vacaciones de verano en Cruden Bay (Escocia) entre 1893 y 1896.\n\nTomó el nombre de Drácula de la Historia de Valaquia y Moldavia de William Wilkinson (1820), porque creía que significaba «diablo». La novela, publicada en 1897, es epistolar: se compone de diarios, cartas, telegramas y recortes de periódico. Las críticas de la época fueron variadas, en general favorables. Sin embargo, el libro no le dio independencia económica: solo empezó a ser rentable con las adaptaciones teatrales y cinematográficas posteriores a su muerte.\n\nEntre las inspiraciones se citan la novela Carmilla de Sheridan Le Fanu, El vampiro de Polidori y los relatos de vampiros del folclore anterior; también hay consenso en que el conde debe rasgos físicos a Henry Irving. La idea de que Vlad III el Empalador fuera el modelo no tiene apoyo en las notas de Stoker, y la de que Ármin Vámbéry le contara historias terribles sobre Drácula está discutida por especialistas como Elizabeth Miller. Inspirada en la novela, Nosferatu (1922) de Murnau fue demandada por la viuda de Stoker, Florence, que ganó el pleito en 1925."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años y muerte",
+     "cuando": "1897 – 1912",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1898 un incendio y varios fracasos hundieron la economía del Lyceum; al año siguiente Irving vendió el alquiler del teatro contra el consejo de Stoker y en 1901 la nueva compañía quebró. Stoker siguió como gerente de Irving hasta la muerte del actor en octubre de 1905. Tras perder su principal ingreso publicó en 1906 sus Recuerdos personales de Henry Irving, que sus contemporáneos creyeron que sería su obra más duradera.\n\nEscribió aún Miss Betty (1898), El misterio del mar (1902), La joya de las siete estrellas (1903), El hombre (1905), Lady Athlyne (1908), La dama del sudario (1909) y La guarida del gusano blanco (1911). Su salud declinó: sufrió una enfermedad renal crónica (nefritis) y en 1906 un derrame que lo dejó unos meses sin trabajar y le afectó a la vista; en 1909 o 1910 sufrió otro colapso. En 1910 sus ingresos por escritura fueron de 166 libras y en 1911 pidió y obtuvo una ayuda de 100 libras del fondo literario real. Murió en su casa de St George's Square, Londres, el 20 de abril de 1912.\n\nEl certificado de defunción atribuyó la muerte a ataxia locomotora, nefritis crónica y agotamiento. Su sobrino nieto Daniel Farson sostuvo que había muerto de sífilis; otros estudiosos lo discuten y varios biógrafos lo consideran probable pero no la causa. Fue incinerado y sus cenizas están en el Crematorio Golders Green de Londres."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria cuenta que Stoker, enfermo y agonizante, aseguró ver a Drácula."
+      }
+     ]
+    },
+    {
+     "titulo": "Legado",
+     "cuando": "1912 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras su muerte Drácula se convirtió en una de las obras más influyentes de la literatura en inglés. Su viuda publicó en 1914 la colección El invitado de Drácula y fue albacea literaria. La novela ha tenido más de 700 adaptaciones; el conde Drácula es uno de los personajes más representados de la era victoriana y a Stoker se le llama «padre de la ficción vampírica»."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La causa de la muerte no está cerrada: el certificado dice ataxia locomotora, nefritis y agotamiento, mientras algunos biógrafos y familiares hablaron de sífilis y otros lo rechazan. En las fuentes leídas no hay constancia de que, al morir, Stoker asegurara ver a Drácula: la afirmación queda como tesis minoritaria. La cifra de años al frente del Lyceum varía entre 25 y 27 según la fuente."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -142088,7 +142158,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Edmond James de Rothschild",
       "url": "https://es.wikipedia.org/wiki/Edmond_James_de_Rothschild",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Edmond James de Rothschild",
+      "url": "https://en.wikipedia.org/wiki/Edmond_James_de_Rothschild",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): First Aliyah",
+      "url": "https://en.wikipedia.org/wiki/First_Aliyah",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -142106,24 +142186,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Hijo menor de James Mayer de Rothschild, fundador de la rama de París (1845-1934). Casado con su prima Adelheid, de la rama de Nápoles."
+     "titulo": "Hijo menor de la rama parisina",
+     "cuando": "1845 – 1882",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Edmond James de Rothschild nació el 19 de agosto de 1845 en Boulogne-Billancourt, hijo menor de James Mayer de Rothschild, fundador de la rama parisina de la casa Rothschild, y de Betty von Rothschild. Sirvió en la Guardia Nacional (Garde Mobile) durante la guerra franco-prusiana. En 1877 se casó con su prima Adelheid von Rothschild, de la rama de Nápoles, con la que tuvo tres hijos: James, Maurice y Miriam.\n\nNo tomó parte activa en la banca familiar. Fue coleccionista y mecenas: ayudó a fundar instituciones científicas como el Institut Henri Poincaré y la Casa Velázquez de Madrid, y legó al Louvre más de 40 000 grabados, cerca de 3000 dibujos y 500 libros ilustrados. En 1882 redujo sus compras de arte y empezó a comprar tierras en la Palestina otomana."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "No tomó parte activa en la banca: fue coleccionista y mecenas, con grandes donaciones al Louvre. Desde 1882 compró tierras en la Palestina otomana, financió Rishon LeZion y supervisó los asentamientos en cinco viajes. En 1924 creó una sociedad de colonización que adquirió más de 500 km²; se calcula que gastó más de 50 millones de dólares. Acabó apartándose de la política de construir un Estado judío y defendió la industrialización y el respeto a la población árabe."
+     "titulo": "La primera aliá y las colonias agrícolas",
+     "cuando": "1882 – 1900",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1882 financió asentamientos agrícolas judíos en la Palestina otomana. La primera aliá, la ola de inmigración judía a Palestina entre 1881 y 1903, procedió sobre todo de Europa del Este, empujada por los pogromos y las dificultades económicas; los recién llegados fundaron colonias agrícolas (moshavot) como Rishon LeZion y Zikhron Ya'akov. En 1883 el comité que sostenía Zikhron Ya'akov, con dificultades de dinero, le transfirió los activos. Rothschild financió Rishon LeZion y otras colonias y las visitó en viajes a Palestina en 1887, 1893, 1899, 1914 y 1925.\n\nTambién impulsó la industria: bajo la dirección de sus administradores se plantaron viñedos y se abrieron bodegas en Rishon LeZion y Zikhron Ya'akov, y financió en Tantura una fábrica de vidrio para surtir de botellas a las bodegas, gestionada por Meir Dizengoff desde 1892. Aunque apoyaba la colonización judía, se mantuvo al margen del movimiento sionista organizado. En 1895 fue miembro fundador del Comité contra el Antisemitismo, creado tras la acusación falsa contra el capitán Alfred Dreyfus."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, los Rothschild compraban tierras en Palestina desde 1882 y la guerra les vino muy bien; en 1901 los colonos le pidieron que se apartara y él contestó que había creado el Yishuv solo."
+     "titulo": "La empresa de colonización y la guerra",
+     "cuando": "1900 – 1918",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1907 fue cofundador de la sociedad Amigos del Museo Nacional de Historia Natural de Francia y financió excavaciones arqueológicas en Egipto, Siria y Palestina. En febrero de 1914 hizo su cuarto viaje a Palestina."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que los Rothschild compraban tierras en Palestina desde 1882 y que la Primera Guerra Mundial les vino muy bien. La misma lectura cuenta que en 1901 los colonos le pidieron que se apartara del Yishuv y que él respondió que lo había creado él solo y que nadie podía interferir en sus planes."
+      }
+     ]
+    },
+    {
+     "titulo": "La PICA y los últimos años",
+     "cuando": "1924 – 1934",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1924 creó la Asociación Judía de Colonización de Palestina (PICA), que adquirió más de 50 000 hectáreas y puso en marcha empresas. Se calcula que gastó más de 50 millones de dólares en el proyecto de colonias. En mayo de 1925 hizo su quinto y último viaje a Palestina.\n\nApoyó la industrialización y el desarrollo económico, y se distanció de la construcción de un Estado judío que propugnaba la Agencia Judía. Su trato con los árabes no fue homogéneo: en 1931 sugirió a Judah Magnes que había que «someterlos con mano firme», y en una carta de 1934 a la Sociedad de Naciones escribió que la lucha por acabar con el «judío errante» no podía crear a un «árabe errante»."
+      }
+     ]
+    },
+    {
+     "titulo": "Legado y memoria",
+     "cuando": "1934 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Edmond de Rothschild murió el 2 de noviembre de 1934 en su castillo de Boulogne-Billancourt. Su mujer murió al año siguiente. Fue enterrado en el cementerio de Père-Lachaise de París; en abril de 1954 sus restos fueron trasladados a Israel en una fragata militar, con homenaje oficial y salvas, y reposan en Ramat HaNadiv, cerca de Haifa. Se le llamó «padre del Yishuv» y «el benefactor conocido». En 1982 se le dedicó una moneda del Día de la Independencia y entre 1982 y 1986 su rostro apareció en el billete de 500 séqueles. También llevan su nombre la avenida Rothschild de Tel Aviv y el parque Edmond de Rothschild de Boulogne-Billancourt."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las compras desde 1882 constan, y que Edmond se distinguía en esto de otros Rothschild. En lo leído no aparece el episodio de 1901 ni el beneficio con la guerra."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las compras de tierras desde 1882 y su papel en las colonias constan en las fuentes leídas; en cambio, no aparece el episodio de 1901 ni prueba de que la guerra le beneficiara. Las fuentes presentan posturas encontradas sobre el alcance de su sionismo y sobre su trato con los árabes."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -148737,13 +148860,93 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Friedrich Nietzsche",
       "url": "https://es.wikipedia.org/wiki/Friedrich_Nietzsche",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Friedrich Nietzsche",
+      "url": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche",
+      "consultado": "2026-12-20"
      }
     ]
    },
    "citas": [],
    "conexiones": [],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Infancia y formación",
+     "cuando": "1844 – 1869",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Friedrich Wilhelm Nietzsche nació el 15 de octubre de 1844 en Röcken, cerca de Leipzig, hijo de un pastor luterano. Su padre murió en 1849 y la familia se trasladó a Naumburgo. Estudió en la escuela de Pforta (1858–1864), donde recibió una sólida formación en griego, latín y lenguas modernas, y pasó a la Universidad de Bonn para estudiar teología y filología clásica; al poco tiempo abandonó la teología y perdió la fe. Siguió a su maestro Friedrich Ritschl a Leipzig, donde estudió a Schopenhauer y fue amigo de Erwin Rohde. En 1868 conoció a Richard Wagner.\n\nSu salud fue mala desde niño: migrañas, problemas de vista y del estómago le acompañaron toda la vida. En 1868 sufrió un accidente ecuestre que lo obligó a dejar el servicio militar."
+      }
+     ]
+    },
+    {
+     "titulo": "Profesor en Basilea",
+     "cuando": "1869 – 1879",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1869, con 24 años y sin haber completado el doctorado, fue nombrado profesor de filología clásica en la Universidad de Basilea. Al año siguiente sirvió como sanitario en la guerra franco-prusiana y contrajo difteria y disentería. Renunció a la ciudadanía prusiana y vivió el resto de su vida sin nacionalidad.\n\nFrecuentó la casa de Wagner en Tribschen. En 1872 publicó El nacimiento de la tragedia, que sus colegas filólogos recibieron con frialdad y que le valió el ataque de Ulrich von Wilamowitz. Entre 1873 y 1876 publicó las Consideraciones intempestivas, una crítica de la cultura alemana de su tiempo; en 1876 quedó decepcionado del festival de Bayreuth. Con Humano, demasiado humano (1878) se apartó de la filosofía de Wagner y Schopenhauer y de varios amigos. En 1879, por su deteriorada salud, renunció a la cátedra con una pensión."
+      }
+     ]
+    },
+    {
+     "titulo": "Filósofo libre",
+     "cuando": "1879 – 1888",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "De 1879 a 1888 vivió como autor independiente entre Sils Maria, Génova, Rapallo, Turín y Niza, con la pensión de Basilea y ayudas de amigos. Publicó Aurora (1881), La gaya ciencia (1882), Así habló Zaratustra (1883–1885), Más allá del bien y del mal (1886) y La genealogía de la moral (1887). De la cuarta parte de Zaratustra imprimió solo 40 ejemplares para amigos. En 1886 rompió con su editor Ernst Schmeitzner por su antisemitismo y publicó Más allá del bien y del mal a su costa; sus libros se vendían poco y no le daban independencia económica.\n\nEn sus libros criticó la moral y la cultura occidentales: habló de la muerte de Dios y del nihilismo, de la moral de señores frente a la de esclavos, de la voluntad de poder, del eterno retorno y del Übermensch o superhombre. No llegó a publicar el proyecto que anunció como La voluntad de poder; sus notas quedaron en cuadernos póstumos.\n\nEn 1882 conoció a Lou Andreas-Salomé, por quien se interesó; ella rechazó casarse con él y la relación con ella y con Paul Rée se rompió ese año entre acusaciones y las intrigas de su hermana Elisabeth. En 1886 Elisabeth se casó con un antisemita y marchó al Paraguay. En 1887-1888 su salud pareció mejorar y escribió a gran ritmo: en 1888 terminó El caso Wagner, El ocaso de los ídolos, El Anticristo y Ecce Homo. Sus cartas empezaron a mostrar una valoración exagerada de sí mismo."
+      }
+     ]
+    },
+    {
+     "titulo": "El colapso de Turín",
+     "cuando": "1888 – 1889",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 3 de enero de 1889 Nietzsche sufrió un colapso mental en Turín. La policía lo detuvo tras un disturbio en la calle; lo que pasó no se sabe. La versión más repetida cuenta que abrazó a un caballo que estaban azotando y se desplomó. En los días siguientes escribió cartas delirantes a amigos, a Cosima Wagner y a Jacob Burckhardt, que firmó como «Dionisos» y «El Crucificado». Overbeck viajó a Turín, lo trajo a Basilea y su madre lo internó después en una clínica de Jena. Ese mismo enero se publicó El ocaso de los ídolos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que en sus últimos años, los que la historia académica califica de locura, tuvo revelaciones."
+      }
+     ]
+    },
+    {
+     "titulo": "Once años de enfermedad y muerte",
+     "cuando": "1889 – 1900",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En marzo de 1890 su madre lo sacó de la clínica y en mayo lo llevó a su casa de Naumburgo, donde lo cuidó. Mientras tanto Overbeck y Peter Gast ordenaron los papeles inéditos: publicaron una edición privada de Nietzsche contra Wagner y retuvieron El Anticristo y Ecce Homo por su contenido radical. En 1893 Elisabeth volvió de Paraguay tras el suicidio de su marido, tomó el control de la obra de su hermano, apartó a Overbeck y contó con la colaboración de Gast. Tras la muerte de la madre en 1897, Nietzsche pasó a vivir en Weimar, cuidado por Elisabeth, que recibía visitantes y mostraba a su hermano, ya casi incomunicado. Sufrió dos derrames en 1898 y 1899 y murió de neumonía el 25 de agosto de 1900, tras otro derrame; lo enterraron junto a su padre en Röcken.\n\nLa causa de su locura se ha discutido: se dijo que era sífilis terciaria, diagnóstico que muchos han puesto en duda, y se han propuesto un tumor cerebral, una demencia vascular o frontotemporal y otras explicaciones."
+      }
+     ]
+    },
+    {
+     "titulo": "La obra: apropiación nazi y recuperación",
+     "cuando": "1901 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Elisabeth Förster-Nietzsche ordenó y editó los cuadernos póstumos de su hermano y en 1901 publicó La voluntad de poder, un libro que no existía como tal: el consenso de los estudiosos es que no refleja la intención de Nietzsche. Sus ediciones y su militancia ultranacionalista contribuyeron a asociar la obra con el fascismo y el nazismo. En los años treinta el régimen nazi lo usó como inspiración y Alfred Baeumler se convirtió en su principal propagandista; Nietzsche había criticado el antisemitismo y el nacionalismo.\n\nSu fama llegó tarde: las conferencias de Georg Brandes en Copenhague en 1888 empezaron a darlo a conocer y en las décadas siguientes se le leyó desde posiciones muy distintas, del anarquismo a la izquierda. Después de la Segunda Guerra Mundial, traducciones y estudios de Walter Kaufmann y R. J. Hollingdale lo rehabilitaron y su influencia se extendió por la filosofía existencialista, el postestructuralismo y la cultura popular."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La causa del colapso de 1889 no está cerrada: la sífilis se discutió y se propusieron un meningioma, una demencia vascular o frontotemporal y otras explicaciones. Tampoco es unánime qué quiso decir con el eterno retorno. En las fuentes leídas no hay constancia de que sus últimos años fueran revelaciones: la afirmación queda como lectura minoritaria."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -157032,22 +157235,27 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Isidor Straus",
       "url": "https://en.wikipedia.org/wiki/Isidor_Straus",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "PolitiFact: el hundimiento fue un accidente (26-1-2023)",
       "url": "https://www.politifact.com/factchecks/2023/jan/26/instagram-posts/titanic-sinking-was-accident-caused-over-1500-deat/",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Lead Stories: el Titanic y la Reserva Federal (2022)",
       "url": "https://leadstories.com/hoax-alert/2022/05/fact-check-no-evidence-titanic-was-intentionally-sunk-to-create-federal-reserve.html",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Titanic conspiracy theories",
       "url": "https://en.wikipedia.org/wiki/Titanic_conspiracy_theories",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Isidor Straus",
+      "url": "https://es.wikipedia.org/wiki/Isidor_Straus",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -157065,34 +157273,67 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Vida y negocios",
-     "nivel": "hecho",
-     "texto": "Nacido en una familia judía del Palatinado, llegó a Estados Unidos con nueve años y se crio en Georgia; en la Guerra de Secesión trabajó en Inglaterra para los confederados. En Nueva York, la familia pasó de una sección de loza en Macy's a la propiedad compartida de los almacenes con su hermano Nathan. En 1902 figuraba entre los trece consejeros de una sociedad fiduciaria con William Rockefeller y Cornelius Vanderbilt."
+     "titulo": "De Otterberg a Georgia",
+     "cuando": "1845 – 1871",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Isidor Straus nació el 6 de febrero de 1845 en Otterberg, en el Palatinado bávaro, en una familia judía. Era el primero de los cinco hijos de Lazarus Straus y Sara Straus. En 1854 emigró con su familia a Estados Unidos y se establecieron en Columbus y luego en Talbotton (Georgia).\n\nSe preparaba para entrar en la Academia Militar de West Point cuando estalló la guerra de Secesión. En 1861 fue elegido oficial de una unidad confederada, pero no pudo servir por su juventud. En 1863 marchó a Inglaterra para conseguir barcos para el bloqueo y trabajó como ayudante de un agente confederado en Londres y como vendedor de bonos confederados en Londres y Ámsterdam."
+      }
+     ]
     },
     {
-     "titulo": "En el Congreso",
-     "nivel": "hecho",
-     "texto": "Ganó una elección especial en 1894 y sirvió poco más de un año. Defendió rebajar los aranceles y no se presentó a la reelección."
+     "titulo": "Macy's, el Congreso y la sociedad neoyorquina",
+     "cuando": "1871 – 1902",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1871 se casó con Rosalie Ida Blün, con la que tuvo siete hijos, uno de ellos muerto en la infancia. Tras la guerra, la familia se instaló en Nueva York: su padre convenció a Rowland Hussey Macy para que L. Straus & Sons abriera una sección de loza en los sótanos de Macy's. Los Straus hicieron de la loza y la cristalería un departamento próspero. En 1888 Isidor y su hermano Nathan se hicieron socios de Macy's; en 1893 compraron una participación de control en Wechsler & Straus, rebautizada Abraham & Straus, y en 1896 los dos hermanos poseían ya toda R. H. Macy & Co.\n\nComo demócrata representó a Nueva York en la Cámara de Representantes desde el 30 de enero de 1894 hasta el 3 de marzo de 1895. Defendió la rebaja de aranceles, colaboró con William Lyne Wilson en la ley Wilson-Gorman y no se presentó a la reelección. Fue presidente de la Educational Alliance y declinó ser director de Correos, cargo que le ofreció el presidente Grover Cleveland. Cuando la Mutual Alliance Trust Company abrió en Nueva York en 1902, figuraba entre sus trece consejeros junto a William Rockefeller y Cornelius Vanderbilt."
+      }
+     ]
     },
     {
-     "titulo": "La reforma bancaria",
-     "nivel": "hecho",
-     "texto": "El 25 de octubre de 1911 el New York Times publicó una carta suya en defensa de la reforma, en la que discutía que los billetes de la asociación de reserva debían contar como dinero de reserva. Otras noticias de ese mes recogen desacuerdos con partes del proyecto."
+     "titulo": "La reforma bancaria de 1911",
+     "cuando": "1911",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1911 Straus tomó partido en el debate que acabaría creando la Reserva Federal. El 16 de octubre de 1911 el New York Times publicó que Isidor Straus urgía un nuevo plan bancario y respondía a un ataque de J. J. Hill al proyecto de Asociación Nacional de Reserva. El 25 de octubre el periódico publicó una carta suya en la que argumentaba, frente a un editorial, que los billetes de la asociación de reserva debían ser reconocidos como dinero de reserva en todos los bancos y no solo en el suyo, porque sin eso se destruía el propósito de reunir en ella el oro de los bancos. Los artículos de la enciclopedia añaden que su apoyo a la reforma no era incondicional: hacia el 17 de octubre de 1911 la prensa recogió sus desacuerdos con partes del plan, y Straus habló a favor del concepto de un banco central."
+      }
+     ]
     },
     {
-     "titulo": "El final",
-     "nivel": "hecho",
-     "texto": "Había pasado el invierno en Europa. Su mujer, Ida, no quiso subir a un bote sin él y murieron los dos. Su cuerpo se recuperó."
+     "titulo": "El Titanic",
+     "cuando": "1912",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Isidor e Ida pasaron el invierno de 1911-1912 en Europa, sobre todo en el sur de Francia. Pensaban volver en otro barco, pero una huelga del carbón en Inglaterra había dejado muchos barcos inmovilizados y cambiaron la reserva al Titanic. El transatlántico chocó con un iceberg a las 23:40 del 14 de abril de 1912 y se hundió en la madrugada del 15.\n\nCuando estuvo claro que el barco se hundía, Ida se negó a dejar a su marido y a subir a un bote sin él; según el testimonio recogido por el coronel Archibald Gracie, dijo que no se separaría de él y que, como habían vivido, morirían juntos. Le dio su abrigo de piel a su doncella Ellen Bird y la obligó a entrar en el bote. Vieron a la pareja en cubierta del brazo. Murieron los dos con unas 1500 personas más. El cuerpo de Isidor fue recuperado por el buque Mackay-Bennett y sepultado en el cementerio Woodlawn del Bronx; el de Ida no apareció."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Nocera lo cuenta entre los opositores a la Reserva Federal."
+     "titulo": "La conspiración de la Reserva Federal",
+     "cuando": "1912 – hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Circulan versiones del hundimiento como un atentado planeado por banqueros, en particular J. P. Morgan y la familia Rothschild, para eliminar a tres millonarios que se oponían a la Reserva Federal: John Jacob Astor, Benjamin Guggenheim e Isidor Straus. La Reserva Federal se creó en 1913. Las verificaciones de PolitiFact y Lead Stories señalan que no hay prueba de que el hundimiento fuera intencionado y que la investigación del Senado de 1912 no halló ninguna. La enciclopedia recoge que Morgan era dueño de la compañía que controlaba la White Star Line, propietaria del Titanic, y que había intervenido en la creación de la Reserva Federal; también recoge que Straus habló a favor de la banca central y que ni Astor ni Guggenheim se pronunciaron públicamente sobre el tema. PolitiFact calificó la versión de «Pants on Fire»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura conspirativa incluye a Straus entre los tres opositores a la Reserva Federal que murieron en el Titanic."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Lo leído contradice la oposición, aunque su apoyo no era incondicional. No se ha leído la carta original ni la prensa de 1911."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que Straus apoyaba la reforma bancaria está documentado; que se opusiera a la Reserva Federal, no. Su respaldo no era incondicional y no se ha leído la carta original de 1911 ni la prensa de esos días: se conoce por las citas y resúmenes de las verificaciones y de la enciclopedia. Tampoco hay prueba de que el hundimiento fuera provocado."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -180572,17 +180813,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Robert Koch",
       "url": "https://es.wikipedia.org/wiki/Robert_Koch",
-      "consultado": "2026-11-20"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Robert Koch",
       "url": "https://en.wikipedia.org/wiki/Robert_Koch",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (de): Robert Koch",
       "url": "https://de.wikipedia.org/wiki/Robert_Koch",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "NobelPrize.org: Robert Koch, biografía",
@@ -180601,44 +180842,79 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "De médico rural a bacteriólogo",
-     "nivel": "hecho",
-     "texto": "Nació en Clausthal el 11 de diciembre de 1843, hijo de un ingeniero de minas, y se doctoró en medicina en 1866. Fue médico de distrito en Wollstein, donde montó un laboratorio en casa con un microscopio regalo de su mujer. Allí estudió el carbunco: el bacilo ya lo habían visto Pollender, Rayer y Davaine, y Koch trabajó para demostrar que era la causa, lo cultivó y describió sus esporas. Ferdinand Cohn lo publicó en 1876. En 1880 pasó a la Oficina Imperial de Salud, en Berlín."
+     "titulo": "De Clausthal a Wollstein",
+     "cuando": "1843 – 1880",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Robert Koch nació el 11 de diciembre de 1843 en Clausthal, en el Harz, hijo de un ingeniero de minas. Estudió medicina en Gotinga, donde fue alumno de Friedrich Gustav Jakob Henle, y se graduó en 1866. Después de la guerra franco-prusiana trabajó como médico de distrito en Wollstein, en la Prusia polaca, y allí montó un laboratorio en casa con un microscopio que le regaló su mujer.\n\nInvestigó el carbunco. El bacilo ya lo habían descrito antes Aloys Pollender (1849) y Casimir Davaine (1863), pero Koch consiguió cultivar el microorganismo en cultivo puro y describió sus esporas en 1876. Ferdinand Cohn, de la Universidad de Breslavia, le ayudó a publicar el hallazgo. En 1880 fue nombrado asesor del Gobierno en la Oficina Imperial de Salud, en Berlín."
+      }
+     ]
     },
     {
-     "titulo": "Tuberculosis, cólera y método",
-     "nivel": "hecho",
-     "texto": "El 24 de marzo de 1882 presentó el bacilo de la tuberculosis, entonces tenida a menudo por hereditaria; Virchow se mostró escéptico. En 1883 encabezó la misión alemana sobre el cólera en Egipto y siguió en Calcuta; aisló el vibrión en 1884. Pacini lo había descrito en 1854 sin que se aceptara como causa. Sus animales de experimentación no enfermaban con los cultivos, así que no pudo cerrar la prueba que pedían sus propios criterios.\n\nImpulsó los cultivos puros en medio sólido con su equipo (la placa es de Petri). Los postulados que llevan su nombre los formuló en tres puntos su ayudante Loeffler en 1883; el cuarto lo añadió Erwin Smith en 1905."
+     "titulo": "Tuberculosis, cólera y los postulados",
+     "cuando": "1881 – 1885",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1881 Koch presentó en el congreso médico de Londres su método de placas con agar para aislar bacterias en cultivo puro; su ayudante Julius Richard Petri mejoró la placa. El 24 de marzo de 1882 anunció ante la Sociedad Fisiológica de Berlín el bacilo causante de la tuberculosis, una enfermedad que entonces solía atribuirse a la herencia. Rudolf Virchow se mostró escéptico.\n\nEn 1883 dirigió la misión alemana que estudió el cólera en Alejandría y luego en Calcuta, donde aisló en cultivo puro el vibrión del cólera el 7 de enero de 1884. El microorganismo ya lo había descrito Filippo Pacini en 1854, y los experimentos de Koch con cultivos puros no consiguieron reproducir la enfermedad en animales."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1881 Koch y Louis Pasteur se trataron con cordialidad en Londres, pero chocaron por el carbunco: Pasteur sostenía que el hallazgo de Koch no probaba del todo la causa de la enfermedad y Koch puso en duda el valor de su vacuna. En 1882 se enfrentaron en el congreso de higiene de Ginebra.\n\nLos llamados postulados de Koch los formularon sus colaboradores: tres los enunció su ayudante Friedrich Loeffler en 1883 y el cuarto lo añadió el botánico estadounidense Erwin Frink Smith en 1905. El propio Koch no los escribió como una lista."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura crítica de la teoría microbiana lo presenta como un creyente de la teoría de la infección y le atribuye la autoría de los cuatro postulados."
+      }
+     ]
     },
     {
-     "titulo": "La disputa con Pasteur",
-     "nivel": "hecho",
-     "texto": "Se trataron con cordialidad en Londres en 1881 y enseguida chocaron por el carbunco: Pasteur sostenía que Koch no había probado del todo la causa; Koch atacaba los métodos de Pasteur y llegó a decir que, no siendo médico, no podía juzgar bien las enfermedades. En 1882 lo debatieron en público en Ginebra."
+     "titulo": "El escándalo de la tuberculina y el dinero",
+     "cuando": "1890 – 1891",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En agosto de 1890 Koch anunció en el congreso médico de Berlín una sustancia que, según decía, detenía la tuberculosis en cobayas, sin revelar su composición. En noviembre comenzó a aplicarla a personas y muchos enfermos viajaron a Berlín a probarla. Los resultados fueron decepcionantes: el informe clínico de 1891 hablaba de 1061 pacientes con tuberculosis de órganos internos y 708 con tuberculosis en tejidos externos tratados. Rudolf Virchow expuso el 7 de enero de 1891 en la Sociedad Médica de Berlín la autopsia de 21 tratados con tuberculina y mostró que la sustancia no mataba los bacilos. El informe oficial alemán de finales de 1891 declaró que no curaba la tuberculosis."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Cuando hizo el anuncio Koch tenía ambición de ganar dinero con el medicamento y montar un instituto propio. Según la Wikipedia en alemán, pidió al Ministerio de Cultura un instituto dedicado a producir tuberculina, calculó en 4,5 millones de marcos el beneficio anual que esperaba y por un millón de marcos oro vendió a la industria los derechos para fabricarla por su método, aunque había investigado con medios públicos. La sustancia era un extracto de bacilos tuberculosos en glicerina.\n\nTras el escándalo, el Estado le creó en 1891 el Instituto Prusiano de Enfermedades Infecciosas, con la condición de que todos sus inventos posteriores pertenecieran sin compensación al Gobierno y de que no pudiera pedir patentes. Su prestigio se hundió, aunque la tuberculina se siguió usando para diagnosticar la tuberculosis."
+      }
+     ]
     },
     {
-     "titulo": "El escándalo de la tuberculina",
-     "nivel": "hecho",
-     "texto": "En 1890 anunció un remedio contra la tuberculosis sin revelar qué era. Llegaron noticias de curaciones y luego de muertes; las autopsias que expuso Virchow mostraron que no mataba los bacilos. Era un extracto de bacilos en glicerina. Su prestigio se hundió. De sus preparados salieron después sustancias útiles para el diagnóstico."
+     "titulo": "África: la peste bovina, la malaria y la enfermedad del sueño",
+     "cuando": "1896 – 1907",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1896 la oficina colonial británica le pidió ayuda contra la peste bovina en Sudáfrica; allí comprobó que la sangre de los animales enfermos era muy contagiosa, no encontró el virus y preparó una vacuna con suero de animales que habían sobrevivido. En 1897 trabajó en la India y en Dar es Salaam, en el África Oriental Alemana, sobre la peste, la malaria y otras enfermedades. En 1900 viajó a Nueva Guinea alemana para estudiar la malaria.\n\nEn 1905-1906 dirigió una expedición al África Oriental Alemana para investigar la enfermedad del sueño y siguió su trabajo en las islas Sese, en el lago Victoria y bajo administración británica, donde la enfermedad era endémica. Interrumpió la estancia en diciembre de 1905 para recoger el Premio Nobel en Estocolmo. En esas islas habían muerto 20 000 personas en pocos años, dos tercios de su población."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Koch ensayó preparados de arsénico, sobre todo el atoxil, que le sugirió Paul Ehrlich. La medicación aliviaba los síntomas a corto plazo, pero no eliminaba los parásitos de la sangre; Koch subió la dosis hasta un gramo, inyectada cada siete o diez días. El tratamiento era muy doloroso y produjo mareos, náuseas, cólicos, cegueras irreversibles y algunas muertes, ante lo cual Koch volvió a bajar la dosis. Muchos pacientes huyeron.\n\nLa Wikipedia en alemán señala que estos experimentos se hicieron sin el consentimiento de los enfermos: las autoridades prusianas habían ordenado desde 1900 pedir el consentimiento para los estudios con medicamentos, y Koch acudió a las colonias, como otros médicos de la época. Según la misma fuente, recomendó reunir a los infectados en «campos de concentración». Tras su marcha se instalaron tres campos con más de 1200 pacientes; no hubo curas y la investigación continuó con otros fármacos, con nuevas muertes."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Según la Wikipedia en alemán, quiso explotar la tuberculina: pidió un instituto para producirla, calculó 4,5 millones de marcos de beneficio al año y vendió a la industria los derechos de fabricación por un millón de marcos oro, pese a haber investigado con medios públicos. En 1891 el Estado le creó el instituto de enfermedades infecciosas, a condición de quedarse sus futuros inventos sin compensación. Por el cólera había recibido un premio de 100.000 marcos."
-    },
-    {
-     "titulo": "África y el final",
-     "nivel": "hecho",
-     "texto": "Estudió la peste bovina en Sudáfrica (1896), la malaria y la enfermedad del sueño en África. Según la Wikipedia en alemán, en esa campaña junto al lago Victoria participó en experimentos con enfermos recluidos en campos, a quienes se dio atoxil (el compuesto que había sintetizado Béchamp) sin consentimiento y a dosis crecientes pese a efectos muy graves. Recibió el Nobel en 1905 y murió en Baden-Baden el 27 de mayo de 1910, a los 66 años."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Rubén Avilés lo presenta como creyente en la teoría de la infección y autor de los cuatro postulados."
+     "titulo": "Últimos años, tuberculosis bovina y muerte",
+     "cuando": "1901 – 1910",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1901, en el congreso sobre tuberculosis de Londres, Koch sostuvo que la tuberculosis del ganado no era peligrosa para las personas, y el cirujano Joseph Lister le replicó con las pruebas de que podía transmitirse. En 1905 recibió el Nobel de Medicina por sus investigaciones sobre la tuberculosis; en 1906 obtuvo la Orden Pour le Mérite por sus trabajos sobre tuberculosis y enfermedades tropicales. El 9 de abril de 1910 sufrió un infarto y murió el 27 de mayo en Baden-Baden a los 66 años, tres días después de dar una conferencia en la Academia Prusiana de las Ciencias. Está considerado uno de los fundadores de la bacteriología."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La atribución de los cuatro postulados a Koch es la habitual, pero en lo leído tres son de Loeffler y el cuarto de Smith. Las cifras del negocio de la tuberculina y los experimentos en África vienen de una sola Wikipedia; no se han contrastado con otra fuente."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que Koch fuera el descubridor del bacilo del carbunco tiene matiz: Pollender lo vio en 1849 y Davaine lo relacionó con la enfermedad en 1863; el cultivo puro y el ciclo de esporas son de Koch. Las cifras del negocio de la tuberculina y de los experimentos sin consentimiento en África vienen de la Wikipedia en alemán y no se contrastaron hoy con otra fuente."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
