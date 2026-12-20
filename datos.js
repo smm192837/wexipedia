@@ -54997,6 +54997,11 @@ window.CRONO = {
       "titulo": "New Advent: Society of Jesus",
       "url": "https://www.newadvent.org/cathen/14100a.htm",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): Suppression of the Society of Jesus",
+      "url": "https://en.wikipedia.org/wiki/Suppression_of_the_Society_of_Jesus",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -55014,29 +55019,47 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Rusia había protegido a la Compañía precisamente cuando casi todos los demás estados se volvían contra ella: allí tuvo superiores propios y siguió activa tras la supresión de 1773."
+     "titulo": "Rusia, refugio de la orden",
+     "cuando": "1773 – 1801",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cuando Clemente XIV suprimió la Compañía de Jesús, Catalina II no dejó publicar el breve en su imperio y la defendió: en los territorios tomados a Polonia siguió activa, con noviciado y escuelas. En 1801 el zar Pablo I logró que Pío VII aprobara formalmente a los jesuitas de Rusia."
+      }
+     ]
     },
     {
-     "titulo": "Dos pasos",
-     "nivel": "hecho",
-     "texto": "Alejandro I los expulsó de San Petersburgo en 1815 y de todo el imperio en 1820, casi a la vez que moría el general Brzozowski (5 de febrero de 1820)."
+     "titulo": "Crecimiento",
+     "cuando": "1801 – 1814",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Con Alejandro I la orden abrió misiones y escuelas en San Petersburgo, Moscú, Riga, Sarátov, Astracán, el Cáucaso y Siberia, y antiguos jesuitas de toda Europa acudieron allí. El zar le retiró su patrocinio en 1812, y la restauración universal de 1814 alivió el golpe."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el poder",
-     "nivel": "hecho",
-     "texto": "La biografía leída describe un zar cada vez más conservador desde 1815, bajo la influencia de Metternich, y una política de someter a los rutenos a la jurisdicción latina; al mismo tiempo no se opuso a que cortesanos suyos se hicieran católicos."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra afirma que en 1820 el zar los echó y que, aun así, Stalin reconoce que estaban presentes en el seminario de Tiflis."
+     "titulo": "La expulsión",
+     "cuando": "1815 – 1820",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Alejandro I expulsó a todos los jesuitas del imperio en marzo de 1820. La versión oficial de la ficha sitúa además en 1815 su salida de San Petersburgo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores añaden que, pese al decreto, Stalin reconoce que había jesuitas presentes en el seminario de Tiflis."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las dos fechas constan; los motivos concretos del decreto no aparecen en los pasajes leídos. Sobre Tiflis, véase la ficha del seminario: lo que dice Stalin es «métodos jesuíticos»."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La expulsión consta; sus motivos concretos no aparecen en lo leído. Sobre Tiflis, lo que Stalin menciona son «métodos jesuíticos», como recoge la ficha del seminario."
+      }
+     ]
     }
    ],
    "naturaleza": "logias",
@@ -142167,7 +142190,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en inglés): Edwin de Leon",
       "url": "https://en.wikipedia.org/wiki/Edwin_de_Leon",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -142181,24 +142204,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Escritor, periodista y diplomático (Columbia, Carolina del Sur, 1818 – 1891), de familia judía sefardí; su padre fue médico y alcalde."
+     "titulo": "Formación",
+     "cuando": "1818 – 1850",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Edwin de Leon nació en Columbia (Carolina del Sur) el 4 de mayo de 1818, hijo de judíos sefardíes; su padre fue médico y tres veces alcalde. Se graduó en South Carolina College, estudió Derecho y pronto se volcó en la prensa: dirigió periódicos en Savannah y en Columbia."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Estudió Derecho y se dedicó a la prensa; fue dirigente del movimiento Joven América y fundó en Washington The Southern Press. Por su campaña a favor de Pierce fue cónsul general en Egipto, donde protegió a griegos y a misioneros estadounidenses y amplió el comercio. Al separarse su estado, sirvió a la Confederación."
+     "titulo": "Joven América",
+     "cuando": "años 1850",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue uno de los dirigentes del movimiento Joven América y fundó en Washington, a petición de congresistas del Sur, The Southern Press, de gran tirada. Por su campaña a favor de Franklin Pierce fue nombrado cónsul general en Egipto, cargo en el que protegió a los griegos de allí durante la guerra de Crimea y a misioneros estadounidenses, y amplió el comercio."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores sostienen que los jesuitas contaron con su patrocinio y el del banquero August Belmont para desmantelar los reinos europeos y convertirlos en repúblicas."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, los jesuitas contaron con su patrocinio y el de August Belmont para desmantelar los reinos europeos y convertirlos en repúblicas."
+     "titulo": "Al servicio de la Confederación",
+     "cuando": "1861 – 1865",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Dimitió al separarse su estado y Jefferson Davis lo envió en misión confidencial a Europa para lograr el reconocimiento de la Confederación; puso dinero propio. Sus despachos fueron interceptados y publicados por el secretario de Estado Seward."
+      }
+     ]
+    },
+    {
+     "titulo": "Últimos años",
+     "cuando": "1865 – 1891",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Volvió a Estados Unidos, se instaló en Nueva York y escribió sobre Oriente, sus memorias y una historia secreta de la diplomacia confederada. Murió a finales de 1891."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La pertenencia a la Joven América consta, red afín al republicanismo. En lo leído no aparecen jesuitas ni Belmont."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Su pertenencia a la Joven América, una red afín al republicanismo, consta. En lo leído no aparecen los jesuitas ni Belmont."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -153758,7 +153814,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Herbert Spencer",
       "url": "https://en.wikipedia.org/wiki/Herbert_Spencer",
-      "consultado": "2026-11-12"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Britannica: X Club",
@@ -153784,6 +153840,61 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "citas": [],
+   "detalle": [
+    {
+     "titulo": "Formación",
+     "cuando": "1820 – 1847",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Herbert Spencer nació en Derby el 27 de abril de 1820, hijo de un maestro disidente que le transmitió la desconfianza hacia toda autoridad. Conoció pronto las ideas evolutivas de Erasmus Darwin y de Lamarck. Trabajó de ingeniero civil en la fiebre del ferrocarril y escribía en prensa radical."
+      }
+     ]
+    },
+    {
+     "titulo": "The Economist",
+     "cuando": "1848 – 1857",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue subdirector de la revista librecambista The Economist y publicó «Social Statics», donde predecía que el Estado acabaría marchitándose. En ese libro sostuvo también que el imperialismo había servido a la civilización al barrer a las razas inferiores, aunque fue toda su vida un firme adversario del imperialismo y del militarismo. En 1857 expuso su teoría general de la evolución."
+      }
+     ]
+    },
+    {
+     "titulo": "El filósofo de su época",
+     "cuando": "1858 – 1880",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Planeó una «filosofía sintética» en diez tomos que aplicaba la evolución a la biología, la psicología, la sociología y la moral. En 1864 acuñó «supervivencia del más apto». Fue del X Club, con Tyndall y Lubbock. Hacia 1870 era el filósofo más famoso de su tiempo y vivía de sus libros; vendió más de un millón de ejemplares."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores lo presentan como el economista del X Club, autor de la teoría del libre mercado y de ideas eugenistas."
+      }
+     ]
+    },
+    {
+     "titulo": "Darwinismo social y final",
+     "cuando": "1880 – 1903",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sus argumentos alimentaron a conservadores e individualistas de Europa y América, y los libertarios lo reclaman como precursor. Su nombre quedó unido al darwinismo social, etiqueta que se discute. Atacó con dureza la guerra de los bóeres. Murió el 8 de diciembre de 1903."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El libre mercado es muy anterior a él, así que no fue autor de esa teoría, sino un defensor. En lo leído no constan ideas eugenistas; la frase de 1850 sobre las razas sí está documentada."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -160837,7 +160948,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): John Tyndall",
       "url": "https://en.wikipedia.org/wiki/John_Tyndall",
-      "consultado": "2026-11-26"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): X Club",
@@ -160861,53 +160972,76 @@ window.CRONO = {
    "detalle": [
     {
      "titulo": "Orígenes",
-     "nivel": "hecho",
-     "texto": "John Tyndall nació el 2 de agosto de 1820 en Leighlinbridge (condado de Carlow, Irlanda). Estudió en escuelas locales y en 1839 entró como delineante en el servicio cartográfico, primero en Irlanda y desde 1842 en Gran Bretaña. Entre 1844 y 1847, en plena fiebre del ferrocarril, ganó bien planificando líneas. En 1847 pasó a enseñar matemáticas y topografía en el colegio de Queenwood, donde se hizo amigo del químico Edward Frankland, y en 1848 se fueron a Marburgo a estudiar con Robert Bunsen. Se doctoró en 1850."
+     "cuando": "1820 – 1850",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "John Tyndall nació el 2 de agosto de 1820 en Leighlinbridge (Irlanda), hijo de un policía local. Trabajó en la cartografía y en el trazado de ferrocarriles; en 1847 pasó a enseñar en el colegio de Queenwood, donde conoció al químico Edward Frankland, y siguió estudios en Alemania, donde se doctoró."
+      }
+     ]
     },
     {
-     "titulo": "La Royal Institution",
-     "nivel": "hecho",
-     "texto": "Sus trabajos sobre magnetismo y diamagnetismo le dieron nombre. En 1852 ingresó en la Royal Society y en 1853, con la estima de Michael Faraday, fue nombrado profesor de física de la Royal Institution, puesto que ocupó hasta 1887; más tarde sucedió a Faraday al frente de ella. Fue uno de los grandes divulgadores de su siglo, con conferencias muy concurridas y más de una docena de libros."
+     "titulo": "La Royal Institution y los gases",
+     "cuando": "1853 – 1864",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sus trabajos sobre el diamagnetismo le dieron nombre y de 1853 a 1887 fue profesor de Física en la Royal Institution. Desde 1859 midió cómo absorben el calor radiante los gases y demostró el efecto invernadero: el vapor de agua absorbe con fuerza el infrarrojo. Eunice Newton Foote había publicado en 1856 experimentos sobre el calentamiento de esos gases, sin distinguir el infrarrojo. Su método para medir el dióxido de carbono del aliento está en la base de un control que se usa hoy en anestesia."
+      }
+     ]
     },
     {
-     "titulo": "Calor, gases y cielo",
-     "nivel": "hecho",
-     "texto": "Desde la primavera de 1859 midió cómo absorben el calor radiante los gases: demostró que el vapor de agua es el que más absorbe y que otros, como el dióxido de carbono, también lo hacen, base de lo que hoy se llama efecto invernadero. Eunice Newton Foote había publicado en 1856 experimentos sobre el calentamiento de esos gases, sin distinguir la radiación infrarroja. Estudió la dispersión de la luz por partículas en suspensión, el efecto Tyndall, y con él explicó el azul del cielo, aunque luego se vio que lo causan las propias moléculas del aire. Su método para medir el dióxido de carbono en el aliento está en el origen de un control usado hoy en anestesia."
+     "titulo": "Montañas, religión y divulgación",
+     "cuando": "1856 – 1874",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Fue a los Alpes casi cada verano: estuvo en la primera cordada del Weisshorn (1861), dirigió una de las primeras al Cervino (1868) y disputó con Forbes sobre los glaciares. Publicó más de una docena de libros y llenaba sus conferencias. Miembro del X Club, defendió separar ciencia y religión, y en 1874 su discurso de Belfast como presidente de la Asociación Británica causó gran revuelo."
+      }
+     ]
     },
     {
      "titulo": "Gérmenes",
-     "nivel": "hecho",
-     "texto": "El aire sin polvo que necesitaba para sus medidas lo llevó a los microbios: en 1875-1877 mostró que los caldos se conservan en aire sin partículas, descubrió por qué a veces fallaba (esporas resistentes al calor) e ideó la esterilización por calentamientos sucesivos. Inventó además una capucha filtrante para bomberos."
+     "cuando": "1871 – 1877",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El aire sin polvo que necesitaba lo llevó a los microbios. Mostró que los caldos se conservan en él, descubrió que las esporas resisten el hervido e ideó la esterilización por calentamientos sucesivos, hoy llamada tindalización, que apoyó la teoría de los gérmenes. Inventó además una capucha filtrante para bomberos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores lo llaman el «Pasteur inglés», padre de la asepsia y de la química materialista."
+      }
+     ]
     },
     {
-     "titulo": "Montañas",
-     "nivel": "hecho",
-     "texto": "Desde 1856 fue a los Alpes casi cada verano. Estuvo en la primera cordada que subió al Weisshorn (1861), dirigió una de las primeras al Cervino (1868) y estudió el movimiento de los glaciares, con una agria disputa sobre prioridades frente a James Forbes."
-    },
-    {
-     "titulo": "Ciencia, religión y política",
-     "nivel": "hecho",
-     "texto": "Miembro del X Club, defendió a Darwin y la separación entre ciencia y religión. Su discurso como presidente de la Asociación Británica en Belfast (1874), que negaba a la religión autoridad sobre el conocimiento, ocupó portadas. En política se opuso con dureza a la autonomía de Irlanda, que veía como entregar a los no católicos al poder del clero, y al final de su vida donó dinero a la causa unionista."
-    },
-    {
-     "titulo": "El dinero",
-     "nivel": "hecho",
-     "texto": "Sus libros y conferencias le dieron una posición acomodada, sin que consten patentes comerciales. Cobró como asesor científico a tiempo parcial de organismos semipúblicos, de lo que donó una parte, y entregó lo ganado en su gira por Estados Unidos de 1872 a un fideicomiso para fomentar la ciencia allí. Al morir dejó 22.122 libras, cuando un policía de Londres ganaba unas 80 al año."
+     "titulo": "Seguir el dinero",
+     "cuando": "1872 – 1893",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sus libros y conferencias le dieron una posición acomodada, sin que consten patentes comerciales. Cobró como asesor científico de organismos semipúblicos, de lo que donó parte, y cedió lo ganado en su gira por Estados Unidos a un fideicomiso para la ciencia allí. Se opuso a la autonomía de Irlanda, por temor al poder del clero, y al final donó a la causa unionista. Dejó 22.122 libras."
+      }
+     ]
     },
     {
      "titulo": "Final",
-     "nivel": "hecho",
-     "texto": "Se casó en 1876 con Louisa Hamilton. Se retiró con mala salud y tomaba hidrato de cloral contra el insomnio; murió el 4 de diciembre de 1893 por una sobredosis accidental que le administró su mujer. Ella se quedó con sus papeles y su biografía oficial no apareció hasta 1945."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Según Artur Sala, Tyndall es el «Pasteur inglés», padre de la asepsia y de la química materialista."
+     "cuando": "1876 – 1893",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Se casó con Louisa Hamilton, hija de un diputado. Tomaba hidrato de cloral contra el insomnio y murió el 4 de diciembre de 1893 por una sobredosis accidental que le administró su mujer."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las fuentes no coinciden en el oficio del padre: la Wikipedia inglesa dice que era policía local y Hektoen International, que zapatero. Tyndall era irlandés, así que «inglés» solo vale como apodo. Las etiquetas de padre de la asepsia y de la química materialista no aparecen en lo leído. Su papel en la disputa con Bastian y el peso del X Club se tratan en la ficha de ese debate. Es una lectura de trabajo de Nexus, no un dato."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Era irlandés, así que «inglés» solo vale como apodo, y las etiquetas de padre de la asepsia y de la química materialista no aparecen en lo leído. La ficha recogía además otra fuente que daba a su padre por zapatero; hoy no se ha vuelto a abrir."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -164491,6 +164625,11 @@ window.CRONO = {
       "titulo": "Wikipedia: Karl Marx",
       "url": "https://es.wikipedia.org/wiki/Karl_Marx",
       "consultado": "2026-11-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Karl Marx",
+      "url": "https://en.wikipedia.org/wiki/Karl_Marx",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -164516,24 +164655,71 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Quién fue",
-     "nivel": "hecho",
-     "texto": "Filósofo, economista, periodista y revolucionario (Tréveris, 1818 – Londres, 1883), de familia de rabinos convertida al cristianismo antes de nacer él."
+     "titulo": "Tréveris",
+     "cuando": "1818 – 1835",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Karl Marx nació el 5 de mayo de 1818 en Tréveris, entonces Prusia. Su familia, de origen judío con rabinos entre sus antepasados, se había convertido al cristianismo; él fue bautizado luterano en 1824. Su padre era un abogado liberal e ilustrado."
+      }
+     ]
     },
     {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Estudió en Bonn y Berlín, se acercó a los jóvenes hegelianos y se casó con Jenny von Westphalen. Dirigió la Gaceta Renana, vivió en París y Bruselas, de donde fue expulsado, y publicó con Engels el Manifiesto (1848). En 1848 lanzó la Nueva Gaceta Renana, financiada con la herencia paterna. Exiliado en Londres desde 1849, escribió El capital (1867) y participó en la Internacional."
+     "titulo": "Universidad y periodismo",
+     "cuando": "1835 – 1845",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Estudió en Bonn y Berlín, donde se acercó a los jóvenes hegelianos, y se doctoró en filosofía por Jena en 1841. Se casó con Jenny von Westphalen, de la pequeña nobleza. Escribió en la Gaceta Renana de Colonia y en 1843 se marchó a París, donde en 1844 empezó su amistad con Engels."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores subrayan que su mujer pertenecía a la aristocracia prusiana y fue la primera mujer de la Liga Comunista, y presentan a Hegel como su mentor."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, su esposa, de la aristocracia prusiana, fue la primera mujer de la Liga Comunista; Marx estudió en Tréveris y tuvo como mentor a Hegel; recoge la acusación de que estaba bajo control del general de los jesuitas."
+     "titulo": "El Manifiesto y el exilio",
+     "cuando": "1845 – 1849",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Expulsado de Francia, vivió en Bruselas. Con Engels escribió para la Liga Comunista el «Manifiesto comunista», publicado en febrero de 1848. Volvió a Colonia con las revoluciones, fue juzgado varias veces, expulsado, y en 1849 llegó a Londres, donde se quedó el resto de su vida."
+      }
+     ]
+    },
+    {
+     "titulo": "Londres: pobreza y obra",
+     "cuando": "1850 – 1867",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Su familia pasó años de gran pobreza y vivió sobre todo del dinero de Engels, hijo de un industrial rico; fue además corresponsal del New York Tribune. Estudiaba en la sala de lectura del Museo Británico. En 1864 entró en el consejo de la Primera Internacional, donde se enfrentó a Bakunin, y en 1867 apareció el primer tomo de «El capital»."
+      }
+     ]
+    },
+    {
+     "titulo": "Final",
+     "cuando": "1881 – 1883",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Murió apátrida en Londres el 14 de marzo de 1883. Engels publicó los tomos segundo y tercero de «El capital»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Los mismos autores recogen la acusación atribuida a Bismarck de que Marx estaba bajo el control del general de los jesuitas."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En lo leído consta la influencia de Hegel a través de los jóvenes hegelianos, no una tutela personal. La acusación sobre los jesuitas no aparece.\n\nPendiente: comprobar el papel de Jenny en la Liga."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La influencia de Hegel consta, a través de su pensamiento y de los jóvenes hegelianos, no como tutela personal. La acusación sobre los jesuitas y el puesto de Jenny en la Liga no aparecen en lo leído."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
