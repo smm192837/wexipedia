@@ -37,7 +37,7 @@
     ["#/relato-espana", "España", "Su historia contada de corrido, época a época."],
     ["#/relatos", "Relatos", "La historia general de corrido, de la Antigüedad a hoy."]
   ];
-  document.head.insertAdjacentHTML("beforeend", `<style>.pie-proyecto { max-width: 820px; margin: 0 auto; padding: 0 18px 60px; font-size: 13px; line-height: 1.6; color: var(--tenue); } .pie-proyecto a { color: var(--acento); } .anexos-fila { position: relative; text-align: center; margin: 0; padding: 28px 18px 36px; } .anexos { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--linea); border-radius: 6px; background: var(--bg); padding: 12px 34px; font: 600 15px var(--f-ui); letter-spacing: .08em; color: var(--tinta); text-decoration: none; } .anexos:hover { border-color: var(--acento); }</style>`);
+  document.head.insertAdjacentHTML("beforeend", `<style>.pie-proyecto { max-width: 820px; margin: 0 auto; padding: 0 18px 60px; font-size: 13px; line-height: 1.6; color: var(--tenue); } .pie-proyecto a { color: var(--acento); } .pg .ejemplos { list-style: none; padding: 0; } .pg .ejemplos li { border-left: 3px solid var(--linea); padding: 2px 0 2px 12px; margin: 0 0 10px; font-size: 14px; line-height: 1.5; } .anexos-fila { position: relative; text-align: center; margin: 0; padding: 28px 18px 36px; } .anexos { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--linea); border-radius: 6px; background: var(--bg); padding: 12px 34px; font: 600 15px var(--f-ui); letter-spacing: .08em; color: var(--tinta); text-decoration: none; } .anexos:hover { border-color: var(--acento); }</style>`);
   const escena = document.getElementById("escena");
   if (escena) escena.insertAdjacentHTML("beforeend", `<p class="anexos-fila"><a class="anexos" href="#/anexos"><span aria-hidden="true">📁</span> ANEXOS</a></p>
     <footer class="pie-proyecto">
@@ -92,12 +92,17 @@
         <details class="fuentes-pg"><summary>Fuentes</summary><ul>${(e.relato.fuentes || []).map(x =>
           `<li>${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titulo)}</a>` : esc(x.titulo)}</li>`).join("")}</ul></details></section>`).join("")}</div>`;
   }
+  // Más ejemplos (20-12-2026): fichas ya verificadas de la época, con año, enlace y primera frase.
+  const ejemplos = e => {
+    const L = (e.ejemplos || []).map(id => (D.fichas || []).find(f => f.id === id)).filter(Boolean);
+    return L.length ? `<h3>Más ejemplos</h3><ul class="ejemplos">${L.map(f => `<li><span class="anos">${ano(f.fecha.desde)}</span> <a href="#${esc(f.id)}">${esc(f.titulo)}</a><br>${esc(String(f.resumen || "").split(/(?<=\.)(?<!\b[adA-Z]\.)\s+(?=[A-ZÁÉÍÓÚ«])/)[0])}</li>`).join("")}</ul>` : "";
+  };
   function relatos() {
     const E = D.relatos || [];
     return `<div class="pg">${volver}<h1>Relatos</h1>
       <div class="indice">${E.map(e => `<button type="button" data-ep="${esc(e.id)}">${esc(e.nombre)} · ${ano(e.desde)}</button>`).join("")}</div>
       ${E.map(e => `<section id="ep-${esc(e.id)}"><h2>${esc(e.nombre)}</h2><div class="anos">${ano(e.desde)} – ${ano(e.hasta)}</div>
-        ${e.relato.parrafos.map(t => `<p>${enlazar(t)}</p>`).join("")}
+        ${e.relato.parrafos.map(t => `<p>${enlazar(t)}</p>`).join("")}${ejemplos(e)}
         <details class="fuentes-pg"><summary>Fuentes</summary><ul>${(e.relato.fuentes || [e.fuente]).map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titulo)}</a></li>`).join("")}</ul></details></section>`).join("")}
       <p><a href="#/relato-espana">España, un relato →</a></p></div>`;
   }

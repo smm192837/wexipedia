@@ -1226,7 +1226,21 @@ window.CRONO = {
      }
     ]
    },
-   "revisado": "2026-12-20 contrastador"
+   "revisado": "2026-12-20 contrastador",
+   "ejemplos": [
+    "historia-de-los-hebreos",
+    "primer-templo-de-jerusalen",
+    "reino-de-juda",
+    "reino-de-israel",
+    "cautiverio-de-babilonia",
+    "segundo-templo-de-jerusalen",
+    "academia-de-atenas",
+    "escuela-peripatetica",
+    "museion-de-alejandria",
+    "guerra-numantina",
+    "guerra-sertoriana",
+    "guerras-cantabras"
+   ]
   },
   {
    "id": "edad-media-general",
@@ -1267,7 +1281,33 @@ window.CRONO = {
      }
     ]
    },
-   "revisado": "2026-12-20 contrastador"
+   "revisado": "2026-12-20 contrastador",
+   "ejemplos": [
+    "tercer-concilio-de-toledo-589",
+    "batalla-de-guadalete-711",
+    "batalla-de-covadonga",
+    "califato-de-cordoba",
+    "casa-de-hohenzollern",
+    "conquista-de-toledo-1085",
+    "universidad-de-bolonia",
+    "casa-de-wettin",
+    "casa-de-nassau",
+    "casa-de-schwarzburg",
+    "casa-de-baden",
+    "casa-de-mecklenburg",
+    "casa-de-wittelsbach",
+    "batalla-de-alarcos-1195",
+    "codice-de-dresde",
+    "casa-chigi",
+    "batalla-de-las-navas-de-tolosa-1212",
+    "reino-nazari-de-granada",
+    "conquista-de-sevilla-1248",
+    "casa-de-alba",
+    "casa-welser",
+    "casa-fugger",
+    "casa-de-medina-sidonia",
+    "casa-de-oldemburgo"
+   ]
   },
   {
    "id": "edad-moderna",
@@ -1317,7 +1357,33 @@ window.CRONO = {
      }
     ]
    },
-   "revisado": "2026-12-20 contrastador"
+   "revisado": "2026-12-20 contrastador",
+   "ejemplos": [
+    "asiento-de-negros",
+    "guerra-de-granada-1482",
+    "anglicanismo",
+    "cerro-rico-de-potosi-1545",
+    "puritanismo",
+    "guerra-de-los-ochenta-anos-1568",
+    "union-iberica-1580",
+    "voc-1602",
+    "casa-de-estuardo",
+    "jansenismo-1640",
+    "revolucion-inglesa-1642",
+    "sublevacion-de-cataluna-1640",
+    "paz-de-los-pirineos-1659",
+    "compania-francesa-indias-orientales-1664",
+    "guerra-de-los-nueve-anos",
+    "casa-de-borbon",
+    "acta-de-establecimiento-1701",
+    "compania-del-mar-del-sur",
+    "tratado-de-utrecht-1713",
+    "metodismo",
+    "casa-de-habsburgo-lorena",
+    "guerra-de-sucesion-austriaca",
+    "casa-de-hope",
+    "febronianismo"
+   ]
   },
   {
    "id": "revoluciones",
@@ -1367,7 +1433,33 @@ window.CRONO = {
      }
     ]
    },
-   "revisado": "2026-12-20 contrastador"
+   "revisado": "2026-12-20 contrastador",
+   "ejemplos": [
+    "josefinismo",
+    "familia-rothschild",
+    "sinodo-de-pistoya",
+    "constitucion-civil-del-clero",
+    "guerra-de-la-primera-coalicion",
+    "el-terror",
+    "culto-de-la-razon",
+    "culto-del-ser-supremo",
+    "directorio",
+    "desamortizacion-espanola",
+    "banco-de-francia-1800",
+    "batalla-de-trafalgar-1805",
+    "guerra-independencia-espanola",
+    "abdicaciones-de-bayona-1808",
+    "motin-de-aranjuez-1808",
+    "constitucion-de-cadiz-1812",
+    "batalla-de-arapiles-1812",
+    "batalla-de-vitoria-1813",
+    "santa-alianza-1815",
+    "trienio-liberal-1820",
+    "primera-guerra-carlista-1833",
+    "constitucion-espanola-de-1837",
+    "cartismo-1838",
+    "constitucion-espanola-de-1845"
+   ]
   },
   {
    "id": "industria-imperios",
@@ -1422,7 +1514,33 @@ window.CRONO = {
      }
     ]
    },
-   "revisado": "2026-12-20 contrastador"
+   "revisado": "2026-12-20 contrastador",
+   "ejemplos": [
+    "revoluciones-de-1848",
+    "guerra-de-crimea",
+    "bienio-progresista-1854",
+    "banco-estatal-imperio-ruso-1860",
+    "guerra-de-secesion",
+    "primera-internacional-1864",
+    "asesinato-de-lincoln-1865",
+    "revolucion-gloriosa-en-espana-1868",
+    "constitucion-espanola-de-1869",
+    "concilio-vaticano-i-1869",
+    "guerra-franco-prusiana",
+    "patron-oro-1870",
+    "unificacion-alemana-1871",
+    "primera-republica-espanola-1873",
+    "restauracion-borbonica-en-espana-1874",
+    "golpe-de-pavia-1874",
+    "constitucion-espanola-de-1876",
+    "reichsbank-1876",
+    "asesinato-de-garfield-1881",
+    "abolicion-de-la-esclavitud-en-brasil-1888",
+    "guerra-hispano-estadounidense-1898",
+    "asesinato-de-mckinley-1901",
+    "banco-nacional-suizo-1906",
+    "confederacion-nacional-del-trabajo"
+   ]
   },
   {
    "id": "gran-guerra",
@@ -1448,7 +1566,15 @@ window.CRONO = {
      }
     ]
    },
-   "revisado": "2026-12-20 contrastador"
+   "revisado": "2026-12-20 contrastador",
+   "ejemplos": [
+    "canal-de-panama-1914",
+    "genocidio-armenio-1915",
+    "crisis-de-1917",
+    "guerra-civil-rusa-1917",
+    "revolucion-de-noviembre-1918",
+    "reforma-universitaria-cordoba-1918"
+   ]
   },
   {
    "id": "entreguerras",
@@ -1474,7 +1600,33 @@ window.CRONO = {
      }
     ]
    },
-   "revisado": "2026-12-20 contrastador"
+   "revisado": "2026-12-20 contrastador",
+   "ejemplos": [
+    "desastre-de-annual-1921",
+    "gosbank-1921",
+    "hiperinflacion-alemana-1923",
+    "partido-comunista-de-espana",
+    "banco-de-reserva-de-sudafrica-1921",
+    "union-sovietica",
+    "banco-central-de-reserva-del-peru-1922",
+    "dictadura-primo-de-rivera",
+    "banco-de-mexico-1925",
+    "pacto-de-san-sebastian-1930",
+    "banco-central-de-turquia-1930",
+    "segunda-republica-espanola-1931",
+    "elecciones-municipales-1931",
+    "constitucion-espanola-de-1931",
+    "falange-espanola",
+    "revolucion-de-1934",
+    "banco-de-canada-1934",
+    "guerra-civil-espanola",
+    "elecciones-generales-1936",
+    "golpe-de-estado-julio-1936",
+    "brigadas-internacionales",
+    "batalla-de-madrid-1936",
+    "batalla-del-ebro-1938",
+    "dictadura-franquista"
+   ]
   },
   {
    "id": "segunda-guerra",
@@ -1500,7 +1652,14 @@ window.CRONO = {
      }
     ]
    },
-   "revisado": "2026-12-20 contrastador"
+   "revisado": "2026-12-20 contrastador",
+   "ejemplos": [
+    "pacto-germano-sovietico-1939",
+    "carta-del-atlantico-1941",
+    "bretton-woods-1944",
+    "conferencia-de-potsdam-1945",
+    "toma-de-berlin-1945"
+   ]
   },
   {
    "id": "guerra-fria-relato",
@@ -1565,7 +1724,33 @@ window.CRONO = {
      }
     ]
    },
-   "revisado": "2026-12-20 contrastador"
+   "revisado": "2026-12-20 contrastador",
+   "ejemplos": [
+    "guerra-fria",
+    "juicios-de-nuremberg-1945",
+    "doctrina-truman-1947",
+    "ley-de-sucesion-1947",
+    "pactos-de-madrid-1953",
+    "ingreso-de-espana-en-la-onu-1955",
+    "pacto-de-varsovia-1955",
+    "bundesbank-1957",
+    "tratados-de-roma-1957",
+    "eta",
+    "invasion-de-bahia-de-cochinos-1961",
+    "operacion-mangosta-1961",
+    "crisis-de-los-misiles-1962",
+    "muerte-de-oswald-1963",
+    "asesinato-de-martin-luther-king-1968",
+    "asesinato-de-robert-kennedy-1968",
+    "ley-para-la-reforma-politica-1976",
+    "comite-de-asesinatos-de-la-camara-1976",
+    "elecciones-generales-1977",
+    "constitucion-espanola-de-1978",
+    "escandalo-iran-contra-1985",
+    "adhesion-de-espana-a-la-cee-1986",
+    "referendum-otan-1986",
+    "banco-de-rusia-1990"
+   ]
   },
   {
    "id": "desde-1991",
@@ -1630,7 +1815,32 @@ window.CRONO = {
      }
     ]
    },
-   "revisado": "2026-12-20 contrastador"
+   "revisado": "2026-12-20 contrastador",
+   "ejemplos": [
+    "disolucion-de-la-urss-1991",
+    "guerras-yugoslavas",
+    "expo-92-sevilla",
+    "tratado-de-maastricht-1992",
+    "juegos-olimpicos-barcelona-1992",
+    "ley-de-registros-jfk-1992",
+    "acuerdos-de-oslo-1993",
+    "crisis-mexicana-de-1994",
+    "tlcan-1994",
+    "fundacion-bill-y-melinda-gates-1994",
+    "genocidio-de-ruanda-1994",
+    "organizacion-mundial-del-comercio-1995",
+    "crisis-financiera-asiatica-1997",
+    "bce-1998",
+    "crisis-rusa-de-1998",
+    "derogacion-de-la-ley-glass-steagall-1999",
+    "guerra-de-afganistan-2001",
+    "movimiento-15-m-2011",
+    "cambridge-analytica-2013",
+    "abdicacion-de-juan-carlos-i-2014",
+    "horizonte-2020",
+    "referendum-cataluna-2017",
+    "mocion-de-censura-2018"
+   ]
   }
  ],
  "controversias": [
