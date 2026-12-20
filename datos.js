@@ -5978,95 +5978,6 @@ window.CRONO = {
    "vista": "politica"
   },
   {
-   "id": "acercamiento-mussolini-vaticano-1925",
-   "tipo": "hecho",
-   "titulo": "El acercamiento de Mussolini al Vaticano (1925)",
-   "carril": "politica-economia",
-   "temas": [
-    "religion"
-   ],
-   "fecha": {
-    "desde": 1925
-   },
-   "resumen": "Mussolini, anticlerical en sus años socialistas, fue moderando su postura al llegar al poder y negoció con la Santa Sede; las conversaciones que llevaron a los Pactos de Letrán comenzaron en 1926 y las dirigió por parte vaticana el cardenal Gasparri.",
-   "segun": [
-    {
-     "autor": "jorge-guerra",
-     "obra": "mussolini-de-ateo-a-titere-del-vaticano",
-     "ubicacion": "P1",
-     "url": null,
-     "resumen": "Afirma que en el verano de 1925 Mussolini, al que presenta como ateo declarado y marxista, elogió la idea universal del Vaticano y le prometió respaldo y medios económicos que siguieron llegando hasta bien entrado 1926.",
-     "contradice": []
-    },
-    {
-     "autor": "jorge-guerra",
-     "obra": "mussolini-de-ateo-a-titere-del-vaticano",
-     "ubicacion": "P1",
-     "url": null,
-     "resumen": "Sostiene que ese acercamiento llevó a un encuentro secreto con el cardenal Gasparri en el que el Vaticano prometió apoyo y disposición a negociar a cambio de que se suprimiera la masonería y demás adversarios eclesiásticos, a los que identifica con organizaciones del bando «angloveneciano».",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "No consta un encuentro secreto de ese contenido. Mussolini, anticlerical en sus años socialistas, fue moderando su postura al llegar al poder y negoció con la Santa Sede; las conversaciones que llevaron a los Pactos de Letrán comenzaron en 1926 y las dirigió por parte vaticana el cardenal Gasparri. El acuerdo se firmó el 11 de febrero de 1929.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Pactos de Letrán",
-      "url": "https://es.wikipedia.org/wiki/Pactos_de_Letr%C3%A1n",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "Wikipedia: Pietro Gasparri",
-      "url": "https://it.wikipedia.org/wiki/Pietro_Gasparri",
-      "consultado": "2026-11-14"
-     }
-    ]
-   },
-   "conexiones": [
-    {
-     "id": "benito-mussolini",
-     "nota": "Protagonista."
-    },
-    {
-     "id": "corporacion-vaticano",
-     "nota": "Desenlace en 1929."
-    },
-    {
-     "id": "masoneria-italiana-1908",
-     "nota": "La contrapartida que pide el Vaticano."
-    },
-    {
-     "id": "pietro-gasparri",
-     "nota": "Interlocutor."
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "La cuestión romana",
-     "nivel": "hecho",
-     "texto": "El Reino de Italia había ocupado los Estados Pontificios durante la unificación y desde 1870 las relaciones con la Santa Sede estaban rotas."
-    },
-    {
-     "titulo": "El acuerdo",
-     "nivel": "hecho",
-     "texto": "El 11 de febrero de 1929 el cardenal Gasparri, por Pío XI, y Mussolini, por el rey Víctor Manuel III, firmaron los Pactos de Letrán, que reconocieron la soberanía de la Santa Sede, crearon el Estado de la Ciudad del Vaticano y restablecieron las relaciones. Estuvieron plenamente en vigor hasta su modificación, pactada en 1984 y ratificada en 1985, que suprimió la condición de Italia como Estado católico."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra afirma que en 1925 Mussolini elogió la idea universal del Vaticano, le prometió respaldo y dinero que siguieron hasta 1926 y que hubo un encuentro secreto con Gasparri a cambio de suprimir la masonería."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El pacto final y sus negociadores constan. En lo leído no aparece el encuentro secreto.\n\nLa supresión de la masonería en 1925 coincide en el tiempo, lo que no prueba el trato."
-    }
-   ],
-   "naturaleza": "gobiernos",
-   "vista": "politica"
-  },
-  {
    "id": "acnur-1950",
    "tipo": "hecho",
    "titulo": "ACNUR/UNHCR, Alto Comisionado de la ONU para los Refugiados (1950)",
@@ -8182,7 +8093,7 @@ window.CRONO = {
      "nota": "Apoyo"
     },
     {
-     "id": "grupo-de-la-mesa-redonda",
+     "id": "cecil-rhodes",
      "nota": "Relacionado según Quigley"
     },
     {
@@ -15451,7 +15362,7 @@ window.CRONO = {
      "nota": "Comisión que investigó el oro."
     },
     {
-     "id": "bpi-reichsbank-guerra-mundial",
+     "id": "thomas-mckittrick",
      "nota": "Oro del Reichsbank durante la guerra."
     }
    ],
@@ -15673,7 +15584,7 @@ window.CRONO = {
      "nota": ""
     },
     {
-     "id": "bpi-reichsbank-guerra-mundial",
+     "id": "thomas-mckittrick",
      "nota": ""
     },
     {
@@ -19853,145 +19764,6 @@ window.CRONO = {
    "vista": "politica"
   },
   {
-   "id": "bismarck-marx-beckx",
-   "tipo": "hecho",
-   "titulo": "Bismarck vincula a Marx con el general de los jesuitas",
-   "carril": "politica-economia",
-   "temas": [],
-   "fecha": {
-    "desde": 1853,
-    "hasta": 1887,
-    "fuente": "oficial",
-    "texto": "generalato de Beckx (1853–1887)"
-   },
-   "fecha_autor": "no da",
-   "resumen": "Bismarck dirigió el Kulturkampf contra la Iglesia católica (1871-1878) y el 4 de julio de 1872 ordenó expulsar a los jesuitas del Imperio alemán; Beckx fue elegido general de la Compañía en 1853 y murió en 1887.",
-   "segun": [
-    {
-     "autor": "jorge-guerra",
-     "obra": "revolucion-sovietica-sospechosos-habituales",
-     "ubicacion": "P10 (transcripción sin minutos)",
-     "url": null,
-     "resumen": "Afirma que Bismarck, en su diario, dijo que Marx estaba bajo el control del jesuita Beckx, general de la Compañía, y que Marx lo comentó sin negarlo; añade que en la «Gaceta del Norte de Alemania» Bismarck decía estar «en liga» con Beckx y mantener el movimiento socialista en un estado en que no se podía hacer nada con él.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Bismarck dirigió el Kulturkampf contra la Iglesia católica (1871-1878) y el 4 de julio de 1872 ordenó expulsar a los jesuitas del Imperio alemán; Beckx fue elegido general de la Compañía en 1853 y murió en 1887. Las fuentes consultadas no recogen ninguna declaración de Bismarck que ponga a Marx bajo el control del general de los jesuitas.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Kulturkampf",
-      "url": "https://es.wikipedia.org/wiki/Kulturkampf",
-      "consultado": "2026-11-20"
-     },
-     {
-      "titulo": "Treccani: Beckx, Pierre Jean",
-      "url": "https://www.treccani.it/enciclopedia/pierre-jean-beckx_%28Enciclopedia-Italiana%29/",
-      "consultado": "2026-11-20"
-     },
-     {
-      "titulo": "Wikipedia (en): Peter Jan Beckx",
-      "url": "https://en.wikipedia.org/wiki/Peter_Jan_Beckx",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Wikipedia (en): Kulturkampf",
-      "url": "https://en.wikipedia.org/wiki/Kulturkampf",
-      "consultado": "2026-12-20"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "otto-von-bismarck",
-     "nota": "Declarante."
-    },
-    {
-     "id": "pieter-beckx",
-     "nota": "General de los jesuitas."
-    },
-    {
-     "id": "karl-marx",
-     "nota": "Aludido."
-    },
-    {
-     "id": "compania-de-jesus",
-     "nota": "Orden implicada."
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "Quién era Peter Jan Beckx",
-     "cuando": "1795 – 1853",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Peter Jan Beckx nació el 8 de febrero de 1795 en Zichem (Bélgica), dos meses después de la muerte de su padre y en una familia muy pobre; un hermano y una hermana murieron antes de que él cumpliera un año. Gracias a unos benefactores estudió en Testelt y en la escuela municipal de Aarschot. En 1815 entró en el Seminario Mayor de Malinas para prepararse al sacerdocio, fue ordenado sacerdote el 6 de marzo de 1819 y quedó destinado en Uccle, cerca de Bruselas. Ocho meses después dejó el cargo y entró en la Compañía de Jesús en Hildesheim (Hannover), donde completó sus estudios de Teología y Biblia entre 1823 y 1826."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Los duques de Anhalt-Köthen se convirtieron al catolicismo en 1825 y pidieron un capellán jesuita: Beckx fue destinado a Köthen. Allí impartió clases a niños en su propia casa, levantó una pequeña iglesia y organizó actividades espirituales. Tras la muerte del duque en 1830 se instaló en Viena, donde durante años fue el único jesuita de la ciudad. Sus sermones le dieron fama y el general Jan Roothaan le encargó negociar la fundación de colegios jesuitas en Graz, Innsbruck y Linz; también fue enviado a Lombardía, Hungría y Baviera. Enseñó Derecho canónico en el Colegio Romano (1842), fue enviado a Bélgica en 1848, fue rector del teologado jesuita de Lovaina en 1850 y volvió a Viena en 1852 como provincial de Austria y principal negociador de la orden."
-      }
-     ]
-    },
-    {
-     "titulo": "Superior general de la Compañía de Jesús",
-     "cuando": "1853 – 1887",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Como provincial de Austria asistió a la congregación general convocada en junio de 1853 tras la muerte de Roothaan. El 2 de julio, en la primera votación, fue elegido superior general de la Compañía de Jesús con 27 votos de 51; se eligieron además cuatro asistentes. La congregación expresó su preocupación por los ataques contra los jesuitas y recomendó prudencia y tacto en su defensa."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "La Wikipedia inglesa enumera las expulsiones que marcaron esos años: Rusia (1820), España (1854 y 1858), Nápoles y Sicilia (1859), Alemania (1872), Francia y sus colonias (1880) y la propia Roma (1873); durante esta última trasladó la curia general a Fiesole, cerca de Florencia, donde permaneció hasta 1895. Escribió una quincena de cartas a sus compañeros, entre ellas la de 1871 tras la ejecución de varios jesuitas franceses en la Comuna de París. Modernizó el Ratio Studiorum dando más peso a las ciencias y alentó la discusión de filósofos modernos como Kant; en septiembre de 1871 consagró la Compañía al Corazón de Jesús. Bajo su mandato los jesuitas se duplicaron, se abrieron misiones (Cuba, Colombia, Filipinas, Madagascar, Armenia, Australia) y el ultramontanismo se impuso a la corriente liberal del catolicismo. En 1883, con 88 años y enfermo, convocó una congregación general que eligió el 24 de septiembre a Anton Anderledy como vicario general con derechos de sucesión; Beckx conservó el título de superior general, pero cedió de hecho el gobierno. Murió en Roma el 4 de marzo de 1887, con 92 años."
-      }
-     ]
-    },
-    {
-     "titulo": "El Kulturkampf y la expulsión de los jesuitas",
-     "cuando": "1871 – 1878",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El Kulturkampf fue el conflicto político de siete años (1871–1878) entre la Iglesia católica alemana, encabezada por Pío IX, y el Reino de Prusia, dirigido por el canciller Otto von Bismarck, junto con otros Estados alemanes. Se dirimía el control de la Iglesia sobre la educación y los nombramientos eclesiásticos, y llevaba además un componente antipolaco.\n\nAl unificarse Alemania en 1871, el Imperio tenía 25,5 millones de protestantes (62 % de la población) y 15 millones de católicos (36,5 %). El Partido de Centro se había fundado en 1870 para defender a la Iglesia. Bismarck lo consideraba una fuerza católica y polaca que amenazaba la consolidación del Imperio, y los liberales veían a la Iglesia como una fuerza reaccionaria. El 22 de enero de 1872 el liberal Adalbert Falk sustituyó a Heinrich von Mühler al frente del ministerio prusiano de religión, educación y sanidad y se convirtió en el motor de las leyes."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Entre 1871 y 1876 el parlamento prusiano y el Reichstag, ambos con mayorías liberales, aprobaron 22 leyes del Kulturkampf, dirigidas sobre todo contra el clero, los obispos, los sacerdotes y las órdenes religiosas para imponer la supremacía del Estado sobre la Iglesia. El 11 de marzo de 1872 una ley prusiana de inspección escolar quitó a las iglesias la supervisión de la enseñanza primaria. En abril la Santa Sede rechazó a Hohenlohe como embajador alemán y Prusia suspendió sus relaciones con la Santa Sede en diciembre.\n\nEl 4 de julio de 1872 el Imperio alemán promulgó la Ley de los Jesuitas: prohibía a la Compañía de Jesús, a la que se veía como emisaria de Roma y punta de lanza del ultramontanismo, disolvía sus casas y expulsaba a sus miembros. Al año siguiente la prohibición se extendió a los redentoristas, los lazaristas, los Padres del Espíritu Santo y las Damas del Sagrado Corazón. El 20 de septiembre de 1872 los obispos prusianos protestaron en Fulda y el 23 de diciembre el papa denunció las leyes como persecución de la Iglesia. En enero de 1873 el médico y diputado Rudolf Virchow popularizó el nombre «Kulturkampf»."
-      }
-     ]
-    },
-    {
-     "titulo": "Bismarck, los socialistas y la versión del diario",
-     "cuando": "1878 – 1887",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Pasado lo más duro del Kulturkampf, Bismarck dirigió su atención a la creciente popularidad de los socialistas y a la cuestión de los aranceles. Para conseguir apoyo a sus leyes antisocialistas y a los aranceles proteccionistas dio la espalda a los liberales y buscó nuevas alianzas. La muerte de Pío IX el 7 de febrero de 1878 abrió la puerta a un acuerdo con la Iglesia: el nuevo papa, León XIII, se mostró pragmático y conciliador. Tras la dimisión de Falk en julio de 1879 y la aceptación vaticana del registro civil de los clérigos en febrero de 1880 llegaron las leyes de mitigación y de paz: en 1880 se reanudaron los pagos del Estado a las diócesis, en 1882 se restablecieron las relaciones diplomáticas de Prusia con el Vaticano y el 26 de abril de 1887 una segunda ley de paz readmitió todas las órdenes religiosas excepto la de los jesuitas. El 23 de mayo de 1887 el papa declaró terminada la lucha."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Una versión afirma que el canciller anotó en su diario que Marx respondía al jesuita Beckx, general de la Compañía de Jesús, y que Marx comentó ese extremo sin desmentirlo. La misma versión añade que en la «Gaceta del Norte de Alemania» Bismarck se presentaba como aliado de Beckx y como alguien que mantenía al movimiento socialista en un estado en el que no se podía hacer nada con él."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "Ni el artículo sobre Peter Jan Beckx ni el del Kulturkampf mencionan a Marx, un diario de Bismarck o la «Gaceta del Norte de Alemania». Las fuentes consultadas en la ficha tampoco recogen ninguna declaración de Bismarck que pusiera a Marx bajo el control del general de los jesuitas. Lo comprobado es que Bismarck combatió primero a la Iglesia y a los jesuitas y después a los socialistas. Queda por localizar el pasaje del diario y el número de la Gaceta que permitan verificar la versión."
-      }
-     ]
-    }
-   ],
-   "naturaleza": "ideales-sociales",
-   "vista": "politica"
-  },
-  {
    "id": "blackrock",
    "tipo": "hecho",
    "titulo": "BlackRock",
@@ -21323,7 +21095,7 @@ window.CRONO = {
      "nota": ""
     },
     {
-     "id": "bpi-reichsbank-guerra-mundial",
+     "id": "thomas-mckittrick",
      "nota": ""
     },
     {
@@ -21382,129 +21154,6 @@ window.CRONO = {
      "titulo": "Lo que queda abierto",
      "nivel": "hipotesis",
      "texto": "La continuidad del banco pese a la recomendación está documentada. Es el dato central sobre quién lo sostuvo.\n\nPendiente: quién defendió la revocación y por qué."
-    }
-   ],
-   "naturaleza": "banca",
-   "vista": "economia"
-  },
-  {
-   "id": "bpi-reichsbank-guerra-mundial",
-   "tipo": "hecho",
-   "titulo": "El BPI y el Reichsbank durante la Segunda Guerra Mundial",
-   "carril": "politica-economia",
-   "temas": [],
-   "fecha": {
-    "desde": 1939,
-    "hasta": 1945,
-    "fuente": "oficial"
-   },
-   "resumen": "El BPI reconoce que durante la guerra recibió 3,7 toneladas de oro del Reichsbank procedente de saqueos a los bancos centrales de Bélgica y Países Bajos; un informe estadounidense eleva el total de oro saqueado adquirido a unos 13,5 t, con unas 3,9 t retenidas al final.",
-   "segun": [
-    {
-     "autor": "jorge-guerra",
-     "obra": "bpi-torre-de-los-buitres",
-     "ubicacion": "transcripción .txt, bloque 3, arranque «Durante la guerra, el BPI…»",
-     "url": "https://www.youtube.com/watch?v=EgAcCYiBbuk",
-     "resumen": "Según el autor, el BPI aceptó oro nazi saqueado y operó cambios de divisas para la Alemania nazi. Enumera a sus directivos (presidente estadounidense, director general francés, subdirector alemán nazi, secretario italiano, asesor sueco) y concluye por su cuenta que alguien movía ambos bandos y que no eran los banqueros.",
-     "contradice": []
-    }
-   ],
-   "fecha_autor": "durante la guerra",
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "banco-pagos-internacionales",
-     "nota": ""
-    },
-    {
-     "id": "hjalmar-schacht",
-     "nota": ""
-    },
-    {
-     "id": "thomas-mckittrick",
-     "nota": ""
-    },
-    {
-     "id": "roger-auboin",
-     "nota": ""
-    },
-    {
-     "id": "paul-hechler",
-     "nota": ""
-    },
-    {
-     "id": "raffaele-pilotti",
-     "nota": ""
-    },
-    {
-     "id": "per-jacobsson",
-     "nota": ""
-    },
-    {
-     "id": "tercer-reich",
-     "nota": "(propuesta del cronista)"
-    },
-    {
-     "id": "comision-bergier",
-     "nota": "La Comisión Bergier investigó el oro alemán en Suiza; de la BIS no trató en concreto."
-    }
-   ],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "El BPI reconoce que durante la guerra recibió 3,7 toneladas de oro del Reichsbank procedente de saqueos a los bancos centrales de Bélgica y Países Bajos; un informe estadounidense eleva el total de oro saqueado adquirido a unos 13,5 t, con unas 3,9 t retenidas al final. Presidente en la guerra: el estadounidense Thomas McKittrick; director general: el francés Roger Auboin; subdirector general: el alemán Paul Hechler, miembro del partido nazi; en el consejo figuraron Hermann Schmitz, Kurt von Schröder, Walther Funk y Emil Puhl. Los datos concretos sobre el oro checoslovaco y la frase atribuida a Hechler no se han comprobado con fuente abierta.",
-    "fuentes": [
-     {
-      "titulo": "BPI: historia: el BPI en la Segunda Guerra Mundial",
-      "url": "https://www.bis.org/about/history_2ww2.htm",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "Archivos Nacionales de EE. UU.: activos de la era del Holocausto",
-      "url": "https://www.archives.gov/research/holocaust/finding-aid/military/part-1-notes.html",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "BPI: archivo: oro saqueado por la Alemania nazi",
-      "url": "https://www.bis.org/publ/bisp04.pdf",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "Informe de EE. UU. sobre oro saqueado, cap. XI",
-      "url": "https://phdn.org/archives/www.ess.uwe.ac.uk/documents/eleven.htm",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "Wikipedia (en): Bank for International Settlements",
-      "url": "https://en.wikipedia.org/wiki/Bank_for_International_Settlements",
-      "consultado": "2026-11-27"
-     }
-    ]
-   },
-   "detalle": [
-    {
-     "titulo": "El oro checoslovaco",
-     "nivel": "hecho",
-     "texto": "En marzo de 1939, en pleno apaciguamiento y tras la anexión de Checoslovaquia, el Banco de Pagos transfirió al Reichsbank 23 toneladas de oro que guardaba por cuenta checoslovaca. Lo autorizaron el Banco de Inglaterra y el de Francia, consultados con prisa; Montagu Norman lo aprobó sin consultar al Tesoro, diciendo que meter al gobierno en los asuntos bancarios del banco sería la ruina. Se considera su acto más controvertido."
-    },
-    {
-     "titulo": "Durante la guerra",
-     "nivel": "hecho",
-     "texto": "El volumen de negocio cayó un 95 % en 1943. Puhl, del Reichsbank, fue condenado en Núremberg por procesar oro dental saqueado a víctimas de los campos."
-    },
-    {
-     "titulo": "Consecuencia",
-     "nivel": "hecho",
-     "texto": "Londres y Washington miraban sus operaciones con creciente sospecha, menos sus bancos centrales. La conferencia de Bretton Woods de 1944 recomendó liquidarlo cuanto antes, lo que abrió una disputa."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "La ficha de hechos recoge los datos del propio banco; las tesis de los autores sobre el banco están en su ficha."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las transferencias y el oro saqueado están documentados. La diferencia entre la postura de los gobiernos y la de los bancos centrales es la clave para seguir el dinero.\n\nLas cifras de oro saqueado varían; ver la versión oficial."
     }
    ],
    "naturaleza": "banca",
@@ -32768,7 +32417,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "bpi-reichsbank-guerra-mundial",
+     "id": "thomas-mckittrick",
      "nota": "El oro del Reichsbank y la BIS, que la comisión no trató en concreto."
     },
     {
@@ -35191,7 +34840,24 @@ window.CRONO = {
     "texto": "8 de diciembre de 1869 – 20 de septiembre de 1870"
    },
    "resumen": "Concilio convocado por Pío IX que condena corrientes modernas y define la infalibilidad papal.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "jorge-guerra",
+     "obra": "origen-jesuita-riqueza-rothschild",
+     "ubicacion": "línea 1",
+     "url": "https://www.youtube.com/watch?v=G5krK3-SyEs",
+     "resumen": "Fija en 1870 el fin de la toma de control del Vaticano.",
+     "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "origen-jesuita-riqueza-rothschild",
+     "ubicacion": "línea 1",
+     "url": "https://www.youtube.com/watch?v=G5krK3-SyEs",
+     "resumen": "Dice que en 1870 el papa se hizo infalible y la Compañía completó su control.",
+     "contradice": []
+    }
+   ],
    "oficial": {
     "resumen": "El vigésimo concilio ecuménico, convocado por Pío IX en 1868, se abrió el 8 de diciembre de 1869 y se suspendió el 20 de septiembre de 1870 tras la toma de Roma por Italia. Condenó, entre otros, el racionalismo, el comunismo, el socialismo, el liberalismo y el materialismo, y aprobó como dogma la infalibilidad del papa.",
     "fuentes": [
@@ -35204,15 +34870,31 @@ window.CRONO = {
       "titulo": "«Vatican Council», The Catholic Encyclopedia (New Advent)",
       "url": "https://www.newadvent.org/cathen/15303a.htm",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia: Infalibilidad pontificia",
+      "url": "https://es.wikipedia.org/wiki/Infalibilidad_pontificia",
+      "consultado": "2026-11-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Papal infallibility",
+      "url": "https://en.wikipedia.org/wiki/Papal_infallibility",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Infalibilidad papal",
+      "url": "https://es.wikipedia.org/wiki/Infalibilidad_papal",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): First Vatican Council",
+      "url": "https://en.wikipedia.org/wiki/First_Vatican_Council",
+      "consultado": "2026-12-20"
      }
     ]
    },
    "citas": [],
    "conexiones": [
-    {
-     "id": "infalibilidad-papal-1870",
-     "nota": "Su definición principal."
-    },
     {
      "id": "fin-estados-pontificios-1870",
      "nota": "Lo interrumpió."
@@ -35220,21 +34902,132 @@ window.CRONO = {
     {
      "id": "concilio-trento",
      "nota": "El anterior."
+    },
+    {
+     "id": "restauracion-jesuitas-1814",
+     "nota": "Antecedente, según el autor."
     }
    ],
    "estado": "aprobado",
-   "solo_oficial": true,
    "detalle": [
     {
-     "titulo": "Contexto",
-     "nivel": "hecho",
-     "texto": "Fue el primero desde Trento, tres siglos antes, y se convocó bajo la amenaza sobre los Estados Pontificios."
+     "titulo": "La primacía de Pedro y una doctrina aún no definida",
+     "cuando": "siglos II – 1868",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Para la Iglesia católica, la infalibilidad pontificia es el efecto de una asistencia especial de Dios al papa cuando se propone definir como divinamente revelada una doctrina de fe o de moral. Descansa en la primacía del papa, es decir, en la autoridad del Romano Pontífice como intérprete supremo de lo que la Iglesia cree. Esa primacía se enseñó en concilios como Constantinopla IV (siglo IX), Lyon II (siglo XIII) y Florencia (siglo XV). Este último definió que el Romano Pontífice es sucesor de Pedro, verdadero Vicario de Cristo, cabeza de toda la Iglesia y Padre y maestro de todos los cristianos, con plena potestad para apacentar, regir y gobernar la Iglesia universal.\n\nLa palabra «infalibilidad» apareció en la literatura teológica a mediados del siglo XIV, en un tratado de Guido Terrena sobre la disputa entre los franciscanos y Juan XXII. La inerrancia de la Iglesia al definir cuestiones de fe y moral ya se sostenía en el siglo II, en escritos de Ireneo y Tertuliano. En el siglo XVII, el cardenal Roberto Belarmino afirmó en De Romano Pontífice que el papa es juez supremo en las disputas sobre fe y moral. Sus defensores dicen que la idea estaba en la teología medieval y era opinión mayoritaria en la Contrarreforma.\n\nSin embargo, antes de 1870 creer en la infalibilidad papal no era una exigencia definida de la fe católica. Hubo católicos que la negaron, como el sacerdote francés François-Philippe Mesenguy (1677-1763), cuyo catecismo la rechazaba, y el alemán Felix Blau (1754-1798), profesor en Maguncia. En 1829 el teólogo Delahogue explicaba que los ultramontanos atribuían la infalibilidad al obispo de Roma cuando habla ex cathedra, mientras los galicanos lo negaban; en 1830 Berrington y Kirk afirmaban que las definiciones papales, desprovistas de concilio general o de aceptación eclesial, no obligaban a nadie bajo pena de herejía a un asentimiento interior. En 1854 Pío IX ya había definido el dogma de la Inmaculada Concepción."
+      }
+     ]
     },
     {
-     "titulo": "Qué queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La segunda fuente (Catholic Encyclopedia) confirma la apertura el 8-12-1869, la convocatoria por la bula «Æterni Patris» (1868) y la definición de la infalibilidad; da el aplazamiento el 20-10-1870 (la ficha dice 20-09-1870, fecha de la toma de Roma). Sigue pendiente el detalle de actores e intereses económicos."
+     "titulo": "El concilio: convocatoria, bandos y votaciones",
+     "cuando": "1868 – julio de 1870",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El vigésimo concilio ecuménico —el primero desde Trento, tres siglos antes— fue convocado por Pío IX el 29 de junio de 1868, bajo la creciente amenaza del Reino de Italia sobre los Estados Pontificios. Se abrió el 8 de diciembre de 1869 y quedó interrumpido tras la toma de Roma por Italia (20 de septiembre de 1870); el 20 de octubre Pío IX lo prorrogó indefinidamente mediante la bula «Postquam Dei munere». Además de definir la primacía e infalibilidad del obispo de Roma, el concilio condenó en «Dei Filius» el racionalismo, el anarquismo, el comunismo, el socialismo, el liberalismo, el materialismo, el modernismo, el naturalismo, el panteísmo y el laicismo. Ya en 1864 Pío IX había consultado a los cardenales residentes en Roma sobre la conveniencia de un concilio; la mayoría se mostró favorable. Se enviaron invitaciones a ortodoxos, protestantes y otros no católicos, pero ninguna fue aceptada."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En febrero de 1869, un artículo de «La Civiltà Cattolica», la revista de los jesuitas, reveló que el concilio se ocuparía de la infalibilidad. La propuesta despertó facciones en toda Europa; algunos italianos llegaron a proponer un concilio rival en Nápoles. Entre los obispos había tres posturas: los partidarios decididos de definir el dogma, cuyo núcleo dirigían Henry Edward Manning e Ignatius von Senestrey; una mayoría más interesada en reforzar la autoridad papal que en la definición en sí, y una minoría, en torno al 10 %, contraria por motivos eclesiásticos y prácticos. Esta última temía alejar a católicos, dificultar la unión con los no católicos y provocar la injerencia de los gobiernos; en ella había la mayoría de los obispos alemanes y austrohúngaros, casi la mitad de los estadounidenses, un tercio de los franceses, la mayoría de los caldeos y melquitas y algunos armenios. Solo unos pocos dudaban de la doctrina misma. En septiembre de 1869, catorce de los veintidós obispos alemanes reunidos en Fulda pidieron al papa que no la definiera por la controversia del momento."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Durante el concilio circuló una multitud de folletos y artículos de prensa contra lo que se veía como un intento de Pío IX de proclamarse infalible. El cardenal Filippo Maria Guidi, arzobispo de Bolonia, propuso que se dijera que el papa está asistido por el consejo de los obispos, manifestación de la tradición de las Iglesias; Pío IX rechazó su postura y respondió: «Yo soy la tradición». El 13 de julio de 1870 se votó la sección sobre la infalibilidad: 451 padres dieron un placet sin reservas, 88 un non placet y 62 un placet iuxta modum, con enmienda; según la versión española, 50 no se presentaron a la votación. Tras conocerse el resultado, unos sesenta miembros de la oposición abandonaron Roma para no asociarse a la aprobación. La votación final, el 18 de julio, fue abrumadoramente favorable; solo dos obispos, Aloisio Riccio y Edward Fitzgerald, votaron en contra."
+      }
+     ]
+    },
+    {
+     "titulo": "Pastor aeternus: qué se definió exactamente",
+     "cuando": "18 de julio de 1870",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El 18 de julio de 1870 Pío IX promulgó la constitución dogmática «Pastor aeternus», aprobada por el concilio. En su capítulo cuarto se declara dogma divinamente revelado que el Romano Pontífice, cuando habla ex cathedra —esto es, cuando en ejercicio de su oficio de pastor y doctor de todos los cristianos, en virtud de su suprema autoridad apostólica, define una doctrina sobre fe o costumbres que debe sostener toda la Iglesia—, goza por la asistencia divina prometida a Pedro de la infalibilidad que Cristo quiso para su Iglesia al definir la fe y la moral. Por eso esas definiciones son irreformables por sí mismas y no por el consentimiento de la Iglesia. El capítulo tercero afirma que el papa tiene potestad plena y suprema de jurisdicción sobre toda la Iglesia."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La condición de ex cathedra exige tres cosas: que el papa se pronuncie sobre una cuestión de fe o moral; que hable como pastor y maestro supremo de todos los fieles, no como persona privada ni dirigido solo a un grupo, y que presente su declaración como acto definitivo, que no podrá cambiarse. El dogma no equivale a impecabilidad ni a inerrabilidad personal: el papa puede equivocarse en sus opiniones privadas, pecar y estar tentado. La infalibilidad cubre solo las definiciones solemnes. El concilio no permitió definir doctrinas nuevas: lo definido debe ser conforme a la Sagrada Escritura y a la tradición apostólica. A las declaraciones ex cathedra se debe asentimiento; a las demás, un respeto debido."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El Concilio Vaticano II reafirmó esta doctrina en la constitución «Lumen gentium», que sigue la definición del Vaticano I."
+      }
+     ]
+    },
+    {
+     "titulo": "El poder en juego: Roma, la Compañía de Jesús y la pérdida del territorio",
+     "cuando": "1870–1871",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La definición llegó en un momento crítico para el papado. El 18 de julio de 1870, día de la votación final, faltaban dos meses para que las tropas italianas entraran en Roma y pusieran fin a los últimos restos del poder temporal. Francia declaró la guerra a Prusia; al avanzar las fuerzas prusianas y alemanas del sur, las tropas francesas que protegían el dominio papal en Roma se retiraron, e Italia ocupó la ciudad el 20 de septiembre de 1870. Pío IX se consideró prisionero en el Vaticano. El concilio ya no se reanudó. Algunos obispos propusieron continuar en Malinas (Bélgica), pero no se volvió a convocar."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La reacción de varias potencias a las consecuencias políticas del dogma fue rápida: el Imperio austriaco anuló el concordato de 1855, en Prusia se desencadenó el Kulturkampf y la Francia de la Tercera República acabó rompiendo el concordato de 1801 en 1905."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien fija en 1870 el fin de la toma de control del Vaticano. Según esa lectura, al proclamarse infalible el pontífice, la Compañía de Jesús habría completado su dominio: ese año el papa se habría hecho infalible y los jesuitas habrían culminado su control sobre el Vaticano."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Queda como observación de trabajo, no como causa demostrada, que la autoridad espiritual se concentró en el momento en que desaparecía el territorio. La coincidencia cronológica es visible; convertirla en explicación causal es una hipótesis."
+      }
+     ]
+    },
+    {
+     "titulo": "Después de 1870: cisma, críticas y uso del dogma",
+     "cuando": "1871–1950",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La oposición más conocida fue la del teólogo Ignaz von Döllinger, que no aceptó la definición y fue excomulgado el 17 de abril de 1871 por el arzobispo de Múnich y Freising, Gregor von Scherr. A su alrededor se formó un grupo de sacerdotes y laicos que daría lugar a la Iglesia veterocatólica. El artículo sobre el concilio precisa que Döllinger no se incorporó formalmente a la nueva Iglesia, surgida sobre todo entre católicos de habla alemana; el primer obispo del nuevo grupo, Joseph H. Reinkens, fue consagrado en Alemania por el obispo jansenista de Utrecht Johannes Heykamp. En 1889 los veterocatólicos europeos se unieron en la Unión de Utrecht. Ninguno de los obispos que se habían opuesto a definir el dogma por inoportuno se negó a aceptarlo después."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En Gran Bretaña, el primer ministro William Ewart Gladstone atacó el concilio y publicó un panfleto en el que describió a la Iglesia católica como «una monarquía asiática». El canciller alemán Otto von Bismarck temía que la infalibilidad sirviera de instrumento para controlar a los católicos alemanes. En la Francia republicana, el auge del ultramontanismo llevó al Estado a endurecer su política hasta revocar el concordato en 1905 y separar Iglesia y Estado."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El uso posterior del dogma ha sido discutido. Un papa invoca la infalibilidad cuando proclama un dogma; el de la Asunción de la Virgen María, proclamado por Pío XII el 1 de noviembre de 1950, es el único definido después de 1870, aunque hubo consultas con los obispos. La Inmaculada Concepción de 1854 suele considerarse también una declaración ex cathedra."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El teólogo Hans Küng publicó en 1970 «¿Infalible? Una pregunta», en el que negaba que la infalibilidad papal se dedujera de las Escrituras y la explicaba por factores históricos: el deseo de estabilidad tras la Revolución Francesa, la industrialización, el liberalismo y el socialismo, la defensa de los Estados Pontificios frente a la unificación italiana y el interés de Pío IX. La Santa Sede le retiró en 1979 la licencia para enseñar teología católica, aunque no lo excomulgó."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguno de los artículos consultados da base a la idea de una toma de control del Vaticano por los jesuitas. Que «La Civiltà Cattolica» anunciara en febrero de 1869 que la infalibilidad estaba en la agenda, o que el concilio se convocara en plena ofensiva italiana contra los Estados Pontificios, no permite concluir que la Compañía dirigiera la definición. Las fuentes consultadas tampoco detallan quién financió la campaña a favor del dogma ni cuánto costó el concilio."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La voz «Vatican Council» de The Catholic Encyclopedia confirma la apertura el 8 de diciembre de 1869, la convocatoria por la bula «Æterni Patris» (1868) y la definición de la infalibilidad; en cambio, da el aplazamiento el 20 de octubre de 1870, mientras que la versión oficial recoge el 20 de septiembre de 1870, fecha de la toma de Roma. Queda pendiente cotejar esa diferencia y el detalle de actores e intereses económicos."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Los recuentos de la votación final no coinciden del todo. El artículo inglés sobre el concilio da 533 votos a favor y 2 en contra; el artículo inglés sobre la infalibilidad y un pasaje del español dan 433 a favor y 2 en contra, y el español habla en ese pasaje de 435 padres presentes. El mismo artículo español había dado antes 533 a favor, 2 en contra y 55 que no votaron. Conviene cotejarlo con las actas."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Hay además lecturas historiográficas enfrentadas sobre si la definición fue una demanda extendida o una maniobra orquestada. El artículo inglés recoge la tesis del sacerdote August Bernhard Hasler, para quien la aprobación se preparó cuidadosamente y hubo una oposición mucho mayor de la que admitieron los infalibilistas, y la crítica de Mark E. Powell, que considera a Hasler un polemista que exagera."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Tampoco está demostrado en lo leído que la coincidencia entre la definición y la pérdida del poder temporal deba leerse como causa, ni que la Compañía de Jesús fuera la promotora. El uso efectivo del dogma —si se ejerce rara vez o a menudo— también se discute."
+      }
+     ]
     }
+   ],
+   "alias": [
+    "infalibilidad-papal-1870"
    ],
    "vista": "religion"
   },
@@ -36708,7 +36501,7 @@ window.CRONO = {
    },
    "conexiones": [
     {
-     "id": "experimento-michelson-morley",
+     "id": "albert-michelson",
      "nota": "Según Artur Sala, el debate abierto en 1887 se cerró por consenso en 1927."
     },
     {
@@ -39485,7 +39278,7 @@ window.CRONO = {
      "nota": "Artur Sala menciona a Louis Pasteur en este episodio."
     },
     {
-     "id": "libro-bechamp-or-pasteur",
+     "id": "ethel-douglas-hume",
      "nota": "Libro que acusa a Pasteur de plagiar a Béchamp."
     },
     {
@@ -54479,364 +54272,11 @@ window.CRONO = {
    },
    "conexiones": [
     {
-     "id": "experimento-michelson-morley",
+     "id": "albert-michelson",
      "nota": "Versión modificada de su método."
     }
    ],
    "estado": "aprobado",
-   "vista": "ciencia"
-  },
-  {
-   "id": "experimento-michelson-morley",
-   "tipo": "hecho",
-   "titulo": "Experimento de Michelson y Morley",
-   "carril": "ciencia-saber",
-   "naturaleza": "ciencia",
-   "temas": [],
-   "fecha": {
-    "desde": 1887
-   },
-   "resumen": "Experimento de 1887 de Michelson y Morley para medir el movimiento de la Tierra respecto al éter, y su resultado fue base experimental de la relatividad.",
-   "segun": [
-    {
-     "autor": "nacho-lopez-cabanas",
-     "obra": "charla-teoria-del-todo-1",
-     "ubicacion": "min. 16:16",
-     "url": "https://www.youtube.com/watch?v=xhj0kiXCXY8&t=976s",
-     "resumen": "Según el autor, el experimento de 1887 descartó solo un éter estático, porque estaba diseñado para detectarlo; un éter dinámico seguiría siendo posible. Añade que de él salió la velocidad de la luz de 300.000 km/s.",
-     "contradice": [],
-     "coincide": [
-      "artur-sala"
-     ]
-    },
-    {
-     "autor": "artur-sala",
-     "obra": "directo-ciencia-manipulada",
-     "ubicacion": "min. 9:10",
-     "url": "https://www.youtube.com/watch?v=d1O8AvtEzVQ&t=550s",
-     "resumen": "En la universidad se presenta como el triunfo del materialismo que acabó con el éter, pero es falso: el debate siguió hasta 1927. Además buscaba un éter distinto del de la tradición. Junto a Béchamp y Pasteur, es una de las dos controversias clave de la ciencia moderna.",
-     "contradice": []
-    },
-    {
-     "autor": "artur-sala",
-     "obra": "magna-ciencia-plural21",
-     "ubicacion": "charla, bloque «física: el éter» (transcripción .txt sin minutaje)",
-     "url": "https://www.youtube.com/watch?v=SpMExDKTRzc",
-     "resumen": "Según el autor, atribuir al experimento de 1887 el fin del éter es rotundamente falso: el debate siguió vigente décadas, y sus dos días de trabajo y cuatro horas de medidas no se comparan con las más de 10.000 horas de Miller.",
-     "contradice": []
-    },
-    {
-     "autor": "artur-sala",
-     "obra": "directo-eter",
-     "ubicacion": "min. 19:02",
-     "url": null,
-     "resumen": "Según el autor, estuvo muy mal planteado: brazos cortos (da 16 m), sin considerar latitud, altura ni hora del día, y solo seis horas y media de medidas en cuatro días.",
-     "contradice": [],
-     "coincide": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: fue un intento de medir el movimiento de la Tierra respecto al éter, el supuesto medio portador de la luz. Lo realizaron entre abril y julio de 1887 los estadounidenses Albert A. Michelson (Nobel de Física 1907) y Edward Morley, en la actual Universidad Case de la Reserva Occidental (Cleveland), y se publicó en noviembre. Su resultado fue luego la base experimental de la teoría de la relatividad. En 1887 Michelson y Morley intentaron medir la velocidad de la Tierra respecto al éter comparando haces de luz en distintas direcciones: esperaban un desplazamiento de unas 0,4 franjas y hallaron 0,01, un resultado nulo. No cerró el debate de golpe: Dayton Miller anunció en los años 20 resultados positivos, que otros no pudieron reproducir y que un análisis posterior atribuyó a cambios de temperatura. La relatividad especial (1905) explicó el resultado sin necesidad de éter. La velocidad de la luz, unos 300.000 km/s, ya se había medido antes por otros métodos (Fizeau en 1849, Foucault en 1862 y el propio Michelson en 1879). Contexto: el experimento comparaba la velocidad de la luz en dos direcciones perpendiculares para detectar el «viento de éter». No encontraron diferencia significativa, y el resultado se considera la primera evidencia sólida contra las teorías del éter. Einstein escribió que, sin ese resultado embarazoso, nadie habría visto la relatividad como una salida. Época y lugar: Cleveland (Estados Unidos), a finales del siglo XIX. El recorrido de la luz era de unos 11 m, no 16. Repeticiones posteriores (Kennedy 1926, Illingworth 1927, Joos 1930, Kennedy-Thorndike 1932) y los resonadores ópticos actuales tampoco hallan viento de éter.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Luminiferous aether",
-      "url": "https://en.wikipedia.org/wiki/Luminiferous_aether",
-      "consultado": "2026-11-12"
-     },
-     {
-      "titulo": "Wikipedia: Timeline of luminiferous aether",
-      "url": "https://en.wikipedia.org/wiki/Timeline_of_luminiferous_aether",
-      "consultado": "2026-11-12"
-     },
-     {
-      "titulo": "APS News: July 1849, Fizeau publishes results of speed of light experiment",
-      "url": "https://www.aps.org/apsnews/2010/07/fizeau-speed-of-light-experiment",
-      "consultado": "2026-11-12"
-     },
-     {
-      "titulo": "Wikipedia (es): Experimento de Michelson y Morley",
-      "url": "https://es.wikipedia.org/wiki/Experimento_de_Michelson_y_Morley",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia: Michelson–Morley experiment",
-      "url": "https://en.wikipedia.org/wiki/Michelson–Morley_experiment",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia: Kennedy–Thorndike experiment",
-      "url": "https://en.wikipedia.org/wiki/Kennedy–Thorndike_experiment",
-      "consultado": "2026-12-07"
-     },
-     {
-      "titulo": "Wikipedia (en): Dayton Miller",
-      "url": "https://en.wikipedia.org/wiki/Dayton_Miller",
-      "consultado": "2026-12-19"
-     }
-    ]
-   },
-   "conexiones": [
-    {
-     "id": "eter-luminifero",
-     "nota": "Buscaba el éter y no lo encontró."
-    },
-    {
-     "id": "relatividad-especial",
-     "nota": "La relatividad prescinde del éter."
-    },
-    {
-     "id": "albert-michelson",
-     "nota": "Físico estadounidense, Nobel de Física 1907, que hizo el experimento."
-    },
-    {
-     "id": "edward-morley",
-     "nota": "Colaborador de Michelson en 1887."
-    }
-   ],
-   "estado": "aprobado",
-   "citas": [],
-   "detalle": [
-    {
-     "titulo": "Antecedentes: el éter y el primer interferómetro",
-     "cuando": "1818 – 1882",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En el siglo XIX la física razonaba por analogía: las olas necesitan un medio y el sonido necesita aire; la luz, que también es una onda, debía viajar por un medio material, el éter luminífero. Como la luz atraviesa el vacío, se suponía que el propio vacío estaba lleno de éter. Se le atribuía una combinación de propiedades muy inusual: la luz viaja a gran velocidad y los cuerpos lo atraviesan sin fricción ni arrastre evidentes. Averiguar sus propiedades se convirtió en una prioridad de la física del siglo XIX.\n\nLa Tierra orbita el Sol a unos 30 km/s (108 000 km/h). Cabía suponer que el éter estuviera quieto y la Tierra lo arrastrara solo en parte (Fresnel, 1818) o que lo arrastrara por completo (Stokes, 1844). Maxwell (1865) reconoció el carácter electromagnético de la luz, pero sus ecuaciones se seguían leyendo como ondas en un éter de estado de movimiento desconocido. Se prefirió la idea de Fresnel de un éter casi estacionario porque parecía respaldarla el experimento de Fizeau (1851) y la aberración de la luz de las estrellas. Si la Tierra se movía a través de él, debería notarse un «viento de éter» que variaba con la hora del día y la estación."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "La velocidad de la Tierra es aproximadamente una centésima del uno por ciento de la de la luz. Los métodos de Fizeau y Foucault medían la velocidad de la luz con una precisión quizá del 5 %, insuficiente para apreciar un efecto de primer orden (proporcional a v/c). Los experimentos de primer orden daban resultados negativos que el coeficiente de arrastre de Fresnel explicaba. En 1878 Maxwell señaló que solo un aparato capaz de medir efectos de segundo orden (proporcionales a v²/c²) podía aspirar a detectar la deriva del éter.\n\nMichelson empezó a medir la velocidad de la luz en 1877, como instructor en la Academia Naval de Annapolis. En 1881, mientras completaba sus estudios en Alemania y había dejado el servicio activo de la Marina, usó un prototipo de interferómetro: un espejo semiplateado dividía un haz en dos rayos perpendiculares que recorrían sendos brazos y se recombinaban formando franjas de interferencia. Si la Tierra avanzaba por el éter, el rayo paralelo al viento debía tardar más que el perpendicular y las franjas se desplazarían."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Michelson esperaba un desplazamiento de 0,04 franjas; la mayor desviación media que midió (en dirección noroeste) fue de 0,018 y la mayoría de las lecturas, mucho menores. Concluyó que debía rechazarse el éter estacionario de Fresnel y confirmarse el arrastre total de Stokes. Sin embargo, Alfred Potier, y después Lorentz, le señalaron un error de cálculo: el desplazamiento esperado era solo de 0,02 franjas. El aparato tenía errores experimentales demasiado grandes para concluir nada sobre el viento de éter; al menos, el prototipo demostró que el método era viable."
-      }
-     ]
-    },
-    {
-     "titulo": "Cleveland, 1887: el experimento y su resultado nulo",
-     "cuando": "1885 – 1887",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En 1885 Michelson, profesor de física en la Escuela Case de Ciencias Aplicadas, empezó a colaborar con Edward Morley, profesor de química de la Universidad de la Reserva Occidental (WRU). Ambas instituciones compartían campus en el este de Cleveland. Dedicaron mucho tiempo y dinero a confirmar con más precisión el experimento de Fizeau de 1851 sobre el coeficiente de arrastre de Fresnel, a mejorar el ensayo de 1881 y a fijar la longitud de onda de la luz como patrón de longitud. Las ópticas de calidad del interferómetro las fabricó John Brashear. En septiembre de 1885 Michelson sufrió una crisis de salud mental, de la que se recuperó en octubre; Morley la atribuyó al trabajo intenso con que preparaba los experimentos. En 1886 confirmaron el coeficiente de arrastre de Fresnel, resultado que se tomó como confirmación del éter estacionario y que reforzó sus esperanzas de encontrar el viento de éter."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Construyeron un interferómetro mejorado, con precisión más que suficiente para el efecto esperado. Las observaciones se hicieron en varios periodos concentrados entre abril y julio de 1887, en el sótano del dormitorio Adelbert de la WRU (después Pierce Hall, demolido en 1962). La luz se reflejaba una y otra vez en los brazos hasta recorrer unos 11 metros, con lo que la deriva esperada subía a unas 0,4 franjas. Para aislar el aparato de vibraciones y cambios térmicos se montó en una sala cerrada de un edificio de muros de piedra, sobre un bloque de arenisca de unos 30,5 cm de espesor y 152,4 cm de lado que flotaba en una cubeta circular de mercurio. El bloque giraba casi sin fricción con un leve empujón. Estimaron que serían detectables efectos de unas 0,01 franjas.\n\nPara alinear el equipo se usaba luz amarilla de una llama de sodio; para medir, luz blanca, cuyo patrón de franjas de colores era más fácil de seguir a ojo. Sin los medios modernos de control térmico las franjas se desplazaban solas y a veces desaparecían por vibraciones del tráfico de caballos o de tormentas lejanas. La hipótesis del viento de éter predecía un efecto sinusoidal, con dos máximos y dos mínimos por vuelta del aparato, y variaciones a lo largo del año."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "El artículo publicado en noviembre de 1887 en el American Journal of Science no encontró diferencia significativa entre la velocidad de la luz en la dirección del movimiento y en la perpendicular. La medición fue como mucho una cuadragésima parte del desplazamiento esperado. Como el desplazamiento es proporcional al cuadrado de la velocidad, concluyeron que la velocidad del éter, si existía, sería «probablemente menos de un sexto» y «ciertamente menos de un cuarto» de la velocidad orbital de la Tierra. El resultado quedaba dentro del error experimental y era compatible con cero. En una carta a Lord Rayleigh de agosto de 1887, Michelson lo llamó «decididamente negativo». El ensayo pasó a ser «el experimento fallido más famoso de la historia».\n\nDespués, Michelson y Morley abandonaron las mediciones de deriva del éter y emplearon la técnica desarrollada para fijar la longitud de onda de la luz como patrón de longitud. Michelson obtuvo el Nobel de Física en 1907. La versión oficial de la ficha y la Wikipedia en español consideran el resultado la primera evidencia sólida contra las teorías de un éter estacionario y el inicio de una línea de investigación que desembocó en la relatividad especial."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sostiene que el experimento estuvo mal planteado: los brazos eran cortos (se habla de 16 metros) y no se habrían tenido en cuenta la latitud, la altura ni la hora del día. La misma lectura reduce el trabajo experimental a seis horas y media de medidas repartidas en cuatro días."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sostiene que el experimento sirvió para establecer que la luz viaja a unos 300 000 km/s."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "La versión oficial de la ficha y la Wikipedia en español dan al recorrido óptico unos 11 metros, no 16, y describen un interferómetro mejorado con precisión suficiente para el efecto esperado. La ficha recuerda además que la velocidad de la luz, unos 300 000 km/s, ya se había medido antes por otros métodos: Fizeau en 1849, Foucault en 1862 y el propio Michelson en 1879."
-      }
-     ]
-    },
-    {
-     "titulo": "De la contracción de Lorentz a la relatividad especial",
-     "cuando": "1889 – 1905",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El resultado nulo dejó a la física ante una contradicción: el experimento de Fizeau y su repetición de 1886 parecían confirmar el éter estacionario con arrastre parcial y refutar el arrastre total, mientras el de 1887 parecía confirmar el arrastre total y refutar el estacionario. En 1889 George FitzGerald propuso, en una carta a la misma revista que había publicado el trabajo, que los cuerpos se contraen en la dirección del movimiento justo en la proporción necesaria para compensar el retardo de la luz: era «casi la única hipótesis» que conciliaba los datos. Lorentz la propuso de forma independiente en 1892. La idea se consideró ad hoc, porque no había razón para suponer que las fuerzas que mantienen unida la materia fueran de origen eléctrico; en parte la motivó el hallazgo de Oliver Heaviside (1888) de que los campos electrostáticos se contraen en la dirección del movimiento."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Larmor (1897), Lorentz (1904) y Poincaré (1905) ampliaron la hipótesis hasta la transformación completa de Lorentz, con dilatación del tiempo. Lorentz mostró en 1904 que el factor indeterminado era la unidad, y Poincaré que solo así las transformaciones forman un grupo compatible con el principio de relatividad. En 1905 Einstein dedujo la transformación de Lorentz, la contracción de longitudes y la dilatación del tiempo de dos postulados: el principio de relatividad y la constancia de la velocidad de la luz. Desaparecía el carácter ad hoc de la contracción y el éter estacionario se quedaba sin papel en la teoría. El resultado nulo se sumó a otros del mismo tipo: Trouton–Noble (1903) y Rayleigh–Brace (1902–1904)."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Los historiadores discrepan sobre cuánto influyó el experimento en Einstein: unos sostienen que apenas pesó en su camino hacia la relatividad y otros ven indicios de influencia en sus declaraciones. El propio Einstein escribió que, si el experimento no hubiera puesto a los físicos en una situación muy embarazosa, nadie habría visto la relatividad como una redención a medio camino. En todo caso, el resultado nulo ayudó a que la constancia de la velocidad de la luz se aceptara pronto y de forma general. La conclusión de Michelson de 1881 a favor del arrastre total de Stokes no se sostuvo: el arrastre completo contradice la aberración de la luz de las estrellas y otros experimentos, y Lorentz mostró ya en 1886 que el intento de Stokes de explicarla era contradictorio. Más tarde, el experimento de Hammar (1935) descartó también el arrastre del éter dentro de la materia."
-      }
-     ]
-    },
-    {
-     "titulo": "El pulso por el éter: Dayton Miller y las pruebas posteriores",
-     "cuando": "1900 – 2015",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Morley no quedó convencido con el resultado. En 1900 empezó a trabajar con Dayton C. Miller (1866–1941), físico del Case School de Cleveland, y en 1904 ambos publicaron otro resultado nulo. Miller, defensor del éter y opositor de la relatividad, siguió refinando la técnica: construyó interferómetros cada vez mayores, hasta uno de 32 metros de brazos efectivos, y lo probó en lugares como la cima del monte Wilson, bajo un cobertizo de paredes finas, en gran parte de lona, para que las paredes no bloquearan el supuesto viento de éter. De datos ruidosos e irregulares extrajo una y otra vez una pequeña señal positiva que variaba con la rotación del aparato, con el día sideral y con el año. En los años veinte sus mediciones daban unos 10 km/s, frente a los casi 30 km/s que se esperaban solo del movimiento orbital de la Tierra. Lo atribuyó al arrastre parcial del éter, aunque no dio una explicación detallada. Sus hallazgos se discutieron en una reunión de 1928 con Michelson y Lorentz, y hubo acuerdo en que hacía falta más experimentación."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Varios autores coinciden en que presentar el experimento de 1887 como el triunfo del materialismo que acabó con el éter es rotundamente falso. Sostienen que el debate siguió vigente hasta 1927, décadas después del ensayo, y contraponen las dos jornadas y cuatro horas de medidas de aquel año a las más de 10 000 horas de trabajo que atribuyen a Dayton Miller."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Para algunos autores, el éter que buscaban Michelson y Morley no era el de la tradición. Consideran esta controversia, junto a la que enfrentó a Béchamp y Pasteur, una de las dos cuestiones clave de la ciencia moderna."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Las cifras de Miller no se reprodujeron. Kennedy encontró en el monte Wilson una deriva unas diez veces menor y ningún efecto estacional. Joos (1930), con brazos de cuarzo de 21 m, no vio desplazamientos periódicos y fijó en 1,5 km/s el límite superior del viento de éter. Ya entonces hubo críticas que le acusaban de sobreestimar la precisión; Miller respondió que sus mediciones seguían el tiempo sideral y no el ciclo día-noche, por lo que no podían deberse al calor solar, y que en las cumbres el viento de éter sería mayor.\n\nEn 1955 Robert S. Shankland, S. W. McCuskey, F. C. Leone y G. Kuerti reanalizaron los datos. Concluyeron que la señal era en parte fluctuación estadística y en parte efecto de temperaturas locales, pues Miller dejó el aparato abierto a los elementos en mayor medida que otros experimentadores. No hallaron señal estadísticamente significativa y atribuyeron el resultado a un error sistemático. En 2006 Roberts volvió a analizar los datos originales con técnicas modernas y juzgó las señales aparentes estadísticamente insignificantes; también señaló que las técnicas primitivas de reducción de datos de la época podían crear señales periódicas donde no las había. Einstein había apuntado antes que la altitud y la temperatura podían ser fuentes de error."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Una lectura minoritaria sostiene que el experimento solo descartó un éter estático, porque el aparato estaba diseñado para detectar ese tipo de éter; un éter dinámico seguiría siendo posible."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "En 1926 y 1927 Roy J. Kennedy y K. K. Illingworth mejoraron la sensibilidad con un método óptico capaz de detectar entre 1/1500 y 1/300 de franja. Joos usó un interferómetro automatizado de cuarzo fundido de 21 m y fotografió las franjas durante decenas de vueltas. Luego vinieron los ensayos de Kennedy–Thorndike (1932), con brazos de longitud desigual, y de Ives–Stilwell (1938). Robertson (1949) y otros mostraron que esos tres experimentos bastan para deducir la transformación de Lorentz.\n\nEn 1979 Brillet y Hall situaron el límite de anisotropía de la velocidad de la luz en Δc/c ≈ 10⁻¹⁵. En 2009, los resonadores ópticos confirmaron la ausencia de viento de éter a un nivel de 10⁻¹⁷. Desde 2015, los resonadores ópticos y de microondas han alcanzado Δc/c ≈ 10⁻¹⁸, y otras pruebas de invariancia de Lorentz, como las de comparación de relojes, dan confirmaciones aún más precisas. Michelson nunca aceptó del todo su resultado nulo y este lo persiguió el resto de su vida."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "Lo comprobado es el resultado nulo de 1887 y que las repeticiones posteriores, con mucha más sensibilidad, han dado también resultados nulos. Lo que se discute es qué se descarta con eso. La lectura habitual es que no hace falta ningún éter para explicar la luz; hay quien sostiene que solo se descarta un tipo de éter, el estático."
-      },
-      {
-       "nivel": "hipotesis",
-       "texto": "Decidir entre esas lecturas exige separar qué propiedades se atribuyen exactamente al llamado éter dinámico y qué medida las pondría a prueba; ninguna fuente leída hoy lo hace. Tampoco está cerrado cuánto pesó el experimento en el camino de Einstein hacia la relatividad: los historiadores discrepan. La ficha no toma partido: son dos interpretaciones del mismo dato."
-      }
-     ]
-    }
-   ],
-   "vista": "ciencia"
-  },
-  {
-   "id": "experimento-miller-viento-eter",
-   "tipo": "hecho",
-   "titulo": "Los experimentos de viento de éter de Dayton Miller",
-   "carril": "ciencia-saber",
-   "naturaleza": "ciencia",
-   "temas": [],
-   "fecha": {
-    "desde": 1925,
-    "hasta": 1926
-   },
-   "resumen": "Serie de mediciones interferométricas con las que Dayton Miller creyó detectar el viento de éter.",
-   "segun": [
-    {
-     "autor": "artur-sala",
-     "obra": "magna-ciencia-plural21",
-     "ubicacion": "charla, bloque «física: el éter» (transcripción .txt sin minutaje)",
-     "url": "https://www.youtube.com/watch?v=SpMExDKTRzc",
-     "resumen": "Según el autor, Miller midió en 1925-1926, desde montañas de California y con un interferómetro mejor, dos vientos de éter: el de la rotación terrestre, con ciclo de doce horas y dependencia de la latitud, y el del sistema solar respecto de la galaxia, con oscilación anual. Acumuló más de 10.000 horas de observación y empleó el tiempo sideral.",
-     "contradice": []
-    },
-    {
-     "autor": "artur-sala",
-     "obra": "directo-eter",
-     "ubicacion": "min. 24:17",
-     "url": null,
-     "resumen": "Según el autor, Miller usó un recorrido de 64 m, controló temperatura y materiales, midió en Mount Wilson los veranos de 1924 y 1925 (da 10.000 horas) y obtuvo un resultado positivo que variaba con la hora.",
-     "contradice": [],
-     "coincide": []
-    },
-    {
-     "autor": "artur-sala",
-     "obra": "directo-eter",
-     "ubicacion": "min. 31:14",
-     "url": null,
-     "resumen": "Según el autor, hacia 1940 Shankland desacreditó el trabajo atribuyéndole errores que Miller ya había previsto, sin que este pudiera responder.",
-     "contradice": [],
-     "coincide": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: una larga serie de mediciones con un interferómetro, hechas por Dayton Miller en los años 20, para detectar el movimiento de la Tierra respecto al éter. Dayton Miller realizó en 1925 y 1926, sobre todo en el observatorio de Mount Wilson (California), millones de lecturas con un interferómetro muy sensible y creyó medir una deriva del éter de unos 8-10 km/s, dependiente del tiempo sideral. Sus resultados no se han reproducido y el análisis de Shankland (1955) los atribuyó a errores sistemáticos, principalmente gradientes de temperatura. Hoy se consideran compatibles con un resultado nulo, y la relatividad especial no necesita el éter. Época y lugar: Observatorio de Mount Wilson (California, Estados Unidos), en el periodo de entreguerras (1918-1939). El análisis de Shankland no es de 1940: empezó en 1952 y se publicó en 1955, con Miller ya fallecido (1941). El efecto que Miller medía era mucho menor del esperado para un éter en reposo. Kennedy y Thorndike, que el autor cita entre los resultados positivos, obtuvieron un resultado nulo.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Dayton Miller",
-      "url": "https://en.wikipedia.org/wiki/Dayton_Miller",
-      "consultado": "2026-11-15"
-     },
-     {
-      "titulo": "Wikipedia: Michelson–Morley experiment",
-      "url": "https://en.wikipedia.org/wiki/Michelson%E2%80%93Morley_experiment",
-      "consultado": "2026-11-15"
-     },
-     {
-      "titulo": "Wikipedia: Robert S. Shankland",
-      "url": "https://en.wikipedia.org/wiki/Robert_S._Shankland",
-      "consultado": "2026-12-07"
-     },
-     {
-      "titulo": "Wikipedia: Kennedy–Thorndike experiment",
-      "url": "https://en.wikipedia.org/wiki/Kennedy–Thorndike_experiment",
-      "consultado": "2026-12-07"
-     }
-    ]
-   },
-   "citas": [
-    {
-     "resumen": "Einstein escribió que, si se confirmara el resultado positivo de Miller, la relatividad especial y con ella la general en su forma actual quedarían invalidadas; añadía que probablemente se debía a errores por temperatura o altitud. La carta es de 1925 a Edwin E. Slosson, no de 1927.",
-     "atribuida_a": "Albert Einstein",
-     "verificacion": "verificada",
-     "fuente": "Carta a Edwin E. Slosson (1925); contenido recogido en Wikipedia, «Dayton Miller» (https://en.wikipedia.org/wiki/Dayton_Miller)"
-    }
-   ],
-   "conexiones": [
-    {
-     "id": "eter-luminifero",
-     "nota": "El experimento pretendía medir el movimiento de la Tierra a través del éter."
-    },
-    {
-     "id": "experimento-michelson-morley",
-     "nota": "El autor lo presenta como una repetición mejorada y mucho más larga del experimento de 1887."
-    },
-    {
-     "id": "relatividad-especial",
-     "nota": "Un resultado positivo habría puesto en cuestión la relatividad, según la cita que recoge el autor."
-    },
-    {
-     "id": "dayton-miller",
-     "nota": "Lo llevó a cabo Dayton Miller."
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "Quién era Miller",
-     "nivel": "hecho",
-     "texto": "Dayton Clarence Miller (1866-1941) fue un físico, astrónomo y acústico estadounidense nacido en Ohio, doctor en astronomía por Princeton en 1890. Pasó toda su carrera enseñando física en la Escuela Case de Ciencias Aplicadas de Cleveland, de cuyo departamento fue jefe de 1893 a 1936: es decir, en el mismo centro donde Michelson y Morley habían hecho su experimento. Tras el descubrimiento de los rayos X en 1895 hizo algunas de las primeras fotografías de objetos ocultos, como una bala dentro de una pierna. Fue secretario, vicepresidente y presidente de la Sociedad Americana de Física en los años 20 y miembro fundador, y presidente de 1931 a 1933, de la Sociedad Acústica de América.\n\nEra un defensor de la teoría del éter y del espacio absoluto, y un opositor de la relatividad de Einstein. No era un aficionado: era un físico plenamente integrado en las instituciones de su época."
-    },
-    {
-     "titulo": "De 1900 a las montañas de California",
-     "nivel": "hecho",
-     "texto": "En 1900 empezó a trabajar con Edward Morley en detectar la deriva del éter, entonces uno de los temas candentes de la física fundamental. Con el mismo aparato básico que el experimento de Michelson y Morley, publicaron en 1904 otro resultado nulo, que luego se citó como apoyo a la relatividad. Después Miller siguió refinando su técnica durante años, hasta construir el interferómetro más sensible de su tiempo. El trabajo de 1925-1926 se hizo sobre todo en el observatorio de Mount Wilson, en California, a gran altura.\n\nLas cifras son enormes. Hizo más de 326.000 vueltas del interferómetro con 16 lecturas cada una, más de 5,2 millones de medidas, con luz blanca y brazos de 32 metros. Según la fuente, el resultado casi siempre fue el mismo: un desplazamiento de unas 0,12 franjas, incompatible con cero, con una fase que apuntaba a un ápice en la constelación del Dorado. De la amplitud salía una deriva de unos 9 km/s, un tercio de la velocidad orbital de la Tierra; de la fase, que el sistema solar se dirigía hacia Dorado a unos 227 km/s. Miller lo presentó como una indicación positiva de un viento de éter. (La misma fuente da en otro pasaje 0,08 franjas como valor de Miller; la ficha recoge solo la deriva de unos 8-10 km/s.)"
-    },
-    {
-     "titulo": "Por qué no se aceptó",
-     "nivel": "hecho",
-     "texto": "El efecto que veía Miller era muy pequeño, mucho menor que el esperado para un éter estacionario. Para que fuera compatible con un éter, había que suponer que la Tierra lo arrastraba en mucha mayor medida de lo que preveían las teorías, y valores tan altos quedaban descartados por otros fenómenos, como la aberración estelar. Además, su medida estaba estadísticamente lejos de las que hacían los demás: en muchos experimentos se observaban desplazamientos de unas 0,01 franjas, y las de Miller no se duplicaron en ningún otro sitio, ni siquiera en sus propios ensayos de 1904 con Morley, que daban una deriva de solo 0,015.\n\nSus críticos sostuvieron que había sobrestimado la precisión de sus resultados y que sus medidas eran perfectamente compatibles con una diferencia de franjas nula, que era lo que daba todo lo demás. Georg Joos repitió el experimento con un montaje muy parecido, con brazos de 21 metros en lugar de 32, y obtuvo resultados unas 50 veces menores. Miller respondió que los experimentos nulos se hacían a poca altura y dentro de edificios, donde el viento de éter sería débil. Pero, en su resumen final, reconoce que sus resultados no variaban entre Cleveland y Mount Wilson, lo que debilita ese argumento de la altura. Durante los años 20 se hicieron otros experimentos, de interferometría y con técnicas distintas, que también dieron nulo; ya entonces se tendía a ver el trabajo de Miller como una anomalía estadística."
-    },
-    {
-     "titulo": "Einstein, la temperatura y el tiempo sidéreo",
-     "nivel": "hecho",
-     "texto": "Einstein se interesó por estos resultados y reconoció que un resultado positivo de éter invalidaría la relatividad especial, pero comentó que la altitud y las temperaturas podían ser fuentes de error. Miller contestó que sabía bien que la temperatura afectaba a las medidas y que no era tan ingenuo como para no tenerlo en cuenta.\n\nSu argumento principal es otro. Miller señaló que el desplazamiento nunca mostraba una periodicidad ligada a la hora civil, el ciclo día-noche, como cabría esperar de un efecto térmico por el calentamiento del sol, sino al tiempo sidéreo, es decir, a qué punto de las constelaciones apuntaba el aparato, lo que ocurre a horas distintas según la época del año. Es el punto en que apoyaba que su señal no era un artefacto de la temperatura."
-    },
-    {
-     "titulo": "El nuevo análisis de Shankland (1955)",
-     "nivel": "hecho",
-     "texto": "En 1955 Robert S. Shankland, con S. W. McCuskey, F. C. Leone y G. Kuerti, volvió a analizar los datos de Miller. Observaron que la señal que Miller veía en 1933 estaba formada por puntos que eran promedios de varios centenares de medidas cada uno, y que su magnitud era más de diez veces menor que la resolución con que se anotaban las medidas. Sacar de ahí un único valor es estadísticamente imposible: los datos son demasiado variables para decir que un número es mejor que otro, y para Shankland apoyan un resultado nulo tanto como el positivo de Miller.\n\nSu conclusión fue que la señal de Miller se debía en parte a fluctuaciones estadísticas y en parte a las condiciones locales de temperatura, y que era un error sistemático y no la existencia de un éter. En particular, señaló que Miller no se había protegido bastante de los gradientes térmicos de la sala, porque, a diferencia de la mayoría de los experimentos de interferometría, había dejado el aparato deliberadamente algo abierto a los elementos."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Artur Sala sostiene que Miller midió en 1925-1926, desde montañas de California y con un interferómetro mejor, dos vientos de éter distintos: el de la rotación terrestre, con un ciclo de doce horas y una dependencia de la latitud, y el del sistema solar respecto de la galaxia, con una oscilación anual. Dice que acumuló más de 10.000 horas de observación y que empleó el tiempo sidéreo.\n\nEs su lectura. Coincide con Miller en lo que él mismo afirmaba y discrepa del análisis de Shankland, que aparece en la versión oficial."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "En las fuentes consultadas hay dos cosas que no se juntan del todo. Por un lado, Miller defendía que su señal seguía el tiempo sidéreo y no el civil, lo que no encaja con un efecto del calentamiento solar; por otro, Shankland y los demás atribuyen la señal a ruido y a temperatura. Las fuentes leídas aquí dan la conclusión de Shankland, pero no explican por qué los residuos de Miller seguirían una periodicidad sidérea. Eso no prueba que Miller tuviera razón, y los experimentos posteriores con precisión mucho mayor han dado cero, pero señala un punto que esta ficha deja abierto.\n\nLa posición de Nexus es no tomar partido con lo que hay: es una hipótesis de Nexus sobre el estado de la cuestión, no un dato. Convendría leer el artículo original de 1933 y el análisis de 1955 antes de cerrarla."
-    }
-   ],
    "vista": "ciencia"
   },
   {
@@ -61421,93 +60861,6 @@ window.CRONO = {
    "estado": "aprobado",
    "solo_oficial": true,
    "nueva": true,
-   "vista": "politica"
-  },
-  {
-   "id": "grupo-de-la-mesa-redonda",
-   "tipo": "hecho",
-   "titulo": "Grupo de la Mesa Redonda (Round Table)",
-   "carril": "politica-economia",
-   "temas": [],
-   "fecha": {
-    "desde": 1909,
-    "aprox": true,
-    "margen": 2,
-    "fuente": "oficial"
-   },
-   "fecha_autor": "tras la muerte de Rhodes (1902)",
-   "resumen": "El grupo de la Mesa Redonda fue una red de políticos y académicos imperiales británicos organizada hacia 1909–1910 en torno a Alfred Milner, con fondos del Rhodes Trust; editaba la revista The Round Table.",
-   "segun": [
-    {
-     "autor": "guillermo-masarellano",
-     "obra": "historia-secreta-cuarto-reich",
-     "ubicacion": "min. 1:11:47",
-     "url": "https://www.youtube.com/watch?v=v8AXJRSc0FU&t=4307s",
-     "resumen": "Cita «Tragedia y esperanza» de Carroll Quigley para relacionar America First con el grupo de la Mesa Redonda (herederos de Cecil Rhodes) y con la Liga Anticomunista Mundial.",
-     "contradice": []
-    },
-    {
-     "autor": "guillermo-masarellano",
-     "obra": "historia-secreta-cuarto-reich",
-     "ubicacion": "min. 1:12:22",
-     "url": "https://www.youtube.com/watch?v=v8AXJRSc0FU&t=4342s",
-     "resumen": "Afirma que Cecil Rhodes dejó su fortuna para que otros siguieran con el «Imperio WASP» (británico y estadounidense), y que de ello surge la Mesa Redonda y, luego, una sociedad secreta, los Peregrinos.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "El grupo de la Mesa Redonda fue una red de políticos y académicos imperiales británicos organizada hacia 1909–1910 en torno a Alfred Milner, con fondos del Rhodes Trust; editaba la revista The Round Table. Carroll Quigley defendió en «Tragedia y esperanza» (1966) que tuvo gran influencia; los historiadores discuten su alcance.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Round Table movement",
-      "url": "https://en.wikipedia.org/wiki/Round_Table_movement",
-      "consultado": "2026-11-13"
-     },
-     {
-      "titulo": "Britannica: Lionel George Curtis",
-      "url": "https://www.britannica.com/biography/Lionel-George-Curtis",
-      "consultado": "2026-11-13"
-     }
-    ]
-   },
-   "conexiones": [
-    {
-     "id": "cecil-rhodes",
-     "nota": "Origen de su fortuna"
-    },
-    {
-     "id": "america-first-movimiento",
-     "nota": "Relacionado según Quigley"
-    },
-    {
-     "id": "sociedad-de-los-peregrinos",
-     "nota": "Relacionada"
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "Origen",
-     "nivel": "hecho",
-     "texto": "Salió del círculo de jóvenes colaboradores de Alfred Milner en Sudáfrica (el «Kindergarten»), que desde 1906 se reunía en Johannesburgo. El movimiento se fundó en una conferencia en Plas Newydd, Gales, del 4 al 6 de septiembre de 1909: la idea era de Milner, la estructura de Lionel Curtis y Philip Kerr fue secretario."
-    },
-    {
-     "titulo": "Qué hizo",
-     "nivel": "hecho",
-     "texto": "Desde 1910 publicó The Round Table sobre la política del Imperio. Buscaba una unión más estrecha de Gran Bretaña y sus colonias autónomas, para Curtis una federación imperial; otros, como Leo Amery, y el consenso posterior pidieron solo cooperación. Creó grupos en Canadá, Sudáfrica, Australia, Nueva Zelanda y Terranova. Al no haber acuerdo, Curtis publicó solo en 1916 su libro sobre la Commonwealth."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano, apoyándose en Quigley, lo presenta como heredero de Cecil Rhodes, ligado a America First y a la Liga Anticomunista Mundial, y paso previo a los Peregrinos."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El grupo y su proyecto imperial constan, con discrepancias internas. Los Peregrinos son anteriores (1902), así que no pueden surgir de la Mesa Redonda. En lo leído no aparecen America First ni la Liga Anticomunista.\n\nPendiente: las cuentas del Rhodes Trust, que la versión oficial da como financiador."
-    }
-   ],
-   "naturaleza": "gobiernos",
    "vista": "politica"
   },
   {
@@ -72539,139 +71892,6 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
-   "id": "infalibilidad-papal-1870",
-   "tipo": "hecho",
-   "titulo": "Infalibilidad papal (1870)",
-   "carril": "religion",
-   "temas": [],
-   "fecha": {
-    "desde": 1870
-   },
-   "resumen": "La infalibilidad pontificia es un dogma de la Iglesia católica desde 1870: según él, el papa está preservado de error cuando proclama una enseñanza dogmática en materia de fe y costumbres mediante una «solemne definición pontificia» o declaración ex cátedra. Se considera verdad de fe, por lo que no se permite discusión dentro de la Iglesia.",
-   "segun": [
-    {
-     "autor": "jorge-guerra",
-     "obra": "origen-jesuita-riqueza-rothschild",
-     "ubicacion": "línea 1",
-     "url": "https://www.youtube.com/watch?v=G5krK3-SyEs",
-     "resumen": "Fija en 1870 el fin de la toma de control del Vaticano.",
-     "contradice": []
-    },
-    {
-     "autor": "jorge-guerra",
-     "obra": "origen-jesuita-riqueza-rothschild",
-     "ubicacion": "línea 1",
-     "url": "https://www.youtube.com/watch?v=G5krK3-SyEs",
-     "resumen": "Dice que en 1870 el papa se hizo infalible y la Compañía completó su control.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "La infalibilidad pontificia es un dogma de la Iglesia católica desde 1870: según él, el papa está preservado de error cuando proclama una enseñanza dogmática en materia de fe y costumbres mediante una «solemne definición pontificia» o declaración ex cátedra. Se considera verdad de fe, por lo que no se permite discusión dentro de la Iglesia. El Concilio Vaticano I la proclamó el 18-7-1870. No consta que fuera una «toma de control» jesuita.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Infalibilidad pontificia",
-      "url": "https://es.wikipedia.org/wiki/Infalibilidad_pontificia",
-      "consultado": "2026-11-20"
-     },
-     {
-      "titulo": "Wikipedia (en): Papal infallibility",
-      "url": "https://en.wikipedia.org/wiki/Papal_infallibility",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Wikipedia (es): Infalibilidad papal",
-      "url": "https://es.wikipedia.org/wiki/Infalibilidad_papal",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Wikipedia (en): First Vatican Council",
-      "url": "https://en.wikipedia.org/wiki/First_Vatican_Council",
-      "consultado": "2026-12-20"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "restauracion-jesuitas-1814",
-     "nota": "Antecedente, según el autor."
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "La primacía de Pedro y una doctrina aún no definida",
-     "cuando": "siglos II – 1868",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "La infalibilidad pontificia es, según la Iglesia católica, un efecto de la asistencia especial de Dios al papa cuando se propone definir como divinamente revelada una doctrina de fe o de moral. Se apoya en la primacía del papa: la autoridad del Romano Pontífice como intérprete supremo de lo que la Iglesia cree. Esa primacía se enseñó en concilios como Constantinopla IV (siglo IX), Lyon II (siglo XIII) y Florencia (siglo XV); este último definió que el Romano Pontífice es sucesor de Pedro, verdadero Vicario de Cristo, cabeza de toda la Iglesia y Padre y maestro de todos los cristianos, con plena potestad para apacentar, regir y gobernar la Iglesia universal.\n\nLa palabra «infalibilidad» apareció en la literatura teológica a mediados del siglo XIV, en un tratado de Guido Terrena sobre la disputa entre los franciscanos y Juan XXII. La inerrancia de la Iglesia al definir cuestiones de fe y moral ya se sostenía en el siglo II, en escritos de Ireneo y Tertuliano. En el siglo XVII, el cardenal Roberto Belarmino afirmó en De Romano Pontífice que el papa es juez supremo en las disputas sobre fe y moral. Sus defensores dicen que la idea estaba en la teología medieval y era opinión mayoritaria en la Contrarreforma.\n\nSin embargo, antes de 1870 creer en la infalibilidad papal no era una exigencia definida de la fe católica. Hubo católicos que la negaron, como el sacerdote francés François-Philippe Mesenguy (1677-1763), cuyo catecismo la rechazaba, y el alemán Felix Blau (1754-1798), profesor en Maguncia. En 1829 el teólogo Delahogue explicaba que los ultramontanos atribuían la infalibilidad al obispo de Roma cuando habla ex cathedra, mientras los galicanos lo negaban; en 1830 Berrington y Kirk afirmaban que las definiciones papales, desprovistas de concilio general o de aceptación eclesial, no obligaban a nadie bajo pena de herejía a un asentimiento interior. En 1854 Pío IX ya había definido el dogma de la Inmaculada Concepción."
-      }
-     ]
-    },
-    {
-     "titulo": "El concilio: convocatoria, bandos y votaciones",
-     "cuando": "1868 – julio de 1870",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Pío IX convocó el Concilio Vaticano I el 29 de junio de 1868, bajo la creciente amenaza del Reino de Italia sobre los Estados Pontificios. Se abrió el 8 de diciembre de 1869 y quedó interrumpido tras la toma de Roma por Italia (20 de septiembre de 1870); el 20 de octubre Pío IX lo prorrogó indefinidamente mediante la bula Postquam Dei munere. Además de definir la primacía e infalibilidad del obispo de Roma, el concilio condenó en Dei Filius el racionalismo, el anarquismo, el comunismo, el socialismo, el liberalismo, el materialismo, el modernismo, el naturalismo, el panteísmo y el laicismo. Ya en 1864 Pío IX había consultado a los cardenales residentes en Roma sobre la conveniencia de un concilio; la mayoría se mostró favorable. Se enviaron invitaciones a ortodoxos, protestantes y otros no católicos, pero ninguna fue aceptada.\n\nEn febrero de 1869, un artículo de La Civiltà Cattolica, revista de los jesuitas, reveló que el concilio se ocuparía de la infalibilidad. La propuesta despertó facciones en toda Europa; algunos italianos llegaron a proponer un concilio rival en Nápoles. Entre los obispos había tres posturas: los partidarios decididos de definir el dogma, cuyo núcleo dirigían Henry Edward Manning e Ignatius von Senestrey; una mayoría más interesada en reforzar la autoridad papal que en la definición en sí, y una minoría, en torno al 10 %, contraria por motivos eclesiásticos y prácticos. Esta última temía alejar a católicos, dificultar la unión con los no católicos y provocar la injerencia de los gobiernos; en ella había la mayoría de los obispos alemanes y austrohúngaros, casi la mitad de los estadounidenses, un tercio de los franceses, la mayoría de los caldeos y melquitas y algunos armenios. Solo unos pocos dudaban de la doctrina misma. En septiembre de 1869, catorce de los veintidós obispos alemanes reunidos en Fulda pidieron al papa que no la definiera por la controversia del momento.\n\nDurante el concilio circuló una multitud de folletos y artículos de prensa contra lo que se veía como un intento de Pío IX de proclamarse infalible. El cardenal Filippo Maria Guidi, arzobispo de Bolonia, propuso que se dijera que el papa está asistido por el consejo de los obispos, manifestación de la tradición de las Iglesias; Pío IX rechazó su postura y respondió: «Yo soy la tradición». El 13 de julio de 1870 se votó la sección sobre la infalibilidad: 451 padres dieron un placet sin reservas, 88 un non placet y 62 un placet iuxta modum, con enmienda; según la versión española, 50 no se presentaron a la votación. Tras conocerse el resultado, unos sesenta miembros de la oposición abandonaron Roma para no asociarse a la aprobación. La votación final, el 18 de julio, fue abrumadoramente favorable; solo dos obispos, Aloisio Riccio y Edward Fitzgerald, votaron en contra."
-      }
-     ]
-    },
-    {
-     "titulo": "Pastor aeternus: qué se definió exactamente",
-     "cuando": "18 de julio de 1870",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El 18 de julio de 1870 Pío IX promulgó la constitución dogmática Pastor aeternus, aprobada por el concilio. En su capítulo cuarto se declara dogma divinamente revelado que el Romano Pontífice, cuando habla ex cathedra —esto es, cuando en ejercicio de su oficio de pastor y doctor de todos los cristianos, en virtud de su suprema autoridad apostólica, define una doctrina sobre fe o costumbres que debe sostener toda la Iglesia—, goza por la asistencia divina prometida a Pedro de la infalibilidad que Cristo quiso para su Iglesia al definir la fe y la moral. Por eso esas definiciones son irreformables por sí mismas y no por el consentimiento de la Iglesia. El capítulo tercero afirma que el papa tiene potestad plena y suprema de jurisdicción sobre toda la Iglesia.\n\nLa condición de ex cathedra exige tres cosas: que el papa se pronuncie sobre una cuestión de fe o moral; que hable como pastor y maestro supremo de todos los fieles, no como persona privada ni dirigido solo a un grupo; y que presente su declaración como acto definitivo, que no podrá cambiarse. El dogma no equivale a impecabilidad ni a inerrabilidad personal: el papa puede equivocarse en sus opiniones privadas, pecar y estar tentado. La infalibilidad cubre solo las definiciones solemnes. El concilio no permitió definir doctrinas nuevas: lo definido debe ser conforme a la Sagrada Escritura y a la tradición apostólica. A las declaraciones ex cathedra se debe asentimiento; a las demás, un respeto debido.\n\nEl Concilio Vaticano II reafirmó esta doctrina en la constitución Lumen gentium, que sigue la definición del Vaticano I."
-      }
-     ]
-    },
-    {
-     "titulo": "El poder en juego: Roma, la Compañía de Jesús y la pérdida del territorio",
-     "cuando": "1870 – 1871",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "La definición llegó en un momento crítico para el papado. El 18 de julio de 1870, día de la votación final, faltaban dos meses para que las tropas italianas entraran en Roma y pusieran fin a los últimos restos del poder temporal. Francia declaró la guerra a Prusia; al avanzar las fuerzas prusianas y alemanas del sur, las tropas francesas que protegían el dominio papal en Roma se retiraron, e Italia ocupó la ciudad el 20 de septiembre de 1870. Pío IX se consideró prisionero en el Vaticano. El concilio ya no se reanudó. Algunos obispos propusieron continuar en Malinas (Bélgica), pero no se volvió a convocar. La reacción de varias potencias a las consecuencias políticas del dogma fue rápida: el Imperio austriaco anuló el concordato de 1855, en Prusia se desencadenó el Kulturkampf y la Francia de la Tercera República acabó rompiendo el concordato de 1801 en 1905."
-      },
-      {
-       "nivel": "hipotesis",
-       "texto": "Una observación de trabajo, no una causa demostrada: la autoridad espiritual se concentró en el momento en que desaparecía el territorio. La coincidencia cronológica es visible; convertirla en explicación causal es una hipótesis."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sitúa en 1870 el momento en que los jesuitas habrían culminado su dominio sobre el Vaticano: al proclamarse infalible el pontífice, la Compañía de Jesús habría completado su control."
-      }
-     ]
-    },
-    {
-     "titulo": "Después de 1870: cisma, críticas y uso del dogma",
-     "cuando": "1871 – 1950",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "La oposición más conocida fue la del teólogo Ignaz von Döllinger, que no aceptó la definición y fue excomulgado el 17 de abril de 1871 por el arzobispo de Múnich y Freising, Gregor von Scherr. A su alrededor se formó un grupo de sacerdotes y laicos que daría lugar a la Iglesia veterocatólica. El artículo sobre el concilio precisa que Döllinger no se incorporó formalmente a la nueva Iglesia, surgida sobre todo entre católicos de habla alemana; el primer obispo del nuevo grupo, Joseph H. Reinkens, fue consagrado en Alemania por el obispo jansenista de Utrecht Johannes Heykamp. En 1889 los veterocatólicos europeos se unieron en la Unión de Utrecht. Ninguno de los obispos que se habían opuesto a definir el dogma por inoportuno se negó a aceptarlo después.\n\nEn Gran Bretaña, el primer ministro William Ewart Gladstone atacó el concilio y publicó un panfleto en el que describió a la Iglesia católica como «una monarquía asiática». El canciller alemán Otto von Bismarck temía que la infalibilidad sirviera de instrumento para controlar a los católicos alemanes. En la Francia republicana, el auge del ultramontanismo llevó al Estado a endurecer su política hasta revocar el concordato en 1905 y separar Iglesia y Estado.\n\nEl uso posterior del dogma ha sido discutido. Un papa invoca la infalibilidad cuando proclama un dogma; el de la Asunción de la Virgen María, proclamado por Pío XII el 1 de noviembre de 1950, es el único definido después de 1870, aunque hubo consultas con los obispos. La Inmaculada Concepción de 1854 suele considerarse también una declaración ex cathedra. El teólogo Hans Küng publicó en 1970 «¿Infalible? Una pregunta», en el que negaba que la infalibilidad papal se dedujera de las Escrituras y la explicaba por factores históricos: el deseo de estabilidad tras la Revolución Francesa, la industrialización, el liberalismo y el socialismo, la defensa de los Estados Pontificios frente a la unificación italiana y el interés de Pío IX. La Santa Sede le retiró en 1979 la licencia para enseñar teología católica, aunque no lo excomulgó."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "Ningún artículo de los leídos hoy da base a la idea de una toma de control del Vaticano por los jesuitas. Consta que la revista jesuita La Civiltà Cattolica anunció en febrero de 1869 que la infalibilidad estaba en la agenda y que el concilio fue convocado en plena ofensiva italiana contra los Estados Pontificios; de ahí no se sigue que la Compañía dirigiera la definición. Tampoco las fuentes leídas detallan quién financió la campaña a favor del dogma ni cuánto costó el concilio.\n\nLos recuentos de la votación final no coinciden del todo. El artículo inglés sobre el concilio da 533 votos a favor y 2 en contra; el artículo inglés sobre la infalibilidad y un pasaje del español dan 433 a favor y 2 en contra, y el español habla en ese pasaje de 435 padres presentes. El mismo artículo español había dado antes 533 a favor, 2 en contra y 55 que no votaron. Conviene cotejarlo con las actas.\n\nHay además lecturas historiográficas enfrentadas sobre si la definición fue una demanda extendida o una maniobra orquestada. El artículo inglés recoge la tesis del sacerdote August Bernhard Hasler, para quien la aprobación se preparó cuidadosamente y hubo una oposición mucho mayor de la que admitieron los infalibilistas, y la crítica de Mark E. Powell, que considera a Hasler un polemista que exagera. La coincidencia entre la definición y la pérdida del poder temporal es un hecho; hacer de ella la causa, o de la Compañía de Jesús la promotora, está sin demostrar en lo leído. El uso efectivo del dogma —si se ejerce rara vez o a menudo— también se discute."
-      }
-     ]
-    }
-   ],
-   "naturaleza": "tratados-y-escritos",
-   "vista": "religion"
-  },
-  {
    "id": "informe-flexner",
    "tipo": "hecho",
    "titulo": "El informe Flexner",
@@ -72750,6 +71970,14 @@ window.CRONO = {
      "resumen": "Según el autor, Rockefeller, Carnegie y JP Morgan, a los que llama «sionistas», se movieron para influir en legisladores estatales y federales y lograr normas que favorecieran la medicina con fármacos costosos y cerraran las puertas a los remedios naturales baratos. Las universidades que no se sometieron habrían sido aplastadas, la homeopatía y la medicina natural ridiculizadas y algunos médicos encarcelados. Rockefeller habría donado más de 100 millones a colegios y hospitales y fundado la «Junta General de Educación», con lo que las facultades pasaron a enseñar todas lo mismo.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "ruben-ndm",
+     "obra": "web-ndm-1",
+     "ubicacion": "artículo «La falsa teoría del contagio microbiano» (30-12-2020)",
+     "url": null,
+     "resumen": "Lo cita como agente de Rockefeller y Carnegie y hermano de Simon Flexner.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -72789,6 +72017,16 @@ window.CRONO = {
       "titulo": "Wikipedia (copia 2024): Flexner Report, consecuencias",
       "url": "https://wiki.neonvagabond.xyz/content/mdwiki_en_all_2024-06/A/Flexner_Report",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Britannica: Abraham Flexner",
+      "url": "https://www.britannica.com/biography/Abraham-Flexner",
+      "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia: Abraham Flexner",
+      "url": "https://es.wikipedia.org/wiki/Abraham_Flexner",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -72796,10 +72034,6 @@ window.CRONO = {
     {
      "id": "teoria-del-terreno",
      "nota": "Según Artur Sala y Jorge Guerra, el informe Flexner afianzó la medicina pasteuriana."
-    },
-    {
-     "id": "abraham-flexner",
-     "nota": "(propuesta del cronista)"
     },
     {
      "id": "rockefeller-monopolio-petroquimica-medicina",
@@ -72814,64 +72048,80 @@ window.CRONO = {
    "citas": [],
    "detalle": [
     {
-     "titulo": "La medicina sin regulación",
-     "cuando": "Siglo XIX – 1904",
+     "titulo": "La medicina sin regulación y la formación de Flexner",
+     "cuando": "Siglo XIX – 1905",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En el siglo XIX la medicina estadounidense no recibía dinero del Gobierno y estaba apenas regulada. Pocas leyes estatales exigían licencia y, cuando existían, se aplicaban con debilidad. Abrir una facultad era fácil: muchas eran escuelas privadas con ánimo de lucro, propiedad de uno o varios médicos y sin universidad detrás, que vivían de las matrículas. Solían conceder el título a los dos años, dejaban el laboratorio y la disección como materias opcionales y se apoyaban en médicos locales que enseñaban a tiempo parcial. Apenas había catedráticos dedicados por completo a la enseñanza, y la palabra «curandero» estaba en boca de todos."
+       "texto": "Estados Unidos atravesaba la era progresista (de la década de 1890 a la de 1920), un período de activismo social y reforma política frente a los problemas de la industrialización, la urbanización, la inmigración y la corrupción. En el siglo XIX la medicina estadounidense no recibía dinero del Gobierno y estaba apenas regulada. Pocas leyes estatales exigían licencia y, cuando existían, se aplicaban con debilidad. Abrir una facultad era fácil: muchas eran escuelas privadas con ánimo de lucro, propiedad de uno o varios médicos y sin universidad detrás, que vivían de las matrículas. Solían conceder el título a los dos años, dejaban el laboratorio y la disección como materias opcionales y se apoyaban en médicos locales que enseñaban a tiempo parcial. Apenas había catedráticos dedicados por completo a la enseñanza, y la palabra «curandero» estaba en boca de todos."
       },
       {
        "nivel": "hecho",
        "texto": "Junto a la medicina convencional competían la homeopatía, la osteopatía, la medicina ecléctica, la naturopatía, la quiropráctica, la electroterapia y la medicina fisiomédica, de base botánica y sin aval científico. Las facultades eran muy desiguales en currículo, evaluación y exigencias. En 1904 la American Medical Association (AMA) creó su Consejo de Educación Médica para reorganizar la enseñanza. En su primera reunión anual el Consejo adoptó dos normas: una preparación previa mínima para entrar y una carrera de cuatro años, dos de anatomía y fisiología y dos de práctica clínica en un hospital docente. Quería estudiantes mejor preparados, en lo posible de las clases acomodadas e instruidas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Abraham Flexner nació en Louisville (Kentucky) el 13 de noviembre de 1866. Era el sexto de nueve hijos de inmigrantes judíos originarios de Alemania y el primero de la familia en terminar la enseñanza secundaria y acceder a la universidad. Estudió clásicas en la Universidad Johns Hopkins y se graduó en 1886, con diecinueve años y solo dos de estudios. En 1905 amplió estudios de psicología en Harvard y en Berlín, sin completar un título superior.\n\nTenía tres hermanos varones —Jacob, Bernard y Simon— y una hermana, Rachel. Simon Flexner llegó a ser patólogo, bacteriólogo e investigador médico del Instituto Rockefeller para la Investigación Médica entre 1901 y 1935; Abraham había ayudado a financiar sus estudios de Medicina en Johns Hopkins y los de su hermana en Bryn Mawr.\n\nTras graduarse en 1886 regresó a Louisville, donde enseñó clásicas cuatro años antes de abrir su propia escuela preparatoria, conocida como Mr. Flexner's School. Allí aplicó ideas poco ortodoxas: no daba notas tradicionales, no imponía un plan de estudios estándar ni exámenes y no llevaba expediente académico; prefería grupos pequeños y el desarrollo individual. Sus alumnos empezaron a ser admitidos en colleges de prestigio y el método llamó la atención. En 1896 se casó con Anne Laziere Crawford, antigua alumna de su escuela, maestra y luego dramaturga y autora de libros infantiles; el éxito de una obra teatral suya financió los estudios en Harvard y el año europeo. Tuvieron dos hijas, Jean y Eleanor."
       }
      ]
     },
     {
-     "titulo": "El encargo y el inspector",
+     "titulo": "Del libro crítico al encargo de la Fundación Carnegie",
      "cuando": "1902 – 1909",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En 1908 el Consejo de Educación Médica de la AMA, deseoso de acelerar la desaparición de las escuelas que no cumplían sus normas, contrató con la Fundación Carnegie para el Avance de la Enseñanza un estudio de la educación médica norteamericana. Su presidente, Henry Pritchett, partidario firme de la reforma, escogió para dirigirlo a Abraham Flexner (1866–1959). Flexner no era médico, ni científico, ni profesor de medicina: se había licenciado en clásicas por Johns Hopkins y dirigía en Louisville (Kentucky) una escuela privada propia, con ánimo de lucro. En 1908 publicó «The American College: A Criticism», una crítica de la universidad estadounidense que llamó la atención de Pritchett, quien lo eligió por su forma de escribir y su desdén hacia la enseñanza tradicional. El encargo figura así a nombre del Consejo de la asociación médica y de la Fundación Carnegie."
+       "texto": "El dinero de John D. Rockefeller ya había creado en 1902 la General Education Board (Junta General de Educación), con un millón de dólares inicial; se incorporó por ley del Congreso el 12 de enero de 1903 con el objeto declarado de promover la educación «sin distinción de raza, sexo o credo». Sus programas abarcaron las explotaciones agrícolas demostrativas y las escuelas públicas del sur, además de la enseñanza superior. En junio de 1905 Rockefeller añadió diez millones y en 1907 otros treinta y dos; la familia acabaría donando más de 180 millones, destinados sobre todo a la enseñanza superior, las facultades de medicina y la agricultura del sur. El artículo inglés sobre el informe dice que Rockefeller creó esa junta para facilitar la transición y cambiar la opinión de otros médicos y científicos, aunque la propia junta ya existía antes del informe. Rockefeller dio además muchos millones a universidades y hospitales."
       },
       {
        "nivel": "hecho",
-       "texto": "Flexner era hijo de inmigrantes judíos alemanes y el primero de su familia en terminar secundaria y pasar por la universidad. Su hermano Simon Flexner, cuyos estudios de medicina había ayudado a costear, investigaba en el Instituto Rockefeller para la Investigación Médica entre 1901 y 1935. Abraham no había pisado nunca una facultad de medicina. Visitó las 155 escuelas que funcionaban entonces en Estados Unidos y Canadá, muy distintas en currículo, evaluación y requisitos. Elogió Harvard, Michigan, Pensilvania, Western Reserve, Wake Forest, McGill y Toronto, y tomó como modelo Johns Hopkins; en cambio, llamó a las catorce facultades de Chicago «una deshonra para el Estado» y «el foco de la peste de la nación». Describió días de lecciones y recitaciones interminables, profesores a tiempo parcial y estudiantes que, si conseguían entrar en un hospital, miraban más de lo que atendían."
+       "texto": "La American Medical Association (AMA) había creado en 1904 su Consejo de Educación Médica; en 1908, deseoso de acelerar la desaparición de las escuelas que no cumplían sus normas, ese Consejo contrató con la Fundación Carnegie para el Avance de la Enseñanza un estudio de la educación médica norteamericana. Su presidente, Henry Pritchett, partidario firme de la reforma, escogió para dirigirlo a Abraham Flexner (1866–1959). Flexner no era médico, ni científico, ni profesor de medicina: se había licenciado en clásicas por Johns Hopkins y dirigía en Louisville (Kentucky) una escuela privada propia, con ánimo de lucro. En 1908 publicó «The American College: A Criticism», una crítica de la universidad estadounidense que llamó la atención de Pritchett, quien lo eligió por su forma de escribir y su desdén hacia la enseñanza tradicional. El encargo figura así a nombre del Consejo de la asociación médica y de la Fundación Carnegie.\n\nEl libro atacaba sobre todo la clase magistral como método y lamentaba que la investigación hubiera acaparado recursos y atención de los colleges. La edición española cuenta que Flexner creyó que lo confundían con su hermano Simon, porque él no era médico, y que Pritchett le respondió que precisamente buscaba a un educador y no a un médico. Lo incorporó al personal de investigación de la Fundación Carnegie en 1908."
       },
       {
        "nivel": "hecho",
-       "texto": "El dinero de John D. Rockefeller ya había creado en 1902 la General Education Board (Junta General de Educación), con un millón de dólares inicial. En junio de 1905 añadió diez millones y en 1907 otros treinta y dos; la familia acabaría donando más de 180 millones, destinados sobre todo a la enseñanza superior, las facultades de medicina y la agricultura del sur. El artículo inglés sobre el informe dice que Rockefeller creó esa junta para facilitar la transición y cambiar la opinión de otros médicos y científicos, aunque la propia junta ya existía antes del informe. Rockefeller dio además muchos millones a universidades y hospitales."
+       "texto": "Abraham no había pisado nunca una facultad de medicina. Visitó las 155 escuelas que funcionaban entonces en Estados Unidos y Canadá, muy distintas en currículo, evaluación y requisitos. Elogió Harvard, Michigan, Pensilvania, Western Reserve, Wake Forest, McGill y Toronto, y tomó como modelo Johns Hopkins; en cambio, llamó a las catorce facultades de Chicago «una deshonra para el Estado» y «el foco de la peste de la nación». Describió días de lecciones y recitaciones interminables, profesores a tiempo parcial y estudiantes que, si conseguían entrar en un hospital, miraban más de lo que atendían."
       },
       {
        "nivel": "tesis",
-       "texto": "Varios autores sostienen que el informe fue encargado por las fundaciones Rockefeller y Carnegie y que desde esas grandes fortunas se impulsó el cambio de la enseñanza médica primero en Estados Unidos y Canadá y después en el resto del mundo. Ese relato del encargo no coincide con la versión oficial: según esta y los artículos leídos, quien contrató el estudio en 1908 fue el Consejo de Educación Médica de la AMA con la Fundación Carnegie; la General Education Board de Rockefeller existía desde 1902 y financió la reforma después, con Flexner al frente de su programa médico."
+       "texto": "Varios autores sostienen que el informe fue encargado por las fundaciones Rockefeller y Carnegie y que desde esas grandes fortunas se impulsó el cambio de la enseñanza médica primero en Estados Unidos y Canadá y después en el resto del mundo."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial y los artículos leídos sitúan el encargo en 1908 en el Consejo de Educación Médica de la AMA y la Fundación Carnegie; la General Education Board de Rockefeller existía desde 1902 y financió la reforma después, con Flexner al frente de su programa médico."
       },
       {
        "nivel": "tesis",
-       "texto": "Hay quien presenta todo el proceso como una aplicación de la dialéctica hegeliana, con un problema, una reacción y una solución: Rockefeller y Carnegie habrían enviado desde la Fundación Carnegie a Flexner, aunque no fuera médico, a revisar hospitales y facultades para rehacer la medicina conforme a sus intereses. Que Flexner no era médico es un hecho comprobado; la intención que se le atribuye a ese supuesto plan no consta en las fuentes leídas."
+       "texto": "Hay quien presenta todo el proceso como una aplicación de la dialéctica hegeliana, con un problema, una reacción y una solución: Rockefeller y Carnegie habrían enviado desde la Fundación Carnegie a Flexner, aunque no fuera médico, a revisar hospitales y facultades para rehacer la medicina conforme a sus intereses."
       }
      ]
     },
     {
-     "titulo": "Lo que pedía el informe",
+     "titulo": "El informe de 1910: diagnóstico y propuestas",
      "cuando": "1910",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "El resultado se publicó en 1910 como Boletín n.º 4 de la Fundación Carnegie con el título «Medical Education in the United States and Canada». Es un estudio extenso, de la extensión de un libro, que describe y juzga escuela por escuela, no un folleto. Flexner concluyó que sobraban facultades de medicina y que demasiados médicos se formaban de forma inadecuada. Tomó como modelo Johns Hopkins, inspirada en la medicina alemana, y propuso reducir las escuelas de 155 a 31, exigir al menos el bachillerato y dos años de universidad con materias básicas, cuatro años de carrera, profesorado a tiempo completo dedicado a enseñar e investigar, que las facultades controlaran la docencia en los hospitales y que recibieran más financiación. Las escuelas propietarias debían cerrar o incorporarse a una universidad."
+       "texto": "El resultado se publicó en 1910 como Boletín n.º 4 de la Fundación Carnegie con el título «Medical Education in the United States and Canada». Es un estudio extenso, de la extensión de un libro, que describe y juzga escuela por escuela, no un folleto. En conjunto, pidió a las escuelas de medicina normas de admisión y graduación más altas y que se atuvieran estrictamente a los protocolos de la ciencia convencional en la enseñanza y la investigación. Flexner concluyó que sobraban facultades de medicina y que demasiados médicos se formaban de forma inadecuada.\n\nEl Informe Flexner describía un panorama muy desigual. Muchas facultades eran escuelas comerciales propiedad de uno o varios médicos, sin vinculación universitaria, sostenidas con las matrículas y con títulos en dos años de estudio en los que el laboratorio y la disección podían ser opcionales; pocos profesores tenían dedicación completa y la regulación pública era mínima."
       },
       {
        "nivel": "hecho",
-       "texto": "Recomendó además que los profesores clínicos ocuparan plazas a tiempo completo y quedaran «libres de toda práctica salvo la caritativa», lo que encontró la oposición de buena parte del profesorado existente. La exigencia de dos años de universidad era entonces excepcional: solo 16 de las 155 escuelas de Estados Unidos y Canadá la pedían, y en 1920 ya la exigían el 92 % de las facultades estadounidenses. Flexner admiraba de Alemania sus estándares nacionales, la libertad académica, la investigación y la formación de posgrado, y quería acercar la enseñanza médica estadounidense a la práctica de la Europa continental. Dudaba de la validez científica de toda medicina ajena a la investigación y consideraba propia de la charlatanería cualquier práctica que no propugnara tratamientos como las vacunas para prevenir y curar la enfermedad."
+       "texto": "Tomando como modelo la Escuela de Medicina de Johns Hopkins, inspirada en la medicina alemana, Flexner propuso reducir de 155 a 31 el número de centros y de médicos mal formados; exigir al menos el bachillerato y dos años de estudios universitarios de ciencias antes de ingresar; alargar la carrera a cuatro años; vincular las escuelas a las universidades; darles laboratorios y profesorado a tiempo completo; someter la enseñanza clínica a las facultades; aumentar la financiación y fortalecer el control estatal del ejercicio. Las escuelas propietarias debían cerrar o incorporarse a una universidad.\n\nRecomendó además que los profesores clínicos ocuparan plazas a tiempo completo y quedaran «libres de toda práctica salvo la caritativa», lo que encontró la oposición de buena parte del profesorado existente. La exigencia de dos años de universidad era entonces excepcional: solo 16 de las 155 escuelas de Estados Unidos y Canadá la pedían. Flexner admiraba de Alemania sus estándares nacionales, la libertad académica, la investigación y la formación de posgrado, y quería acercar la enseñanza médica estadounidense a la práctica de la Europa continental. Dudaba de la validez científica de toda medicina ajena a la investigación y consideraba propia de la charlatanería cualquier práctica que no propugnara tratamientos como las vacunas para prevenir y curar la enfermedad."
       },
       {
        "nivel": "hecho",
        "texto": "El capítulo 11 del informe, dedicado a las juntas estatales, arremetía contra ellas: las veía débiles, incompetentes, dominadas por intereses políticos y lentas en cerrar el paso a las escuelas de baja calidad; algunas, decía, ni siquiera eran débiles ni bienintencionadas, sino astutas y poderosas, ligadas a intereses políticos egoístas y dañinos. Dependía tanto de ellas la reforma que las consideraba guardadoras del título. Puso el ejemplo de un centro de Chicago sin requisitos de entrada, laboratorio ni hospital que en 1906 presumía del mejor historial ante las juntas. Las juntas estatales fueron después adoptando y aplicando sus recomendaciones, y ello explica en buena medida los cierres."
       },
       {
+       "nivel": "hecho",
+       "texto": "El informe se pronunció también sobre quién debía estudiar Medicina. Defendió cerrar cinco de las siete facultades para estudiantes afroamericanos —solo Howard y Meharry siguieron abiertas— y sostuvo que los médicos negros debían atender sobre todo a pacientes negros y desempeñar tareas sanitarias subordinadas, más dedicadas a la higiene que a la cirugía, como «higienista» o sanitarista, además de justificar su formación por la protección de los blancos frente a enfermedades. Sostenía que los afroamericanos, mal formados y mal tratados, eran una amenaza sanitaria para los blancos de clase media y alta, y que había que educar a sus médicos para proteger a estos últimos. El artículo sobre la General Education Board le atribuye además la idea de que el deber de esos médicos los llevaba a la aldea y a la plantación, lejos de las grandes ciudades. Sobre las mujeres escribió que no parecía faltarles oportunidad y sí inclinación."
+      },
+      {
        "nivel": "tesis",
-       "texto": "Hay quien cifra el informe en «22 páginas» y afirma que con él se pasó de 160 escuelas de medicina estadounidenses a 80 en menos de quince años y a menos de 70 en la Segunda Guerra Mundial. Esa extensión choca con la versión oficial y con los artículos leídos, que describen un libro; las cifras disponibles son 160 escuelas en 1904, 85 en 1920 y 66 en 1935, compatibles con un descenso rápido pero no con la extensión que se le atribuye."
+       "texto": "Hay quien cifra el informe en «22 páginas» y afirma que con él se pasó de 160 escuelas de medicina estadounidenses a 80 en menos de quince años y a menos de 70 en la Segunda Guerra Mundial."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial y los artículos leídos describen un estudio extenso, de la extensión de un libro, no un folleto; las cifras disponibles son compatibles con un descenso rápido, pero no con la extensión que se le atribuye."
       }
      ]
     },
@@ -72881,7 +72131,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En 1904 había 160 instituciones estadounidenses que concedían el título de médico, con más de 28.000 estudiantes. En 1920 quedaban 85, con unos 13.800 estudiantes, y en 1935 solo 66, de las que 57 formaban parte de una universidad. Entre 1910 y 1935 se fusionaron o cerraron más de la mitad de las facultades de medicina del país. En Canadá el informe consideró inadecuada una sola, la de Western University, y ninguna cerró. Algunas escuelas despidieron a profesores veteranos como parte de su renovación. La consolidación de la formación universitaria de calidad en salud fue otra de sus secuelas."
+       "texto": "El informe tuvo gran repercusión en la prensa. Catorce facultades de Chicago fueron descritas con dureza, mientras Johns Hopkins, Harvard, Michigan, Pensilvania, Wake Forest, McGill, Toronto y Western Reserve recibieron elogios. En 1904 había 160 instituciones estadounidenses que concedían el título de médico, con más de 28.000 estudiantes. En 1920 quedaban 85, con unos 13.800 estudiantes, y en 1935 solo 66, de las que 57 formaban parte de una universidad. Entre 1910 y 1935 se fusionaron o cerraron más de la mitad de las facultades de medicina del país. En Canadá el informe consideró inadecuada una sola, la de Western University, y ninguna cerró. Algunas escuelas despidieron a profesores veteranos como parte de su renovación. En 1920, el 92 % de las facultades exigía ya dos o más años de universidad a sus aspirantes. La consolidación de la formación universitaria de calidad en salud fue otra de sus secuelas."
       },
       {
        "nivel": "hecho",
@@ -72889,51 +72139,59 @@ window.CRONO = {
       },
       {
        "nivel": "hecho",
-       "texto": "La calidad media de los médicos subió y la profesión pasó a ser lucrativa y respetada. La formación se apoyó en la fisiología y la bioquímica humanas y la investigación siguió los protocolos de la ciencia. Pero la enseñanza se estrechó en torno a la enfermedad: la prevención y la salud de la población se separaron como un campo propio, la salud pública, y se dejó de considerar responsabilidad del médico ocuparse de ellas. El artículo inglés matiza que, en conjunto, las escuelas siguieron muchas recomendaciones y que después han puesto más énfasis en la salud pública."
+       "texto": "La calidad media de los médicos subió y la profesión pasó a ser lucrativa y respetada. La formación se apoyó en la fisiología y la bioquímica humanas y la investigación siguió los protocolos de la ciencia. El resultado fue una medicina más científica y mejor pagada, pero también más excluyente: se redujeron mucho las oportunidades de las mujeres y de los médicos negros, y varias universidades volvieron a admitir exclusivamente a varones para ajustarse a una matrícula más pequeña.\n\nLa enseñanza se orientó a la ciencia de laboratorio, pero se estrechó en torno a la enfermedad: la prevención y la salud de la población se separaron como un campo propio, la salud pública, y se dejó de considerar responsabilidad del médico ocuparse de ellas. El artículo inglés matiza que, en conjunto, las escuelas siguieron muchas recomendaciones y que después han puesto más énfasis en la salud pública."
       },
       {
        "nivel": "tesis",
-       "texto": "Hay quien sostiene que Carnegie y Rockefeller se sirvieron del informe para imponer la medicina farmacológica y para cerrar las facultades de medicina alternativa. Los artículos leídos confirman la financiación de la Fundación Carnegie y de la junta de Rockefeller, la exigencia de ciencia convencional y el cierre de muchas escuelas alternativas; no documentan que esas decisiones obedecieran a un plan de las dos fortunas."
+       "texto": "Hay quien sostiene que Carnegie y Rockefeller se sirvieron del informe para imponer la medicina farmacológica y para cerrar las facultades de medicina alternativa."
       },
       {
        "nivel": "tesis",
-       "texto": "Algunos autores sostienen que el gran capital utilizó el informe para imponer en las universidades y en las revistas científicas la medicina que le convenía, una medicina ligada a Pasteur y al petróleo. En lo leído consta que el informe recomendó la enseñanza según la ciencia establecida y que se cerraron escuelas alternativas; no aparece el petróleo como interés organizador ni el uso del informe para controlar revistas."
+       "texto": "Algunos autores sostienen que el gran capital utilizó el informe para imponer en las universidades y en las revistas científicas la medicina que le convenía, una medicina ligada a Pasteur y al petróleo."
       }
      ]
     },
     {
-     "titulo": "Seguir el dinero: Rockefeller y su Junta General de Educación",
-     "cuando": "1910 – 1964",
+     "titulo": "Quién pagó: la Junta General de Educación y el Instituto de Estudios Avanzados",
+     "cuando": "1912 – 1939",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "La General Education Board se incorporó por ley del Congreso el 12 de enero de 1903 con el objeto declarado de promover la educación «sin distinción de raza, sexo o credo». Sus programas abarcaron las explotaciones agrícolas demostrativas y las escuelas públicas del sur, además de la enseñanza superior. Flexner dirigió su programa médico desde 1913, estuvo en la junta entre 1912 y 1925 y fue su secretario desde 1917. Con dinero de la Fundación Rockefeller realizó después un estudio de la educación médica europea; su biografía señala que su trabajo llegó a ser casi tan conocido en Europa como en América e influyó en la formación médica de algunos de los centros más prestigiosos."
+       "texto": "Flexner permaneció dos años más en la Fundación Carnegie asesorando a las escuelas. En 1912 publicó Medical Education in Europe. Poco después pasó a la General Education Board, fundación privada creada con el respaldo del magnate John D. Rockefeller. La edición española data su entrada en 1913 y la inglesa en 1912; ambas convienen en que fue secretario del organismo. Dirigió su programa médico desde 1913 y estuvo en la junta entre 1912 y 1925, como secretario desde 1917. La edición española dice que permaneció en la Junta hasta 1928; la inglesa acota su servicio a 1912-1925. Con dinero de la Fundación Rockefeller realizó después un estudio de la educación médica europea; su biografía señala que su trabajo llegó a ser casi tan conocido en Europa como en América e influyó en la formación médica de algunos de los centros más prestigiosos.\n\nDesde la Junta impulsó programas filantrópicos de financiación de facultades de Medicina y consiguió que otros ricos donaran grandes sumas. Con su ayuda fundó en 1917 la Lincoln School, escuela experimental abierta en cooperación con la facultad de Teachers College de la Universidad de Columbia."
       },
       {
        "nivel": "hecho",
-       "texto": "Rockefeller dio además muchos millones a universidades y hospitales. Para 1914 la junta había hecho apropiaciones condicionales por 8.817.500 dólares a instituciones de enseñanza superior, con donaciones que se acercaban a un total de 41.020.500. La junta tenía 17 miembros y sede en Nueva York; en 1920 la presidía Wallace Buttrick y Flexner era su secretario. En 1934 concedía 5,5 millones de dólares al año. El artículo sobre la junta da dos finales: dejó de actuar por separado en 1960, cuando sus programas pasaron a la Fundación Rockefeller, y cerró en 1964; para 1950 había gastado casi todo su dinero."
+       "texto": "La General Education Board tenía 17 miembros y sede en Nueva York; en 1920 la presidía Wallace Buttrick y Flexner era su secretario. En 1934 concedía 5,5 millones de dólares al año. Para 1914 la junta había hecho apropiaciones condicionales por 8.817.500 dólares a instituciones de enseñanza superior, con donaciones que se acercaban a un total de 41.020.500. El artículo sobre la junta da dos finales: dejó de actuar por separado en 1960, cuando sus programas pasaron a la Fundación Rockefeller, y cerró en 1964; para 1950 había gastado casi todo su dinero."
       },
       {
        "nivel": "hecho",
        "texto": "La junta financió también Howard y Meharry, las dos escuelas negras que siguieron abiertas, con preferencia por que sus titulados se quedaran en el sur rural. El artículo sobre la junta añade que las escuelas cuyos graduados establecían consultas privadas en el norte recibían menos fondos, y que las becas para programas médicos negros desalentaban los proyectos de investigación científica y favorecían la educación remedial. Hasta 1914 había contribuido con 620.105 dólares a escuelas para afroamericanos, sobre todo de formación de maestros; Anna T. Jeanes había aportado un millón para ese fin."
       },
       {
-       "nivel": "tesis",
-       "texto": "Hay quien asegura que Rockefeller, Carnegie y J. P. Morgan —a los que llama «sionistas»— maniobraron ante legisladores estatales y federales para conseguir normas que favorecieran la medicina de fármacos caros y cerraran las puertas a los remedios naturales baratos. Según esa versión, las universidades que no se sometieron habrían sido aplastadas, la homeopatía y la medicina natural habrían quedado ridiculizadas, algunos médicos habrían sido encarcelados y Rockefeller habría donado más de cien millones a colegios y hospitales y fundado la «Junta General de Educación», de modo que todas las facultades pasaron a enseñar lo mismo. Que Rockefeller donó muchos millones y creó la junta está comprobado; los artículos leídos no sitúan a J. P. Morgan en el proceso, no mencionan encarcelamientos de médicos alternativos y no respaldan la etiqueta de «sionistas»."
+       "nivel": "hecho",
+       "texto": "En 1930 los hermanos Louis Bamberger y Caroline Bamberger Fuld, dueños de unos grandes almacenes vendidos a Macy's, querían crear una escuela de Medicina en Newark que diera preferencia a solicitantes judíos para combatir la discriminación que sufrían. Flexner les explicó las exigencias de un hospital universitario y en junio de 1930 los convenció de financiar en su lugar un Instituto de Estudios Avanzados. El centro se creó en Princeton, se sostiene con donaciones privadas y carece de estudios de grado; su principio era la búsqueda del conocimiento por sí mismo. Flexner lo dirigió entre 1930 y 1939 y logró atraer a matemáticos y científicos europeos amenazados por el nazismo: Kurt Gödel, John von Neumann, Hermann Weyl y Albert Einstein, que llegó en 1933."
       },
       {
        "nivel": "tesis",
-       "texto": "Otra afirmación de esa línea sostiene que Rockefeller prefería la homeopatía y que murió a los 97 años atendido por su médico homeópata. En lo leído no hay respaldo para ninguna de las dos cosas."
+       "texto": "Una lectura lo presenta como agente y hombre de confianza de los designios filantrópicos de Rockefeller y Carnegie, y recuerda que era hermano de Simon Flexner."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien asegura que Rockefeller, Carnegie y J. P. Morgan —a los que llama «sionistas»— maniobraron ante legisladores estatales y federales para conseguir normas que favorecieran la medicina de fármacos caros y cerraran las puertas a los remedios naturales baratos. Según esa versión, las universidades que no se sometieron habrían sido aplastadas, la homeopatía y la medicina natural habrían quedado ridiculizadas, algunos médicos habrían sido encarcelados y Rockefeller habría donado más de cien millones a colegios y hospitales y fundado la «Junta General de Educación», de modo que todas las facultades pasaron a enseñar lo mismo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra afirmación de esa línea sostiene que Rockefeller prefería la homeopatía y que murió a los 97 años atendido por su médico homeópata."
       }
      ]
     },
     {
      "titulo": "Lo que dejó fuera y el legado en disputa",
-     "cuando": "1910 – 2020",
+     "cuando": "1939 – 2020",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Flexner propuso cerrar todas las facultades de medicina históricamente negras menos dos. Solo siguieron abiertas Howard University College of Medicine y Meharry Medical College; otras cinco se cerraron. En el informe escribió que el médico negro debía atender únicamente a pacientes negros y desempeñar un papel subordinado al del médico blanco, más dedicado a la higiene que a la cirugía, como «higienista» o sanitarista. Sostenía que los afroamericanos, mal formados y mal tratados, eran una amenaza sanitaria para los blancos de clase media y alta, y que había que educar a sus médicos para proteger a estos últimos. El artículo sobre la General Education Board le atribuye además la idea de que el deber de esos médicos los llevaba a la aldea y a la plantación, lejos de las grandes ciudades."
+       "texto": "Flexner se jubiló al frente del Instituto en 1939. Publicó su autobiografía, I Remember, en 1940; murió en Falls Church (Virginia) el 21 de septiembre de 1959, a los 92 años, y está enterrado en el cementerio de Cave Hill, en Louisville."
       },
       {
        "nivel": "hecho",
@@ -72941,11 +72199,15 @@ window.CRONO = {
       },
       {
        "nivel": "hecho",
-       "texto": "En 2020 la Asociación de Facultades de Medicina de Estados Unidos (AAMC) retiró el nombre de Abraham Flexner de su premio a la docencia médica por sus escritos racistas y sexistas; su responsable de diversidad, David Acosta, dijo que no se podía ignorar la historia racista de la medicina. Sobre las mujeres, el informe afirmó que, ya admitidas con libertad, mostraban cada vez menos inclinación a entrar en la carrera: más escuelas les abrían las puertas, pero acudían y se graduaban menos. Se le critica por haber contribuido a la casi desaparición de las mujeres de la profesión entre 1910 y 1970, y hoy se conjetura que ayudó a empujarlas a especialidades como la pediatría, la obstetricia y la ginecología. Antes del informe, ellas habían fundado sus propias escuelas de medicina. El artículo inglés añade que las universidades redujeron la admisión de mujeres y que algunas volvieron a programas reservados a varones para ajustarse a un cupo menor."
+       "texto": "Sobre las mujeres, el informe afirmó que, ya admitidas con libertad, mostraban cada vez menos inclinación a entrar en la carrera: más escuelas les abrían las puertas, pero acudían y se graduaban menos. Se le critica por haber contribuido a la casi desaparición de las mujeres de la profesión entre 1910 y 1970, y hoy se conjetura que ayudó a empujarlas a especialidades como la pediatría, la obstetricia y la ginecología. Antes del informe, ellas habían fundado sus propias escuelas de medicina. El artículo inglés añade que las universidades redujeron la admisión de mujeres y que algunas volvieron a programas reservados a varones para ajustarse a un cupo menor."
       },
       {
        "nivel": "hecho",
-       "texto": "Flexner siguió su carrera fuera de la medicina: en 1930 fundó el Institute for Advanced Study de Princeton, que dirigió hasta 1939 y al que ayudó a llevar a científicos europeos, entre ellos Albert Einstein. Murió en 1959. La medicina estadounidense actual debe a su informe muchas cosas, desde la exigencia de estudios universitarios previos hasta la regulación estatal de las facultades; la ficha oficial dice que muchos aspectos de la medicina norteamericana actual parten de él. Las fuentes oficiales describen el proceso como una reforma de la formación médica con costes reales —entre ellos el cierre de casi todas las escuelas de estudiantes negros— y no como un plan concertado."
+       "texto": "La Asociación Estadounidense de Colegios Médicos (AAMC) creó con su nombre un premio anual de educación médica que retiró en 2020 por sus escritos racistas y sexistas; su responsable de diversidad, David Acosta, dijo que no se podía ignorar la historia racista de la medicina. El premio homólogo de la Universidad de Kentucky también fue renombrado, y Louisville bautizó en 1978 una calle del distrito hospitalario como Abraham Flexner Way."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La valoración del informe sigue dividida: se le reconoce haber elevado la calidad y la base científica de la medicina y se le critica por haber cerrado escuelas que atendían a pobres, mujeres y negros. Las fuentes oficiales describen el proceso como una reforma de la formación médica con costes reales —entre ellos el cierre de casi todas las escuelas de estudiantes negros— y no como un plan concertado. La medicina estadounidense actual debe a su informe muchas cosas, desde la exigencia de estudios universitarios previos hasta la regulación estatal de las facultades; la versión oficial dice que muchos aspectos de la medicina norteamericana actual parten de él."
       },
       {
        "nivel": "tesis",
@@ -72953,11 +72215,11 @@ window.CRONO = {
       },
       {
        "nivel": "tesis",
-       "texto": "Hay quien afirma que el informe transformó los estudios de medicina primero en Estados Unidos y Canadá y luego en todo el mundo, y que desplazó el estudio del ambiente, la alimentación y el ejercicio en favor de una visión microbiana de la enfermedad. Los artículos leídos confirman que muchas escuelas estadounidenses siguieron sus recomendaciones y que su trabajo influyó también en centros europeos; no describen, en cambio, que se abandonara el estudio del ambiente, la alimentación y el ejercicio ni que se impusiera una visión microbiana."
+       "texto": "Hay quien afirma que el informe transformó los estudios de medicina primero en Estados Unidos y Canadá y luego en todo el mundo, y que desplazó el estudio del ambiente, la alimentación y el ejercicio en favor de una visión microbiana de la enfermedad."
       },
       {
        "nivel": "tesis",
-       "texto": "No falta quien señala el informe como causa directa de la mayoría de los problemas de salud actuales. Ninguna de las fuentes leídas sostiene esa relación causal; sí registran críticas por sus efectos racistas y sexistas y por haber estrechado la enseñanza hacia la enfermedad."
+       "texto": "No falta quien señala el informe como causa directa de la mayoría de los problemas de salud actuales."
       }
      ]
     },
@@ -72966,11 +72228,23 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "El impulso de una asociación profesional y una fundación, y el cierre de escuelas, constan. Las fuentes leídas confirman que Flexner no era médico, que el estudio lo pagó la Fundación Carnegie, que la fortuna de Rockefeller financió después la reforma y que cerraron muchas escuelas alternativas. Añaden un actor que las lecturas críticas no mencionan: el Consejo de Educación Médica de la propia AMA, que encargó el estudio y quería menos facultades."
+       "texto": "Las fuentes leídas documentan el encargo de la Fundación Carnegie y el trabajo posterior en la General Education Board sostenida por Rockefeller, pero no llaman «agente» a Flexner ni describen un mandato secreto; si la palabra quiere decir algo más que esos vínculos institucionales, no queda aclarado. Tampoco permiten medir cuánto pesaron los intereses de la Asociación Médica Estadounidense o de los financiadores en las recomendaciones concretas del informe."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Hay discrepancias menores entre las dos ediciones sobre su etapa en la General Education Board: la inglesa la fecha entre 1912 y 1925; la española, entre 1913 y 1928. El resto de las fechas centrales coincide."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "El impulso de una asociación profesional y una fundación, y el cierre de escuelas, constan. Las fuentes leídas confirman que Flexner no era médico, que el estudio lo pagó la Fundación Carnegie, que la fortuna de Rockefeller financió después la reforma y que cerraron muchas escuelas alternativas. Añaden un actor que las lecturas críticas no mencionan: el Consejo de Educación Médica de la propia AMA, que encargó el estudio y quería menos facultades. Los artículos leídos confirman también la exigencia de ciencia convencional, pero no documentan que esas decisiones obedecieran a un plan de las dos fortunas."
       },
       {
        "nivel": "hipotesis",
        "texto": "En lo leído no aparece el interés del petróleo, ni que el informe se empleara para controlar las revistas científicas, ni que Rockefeller prefiriera la homeopatía y muriera atendido por un homeópata. Tampoco se comprueba que el informe sea causa directa de los problemas de salud actuales ni que respondiera a la dialéctica hegeliana. No consta J. P. Morgan en el proceso, ni un plan de «sionistas» —etiqueta que las fuentes no respaldan—, ni encarcelamientos de médicos alternativos."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos leídos confirman que muchas escuelas estadounidenses siguieron las recomendaciones del informe y que su trabajo influyó también en centros europeos; no describen, en cambio, que se abandonara el estudio del ambiente, la alimentación y el ejercicio ni que se impusiera una visión microbiana de la enfermedad. Ninguna fuente leída sostiene que el informe sea causa directa de la mayoría de los problemas de salud actuales; sí registran críticas por sus efectos racistas y sexistas y por haber estrechado la enseñanza hacia la enfermedad."
       },
       {
        "nivel": "hipotesis",
@@ -72980,7 +72254,8 @@ window.CRONO = {
     }
    ],
    "alias": [
-    "supresion-medicinas-alternativas-eeuu-1910"
+    "supresion-medicinas-alternativas-eeuu-1910",
+    "abraham-flexner"
    ],
    "vista": "ciencia"
   },
@@ -77380,7 +76655,7 @@ window.CRONO = {
      "nota": "Lo dirigió."
     },
     {
-     "id": "infalibilidad-papal-1870",
+     "id": "concilio-vaticano-i-1869",
      "nota": "Tensión previa con Roma."
     }
    ],
@@ -79736,100 +79011,6 @@ window.CRONO = {
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
-  },
-  {
-   "id": "libro-bechamp-or-pasteur",
-   "tipo": "hecho",
-   "titulo": "«Béchamp or Pasteur?», de E. Douglas Hume",
-   "carril": "ciencia-saber",
-   "naturaleza": "ciencia",
-   "temas": [],
-   "fecha": {
-    "desde": 1923,
-    "fuente": "oficial"
-   },
-   "fecha_autor": "1926",
-   "resumen": "Libro que acusa a Pasteur de plagiar a Béchamp; base de casi todo lo que se sabe de la controversia fuera de la academia.",
-   "segun": [
-    {
-     "autor": "artur-sala",
-     "obra": "directo-ciencia-manipulada",
-     "ubicacion": "min. 54:59",
-     "url": "https://www.youtube.com/watch?v=d1O8AvtEzVQ&t=3299s",
-     "resumen": "La historia de Béchamp se conoce gracias a dos libros que se intentó hacer desaparecer: uno de Ethel Douglas Hume, que fecha en 1926, y otro de 1941 cuyo autor no recuerda. Están libres de derechos y se pueden descargar.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: un libro de 1923 que sostiene que Pasteur se apropió del trabajo de Béchamp, y que es la base de casi todo lo que se cuenta de la controversia fuera de la academia. «Béchamp or Pasteur? A Lost Chapter in the History of Biology» se publicó en 1923 (2.ª edición, 1932), basado en manuscritos de Montague Leverson. Nature lo reseñó en 1924 como un intento de resucitar las microzimas al servicio de ideas contra las vacunas. El otro libro es «Pasteur: Plagiarist, Imposter», de R. B. Pearson (1942). La fecha que da el autor (1926) no coincide.",
-    "fuentes": [
-     {
-      "titulo": "Nature 113, 121 (1924): reseña",
-      "url": "https://www.nature.com/articles/113121b0",
-      "consultado": "2026-11-12"
-     },
-     {
-      "titulo": "Wikipedia: E. Douglas Hume",
-      "url": "https://en.wikipedia.org/wiki/E._Douglas_Hume",
-      "consultado": "2026-11-26"
-     },
-     {
-      "titulo": "Wikipedia (en): Montague Leverson",
-      "url": "https://en.wikipedia.org/wiki/Montague_Leverson",
-      "consultado": "2026-11-26"
-     },
-     {
-      "titulo": "Wikipedia (en): Antoine Béchamp",
-      "url": "https://en.wikipedia.org/wiki/Antoine_B%C3%A9champ",
-      "consultado": "2026-11-26"
-     }
-    ]
-   },
-   "conexiones": [
-    {
-     "id": "ethel-douglas-hume",
-     "nota": "Artur Sala menciona a Ethel Douglas Hume en este episodio."
-    },
-    {
-     "id": "controversia-bechamp-pasteur",
-     "nota": "Libro que acusa a Pasteur de plagiar a Béchamp."
-    }
-   ],
-   "estado": "aprobado",
-   "citas": [],
-   "detalle": [
-    {
-     "titulo": "La autora",
-     "nivel": "hecho",
-     "texto": "Ethel Douglas Hume (Batticaloa, Ceilán, 1874 – 1950) fue una escritora británica contraria a la vivisección y defensora de los animales, vegetariana, opuesta a las vacunas y negadora de la teoría de los gérmenes: en 1933 sostenía que el cólera o la disentería demostraban mal saneamiento y no esa teoría. En 1915 ya había publicado un ensayo sobre la obra bacteriológica de Béchamp."
-    },
-    {
-     "titulo": "El libro",
-     "nivel": "hecho",
-     "texto": "«Béchamp or Pasteur? A Lost Chapter in the History of Biology» salió en 1923, tuvo muchas ediciones y reimpresiones (entre ellas la de 1932) y se reeditó en 1989 como «Pasteur Exposed». Sostiene que Pasteur plagió las teorías de Béchamp y se basa en manuscritos de Montague Leverson."
-    },
-    {
-     "titulo": "Montague Leverson",
-     "nivel": "hecho",
-     "texto": "Leverson (Londres, 1830 – 1925) fue un abogado británico que, acusado de quedarse con fondos de clientes, huyó a Francia y después a Estados Unidos. Allí fue ranchero y abogado, ejerció como médico homeópata y fue una figura destacada contra la vacunación y contra la teoría de los gérmenes. En 1912 publicó en Londres su traducción de «La sangre y su tercer elemento», de Béchamp."
-    },
-    {
-     "titulo": "La recepción",
-     "nivel": "hecho",
-     "texto": "En 1924 la revista Nature comentó que la mayor parte del trabajo de Béchamp había quedado desacreditado por inexacto y que la autora dedicaba buena parte del libro a sus ideas contra los microbios y las vacunas. William Fearon (1928) lo vio más ocupado en los defectos de Pasteur que en los méritos de Béchamp, y en 1934 reseñas de «The Quarterly Review of Biology» e «Isis» lo trataron como propaganda contra la vivisección y la vacunación. Los primeros reseñadores no sabían que era una mujer.\n\nEl historiador Gerald Geison escribió que el libro sí revela que Pasteur trató muy mal a Béchamp, pero que no le persuade de que lo plagiara en ningún sentido relevante. Los historiadores lo han criticado y lo citan los partidarios de la medicina alternativa."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Artur Sala, la historia de Béchamp se conoce gracias a dos libros que se intentó hacer desaparecer, el de Hume, que fecha en 1926, y otro de 1941 cuyo autor no recuerda, ambos libres de derechos y descargables."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Que la autora y su fuente defendieran causas propias obliga a comprobar cada afirmación del libro contra los documentos, no a darla por falsa: Geison acepta una parte y rechaza otra.\n\nLa primera edición es de 1923; la fecha de 1926 no aparece en lo leído, como tampoco ningún intento de hacer desaparecer los libros. No se ha comprobado su situación de derechos. Es una hipótesis de trabajo de Nexus, no un dato."
-    }
-   ],
-   "vista": "ciencia"
   },
   {
    "id": "libro-de-la-ley",
@@ -84046,7 +83227,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "infalibilidad-papal-1870",
+     "id": "concilio-vaticano-i-1869",
      "nota": "Marco posterior del papado del siglo XIX."
     }
    ],
@@ -86854,7 +86035,7 @@ window.CRONO = {
      "nota": "Los bandos que describe."
     },
     {
-     "id": "acercamiento-mussolini-vaticano-1925",
+     "id": "pietro-gasparri",
      "nota": "El supuesto trato."
     }
    ],
@@ -87968,73 +87149,6 @@ window.CRONO = {
     }
    ],
    "vista": "economia"
-  },
-  {
-   "id": "new-world-order-wells-1940",
-   "tipo": "hecho",
-   "titulo": "«New World Order», de H. G. Wells (1940)",
-   "carril": "politica-economia",
-   "temas": [],
-   "fecha": {
-    "desde": 1940
-   },
-   "resumen": "Libro de no ficción de Wells sobre un gobierno socialista mundial, con una declaración de derechos.",
-   "segun": [
-    {
-     "autor": "jorge-guerra",
-     "obra": "huxley-orwell-wells-fabianismo",
-     "ubicacion": "línea 3",
-     "url": "https://www.youtube.com/watch?v=L0CdIxr-FZU",
-     "resumen": "Según el autor, un plan de gobierno socialista mundial que incluye una declaración de derechos humanos, la cual habría servido de fundamento a la Declaración Universal de la ONU.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "The New World Order (1940), ensayo de H. G. Wells a favor de una federación mundial y una declaración de derechos. Influyó en el debate de posguerra, pero no consta que inspirara directamente la Declaración de 1948.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: H. G. Wells",
-      "url": "https://es.wikipedia.org/wiki/H._G._Wells",
-      "consultado": "2026-11-20"
-     },
-     {
-      "titulo": "Project Gutenberg Australia: H. G. Wells, The New World Order (texto)",
-      "url": "https://gutenberg.net.au/ebooks04/0400671h.html",
-      "consultado": "2026-12-04"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "declaracion-derechos-humanos",
-     "nota": "Según el autor, su base."
-    },
-    {
-     "id": "h-g-wells",
-     "nota": "Su autor."
-    }
-   ],
-   "estado": "aprobado",
-   "naturaleza": "ideales-sociales",
-   "detalle": [
-    {
-     "titulo": "El contexto del autor",
-     "nivel": "hecho",
-     "texto": "H. G. Wells (1866-1946) fue escritor y crítico social de visión progresista global, izquierdista y breve miembro de la Sociedad Fabiana. Sus obras tardías fueron cada vez más políticas y didácticas. Defendió en su día ideas eugenésicas, como la «esterilización del fracaso», de las que en gran parte se había retractado hacia 1940."
-    },
-    {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Jorge Guerra lo describe como plan de gobierno socialista mundial con una declaración de derechos que habría inspirado la de la ONU."
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Hoy solo se ha leído la biografía del autor, no el ensayo. La versión oficial recoge la propuesta de federación mundial y derechos, y que no consta que inspirara directamente la declaración de 1948.\n\nPendiente: leer el libro y las actas de redacción de la declaración."
-    }
-   ],
-   "vista": "politica"
   },
   {
    "id": "nftc-1914",
@@ -104196,7 +103310,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "bpi-reichsbank-guerra-mundial",
+     "id": "thomas-mckittrick",
      "nota": "Su relación con el BPI en la guerra."
     },
     {
@@ -104822,7 +103936,7 @@ window.CRONO = {
      "nota": "La publicó en 1905."
     },
     {
-     "id": "experimento-michelson-morley",
+     "id": "albert-michelson",
      "nota": "Su resultado fue base experimental de la teoría."
     },
     {
@@ -114855,7 +113969,7 @@ window.CRONO = {
      "nota": "Mismo entorno según el autor"
     },
     {
-     "id": "grupo-de-la-mesa-redonda",
+     "id": "cecil-rhodes",
      "nota": "Relacionada con la Mesa Redonda"
     },
     {
@@ -117973,7 +117087,7 @@ window.CRONO = {
    },
    "conexiones": [
     {
-     "id": "microzimas-bechamp",
+     "id": "antoine-bechamp",
      "nota": "Según Artur Sala, Béchamp discutía con su microzima la célula como unidad mínima de la vida."
     },
     {
@@ -130564,141 +129678,6 @@ window.CRONO = {
    "vista": "politica"
   },
   {
-   "id": "abraham-flexner",
-   "tipo": "persona",
-   "titulo": "Abraham Flexner",
-   "carril": "ciencia-saber",
-   "naturaleza": "ciencia",
-   "temas": [
-    "politica-economia"
-   ],
-   "fecha": {
-    "desde": 1866,
-    "hasta": 1959,
-    "fuente": "oficial"
-   },
-   "resumen": "Educador estadounidense autor del informe sobre educación médica de 1910.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "web-ndm-1",
-     "ubicacion": "artículo «La falsa teoría del contagio microbiano» (30-12-2020)",
-     "url": null,
-     "resumen": "Lo cita como agente de Rockefeller y Carnegie y hermano de Simon Flexner.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Abraham Flexner (Louisville, 13-11-1866 – Falls Church, 21-9-1959), educador estadounidense. Su informe de 1910, una evaluación crítica de las facultades de medicina de EE. UU. y Canadá, impulsó la reforma de la enseñanza médica; en 1930 fundó el Instituto de Estudios Avanzados de Princeton.",
-    "fuentes": [
-     {
-      "titulo": "Britannica: Abraham Flexner",
-      "url": "https://www.britannica.com/biography/Abraham-Flexner",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "Wikipedia: Abraham Flexner",
-      "url": "https://es.wikipedia.org/wiki/Abraham_Flexner",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Wikipedia (en): Abraham Flexner",
-      "url": "https://en.wikipedia.org/wiki/Abraham_Flexner",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Wikipedia (en): Flexner Report",
-      "url": "https://en.wikipedia.org/wiki/Flexner_Report",
-      "consultado": "2026-12-20"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "informe-flexner",
-     "nota": "(propuesta del cronista)"
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "Raíces, formación y escuela experimental",
-     "cuando": "1866 – 1905",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Abraham Flexner nació en Louisville (Kentucky) el 13 de noviembre de 1866. Era el sexto de nueve hijos de inmigrantes judíos originarios de Alemania y el primero de la familia en terminar la enseñanza secundaria y acceder a la universidad. Estudió clásicas en la Universidad Johns Hopkins y se graduó en 1886, con diecinueve años y solo dos de estudios. En 1905 amplió estudios de psicología en Harvard y en Berlín, sin completar un título superior.\n\nTenía tres hermanos varones —Jacob, Bernard y Simon— y una hermana, Rachel. Simon Flexner llegó a ser patólogo, bacteriólogo e investigador médico del Instituto Rockefeller para la Investigación Médica entre 1901 y 1935; Abraham había ayudado a financiar sus estudios de Medicina en Johns Hopkins y los de su hermana en Bryn Mawr.\n\nTras graduarse en 1886 regresó a Louisville, donde enseñó clásicas cuatro años antes de abrir su propia escuela preparatoria, conocida como Mr. Flexner's School. Allí aplicó ideas poco ortodoxas: no daba notas tradicionales, no imponía un plan de estudios estándar ni exámenes y no llevaba expediente académico; prefería grupos pequeños y el desarrollo individual. Sus alumnos empezaron a ser admitidos en colleges de prestigio y el método llamó la atención. En 1896 se casó con Anne Laziere Crawford, antigua alumna de su escuela, maestra y luego dramaturga y autora de libros infantiles; el éxito de una obra teatral suya financió los estudios en Harvard y el año europeo. Tuvieron dos hijas, Jean y Eleanor."
-      }
-     ]
-    },
-    {
-     "titulo": "Del libro crítico al encargo de la Fundación Carnegie",
-     "cuando": "1904 – 1910",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En 1904 la Asociación Médica Estadounidense creó el Consejo de Educación Médica para reformar la enseñanza de la medicina. En 1908, a fin de acelerar la eliminación de las escuelas que no alcanzaban sus estándares, el Consejo contrató con la Fundación Carnegie para el Avance de la Enseñanza un estudio del panorama estadounidense. El presidente de la Fundación, Henry Pritchett, buscaba a alguien para dirigir una serie de estudios sobre las profesiones y eligió a Flexner, que no era médico, científico ni docente de medicina, sino educador y escritor.\n\nSu libro The American College: A Criticism (1908) era una impugnación de la enseñanza superior estadounidense en la que atacaba, sobre todo, la clase magistral como método y lamentaba que la investigación hubiera acaparado recursos y atención de los colleges. A Pritchett le interesaron su capacidad de redacción y su rechazo de la educación tradicional; lo incorporó al personal de investigación de la Fundación Carnegie en 1908. La edición española cuenta que Flexner creyó que lo confundían con su hermano Simon, porque él no era médico, y que Pritchett le respondió que precisamente buscaba a un educador y no a un médico.\n\nFlexner visitó las 155 escuelas de Medicina entonces en funcionamiento en Estados Unidos y Canadá. Su informe se publicó en 1910 como boletín número cuatro de la Fundación Carnegie, con el título Medical Education in the United States and Canada."
-      }
-     ]
-    },
-    {
-     "titulo": "El diagnóstico: demasiadas escuelas y demasiados médicos",
-     "cuando": "1910",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El Informe Flexner describía un panorama muy desigual. Muchas facultades eran escuelas comerciales propiedad de uno o varios médicos, sin vinculación universitaria, sostenidas con las matrículas y con títulos en dos años de estudio en los que el laboratorio y la disección podían ser opcionales; pocos profesores tenían dedicación completa y la regulación pública era mínima.\n\nTomando como modelo la Escuela de Medicina de Johns Hopkins, Flexner propuso reducir de 155 a 31 el número de centros y de médicos mal formados; exigir al menos diploma de secundaria y dos años de estudios universitarios de ciencias antes de ingresar; alargar la carrera a cuatro años; vincular las escuelas a las universidades; darles laboratorios y profesorado a tiempo completo; someter la enseñanza clínica a las facultades; aumentar la financiación y fortalecer el control estatal del ejercicio.\n\nEl informe se pronunció también sobre quién debía estudiar Medicina. Defendió cerrar cinco de las siete facultades para estudiantes afroamericanos —solo Howard y Meharry siguieron abiertas— y sostuvo que los médicos negros debían atender sobre todo a pacientes negros y desempeñar tareas sanitarias subordinadas, además de justificar su formación por la protección de los blancos frente a enfermedades. Sobre las mujeres escribió que no parecía faltarles oportunidad y sí inclinación. La Asociación de Colegios Médicos de Estados Unidos retiró en 2020 su nombre del premio que había creado en su honor por esas escrituras racistas y sexistas."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que cambió y a quién perjudicó",
-     "cuando": "1910 – 1935",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El informe tuvo gran repercusión en la prensa. Catorce facultades de Chicago fueron descritas con dureza, mientras Johns Hopkins, Harvard, Michigan, Wake Forest, McGill, Toronto y Western Reserve recibieron elogios. Entre 1910 y 1935 más de la mitad de las escuelas de Medicina estadounidenses se fusionaron o cerraron: en 1904 había 160 centros que expedían títulos de Medicina con más de 28.000 estudiantes; en 1920 quedaban 85 con 13.800; en 1935, 66, de los cuales 57 estaban integrados en universidades. Las facultades de medicina alternativa —homeopatía, electroterapia, medicina ecléctica, naturopatía— fueron cerradas o forzadas a cambiar sus planes de estudio. En Canadá solo la Western University fue considerada insuficiente y ninguna cerró.\n\nEl resultado fue una medicina más científica y mejor pagada, pero también más excluyente: se redujeron mucho las oportunidades de las mujeres y de los médicos negros, y varias universidades volvieron a admitir exclusivamente a varones para ajustarse a una matrícula más pequeña. Algunas escuelas despidieron a profesores veteranos como parte de su renovación. En 1920, el 92 % de las facultades exigía ya dos o más años de universidad a sus aspirantes."
-      }
-     ]
-    },
-    {
-     "titulo": "Quién pagó y el Instituto de Estudios Avanzados",
-     "cuando": "1912 – 1939",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Flexner permaneció dos años más en la Fundación Carnegie asesorando a las escuelas. En 1912 publicó Medical Education in Europe. Poco después pasó a la General Education Board, fundación privada creada con el respaldo del magnate John D. Rockefeller. La edición española data su entrada en 1913 y la inglesa en 1912; ambas convienen en que fue secretario del organismo. Desde allí impulsó programas filantrópicos de financiación de facultades de Medicina y consiguió que otros ricos donaran grandes sumas. Con la ayuda de la Junta fundó en 1917 la Lincoln School, escuela experimental abierta en cooperación con la facultad de Teachers College de la Universidad de Columbia. La edición española dice que permaneció en la Junta hasta 1928; la inglesa acota su servicio a 1912-1925.\n\nEn 1930 los hermanos Louis Bamberger y Caroline Bamberger Fuld, dueños de unos grandes almacenes vendidos a Macy's, querían crear una escuela de Medicina en Newark que diera preferencia a solicitantes judíos para combatir la discriminación que sufrían. Flexner les explicó las exigencias de un hospital universitario y en junio de 1930 los convenció de financiar en su lugar un Instituto de Estudios Avanzados. El centro se creó en Princeton, se sostiene con donaciones privadas y carece de estudios de grado; su principio era la búsqueda del conocimiento por sí mismo. Flexner lo dirigió entre 1930 y 1939 y logró atraer a matemáticos y científicos europeos amenazados por el nazismo: Kurt Gödel, John von Neumann, Hermann Weyl y Albert Einstein, que llegó en 1933."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Una lectura lo presenta como hombre de confianza de los designios filantrópicos de Rockefeller y Carnegie, y recuerda que era hermano de Simon Flexner."
-      }
-     ]
-    },
-    {
-     "titulo": "Los últimos años y la memoria",
-     "cuando": "1939 – 2020",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Flexner se jubiló al frente del Instituto en 1939. Publicó su autobiografía, I Remember, en 1940; murió en Falls Church (Virginia) el 21 de septiembre de 1959, a los 92 años, y está enterrado en el cementerio de Cave Hill, en Louisville.\n\nSu figura quedó ligada al Informe Flexner. La Asociación Estadounidense de Colegios Médicos creó con su nombre un premio anual de educación médica que retiró en 2020 por sus escritos racistas y sexistas; el premio homólogo de la Universidad de Kentucky también fue renombrado, y Louisville bautizó en 1978 una calle del distrito hospitalario como Abraham Flexner Way. La valoración del informe sigue dividida: se le reconoce haber elevado la calidad y la base científica de la medicina y se le critica por haber cerrado escuelas que atendían a pobres, mujeres y negros. Thomas N. Bonner defendió que el propio Flexner trabajó para salvar las dos facultades negras que graduaban a más médicos afroamericanos."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "Las fuentes leídas documentan el encargo de la Fundación Carnegie y el trabajo posterior en la General Education Board sostenida por Rockefeller, pero no llaman «agente» a Flexner ni describen un mandato secreto; si la palabra quiere decir algo más que esos vínculos institucionales, no queda aclarado. Tampoco permiten medir cuánto pesaron los intereses de la Asociación Médica Estadounidense o de los financiadores en las recomendaciones concretas del informe.\n\nHay discrepancias menores entre las dos ediciones sobre su etapa en la General Education Board: la inglesa la fecha entre 1912 y 1925; la española, entre 1913 y 1928. El resto de las fechas centrales coincide."
-      }
-     ]
-    }
-   ],
-   "vista": "ciencia"
-  },
-  {
    "id": "abraham-lincoln",
    "tipo": "persona",
    "titulo": "Abraham Lincoln",
@@ -132105,6 +131084,42 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=xhj0kiXCXY8&t=976s",
      "resumen": "Según el autor, el experimento de Michelson y Morley (1887) descartó solo un éter estático y fijó la velocidad de la luz en 300.000 km/s.",
      "contradice": []
+    },
+    {
+     "autor": "nacho-lopez-cabanas",
+     "obra": "charla-teoria-del-todo-1",
+     "ubicacion": "min. 16:16",
+     "url": "https://www.youtube.com/watch?v=xhj0kiXCXY8&t=976s",
+     "resumen": "Según el autor, el experimento de 1887 descartó solo un éter estático, porque estaba diseñado para detectarlo; un éter dinámico seguiría siendo posible. Añade que de él salió la velocidad de la luz de 300.000 km/s.",
+     "contradice": [],
+     "coincide": [
+      "artur-sala"
+     ]
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "directo-ciencia-manipulada",
+     "ubicacion": "min. 9:10",
+     "url": "https://www.youtube.com/watch?v=d1O8AvtEzVQ&t=550s",
+     "resumen": "En la universidad se presenta como el triunfo del materialismo que acabó con el éter, pero es falso: el debate siguió hasta 1927. Además buscaba un éter distinto del de la tradición. Junto a Béchamp y Pasteur, es una de las dos controversias clave de la ciencia moderna.",
+     "contradice": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "magna-ciencia-plural21",
+     "ubicacion": "charla, bloque «física: el éter» (transcripción .txt sin minutaje)",
+     "url": "https://www.youtube.com/watch?v=SpMExDKTRzc",
+     "resumen": "Según el autor, atribuir al experimento de 1887 el fin del éter es rotundamente falso: el debate siguió vigente décadas, y sus dos días de trabajo y cuatro horas de medidas no se comparan con las más de 10.000 horas de Miller.",
+     "contradice": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 19:02",
+     "url": null,
+     "resumen": "Según el autor, estuvo muy mal planteado: brazos cortos (da 16 m), sin considerar latitud, altura ni hora del día, y solo seis horas y media de medidas en cuatro días.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -132129,78 +131144,156 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Michelson–Morley experiment",
       "url": "https://en.wikipedia.org/wiki/Michelson–Morley_experiment",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia: Luminiferous aether",
+      "url": "https://en.wikipedia.org/wiki/Luminiferous_aether",
+      "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Wikipedia: Timeline of luminiferous aether",
+      "url": "https://en.wikipedia.org/wiki/Timeline_of_luminiferous_aether",
+      "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "APS News: July 1849, Fizeau publishes results of speed of light experiment",
+      "url": "https://www.aps.org/apsnews/2010/07/fizeau-speed-of-light-experiment",
+      "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Wikipedia (es): Experimento de Michelson y Morley",
+      "url": "https://es.wikipedia.org/wiki/Experimento_de_Michelson_y_Morley",
+      "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia: Kennedy–Thorndike experiment",
+      "url": "https://en.wikipedia.org/wiki/Kennedy–Thorndike_experiment",
+      "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Wikipedia (en): Dayton Miller",
+      "url": "https://en.wikipedia.org/wiki/Dayton_Miller",
+      "consultado": "2026-12-19"
      }
     ]
    },
    "conexiones": [
     {
-     "id": "experimento-michelson-morley",
-     "nota": ""
+     "id": "edward-morley",
+     "nota": "Colaborador de Michelson en 1887."
     },
     {
-     "id": "edward-morley",
-     "nota": ""
+     "id": "eter-luminifero",
+     "nota": "Buscaba el éter y no lo encontró."
+    },
+    {
+     "id": "relatividad-especial",
+     "nota": "La relatividad prescinde del éter."
     }
    ],
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Niñez, formación y primer experimento",
-     "cuando": "1852 – 1881",
+     "titulo": "Antecedentes: el éter y la formación de Michelson",
+     "cuando": "1818 – 1882",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Albert Abraham Michelson nació el 19 de diciembre de 1852 en Strzelno, entonces Prusia y hoy Polonia, hijo de un comerciante judío. En 1854 la familia se trasladó a Murphys, California. Estudió en la Lincoln Grammar School de San Francisco, se graduó en 1869 en la Boys High School y la familia se mudó después a Virginia City, Nevada.\n\nA los diecisiete años ingresó en la Academia Naval de los Estados Unidos, en Annapolis, recomendado por Ulysses S. Grant. Se graduó como oficial en 1873 y entre 1875 y 1879 fue instructor de física y química en la Academia."
+       "texto": "En el siglo XIX la física razonaba por analogía: las olas necesitan un medio y el sonido necesita aire; la luz, que también es una onda, debía viajar por un medio material, el éter luminífero. Como la luz atraviesa el vacío, se suponía que el propio vacío estaba lleno de éter. Se le atribuía una combinación de propiedades muy inusual: la luz viaja a gran velocidad y los cuerpos lo atraviesan sin fricción ni arrastre evidentes. Averiguar sus propiedades se convirtió en una prioridad de la física del siglo XIX.\n\nLa Tierra orbita el Sol a unos 30 km/s (108 000 km/h). Cabía suponer que el éter estuviera quieto y que la Tierra lo arrastrara solo en parte (Fresnel, 1818) o que lo arrastrara por completo (Stokes, 1844). Maxwell (1865) reconoció el carácter electromagnético de la luz, pero sus ecuaciones se seguían leyendo como ondas en un éter de estado de movimiento desconocido. Se prefirió la idea de Fresnel de un éter casi estacionario porque parecía respaldarla el experimento de Fizeau (1851) y la aberración de la luz de las estrellas. Si la Tierra se movía a través de él, debería notarse un «viento de éter» que variaba con la hora del día y la estación."
       },
       {
        "nivel": "hecho",
-       "texto": "En 1879 fue destinado a la Oficina del Almanaque Náutico, en Washington, donde trabajó con el astrónomo Simon Newcomb. Ya en Annapolis había realizado en 1877 su primer experimento sobre la velocidad de la luz como demostración de clase.\n\nCon financiación de su suegro y siguiendo la recomendación de Newcomb, estudió física en Berlín, Heidelberg, el Collège de France y la École polytechnique. Dejó la Armada en 1881."
+       "texto": "La velocidad de la Tierra es aproximadamente una centésima del uno por ciento de la de la luz. Los métodos de Fizeau y Foucault medían la velocidad de la luz con una precisión quizá del 5 %, insuficiente para apreciar un efecto de primer orden (proporcional a v/c). Los experimentos de primer orden daban resultados negativos que el coeficiente de arrastre de Fresnel explicaba. En 1878 Maxwell señaló que solo un aparato capaz de medir efectos de segundo orden (proporcionales a v²/c²) podía aspirar a detectar la deriva del éter."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El físico estadounidense Albert Abraham Michelson nació el 19 de diciembre de 1852 en Strzelno, entonces Prusia y hoy Polonia, hijo de un comerciante judío. En 1854 la familia se trasladó a Murphys, California. Estudió en la Lincoln Grammar School de San Francisco, se graduó en 1869 en la Boys High School y la familia se mudó después a Virginia City, Nevada.\n\nA los diecisiete años ingresó en la Academia Naval de los Estados Unidos, en Annapolis, recomendado por Ulysses S. Grant. Se graduó como oficial en 1873 y entre 1875 y 1879 fue instructor de física y química en la Academia. En 1877, como instructor en Annapolis, empezó a medir la velocidad de la luz; aquel primer experimento fue una demostración de clase. En 1879 fue destinado a la Oficina del Almanaque Náutico, en Washington, donde trabajó con el astrónomo Simon Newcomb.\n\nCon financiación de su suegro y siguiendo la recomendación de Newcomb, estudió física en Berlín, Heidelberg, el Collège de France y la École polytechnique. Dejó la Armada en 1881."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1881, mientras completaba sus estudios en Alemania y había dejado el servicio activo de la Marina, Michelson usó un prototipo de interferómetro para estudiar el movimiento de la Tierra respecto al éter: un espejo semiplateado dividía un haz en dos rayos perpendiculares que recorrían sendos brazos y se recombinaban formando franjas de interferencia. Si la Tierra avanzaba por el éter, el rayo paralelo al viento debía tardar más que el perpendicular y las franjas se desplazarían.\n\nMichelson esperaba un desplazamiento de 0,04 franjas; la mayor desviación media que midió (en dirección noroeste) fue de 0,018 y la mayoría de las lecturas, mucho menores. Concluyó que debía rechazarse el éter estacionario de Fresnel y confirmarse el arrastre total de Stokes. Sin embargo, Alfred Potier, y después Lorentz, le señalaron un error de cálculo: el desplazamiento esperado era solo de 0,02 franjas. El aparato tenía errores experimentales demasiado grandes para concluir nada sobre el viento de éter; al menos, el prototipo demostró que el método era viable."
       }
      ]
     },
     {
-     "titulo": "El interferómetro y el experimento de 1887",
-     "cuando": "1881 – 1887",
+     "titulo": "Cleveland, 1887: el interferómetro y el resultado nulo",
+     "cuando": "1882 – 1889",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En 1881 Michelson usó un prototipo de interferómetro para estudiar el movimiento de la Tierra respecto al éter. En 1882 aceptó una cátedra de Física en la Case School of Applied Science de Cleveland, donde diseñó un interferómetro mejorado, y la mantuvo hasta 1889.\n\nEn 1885 comenzó a colaborar con Edward W. Morley, profesor de Química de la Western Reserve University, con quien se propuso confirmar el experimento de Fizeau, mejorar la medición de 1881 y fijar la longitud de onda de la luz como patrón de longitud. En 1886 ambos dieron por confirmado el coeficiente de arrastre de Fresnel. La Wikipedia inglesa recoge que Michelson sufrió una crisis de salud mental en septiembre de 1885, de la que se repuso el mes siguiente."
+       "texto": "En 1882 Michelson aceptó una cátedra de Física en la Case School of Applied Science de Cleveland, donde diseñó un interferómetro mejorado, y la mantuvo hasta 1889. En 1885 comenzó a colaborar con Edward W. Morley, profesor de Química de la Western Reserve University; ambas instituciones compartían campus en el este de Cleveland. Con Morley se propuso confirmar con más precisión el experimento de Fizeau de 1851 sobre el coeficiente de arrastre de Fresnel, mejorar la medición de 1881 y fijar la longitud de onda de la luz como patrón de longitud. Las ópticas de calidad del interferómetro las fabricó John Brashear.\n\nEn septiembre de 1885 Michelson sufrió una crisis de salud mental, de la que se repuso el mes siguiente; Morley la atribuyó al trabajo intenso con que preparaba los experimentos. En 1886 ambos dieron por confirmado el coeficiente de arrastre de Fresnel, resultado que se tomó como confirmación del éter estacionario y que reforzó sus esperanzas de encontrar el viento de éter."
       },
       {
        "nivel": "hecho",
-       "texto": "El experimento de 1887 se hizo entre abril y julio en el sótano de la residencia Adelbert de la Western Reserve University. La luz se reflejaba repetidamente por los brazos hasta recorrer 11 metros, y el aparato, montado sobre un bloque de arenisca, flotaba en una cubeta de mercurio para poder girar. Esperaban un desplazamiento de unas 0,4 franjas; el máximo observado fue de 0,02 y la media mucho menor que 0,01. El resultado fue negativo: no hallaron diferencia apreciable entre la velocidad de la luz en distintas direcciones.\n\nDesde los modelos del éter de la época, el resultado parecía refutar el éter estacionario con arrastre parcial y confirmar el arrastre completo. El artículo inglés señala que Michelson nunca aceptó del todo el resultado y que la prueba pasó a ser conocida como el experimento fallido más famoso de la historia. Michelson y Morley abandonaron la búsqueda del viento de éter y pasaron a usar su técnica para fijar la longitud de onda de la luz como patrón de medida."
+       "texto": "Construyeron un interferómetro mejorado, con precisión más que suficiente para el efecto esperado. Las observaciones se hicieron en varios periodos concentrados entre abril y julio de 1887, en el sótano del dormitorio Adelbert de la WRU (después Pierce Hall, demolido en 1962), en una sala cerrada de un edificio de muros de piedra. La luz se reflejaba una y otra vez por los brazos hasta recorrer unos 11 metros, con lo que la deriva esperada subía a unas 0,4 franjas. Para aislar el aparato de vibraciones y cambios térmicos se montó sobre un bloque de arenisca de unos 30,5 cm de espesor y 152,4 cm de lado que flotaba en una cubeta circular de mercurio; el bloque giraba casi sin fricción con un leve empujón. Estimaron que serían detectables efectos de unas 0,01 franjas.\n\nPara alinear el equipo se usaba luz amarilla de una llama de sodio; para medir, luz blanca, cuyo patrón de franjas de colores era más fácil de seguir a ojo. Sin los medios modernos de control térmico, las franjas se desplazaban solas y a veces desaparecían por vibraciones del tráfico de caballos o de tormentas lejanas. La hipótesis del viento de éter predecía un efecto sinusoidal, con dos máximos y dos mínimos por vuelta del aparato, y variaciones a lo largo del año."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El artículo publicado en noviembre de 1887 en el American Journal of Science no encontró diferencia significativa entre la velocidad de la luz en la dirección del movimiento y en la perpendicular. El máximo observado fue de 0,02 franjas y la media, mucho menor que 0,01; la medición fue como mucho una cuadragésima parte del desplazamiento esperado. Como el desplazamiento es proporcional al cuadrado de la velocidad, concluyeron que la velocidad del éter, si existía, sería «probablemente menos de un sexto» y «ciertamente menos de un cuarto» de la velocidad orbital de la Tierra. El resultado quedaba dentro del error experimental y era compatible con cero. En una carta a Lord Rayleigh de agosto de 1887, Michelson lo llamó «decididamente negativo». El ensayo pasó a ser «el experimento fallido más famoso de la historia».\n\nDesde los modelos del éter de la época, el resultado parecía refutar el éter estacionario con arrastre parcial y confirmar el arrastre completo. Michelson nunca aceptó del todo su resultado nulo y este lo persiguió el resto de su vida. La versión oficial y la Wikipedia en español lo consideran la primera evidencia sólida contra las teorías del éter estacionario y el inicio de una línea de investigación que desembocó en la relatividad especial; la versión oficial lo describe además como base experimental de la teoría de la relatividad. Michelson y Morley abandonaron la búsqueda del viento de éter y pasaron a usar su técnica para fijar la longitud de onda de la luz como patrón de medida."
       },
       {
        "nivel": "tesis",
        "texto": "Hay quien sostiene que el experimento de 1887 se limitó a desmontar la idea de un éter quieto y que de él salió fijada la velocidad de la luz en 300.000 kilómetros por segundo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que el experimento solo descartó un éter estático, porque el aparato estaba diseñado para detectar ese tipo de éter; un éter dinámico seguiría siendo posible."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el experimento estuvo mal planteado: los brazos eran cortos (se habla de 16 metros) y no se habrían tenido en cuenta la latitud, la altura ni la hora del día. La misma lectura reduce el trabajo experimental a seis horas y media de medidas repartidas en cuatro días."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el experimento sirvió para establecer que la luz viaja a unos 300 000 km/s."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La versión oficial y la Wikipedia en español dan al recorrido óptico unos 11 metros, no 16, y describen un interferómetro mejorado con precisión suficiente para el efecto esperado. La velocidad de la luz, unos 300 000 km/s, ya se había medido antes por otros métodos: Fizeau en 1849, Foucault en 1862 y el propio Michelson en 1879."
       }
      ]
     },
     {
-     "titulo": "El Nobel y la cátedra de Chicago",
-     "cuando": "1890 – 1927",
+     "titulo": "De la contracción de Lorentz a la relatividad especial",
+     "cuando": "1889 – 1905",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En 1890 pasó a la Clark University de Worcester y en 1893 fue jefe del Departamento de Física de la nueva Universidad de Chicago, donde permaneció hasta su jubilación en 1929. En 1907 se convirtió en el primer estadounidense que obtuvo el Premio Nobel de Física, «por el trabajo sobre instrumentos ópticos de precisión y las investigaciones espectroscópicas y metrológicas realizadas con su ayuda».\n\nTambién recibió el Premio Rumford en 1888, la Medalla Matteucci en 1904, la Medalla Copley en 1907 y la Medalla Franklin en 1923, entre otras distinciones. Presidió la Sociedad Estadounidense de Física en 1900, la Asociación Estadounidense para el Avance de la Ciencia en 1910–1911 y la Academia Nacional de Ciencias entre 1923 y 1927."
+       "texto": "El resultado nulo dejó a la física ante una contradicción: el experimento de Fizeau y su repetición de 1886 parecían confirmar el éter estacionario con arrastre parcial y refutar el arrastre total, mientras el de 1887 parecía confirmar el arrastre total y refutar el estacionario. En 1889 George FitzGerald propuso, en una carta a la misma revista que había publicado el trabajo, que los cuerpos se contraen en la dirección del movimiento justo en la proporción necesaria para compensar el retardo de la luz: era «casi la única hipótesis» que conciliaba los datos. Lorentz la propuso de forma independiente en 1892. La idea se consideró ad hoc, porque no había razón para suponer que las fuerzas que mantienen unida la materia fueran de origen eléctrico; en parte la motivó el hallazgo de Oliver Heaviside (1888) de que los campos electrostáticos se contraen en la dirección del movimiento."
       },
       {
        "nivel": "hecho",
-       "texto": "En 1918 regresó a la Armada para servir durante la Primera Guerra Mundial. En 1925 ocupó cátedras distinguidas en la Universidad de Chicago, a las que renunció para incorporarse al Observatorio de Monte Wilson, en Pasadena.\n\nSe había casado en 1877 con Margaret McLean Hemingway, con quien tuvo tres hijos; tras divorciarse, se casó en 1899 con Edna Stanton, con quien tuvo tres hijas."
+       "texto": "Larmor (1897), Lorentz (1904) y Poincaré (1905) ampliaron la hipótesis hasta la transformación completa de Lorentz, con dilatación del tiempo. Lorentz mostró en 1904 que el factor indeterminado era la unidad, y Poincaré que solo así las transformaciones forman un grupo compatible con el principio de relatividad. En 1905 Einstein dedujo la transformación de Lorentz, la contracción de longitudes y la dilatación del tiempo de dos postulados: el principio de relatividad y la constancia de la velocidad de la luz. Desaparecía el carácter ad hoc de la contracción y el éter estacionario se quedaba sin papel en la teoría. La relatividad especial explicó así el resultado sin necesidad de éter. El resultado nulo se sumó a otros del mismo tipo: Trouton–Noble (1903) y Rayleigh–Brace (1902–1904)."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Los historiadores discrepan sobre cuánto influyó el experimento en Einstein: unos sostienen que apenas pesó en su camino hacia la relatividad y otros ven indicios de influencia en sus declaraciones. El propio Einstein escribió que, si el experimento no hubiera puesto a los físicos en una situación muy embarazosa, nadie habría visto la relatividad como una redención a medio camino. En todo caso, el resultado nulo ayudó a que la constancia de la velocidad de la luz se aceptara pronto y de forma general. La conclusión de Michelson de 1881 a favor del arrastre total de Stokes no se sostuvo: el arrastre completo contradice la aberración de la luz de las estrellas y otros experimentos, y Lorentz mostró ya en 1886 que el intento de Stokes de explicarla era contradictorio."
       }
      ]
     },
     {
-     "titulo": "La velocidad de la luz: de 1906 a 1926",
-     "cuando": "1906 – 1926",
+     "titulo": "El Nobel, la cátedra de Chicago y la velocidad de la luz",
+     "cuando": "1890 – 1929",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En 1906, E. B. Rosa y N. E. Dorsey, del National Bureau of Standards, obtuvieron con un método eléctrico un valor de 299.781 ± 10 km/s. A partir de 1920 Michelson planeó una medición desde el Observatorio de Monte Wilson a lo largo de una línea de casi 22 millas hasta Lookout Mountain. En 1922 el Coast and Geodetic Survey comenzó dos años de mediciones de la línea de tierra con cintas de acero invar; determinada la longitud en 1924, las mediciones de luz se hicieron durante los dos años siguientes y dieron un valor publicado de 299.796 ± 4 km/s."
+       "texto": "En 1890 Michelson pasó a la Clark University de Worcester y en 1893 fue jefe del Departamento de Física de la nueva Universidad de Chicago, donde permaneció hasta su jubilación en 1929. En 1907 se convirtió en el primer estadounidense que obtuvo el Premio Nobel de Física, «por el trabajo sobre instrumentos ópticos de precisión y las investigaciones espectroscópicas y metrológicas realizadas con su ayuda».\n\nTambién recibió el Premio Rumford en 1888, la Medalla Matteucci en 1904, la Medalla Copley en 1907 y la Medalla Franklin en 1923, entre otras distinciones. Presidió la Sociedad Estadounidense de Física en 1900, la Asociación Estadounidense para el Avance de la Ciencia en 1910–1911 y la Academia Nacional de Ciencias entre 1923 y 1927.\n\nEn 1918 regresó a la Armada para servir durante la Primera Guerra Mundial. En 1925 ocupó cátedras distinguidas en la Universidad de Chicago, a las que renunció para incorporarse al Observatorio de Monte Wilson, en Pasadena. Se había casado en 1877 con Margaret McLean Hemingway, con quien tuvo tres hijos; tras divorciarse, se casó en 1899 con Edna Stanton, con quien tuvo tres hijas."
       },
       {
        "nivel": "hecho",
-       "texto": "La Wikipedia española señala que la medición se vio perjudicada por el humo de incendios forestales, que desenfocaba la imagen del espejo, y por la posible descolocación de los puntos de referencia a causa del terremoto de Santa Bárbara del 29 de junio de 1925. El mismo artículo recuerda que Michelson construyó un interferómetro para medir la longitud del metro con gran precisión a partir de las longitudes de onda de una línea espectral de un gas estable."
+       "texto": "En 1906, E. B. Rosa y N. E. Dorsey, del National Bureau of Standards, obtuvieron con un método eléctrico un valor de 299.781 ± 10 km/s. A partir de 1920 Michelson planeó una medición desde el Observatorio de Monte Wilson a lo largo de una línea de casi 22 millas hasta Lookout Mountain. En 1922 el Coast and Geodetic Survey comenzó dos años de mediciones de la línea de tierra con cintas de acero invar; determinada la longitud en 1924, las mediciones de luz se hicieron durante los dos años siguientes y dieron un valor publicado de 299.796 ± 4 km/s.\n\nLa Wikipedia española señala que la medición se vio perjudicada por el humo de incendios forestales, que desenfocaba la imagen del espejo, y por la posible descolocación de los puntos de referencia a causa del terremoto de Santa Bárbara del 29 de junio de 1925. El mismo artículo recuerda que Michelson construyó un interferómetro para medir la longitud del metro con gran precisión a partir de las longitudes de onda de una línea espectral de un gas estable."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Morley no quedó convencido con el resultado. En 1900 empezó a trabajar con Dayton C. Miller (1866–1941), físico del Case School de Cleveland, y en 1904 ambos publicaron otro resultado nulo. Miller, defensor del éter y opositor de la relatividad, siguió refinando la técnica: construyó interferómetros cada vez mayores, hasta uno de 32 metros de brazos efectivos, y lo probó en lugares como la cima del monte Wilson, bajo un cobertizo de paredes finas, en gran parte de lona, para que las paredes no bloquearan el supuesto viento de éter. De datos ruidosos e irregulares extrajo una y otra vez una pequeña señal positiva que variaba con la rotación del aparato, con el día sideral y con el año. En los años veinte sus mediciones daban unos 10 km/s, frente a los casi 30 km/s que se esperaban solo del movimiento orbital de la Tierra. Lo atribuyó al arrastre parcial del éter, aunque no dio una explicación detallada. Sus hallazgos se discutieron en una reunión de 1928 con Michelson y Lorentz, y hubo acuerdo en que hacía falta más experimentación.\n\nEn 1926 y 1927 Roy J. Kennedy y K. K. Illingworth mejoraron la sensibilidad con un método óptico capaz de detectar entre 1/1500 y 1/300 de franja. Kennedy encontró en el monte Wilson una deriva unas diez veces menor que la de Miller y ningún efecto estacional. La versión oficial subraya que el resultado nulo de 1887 no cerró el debate de golpe: Dayton Miller anunció en los años veinte resultados positivos que otros no pudieron reproducir y que un análisis posterior atribuyó a cambios de temperatura."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Varios autores coinciden en que presentar el experimento de 1887 como el triunfo del materialismo que acabó con el éter es rotundamente falso. Sostienen que el debate siguió vigente hasta 1927, décadas después del ensayo, y contraponen las dos jornadas y cuatro horas de medidas de aquel año a las más de 10 000 horas de trabajo que atribuyen a Dayton Miller."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Para algunos autores, el éter que buscaban Michelson y Morley no era el de la tradición. Consideran esta controversia, junto a la que enfrentó a Béchamp y Pasteur, una de las dos cuestiones clave de la ciencia moderna."
       }
      ]
     },
@@ -132215,14 +131308,39 @@ window.CRONO = {
      ]
     },
     {
+     "titulo": "Las pruebas posteriores: de Joos a los resonadores ópticos",
+     "cuando": "1930 – 2015",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las cifras de Miller no se reprodujeron. Joos (1930), con brazos de cuarzo de 21 m, no vio desplazamientos periódicos y fijó en 1,5 km/s el límite superior del viento de éter. Joos usó un interferómetro automatizado de cuarzo fundido de 21 m y fotografió las franjas durante decenas de vueltas. Ya entonces hubo críticas que le acusaban de sobreestimar la precisión; Miller respondió que sus mediciones seguían el tiempo sideral y no el ciclo día-noche, por lo que no podían deberse al calor solar, y que en las cumbres el viento de éter sería mayor.\n\nEn 1955 Robert S. Shankland, S. W. McCuskey, F. C. Leone y G. Kuerti reanalizaron los datos. Concluyeron que la señal era en parte fluctuación estadística y en parte efecto de temperaturas locales, pues Miller dejó el aparato abierto a los elementos en mayor medida que otros experimentadores. No hallaron señal estadísticamente significativa y atribuyeron el resultado a un error sistemático. En 2006 Roberts volvió a analizar los datos originales con técnicas modernas y juzgó las señales aparentes estadísticamente insignificantes; también señaló que las técnicas primitivas de reducción de datos de la época podían crear señales periódicas donde no las había. Einstein había apuntado antes que la altitud y la temperatura podían ser fuentes de error."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Luego vinieron los ensayos de Kennedy–Thorndike (1932), con brazos de longitud desigual, y de Ives–Stilwell (1938). Robertson (1949) y otros mostraron que esos tres experimentos —Michelson–Morley, Kennedy–Thorndike e Ives–Stilwell— bastan para deducir la transformación de Lorentz. En 1935, el experimento de Hammar descartó también el arrastre del éter dentro de la materia.\n\nEn 1979 Brillet y Hall situaron el límite de anisotropía de la velocidad de la luz en Δc/c ≈ 10⁻¹⁵. En 2009, los resonadores ópticos confirmaron la ausencia de viento de éter a un nivel de 10⁻¹⁷. Desde 2015, los resonadores ópticos y de microondas han alcanzado Δc/c ≈ 10⁻¹⁸, y otras pruebas de invariancia de Lorentz, como las de comparación de relojes, dan confirmaciones aún más precisas."
+      }
+     ]
+    },
+    {
      "titulo": "Lo que queda abierto",
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "El resultado nulo de 1887 se presenta como una de las primeras pruebas fuertes contra ciertas teorías del éter y como un antecedente de la relatividad especial. La Wikipedia española recoge que Einstein reconoció ese trabajo como base de la teoría de la relatividad; la inglesa añade que los historiadores discuten cuánto influyó realmente en él.\n\nQueda por confirmar la atribución de la cifra de 300.000 km/s al experimento: ni el artículo inglés ni el español la relacionan con él, y la ficha oficial dice que Michelson midió la velocidad de la luz con gran precisión, sin ligarla a 1887. El artículo inglés sí describe el resultado como prueba contra el éter estacionario."
+       "texto": "El resultado nulo de 1887 se presenta como una de las primeras pruebas fuertes contra ciertas teorías del éter y como un antecedente de la relatividad especial. La Wikipedia española recoge que Einstein reconoció ese trabajo como base de la teoría de la relatividad; la inglesa añade que los historiadores discuten cuánto influyó realmente en él.\n\nQueda por confirmar la atribución de la cifra de 300.000 km/s al experimento: ni el artículo inglés ni el español la relacionan con él, y la versión oficial dice que Michelson midió la velocidad de la luz con gran precisión, sin ligarla a 1887. El artículo inglés sí describe el resultado como prueba contra el éter estacionario."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Lo comprobado es el resultado nulo de 1887 y que las repeticiones posteriores, con mucha más sensibilidad, han dado también resultados nulos. Lo que se discute es qué se descarta con eso. La lectura habitual es que no hace falta ningún éter para explicar la luz; hay quien sostiene que solo se descarta un tipo de éter, el estático."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Decidir entre esas lecturas exige separar qué propiedades se atribuyen exactamente al llamado éter dinámico y qué medida las pondría a prueba; ninguna fuente leída lo hace. Tampoco está cerrado cuánto pesó el experimento en el camino de Einstein hacia la relatividad: los historiadores discrepan. No hay base para tomar partido: son dos interpretaciones del mismo dato."
       }
      ]
     }
+   ],
+   "alias": [
+    "experimento-michelson-morley"
    ],
    "vista": "ciencia"
   },
@@ -135168,6 +134286,14 @@ window.CRONO = {
      "resumen": "Según el autor, el enigma que separa el mundo orgánico del inorgánico es el nitrógeno: Béchamp se preguntaba de dónde viene el nitrógeno de los mohos formados desde azúcar sin nitrógeno, y las bacterias fijan el nitrógeno a temperatura ambiente mientras la industria (Haber-Bosch) gasta el 2 % de la energía mundial; lo toma como prueba de una energía del éter.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "directo-ciencia-manipulada",
+     "ubicacion": "min. 56:16",
+     "url": "https://www.youtube.com/watch?v=d1O8AvtEzVQ&t=3376s",
+     "resumen": "En 1858 Béchamp descubrió que la fermentación la produce una partícula más pequeña que la célula, a la que llamó microzima. Esas partículas serían los «ladrillos» de las células, capaces de deshacerse y rehacerse según el entorno. La célula no sería la unidad mínima de la vida.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -135192,6 +134318,26 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Antoine Béchamp",
       "url": "https://en.wikipedia.org/wiki/Antoine_Béchamp",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Techno-Science: Antoine Béchamp",
+      "url": "https://www.techno-science.net/glossaire-definition/Antoine-Bechamp.html",
+      "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Wikipedia: Antoine Béchamp",
+      "url": "https://www.wikipedia.org/wiki/Antoine_Bechamp",
+      "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Wikipedia: Antoine Béchamp",
+      "url": "https://es.wikipedia.org/wiki/Antoine_B%C3%A9champ",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Louis Pasteur",
+      "url": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+      "consultado": "2026-11-26"
      }
     ]
    },
@@ -135201,58 +134347,94 @@ window.CRONO = {
      "nota": "Rivales en la controversia sobre la fermentación, el gusano de seda y los gérmenes."
     },
     {
-     "id": "microzimas-bechamp",
-     "nota": "Artur Sala lo menciona en «Las microzimas de Béchamp»."
+     "id": "teoria-del-terreno",
+     "nota": "Base de la teoría del terreno."
+    },
+    {
+     "id": "teoria-celular",
+     "nota": "Según Artur Sala, Béchamp discutía con su microzima la célula como unidad mínima de la vida."
     }
    ],
    "estado": "aprobado",
    "citas": [],
    "detalle": [
     {
-     "titulo": "Formación",
-     "cuando": "1816 – 1856",
+     "titulo": "Formación y química",
+     "cuando": "1816 – 1859",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Antoine Béchamp nació en Bassing (Francia) el 16 de octubre de 1816, hijo de un molinero. Vivió en Bucarest de los 7 a los 18 años con un tío. Estudió en Estrasburgo, donde tuvo farmacia, se doctoró en ciencias (1853) y en medicina (1856) y en 1854 ocupó la cátedra de Química que había tenido Pasteur."
+       "texto": "El químico y biólogo francés Pierre Jacques Antoine Béchamp nació en Bassing (Mosela) el 15 o 16 de octubre de 1816 —la fuente francesa da el 15 y las española e inglesa el 16—, hijo de un molinero. De los siete a los dieciocho años vivió en Bucarest con un tío. Se formó en Estrasburgo, donde regentó una farmacia y se doctoró en Ciencias en 1853 y en Medicina en 1856. En 1854 obtuvo la cátedra de Química de la Universidad de Estrasburgo, que antes había ocupado Louis Pasteur, y en 1856 pasó a la Universidad de Montpellier."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Sus investigaciones químicas le dieron prestigio fuera de la microbiología. La reducción de Béchamp abarató la obtención de anilina y permitió a William Henry Perkin lanzar la industria de los tintes sintéticos; de la explotación industrial de su método para fabricar fucsina solo recibió, años después, una medalla de oro de la Sociedad Industrial de Mulhouse.\n\nSintetizó el ácido arsanílico, primer fármaco orgánico de arsénico. En 1859 sintetizó el arsanilato de sodio, primer medicamento orgánico arsenical, que llamó atoxil; del atoxil derivaría Paul Ehrlich, con Sahachiro Hata, el Salvarsán en 1909."
       }
      ]
     },
     {
-     "titulo": "El químico",
-     "cuando": "años 1850",
+     "titulo": "De la fermentación a las microzimas",
+     "cuando": "1855 – 1867",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "La reducción de Béchamp abarató la obtención de anilina y permitió a Perkin lanzar la industria de los tintes sintéticos. Sintetizó además el ácido arsanílico, primer fármaco orgánico de arsénico, del que Paul Ehrlich partió después para llegar al Salvarsán."
-      }
-     ]
-    },
-    {
-     "titulo": "Microzimas y Pasteur",
-     "cuando": "1856 – 1886",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En Montpellier hasta 1876 y después como decano de la facultad católica de Medicina de Lille, sostuvo que las unidades elementales de la vida eran las microzimas y que las bacterias no invaden un organismo sano: aparecen cuando el terreno se desequilibra. Rivalizó con Pasteur por la fermentación, por la pebrina del gusano de seda y por la teoría de los gérmenes. En Lille su disputa llevó a intentos de incluir su obra en el Índice de libros prohibidos, y se retiró en 1886."
+       "texto": "En 1855 Béchamp experimentó con disoluciones de azúcar de caña y creyó que era el agua la que las transformaba. En 1858 cambió de conclusión: la fermentación dependía del desarrollo de mohos, que necesitaban aire. En una memoria de ese año sostuvo que la inversión del azúcar de caña sin levadura no se debía al simple contacto con el agua, sino a los mohos, y comparó su acción con la de la diastasa. Por entonces se le consideró el primero en mostrar el papel de los microorganismos en ese proceso; Pasteur trabajaba en lo mismo desde 1857, y la disputa por la prioridad duró toda la vida de Béchamp.\n\nEl nombre «microzymas» —«pequeñas enzimas»— aparece en sus comunicaciones a la Academia de Ciencias hacia 1866-1867. La exposición completa de su teoría está en «Les Microzymas» (1883); antes habían aparecido «La teoría del microzima y la teoría celular» (1870) y después «La sangre y su tercer elemento» (1886), su último libro teórico."
       },
       {
        "nivel": "tesis",
-       "texto": "Algunos autores lo recuerdan como un hombre muy educado que soportó con estoicismo los ataques de Pasteur. Uno toma además su pregunta sobre de dónde sale el nitrógeno de unos mohos criados en azúcar, y el hecho de que las bacterias lo fijen a temperatura ambiente, como indicio de una energía del éter."
+       "texto": "Una lectura sostiene que ya en 1858 Béchamp descubrió que el agente de la fermentación no era la célula, sino una partícula menor bautizada microzima. Esas partículas serían los «ladrillos» de las células, capaces de deshacerse y rehacerse según el entorno, de modo que la célula no sería la unidad mínima de la vida."
       }
      ]
     },
     {
-     "titulo": "Final y herencia",
-     "cuando": "1886 – hoy",
+     "titulo": "Qué eran las microzimas",
+     "cuando": "1870 – 1886",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Pasó a París, con un pequeño laboratorio en la Sorbona. Su último libro teórico es «La sangre y su tercer elemento». Murió el 15 de abril de 1908, a los 91 años. La ciencia rechazó la teoría de las microzimas, que conservan grupos de medicina alternativa, los cuales acusan a Pasteur de plagio. Sus ideas sobre el terreno pueden tener relación con la investigación actual del microbioma."
+       "texto": "Béchamp sostuvo que las granulaciones que observaba en los líquidos biológicos eran las unidades elementales de la vida. Las llamó microzymas y les atribuyó la producción de enzimas y la formación de células; en condiciones favorables podrían evolucionar a bacterias, que seguirían viviendo después de morir la célula de la que salieron. Sostenía además que la materia orgánica protegida de los gérmenes del aire se altera y fermenta porque lleva dentro los agentes de su alteración.\n\nDe ahí su doble oposición a la teoría celular y a la teoría de los gérmenes: si las microzimas eran la unidad mínima, la célula no lo era; y si las bacterias brotaban del propio organismo, negaba que una bacteria invadiera a un animal sano y atribuía la enfermedad a condiciones desfavorables del huésped y del ambiente que desestabilizaban sus propias microzimas y descomponían el tejido. El artículo francés inscribe esa idea en la generación espontánea, porque sería el organismo quien crea las bacterias. La edición inglesa añade que, aunque la ciencia actual rechaza las granulaciones como unidades vivas, el interés de Béchamp por la influencia del «terreno» en la enfermedad conecta con investigaciones emergentes sobre el microbioma."
       },
       {
        "nivel": "tesis",
-       "texto": "Quienes lo reivindican le atribuyen haber muerto con unos 95 años."
+       "texto": "Algunos autores ven en el nitrógeno el enigma que separa el mundo orgánico del inorgánico. Recuerdan que Béchamp se preguntaba de dónde procedía el nitrógeno de unos mohos formados desde azúcar sin nitrógeno, y que las bacterias fijan el nitrógeno a temperatura ambiente mientras la industria (Haber-Bosch) gasta el 2 % de la energía mundial; toman todo ello como prueba de una energía del éter."
+      }
+     ]
+    },
+    {
+     "titulo": "Lille, Pasteur y los últimos años",
+     "cuando": "1876 – 1908",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Sus ideas fueron siempre muy minoritarias entre los científicos. En Montpellier permaneció hasta 1876; entonces fue nombrado primer decano de la facultad libre de Medicina de Lille, donde sus trabajos chocaron con la hostilidad de las autoridades eclesiásticas y la disputa llevó incluso a intentos de incluir su obra en el Índice de libros prohibidos. A partir de 1881 sus enfrentamientos con Pasteur —primero sobre la prioridad en la fermentación, luego sobre la pebrina de los gusanos de seda y por fin sobre la teoría microbiana de la enfermedad— le obligaron a dejar el puesto en 1888, según la edición francesa; la inglesa y la española dicen que se retiró en 1886. Su hijo Joseph también participó en sus investigaciones."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Béchamp acusó a Pasteur de plagio; sus defensores posteriores acusan también a la Academia de Ciencias francesa de haberlo silenciado y se apoyan en obras como «Béchamp o Pasteur», de Ethel Douglas Hume (1920). El historiador K. L. Manchester considera injustificada la acusación de plagio contra Pasteur.\n\nDespués de dejar Lille, regentó brevemente una farmacia con su hijo y se instaló en París, donde Charles Friedel le facilitó un pequeño laboratorio en la Sorbona que utilizó hasta 1899. Murió en París el 15 de abril de 1908, a los 91 años; su obra se había apagado y dominaba la versión de Pasteur. El obituario del British Medical Journal recordó que su nombre estaba asociado a viejas controversias sobre prioridades que no aprovechaba recordar."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Algunos autores lo recuerdan como un hombre muy educado que soportó con estoicismo los ataques de Pasteur. Quienes lo reivindican le atribuyen haber muerto en 1908 con unos 95 años y presentan en directo su último libro, sobre la sangre."
+      }
+     ]
+    },
+    {
+     "titulo": "La zimasa y el pleito con Buchner",
+     "cuando": "1897 – 1984",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1897 el químico alemán Buchner mostró que podía producir fermentación alcohólica sin levadura viva mediante un extracto enzimático que llamó zimasa; según la edición francesa, lo logró con ayuda de kieselgur y una prensa hidráulica. La edición española presenta a Béchamp como descubridor de la zimasa que Buchner aisló treinta años después, y autores como Philippe Decourt y Milton Wainwright concluyen o parecen concluir que Buchner se apropió de una gloria ajena.\n\nLa edición francesa discute esa acusación. Lo que Béchamp llamó zimasa era la invertasa, la enzima que desdobla la sacarosa, y él mismo escribió que podía dejarla en contacto con el azúcar todo el tiempo que quisiera sin que se formara alcohol. La zimasa de Buchner es otro complejo enzimático; el mismo nombre designó, pues, cosas distintas, y Buchner consiguió lo que Béchamp no había logrado."
+      }
+     ]
+    },
+    {
+     "titulo": "De Tissot a las ligas antivacunas",
+     "cuando": "1948 – 1992",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El fisiólogo Jules Tissot (1870-1950), profesor del Museo Nacional de Historia Natural de París, creyó confirmar las microzimas con fotografías de alta precisión de células vegetales y animales. Fundó en 1948 la liga «Santé et Liberté», que en 1954 se fusionó con una asociación de padres de víctimas de la vacunación para dar la Liga Nacional contra la Obligación de las Vacunaciones. La liga cambió de nombre en 1964 —pasó a llamarse Liga Nacional por la Libertad de las Vacunaciones— y sufrió una escisión en 1992, con la creación de la Asociación Libertad Información Salud.\n\nEl movimiento reunió a partidarios de la medicina natural, el ayuno, el vegetarianismo y la pedagogía Freinet. La edición francesa subraya que esas teorías sirvieron para legitimar a posteriori un rechazo cultural a la vacuna, no que lo originaran. La biología actual no reconoce las microzimas y sigue considerando la célula como unidad básica de la vida; solo las mantienen pequeños grupos de medicina alternativa, de microscopía de campo oscuro y de oposición a las vacunas, algunos de ellos defensores de teorías alternativas del cáncer."
       }
      ]
     },
@@ -135261,10 +134443,29 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Las fechas de nacimiento y muerte dan 91 años, no 95. Nada de lo leído apoya que el nitrógeno de los mohos pruebe un éter. No se han abierto los libros de Béchamp."
+       "texto": "Las fechas de nacimiento y muerte dan 91 años, no 95. Nada de lo leído apoya que el nitrógeno de los mohos pruebe la existencia de un éter, y los libros de Béchamp no se han abierto."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Que Béchamp descubriera en 1858 que la fermentación la produce una microzima es una atribución que no encaja del todo con las fuentes: los datos reunidos sitúan en 1858 su cambio de idea sobre los mohos, retrasan el nombre de «microzymas» hasta 1866-1867 y la exposición completa hasta 1883, después de la primera formulación de 1870."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Que se vean granulaciones al microscopio no prueba que fueran unidades elementales de la vida ni que formaran células y bacterias; la biología moderna rechaza esa interpretación."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Para zanjar si Buchner se apropió del mérito de Béchamp habría que leer la memoria original de Béchamp sobre la zimasa: las fuentes resumidas apuntan a que ambos llamaron zimasa a cosas diferentes (la invertasa frente al complejo que fermenta el azúcar en alcohol)."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La acusación de plagio contra Pasteur queda también como disputa histórica; se apoya en obras posteriores, como la de Ethel Douglas Hume (1920), y autores como K. L. Manchester la consideran injustificada."
       }
      ]
     }
+   ],
+   "alias": [
+    "microzimas-bechamp"
    ],
    "vista": "ciencia"
   },
@@ -140758,6 +139959,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=v8AXJRSc0FU&t=7591s",
      "resumen": "Dice que Rhodes es el único de quien tiene constancia que tuvo a los Rothschild trabajando para él, y que luego los Rothschild pusieron a trabajar para ellos a los Rockefeller.",
      "contradice": []
+    },
+    {
+     "autor": "guillermo-masarellano",
+     "obra": "historia-secreta-cuarto-reich",
+     "ubicacion": "min. 1:11:47",
+     "url": "https://www.youtube.com/watch?v=v8AXJRSc0FU&t=4307s",
+     "resumen": "Cita «Tragedia y esperanza» de Carroll Quigley para relacionar America First con el grupo de la Mesa Redonda (herederos de Cecil Rhodes) y con la Liga Anticomunista Mundial.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -140782,17 +139991,27 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Rhodes Trust (redirige a Rhodes House)",
       "url": "https://en.wikipedia.org/wiki/Rhodes_Trust",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia: Round Table movement",
+      "url": "https://en.wikipedia.org/wiki/Round_Table_movement",
+      "consultado": "2026-11-13"
+     },
+     {
+      "titulo": "Britannica: Lionel George Curtis",
+      "url": "https://www.britannica.com/biography/Lionel-George-Curtis",
+      "consultado": "2026-11-13"
      }
     ]
    },
    "conexiones": [
     {
-     "id": "grupo-de-la-mesa-redonda",
-     "nota": "Herencia"
-    },
-    {
      "id": "sociedad-de-los-peregrinos",
      "nota": "Relacionada según el autor"
+    },
+    {
+     "id": "america-first-movimiento",
+     "nota": "Relacionado según Quigley"
     }
    ],
    "estado": "aprobado",
@@ -140803,7 +140022,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Cecil John Rhodes nació el 5 de julio de 1853 en Bishop's Stortford (Hertfordshire, Inglaterra), hijo del reverendo Francis William Rhodes, vicario de la Iglesia de Inglaterra, y de Louisa Peacock. Era el cuarto varón y el sexto hijo del matrimonio. A los dieciséis años su padre lo sacó de la escuela y poco después la familia lo envió a Natal (Sudáfrica) con la esperanza de que el clima mejorara su delicada salud. Llegó a Durban el 1 de septiembre de 1870 y vivió con dinero prestado por su tía y madrina Sophia.\n\nEn Kimberley entró en el negocio de los diamantes en 1871, con dieciocho años. En 1873 se matriculó en el Oriel College de Oxford, pero solo cursó un trimestre antes de volver a Sudáfrica por la muerte de su madre y sus problemas de salud; regresó a Oxford en 1876. Allí le influyó el discurso de John Ruskin sobre el deber imperial británico. En junio de 1877, siendo estudiante, se hizo masón en la Apollo University Lodge y siguió siéndolo hasta su muerte.\n\nEse mismo año, antes de amasar su fortuna, redactó un testamento en el que imaginaba una sociedad secreta destinada a extender el dominio británico por el mundo, incluida la recuperación de Estados Unidos como parte del Imperio británico. Su biógrafo lo califica de «fantasía de gran alcance». En 1881 entró en el Parlamento de la Colonia del Cabo por Barkly West, con 27 años."
+       "texto": "Cecil John Rhodes nació el 5 de julio de 1853 en Bishop's Stortford (Hertfordshire, Inglaterra). Era hijo del reverendo Francis William Rhodes, vicario de la Iglesia de Inglaterra, y de Louisa Peacock, y ocupaba el cuarto lugar entre los varones y el sexto entre los hijos del matrimonio. A los dieciséis años su padre lo sacó de la escuela y poco después la familia lo envió a Natal (Sudáfrica) con la esperanza de que el clima mejorara su delicada salud. Llegó a Durban el 1 de septiembre de 1870 y vivió con dinero prestado por su tía y madrina Sophia.\n\nEn Kimberley entró en el negocio de los diamantes en 1871, con dieciocho años. En 1873 se matriculó en el Oriel College de Oxford, pero solo cursó un trimestre antes de volver a Sudáfrica por la muerte de su madre y sus problemas de salud; regresó a Oxford en 1876. Allí le influyó el discurso de John Ruskin sobre el deber imperial británico. En junio de 1877, siendo estudiante, se hizo masón en la Apollo University Lodge y siguió siéndolo hasta su muerte.\n\nEse mismo año, antes de amasar su fortuna, redactó un testamento en el que imaginaba una sociedad secreta destinada a extender el dominio británico por el mundo, incluida la recuperación de Estados Unidos como parte del Imperio británico. Su biógrafo lo califica de «fantasía de gran alcance». En 1881 entró en el Parlamento de la Colonia del Cabo por Barkly West, con 27 años."
       }
      ]
     },
@@ -140813,7 +140032,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En abril de 1880 Rhodes y su socio Charles Rudd fundaron la De Beers Mining Company con 200.000 libras de capital; la Wikipedia española añade que en 1885 controlaba más del 50 % de las concesiones de Kimberley. El 13 de marzo de 1888, tras fusionar varias explotaciones, Rhodes y Rudd crearon De Beers Consolidated Mines con financiación de N. M. Rothschild & Sons: con 200.000 libras de capital, la compañía poseía el mayor interés en la mina y Rhodes fue su secretario y presidente.\n\nCon financiación de N. M. Rothschild & Sons, Rhodes y su hermano fueron comprando las explotaciones menores de Kimberley, y en 1890 su monopolio sobre el suministro mundial de diamantes quedó sellado con un acuerdo estratégico con el Diamond Syndicate de Londres para mantener altos los precios."
+       "texto": "En abril de 1880, Rhodes y su socio Charles Rudd fundaron la De Beers Mining Company con 200.000 libras de capital. La Wikipedia en español añade que en 1885 la compañía controlaba más del 50 % de las concesiones de Kimberley. El 13 de marzo de 1888, tras fusionar varias explotaciones, Rhodes y Rudd crearon De Beers Consolidated Mines con financiación de N. M. Rothschild & Sons: con 200.000 libras de capital, la compañía poseía el mayor interés en la mina y Rhodes fue su secretario y presidente.\n\nCon financiación de N. M. Rothschild & Sons, Rhodes y su hermano fueron comprando las explotaciones menores de Kimberley. En 1890 su monopolio sobre el suministro mundial de diamantes quedó sellado con un acuerdo estratégico con el Diamond Syndicate de Londres para mantener altos los precios."
       },
       {
        "nivel": "tesis",
@@ -140827,35 +140046,39 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Rhodes fue primer ministro de la Colonia del Cabo de 1890 a 1896. En esos años impulsó leyes para expulsar a los africanos negros de sus tierras y abrir paso al desarrollo industrial. La Franchise and Ballot Act de 1892 subió el requisito de propiedad para votar de 25 a 75 libras, lo que redujo drásticamente el número de negros capacitados para votar, y la Glen Grey Act de 1894 limitó la tierra que podían poseer legalmente. Rhodes sostenía que al africano había que tratarlo como a un niño y negarle el voto, y que convenía hacerle ver que en el futuro nueve décimas partes de ellos tendrían que vivir del trabajo manual."
+       "texto": "Rhodes gobernó como primer ministro de la Colonia del Cabo entre 1890 y 1896. Durante esos años promovió legislación para despojar de sus tierras a los africanos negros y despejar el camino al desarrollo industrial. La Franchise and Ballot Act de 1892 subió de 25 a 75 libras la propiedad mínima exigida para votar, con lo que el número de personas negras con derecho al voto se redujo drásticamente. La Glen Grey Act de 1894, por su parte, puso límites a la tierra que podían poseer con arreglo a la ley. Rhodes pensaba que al africano había que tratarlo como a un niño y quitarle el voto, y que había que hacerle entender que, en el futuro, nueve de cada diez tendrían que trabajar con sus manos."
       },
       {
        "nivel": "hecho",
-       "texto": "En 1888 Rhodes obtuvo del rey ndebele Lobengula la concesión Rudd, que llevó a la creación en 1889 de la Compañía Británica de Sudáfrica (BSAC), con carta de la Corona para gobernar, policiar y hacer tratados y concesiones desde el Limpopo hasta los grandes lagos de África central. La compañía colonizó los territorios que en 1895 recibieron el nombre de Rodesia (hoy Zimbabue y Zambia). Rhodes usó su fortuna y la de socios como Alfred Beit para financiar la expansión, y su «factor imperial» —pagar la administración de los territorios del norte y colaborar con los representantes británicos— servía a la vez a sus negocios y a los intereses de Gran Bretaña frente a portugueses, alemanes y bóeres."
+       "texto": "En 1888 Rhodes obtuvo del rey ndebele Lobengula la concesión Rudd. De ella nació en 1889 la Compañía Británica de Sudáfrica (BSAC), provista de carta de la Corona para gobernar, policiar y pactar tratados y concesiones desde el Limpopo hasta los grandes lagos de África central. La compañía colonizó los territorios que en 1895 recibieron el nombre de Rodesia (hoy Zimbabue y Zambia). Rhodes empleó su fortuna y la de socios como Alfred Beit para financiar la expansión; su «factor imperial» —costear la administración de los territorios del norte y cooperar con los representantes británicos— servía al mismo tiempo a sus propios negocios y a los intereses de Gran Bretaña frente a portugueses, alemanes y bóeres."
       },
       {
        "nivel": "hecho",
-       "texto": "En 1895 Rhodes apoyó la incursión de Jameson, un ataque no autorizado contra la República de Transvaal de Paul Kruger, con el beneplácito tácito del secretario de Estado para las Colonias Joseph Chamberlain. El fracaso de la incursión le obligó a dimitir como primer ministro del Cabo en 1896, aunque siguió como director gerente de la BSAC hasta junio de ese año y volvió a su consejo en 1898. La incursión contribuyó al estallido de la segunda guerra bóer."
+       "texto": "En 1895 Rhodes apoyó la incursión de Jameson, un ataque no autorizado contra la República de Transvaal de Paul Kruger, con el consentimiento tácito del secretario de Estado para las Colonias Joseph Chamberlain. El fracaso de la operación le obligó a dimitir como primer ministro del Cabo en 1896. Aun así, siguió como director gerente de la BSAC hasta junio de ese año y regresó a su consejo en 1898. La incursión contribuyó al estallido de la segunda guerra bóer."
       }
      ]
     },
     {
-     "titulo": "Matabelelandia, la guerra bóer y la muerte",
-     "cuando": "1896 – 1902",
+     "titulo": "Matabelelandia y la guerra bóer",
+     "cuando": "1896 – 1899",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Tras dimitir se trasladó a Matabelelandia, donde se nombró coronel de una columna irregular durante la segunda guerra Matabele; el artículo inglés le atribuye instrucciones de dureza extrema contra los ndebele, como ordenar a un oficial que matara a todos los que pudiera. Entre agosto y octubre de 1896 se entrevistó con los jefes ndebele y les convenció de que depusieran las armas.\n\nDurante la segunda guerra bóer, Rhodes se trasladó a Kimberley al comenzar el sitio de la ciudad y su compañía aportó agua, refrigeración, fortificaciones, un tren blindado, proyectiles y un cañón, el Long Cecil; también presionó al Gobierno británico para que acudiera al rescate. Murió el 26 de marzo de 1902 en su casa de Muizenberg, cerca de Ciudad del Cabo, a los 48 años, de un fallo cardiaco. Un tren fúnebre llevó el cuerpo desde el Cabo hasta Rodesia, deteniéndose en las estaciones para que la gente le rindiera homenaje. Fue enterrado, según su voluntad, en Malindidzimu, en los montes Matobo (actual Zimbabue), junto a Leander Starr Jameson y 34 soldados británicos muertos en la patrulla Shangani."
+       "texto": "Tras dimitir se trasladó a Matabelelandia, donde se nombró coronel de una columna irregular durante la segunda guerra Matabele. La versión inglesa de su biografía le atribuye instrucciones de dureza extrema contra los ndebele, como ordenar a un oficial que matara a todos los que pudiera. Entre agosto y octubre de 1896 se entrevistó con los jefes ndebele y los convenció de que depusieran las armas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Al comenzar el sitio de Kimberley durante la segunda guerra bóer, Rhodes se instaló en la ciudad. Su compañía aportó agua, refrigeración, fortificaciones, un tren blindado, proyectiles y un cañón, el Long Cecil, y él presionó al Gobierno británico para que enviara auxilio."
       }
      ]
     },
     {
-     "titulo": "El testamento final, las becas y la tesis del imperio WASP",
+     "titulo": "El testamento final, la muerte y las becas",
      "cuando": "1899 – 1902",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En su testamento definitivo, de julio de 1899, con el dinero ya ganado, Rhodes dispuso la creación de las becas Rhodes para que estudiantes varones de territorios bajo dominio británico o que lo habían estado, y de Alemania, cursaran estudios en su antigua universidad, Oxford. El artículo inglés cita entre sus fines formar líderes con espíritu público y buenas cualidades y «hacer imposible la guerra» fomentando la amistad entre las grandes potencias, y subraya que el testamento estipulaba que las becas se concedieran sin distinción de raza. Las becas se financian con su patrimonio y las administra el Rhodes Trust, establecido en 1902 conforme a su testamento y a leyes posteriores; es una fundación educativa que sostiene a becarios de catorce circunscripciones y concede becas de hasta tres años desde 1903.\n\nTambién dejó una gran zona de la ladera de Table Mountain; parte de esa propiedad pasó a la Universidad de Ciudad del Cabo, otra parte al Jardín Botánico Nacional de Kirstenbosch y mucho quedó sin urbanizar como zona de conservación. En 2002 el Rhodes Trust creó con Nelson Mandela la beca Mandela Rhodes."
+       "texto": "En julio de 1899, con su fortuna ya hecha, Rhodes dictó su testamento definitivo. En él disponía la creación de las becas Rhodes para que estudiantes varones de territorios bajo dominio británico o que lo hubieran estado, y también de Alemania, estudiaran en Oxford, su antigua universidad. La versión inglesa de su biografía recoge, entre los fines, formar líderes con espíritu público y buenas cualidades y «hacer imposible la guerra» mediante el fomento de la amistad entre las grandes potencias; subraya además que el testamento ordenaba conceder las becas sin distinción de raza. Las becas se financian con su patrimonio y las administra el Rhodes Trust, establecido en 1902 conforme a su testamento y a leyes posteriores. Es una fundación educativa que sostiene a becarios de catorce circunscripciones y concede becas de hasta tres años desde 1903.\n\nTambién dejó una gran zona de la ladera de Table Mountain. Parte de esa propiedad pasó a la Universidad de Ciudad del Cabo, otra parte al Jardín Botánico Nacional de Kirstenbosch y mucho quedó sin urbanizar como zona de conservación. En 2002 el Rhodes Trust creó con Nelson Mandela la beca Mandela Rhodes.\n\nRhodes murió el 26 de marzo de 1902 en su casa de Muizenberg, cerca de Ciudad del Cabo, a los 48 años, de un fallo cardiaco. Un tren fúnebre llevó el cuerpo desde el Cabo hasta Rodesia, deteniéndose en las estaciones para que la gente le rindiera homenaje. Fue enterrado, según su voluntad, en Malindidzimu, en los montes Matobo (actual Zimbabue), junto a Leander Starr Jameson y 34 soldados británicos muertos en la patrulla Shangani."
       },
       {
        "nivel": "tesis",
@@ -140864,14 +140087,47 @@ window.CRONO = {
      ]
     },
     {
+     "titulo": "Una red imperial en torno a Alfred Milner",
+     "cuando": "1906 – 1966",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El grupo de la Mesa Redonda salió del círculo de jóvenes colaboradores de Alfred Milner en Sudáfrica, el «Kindergarten», que se reunía en Johannesburgo desde 1906. Se fundó en una conferencia celebrada en Plas Newydd (Gales) del 4 al 6 de septiembre de 1909: Milner aportó la idea, Lionel Curtis la estructura organizativa y Philip Kerr actuó como secretario. La versión oficial describe el grupo como una red de políticos y académicos imperiales británicos organizada hacia 1909–1910 en torno a Milner y sostenida con fondos del Rhodes Trust."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Desde 1910 editó la revista The Round Table, consagrada a la política del Imperio. Buscaba una unión más estrecha de Gran Bretaña con sus colonias autónomas: para Lionel Curtis, una federación imperial; otros, como Leo Amery, y el consenso posterior pidieron solamente cooperación. El grupo creó organizaciones en Canadá, Sudáfrica, Australia, Nueva Zelanda y Terranova. Sin que se alcanzara el acuerdo, Curtis no publicó su libro sobre la Commonwealth hasta 1916."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "El historiador Carroll Quigley defendió en «Tragedia y esperanza» (1966) que el grupo tuvo una gran influencia. Apoyándose en él, hay quien presenta el grupo como heredero de Cecil Rhodes, lo liga a America First y a la Liga Anticomunista Mundial y lo ve como un paso previo a los Peregrinos."
+      }
+     ]
+    },
+    {
      "titulo": "Lo que queda abierto",
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Las voces consultadas confirman que la banca de los Rothschild financió a Rhodes en De Beers, pero no dicen que los Rothschild trabajaran a sus órdenes; la ficha oficial ya advertía de que esa tesis se discute. Ninguna de las fuentes leídas menciona a los Rockefeller, la Mesa Redonda ni los Peregrinos en relación con Rhodes o su testamento, ni confirma que su fortuna se destinara a un imperio «WASP». La sociedad secreta figura solo como deseo en su testamento de 1877, antes de acumular su riqueza, y el propio artículo recuerda que el testamento final se centró en las becas.\n\nHay discrepancias entre las fuentes: la Wikipedia española da 1854 como año de nacimiento en la introducción y 1853 en el cuerpo, y 1887 en la introducción y 1880 en el cuerpo para la creación de De Beers; la inglesa y la ficha oficial dan 1853, y la inglesa fecha De Beers Consolidated Mines en 1888."
+       "texto": "Las fuentes manejadas confirman que la banca de los Rothschild financió a Rhodes en De Beers, pero no afirman que los Rothschild actuaran a sus órdenes; la versión oficial ya advertía de que esa tesis se discute. Ninguna de las fuentes leídas relaciona a los Rockefeller, la Mesa Redonda o los Peregrinos con Rhodes o su testamento, ni confirma que su fortuna se destinara a un imperio «WASP». La sociedad secreta figura solo como deseo en su testamento de 1877, antes de acumular su riqueza, y el propio artículo biográfico recuerda que el testamento final se centró en las becas."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes no coinciden en algunos datos: la Wikipedia en español da 1854 para el nacimiento en la introducción y 1853 en el cuerpo, y sitúa en 1887 la creación de De Beers en la introducción y en 1880 en el cuerpo. La inglesa y la versión oficial dan 1853, y la inglesa fecha De Beers Consolidated Mines en 1888."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "El grupo y su proyecto imperial están documentados, aunque con discrepancias internas. Los Peregrinos son anteriores (1902), así que no pueden surgir de la Mesa Redonda. En lo leído no aparecen America First ni la Liga Anticomunista Mundial. Queda pendiente examinar las cuentas del Rhodes Trust, que la versión oficial da como financiador."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "El alcance de la gran influencia que Carroll Quigley atribuyó al grupo sigue siendo objeto de discusión entre los historiadores."
       }
      ]
     }
+   ],
+   "alias": [
+    "grupo-de-la-mesa-redonda"
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
@@ -143038,6 +142294,32 @@ window.CRONO = {
      "resumen": "Según el autor, presidía la Sociedad Acústica y dedicó unos quince años a diseñar un interferómetro sin fuentes de error antes de medir.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "magna-ciencia-plural21",
+     "ubicacion": "charla, bloque «física: el éter» (transcripción .txt sin minutaje)",
+     "url": "https://www.youtube.com/watch?v=SpMExDKTRzc",
+     "resumen": "Según el autor, Miller midió en 1925-1926, desde montañas de California y con un interferómetro mejor, dos vientos de éter: el de la rotación terrestre, con ciclo de doce horas y dependencia de la latitud, y el del sistema solar respecto de la galaxia, con oscilación anual. Acumuló más de 10.000 horas de observación y empleó el tiempo sideral.",
+     "contradice": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 24:17",
+     "url": null,
+     "resumen": "Según el autor, Miller usó un recorrido de 64 m, controló temperatura y materiales, midió en Mount Wilson los veranos de 1924 y 1925 (da 10.000 horas) y obtuvo un resultado positivo que variaba con la hora.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "directo-eter",
+     "ubicacion": "min. 31:14",
+     "url": null,
+     "resumen": "Según el autor, hacia 1940 Shankland desacreditó el trabajo atribuyéndole errores que Miller ya había previsto, sin que este pudiera responder.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -143052,12 +142334,22 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Michelson–Morley experiment",
       "url": "https://en.wikipedia.org/wiki/Michelson%E2%80%93Morley_experiment",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia: Robert S. Shankland",
+      "url": "https://en.wikipedia.org/wiki/Robert_S._Shankland",
+      "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Wikipedia: Kennedy–Thorndike experiment",
+      "url": "https://en.wikipedia.org/wiki/Kennedy–Thorndike_experiment",
+      "consultado": "2026-12-07"
      }
     ]
    },
    "conexiones": [
     {
-     "id": "experimento-michelson-morley",
+     "id": "albert-michelson",
      "nota": "El autor compara las horas de medida de Miller con las del experimento de 1887."
     },
     {
@@ -143065,19 +142357,19 @@ window.CRONO = {
      "nota": "Sus experimentos buscaban medir el movimiento de la Tierra respecto del éter."
     },
     {
-     "id": "experimento-miller-viento-eter",
-     "nota": "Su experimento de 1925-26 es el que mide el viento de éter."
+     "id": "relatividad-especial",
+     "nota": "Un resultado positivo habría puesto en cuestión la relatividad, según la cita que recoge el autor."
     }
    ],
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Formación, cátedra y primeros trabajos",
+     "titulo": "Quién era Dayton Miller",
      "cuando": "1866 – 1900",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Dayton Clarence Miller nació el 13 de marzo de 1866 en Ohio, hijo de Charles Webster Dewey y Vienna Pomeroy Miller. Se graduó en la Universidad Baldwin en 1886 y se doctoró en astronomía en Princeton en 1890 bajo la dirección de Charles A. Young. Pasó toda su carrera docente en la Case School of Applied Science de Cleveland (Ohio), como jefe del departamento de Física desde 1893 hasta su jubilación en 1936.\n\nTras el descubrimiento de los rayos X por Wilhelm Röntgen en 1895, Miller usó tubos de rayos catódicos fabricados por William Crookes para obtener algunas de las primeras imágenes fotográficas de objetos ocultos, entre ellas la de una bala alojada en un miembro humano. Era además un consumado flautista aficionado y perteneció a la Academia Estadounidense de Artes y Ciencias y a la Sociedad Filosófica Estadounidense."
+       "texto": "Dayton Clarence Miller nació el 13 de marzo de 1866 en Ohio, hijo de Charles Webster Dewey y Vienna Pomeroy Miller. Se graduó en la Universidad Baldwin en 1886 y se doctoró en astronomía en Princeton en 1890 bajo la dirección de Charles A. Young. Pasó toda su carrera docente en la Case School of Applied Science de Cleveland (Ohio), como jefe del departamento de Física desde 1893 hasta su jubilación en 1936: es decir, en el mismo centro donde Michelson y Morley habían hecho su experimento.\n\nTras el descubrimiento de los rayos X por Wilhelm Röntgen en 1895, Miller usó tubos de rayos catódicos fabricados por William Crookes para obtener algunas de las primeras imágenes fotográficas de objetos ocultos, entre ellas la de una bala alojada en un miembro humano. Era además un consumado flautista aficionado y perteneció a la Academia Estadounidense de Artes y Ciencias y a la Sociedad Filosófica Estadounidense. Fue un físico, astrónomo y acústico estadounidense plenamente integrado en las instituciones de su época."
       }
      ]
     },
@@ -143087,17 +142379,17 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En 1900 Miller comenzó a trabajar con Edward Morley en la detección de una deriva del éter. Partieron del tipo de aparato del experimento de Michelson y Morley y en 1904 publicaron otro resultado nulo; los estudios de Morley y Miller entre 1902 y 1904 también dieron resultados negativos dentro de los márgenes de error. Años después, aquellos resultados se citarían en apoyo de la relatividad de Einstein.\n\nMiller era partidario de la teoría del éter y del espacio absoluto y contrario a la relatividad de Einstein. Después de 1904 siguió perfeccionando la técnica, con millones de mediciones, y llegó a construir el interferómetro más sensible de su tiempo. Su aparato creció hasta unos 32 metros de brazos efectivos y lo probó en varios lugares, incluido lo alto del monte Wilson; para evitar que las paredes bloquearan el supuesto viento de éter usó una caseta de paredes finas, sobre todo de lona.\n\nEn 1908 su interés por la acústica lo llevó a desarrollar el phonodeik, una máquina para registrar fotográficamente las ondas sonoras que empleó para comparar las formas de onda de flautas de distintos materiales. Durante la Primera Guerra Mundial trabajó, a petición del Gobierno, en las características de las ondas de presión de los cañones grandes."
+       "texto": "En 1900 empezó a trabajar con Edward Morley en detectar la deriva del éter, entonces uno de los temas candentes de la física fundamental. Con el mismo aparato básico que el experimento de Michelson y Morley, publicaron en 1904 otro resultado nulo; los estudios de Morley y Miller entre 1902 y 1904 también dieron resultados negativos dentro de los márgenes de error. Años después, aquellos resultados se citarían en apoyo de la relatividad de Einstein.\n\nMiller era partidario de la teoría del éter y del espacio absoluto y contrario a la relatividad de Einstein. Después de 1904 siguió perfeccionando la técnica, con millones de mediciones, y llegó a construir el interferómetro más sensible de su tiempo. Su aparato creció hasta unos 32 metros de brazos efectivos y lo probó en varios lugares, incluido lo alto del monte Wilson; para evitar que las paredes bloquearan el supuesto viento de éter usó una caseta de paredes finas, sobre todo de lona.\n\nEn 1908 su interés por la acústica lo llevó a desarrollar el phonodeik, una máquina para registrar fotográficamente las ondas sonoras que empleó para comparar las formas de onda de flautas de distintos materiales. Durante la Primera Guerra Mundial trabajó, a petición del Gobierno, en las características de las ondas de presión de los cañones grandes."
       }
      ]
     },
     {
-     "titulo": "Presidencias y la búsqueda del viento de éter en Mount Wilson",
+     "titulo": "La búsqueda del viento de éter en Mount Wilson",
      "cuando": "1921 – 1933",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En los años veinte Miller ocupó la secretaría, la vicepresidencia y la presidencia de la Sociedad Estadounidense de Física, fue presidente de la División de Ciencias Físicas del Consejo Nacional de Investigaciones y miembro fundador de la Sociedad Acústica de América, que presidió entre 1931 y 1933. La Academia Nacional de Ciencias lo eligió en 1921 y formó parte del Consejo Nacional de Investigaciones entre 1927 y 1930.\n\nEn 1925 y 1926 Miller realizó en el observatorio de Mount Wilson (California) extensas mediciones de la deriva del éter con su interferómetro. Acumuló más de 326.000 giros del aparato con 16 lecturas cada uno, más de 5,2 millones de mediciones. Con luz blanca y brazos de 32 metros creyó ver un desplazamiento de 0,12 ± 0,01 franjas, incompatible con cero, con una fase que apuntaba hacia la constelación del Dorado. El análisis de la amplitud sugería un arrastre del éter; el de la fase, que el Sistema Solar se desplazaba hacia el Dorado a 227 km/s. Miller presentó todo ello como indicio positivo de una deriva, con una magnitud de unos 9 km/s (alrededor de un tercio de la velocidad de la Tierra alrededor del Sol).\n\nEl efecto era diminuto y mucho menor de lo que predecía un éter estacionario: para encajar con sus datos había que suponer que el éter era arrastrado con la Tierra mucho más de lo que admitían las teorías al uso, algo incompatible con otros fenómenos como la aberración estelar. Otros experimentos veían desplazamientos de unas 0,01 franjas, y el efecto mayor que Miller creyó medir no se reprodujo en ninguna parte; ni siquiera sus propias mediciones de 1904 con Morley, que dieron una deriva de 0,015."
+       "texto": "En los años veinte Miller ocupó la secretaría, la vicepresidencia y la presidencia de la Sociedad Estadounidense de Física, fue presidente de la División de Ciencias Físicas del Consejo Nacional de Investigaciones y miembro fundador de la Sociedad Acústica de América, que presidió entre 1931 y 1933. La Academia Nacional de Ciencias lo eligió en 1921 y formó parte del Consejo Nacional de Investigaciones entre 1927 y 1930.\n\nEn 1925 y 1926, en el periodo de entreguerras (1918-1939), Miller realizó en el observatorio de Mount Wilson (California) extensas mediciones de la deriva del éter con su interferómetro. Acumuló más de 326.000 giros del aparato con 16 lecturas cada uno, más de 5,2 millones de mediciones. Con luz blanca y brazos de 32 metros creyó ver un desplazamiento de 0,12 ± 0,01 franjas, incompatible con cero, con una fase que apuntaba hacia la constelación del Dorado. El análisis de la amplitud sugería un arrastre del éter; el de la fase, que el Sistema Solar se desplazaba hacia el Dorado a 227 km/s. Miller presentó todo ello como indicio positivo de una deriva, con una magnitud de unos 9 km/s (alrededor de un tercio de la velocidad de la Tierra alrededor del Sol). La versión oficial resume el efecto en unos 8-10 km/s, dependiente del tiempo sideral, y la misma fuente que recoge el valor de 0,12 franjas menciona en otro pasaje 0,08 franjas como cifra de Miller.\n\nEl efecto era diminuto y mucho menor de lo que predecía un éter estacionario: para encajar con sus datos había que suponer que el éter era arrastrado con la Tierra mucho más de lo que admitían las teorías al uso, algo incompatible con otros fenómenos como la aberración estelar. Otros experimentos veían desplazamientos de unas 0,01 franjas, y el efecto mayor que Miller creyó medir no se reprodujo en ninguna parte; ni siquiera sus propias mediciones de 1904 con Morley, que dieron una deriva de 0,015."
       },
       {
        "nivel": "tesis",
@@ -143106,16 +142398,46 @@ window.CRONO = {
       {
        "nivel": "tesis",
        "texto": "Otra lectura lo coloca al mando de la sociedad de acústica y asegura que invirtió cerca de quince años en idear un interferómetro que no tuviera ninguna fuente de error, antes de pasar a medir."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Miller midió en 1925 y 1926, desde montañas de California y con un interferómetro mejor, dos vientos de éter: el de la rotación terrestre, con un ciclo de doce horas y una dependencia de la latitud, y el del sistema solar respecto de la galaxia, con una oscilación anual. La misma lectura afirma que acumuló más de 10.000 horas de observación y que empleó el tiempo sideral. Coincide con lo que el propio Miller afirmaba y discrepa del análisis de Shankland."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Otra lectura sostiene que Miller usó un recorrido de 64 metros, que controló la temperatura y los materiales, que midió en Mount Wilson durante los veranos de 1924 y 1925 —con más de 10.000 horas— y que obtuvo un resultado positivo que variaba con la hora."
       }
      ]
     },
     {
-     "titulo": "Críticas y revisión",
-     "cuando": "1927 – 2006",
+     "titulo": "Einstein, la temperatura y el tiempo sidéreo",
+     "cuando": "1925 – 1933",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En los años veinte otros experimentos, con interferometría y con técnicas distintas, dieron también resultado nulo. Georg Joos repitió el ensayo con un interferómetro de 21 metros y obtuvo una magnitud cincuenta veces menor; Miller atribuyó la diferencia a que Joos trabajaba a poca altitud y bajo techo, pero en su resumen final admitió que sus propios resultados no variaban entre Cleveland y Mount Wilson, lo que debilitaba el argumento del arrastre del éter. Einstein sugirió que la altitud y la temperatura podían explicar el efecto, y Miller respondió que había tenido en cuenta la temperatura y que su señal seguía el tiempo sideral, no el ciclo solar. El artículo sobre el experimento de Michelson–Morley señala que Miller ignoró críticas que mostraban la inconsistencia de sus datos y la refutación del experimento de Hammar, y que sus hallazgos se discutieron en una reunión recogida en 1928, donde se convino en que hacían falta más pruebas.\n\nEn 1955 Robert S. Shankland, S. W. McCuskey, F. C. Leone y G. Kuerti reanalizaron sus mediciones y concluyeron que la señal era espuria, debida en parte a fluctuaciones estadísticas y sobre todo a errores sistemáticos por temperaturas locales mal controladas, pues la sala del aparato estaba deliberadamente abierta a la intemperie. No hallaron señal estadísticamente significativa de éter. En 2006, Roberts volvió a tratar los datos originales con técnicas modernas y consideró que los aparentes efectos periódicos podían surgir de la primitiva reducción de datos y eran estadísticamente insignificantes. Las precisiones actuales han descartado los resultados de Miller, que nadie ha reproducido."
+       "texto": "En una carta de 1925 a Edwin E. Slosson, Einstein escribió que, si se confirmara el resultado positivo de Miller, la relatividad especial y con ella la general en su forma actual quedarían invalidadas; añadía que probablemente se debía a errores por temperatura o altitud. Miller contestó que sabía bien que la temperatura afectaba a las medidas y que no era tan ingenuo como para no tenerlo en cuenta.\n\nSu argumento principal es otro. Miller señaló que el desplazamiento nunca mostraba una periodicidad ligada a la hora civil, el ciclo día-noche, como cabría esperar de un efecto térmico por el calentamiento del sol, sino al tiempo sidéreo, es decir, a qué punto de las constelaciones apuntaba el aparato, lo que ocurre a horas distintas según la época del año. Es el punto en que apoyaba que su señal no era un artefacto de la temperatura."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Sus críticos sostuvieron que había sobrestimado la precisión de sus resultados y que sus medidas eran perfectamente compatibles con una diferencia de franjas nula, que era lo que daba todo lo demás. Georg Joos repitió el experimento con un montaje muy parecido, con brazos de 21 metros en lugar de 32, y obtuvo resultados unas 50 veces menores. Miller respondió que los experimentos nulos se hacían a poca altura y dentro de edificios, donde el viento de éter sería débil. Pero, en su resumen final, reconoció que sus resultados no variaban entre Cleveland y Mount Wilson, lo que debilita ese argumento de la altura.\n\nDurante los años veinte se hicieron otros experimentos, de interferometría y con técnicas distintas, que también dieron nulo; ya entonces se tendía a ver el trabajo de Miller como una anomalía estadística. El artículo sobre el experimento de Michelson–Morley señala que Miller ignoró críticas que mostraban la inconsistencia de sus datos y la refutación del experimento de Hammar, y que sus hallazgos se discutieron en una reunión recogida en 1928, donde se convino en que hacían falta más pruebas. Kennedy y Thorndike obtuvieron un resultado nulo."
+      }
+     ]
+    },
+    {
+     "titulo": "El análisis de Shankland y la revisión posterior",
+     "cuando": "1952 – 2006",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1955 Robert S. Shankland, con S. W. McCuskey, F. C. Leone y G. Kuerti, volvió a analizar los datos de Miller. El análisis no es de 1940: comenzó en 1952 y se publicó en 1955, con Miller ya fallecido en 1941. Observaron que la señal que Miller veía en 1933 estaba formada por puntos que eran promedios de varios centenares de medidas cada uno, y que su magnitud era más de diez veces menor que la resolución con que se anotaban las medidas. Sacar de ahí un único valor es estadísticamente imposible: los datos son demasiado variables para decir que un número es mejor que otro, y para Shankland apoyan un resultado nulo tanto como el positivo de Miller.\n\nSu conclusión fue que la señal de Miller se debía en parte a fluctuaciones estadísticas y en parte a las condiciones locales de temperatura, y que era un error sistemático y no la existencia de un éter. En particular, señaló que Miller no se había protegido bastante de los gradientes térmicos de la sala, porque, a diferencia de la mayoría de los experimentos de interferometría, había dejado el aparato deliberadamente algo abierto a los elementos."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que hacia 1940 Shankland desacreditó el trabajo atribuyéndole errores que Miller ya había previsto, sin que este pudiera responder."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 2006, Roberts volvió a tratar los datos originales con técnicas modernas y consideró que los aparentes efectos periódicos podían surgir de la primitiva reducción de datos y eran estadísticamente insignificantes. Las precisiones actuales han descartado los resultados de Miller, que nadie ha reproducido; hoy se consideran compatibles con un resultado nulo, y la relatividad especial no necesita el éter."
       }
      ]
     },
@@ -143125,9 +142447,24 @@ window.CRONO = {
       {
        "nivel": "hipotesis",
        "texto": "Las fuentes leídas no confirman que Miller presidiera una sociedad astronómica estadounidense: lo hacen secretario, vicepresidente y presidente de la Sociedad Estadounidense de Física en los años veinte, y presidente de la Sociedad Acústica de América entre 1931 y 1933. Tampoco fechan en 1927 el descarte de sus resultados: los demás experimentos nulos se fueron acumulando a lo largo de los años veinte, su informe se discutió en una reunión de 1928 y la revisión decisiva es de 1955.\n\nNo consta que pasara quince años diseñando un interferómetro «sin fuentes de error»: los artículos dicen que siguió perfeccionando la técnica después de 1904 y que llegó a construir el aparato de 32 metros, pero no detallan ese plazo ni que el diseño eliminara todos los errores; de hecho, las críticas posteriores se centraron en los gradientes térmicos. Las fuentes lo presentan como partidario del éter y del espacio absoluto y contrario a la relatividad, y señalan que siguió defendiendo sus resultados."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "En las fuentes consultadas hay dos cosas que no se juntan del todo. Por un lado, Miller defendía que su señal seguía el tiempo sidéreo y no el civil, lo que no encaja con un efecto del calentamiento solar; por otro, Shankland y los demás atribuyen la señal a ruido y a temperatura. Las fuentes leídas dan la conclusión de Shankland, pero no explican por qué los residuos de Miller seguirían una periodicidad sidérea. Eso no prueba que Miller tuviera razón, y los experimentos posteriores con precisión mucho mayor han dado cero, pero señala un punto que queda abierto.\n\nCon lo leído no cabe tomar partido: es una hipótesis sobre el estado de la cuestión, no un dato. Convendría leer el artículo original de 1933 y el análisis de 1955 antes de cerrar la cuestión."
       }
      ]
     }
+   ],
+   "citas": [
+    {
+     "resumen": "Einstein escribió que, si se confirmara el resultado positivo de Miller, la relatividad especial y con ella la general en su forma actual quedarían invalidadas; añadía que probablemente se debía a errores por temperatura o altitud. La carta es de 1925 a Edwin E. Slosson, no de 1927.",
+     "atribuida_a": "Albert Einstein",
+     "verificacion": "verificada",
+     "fuente": "Carta a Edwin E. Slosson (1925); contenido recogido en Wikipedia, «Dayton Miller» (https://en.wikipedia.org/wiki/Dayton_Miller)"
+    }
+   ],
+   "alias": [
+    "experimento-miller-viento-eter"
    ],
    "vista": "ciencia"
   },
@@ -145238,10 +144575,6 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "experimento-michelson-morley",
-     "nota": ""
-    },
-    {
      "id": "albert-michelson",
      "nota": ""
     }
@@ -147280,6 +146613,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=d1O8AvtEzVQ&t=3299s",
      "resumen": "Gracias a su libro no se perdió la historia de Béchamp.",
      "contradice": []
+    },
+    {
+     "autor": "artur-sala",
+     "obra": "directo-ciencia-manipulada",
+     "ubicacion": "min. 54:59",
+     "url": "https://www.youtube.com/watch?v=d1O8AvtEzVQ&t=3299s",
+     "resumen": "La historia de Béchamp se conoce gracias a dos libros que se intentó hacer desaparecer: uno de Ethel Douglas Hume, que fecha en 1926, y otro de 1941 cuyo autor no recuerda. Están libres de derechos y se pueden descargar.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -147289,39 +146630,64 @@ window.CRONO = {
       "titulo": "Wikipedia: E. Douglas Hume",
       "url": "https://en.wikipedia.org/wiki/E._Douglas_Hume",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Nature 113, 121 (1924): reseña",
+      "url": "https://www.nature.com/articles/113121b0",
+      "consultado": "2026-11-12"
+     },
+     {
+      "titulo": "Wikipedia (en): Montague Leverson",
+      "url": "https://en.wikipedia.org/wiki/Montague_Leverson",
+      "consultado": "2026-11-26"
+     },
+     {
+      "titulo": "Wikipedia (en): Antoine Béchamp",
+      "url": "https://en.wikipedia.org/wiki/Antoine_B%C3%A9champ",
+      "consultado": "2026-11-26"
      }
     ]
    },
    "conexiones": [
     {
-     "id": "libro-bechamp-or-pasteur",
-     "nota": "Artur Sala lo menciona en ««Béchamp or Pasteur?», de E. Douglas Hume»."
+     "id": "controversia-bechamp-pasteur",
+     "nota": "Libro que acusa a Pasteur de plagiar a Béchamp."
     }
    ],
    "estado": "aprobado",
    "citas": [],
    "detalle": [
     {
-     "titulo": "Quién fue",
+     "titulo": "Montague Leverson, la fuente del libro",
+     "cuando": "1830 – 1925",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Montague Leverson (Londres, 1830 – 1925) fue un abogado británico. Acusado de quedarse con fondos de clientes, huyó a Francia y después a Estados Unidos. Allí fue ranchero y abogado, ejerció como médico homeópata y fue una figura destacada contra la vacunación y contra la teoría de los gérmenes. En 1912 publicó en Londres su traducción de «La sangre y su tercer elemento», de Béchamp."
+      }
+     ]
+    },
+    {
+     "titulo": "Ethel Douglas Hume, escritora y viajera",
      "cuando": "1874 – 1919",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Ethel Douglas Hume nació el 4 de mayo de 1874 en Batticaloa, en Ceilán (hoy Sri Lanka), y murió el 16 de julio de 1950. Se educó en Alemania, Italia y Londres. Vivió un año en Canadá y viajó por la península de Malaya, Japón, el norte de África y Europa; residió en Bristol, Japón, Escocia y, más tarde, en Essex. Se casó con Hedley Thomson.\n\nFue escritora y viajera, antiviviseccionista y defensora del bienestar animal. Antes de su libro más conocido publicó «The Globular Jottings of Griselda» (1907), «The Multiplicities of Una» (1911) y «Life's Primal Architects: An Essay on the Bacteriological Work of Antoine Béchamp» (1915), sobre el trabajo bacteriológico de Antoine Béchamp. En 1919 dio la conferencia «Hydrophobia and the Mad Dog Scare» para la London and Provincial Anti-Vivisection Society."
+       "texto": "La escritora británica Ethel Douglas Hume nació el 4 de mayo de 1874 en Batticaloa, en Ceilán (hoy Sri Lanka), y murió el 16 de julio de 1950. Se educó en Alemania, Italia y Londres. Vivió un año en Canadá y viajó por la península de Malaya, Japón, el norte de África y Europa; residió en Bristol, Japón, Escocia y, más tarde, en Essex. Se casó con Hedley Thomson.\n\nFue escritora y viajera. Antes de su libro más conocido publicó «The Globular Jottings of Griselda» (1907), «The Multiplicities of Una» (1911) y «Life's Primal Architects: An Essay on the Bacteriological Work of Antoine Béchamp» (1915), sobre el trabajo bacteriológico de Antoine Béchamp. En 1919 dio la conferencia «Hydrophobia and the Mad Dog Scare» para la London and Provincial Anti-Vivisection Society."
       }
      ]
     },
     {
      "titulo": "El libro que acusó a Pasteur",
-     "cuando": "1923",
+     "cuando": "1923 – 1989",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En 1923 publicó «Béchamp or Pasteur? A Lost Chapter in the History of Biology», un libro polémico que acusaba a Louis Pasteur de plagiar las teorías de Antoine Béchamp. La obra se basaba en manuscritos de Montague Leverson. Tuvo muchas ediciones y reimpresiones; en 1932 apareció otra edición y en 1989 se reeditó con el título «Pasteur Exposed: The False Foundations of Modern Science»."
+       "texto": "En 1923 publicó «Béchamp or Pasteur? A Lost Chapter in the History of Biology», el libro que le dio más renombre: una obra polémica que acusaba a Louis Pasteur de plagiar las teorías de Antoine Béchamp. Se basó en manuscritos de Montague Leverson y se ha considerado la base de casi todo lo que se cuenta de la controversia fuera de la academia. Tuvo muchas ediciones y reimpresiones: en 1932 apareció la segunda edición y en 1989 se reeditó con el título «Pasteur Exposed: The False Foundations of Modern Science». Otra obra de esta corriente es «Pasteur: Plagiarist, Imposter», de R. B. Pearson (1942)."
       },
       {
        "nivel": "tesis",
-       "texto": "Una lectura concede a esa obra el mérito de haber rescatado del olvido la memoria de Béchamp."
+       "texto": "Hay quien concede a esa obra el mérito de haber rescatado del olvido la memoria de Béchamp y sostiene que gracias a su libro no se perdió su historia. Una lectura va más lejos y afirma que la historia de Béchamp se conoce gracias a dos libros que se intentó hacer desaparecer: el de Ethel Douglas Hume, que esa lectura fecha en 1926, y otro de 1941 cuyo autor no se recuerda; ambos estarían libres de derechos y podrían descargarse."
       }
      ]
     },
@@ -147331,7 +146697,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Las primeras reseñas no sabían que quien firmaba el libro era una mujer. En 1924, la revista Nature escribió que gran parte del trabajo de Béchamp seguía desacreditado como inexacto y que el libro aprovechaba buena parte de sus páginas para exponer sus propias posturas antimicrobianas y antivacunas. En 1928, William Fearon dijo que estaba escrito con un estilo algo irritable y que parecía preocuparse más por los defectos de Pasteur que por los méritos de Béchamp. En 1934, The Quarterly Review of Biology lo despachó como propaganda antiviviseccionista y antivacunas, e Isis lo presentó como un ataque a Pasteur para desacreditar la vacunación.\n\nEl historiador Gerald L. Geison escribió que el libro sí revela que Pasteur trató a Béchamp «muy mal», pero que no lo persuadía de que le hubiera plagiado en un sentido significativo. La voz inglesa recoge que la obra ha sido citada por defensores de la medicina alternativa y criticada por historiadores."
+       "texto": "Las primeras reseñas no sabían que quien firmaba el libro era una mujer. En 1924, la revista Nature lo reseñó como un intento de resucitar las microzimas al servicio de ideas contra las vacunas; añadió que gran parte del trabajo de Béchamp seguía desacreditado como inexacto y que el libro aprovechaba buena parte de sus páginas para exponer sus propias posturas antimicrobianas y antivacunas. En 1928, William Fearon dijo que estaba escrito con un estilo algo irritable y que parecía preocuparse más por los defectos de Pasteur que por los méritos de Béchamp. En 1934, The Quarterly Review of Biology lo despachó como propaganda antiviviseccionista y antivacunas, e Isis lo presentó como un ataque a Pasteur para desacreditar la vacunación.\n\nEl historiador Gerald L. Geison escribió que el libro sí revela que Pasteur trató a Béchamp «muy mal», pero que no lo persuadía de que le hubiera plagiado en un sentido significativo. La obra ha sido citada por defensores de la medicina alternativa y criticada por historiadores."
       }
      ]
     },
@@ -147341,7 +146707,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Era contraria a las vacunas y negaba la teoría de los gérmenes. En 1933 afirmó que el cólera, la disentería y las infecciones intestinales eran prueba de malas condiciones sanitarias y de un mal abastecimiento de agua, no de la teoría de los gérmenes.\n\nFue antiviviseccionista y partidaria del bienestar animal. Era vegetariana y estuvo vinculada a la Bristol Vegetarian and Health Culture Society. En 1939 publicó «The Mind-Changers», que recorre la historia del cambio de la opinión pública sobre el trato a los animales con semblanzas de pioneros contra la crueldad."
+       "texto": "Era contraria a las vacunas y negaba la teoría de los gérmenes. En 1933 afirmó que el cólera, la disentería y las infecciones intestinales eran prueba de malas condiciones sanitarias y de un mal abastecimiento de agua, no de la teoría de los gérmenes.\n\nFue activista antiviviseccionista y partidaria del bienestar animal. Era vegetariana y estuvo vinculada a la Bristol Vegetarian and Health Culture Society. En 1939 publicó «The Mind-Changers», que recorre la historia del cambio de la opinión pública sobre el trato a los animales con semblanzas de pioneros contra la crueldad."
       }
      ]
     },
@@ -147350,10 +146716,25 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Lo leído no respalda la acusación de plagio: el historiador citado solo concede que Pasteur trató mal a Béchamp y rechaza que hubiera plagio, y las reseñas de la época tachan el libro de propaganda. Tampoco se sabe qué contenían exactamente los manuscritos de Montague Leverson en que se basó ni se ha comprobado de forma independiente su explicación del cólera y de las demás enfermedades por el agua y el saneamiento.\n\nLa voz consultada no da cifras de ventas, ingresos ni financiación del libro o de su activismo: no se sabe quién ganó dinero con la obra ni cuánto pesó en la difusión de sus ideas."
+       "texto": "Lo reunido no respalda la acusación de plagio: el historiador Gerald L. Geison solo concede que Pasteur trató mal a Béchamp y rechaza que hubiera plagio en un sentido significativo, y las reseñas de la época tachan el libro de propaganda. Tampoco se sabe qué contenían exactamente los manuscritos de Montague Leverson en que se basó ni se ha comprobado de forma independiente su explicación del cólera y de las demás enfermedades por el agua y el saneamiento."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes consultadas no dan cifras de ventas, ingresos ni financiación del libro o de su activismo: no se sabe quién ganó dinero con la obra ni cuánto pesó en la difusión de sus ideas."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Que Ethel Douglas Hume y la fuente en que se apoyó defendieran causas propias obliga a comprobar cada afirmación del libro contra los documentos, no a darla por falsa: Geison acepta una parte y rechaza otra."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La primera edición es de 1923; la fecha de 1926 no aparece en lo reunido, como tampoco ningún intento de hacer desaparecer los libros. No se ha comprobado su situación de derechos. Es una hipótesis de trabajo, no un dato."
       }
      ]
     }
+   ],
+   "alias": [
+    "libro-bechamp-or-pasteur"
    ],
    "vista": "ciencia"
   },
@@ -156309,6 +155690,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=L0CdIxr-FZU",
      "resumen": "Pudo ser de los primeros en pensar en modificación genética y transhumanismo; ejemplo, La isla del doctor Moreau (1896).",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "huxley-orwell-wells-fabianismo",
+     "ubicacion": "línea 3",
+     "url": "https://www.youtube.com/watch?v=L0CdIxr-FZU",
+     "resumen": "Según el autor, un plan de gobierno socialista mundial que incluye una declaración de derechos humanos, la cual habría servido de fundamento a la Declaración Universal de la ONU.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -156328,15 +155717,16 @@ window.CRONO = {
       "titulo": "Wikipedia (en): The New World Order (Wells book)",
       "url": "https://en.wikipedia.org/wiki/The_New_World_Order_(Wells_book)",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Project Gutenberg Australia: H. G. Wells, The New World Order (texto)",
+      "url": "https://gutenberg.net.au/ebooks04/0400671h.html",
+      "consultado": "2026-12-04"
      }
     ]
    },
    "citas": [],
    "conexiones": [
-    {
-     "id": "new-world-order-wells-1940",
-     "nota": "Su libro."
-    },
     {
      "id": "una-utopia-moderna-1905",
      "nota": "Su novela."
@@ -156348,6 +155738,10 @@ window.CRONO = {
     {
      "id": "fabianismo",
      "nota": "Según el autor, fue fabiano."
+    },
+    {
+     "id": "declaracion-derechos-humanos",
+     "nota": "Según el autor, su base."
     }
    ],
    "estado": "aprobado",
@@ -156359,7 +155753,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Herbert George Wells nació el 21 de septiembre de 1866 en Atlas House, en Bromley (Kent), en una familia de clase media-baja empobrecida. Era hijo de Joseph Wells, tendero y jugador profesional de críquet, y de Sarah Neal, antigua criada; el negocio familiar de artículos deportivos y loza no prosperaba. La edición española escribe 1867 en la entradilla, pero su propia biografía y la edición inglesa dan 1866.\n\nTras una infancia con trabajos de aprendiz, en 1884 obtuvo una beca para estudiar biología en el Real Colegio de Ciencias de Londres, donde tuvo como maestro a Thomas Henry Huxley. Suspendió el examen de geología en 1887 y perdió la beca; en 1890 se graduó en zoología por el programa externo de la Universidad de Londres. En esa etapa entró en contacto con las ideas socialistas de la recién formada Sociedad Fabiana y con las conferencias gratuitas de William Morris, y figuró entre los fundadores de la revista Science School Journal, donde publicó el germen de La máquina del tiempo con el título The Chronic Argonauts."
+       "texto": "Herbert George Wells nació el 21 de septiembre de 1866 en Atlas House, en Bromley (Kent), dentro de una familia de clase media baja venida a menos. Su padre, Joseph Wells, era tendero y jugador profesional de críquet; su madre, Sarah Neal, había sido criada. El negocio familiar de artículos deportivos y loza no prosperaba. La edición española escribe 1867 en la entradilla, pero su propia biografía y la edición inglesa dan 1866.\n\nDespués de una infancia con trabajos de aprendiz, en 1884 consiguió una beca para estudiar biología en el Real Colegio de Ciencias de Londres, donde fue alumno de Thomas Henry Huxley. En 1887 suspendió el examen de geología, perdió la beca y en 1890 se graduó en zoología por el programa externo de la Universidad de Londres. Por entonces entró en contacto con las ideas socialistas de la recién creada Sociedad Fabiana y con las conferencias gratuitas de William Morris, y fue uno de los fundadores de la revista Science School Journal. En sus páginas publicó el germen de La máquina del tiempo bajo el título The Chronic Argonauts."
       }
      ]
     },
@@ -156369,11 +155763,11 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Wells escribió más de cuarenta novelas y decenas de relatos. En 1895 apareció La máquina del tiempo, su primera novela y un éxito inmediato; después llegaron La isla del doctor Moreau (1896), El hombre invisible (1897), La guerra de los mundos (1898), Los primeros hombres en la luna (1901), La guerra en el aire (1907), Cuando el dormido despierte (1910) y The World Set Free (1914), donde describió por primera vez bombas atómicas. Alternó esos «romances científicos» con novelas de costumbres sociales como Kipps (1905), Tono-Bungay (1909) y La historia del señor Polly (1910), que retrataban la vida de la clase media baja.\n\nEn La isla del doctor Moreau, un náufrago llega a la isla del doctor Moreau, un científico que fabrica seres híbridos de hombre y animal mediante vivisección; la edición inglesa la llama la primera representación literaria del «uplift» y señala entre sus temas el dolor, la crueldad, la responsabilidad moral y la identidad humana. En la biografía inglesa figura que Wells fue un socialista declarado desde joven, con una concepción darwiniana de la ética, y que durante gran parte de su vida adulta defendió apasionadamente la eugenesia y la eutanasia involuntaria, incluida la «esterilización del fracaso» como condición para el socialismo; hacia 1940 había retractado en gran medida esa postura."
+       "texto": "Wells, escritor y crítico social de visión progresista global e izquierdista, escribió más de cuarenta novelas y decenas de relatos. En 1895 apareció La máquina del tiempo, su primera novela y un éxito inmediato; después llegaron La isla del doctor Moreau (1896), El hombre invisible (1897), La guerra de los mundos (1898), Los primeros hombres en la luna (1901), La guerra en el aire (1907), Cuando el dormido despierte (1910) y The World Set Free (1914), donde describió por primera vez bombas atómicas. Alternó esos «romances científicos» con novelas de costumbres sociales como Kipps (1905), Tono-Bungay (1909) y La historia del señor Polly (1910), que retrataban la vida de la clase media baja.\n\nEn La isla del doctor Moreau, un náufrago llega a la isla del doctor Moreau, un científico que fabrica mediante vivisección seres híbridos de hombre y animal. La edición inglesa la considera la primera representación literaria del «uplift» y señala entre sus temas el dolor, la crueldad, la responsabilidad moral y la identidad humana. La biografía inglesa lo describe como un socialista declarado desde joven, con una concepción darwiniana de la ética, y añade que durante gran parte de su vida adulta defendió apasionadamente la eugenesia y la eutanasia involuntaria, incluida la «esterilización del fracaso» como condición para el socialismo; hacia 1940 había retractado en gran medida esa postura. Sus obras tardías fueron haciéndose cada vez más políticas y didácticas."
       },
       {
        "nivel": "tesis",
-       "texto": "Hay quien sostiene que Wells pudo anticiparse a la modificación genética y al transhumanismo, y propone como botón de muestra La isla del doctor Moreau (1896)."
+       "texto": "Hay quien sostiene que Wells pudo ser de los primeros en pensar en la modificación genética y el transhumanismo, y cita como ejemplo La isla del doctor Moreau (1896)."
       }
      ]
     },
@@ -156383,21 +155777,29 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Wells fue socialista de tendencia progresista y partidario de un orden mundial. La ficha sitúa su pertenencia a la Sociedad Fabiana entre 1903 y 1908; la edición española dice que su paso fue breve y que acabó distanciándose por diferencias con otros miembros, como Bernard Shaw, mientras que la inglesa le atribuye militancia fabiana sin fechas y lo sitúa como candidato laborista por la Universidad de Londres en 1922 y 1923. La Sociedad Fabiana buscaba instaurar el socialismo de forma pacífica.\n\nEn 1920 publicó, con la colaboración de Julian Huxley, su Outline of History, y en 1922 apareció La conspiración abierta. En 1933, The Shape of Things to Come anticipó una guerra mundial que él situaba en enero de 1940 y que estalló en septiembre de 1939."
+       "texto": "Wells fue socialista de tendencia progresista y partidario de un orden mundial. Su pertenencia a la Sociedad Fabiana se data entre 1903 y 1908. La edición española dice que su paso fue breve y que acabó distanciándose por diferencias con otros miembros, como Bernard Shaw, mientras que la inglesa le atribuye militancia fabiana sin precisar fechas y lo sitúa como candidato laborista por la Universidad de Londres en 1922 y 1923. La Sociedad Fabiana buscaba instaurar el socialismo de forma pacífica.\n\nEn 1920 publicó, con la colaboración de Julian Huxley, su Outline of History, y en 1922 apareció La conspiración abierta. En 1933, The Shape of Things to Come anticipó una guerra mundial que él situaba en enero de 1940 y que estalló en septiembre de 1939."
       }
      ]
     },
     {
-     "titulo": "The New World Order: el plan de 1940",
+     "titulo": "El plan de un gobierno mundial de 1940",
      "cuando": "1939 – 1940",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "La Segunda Guerra Mundial llevó a Wells a escribir The New World Order, aparecido en enero de 1940 en Londres (Secker & Warburg) y en Nueva York (Alfred A. Knopf). Empezó a publicarse por entregas en The Fortnightly Review en noviembre de 1939 y se reeditó en 1942 junto con The Fate of Homo Sapiens. Le preocupaba que los aliados no tuvieran unos objetivos de guerra claros y que el conflicto sirviera solo para mantener el equilibrio de poder anterior.\n\nEl libro propone un funcionalismo internacional y afirma que haría falta un gobierno mundial socialista y planificado científicamente para defender los derechos humanos. Wells distinguía su proyecto del comunismo soviético, al que reprochaba no respetar la libertad individual, y sostenía que la era de las naciones había quedado obsoleta. Su revolución combinaba «socialismo mundial» planificado, insistencia en la ley y los derechos del hombre, y plena libertad de expresión, crítica y publicación. Incluía una declaración propia de diez derechos: a la alimentación, a la educación, a un trabajo retribuido, al intercambio, a la protección jurídica, a la libre circulación, a no ser encarcelado injustamente, a no ser difamado, a no ser torturado y a estar sujeto a las leyes universales de derechos humanos.\n\nLa acogida fue mixta: se elogió su imaginación y se criticó la falta de detalle técnico y su énfasis colectivista. T. S. Eliot lo comparó con Churchill y le atribuyó una cierta cercanía a la desesperación; el sacerdote William Inge lo juzgó utópico e irrealizable y habló de un «colectivismo fabiano»; el politólogo Charles E. Merriam lo consideró digno de examen. El libro contenía un proyecto de declaración de derechos que fue precursor de la Declaración Sankey de los Derechos del Hombre (1940); según el artículo dedicado a la obra, esas propuestas quedaron superadas por la Declaración Universal de Derechos Humanos de la ONU (1947-1948)."
+       "texto": "La Segunda Guerra Mundial impulsó a Wells a escribir The New World Order, que salió en enero de 1940 en Londres (Secker & Warburg) y en Nueva York (Alfred A. Knopf). El texto había empezado a publicarse por entregas en The Fortnightly Review en noviembre de 1939 y volvió a editarse en 1942 junto con The Fate of Homo Sapiens. Le inquietaba que los aliados carecieran de objetivos de guerra claros y que el conflicto solo sirviera para conservar el equilibrio de poder anterior."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El libro propone un funcionalismo internacional y sostiene que haría falta un gobierno mundial socialista y planificado científicamente para defender los derechos humanos. Wells diferenciaba su proyecto del comunismo soviético, al que criticaba por no respetar la libertad individual, y consideraba obsoleta la era de las naciones. Su revolución aunaba un «socialismo mundial» planificado, la insistencia en la ley y en los derechos del hombre y la plena libertad de expresión, crítica y publicación.\n\nWells incluía una declaración propia de diez derechos: a la alimentación, a la educación, a un trabajo retribuido, al intercambio, a la protección jurídica, a la libre circulación, a no ser encarcelado injustamente, a no ser difamado, a no ser torturado y a quedar sujeto a las leyes universales de derechos humanos."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La recepción fue desigual: se alabó su imaginación y se reprochó la falta de detalle técnico y su énfasis colectivista. T. S. Eliot lo comparó con Churchill y le atribuyó cierta cercanía a la desesperación; el sacerdote William Inge lo tuvo por utópico e irrealizable y habló de un «colectivismo fabiano»; el politólogo Charles E. Merriam lo juzgó digno de examen. La obra contenía un proyecto de declaración de derechos que fue precursor de la Declaración Sankey de los Derechos del Hombre (1940); según el artículo dedicado al libro, esas propuestas quedaron superadas por la Declaración Universal de Derechos Humanos de la ONU (1947-1948). La versión oficial describe el ensayo como una defensa de una federación mundial y de una declaración de derechos que influyó en el debate de posguerra, aunque no consta que inspirara directamente la Declaración de 1948."
       },
       {
        "nivel": "tesis",
-       "texto": "Otra lectura destaca su condición de fabiano y autor de The New World Order (1940), donde ve un proyecto de gobierno mundial socialista con una carta de derechos que habría servido de inspiración a la de la ONU."
+       "texto": "Otra lectura subraya su condición de fabiano y ve en The New World Order (1940) un proyecto de gobierno mundial socialista con una carta de derechos humanos que habría servido de inspiración a la de la ONU."
       }
      ]
     },
@@ -156407,7 +155809,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "La edición inglesa de su biografía considera The Rights of Man (1940) su escrito más influyente sobre igualdad y derechos humanos y le atribuye haber preparado el terreno de la Declaración Universal de Derechos Humanos que la ONU adoptó en 1948, poco después de su muerte. Wells murió en Londres el 13 de agosto de 1946. Fue diabético y en 1934 cofundó la Asociación Diabética, hoy Diabetes UK. Fue propuesto cuatro veces para el Premio Nobel de Literatura, en 1921, 1932, 1935 y 1946, y su influencia se reconoció después en la ciencia ficción y en los estudios del futuro."
+       "texto": "La edición inglesa de la biografía de Wells considera The Rights of Man (1940) su escrito más influyente sobre la igualdad y los derechos humanos y le atribuye haber preparado el terreno a la Declaración Universal de Derechos Humanos, que la ONU adoptó en 1948, poco después de su muerte. Wells falleció en Londres el 13 de agosto de 1946. Fue diabético y en 1934 cofundó la Asociación Diabética, hoy Diabetes UK. Recibió cuatro nominaciones al Premio Nobel de Literatura, en 1921, 1932, 1935 y 1946, y su influencia se reconoció más tarde en la ciencia ficción y en los estudios del futuro."
       }
      ]
     },
@@ -156416,10 +155818,25 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Que The New World Order inspirara la declaración de derechos de la ONU es una lectura, no un hecho establecido en lo leído: el artículo sobre el libro dice que sus propuestas fueron adelantadas por la Declaración Universal, y la semblanza inglesa atribuye esa influencia más bien a The Rights of Man (1940). Las fuentes leídas no reproducen el contenido de esa otra obra ni el texto de la Declaración Sankey que permita medir el parecido.\n\nQue Wells fuera precursor de la modificación genética y del transhumanismo es asimismo una interpretación: las fuentes describen La isla del doctor Moreau como una historia de híbridos creados por vivisección y mencionan sus ideas eugenésicas, pero no usan esos términos ni documentan una relación directa con el debate posterior. El desacuerdo sobre el año de nacimiento se resuelve por mayoría a favor de 1866."
+       "texto": "Que The New World Order inspirara la declaración de derechos de la ONU es una lectura, no un hecho establecido en lo leído: el artículo sobre el libro indica que sus propuestas quedaron superadas por la Declaración Universal, y la semblanza inglesa atribuye esa influencia más bien a The Rights of Man (1940). Las fuentes consultadas no reproducen el contenido de esa otra obra ni el texto de la Declaración Sankey, de modo que no permiten medir el parecido."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Que Wells fuera precursor de la modificación genética y del transhumanismo es asimismo una interpretación: las fuentes describen La isla del doctor Moreau como una historia de híbridos creados por vivisección y mencionan sus ideas eugenésicas, pero no usan esos términos ni documentan una relación directa con el debate posterior."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "El desacuerdo sobre el año de nacimiento se resuelve por mayoría a favor de 1866."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La versión oficial del libro recoge la propuesta de federación mundial y de derechos, y advierte de que no consta que inspirara directamente la Declaración de 1948. Del ensayo no se ha leído el texto completo: de la obra solo se han consultado la portada y el índice. Queda pendiente leer el libro y las actas de redacción de la declaración."
       }
      ]
     }
+   ],
+   "alias": [
+    "new-world-order-wells-1940"
    ],
    "vista": "politica"
   },
@@ -157370,6 +156787,15 @@ window.CRONO = {
      "resumen": "Según el autor, Harold Saxton Burr, junto con Robert O. Becker, se atrevió a proponer la existencia de un sistema bioeléctrico en el cuerpo, que la ciencia occidental había ignorado.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "nacho-lopez-cabanas",
+     "obra": "trioria-del-todo-libro",
+     "ubicacion": "pp. 158-159",
+     "url": null,
+     "resumen": "Según el autor, de todo lo anterior se deduce un sistema bioeléctrico generado por la red de magnetitas y por los cristales líquidos (piezoeléctricos) y distribuido por el tejido conjuntivo (los meridianos), como un sistema nervioso de colágeno que conduce electrones y protones a mayor velocidad. Dice que culturas como la hindú o la china ya lo conocían y que la ciencia occidental lo ignoró hasta que pioneros como Robert O. Becker y Harold Saxton Burr propusieron su existencia; concluye que la acupuntura queda incluida entre las técnicas con respaldo científico. La sección abre con un epígrafe atribuido a Mae-Wan Ho.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -157389,14 +156815,34 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Robert O. Becker",
       "url": "https://en.wikipedia.org/wiki/Robert_O._Becker",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Becker y Bachman, «The Direct Current Control System», NY State J Med 1962",
+      "url": "https://www.robertobecker.net/PDFs/BF011-NYSJMed1962.pdf",
+      "consultado": "2026-11-14"
      }
     ]
    },
-   "citas": [],
+   "citas": [
+    {
+     "resumen": "Los meridianos como canales por los que circula el qi entre vísceras, extremidades y capas del cuerpo",
+     "atribuida_a": "Mae-Wan Ho",
+     "verificacion": "dudosa",
+     "fuente": "Epígrafe de la p. 158 del libro; no se localizó la obra original Contrastador (28-11-2026): revisada y no localizada en fuente abierta; queda como atribución dudosa (REGLAS §2.4)."
+    }
+   ],
    "conexiones": [
     {
-     "id": "sistema-bioelectrico-paralelo",
-     "nota": "Citado por el autor como pionero del sistema bioeléctrico"
+     "id": "meridianos-tejido-conjuntivo-acupuntura",
+     "nota": "Continúa la lectura del estudio de Langevin y Yandow"
+    },
+    {
+     "id": "red-ferroso-ferrica-chakras",
+     "nota": "Según el autor, la red de magnetitas genera las corrientes"
+    },
+    {
+     "id": "robert-o-becker",
+     "nota": "Pionero citado"
     }
    ],
    "estado": "aprobado",
@@ -157422,7 +156868,7 @@ window.CRONO = {
      ]
     },
     {
-     "titulo": "El campo L",
+     "titulo": "El campo L y la lectura bioeléctrica",
      "cuando": "1932 – 1942",
      "partes": [
       {
@@ -157431,7 +156877,11 @@ window.CRONO = {
       },
       {
        "nivel": "tesis",
-       "texto": "Una lectura sostiene que Burr y Robert O. Becker tuvieron el atrevimiento de postular un sistema bioeléctrico corporal que la ciencia de Occidente habría pasado por alto."
+       "texto": "Una lectura sostiene que Harold Saxton Burr y Robert O. Becker tuvieron el atrevimiento de postular la existencia de un sistema bioeléctrico corporal que la ciencia de Occidente había pasado por alto. Según esa misma lectura, culturas como la hindú o la china ya lo conocían, y la ciencia occidental no lo habría tenido en cuenta hasta que pioneros como Becker y Burr plantearon su existencia."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura deduce de todo lo anterior un sistema bioeléctrico generado por la red de magnetitas y por los cristales líquidos piezoeléctricos, y distribuido por el tejido conjuntivo, es decir, por los meridianos, como un sistema nervioso de colágeno que conduce electrones y protones a mayor velocidad. Concluye que la acupuntura queda incluida entre las técnicas con respaldo científico."
       }
      ]
     },
@@ -157451,7 +156901,11 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Según la escritora Ruby Khoo, recogida en Wikipedia, la teoría de Burr ha sido rechazada por «la mayoría de los científicos». La ficha oficial añade que, aun así, la bioelectricidad del desarrollo es hoy un campo activo. Su investigación la continuó Leonard J. Ravitz, médico que había trabajado con Burr en Yale y que escribió que la ovulación, la enfermedad y los cortes y arañazos pueden afectar a las lecturas del campo L. En 1973 se publicó «The Fields of Life. Our Links with the Universe».\n\nTambién investigador de la bioelectricidad, Robert O. Becker (1923–2008) fue un cirujano ortopédico estadounidense, profesor en el Upstate Medical Center de la Universidad del Estado de Nueva York en Siracusa y director de Cirugía Ortopédica del hospital de la Administración de Veteranos de esa ciudad. Mostró que los organismos vivos presentan una corriente continua de carga eléctrica medible desde la superficie del cuerpo y, en los años sesenta, que el hueso vivo genera potenciales piezoeléctricos; el uso de la electroterapia para favorecer la consolidación de fracturas no demostró ser eficaz. Estudió la regeneración en salamandras y ranas y el papel de los campos eléctricos, y publicó con Gary Selden «The Body Electric» (1985). Las reseñas del libro fueron dispares: desde el elogio de Library Journal hasta las que le atribuyeron errores científicos básicos o un nuevo vitalismo."
+       "texto": "Según la escritora Ruby Khoo, recogida en Wikipedia, la teoría de Burr ha sido rechazada por «la mayoría de los científicos». La teoría del «campo L» —un campo eléctrico que organiza la forma— no es aceptada por la mayoría, aunque la bioelectricidad del desarrollo es hoy un campo activo. Burr, desde Yale, y Becker estudiaron potenciales bioeléctricos reales en embriones, tejidos y regeneración; no se ha demostrado, en cambio, un sistema de colágeno paralelo al nervioso ni que explique la acupuntura.\n\nSu investigación la continuó Leonard J. Ravitz, médico que había trabajado con Burr en Yale y que escribió que la ovulación, la enfermedad y los cortes y arañazos pueden afectar a las lecturas del campo L. En 1973 se publicó «The Fields of Life. Our Links with the Universe»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "También investigador de la bioelectricidad, Robert O. Becker (1923–2008) fue un cirujano ortopédico estadounidense, profesor en el Upstate Medical Center de la Universidad del Estado de Nueva York en Siracusa y director de Cirugía Ortopédica del hospital de la Administración de Veteranos de esa ciudad. Mostró que los organismos vivos presentan una corriente continua de carga eléctrica medible desde la superficie del cuerpo y, en los años sesenta, que el hueso vivo genera potenciales piezoeléctricos; el uso de la electroterapia para favorecer la consolidación de fracturas no demostró ser eficaz. Estudió la regeneración en salamandras y ranas y el papel de los campos eléctricos, y publicó con Gary Selden «The Body Electric» (1985). Las reseñas del libro fueron dispares: desde el elogio de Library Journal hasta las que le atribuyeron errores científicos básicos o un nuevo vitalismo."
       }
      ]
     },
@@ -157460,10 +156914,21 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Burr midió voltajes en embriones, tejidos, maíz y árboles y propuso el campo L, pero los artículos leídos no ofrecen una confirmación independiente de que ese campo gobierne la forma, la salud o el ánimo de los seres vivos. La Wikipedia inglesa no menciona a Becker en la biografía de Burr, y la de Becker no menciona a Burr ni una colaboración entre ambos; tampoco consta que los dos presentaran juntos la idea de un sistema bioeléctrico. La ficha oficial sí señala que la bioelectricidad del desarrollo es hoy un campo activo, sin que eso valide las afirmaciones más amplias del campo L."
+       "texto": "Burr midió voltajes en embriones, tejidos, maíz y árboles y propuso el campo L, pero lo reunido no ofrece una confirmación independiente de que ese campo gobierne la forma, la salud o el ánimo de los seres vivos. Que la bioelectricidad del desarrollo sea hoy un campo activo no valida las afirmaciones más amplias del campo L."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La Wikipedia inglesa no menciona a Becker en la biografía de Burr, y la de Becker no menciona a Burr ni una colaboración entre ambos; tampoco consta que los dos presentaran juntos la idea de un sistema bioeléctrico."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "No consta una demostración independiente de un sistema de colágeno paralelo al nervioso ni de que explique la acupuntura; la atribución a Mae-Wan Ho del epígrafe que abre esa lectura es dudosa, pues no se localizó la obra original."
       }
      ]
     }
+   ],
+   "alias": [
+    "sistema-bioelectrico-paralelo"
    ],
    "vista": "ciencia"
   },
@@ -159394,7 +158859,7 @@ window.CRONO = {
      "nota": ""
     },
     {
-     "id": "bpi-reichsbank-guerra-mundial",
+     "id": "thomas-mckittrick",
      "nota": ""
     },
     {
@@ -170038,7 +169503,7 @@ window.CRONO = {
      "nota": "Estudios."
     },
     {
-     "id": "bismarck-marx-beckx",
+     "id": "pieter-beckx",
      "nota": "Acusación."
     },
     {
@@ -180275,7 +179740,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "bismarck-marx-beckx",
+     "id": "pieter-beckx",
      "nota": "Declaración."
     }
    ],
@@ -181972,7 +181437,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "bpi-reichsbank-guerra-mundial",
+     "id": "thomas-mckittrick",
      "nota": ""
     }
    ],
@@ -182802,7 +182267,7 @@ window.CRONO = {
      "nota": ""
     },
     {
-     "id": "bpi-reichsbank-guerra-mundial",
+     "id": "thomas-mckittrick",
      "nota": ""
     }
    ],
@@ -183286,6 +182751,14 @@ window.CRONO = {
      "url": null,
      "resumen": "Lo presenta, con el nombre de «Peter Beck», como el jesuita que controlaba a Marx.",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "revolucion-sovietica-sospechosos-habituales",
+     "ubicacion": "P10 (transcripción sin minutos)",
+     "url": null,
+     "resumen": "Afirma que Bismarck, en su diario, dijo que Marx estaba bajo el control del jesuita Beckx, general de la Compañía, y que Marx lo comentó sin negarlo; añade que en la «Gaceta del Norte de Alemania» Bismarck decía estar «en liga» con Beckx y mantener el movimiento socialista en un estado en que no se podía hacer nada con él.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -183305,79 +182778,135 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Peter Jan Beckx",
       "url": "https://es.wikipedia.org/wiki/Peter_Jan_Beckx",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia: Kulturkampf",
+      "url": "https://es.wikipedia.org/wiki/Kulturkampf",
+      "consultado": "2026-11-20"
+     },
+     {
+      "titulo": "Treccani: Beckx, Pierre Jean",
+      "url": "https://www.treccani.it/enciclopedia/pierre-jean-beckx_%28Enciclopedia-Italiana%29/",
+      "consultado": "2026-11-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Kulturkampf",
+      "url": "https://en.wikipedia.org/wiki/Kulturkampf",
+      "consultado": "2026-12-20"
      }
     ]
    },
    "citas": [],
    "conexiones": [
     {
-     "id": "bismarck-marx-beckx",
-     "nota": "Acusación."
-    },
-    {
      "id": "compania-de-jesus",
      "nota": "Orden."
+    },
+    {
+     "id": "otto-von-bismarck",
+     "nota": "Declarante."
+    },
+    {
+     "id": "karl-marx",
+     "nota": "Aludido."
     }
    ],
    "estado": "aprobado",
    "detalle": [
     {
      "titulo": "Origen y formación",
+     "cuando": "1795–1826",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Nació en Zichem el 8 de febrero de 1795, dos meses después de morir su padre, en una familia muy pobre. Estudió con ayuda de benefactores, se ordenó en Malinas en 1819 y ocho meses después entró en la Compañía de Jesús en Hildesheim."
+       "texto": "Pieter Beckx, también llamado Peter Jan Beckx, fue un jesuita flamenco nacido el 8 de febrero de 1795 en Zichem (Sichem), en Bélgica. Llegó al mundo dos meses después de la muerte de su padre, en una familia muy pobre; un hermano y una hermana murieron antes de que él cumpliera un año.\n\nGracias a unos benefactores estudió en Testelt y en la escuela municipal de Aarschot. En 1815 entró en el Seminario Mayor de Malinas para prepararse al sacerdocio, fue ordenado sacerdote el 6 de marzo de 1819 y quedó destinado en Uccle, cerca de Bruselas. Ocho meses después dejó el cargo y entró en la Compañía de Jesús en Hildesheim (Hannover), donde completó sus estudios de Teología y Biblia entre 1823 y 1826."
       }
-     ],
-     "cuando": "1795-1826"
+     ]
     },
     {
-     "titulo": "Capellán y negociador",
+     "titulo": "Capellán de los duques de Anhalt-Köthen y negociador en Viena",
+     "cuando": "1825–1853",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Fue capellán de los duques de Anhalt-Köthen, convertidos en 1825, y desde 1830 vivió en Viena, donde durante años fue el único jesuita y negoció colegios en Graz, Innsbruck y Linz. Enseñó derecho canónico en Roma, dirigió el teologado de Lovaina y en 1852 volvió a Viena como provincial."
+       "texto": "Los duques de Anhalt-Köthen se convirtieron al catolicismo en 1825 y pidieron un capellán jesuita: Beckx fue destinado a Köthen. Allí impartió clases a niños en su propia casa, levantó una pequeña iglesia y organizó actividades espirituales.\n\nTras la muerte del duque en 1830 se instaló en Viena, donde durante años fue el único jesuita de la ciudad. Sus sermones le dieron fama y el general Jan Roothaan le encargó negociar la fundación de colegios jesuitas en Graz, Innsbruck y Linz; también lo envió a Lombardía, Hungría y Baviera. Enseñó Derecho canónico en el Colegio Romano (1842), fue enviado a Bélgica en 1848 y en 1850 fue rector del teologado jesuita de Lovaina. En 1852 volvió a Viena como provincial de Austria y principal negociador de la orden."
       }
-     ],
-     "cuando": "1825-1853"
+     ]
     },
     {
-     "titulo": "General de la Compañía",
+     "titulo": "Superior general de la Compañía de Jesús",
+     "cuando": "1853–1870",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Elegido el 2 de julio de 1853 en la primera votación, gobernó treinta años. La Compañía fue expulsada de España, Nápoles, Alemania, Francia y Roma, y él llevó la sede a Fiésole. Aun así, el número de jesuitas se dobló, abrió misiones y revistas, dio más peso a las ciencias en los colegios."
+       "texto": "Como provincial de Austria asistió a la congregación general convocada en junio de 1853 tras la muerte de Roothaan. El 2 de julio, en la primera votación, fue elegido superior general de la Compañía de Jesús con 27 votos de 51; se eligieron además cuatro asistentes. La congregación expresó su preocupación por los ataques contra los jesuitas y recomendó prudencia y tacto en su defensa."
       },
       {
        "nivel": "hecho",
-       "texto": "Bajo su mandato se impuso el ultramontanismo: «La Civiltà Cattolica», muy próxima a Pío IX, defendió los Estados Pontificios, el Syllabus y la supremacía del papa; cuestionar el poder temporal era tabú."
+       "texto": "Gobernó la orden durante treinta años, en una etapa de expansión misionera y de fuerte anticlericalismo en Europa. La Compañía sufrió expulsiones: ya había sido expulsada de Rusia (1820), y después lo fue de España (1854 y 1858) y de Nápoles y Sicilia (1859). Aun así, el número de jesuitas se duplicó, se abrieron misiones en Cuba, Colombia, Filipinas, Madagascar, Armenia y Australia y se fundaron revistas. Beckx modernizó el Ratio Studiorum para dar más peso a las ciencias en los colegios y alentó la discusión de filósofos modernos como Kant."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Bajo su mandato el ultramontanismo se impuso a la corriente liberal del catolicismo: «La Civiltà Cattolica», revista de los jesuitas muy próxima a Pío IX, defendió los Estados Pontificios, el Syllabus y la supremacía del papa; cuestionar el poder temporal era tabú."
       }
-     ],
-     "cuando": "1853-1883"
+     ]
     },
     {
-     "titulo": "Retirada y muerte",
+     "titulo": "El Kulturkampf y las expulsiones de los jesuitas",
+     "cuando": "1871–1878",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En 1883 pidió un vicario con derecho a sucederle, Anton Anderledy, y dejó de hecho el cargo. Murió en Roma en 1887, con 92 años."
+       "texto": "El Kulturkampf fue el conflicto político de siete años (1871–1878) entre la Iglesia católica alemana, encabezada por Pío IX, y el Reino de Prusia, dirigido por el canciller Otto von Bismarck, junto con otros Estados alemanes. Se dirimía el control de la Iglesia sobre la educación y los nombramientos eclesiásticos, y llevaba además un componente antipolaco.\n\nAl unificarse Alemania en 1871, el Imperio tenía 25,5 millones de protestantes (el 62 % de la población) y 15 millones de católicos (el 36,5 %). El Partido de Centro se había fundado en 1870 para defender a la Iglesia. Bismarck lo consideraba una fuerza católica y polaca que amenazaba la consolidación del Imperio, y los liberales veían a la Iglesia como una fuerza reaccionaria. El 22 de enero de 1872 el liberal Adalbert Falk sustituyó a Heinrich von Mühler al frente del ministerio prusiano de religión, educación y sanidad y se convirtió en el motor de las leyes."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Entre 1871 y 1876 el parlamento prusiano y el Reichstag, ambos con mayorías liberales, aprobaron 22 leyes del Kulturkampf, dirigidas sobre todo contra el clero, los obispos, los sacerdotes y las órdenes religiosas para imponer la supremacía del Estado sobre la Iglesia. El 11 de marzo de 1872 una ley prusiana de inspección escolar quitó a las iglesias la supervisión de la enseñanza primaria. En abril la Santa Sede rechazó a Hohenlohe como embajador alemán y Prusia suspendió sus relaciones con la Santa Sede en diciembre.\n\nEl 4 de julio de 1872 el Imperio alemán promulgó la Ley de los Jesuitas: prohibía a la Compañía de Jesús, a la que se veía como emisaria de Roma y punta de lanza del ultramontanismo, disolvía sus casas y expulsaba a sus miembros. Al año siguiente la prohibición se extendió a los redentoristas, los lazaristas, los Padres del Espíritu Santo y las Damas del Sagrado Corazón. El 20 de septiembre de 1872 los obispos prusianos protestaron en Fulda y el 23 de diciembre el papa denunció las leyes como persecución de la Iglesia. En enero de 1873 el médico y diputado Rudolf Virchow popularizó el nombre «Kulturkampf»."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1871, tras la ejecución de varios jesuitas franceses en la Comuna de París, Beckx escribió una de sus cartas a los compañeros; a lo largo de su generalato escribió una quincena. En septiembre de ese año consagró la Compañía al Corazón de Jesús.\n\nLa Compañía fue expulsada de Alemania en 1872 y de la propia Roma en 1873. Con motivo de esta última, Beckx trasladó la curia general a Fiesole, cerca de Florencia, donde permaneció hasta 1895."
       }
-     ],
-     "cuando": "1883-1887"
+     ]
+    },
+    {
+     "titulo": "Bismarck, los socialistas y la acusación sobre Beckx",
+     "cuando": "1878–1887",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Pasado lo más duro del Kulturkampf, Bismarck dirigió su atención a la creciente popularidad de los socialistas y a la cuestión de los aranceles. Para conseguir apoyo a sus leyes antisocialistas y a los aranceles proteccionistas dio la espalda a los liberales y buscó nuevas alianzas. La muerte de Pío IX el 7 de febrero de 1878 abrió la puerta a un acuerdo con la Iglesia: el nuevo papa, León XIII, se mostró pragmático y conciliador. Tras la dimisión de Falk en julio de 1879 y la aceptación vaticana del registro civil de los clérigos en febrero de 1880 llegaron las leyes de mitigación y de paz: en 1880 se reanudaron los pagos del Estado a las diócesis, en 1882 se restablecieron las relaciones diplomáticas de Prusia con el Vaticano y el 26 de abril de 1887 una segunda ley de paz readmitió todas las órdenes religiosas excepto la de los jesuitas. El 23 de mayo de 1887 el papa declaró terminada la lucha.\n\nAsí, Bismarck, que había combatido primero a la Iglesia y a los jesuitas, pasó después a combatir a los socialistas."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1880 la Compañía fue expulsada de Francia y de sus colonias. En 1883, con 88 años y enfermo, Beckx convocó una congregación general que eligió el 24 de septiembre a Anton Anderledy como vicario general con derechos de sucesión. Beckx conservó el título de superior general, pero cedió de hecho el gobierno. Murió en Roma el 4 de marzo de 1887, a los 92 años."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien presenta a Beckx, bajo el nombre de «Peter Beck», como el jesuita que controlaba a Marx."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una versión afirma que Bismarck anotó en su diario que Marx estaba bajo el control del jesuita Beckx, general de la Compañía de Jesús, y que Marx respondía a él; añade que Marx comentó ese extremo sin desmentirlo ni negarlo. La misma versión cuenta que en la «Gaceta del Norte de Alemania» Bismarck se presentaba como aliado de Beckx —«en liga» con él— y como alguien que mantenía al movimiento socialista en un estado en el que no se podía hacer nada con él."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
      "partes": [
       {
-       "nivel": "tesis",
-       "texto": "Hay quien lo presenta como el jesuita que controlaba a Marx."
+       "nivel": "hipotesis",
+       "texto": "Las biografías consultadas de Beckx y el artículo sobre el Kulturkampf no mencionan a Marx, ni un diario de Bismarck, ni la «Gaceta del Norte de Alemania». Tampoco recogen ninguna declaración del canciller que pusiera a Marx bajo el control del general de los jesuitas. No se sabe de dónde procede esa relación."
       },
       {
        "nivel": "hipotesis",
-       "texto": "Las biografías leídas hoy no mencionan a Marx. No se sabe de dónde sale esa relación."
+       "texto": "Queda por localizar el pasaje del diario y el número de la Gaceta que permitan verificar la versión."
       }
      ]
     }
+   ],
+   "alias": [
+    "bismarck-marx-beckx"
    ],
    "naturaleza": "logias",
    "vista": "religion"
@@ -183388,7 +182917,8 @@ window.CRONO = {
    "titulo": "Pietro Gasparri",
    "carril": "religion",
    "temas": [
-    "politica-economia"
+    "politica-economia",
+    "religion"
    ],
    "fecha": {
     "desde": 1852,
@@ -183403,6 +182933,14 @@ window.CRONO = {
      "ubicacion": "P1",
      "url": null,
      "resumen": "Sostiene que ese acercamiento llevó a un encuentro secreto con el cardenal Gasparri en el que el Vaticano prometió apoyo y disposición a negociar a cambio de que se suprimiera la masonería y demás adversarios eclesiásticos, a los que identifica con organizaciones del bando «angloveneciano».",
+     "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "mussolini-de-ateo-a-titere-del-vaticano",
+     "ubicacion": "P1",
+     "url": null,
+     "resumen": "Afirma que en el verano de 1925 Mussolini, al que presenta como ateo declarado y marxista, elogió la idea universal del Vaticano y le prometió respaldo y medios económicos que siguieron llegando hasta bien entrado 1926.",
      "contradice": []
     }
    ],
@@ -183436,29 +182974,29 @@ window.CRONO = {
      "nota": "Interlocutor."
     },
     {
-     "id": "acercamiento-mussolini-vaticano-1925",
-     "nota": "El supuesto encuentro."
-    },
-    {
      "id": "pio-xi",
      "nota": "Papa al que sirve."
+    },
+    {
+     "id": "masoneria-italiana-1908",
+     "nota": "La contrapartida que pide el Vaticano."
     }
    ],
    "estado": "aprobado",
    "detalle": [
     {
      "titulo": "Origen, formación y sacerdocio",
-     "cuando": "1852 – 1877",
+     "cuando": "1852–1877",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Pietro Gasparri nació el 5 de mayo de 1852 en Capovallazza di Ussita, una aldea de los Apeninos que entonces pertenecía a los Estados Pontificios y hoy a la provincia de Macerata. Era hijo de Bernardino Gasparri y Giovanna Silj (la Wikipedia inglesa escribe Sili) y el menor de una familia numerosa; la italiana la describe de pequeños propietarios y la inglesa, de pastores.\n\nEntró en el seminario menor de Nepi bajo la dirección de su tío materno, monseñor Pietro Silj, arcipreste de la catedral y vicario general de la diócesis. Allí permaneció hasta 1870 y luego pasó al seminario pontificio romano. Estudió teología en el Pontificio Ateneo de Sant'Apollinare y se graduó en Filosofía, Teología e in utroque iure, es decir, en Derecho civil y canónico. Fue ordenado sacerdote en Roma el 31 de marzo de 1877."
+       "texto": "Pietro Gasparri nació el 5 de mayo de 1852 en Capovallazza di Ussita —Capovalle en la versión oficial—, una aldea de los Apeninos que entonces pertenecía a los Estados Pontificios y hoy forma parte de la provincia de Macerata. Era hijo de Bernardino Gasparri y Giovanna Silj —Sili en la Wikipedia inglesa— y el menor de una familia numerosa; la fuente italiana la describe como de pequeños propietarios y la inglesa, como de pastores.\n\nEntró en el seminario menor de Nepi bajo la dirección de su tío materno, monseñor Pietro Silj, arcipreste de la catedral y vicario general de la diócesis. Permaneció allí hasta 1870 y luego pasó al seminario pontificio romano. Estudió teología en el Pontificio Ateneo de Sant'Apollinare y se graduó en Filosofía, Teología e in utroque iure, es decir, en Derecho civil y canónico. Fue ordenado sacerdote en Roma el 31 de marzo de 1877."
       }
      ]
     },
     {
      "titulo": "De profesor en París a la diplomacia vaticana",
-     "cuando": "1877 – 1907",
+     "cuando": "1877–1907",
      "partes": [
       {
        "nivel": "hecho",
@@ -183468,49 +183006,61 @@ window.CRONO = {
     },
     {
      "titulo": "La codificación del Derecho Canónico",
-     "cuando": "1904 – 1917",
+     "cuando": "1904–1917",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Poco después de ser elegido papa, Pío X preguntó a Gasparri cuánto tardaría en codificar el Derecho canónico. Respondió que, con personal suficiente, veinticinco años, y el papa le contestó: «Hazlo». Gasparri fue llamado a Roma en 1904 como secretario de la comisión y pasó los trece años siguientes encerrado en ese trabajo, en el que le ayudaron Giacomo della Chiesa, futuro Benedicto XV, y Eugenio Pacelli, futuro Pío XII.\n\nEl resultado fue el Código de Derecho Canónico de 1917, promulgado por Benedicto XV el 27 de mayo de 1917 y vigente hasta 1983. El 18 de octubre de 1917 el papa lo nombró primer presidente de la Pontificia Comisión para la Interpretación Auténtica del Código. Desde 1929 presidió también la comisión para la codificación del Derecho canónico de las Iglesias orientales."
+       "texto": "Poco después de ser elegido papa, Pío X preguntó a Gasparri cuánto tardaría en codificar el Derecho canónico. Respondió que, con personal suficiente, veinticinco años, y el papa le contestó: «Hazlo». Gasparri fue llamado a Roma en 1904 como secretario de la comisión y pasó los trece años siguientes enfrascado en ese trabajo, en el que le ayudaron Giacomo della Chiesa, futuro Benedicto XV, y Eugenio Pacelli, futuro Pío XII.\n\nEl resultado fue el Código de Derecho Canónico de 1917, promulgado por Benedicto XV el 27 de mayo de 1917 y vigente hasta 1983. El 18 de octubre de 1917 el papa lo nombró primer presidente de la Pontificia Comisión para la Interpretación Auténtica del Código. Desde 1929 presidió también la comisión para la codificación del Derecho canónico de las Iglesias orientales."
       }
      ]
     },
     {
      "titulo": "Secretario de Estado de Benedicto XV y de Pío XI",
-     "cuando": "1914 – 1930",
+     "cuando": "1914–1928",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Tras la muerte del cardenal Domenico Ferrata en el otoño de 1914, Benedicto XV lo nombró secretario de Estado; según la Wikipedia inglesa, el nombramiento fue el 13 de octubre de 1914. Entre 1914 y 1918 fue prefecto del Palacio Apostólico y fue camerlengo de la Santa Iglesia romana desde diciembre de 1916 hasta su muerte. En el cónclave de 1922, que eligió a Pío XI, Gasparri era el candidato de los moderados y se le consideró posible papa de compromiso. El nuevo papa lo confirmó en todos sus cargos y en 1925 le añadió el de prefecto de la Congregación para los Asuntos Eclesiásticos Extraordinarios."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Bajo su dirección la Santa Sede concluyó un número récord de acuerdos diplomáticos con gobiernos europeos, muchos de ellos Estados nuevos surgidos de la Primera Guerra Mundial: Baviera (29 de marzo de 1924), Francia (10 de febrero de 1925), Polonia (10 de febrero de 1925), Checoslovaquia (17 de diciembre de 1927) y Portugal (15 de abril de 1928).\n\nHacia 1928 sufría una enfermedad cardiaca y diabetes, dormía mal y, aunque Pío XI le instaba a descansar, se negó a ausentarse por miedo a ser sustituido. Presentó la dimisión como secretario de Estado y, tras varias semanas, el papa se la aceptó el 7 de octubre de 1930."
+       "texto": "Tras la muerte del cardenal Domenico Ferrata en el otoño de 1914, Benedicto XV lo nombró secretario de Estado; según la Wikipedia inglesa, el nombramiento fue el 13 de octubre de 1914. Entre 1914 y 1918 fue prefecto del Palacio Apostólico y fue camerlengo de la Santa Iglesia romana desde diciembre de 1916 hasta su muerte. En el cónclave de 1922, que eligió a Pío XI, Gasparri era el candidato de los moderados y se le consideró posible papa de compromiso. El nuevo papa lo confirmó en todos sus cargos y en 1925 le añadió el de prefecto de la Congregación para los Asuntos Eclesiásticos Extraordinarios.\n\nBajo su dirección la Santa Sede concluyó un número récord de acuerdos diplomáticos con gobiernos europeos, muchos de ellos Estados nuevos surgidos de la Primera Guerra Mundial: Baviera (29 de marzo de 1924), Francia (10 de febrero de 1925), Polonia (10 de febrero de 1925), Checoslovaquia (17 de diciembre de 1927) y Portugal (15 de abril de 1928).\n\nHacia 1928 sufría una enfermedad cardiaca y diabetes, dormía mal y, aunque Pío XI le instaba a descansar, se negó a ausentarse por miedo a ser sustituido."
       }
      ]
     },
     {
-     "titulo": "La versión del encuentro secreto de 1925",
-     "cuando": "1925",
+     "titulo": "El giro de Mussolini hacia la Santa Sede",
+     "cuando": "1925–1926",
      "partes": [
       {
+       "nivel": "hecho",
+       "texto": "La ruptura entre Italia y la Santa Sede venía de la ocupación de los Estados Pontificios durante la unificación: desde 1870 las relaciones estaban rotas.\n\nMussolini, anticlerical en sus años socialistas, fue moderando su postura al llegar al poder y negoció con la Santa Sede. Las conversaciones que llevaron a los Pactos de Letrán comenzaron en 1926 y las dirigió por parte vaticana el cardenal Gasparri."
+      },
+      {
        "nivel": "tesis",
-       "texto": "Una versión sostiene que el acercamiento entre el Vaticano y Mussolini llevó a un encuentro secreto con el cardenal Gasparri. En esa reunión, según la misma versión, la Santa Sede habría prometido su respaldo y su disposición a negociar a cambio de que se suprimieran la masonería y los demás adversarios de la Iglesia, a los que esa lectura agrupa bajo el rótulo de organizaciones del bando «angloveneciano»."
+       "texto": "Una versión sostiene que en el verano de 1925 Mussolini, al que presenta como ateo declarado y marxista, elogió la idea universal del Vaticano y le prometió respaldo y medios económicos que siguieron llegando hasta bien entrado 1926."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma versión afirma que ese acercamiento llevó a un encuentro secreto con el cardenal Gasparri. En esa reunión, el Vaticano habría prometido apoyo y disposición a negociar a cambio de que se suprimiera la masonería y los demás adversarios eclesiásticos, a los que esa lectura identifica como organizaciones del bando «angloveneciano»."
       }
      ]
     },
     {
      "titulo": "Los Pactos de Letrán y los últimos años",
-     "cuando": "1929 – 1934",
+     "cuando": "1929–1934",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "El 11 de febrero de 1929 Gasparri suscribió con Benito Mussolini los Pactos de Letrán, que pusieron fin al litigio entre la Santa Sede y el Estado italiano abierto en 1870 con la toma de Porta Pia y el final del poder temporal de los papas. Eran tres acuerdos: un tratado que reconocía la independencia y soberanía de la Santa Sede y creaba el Estado de la Ciudad del Vaticano; un concordato sobre las relaciones civiles y religiosas, resumido en el lema «Iglesia libre en Estado libre»; y una convención financiera que compensaba a la Santa Sede por las pérdidas de 1870 y reconocía la extraterritorialidad y exenciones fiscales a palacios, basílicas e institutos eclesiásticos."
+       "texto": "El 11 de febrero de 1929 el cardenal Gasparri, en nombre de Pío XI, y Benito Mussolini, por el rey Víctor Manuel III, firmaron los Pactos de Letrán, que restablecieron las relaciones. Pusieron fin al litigio entre la Santa Sede y el Estado italiano abierto en 1870 con la toma de Porta Pia y el final del poder temporal de los papas. Eran tres acuerdos: un tratado que reconocía la independencia y la soberanía de la Santa Sede y creaba el Estado de la Ciudad del Vaticano; un concordato sobre las relaciones civiles y religiosas, resumido en el lema «Iglesia libre en Estado libre»; y una convención financiera que compensaba a la Santa Sede por las pérdidas de 1870 y reconocía la extraterritorialidad y exenciones fiscales a palacios, basílicas e institutos eclesiásticos."
       },
       {
        "nivel": "hecho",
-       "texto": "El concordato declaraba a la Iglesia católica religión oficial del Estado italiano y le daba presencia en la enseñanza: la religión católica podía imponerse en las escuelas estatales, el crucifijo volvió a las aulas y tribunales y se favoreció a las escuelas confesionales. A cambio, el papa se comprometió a comunicar al Gobierno los candidatos a obispos, los obispos debían jurar lealtad al Estado antes de tomar posesión y se prohibió al clero intervenir en política; solo se reconocieron efectos civiles al matrimonio católico y se eximió al clero del servicio militar. Los pactos estuvieron plenamente vigentes hasta el 3 de junio de 1985: la reforma de 1984 suprimió la condición de Italia como Estado católico y la obligación de enseñar religión católica.\n\nEl negociador principal del Vaticano por cuenta de Gasparri fue el abogado romano Francesco Pacelli, hermano de Eugenio Pacelli. El día de la firma, Gasparri vio antes a Pío XI para que aprobara el texto definitivo y salió de la audiencia llorando tras recibir la bendición. La Wikipedia italiana añade que estaba convencido de que la Providencia había colocado a Mussolini donde estaba.\n\nEn 1930 publicó el «Catechismus Catholicus», en 1933 fue nombrado Académico de Italia y murió en Roma el 18 de noviembre de 1934. Fue enterrado en el cementerio de Ussita; la tumba se derrumbó por los terremotos de 2016 y su cuerpo pasó provisionalmente a la cripta de la catedral de Camerino."
+       "texto": "El concordato declaraba a la Iglesia católica religión oficial del Estado italiano y le daba presencia en la enseñanza: la religión católica podía imponerse en las escuelas estatales, el crucifijo volvió a las aulas y tribunales y se favoreció a las escuelas confesionales. A cambio, el papa se comprometió a comunicar al Gobierno los candidatos a obispos, los obispos debían jurar lealtad al Estado antes de tomar posesión y se prohibió al clero intervenir en política; solo se reconocieron efectos civiles al matrimonio católico y se eximió al clero del servicio militar.\n\nLos pactos estuvieron plenamente vigentes hasta el 3 de junio de 1985. La reforma de 1984, ratificada en 1985, suprimió la condición de Italia como Estado católico y la obligación de enseñar religión católica."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El negociador principal del Vaticano por cuenta de Gasparri fue el abogado romano Francesco Pacelli, hermano de Eugenio Pacelli. El día de la firma, Gasparri vio antes a Pío XI para que aprobara el texto definitivo y salió de la audiencia llorando tras recibir la bendición. La Wikipedia italiana añade que estaba convencido de que la Providencia había colocado a Mussolini donde estaba."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Gasparri presentó la dimisión como secretario de Estado y, tras varias semanas, el papa se la aceptó el 7 de octubre de 1930.\n\nEn 1930 publicó el «Catechismus Catholicus», en 1933 fue nombrado Académico de Italia y murió en Roma el 18 de noviembre de 1934. Fue enterrado en el cementerio de Ussita; la tumba se derrumbó por los terremotos de 2016 y su cuerpo pasó provisionalmente a la cripta de la catedral de Camerino."
       }
      ]
     },
@@ -183519,10 +183069,17 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "Ninguno de los artículos leídos hoy (Pietro Gasparri en italiano e inglés y Pactos de Letrán en español) menciona un encuentro secreto de 1925 entre Gasparri y Mussolini ni una promesa vaticana de apoyo a cambio de suprimir la masonería. La ficha oficial ya señalaba que ese encuentro no consta. Queda pendiente comprobar de dónde procede esa versión."
+       "texto": "Ninguno de los artículos consultados —Pietro Gasparri en italiano e inglés y Pactos de Letrán en español— menciona un encuentro secreto de 1925 entre Gasparri y Mussolini ni una promesa vaticana de apoyo a cambio de suprimir la masonería. La versión oficial ya señalaba que ese encuentro no consta. Queda pendiente averiguar de dónde procede esa versión."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La supresión de la masonería en 1925 coincide en el tiempo con el supuesto acercamiento, lo que no prueba que hubiera un trato."
       }
      ]
     }
+   ],
+   "alias": [
+    "acercamiento-mussolini-vaticano-1925"
    ],
    "naturaleza": "tratados-y-escritos",
    "vista": "religion"
@@ -183816,7 +183373,7 @@ window.CRONO = {
      "nota": "Perdió los Estados Pontificios."
     },
     {
-     "id": "infalibilidad-papal-1870",
+     "id": "concilio-vaticano-i-1869",
      "nota": "Dogma definido bajo su pontificado."
     },
     {
@@ -185037,7 +184594,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "bpi-reichsbank-guerra-mundial",
+     "id": "thomas-mckittrick",
      "nota": ""
     }
    ],
@@ -185826,7 +185383,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "microzimas-bechamp",
+     "id": "antoine-bechamp",
      "nota": "El autor atribuye el efecto del plasma marino a las microzimas de Béchamp"
     },
     {
@@ -187029,12 +186586,8 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "sistema-bioelectrico-paralelo",
-     "nota": "Pionero que cita el autor"
-    },
-    {
      "id": "harold-saxton-burr",
-     "nota": "Otro pionero citado junto a él"
+     "nota": "Pionero que cita el autor"
     }
    ],
    "estado": "aprobado",
@@ -187377,7 +186930,7 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "bpi-reichsbank-guerra-mundial",
+     "id": "thomas-mckittrick",
      "nota": ""
     }
    ],
@@ -191808,6 +191361,14 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=EgAcCYiBbuk",
      "resumen": "Lo señala como presidente estadounidense del BPI durante la guerra (la transcripción lo escribe «McIntyre»).",
      "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "bpi-torre-de-los-buitres",
+     "ubicacion": "transcripción .txt, bloque 3, arranque «Durante la guerra, el BPI…»",
+     "url": "https://www.youtube.com/watch?v=EgAcCYiBbuk",
+     "resumen": "Según el autor, el BPI aceptó oro nazi saqueado y operó cambios de divisas para la Alemania nazi. Enumera a sus directivos (presidente estadounidense, director general francés, subdirector alemán nazi, secretario italiano, asesor sueco) y concluye por su cuenta que alguien movía ambos bandos y que no eran los banqueros.",
+     "contradice": []
     }
    ],
    "oficial": {
@@ -191822,14 +191383,62 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Bank for International Settlements",
       "url": "https://en.wikipedia.org/wiki/Bank_for_International_Settlements",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "BPI: historia: el BPI en la Segunda Guerra Mundial",
+      "url": "https://www.bis.org/about/history_2ww2.htm",
+      "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Archivos Nacionales de EE. UU.: activos de la era del Holocausto",
+      "url": "https://www.archives.gov/research/holocaust/finding-aid/military/part-1-notes.html",
+      "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "BPI: archivo: oro saqueado por la Alemania nazi",
+      "url": "https://www.bis.org/publ/bisp04.pdf",
+      "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Informe de EE. UU. sobre oro saqueado, cap. XI",
+      "url": "https://phdn.org/archives/www.ess.uwe.ac.uk/documents/eleven.htm",
+      "consultado": "2026-11-14"
      }
     ]
    },
    "citas": [],
    "conexiones": [
     {
-     "id": "bpi-reichsbank-guerra-mundial",
+     "id": "banco-pagos-internacionales",
      "nota": ""
+    },
+    {
+     "id": "hjalmar-schacht",
+     "nota": ""
+    },
+    {
+     "id": "roger-auboin",
+     "nota": ""
+    },
+    {
+     "id": "paul-hechler",
+     "nota": ""
+    },
+    {
+     "id": "raffaele-pilotti",
+     "nota": ""
+    },
+    {
+     "id": "per-jacobsson",
+     "nota": ""
+    },
+    {
+     "id": "tercer-reich",
+     "nota": "(propuesta del cronista)"
+    },
+    {
+     "id": "comision-bergier",
+     "nota": "La Comisión Bergier investigó el oro alemán en Suiza; de la BIS no trató en concreto."
     }
    ],
    "estado": "aprobado",
@@ -191840,7 +191449,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Thomas Harrington McKittrick nació en San Luis (Misuri) en 1889. Se graduó en Harvard en 1911. En 1916 entró en el National City Bank, que lo destinó a ayudar a abrir una sucursal en Ginebra (Suiza); durante la Primera Guerra Mundial sirvió en la Fuerza Expedicionaria Estadounidense. En los años de entreguerras fue banquero en Lee, Higginson & Co."
+       "texto": "El banquero estadounidense Thomas Harrington McKittrick nació en San Luis (Misuri) en 1889 y se graduó en Harvard en 1911. En 1916 entró en el National City Bank, que lo destinó a ayudar a abrir una sucursal en Ginebra (Suiza); durante la Primera Guerra Mundial sirvió en la Fuerza Expedicionaria Estadounidense. En los años de entreguerras fue banquero en Lee, Higginson & Co. La versión oficial señala que su estrecha relación con el Tercer Reich de Hitler ha suscitado polémica."
       }
      ]
     },
@@ -191850,31 +191459,47 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "El Banco de Pagos Internacionales (BPI) es una institución financiera internacional propiedad de los bancos centrales de sus miembros, con sede en Basilea (Suiza). Se creó en 1930, es la institución financiera internacional más antigua y su propósito inicial era supervisar el pago de las reparaciones de la Primera Guerra Mundial. Su estatuto mezclaba rasgos de sociedad privada y de organización internacional pública: era una sociedad de responsabilidad limitada regida por el derecho suizo, pero gozaba de personalidad jurídica internacional, exenciones fiscales y de supervisión bancaria e inmunidad de sus fondos frente a expropiaciones o restricciones; los derechos de voto en la junta general correspondían exclusivamente a los bancos centrales.\n\nLas reparaciones se suspendieron primero en 1931 y cesaron en 1932; el banco se centró entonces en la cooperación entre bancos centrales. En marzo de 1939, tras la anexión alemana de Checoslovaquia, el BPI transfirió 23 toneladas de oro que custodiaba por cuenta checoslovaca al Reichsbank alemán; la operación, autorizada por el Banco de Inglaterra y el Banco de Francia, ha sido considerada su actuación más controvertida."
+       "texto": "El Banco de Pagos Internacionales (BPI) es una institución financiera internacional propiedad de los bancos centrales que lo integran, con sede en Basilea (Suiza). Nació en 1930, lo que lo convierte en la institución financiera internacional más antigua, y su cometido inicial consistía en vigilar el pago de las reparaciones derivadas de la Primera Guerra Mundial. Su estatuto reunía rasgos de sociedad privada y de organización internacional pública: era una sociedad de responsabilidad limitada sometida al derecho suizo, pero tenía personalidad jurídica internacional, disfrutaba de exenciones fiscales y de supervisión bancaria y sus fondos estaban protegidos frente a expropiaciones o restricciones. Solo los bancos centrales tenían derecho de voto en la junta general."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "Las reparaciones se suspendieron primero en 1931 y cesaron en 1932; a partir de entonces el banco se concentró en la cooperación entre bancos centrales. En marzo de 1939, en pleno apaciguamiento y tras la anexión alemana de Checoslovaquia, el BPI transfirió al Reichsbank alemán 23 toneladas de oro que custodiaba por cuenta checoslovaca; la operación fue autorizada por el Banco de Inglaterra y el Banco de Francia, consultados con prisa, y está considerada su actuación más controvertida. Montagu Norman la aprobó sin consultar al Tesoro y sostuvo que meter al Gobierno en los asuntos bancarios del banco sería la ruina."
       }
      ]
     },
     {
-     "titulo": "Presidente durante la Segunda Guerra Mundial",
+     "titulo": "Al frente del BPI durante la guerra",
      "cuando": "enero de 1940 – 1946",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "McKittrick fue presidente del BPI desde enero de 1940, bajo la presidencia del consejo de Otto Niemeyer y Ernst Weber. El banco declaró su neutralidad en la Segunda Guerra Mundial y, desde septiembre de 1939, la junta directiva había decidido no reunirse mientras durara el conflicto y mantener una postura neutral en sus negocios. Las asambleas generales anuales siguieron celebrándose con voto por delegación de los bancos accionistas. Debido a las hostilidades en Francia, a pocos kilómetros de la sede de Basilea, McKittrick fue el único miembro de la asamblea que asistió a la reunión anual de mayo de 1940. Fue reelegido presidente en 1942."
+       "texto": "El estadounidense Thomas McKittrick fue presidente del BPI desde enero de 1940 hasta junio de 1946, durante la Segunda Guerra Mundial, bajo la presidencia del consejo de Otto Niemeyer y Ernst Weber. A su lado, el francés Roger Auboin ocupó la dirección general y el alemán Paul Hechler, miembro del partido nazi, la subdirección general."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El banco declaró su neutralidad en la Segunda Guerra Mundial. Desde septiembre de 1939, su junta directiva había acordado no reunirse mientras durara el conflicto y mantener una postura neutral en los negocios. Las asambleas generales anuales siguieron celebrándose con voto por delegación de los bancos accionistas. A causa de las hostilidades en Francia, a pocos kilómetros de la sede de Basilea, McKittrick fue el único miembro de la asamblea que asistió a la reunión anual de mayo de 1940. En 1942 fue reelegido presidente."
       },
       {
        "nivel": "tesis",
-       "texto": "Una lectura señala que un estadounidense, McKittrick, estuvo al frente del BPI mientras se libraba la guerra; en la transcripción que lo menciona su apellido aparece como «McIntyre»."
+       "texto": "Una lectura destaca que un estadounidense, McKittrick, estuvo al frente del BPI mientras se libraba la guerra; en la transcripción que lo menciona su apellido aparece escrito «McIntyre»."
       }
      ]
     },
     {
-     "titulo": "El dinero de la guerra: oro del Reichsbank",
+     "titulo": "El dinero de la guerra: el oro del Reichsbank",
      "cuando": "1940 – 1945",
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "El volumen de negocio del BPI se hundió durante la guerra: en 1943 era un 95 % menor que antes del conflicto. Los intereses que pagaba el Reichsbank constituyeron la mayor parte de sus ingresos, hasta el 82 % al final de la guerra. Al principio se pagaban en moneda, pero desde 1940 se pagaron en oro. El Reichsbank lo obtenía en parte de botín nazi, y el oro confiscado a prisioneros o incautado en las victorias resultaba inaceptable como pago al BPI, que quedó bajo creciente sospecha de los gobiernos británico y estadounidense, menos de sus bancos centrales. Según el artículo sobre McKittrick, investigaciones posteriores mostraron que el oro recibido como intereses procedía en parte de reservas saqueadas a los bancos centrales de Bélgica y los Países Bajos.\n\nEn su apogeo, el Reichsbank y los bancos centrales de los países ocupados por los nazis llegaron a controlar el 67,4 % del capital con derecho a voto del BPI; el funcionario del Reichsbank Emil Puhl lo llamó su «única verdadera sucursal extranjera». Entre 1933 y 1945 pasaron por su junta directiva el dirigente nazi Walther Funk, Hermann Schmitz, director de IG Farben, y el barón von Schroeder, dueño del banco J. H. Stein, más tarde condenados por crímenes de guerra o contra la humanidad. Puhl fue el encargado de procesar el oro dental saqueado a víctimas de campos de concentración y fue condenado en el juicio de los Ministerios de Núremberg."
+       "texto": "Durante la guerra el volumen de negocio del BPI se desplomó: en 1943 había disminuido un 95 % respecto a la etapa anterior al conflicto. Los intereses abonados por el Reichsbank representaron la mayor parte de sus ingresos, hasta un 82 % al concluir la guerra. Al principio se pagaban en moneda, pero desde 1940 se abonaron en oro. El Reichsbank se procuraba ese oro en parte mediante el botín nazi; el metal confiscado a prisioneros o incautado en las victorias resultaba inadmisible como pago al BPI, entidad que pasó a estar bajo la creciente sospecha de los gobiernos británico y estadounidense —Londres y Washington—, menos de sus bancos centrales. Según el artículo sobre McKittrick, investigaciones posteriores revelaron que parte del oro percibido como intereses procedía de reservas saqueadas a los bancos centrales de Bélgica y los Países Bajos.\n\nEl propio BPI reconoce que durante la guerra recibió del Reichsbank 3,7 toneladas de oro procedente de saqueos a los bancos centrales de Bélgica y los Países Bajos. Un informe estadounidense eleva a unas 13,5 toneladas el total del oro saqueado que el banco llegó a adquirir y a unas 3,9 toneladas el que retenía al final."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En su apogeo, el Reichsbank y los bancos centrales de los países ocupados por los nazis llegaron a controlar el 67,4 % del capital con derecho a voto del BPI. Entre 1933 y 1945 pasaron por su junta directiva el dirigente nazi Walther Funk, Hermann Schmitz, director de IG Farben, el barón Kurt von Schröder, dueño del banco J. H. Stein, y el funcionario del Reichsbank Emil Puhl. Funk, Schmitz y von Schröder fueron condenados más tarde por crímenes de guerra o contra la humanidad. Puhl, que llamó al BPI su «única verdadera sucursal extranjera», fue el encargado de procesar el oro dental saqueado a víctimas de campos de concentración y resultó condenado en el juicio de los Ministerios de Núremberg."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el BPI aceptó oro nazi saqueado y operó cambios de divisas para la Alemania nazi. Esa lectura enumera a sus directivos —un presidente estadounidense, un director general francés, un subdirector general alemán nazi, un secretario italiano y un asesor sueco— y concluye que alguien movía ambos bandos y que no eran los banqueros."
       }
      ]
     },
@@ -191884,7 +191509,11 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "En 1941 la revista Fortune afirmó que Alemania había tomado el control del BPI comprando acciones a otros accionistas. McKittrick negó que el banco sirviera para eludir los controles de fondos extranjeros que Estados Unidos había impuesto contra las potencias del Eje. Era amigo de familia de Allen Dulles, oficial de inteligencia estadounidense destinado también en Suiza durante la guerra, que más tarde dirigió la Agencia Central de Inteligencia.\n\nEn 1944 la conferencia de Bretton Woods recomendó liquidar el BPI lo antes posible. La propuesta encontró resistencias: la abolición era rechazada por el británico John Maynard Keynes, mientras que otros delegados europeos y estadounidenses, como Harry Dexter White y el secretario del Tesoro Henry Morgenthau Jr., la apoyaban. El banco se libró de la liquidación, en parte por la defensa que hizo de él el gobernador belga Maurice Frère; en abril de 1945 el nuevo presidente de Estados Unidos, Harry S. Truman, puso fin a la implicación estadounidense en el plan, el gobierno británico suspendió la disolución y en 1948 la decisión de liquidarlo se revirtió oficialmente."
+       "texto": "En 1941 la revista Fortune afirmó que Alemania se había apoderado del BPI mediante la compra de acciones a otros accionistas. McKittrick negó que el banco sirviera para eludir los controles de fondos extranjeros que Estados Unidos había impuesto contra las potencias del Eje. Era además amigo de la familia de Allen Dulles, oficial de inteligencia estadounidense destinado también en Suiza durante la guerra, que más tarde dirigió la Agencia Central de Inteligencia."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "En 1944 la conferencia de Bretton Woods recomendó liquidar el BPI lo antes posible. La propuesta encontró resistencias: el británico John Maynard Keynes rechazaba la abolición, mientras que otros delegados europeos y estadounidenses, como Harry Dexter White y el secretario del Tesoro Henry Morgenthau Jr., la apoyaban. El banco escapó de la liquidación, en parte gracias a la defensa que hizo de él el gobernador belga Maurice Frère. En abril de 1945 el nuevo presidente de Estados Unidos, Harry S. Truman, puso fin a la implicación estadounidense en el plan; el Gobierno británico suspendió la disolución y en 1948 la decisión de liquidarlo se revirtió oficialmente."
       }
      ]
     },
@@ -191894,7 +191523,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hecho",
-       "texto": "Dejó la presidencia del BPI en junio de 1946. De 1946 a 1954 trabajó en el Chase National Bank, donde llegó a vicepresidente sénior y director. En los años cincuenta dirigió una misión de estudio del Banco Internacional de Reconstrucción y Fomento (Banco Mundial) en la India. Murió el 21 de enero de 1970 en Newton (Nueva Jersey), a los 90 años."
+       "texto": "McKittrick dejó la presidencia del BPI en junio de 1946. De 1946 a 1954 trabajó en el Chase National Bank, donde llegó a vicepresidente sénior y director. En los años cincuenta dirigió una misión de estudio del Banco Internacional de Reconstrucción y Fomento (Banco Mundial) en la India. Murió el 21 de enero de 1970 en Newton (Nueva Jersey), a los 90 años."
       }
      ]
     },
@@ -191903,10 +191532,29 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "El cargo de presidente consta en la ficha oficial y en los dos artículos leídos, pero las fechas no coinciden del todo: el artículo sobre McKittrick dice que presidió el banco desde 1940 hasta junio de 1943 y que fue reelegido en 1942; el del BPI da enero de 1940 – junio de 1946, igual que la ficha oficial. El artículo sobre McKittrick escribe «Reichstag» alemán donde el del BPI y la ficha oficial dicen Reichsbank. La transcripción que lo menciona lo llama «McIntyre».\n\nQue fuera amigo de la familia de Allen Dulles está documentado; no se ha leído ninguna fuente que pruebe que esa relación le diera poder o información dentro del banco. La ficha deja una lectura de trabajo sobre el oro saqueado y la inteligencia estadounidense en el mismo despacho: los artículos leídos no establecen ese vínculo."
+       "texto": "El cargo de presidente consta en la versión oficial y en los dos artículos consultados, pero las fechas no coinciden del todo: el artículo sobre McKittrick dice que presidió el banco desde 1940 hasta junio de 1943 y que fue reelegido en 1942; el del BPI da enero de 1940 – junio de 1946, igual que la versión oficial. El artículo sobre McKittrick escribe «Reichstag» alemán donde el del BPI y la versión oficial dicen Reichsbank. La transcripción que lo menciona lo llama «McIntyre»."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Que fuera amigo de la familia de Allen Dulles está documentado; no se ha leído ninguna fuente que pruebe que esa relación le diera poder o información dentro del banco. Queda como lectura de trabajo la coincidencia del oro saqueado y la inteligencia estadounidense en el mismo despacho: los artículos leídos no establecen ese vínculo."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Las transferencias y el oro saqueado están documentados; la diferencia entre la postura de los gobiernos y la de los bancos centrales es la clave para seguir el rastro del dinero."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "Las cifras del oro saqueado varían."
+      },
+      {
+       "nivel": "hipotesis",
+       "texto": "La versión oficial advierte de que los datos concretos sobre el oro checoslovaco y la frase atribuida a Hechler no se han comprobado con fuente abierta."
       }
      ]
     }
+   ],
+   "alias": [
+    "bpi-reichsbank-guerra-mundial"
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
@@ -201658,7 +201306,7 @@ window.CRONO = {
      "nota": "En su teoría, la materia es éter ordenado por la fuerza del tiempo."
     },
     {
-     "id": "experimento-michelson-morley",
+     "id": "albert-michelson",
      "nota": "Intento de medir el movimiento de la Tierra respecto al éter, en 1887."
     },
     {
@@ -204996,158 +204644,6 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
-   "id": "microzimas-bechamp",
-   "tipo": "saber",
-   "titulo": "Las microzimas de Béchamp",
-   "carril": "ciencia-saber",
-   "naturaleza": "teoria-alternativa",
-   "temas": [],
-   "fecha": {
-    "desde": 1866,
-    "texto": "1858–1866",
-    "fuente": "oficial"
-   },
-   "fecha_autor": "1858",
-   "resumen": "Béchamp propuso que unas partículas menores que la célula, las «microzimas», causan la fermentación y forman las células.",
-   "segun": [
-    {
-     "autor": "artur-sala",
-     "obra": "directo-ciencia-manipulada",
-     "ubicacion": "min. 56:16",
-     "url": "https://www.youtube.com/watch?v=d1O8AvtEzVQ&t=3376s",
-     "resumen": "En 1858 Béchamp descubrió que la fermentación la produce una partícula más pequeña que la célula, a la que llamó microzima. Esas partículas serían los «ladrillos» de las células, capaces de deshacerse y rehacerse según el entorno. La célula no sería la unidad mínima de la vida.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: las «microzimas», unas partículas menores que la célula que Antoine Béchamp proponía como causa de la fermentación y como base de las células. Béchamp llamó «microzymas» a unas granulaciones que veía en los líquidos biológicos; el nombre aparece en sus comunicaciones a la Academia de Ciencias hacia 1866–1867 y la teoría completa, en «Les Microzymas» (1883). Sostenía que eran la unidad básica de la vida, capaces de formar células y de convertirse en bacterias. Sus tesis fueron siempre muy minoritarias: la biología actual no reconoce las microzimas, la célula sigue siendo la unidad básica de la vida y hoy solo las mantienen pequeños grupos, sobre todo de medicina alternativa.",
-    "fuentes": [
-     {
-      "titulo": "Techno-Science: Antoine Béchamp",
-      "url": "https://www.techno-science.net/glossaire-definition/Antoine-Bechamp.html",
-      "consultado": "2026-11-12"
-     },
-     {
-      "titulo": "Wikipedia: Antoine Béchamp",
-      "url": "https://www.wikipedia.org/wiki/Antoine_Bechamp",
-      "consultado": "2026-11-12"
-     },
-     {
-      "titulo": "Wikipedia (en): Antoine Béchamp",
-      "url": "https://en.wikipedia.org/wiki/Antoine_B%C3%A9champ",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Wikipedia: Antoine Béchamp",
-      "url": "https://es.wikipedia.org/wiki/Antoine_B%C3%A9champ",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Wikipedia (fr): Antoine Béchamp",
-      "url": "https://fr.wikipedia.org/wiki/Antoine_B%C3%A9champ",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Wikipedia (en): Louis Pasteur",
-      "url": "https://en.wikipedia.org/wiki/Louis_Pasteur",
-      "consultado": "2026-11-26"
-     }
-    ]
-   },
-   "conexiones": [
-    {
-     "id": "antoine-bechamp",
-     "nota": "Artur Sala menciona a Antoine Béchamp en este episodio."
-    },
-    {
-     "id": "teoria-del-terreno",
-     "nota": "Base de la teoría del terreno."
-    },
-    {
-     "id": "teoria-celular",
-     "nota": "Según Artur Sala, Béchamp discutía con su microzima la célula como unidad mínima de la vida."
-    }
-   ],
-   "estado": "aprobado",
-   "citas": [],
-   "detalle": [
-    {
-     "titulo": "Béchamp antes de las microzimas",
-     "cuando": "1816 – 1859",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Pierre Jacques Antoine Béchamp nació en Bassing (Mosela) el 15 o 16 de octubre de 1816 —la edición francesa da el 15; las española e inglesa, el 16—, hijo de un molinero. Vivió en Bucarest de los siete a los dieciocho años y se formó en Estrasburgo, donde se doctoró en Ciencias en 1853 y en Medicina en 1856 y regentó una farmacia. En 1854 obtuvo la cátedra de Química de la Universidad de Estrasburgo, que antes había ocupado Louis Pasteur; en 1856 pasó a la Universidad de Montpellier.\n\nSus investigaciones químicas le dieron prestigio fuera de la microbiología. Desarrolló la reducción de Béchamp, un método barato para producir anilina que facilitó a William Henry Perkin la industria de los colorantes sintéticos, y en 1859 sintetizó el arsanilato de sodio, el primer medicamento orgánico arsenical, que él llamó atoxil. La edición francesa precisa que de la explotación industrial de su método para fabricar fucsina solo obtuvo, años después, una medalla de oro de la Sociedad Industrial de Mulhouse. Del atoxil derivaría Paul Ehrlich, con Sahachiro Hata, el Salvarsan en 1909."
-      }
-     ]
-    },
-    {
-     "titulo": "De la fermentación a las microzimas",
-     "cuando": "1855 – 1867",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En 1855 Béchamp experimentó con disoluciones de azúcar de caña y creyó que era el agua la que las transformaba. En 1858 cambió de conclusión: la fermentación dependía del desarrollo de mohos, que necesitaban aire. Por entonces se le consideró el primero en mostrar el papel de los microorganismos en ese proceso; Pasteur trabajaba en lo mismo desde 1857, y la disputa por la prioridad duró toda la vida de Béchamp. En una memoria de 1858 sostuvo que la inversión del azúcar de caña sin levadura no se debía al simple contacto con el agua, sino a los mohos, y comparó su acción con la de la diastasa.\n\nEl nombre «microzymas» —«pequeñas enzimas»— aparece en sus comunicaciones a la Academia de Ciencias hacia 1866-1867. La exposición completa de su teoría está en Les Microzymas (1883); antes habían aparecido La teoría del microzima y la teoría celular (1870) y después La sangre y su tercer elemento (1886)."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Una lectura defiende que ya en 1858 Béchamp halló que el agente de la fermentación no era la célula sino una partícula menor, bautizada microzima. Según esa misma lectura, tales partículas actuarían como ladrillos de las células, descomponiéndose y recomponiéndose conforme al medio, de tal modo que la célula no sería la unidad mínima de la vida."
-      }
-     ]
-    },
-    {
-     "titulo": "Qué eran y qué explicaban las microzimas",
-     "cuando": "1870 – 1886",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Béchamp sostuvo que las granulaciones que observaba en los líquidos biológicos eran las unidades elementales de la vida. Las llamó microzymas y les atribuyó la producción de enzimas y la formación de células; en condiciones favorables podrían evolucionar a bacterias, que seguirían viviendo después de morir la célula de la que salieron. Sostenía además que la materia orgánica protegida de los gérmenes del aire se altera y fermenta porque lleva dentro los agentes de su alteración.\n\nDe ahí su doble oposición a la teoría celular y a la teoría de los gérmenes: si las microzimas eran la unidad mínima, la célula no lo era; y si las bacterias brotaban del propio organismo, negaba que una bacteria invadiera a un animal sano y atribuía la enfermedad a condiciones desfavorables del huésped y del ambiente que desestabilizaban sus propias microzimas y descomponían el tejido. El artículo francés inscribe esa tesis en la generación espontánea, porque sería el organismo quien crea las bacterias. La edición inglesa añade que, aunque la ciencia actual rechaza las granulaciones como unidades vivas, el interés de Béchamp por la influencia del «terreno» en la enfermedad conecta con investigaciones emergentes sobre el microbioma."
-      }
-     ]
-    },
-    {
-     "titulo": "Recepción, pleito con Pasteur y muerte",
-     "cuando": "1876 – 1908",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Las tesis de Béchamp fueron siempre muy minoritarias entre los científicos. En 1876 fue nombrado primer decano de la facultad libre de Medicina de Lille, donde sus trabajos chocaron con la hostilidad de las autoridades eclesiásticas; a partir de 1881 sus enfrentamientos con Pasteur —sobre la prioridad en la fermentación, luego sobre la pebrina de los gusanos de seda y por fin sobre la teoría microbiana de la enfermedad— le obligaron a dejar el puesto en 1888, según la edición francesa; la inglesa y la española dicen que se retiró en 1886. Su hijo Joseph también participó en sus investigaciones.\n\nBéchamp acusó a Pasteur de plagio; sus defensores posteriores acusan también a la Academia de Ciencias francesa de haberlo silenciado y se apoyan en obras como Béchamp o Pasteur, de Ethel Douglas Hume (1920). Después de dejar Lille regentó brevemente una farmacia con su hijo y se instaló en París, donde Charles Friedel le facilitó un pequeño laboratorio en la Sorbona que utilizó hasta 1899. Murió en París el 15 de abril de 1908, a los 91 años; su obra se había apagado y dominaba la versión de Pasteur. El obituario del British Medical Journal recordó que su nombre estaba asociado a viejas controversias sobre prioridades que no aprovechaba recordar. Para K. L. Manchester, la acusación de plagio contra Pasteur es injustificada."
-      }
-     ]
-    },
-    {
-     "titulo": "La zimasa y el pleito con Buchner",
-     "cuando": "1897 – 1984",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En 1897 el químico alemán Buchner mostró que podía producir fermentación alcohólica sin levadura viva mediante un extracto enzimático que llamó zimasa; según la edición francesa, lo logró con ayuda de kieselgur y una prensa hidráulica. La edición española presenta a Béchamp como descubridor de la zimasa que Buchner aisló treinta años después, y autores como Philippe Decourt y Milton Wainwright concluyen o parecen concluir que Buchner se apropió de una gloria ajena.\n\nEl artículo francés discute esa acusación. Lo que Béchamp llamó zimasa era la invertasa, la enzima que desdobla la sacarosa, y él mismo escribió que podía dejarla en contacto con el azúcar todo el tiempo que quisiera sin que se formara alcohol. La zimasa de Buchner es otro complejo enzimático; el mismo nombre designó, pues, cosas distintas, y Buchner consiguió lo que Béchamp no había logrado."
-      }
-     ]
-    },
-    {
-     "titulo": "De Tissot a las ligas antivacunas",
-     "cuando": "1948 – 1992",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El fisiólogo Jules Tissot (1870-1950), profesor del Museo Nacional de Historia Natural de París, creyó confirmar las microzimas con fotografías de alta precisión de células vegetales y animales. Fundó en 1948 la liga «Santé et Liberté», que en 1954 se fusionó con una asociación de padres de víctimas de la vacunación para dar la Liga Nacional contra la Obligación de las Vacunaciones. La liga cambió de nombre en 1964 —pasó a llamarse Liga Nacional por la Libertad de las Vacunaciones— y sufrió una escisión en 1992, con la creación de la Asociación Libertad Información Salud.\n\nEl movimiento reunió a partidarios de la medicina natural, el ayuno, el vegetarianismo y la pedagogía Freinet, y el artículo francés subraya que esas teorías sirvieron para legitimar a posteriori un rechazo cultural a la vacuna, no que lo originaran. La biología actual no reconoce las microzimas; las mantienen pequeños grupos de medicina alternativa, de microscopía de campo oscuro y de oposición a las vacunas, algunos de ellos defensores de teorías alternativas del cáncer."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "Que Béchamp descubriera en 1858 que la fermentación la produce una microzima es una atribución que no encaja del todo con las fuentes: la ficha y los artículos sitúan en 1858 su cambio de idea sobre los mohos, retrasan el nombre de «microzymas» hasta 1866-1867 y la exposición completa hasta 1883, después de la primera formulación de 1870. Que se vean granulaciones al microscopio no prueba que fueran unidades elementales de la vida ni que formaran células y bacterias; la biología moderna rechaza esa interpretación.\n\nPara zanjar si Buchner se apropió del mérito de Béchamp habría que leer la memoria original de Béchamp sobre la zimasa: las fuentes resumidas apuntan a que ambos llamaron zimasa a cosas diferentes (invertasa frente al complejo que fermenta el azúcar en alcohol). La acusación de plagio contra Pasteur queda también como disputa histórica; el artículo inglés recoge que se apoya en obras posteriores, como la de Ethel Douglas Hume (1920), y que autores como Manchester la consideran injustificada."
-      }
-     ]
-    }
-   ],
-   "vista": "ciencia"
-  },
-  {
    "id": "mms-quelacion-kalcker",
    "tipo": "saber",
    "titulo": "MMS como quelante, según Kalcker",
@@ -206378,7 +205874,7 @@ window.CRONO = {
      "nota": "Fundador de la psiconeuroinmunología"
     },
     {
-     "id": "sistema-bioelectrico-paralelo",
+     "id": "harold-saxton-burr",
      "nota": "Otra red de comunicación del cuerpo según el autor"
     }
    ],
@@ -206664,7 +206160,7 @@ window.CRONO = {
    },
    "conexiones": [
     {
-     "id": "microzimas-bechamp",
+     "id": "antoine-bechamp",
      "nota": "Según Artur Sala, las microzimas de Béchamp son la base del pleomorfismo."
     },
     {
@@ -209279,75 +208775,6 @@ window.CRONO = {
    "vista": "politica"
   },
   {
-   "id": "sistema-bioelectrico-paralelo",
-   "tipo": "saber",
-   "titulo": "Un sistema bioeléctrico paralelo al nervioso (Becker y Burr)",
-   "carril": "ciencia-saber",
-   "naturaleza": "teoria-alternativa",
-   "temas": [],
-   "fecha": null,
-   "resumen": "La tesis de un autor de que existe un sistema bioeléctrico de colágeno y cristales líquidos, paralelo al nervioso, que respaldaría la acupuntura. Burr (Yale) y Becker estudiaron potenciales bioeléctricos reales en embriones, tejidos y regeneración, y la bioelectricidad del desarrollo es hoy un campo activo.",
-   "segun": [
-    {
-     "autor": "nacho-lopez-cabanas",
-     "obra": "trioria-del-todo-libro",
-     "ubicacion": "pp. 158-159",
-     "url": null,
-     "resumen": "Según el autor, de todo lo anterior se deduce un sistema bioeléctrico generado por la red de magnetitas y por los cristales líquidos (piezoeléctricos) y distribuido por el tejido conjuntivo (los meridianos), como un sistema nervioso de colágeno que conduce electrones y protones a mayor velocidad. Dice que culturas como la hindú o la china ya lo conocían y que la ciencia occidental lo ignoró hasta que pioneros como Robert O. Becker y Harold Saxton Burr propusieron su existencia; concluye que la acupuntura queda incluida entre las técnicas con respaldo científico. La sección abre con un epígrafe atribuido a Mae-Wan Ho.",
-     "contradice": [],
-     "coincide": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: la tesis de un autor de que existe un sistema bioeléctrico de colágeno y cristales líquidos, paralelo al nervioso, que respaldaría la acupuntura. Burr (Yale) y Becker estudiaron potenciales bioeléctricos reales en embriones, tejidos y regeneración, y la bioelectricidad del desarrollo es hoy un campo activo. Pero la teoría del «campo L» de Burr (un campo eléctrico que organiza la forma) no es aceptada por la mayoría de los científicos, y no se ha demostrado un sistema de colágeno paralelo al nervioso ni que explique la acupuntura.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Harold Saxton Burr",
-      "url": "https://en.wikipedia.org/wiki/Harold_Saxton_Burr",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "Levin, «Harold Saxton Burr…», Biological Theory (2020)",
-      "url": "https://doi.org/10.1007/s13752-020-00341-y",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "Becker y Bachman, «The Direct Current Control System», NY State J Med 1962",
-      "url": "https://www.robertobecker.net/PDFs/BF011-NYSJMed1962.pdf",
-      "consultado": "2026-11-14"
-     }
-    ]
-   },
-   "citas": [
-    {
-     "resumen": "Los meridianos como canales por los que circula el qi entre vísceras, extremidades y capas del cuerpo",
-     "atribuida_a": "Mae-Wan Ho",
-     "verificacion": "dudosa",
-     "fuente": "Epígrafe de la p. 158 del libro; no se localizó la obra original Contrastador (28-11-2026): revisada y no localizada en fuente abierta; queda como atribución dudosa (REGLAS §2.4)."
-    }
-   ],
-   "conexiones": [
-    {
-     "id": "meridianos-tejido-conjuntivo-acupuntura",
-     "nota": "Continúa la lectura del estudio de Langevin y Yandow"
-    },
-    {
-     "id": "red-ferroso-ferrica-chakras",
-     "nota": "Según el autor, la red de magnetitas genera las corrientes"
-    },
-    {
-     "id": "harold-saxton-burr",
-     "nota": "Uno de los pioneros que cita el autor"
-    },
-    {
-     "id": "robert-o-becker",
-     "nota": "Pionero citado"
-    }
-   ],
-   "estado": "aprobado",
-   "vista": "ciencia"
-  },
-  {
    "id": "sistema-geocentrico-ptolemaico",
    "tipo": "saber",
    "titulo": "El sistema geocéntrico de Ptolomeo (siglo II)",
@@ -210316,7 +209743,7 @@ window.CRONO = {
    },
    "conexiones": [
     {
-     "id": "microzimas-bechamp",
+     "id": "antoine-bechamp",
      "nota": "Según Artur Sala, la teoría del terreno parte de las microzimas de Béchamp."
     },
     {
@@ -226043,7 +225470,6 @@ window.CRONO = {
      "bloqueo-de-berlin-1948",
      "bloques-de-la-primera-guerra-mundial",
      "boda-jean-christophe-napoleon-olimpia-2019",
-     "bpi-reichsbank-guerra-mundial",
      "bunker-villa-torlonia",
      "bush-escuela-sarasota-2001",
      "caballeros-de-colon",
@@ -226147,7 +225573,6 @@ window.CRONO = {
      "ley-de-sucesion-1947",
      "ley-sherman-antitrust-1890",
      "ley-smoot-hawley-1930",
-     "libro-bechamp-or-pasteur",
      "lock-step-rockefeller-2010",
      "lockdown-files-2020",
      "marcha-sobre-roma-1922",
@@ -226165,7 +225590,6 @@ window.CRONO = {
      "mussolini-caballero-de-malta",
      "mussolini-titere-del-vaticano",
      "naturaleza-enlace-quimico-pauling",
-     "new-world-order-wells-1940",
      "nftc-1914",
      "nssm-200-1974",
      "nueva-ciencia-de-la-vida-1981",
