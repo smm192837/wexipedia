@@ -4603,6 +4603,14 @@ window.CRONO = {
      "referencia": "Canal «Saliendo De La Caverna».",
      "resumen": "Pit sostiene que EE. UU. y la corona eligieron a Suárez como figura de transición y que, al resistirse a la OTAN y querer una política propia, su partido, el ejército y los poderes fácticos lo echaron.",
      "estado": "procesada"
+    },
+    {
+     "id": "gladio-en-espana-5-saliendo-caverna",
+     "titulo": "GLADIO en España: auto-golpe del 23 de febrero de 1981 (parte 5)",
+     "tipo": "video",
+     "referencia": "Canal «Saliendo De La Caverna».",
+     "resumen": "Pit sostiene que EE. UU. y la OTAN estuvieron probablemente detrás del 23-F, con el golpe turco de 1980 como modelo, y deja abiertas varias hipótesis sobre el papel del rey.",
+     "estado": "procesada"
     }
    ]
   },
@@ -45090,6 +45098,14 @@ window.CRONO = {
      "url": null,
      "contradice": [],
      "resumen": "Según Pit, dimitió acorralado por el ejército, la corona, la banca, la Iglesia, su propio partido y EE. UU., sobre todo por resistirse a la OTAN."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-5-saliendo-caverna",
+     "ubicacion": "línea 11:42",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit (parte 5), dimitió para abortar una moción de censura y un gobierno de concentración con militares que intuía en marcha."
     }
    ],
    "oficial": {
@@ -59159,6 +59175,57 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "golpe-de-estado-en-turquia-1980",
+   "tipo": "hecho",
+   "titulo": "Golpe de Estado en Turquía (1980)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1980,
+    "texto": "12 de septiembre de 1980",
+    "fuente": "oficial"
+   },
+   "resumen": "El ejército turco, al mando del general Kenan Evren, toma el poder.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-5-saliendo-caverna",
+     "ubicacion": "línea 18:30",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, la CIA lo apoyó y fue el modelo del 23-F, mediante un informe del agregado militar español Federico Quintero Morente que habría circulado por los cuarteles."
+    }
+   ],
+   "oficial": {
+    "resumen": "El 12 de septiembre de 1980 el ejército turco, dirigido por el jefe del Estado Mayor, Kenan Evren, derrocó al gobierno civil de Süleyman Demirel en un contexto de gran violencia política. Evren fue después presidente de la República.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Golpe de Estado en Turquía de 1980",
+      "url": "https://es.wikipedia.org/wiki/Golpe_de_Estado_en_Turqu%C3%ADa_de_1980",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Encyclopaedia Universalis: Kenan Evren",
+      "url": "https://www.universalis.fr/encyclopedie/kenan-evren/",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "golpe-del-23-f-1981",
+     "nota": "Modelo del 23-F, según Pit."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
+  },
+  {
    "id": "golpe-de-estado-julio-1936",
    "tipo": "hecho",
    "titulo": "El golpe de Estado de julio de 1936",
@@ -59340,6 +59407,54 @@ window.CRONO = {
      "url": null,
      "contradice": [],
      "resumen": "Recoge, según el libro de Emilio Contreras, que Armada pidió al director de la Seguridad del Estado, Francisco Laína, sumar a Policía y Guardia Civil a una solución militar, y que este se negó."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-5-saliendo-caverna",
+     "ubicacion": "línea 3:16",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit (parte 5), la OTAN y la CIA estuvieron probablemente detrás, con Gladio ya activa en España."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-5-saliendo-caverna",
+     "ubicacion": "línea 8:13",
+     "url": null,
+     "contradice": [],
+     "resumen": "Sostiene que fue la escenificación con la que de verdad empieza el régimen actual: la clase política, mucha de ella de familias del franquismo, quedó como demócrata."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-5-saliendo-caverna",
+     "ubicacion": "línea 16:19",
+     "url": null,
+     "contradice": [],
+     "resumen": "Recoge de Alfredo Grimaldos que el comandante José Luis Cortina, juzgado y absuelto, fue clave en su preparación, y que el embajador de EE. UU. y el nuncio dieron a entender que no se opondrían."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-5-saliendo-caverna",
+     "ubicacion": "línea 22:49",
+     "url": null,
+     "contradice": [],
+     "resumen": "Como indicios de que EE. UU. lo sabía cita refuerzo de sus bases, avisos a sus funcionarios, actividad en el control de emisiones y barcos de la Sexta Flota frente a Valencia."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-5-saliendo-caverna",
+     "ubicacion": "línea 24:51",
+     "url": null,
+     "contradice": [],
+     "resumen": "Señala que el secretario de Estado Alexander Haig lo llamó asunto interno y que Suárez se lo reprochó, porque EE. UU. era un aliado."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-5-saliendo-caverna",
+     "ubicacion": "línea 38:33",
+     "url": null,
+     "contradice": [],
+     "resumen": "Plantea sin darlas por probadas varias hipótesis: que el rey no sabía nada, que esperó a ver quién se sumaba o que el golpe se orquestó para reforzar la corona."
     }
    ],
    "oficial": {
@@ -59354,6 +59469,11 @@ window.CRONO = {
       "titulo": "EBSCO Research Starters: Juan Carlos I",
       "url": "https://www.ebsco.com/research-starters/biography/juan-carlos-i/",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Infobae (agencias): el BOE publica la desclasificación de documentos del 23-F",
+      "url": "https://www.infobae.com/espana/agencias/2026/02/25/el-boe-publica-la-desclasificacion-de-documentos-del-23-f-al-no-suponer-ya-riesgo-para-la-seguridad-y-defensa-del-estado/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -59378,6 +59498,11 @@ window.CRONO = {
      "titulo": "En Valencia",
      "nivel": "hecho",
      "texto": "Se desplegaron dos mil hombres y cincuenta carros de combate bajo un estado de excepción proclamado por Milans del Bosch."
+    },
+    {
+     "titulo": "Desclasificación (2026)",
+     "nivel": "hecho",
+     "texto": "El 25 de febrero de 2026 el BOE publicó el acuerdo del Gobierno que desclasifica la documentación sobre el 23-F. Esos documentos no se han revisado para esta ficha."
     }
    ],
    "vista": "politica"
@@ -72192,6 +72317,14 @@ window.CRONO = {
      "url": null,
      "contradice": [],
      "resumen": "Recuerda que, según Marcelino Oreja, Suárez veía precipitado el ingreso por sus efectos con los países árabes."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-5-saliendo-caverna",
+     "ubicacion": "línea 23:47",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit (parte 5), a EE. UU. le convenía que el 23-F se diera y fracasara, para forzar el ingreso."
     }
    ],
    "oficial": {
@@ -80459,6 +80592,14 @@ window.CRONO = {
      "url": null,
      "contradice": [],
      "resumen": "Según Pit, EE. UU. aprovechó la debilidad de España para favorecer a Marruecos como contrapeso, sin arriesgar sus bases."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-5-saliendo-caverna",
+     "ubicacion": "línea 7:14",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit (parte 5), se hizo con la colaboración de Juan Carlos."
     }
    ],
    "oficial": {
@@ -82646,6 +82787,57 @@ window.CRONO = {
      "texto": "El motivo de la moción no está en la introducción leída. Segunda fuente añadida el 11-12-2026."
     }
    ],
+   "vista": "politica"
+  },
+  {
+   "id": "mocion-de-censura-de-1980",
+   "tipo": "hecho",
+   "titulo": "La moción de censura contra Suárez (1980)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1980,
+    "texto": "mayo de 1980",
+    "fuente": "oficial"
+   },
+   "resumen": "El PSOE presenta a Felipe González como alternativa; no alcanza la mayoría.",
+   "segun": [],
+   "oficial": {
+    "resumen": "En mayo de 1980 el grupo socialista presentó la primera moción de censura de la democracia contra Adolfo Suárez, con Felipe González como candidato. El 30 de mayo fue rechazada con 152 votos a favor, 166 en contra y 21 abstenciones; necesitaba 176.",
+    "fuentes": [
+     {
+      "titulo": "Congreso de los Diputados: mociones de censura",
+      "url": "https://www.congreso.es/es/cem/mociones-de-censura",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Congreso, Diario de Sesiones, pleno núm. 95",
+      "url": "https://www.congreso.es/public_oficiales/L1/CONG/DS/PL/PL_095.PDF",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "adolfo-suarez",
+     "nota": "La superó."
+    },
+    {
+     "id": "felipe-gonzalez",
+     "nota": "Candidato alternativo."
+    },
+    {
+     "id": "union-de-centro-democratico",
+     "nota": "Quedó sola en su apoyo."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "politica"
   },
   {
@@ -88911,6 +89103,53 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "operacion-galaxia-1978",
+   "tipo": "hecho",
+   "titulo": "La Operación Galaxia (1978)",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1978,
+    "texto": "noviembre de 1978",
+    "fuente": "oficial"
+   },
+   "resumen": "Conspiración militar contra la Transición, descubierta antes de ejecutarse.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La Operación Galaxia fue un plan golpista tratado en una reunión en la cafetería Galaxia de Madrid en noviembre de 1978. Fue descubierto, y el teniente coronel Antonio Tejero y el comandante Ricardo Sáenz de Ynestrillas recibieron en 1980 condenas leves. Tejero encabezó después el 23-F.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Operación Galaxia",
+      "url": "https://es.wikipedia.org/wiki/Operaci%C3%B3n_Galaxia",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Muy Interesante: la Operación Galaxia",
+      "url": "https://muyinteresante.okdiario.com/historia/35073.html",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "golpe-del-23-f-1981",
+     "nota": "Precedente."
+    },
+    {
+     "id": "adolfo-suarez",
+     "nota": "Contra su gobierno."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "operacion-gladio",
    "tipo": "hecho",
    "titulo": "Operación Gladio",
@@ -88994,6 +89233,14 @@ window.CRONO = {
      "url": null,
      "contradice": [],
      "resumen": "Pit recoge que, según el general italiano Fausto Fortunato, Francia y EE. UU. apoyaron entre 1971 y 1974 la entrada de España en la red e Italia se opuso."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-5-saliendo-caverna",
+     "ubicacion": "línea 3:16",
+     "url": null,
+     "contradice": [],
+     "resumen": "Pit sostiene que la red asoma probablemente detrás del 23-F."
     }
    ],
    "oficial": {
@@ -120482,6 +120729,14 @@ window.CRONO = {
      "url": null,
      "contradice": [],
      "resumen": "Según Pit, EE. UU. y Alemania querían dos partidos en turno y no un centro mayoritario como el que Suárez quiso mantener."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-5-saliendo-caverna",
+     "ubicacion": "línea 46:21",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, tras el 23-F el partido se hundió y se abrió paso el bipartidismo."
     }
    ],
    "oficial": {
@@ -129352,6 +129607,14 @@ window.CRONO = {
      "url": null,
      "contradice": [],
      "resumen": "Según Pit, era uno de los hombres ligados a la CIA en el 23-F, que considera una operación encubierta."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-5-saliendo-caverna",
+     "ubicacion": "línea 38:55",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit (parte 5), es difícil creer que, siendo tan cercano al rey, no le informara ni recibiera instrucciones suyas; la identidad del «elefante blanco» sigue abierta para él."
     }
    ],
    "oficial": {
@@ -143093,6 +143356,14 @@ window.CRONO = {
      "url": null,
      "contradice": [],
      "resumen": "Según Pit, el SPD de Willy Brandt lo impulsó con dinero y la prensa lo lanzó como figura pública."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-5-saliendo-caverna",
+     "ubicacion": "línea 28:19",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit (parte 5), el miedo creado por el 23-F llevó el voto a González, que capitalizó la manifestación posterior."
     }
    ],
    "oficial": {
@@ -160137,6 +160408,22 @@ window.CRONO = {
      "url": null,
      "contradice": [],
      "resumen": "Según Pit (parte 4), el rey declaró a Newsweek que Arias era un desastre, parte de la campaña para relevarlo."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-5-saliendo-caverna",
+     "ubicacion": "línea 36:06",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit (parte 5), estaba enfrentado con Suárez desde 1979 y supone, sin probarlo, que la CIA le indicó que tocaba gobernar con el PSOE."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-5-saliendo-caverna",
+     "ubicacion": "línea 38:33",
+     "url": null,
+     "contradice": [],
+     "resumen": "Plantea como hipótesis abierta que tardó en hablar porque jugaba a dos bandas en el 23-F; contempla también que no estuviera implicado."
     }
    ],
    "oficial": {
@@ -181558,6 +181845,66 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "terence-todman",
+   "tipo": "persona",
+   "titulo": "Terence Todman",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "pais": [
+    "espana"
+   ],
+   "fecha": {
+    "desde": 1926,
+    "hasta": 2014,
+    "texto": "1926 – 2014",
+    "fuente": "oficial"
+   },
+   "resumen": "Diplomático de EE. UU., embajador en España de 1978 a 1983.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-5-saliendo-caverna",
+     "ubicacion": "línea 13:59",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit, fue, con Ronald Estes (jefe de la CIA en España) y Vernon Walters, una de las tres figuras que tutelaron la Transición; lo considera un agente encubierto."
+    }
+   ],
+   "oficial": {
+    "resumen": "Terence A. Todman (1926 – 2014), diplomático de carrera de Estados Unidos, fue embajador en España desde julio de 1978 hasta agosto de 1983, periodo en el que se produjeron el 23-F y el ingreso en la OTAN.",
+    "fuentes": [
+     {
+      "titulo": "Departamento de Estado de EE. UU.: Terence Alphonso Todman",
+      "url": "https://history.state.gov/departmenthistory/people/todman-terence-alphonso",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Terence Todman",
+      "url": "https://en.wikipedia.org/wiki/Terence_Todman",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "golpe-del-23-f-1981",
+     "nota": "Embajador en ese momento."
+    },
+    {
+     "id": "vernon-walters",
+     "nota": "Pit los une como tutores de la Transición."
+    },
+    {
+     "id": "ingreso-de-espana-en-la-otan-1982",
+     "nota": "Durante su embajada."
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
+  },
+  {
    "id": "theodor-herzl",
    "tipo": "persona",
    "titulo": "Theodor Herzl",
@@ -183002,6 +183349,14 @@ window.CRONO = {
      "url": null,
      "contradice": [],
      "resumen": "Según Pit, expresó a Franco su preocupación por Portugal, y Franco le quitó importancia."
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "gladio-en-espana-5-saliendo-caverna",
+     "ubicacion": "línea 13:59",
+     "url": null,
+     "contradice": [],
+     "resumen": "Según Pit (parte 5), tutelaron la Transición él, el embajador Todman y el jefe de estación de la CIA, Ronald Estes."
     }
    ],
    "oficial": {
