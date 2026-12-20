@@ -54780,7 +54780,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (referencia, sin contrastar)",
       "url": "https://es.wikipedia.org/wiki/Esquizofrenia",
-      "consultado": "2026-11-03"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "OMS: Schizophrenia, ficha informativa",
@@ -54811,6 +54811,11 @@ window.CRONO = {
       "titulo": "Jablensky y Sartorius (2008): What did the WHO studies really find? Schizophrenia Bulletin 34(2)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2632391",
       "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Wikipedia (es): Neuroléptico",
+      "url": "https://es.wikipedia.org/wiki/Neurol%C3%A9ptico",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -54826,6 +54831,67 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "El concepto de esquizofrenia",
+     "cuando": "1887 – 1908",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La esquizofrenia es un diagnóstico psiquiátrico que abarca un grupo amplio de trastornos mentales crónicos y graves, con alteraciones de la percepción de la realidad, delirios, alucinaciones y dificultades de funcionamiento social. Su causa permanece desconocida y posiblemente no sea única: se señalan como factores de riesgo la predisposición genética, factores perinatales y circunstancias socioambientales.\n\nEl concepto contemporáneo se inició con Emil Kraepelin, que en 1887 separó de los trastornos del estado de ánimo la «demencia precoz», y en 1908 Eugen Bleuler propuso el nombre de esquizofrenia. La enfermedad aparece en alrededor del 1 % de la población mundial. La definición actual de las psicosis exige que los síntomas estén presentes al menos un mes dentro de un período de al menos seis meses."
+      }
+     ]
+    },
+    {
+     "titulo": "La llegada de los antipsicóticos",
+     "cuando": "1952 – década de 1950",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El primer fármaco con efecto antipsicótico, la clorpromazina, se descubrió en 1952. El químico francés Paul Charpentier la sintetizó en los laboratorios de Rhône-Poulenc, y los psiquiatras Jean Delay y Pierre Deniker la ensayaron ese año en pacientes psicóticos: observaron que disminuía la agitación y reducía los síntomas positivos.\n\nDesde entonces la psicofarmacoterapia permitió que la mayoría de las personas afectadas pudiera vivir fuera de los asilos y hospitales donde antes quedaban recluidas. Los antipsicóticos clásicos o típicos, como el haloperidol, la clorpromazina y la flufenazina, actúan sobre todo bloqueando la dopamina; su mecanismo exacto no está aclarado del todo y no todos los pacientes responden igual."
+      }
+     ]
+    },
+    {
+     "titulo": "Cómo se trata hoy",
+     "cuando": "Siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El tratamiento farmacológico de primera línea son los antipsicóticos, con dosis en general más bajas que en las primeras décadas de su uso; la psicoterapia y la rehabilitación profesional y social también son importantes. En casos graves con riesgo para el paciente o para otros puede indicarse la hospitalización involuntaria. Existen antipsicóticos típicos y atípicos (clozapina, olanzapina, risperidona), todos con efectos secundarios posibles: aumento de peso, resistencia a la insulina, sedación, acatisia, discinesia tardía o agranulocitosis en el caso de la clozapina.\n\nLa enciclopedia recoge que sin tratamiento el 75 % de los pacientes diagnosticados sufre recaídas al cabo de un año, frente a un 15 % con tratamiento controlado con neurolépticos; a los cinco años en tratamiento continuo, solo el 20 % de los pacientes no presenta recaída."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis del brote como experiencia que se integra",
+     "cuando": "Siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que, cuando una experiencia de carga energética intolerable supera el umbral crítico del sistema psíquico, este se rompe en un brote psicótico. Las alucinaciones y los delirios serían contenidos traumáticos no integrados que buscan integrarse de forma simbólica: por eso los considera «agentes de sanación» que no deben bloquearse. Si no se bloquean, el brote sería temporal; si se bloquean, se cronificaría y daría lugar a la esquizofrenia.\n\nLa misma lectura toma de Jung la noción de metanoia, según la cual delirios y alucinaciones buscan sanar la psique, y concluye que suprimirlos con medicación crónica cronifica el brote y produce la esquizofrenia. El brote psicótico sería un episodio aislado cuya información habría que integrar; suprimirlo con fármacos haría que el alma lo siguiera produciendo."
+      }
+     ]
+    },
+    {
+     "titulo": "Los apoyos de la tesis y sus cautelas",
+     "cuando": "Siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "La misma tesis se apoya en un estudio de la OMS que habría hallado mejor evolución en países en desarrollo, donde según esa lectura no se medicaba, y en el seguimiento de Martin Harrow a quince años, que habría mostrado mejor recuperación entre los no medicados.\n\nQuien sostiene esta lectura propone centros donde vivir el brote sin peligro y reconoce que retirar la medicación es difícil. A la vez advierte que nadie debe dejar la medicación de golpe ni por su cuenta, sino poco a poco y con un profesional, y afirma que hoy es necesaria porque no existen esos centros; dice que no pide a nadie que deje de medicarse."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las páginas leídas presentan los antipsicóticos como el tratamiento de primera línea y no recogen la tesis de que medicar crónicamente genere la esquizofrenia. Tampoco confirman la lectura de que los estudios de la OMS compararan pacientes medicados y no medicados ni que el seguimiento de Harrow pruebe que dejar la medicación mejora la evolución; la propia enciclopedia señala que la causa de la esquizofrenia sigue siendo desconocida."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -60468,12 +60534,13 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Familia Rothschild",
-      "url": "https://es.wikipedia.org/wiki/Familia_Rothschild"
+      "url": "https://es.wikipedia.org/wiki/Familia_Rothschild",
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Rothschild family",
       "url": "https://en.wikipedia.org/wiki/Rothschild_family",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -60487,29 +60554,73 @@ window.CRONO = {
    "estado": "borrador",
    "detalle": [
     {
-     "titulo": "Origen",
-     "nivel": "hecho",
-     "texto": "En 1743 Amschel Moses Bauer, orfebre y cambista, abrió una tienda de monedas en el gueto judío de Fráncfort; de la familia salió una dinastía bancaria con varias ramas europeas."
+     "titulo": "Los orígenes de la casa Rothschild",
+     "cuando": "1743 – 1798",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1743 Amschel Moses Bauer, orfebre que completaba sus ingresos como cambista, abrió una tienda de monedas en el gueto judío de Fráncfort del Meno. Sobre la puerta colgó un cartel con un águila romana en un escudo rojo; la tienda se conoció como la del «escudo rojo», en alemán Rothschild, y ese nombre pasó a ser el patronímico de la familia.\n\nLa prominencia europea comenzó con su hijo Mayer Amschel Rothschild. En la década de 1760 estableció en Fráncfort sus negocios de monedas y billetes, en 1769 fue representante de la Corte de Guillermo I en Hanau y en 1784 compró una gran casa en la Judengasse, la Casa del Escudo Rojo, donde crecieron sus cinco hijos varones. En 1798 Nathan Mayer Rothschild se instaló en Inglaterra y en Mánchester se hizo comerciante textil."
+      }
+     ]
     },
     {
-     "titulo": "La fortuna",
-     "nivel": "hecho",
-     "texto": "En el XIX la familia reunió la mayor fortuna privada del mundo y dominó las finanzas internacionales europeas entre los años 1820 y 1870, hasta que los bancos por acciones rompieron esa hegemonía. En el XX su riqueza menguó y se repartió entre muchos descendientes; subsisten las ramas francesa y británica. En Francia sus bienes fueron confiscados bajo Vichy y la ocupación."
+     "titulo": "Las guerras napoleónicas y la banca",
+     "cuando": "1809 – 1818",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Nathan trasladó su sede a Londres en 1809 y en 1811 fundó N M Rothschild & Sons. En 1814 el Gobierno británico le encargó a él y a sus hermanos obtener los medios financieros para derrotar a Napoleón. Entre 1813 y 1815 Nathan organizó el envío de lingotes a los ejércitos de Wellington y el pago de los subsidios británicos a sus aliados continentales. Solo en 1815, los Rothschild prestaron 9,8 millones de libras de la época a esos aliados, unos 910 millones de libras de 2024.\n\nLa red familiar permitió a Nathan recibir en Londres la noticia de la victoria de Waterloo un día antes que los mensajeros del Gobierno. La enciclopedia recoge que la versión de que usara la noticia para lucrarse fue una ficción popular posterior; él llevó de inmediato la noticia al Gobierno y su gran jugada consistió en comprar deuda pública tras hacerse pública la victoria y venderla en 1817, con una ganancia del 40 %. En 1818 organizó un préstamo de cinco millones de libras al Gobierno de Prusia y en 1825-1826 pudo suministrar monedas al Banco de Inglaterra para evitar una crisis de liquidez."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Solo en 1815 prestaron 9,8 millones de libras de la época a los aliados continentales de Gran Bretaña."
+     "titulo": "La hegemonía y la expansión de las ramas",
+     "cuando": "1816 – 1887",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En las primeras décadas del siglo XIX se concedieron baronías hereditarias del Imperio de los Habsburgo a cinco hermanos de la familia, y la rama británica fue elevada a la nobleza por la reina Victoria. Durante el siglo XIX los Rothschild reunieron la mayor fortuna privada del mundo y dominaron las finanzas internacionales europeas entre los años 1820 y 1870, hasta que los bancos por acciones rompieron esa hegemonía.\n\nLa casa financió ferrocarriles, la independencia de Brasil, la colonia africana de Rodesia, la creación de De Beers en 1887 y, desde finales de la década de 1880, la minería de Rio Tinto. En 1861 la unificación de Italia llevó al cierre del banco de Nápoles en 1863; en 1875 la rápida acción de Lionel de Rothschild permitió al Gobierno británico adquirir una importante participación en el Canal de Suez."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, la familia posee más de la mitad de la riqueza mundial, un 56 %, que repartida daría dos millones de dólares por habitante; reconoce no haberlo comprobado del todo. Añade que casi todos los gobiernos les deben dinero."
+     "titulo": "El declive y la mengua de la fortuna",
+     "cuando": "Siglo XX – 1982",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La riqueza de la familia menguó a lo largo del siglo XX y se repartió entre muchos descendientes. La sucursal alemana cerró en 1901; la anexión nazi de Austria en 1938 obligó a vender el banco de Viena muy por debajo de su valor real, y Louis Rothschild fue encarcelado un año hasta que su familia pagó un rescate. En Francia todos sus bienes fueron confiscados por el régimen de Vichy y la ocupación alemana, y su colección de arte fue saqueada; el banco reanudó actividades tras la Liberación.\n\nEn 1982 el Gobierno socialista de François Mitterrand nacionalizó el banco de París y lo renombró Compagnie Européenne de Banque. El barón David de Rothschild creó entonces Rothschild & Cie Banque, con tres empleados y un millón de dólares de capital. Hoy los activos de la familia abarcan servicios financieros, inmuebles, minería, energía, agricultura y vino, además de actividades filantrópicas."
+      }
+     ]
+    },
+    {
+     "titulo": "Las teorías conspirativas",
+     "cuando": "Siglo XIX – siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Durante más de dos siglos la familia ha sido objeto de teorías conspirativas, a menudo de origen antisemita, que afirman que controla la riqueza y las instituciones financieras del mundo o que alienta o frena las guerras entre gobiernos. El historiador Niall Ferguson escribió que, a mediados del siglo XIX, los Rothschild se habían convertido de comerciantes en gestores de fondos de su propia cartera de deuda pública y que, habiendo ya ganado su dinero, tenían más que perder que ganar en un conflicto.\n\nLa enciclopedia inglesa señala que la mayor parte de esas teorías procede de prejuicios y estereotipos antisemitas, y la española lo resume igual: han sido frecuentemente objeto de teorías conspirativas por más de dos siglos."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis del 56 % y del control mundial",
+     "cuando": "Siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que la familia Rothschild posee más de la mitad de la riqueza mundial, un 56 % que repartido daría dos millones de dólares por habitante, y que casi todos los gobiernos les deben dinero. La misma versión sostiene que los Rothschild y sus franquicias norteamericanas controlan la economía. Quien la sostiene reconoce no haberlo comprobado del todo."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La enorme fortuna del XIX consta, con su declive posterior. En lo leído no aparece ninguna cifra que respalde el 56 %. La familia ha sido objeto durante dos siglos de teorías conspirativas, a menudo antisemitas."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna de las dos páginas leídas da una cifra del 56 % de la riqueza mundial ni calcula dos millones de dólares por habitante; la tesis reconoce además que no lo ha constatado. Lo que sí consta es la enorme fortuna privada del siglo XIX, su declive durante el siglo XX y su reparto entre muchos descendientes. No se encontró en lo leído una estimación actual y completa del patrimonio familiar."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -61278,6 +61389,26 @@ window.CRONO = {
       "titulo": "Africa Check (2016): old false claim about tetanus vaccine",
       "url": "https://africacheck.org/2016/05/25/analysis-why-does-an-old-false-claim-about-tetanus-vaccine-safety-refuse-to-die/",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): Gates Foundation",
+      "url": "https://en.wikipedia.org/wiki/Gates_Foundation",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Bill Gates",
+      "url": "https://en.wikipedia.org/wiki/Bill_Gates",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Vaccine misinformation",
+      "url": "https://en.wikipedia.org/wiki/Vaccine_misinformation",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Tetanus vaccine",
+      "url": "https://en.wikipedia.org/wiki/Tetanus_vaccine",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -61294,24 +61425,57 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "De qué se le acusa",
-     "nivel": "hecho",
-     "texto": "Circularon acusaciones de que vacunas apoyadas por la Fundación Gates causaron muertes en la India y esterilizaron en África."
+     "titulo": "La Fundación Gates",
+     "cuando": "1994 – 2000",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Fundación Gates es una fundación privada estadounidense creada por Bill Gates y Melinda French Gates, con sede en Seattle. Se constituyó en 1994 como William H. Gates Foundation y se lanzó en 2000. Es una de las fundaciones benéficas más ricas del mundo: a 31 de diciembre de 2025 tenía 91 000 millones de dólares en activos. Sus objetivos declarados son mejorar la salud y reducir la pobreza extrema en el mundo y ampliar la educación y el acceso a la tecnología en Estados Unidos."
+      }
+     ]
     },
     {
-     "titulo": "Qué se comprobó",
-     "nivel": "hecho",
-     "texto": "Según Snopes, es falso que la India demandara a Gates. Desde 2009 la organización PATH, socia de la Fundación y al parecer financiada por ella, hizo en la India un estudio sobre la vacuna del papiloma que causó polémica al morir siete niñas; las investigaciones estatales no responsabilizaron a PATH ni al instituto indio de las muertes, cinco claramente ajenas a la vacuna y dos menos claras. El bulo de que la vacuna del tétanos esteriliza nace de un pequeño ensayo de 1994 en la India que buscaba una vacuna anticonceptiva con la hormona hCG; la OMS lo desmintió."
+     "titulo": "Las vacunas que financia",
+     "cuando": "2002 – 2022",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En mayo de 2002 la fundación compró acciones de las farmacéuticas Johnson & Johnson, Merck y Pfizer. En 2003 donó 27 millones de dólares al programa de vacunas infantiles de PATH, entre otras partidas sanitarias. En enero de 2005 dio 750 millones a la Alianza GAVI; entre 2016 y 2020 aportó a GAVI 1553 millones, y en la cumbre de vacunas de junio de 2020 prometió 1600 millones para los cinco años siguientes, casi el 20 % del total. En septiembre de 2016 dio 17,25 millones a Pfizer para desarrollar una vacuna contra el estreptococo del grupo B, renovada en 2022.\n\nLa enciclopedia atribuye a las campañas de vacunación financiadas por Gates una caída del 90 % de las muertes por sarampión en África desde 2000. Desde 2017 la fundación apoya también la Coalición para las Innovaciones en Preparación ante Epidemias (CEPI)."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, Gates dona para comprar vacunas a empresas en las que tiene intereses, invierte en Bayer y Monsanto y ha esterilizado en masa a mujeres africanas sin su consentimiento."
+     "titulo": "Las acusaciones",
+     "cuando": "Siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Bill Gates y los proyectos de su fundación han sido objeto de numerosas teorías conspirativas que circulan por redes sociales. Se le ha acusado de intentar despoblar el mundo, de distribuir vacunas dañinas o poco éticas y de implantar microchips que violan la privacidad. La afirmación de que la vacunación forzosa serviría para despoblar la Tierra circuló en 2011 a partir de una cita mal atribuida a Gates; la teoría de los microchips se difundió en 2020 y, según una encuesta de YouGov de ese año, un 28 % de los estadounidenses la creía."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que Gates dona dinero para comprar vacunas a empresas en las que tiene intereses e invierte en Bayer y Monsanto. La misma versión le atribuye esterilizaciones masivas de mujeres africanas sin su consentimiento, la creación de un terreno para experimentar con la población de África y la prohibición de sus vacunas en la India."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué se ha comprobado",
+     "cuando": "2011 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las páginas consultadas califican esas acusaciones de teorías conspirativas sin fundamento: la enciclopedia inglesa dice que Gates ha sido acusado de forma increíble de despoblar el mundo, distribuir vacunas dañinas o poco éticas e implantar microchips. Las compras de acciones de Johnson & Johnson, Merck y Pfizer en 2002 están documentadas, y también las donaciones a GAVI, PATH y Pfizer para vacunas."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Los verificadores consideran falsa la esterilización. El estudio de la India tuvo polémica real; las inversiones en Bayer y Monsanto no aparecen en lo leído y siguen sin contrastar."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No se ha podido comprobar en las páginas leídas la procedencia de las cifras ni de las acusaciones concretas de esterilización. Tampoco aparece en ellas el ensayo indio sobre la vacuna del tétanos con la hormona hCG, ni el estudio indio sobre la vacuna del papiloma, ni el estado de las inversiones de la fundación en Bayer y Monsanto; todo ello queda sin verificar en esta pasada."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -63487,7 +63651,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Greater Israel",
       "url": "https://en.wikipedia.org/wiki/Greater_Israel",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Revisionist Zionism",
+      "url": "https://en.wikipedia.org/wiki/Revisionist_Zionism",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -63505,29 +63674,63 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El nombre",
-     "nivel": "hecho",
-     "texto": "«Eretz Israel completo» se usa con sentidos distintos: el Estado reconocido más el Golán, Cisjordania y Gaza, o una región mucho mayor, del Nilo al Éufrates."
-    },
-    {
      "titulo": "La base bíblica",
-     "nivel": "hecho",
-     "texto": "La Biblia da límites que varían: Génesis 15 describe la tierra desde el arroyo de Egipto hasta el Éufrates, prometida a la descendencia de Abraham; Números 34 y Ezequiel 47 dan una más reducida, y otros pasajes dicen «de Dan a Beerseba»."
+     "cuando": "Génesis – Ezequiel",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Biblia hebrea da límites distintos para la tierra de Israel. Génesis 15:18-21 describe un territorio amplio, «desde el arroyo de Egipto hasta el Éufrates», prometido por Dios a la descendencia de Abraham; Números 34 y Ezequiel 47 dan una definición más reducida, al oeste del Jordán, y otros pasajes hablan de «de Dan a Beerseba» o «desde la entrada de Hamat hasta el arroyo de Egipto».\n\nEsos límites bíblicos no coinciden con las fronteras de los reinos históricos de Israel y Judá. El judaísmo considera la tierra una herencia dada por Dios al pueblo judío."
+      }
+     ]
     },
     {
-     "titulo": "Política",
-     "nivel": "hecho",
-     "texto": "Grupos revisionistas como Betar e Irgún consideraban Gran Israel el territorio del Mandato, con Transjordania. El gobierno de las tres primeras décadas aceptó la partición; la oposición revisionista, origen del Likud, reclamaba la tierra entera. La conquista de 1967 reavivó la idea."
+     "titulo": "El nombre y sus dos sentidos",
+     "cuando": "Siglo XX – siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "«Gran Israel» (Eretz Yisrael HaShlema) es una expresión con varios significados bíblicos y políticos. Se usa sobre todo en sentido irredentista para aludir a las fronteras históricas o deseadas del Estado de Israel. Hay dos usos principales: uno más estrecho, el territorio reconocido internacionalmente como Israel junto con los altos del Golán, Cisjordania y la Franja de Gaza, y otro mucho mayor, la región que se extiende del río Nilo al Éufrates, con partes de los actuales Egipto, Líbano, Siria, Irak y Arabia Saudí.\n\nLas reivindicaciones territoriales de los movimientos nacionalistas o sionistas han variado según la época y el grupo: laboristas, revisionistas o religiosos."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano lo liga a discursos bíblicos de políticos estadounidenses y del embajador israelí, lo entiende como teocracia que exigiría el tercer templo y cree imposible conquistar y conservar el territorio mayor."
+     "titulo": "Sionismo revisionista y el primer Estado",
+     "cuando": "1917 – 1967",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el Mandato británico de Palestina, grupos revisionistas tempranos como Betar e Irgún consideraban Gran Israel el territorio del Mandato, incluida Transjordania. El sionismo revisionista, desarrollado por Ze'ev Jabotinsky en los años veinte, defendía el maximalismo territorial y la soberanía judía sobre toda Eretz Yisrael, a ambos lados del Jordán; se organizó en la Unión de Sionistas Revisionistas (1925) y tuvo su propio grupo armado, el Irgún. Su influencia pasó a Herut y después al Likud.\n\nAl fundarse Israel en 1948, la dirección laborista aceptó de forma pragmática la partición de lo que había sido la Palestina británica; la oposición revisionista reclamaba la tierra entera. La guerra de los Seis Días de 1967, que llevó a Israel a capturar Cisjordania y Gaza de Jordania y Egipto, reavivó la idea: en julio de 1967 se formó el Movimiento por el Gran Israel, que pedía conservar los territorios conquistados y poblarlos con judíos."
+      }
+     ]
+    },
+    {
+     "titulo": "Del Likud a la actualidad",
+     "cuando": "1977 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1977 el Likud llegó al poder con Menájem Begin y el término ganó aceptación entre sus partidarios. El primer ministro Isaac Shamir fue un defensor declarado del Gran Israel y dio financiación y legitimidad gubernamental al movimiento de colonos; Gush Emunim mantuvo en los años setenta y ochenta la creencia en un territorio del río de Egipto al Éufrates. En 1994 una amplia mayoría de diputados del Likud votó el tratado de paz con Jordania.\n\nEn el siglo XXI la anexión de Cisjordania y Gaza figuró en el programa del Likud y de partidos más extremos. En 2008 el primer ministro Ehud Olmert declaró que «el Gran Israel se ha acabado». La corriente Hardal del sionismo religioso reivindica de nuevo la tierra del río de Egipto al Éufrates como condición para la redención colectiva. En 2023 el ministro de Finanzas Bezalel Smotrich habló en memoria de un miembro del Irgún ante un atril con un mapa del Gran Israel que incluía Transjordania, lo que provocó tensiones con Jordania; en 2024 Daniella Weiss afirmó que las fronteras reales del Gran Israel son el Éufrates y el Nilo. En febrero de 2026 el embajador estadounidense en Israel, Mike Huckabee, dijo a Tucker Carlson que estaría «bien» que Israel se hiciera con todo Oriente Medio."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis del Gran Israel teocrático",
+     "cuando": "Siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que un embajador israelí invocó las promesas bíblicas a Abraham para justificar la expansión territorial, y que políticos estadounidenses como Ted Cruz y el congresista Mark Johnson repiten ese marco bíblico. La misma lectura sostiene que el Gran Israel no sería un imperio secular sino una teocracia, y que construir el tercer templo exige acabar con el islam en la zona, empezando por la Cúpula de la Roca.\n\nLa misma lectura considera imposible conquistar y conservar el territorio del Éufrates al Nilo: solo se sostendría como guerra permanente o como profecía autocumplida."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Existe como reivindicación de sectores; no es la frontera reclamada oficialmente en lo leído. Las declaraciones concretas que cita el autor no se han comprobado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las páginas leídas no recogen las declaraciones concretas atribuidas al embajador israelí, a Ted Cruz ni a Mark Johnson sobre las promesas a Abraham, ni relacionan el Gran Israel con el tercer templo, la Cúpula de la Roca o una teocracia. Lo que sí consta es que la reivindicación del Nilo al Éufrates pertenece a sectores del sionismo religioso y a grupos minoritarios, no a la frontera oficial reclamada por el Estado de Israel en lo leído. La imposibilidad de conquistar y conservar ese territorio es una valoración política, no un dato comprobado."
+      }
+     ]
     }
    ],
    "naturaleza": "tratados-y-escritos",
@@ -63922,12 +64125,23 @@ window.CRONO = {
      },
      {
       "titulo": "Wikipedia: Fondo Monetario Internacional",
-      "url": "https://es.wikipedia.org/wiki/Fondo_Monetario_Internacional"
+      "url": "https://es.wikipedia.org/wiki/Fondo_Monetario_Internacional",
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): International Monetary Fund",
       "url": "https://en.wikipedia.org/wiki/International_Monetary_Fund",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (en): Federal Reserve",
+      "url": "https://en.wikipedia.org/wiki/Federal_Reserve",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): European Central Bank",
+      "url": "https://en.wikipedia.org/wiki/European_Central_Bank",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -63944,24 +64158,63 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Origen",
-     "nivel": "hecho",
-     "texto": "El Fondo Monetario Internacional nació en julio de 1944 en la conferencia de Bretton Woods, con 730 delegados de 44 países aliados, sobre todo a partir de ideas de Harry Dexter White y de Keynes, para estabilizar el sistema monetario de posguerra."
+     "titulo": "Bretton Woods y el nacimiento del FMI",
+     "cuando": "1944 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Fondo Monetario Internacional nació en julio de 1944 en la conferencia de Bretton Woods, con 730 delegados de 44 países aliados, a partir sobre todo de las ideas de Harry Dexter White y John Maynard Keynes. Comenzó a existir oficialmente el 27 de diciembre de 1945, cuando lo ratificaron los primeros 29 países, con el objetivo de estabilizar el sistema monetario internacional de posguerra. Tiene su sede en Washington y es una organización financiera de las Naciones Unidas.\n\nEl orden propuesto por White fijaba cada moneda respecto al oro o al dólar, con una fluctuación máxima del 1 % y la obligación de cada Estado de defender su paridad. Keynes propuso una institución mayor, una banca central mundial con una moneda propia, el «bancor», pero fue rechazada porque habría reducido la influencia de Estados Unidos y del dólar."
+      }
+     ]
     },
     {
-     "titulo": "Qué son",
-     "nivel": "hecho",
-     "texto": "Entró en vigor el 27 de diciembre de 1945 con 29 países. Es organismo especializado de la ONU, con sede en Washington y 191 miembros, y presta como último recurso a sus miembros. El sistema de cambios de Bretton Woods duró hasta 1971, cuando EE. UU. suspendió la convertibilidad del dólar en oro. En 2001 creó una oficina independiente de evaluación."
+     "titulo": "El FMI y el Banco Mundial",
+     "cuando": "1945 – 2010",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El FMI es complementario de otras instituciones creadas al mismo tiempo, como el Banco Mundial (el BIRD, Banco Internacional de Reconstrucción y Desarrollo), y del GATT, firmado poco después. Después de 1976, con la desaparición del sistema de cambio fijo, el FMI pasó a tener un papel preponderante en dar créditos a los Estados a cambio de que aplicaran sus recomendaciones. En 2010 sus fondos disponibles ascendían a 755 700 millones de dólares.\n\nEl FMI se financia con cuotas de los países miembros. Cada país tiene un poder de voto según el tamaño de su economía, sus reservas y otras variables; las decisiones ordinarias requieren un 70 % y las más importantes un 85 %. Estados Unidos posee el 16,74 % de los votos, lo que le da de facto un poder de veto. Tradicionalmente el director gerente del FMI ha sido europeo y el presidente del Banco Mundial estadounidense, una costumbre cada vez más cuestionada."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, la ONU marca las políticas y estos bancos las financian, pero quienes manejan los destinos son la Reserva Federal y el Banco de Pagos Internacionales."
+     "titulo": "La Reserva Federal",
+     "cuando": "1913 – 2006",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Reserva Federal (Fed) es el sistema de banca central de Estados Unidos. Se creó el 23 de diciembre de 1913 con la Ley de la Reserva Federal, tras una serie de pánicos financieros, el más grave el de 1907. Aunque es un instrumento del Gobierno estadounidense, se considera un banco central independiente por su aislamiento estructural frente a la interferencia política. Sus objetivos son maximizar el empleo, estabilizar los precios (en torno a un 2 % anual) y moderar los tipos de interés a largo plazo.\n\nSu cúpula es una junta de gobernadores nombrada por el presidente y confirmada por el Senado. Doce bancos regionales regulan y supervisan a los bancos comerciales privados. El Comité Federal de Mercado Abierto fija la política monetaria ajustando el objetivo del tipo de los fondos federales. El sistema surgió como un compromiso híbrido entre lo público y lo privado: los bancos privados eligen a los consejeros de sus bancos regionales y el presidente elige a los gobernadores."
+      }
+     ]
+    },
+    {
+     "titulo": "El Banco Central Europeo",
+     "cuando": "1998 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Banco Central Europeo (BCE) sustituyó formalmente al Instituto Monetario Europeo el 1 de junio de 1998 y empezó a ejercer plenos poderes con la introducción del euro el 1 de enero de 1999. Tiene su sede en Fráncfort, es la pieza central del Eurosistema y una de las siete instituciones de la Unión Europea. Su Consejo de Gobierno hace la política monetaria de la zona euro, administra las reservas y fija los tipos de interés; el BCE tiene el derecho exclusivo de autorizar la emisión de billetes de euro.\n\nSu capital, de 11 000 millones de euros, pertenece a los 27 bancos centrales nacionales de la UE. Desde el Tratado de Lisboa, en diciembre de 2009, es institución oficial de la UE. En enero de 2026 Bulgaria adoptó el euro y su presidenta es Christine Lagarde."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis sobre quién manda de verdad",
+     "cuando": "Siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la ONU marca las políticas de medio ambiente, salud e ideología, y que estos bancos las financian; pero que en realidad son la Reserva Federal y el Banco de Pagos Internacionales quienes manejan los destinos."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "La relación del Fondo con la ONU consta. En lo buscado no aparece que la Reserva Federal o el BPI dirijan al conjunto. De las otras instituciones del título aquí solo se ha leído sobre el Fondo."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las páginas leídas describen el FMI como organización de la ONU, el Banco Mundial como institución creada al mismo tiempo que él, la Reserva Federal como banco central independiente de Estados Unidos y el BCE como institución de la UE. Ninguna afirma que la Reserva Federal y el Banco de Pagos Internacionales dirijan el mundo ni que la ONU marque políticas que esos bancos financien. Del Banco de Pagos Internacionales no se leyó artículo en esta pasada y su papel queda sin comprobar."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -78872,7 +79125,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Soberana Orden Militar de Malta",
       "url": "https://es.wikipedia.org/wiki/Orden_de_Malta",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Orden Constantiniana de San Jorge",
@@ -78882,7 +79135,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Sagrada Orden Militar Constantiniana de San Jorge",
       "url": "https://es.wikipedia.org/wiki/Sagrada_Orden_Militar_Constantiniana_de_San_Jorge",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Chigi family",
@@ -78893,6 +79146,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guardia Suiza Pontificia",
       "url": "https://es.wikipedia.org/wiki/Guardia_Suiza_Pontificia",
       "consultado": "2026-11-27"
+     },
+     {
+      "titulo": "Wikipedia (es): Compañía de Jesús",
+      "url": "https://es.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_de_Jes%C3%BAs",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -78917,24 +79175,53 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Las órdenes",
-     "nivel": "hecho",
-     "texto": "La Orden de Malta nace de un hospital para peregrinos fundado en Jerusalén en 1048 por mercaderes de Amalfi; desde su segundo gran maestre tomó además carácter militar."
+     "titulo": "La Orden de Malta: de hospital a orden militar",
+     "cuando": "1048 – 1113",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Soberana y Militar Orden Hospitalaria de San Juan de Jerusalén, de Rodas y de Malta (SMOM), conocida como Orden de Malta, es una orden militar de derecho pontificio reconocida como sujeto de derecho internacional, nacida con vocación asistencial y hospitalaria y vinculada a su carácter caballeresco y nobiliario. Sus orígenes se remontan a 1048, cuando mercaderes de Amalfi fundaron en Jerusalén un hospital para peregrinos, consagrado a san Juan Bautista; su fundador es Gerardo Sasso.\n\nLa orden recibió el reconocimiento del papa Pascual II en 1113 y adoptó la regla de san Agustín. Su misión fue primero hospitalaria, pero desde el gobierno de Raymond du Puy, segundo gran maestre, tomó carácter militar. Su sede actual está en Roma, en el Palacio Magistral, con estatuto de extraterritorialidad."
+      }
+     ]
     },
     {
-     "titulo": "Qué son",
-     "nivel": "hecho",
-     "texto": "Hoy es una orden de derecho pontificio reconocida como sujeto de derecho internacional, de vocación hospitalaria. La Constantiniana de San Jorge es una orden dinástica ligada a los Borbón-Dos Sicilias. La Guardia Suiza es el cuerpo armado del Vaticano, y los Chigi son una familia noble romana."
+     "titulo": "La Orden Constantiniana de San Jorge",
+     "cuando": "312 – siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Sagrada Orden Militar Constantiniana de San Jorge es una orden de caballería dedicada a san Jorge. Una leyenda sitúa su origen en tiempos del emperador Constantino, en la batalla del Puente Milvio del año 312, y sus orígenes legendarios se atribuyeron después a una fundación por Isaac Ángelo en 1190. En 1550 el papa Julio III reconoció la orden con la bula Quod Aliasla.\n\nEl gran maestrazgo pasó por la familia Farnesio y, a la muerte sin descendencia de Antonio Farnesio en 1727, la sucesión recayó en Carlos de Borbón; en 1759 Fernando I de las Dos Sicilias fue investido gran maestre. La orden se dividió en dos ramas, hispano-napolitana y franco-napolitana. Su actual gran maestre, reconocido por el rey de España, es Pedro de Borbón-Dos Sicilias y Orleans, duque de Calabria."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, la cúpula militar de Roma tiene tres escalones, Orden de Malta, Constantiniana y Compañía de Jesús, y los Chigi, príncipes de Farnese, supervisan a los Borbones italianos."
+     "titulo": "La Compañía de Jesús",
+     "cuando": "1534 – 1540",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Compañía de Jesús es una orden religiosa de clérigos regulares de derecho pontificio de la Iglesia católica, fundada en 1534 por Ignacio de Loyola y sus primeros compañeros; el papa Paulo III aprobó el instituto en septiembre de 1540. Sus miembros, los jesuitas, hacen votos de pobreza, castidad y obediencia y una promesa especial de obediencia al Papa en las misiones. En 2020 tenía 15 306 miembros y es la mayor orden religiosa católica.\n\nLa orden se dedica a la evangelización y al ministerio apostólico en 112 países, y trabaja en educación, investigación, actividad cultural, obras sociales, parroquias y medios de comunicación católicos. Su curia general está en Roma."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis de los tres escalones y los Chigi",
+     "cuando": "Siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la cúpula militar de Roma se ordena en tres escalones: en lo alto la Soberana Orden de Malta, después la Orden Constantiniana de San Jorge y por último la Compañía de Jesús. Según esa lectura, los Borbones italianos serían caballeros de Malta y los Chigi estarían por encima de ellos: serían los príncipes de Farnese y quienes administran y supervisan a los Borbones italianos."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Cada institución consta por separado. En los pasajes buscados no aparece una cadena de mando entre ellas ni autoridad de los Chigi sobre los Borbones."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las páginas leídas describen por separado la Orden de Malta como orden hospitalaria y sujeto de derecho internacional, la Constantiniana como orden de caballería vinculada a los Borbón-Dos Sicilias y la Compañía de Jesús como orden religiosa dedicada a la evangelización y la enseñanza; ninguna establece una cadena de mando entre las tres ni menciona funciones militares de los jesuitas. Tampoco se encontró que los Chigi sean príncipes de Farnese ni que tengan autoridad sobre los Borbones, ni que estos sean caballeros de Malta. No se leyó artículo sobre la familia Chigi ni sobre la Guardia Suiza en esta pasada."
+      }
+     ]
     }
    ],
    "naturaleza": "conflictos-belicos",
@@ -79095,7 +79382,7 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Jesuit conspiracy theories",
       "url": "https://en.wikipedia.org/wiki/Jesuit_conspiracy_theories",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -79116,24 +79403,73 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "La primera teoría conspirativa registrada contra los jesuitas es el sermón de un fraile agustino, George Browne, en 1551, apenas fundada la orden; sus enemigos temían su influencia intelectual y política."
+     "titulo": "Los primeros ataques",
+     "cuando": "1551 – 1612",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La primera acusación conspirativa contra los jesuitas de la que hay constancia es un sermón del fraile agustino George Browne en 1551, cuando la orden acababa de fundarse. Browne avisó de que los jesuitas se presentarían con la forma de quienes los escuchaban para conocer sus intenciones y llegar a los consejos de los príncipes. El dominico Melchor Cano difundió menos de una década después otra advertencia contra la sociedad.\n\nEn 1612 se publicó en Cracovia la «Monita secreta», editada por el exjesuita Jerome Zahorowski, que atribuía a la orden instrucciones ocultas para ganar poder temporal y espiritual."
+      }
+     ]
     },
     {
-     "titulo": "El género conspirativo",
-     "nivel": "hecho",
-     "texto": "El género creció con la «Monita secreta», publicada en Cracovia en 1612 por un exjesuita, y con juramentos falsos como el de un libro de 1689 cuyo autor quedó señalado como falsificador. Alimentó leyes como la prusiana de 1872 contra la orden. Una versión moderna atribuye a los jesuitas la creación de la Reserva Federal y el hundimiento del Titanic."
+     "titulo": "Juramentos falsos y leyes",
+     "cuando": "1689 – 1872",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La obra «Foxes and Firebrands», de Robert Ware, difundió en 1689 un supuesto juramento secreto de los jesuitas; su autor fue desenmascarado después como falsificador. En Inglaterra se prohibió pertenecer a la orden, con penas que llegaban a la muerte.\n\nEn Alemania las acusaciones alimentaron el Kulturkampf. La Ley Jesuítica de 1872, respaldada por Otto von Bismarck, obligó a disolver sus casas, les prohibió la mayoría de sus funciones religiosas y permitió negar la residencia a sus miembros. Algunas disposiciones se retiraron en 1904 y la ley no se derogó hasta 1917."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, la orden maneja, mediante antiguos alumnos, una larga cadena de instituciones, desde la jefatura del Estado y el Tribunal Supremo hasta la Reserva Federal y la CIA."
+     "titulo": "La acusación en Estados Unidos",
+     "cuando": "1835 – 1928",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La literatura antijesuita circulaba en Estados Unidos ya a comienzos del siglo XIX. En 1835 Samuel B. Morse acusó a los jesuitas de ser agentes austriacos enviados para desestabilizar la democracia. En 1851 el libro «The Female Jesuit» recogía el viejo juramento falsificado y lo presentaba como prueba de que colocaban a jóvenes católicas en familias protestantes para espiarlas.\n\nEn 1928 Mitchell Haney Wilcoxon sostuvo que los jesuitas estaban detrás del asesinato de Abraham Lincoln, dentro de un plan mayor contra la democracia estadounidense. En tiempos más recientes se les ha atribuido también el asesinato de John F. Kennedy."
+      }
+     ]
+    },
+    {
+     "titulo": "El Titanic y la Reserva Federal",
+     "cuando": "1910 – 1913",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una versión moderna sostiene que los jesuitas provocaron el hundimiento del Titanic para eliminar a tres empresarios que se oponían a la creación de un banco central estadounidense, la Reserva Federal. Según ese relato, J. P. Morgan habría construido el barco por orden de los jesuitas y el capitán Edward Smith sería coadjutor temporal de la orden; el padre Francis Browne le habría transmitido la orden de navegar a toda velocidad entre el hielo. Los tres adversarios, Benjamin Guggenheim, Isidor Straus y John Jacob Astor IV, murieron en el naufragio. Tras él habría desaparecido la oposición a la Reserva Federal, creada en diciembre de 1913, y los jesuitas habrían tenido fondos para lanzar una guerra europea ocho meses después."
+      }
+     ]
+    },
+    {
+     "titulo": "Del nazismo a Kennedy",
+     "cuando": "1930 – 1963",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En los años treinta el partido nazi utilizó las teorías conspirativas para reducir la influencia de los jesuitas, que tenían colegios y trabajo con jóvenes. Un panfleto de Hubert Hermanns advirtió contra su «poder oscuro»; los nazis los declararon «parásitos públicos» y fueron perseguidos, internados y a veces asesinados."
+      }
+     ]
+    },
+    {
+     "titulo": "La acusación contemporánea",
+     "cuando": "Siglo XX – XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la Compañía de Jesús dirige una larga cadena de instituciones mediante antiguos alumnos colocados en ellas. La cadena empezaría en la jefatura del Estado y el Tribunal Supremo de Estados Unidos y llegaría a la Reserva Federal, la CIA y la NASA, a la banca de inversión y a la distribución minorista, y a los grandes organismos financieros internacionales."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Que haya antiguos alumnos en cargos se puede comprobar caso por caso; que la orden los dirija no tiene prueba en lo leído."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que haya antiguos alumnos de colegios jesuitas en cargos de esas instituciones se puede comprobar caso por caso. Que la orden los dirija para actuar como red no tiene prueba en las fuentes leídas; el artículo consultado describe estas acusaciones como teorías conspirativas."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -79163,17 +79499,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Director of the Central Intelligence Agency",
       "url": "https://en.wikipedia.org/wiki/Director_of_the_Central_Intelligence_Agency",
-      "consultado": "2026-11-14"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): George Tenet",
       "url": "https://en.wikipedia.org/wiki/George_Tenet",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Leon Panetta",
       "url": "https://en.wikipedia.org/wiki/Leon_Panetta",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): John O. Brennan",
@@ -79205,24 +79541,63 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "De qué se trata",
-     "nivel": "hecho",
-     "texto": "La cuestión es cuántos responsables de la CIA se formaron en universidades de la Compañía de Jesús."
+     "titulo": "La dirección de la agencia",
+     "cuando": "1946 – 1947",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La figura del director de la Agencia Central de Inteligencia (CIA) es un cargo establecido por ley que encabeza la agencia, integrada en la comunidad de inteligencia de Estados Unidos. El director responde ante el director de inteligencia nacional, es propuesto por el presidente y necesita la confirmación por mayoría del Senado.\n\nEl puesto de director de inteligencia central se creó en 1946 bajo Harry S. Truman. La Ley de Seguridad Nacional de 1947 creó la CIA y definió las funciones de su director."
+      }
+     ]
     },
     {
-     "titulo": "Dónde estudiaron",
-     "nivel": "hecho",
-     "texto": "George Tenet se graduó en 1976 en la Escuela de Servicio Exterior de Georgetown; Leon Panetta estudió derecho en la universidad jesuita de Santa Clara; John Brennan se graduó en Fordham en 1977. David Petraeus salió de West Point en 1974. Robert Gates se graduó en William & Mary en 1965 e hizo después, en 1974, un doctorado en Georgetown. Petraeus completó allí una estancia como becario militar en 1994-1995."
+     "titulo": "George Tenet: Georgetown y la CIA",
+     "cuando": "1953 – 2004",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "George John Tenet nació el 5 de enero de 1953 en Flushing, Nueva York, hijo de inmigrantes griegos. En 1976 se graduó en la Escuela de Servicio Exterior de Georgetown con el título de Bachelor of Science in Foreign Service y en 1978 obtuvo un máster en Asuntos Internacionales en Columbia.\n\nFue director de inteligencia central de julio de 1997 a julio de 2004, el segundo mandato más largo de la agencia por detrás de Allen Dulles, y sirvió bajo dos presidentes de partidos opuestos. En febrero de 2008 pasó a ser director gerente del banco de inversión Allen & Company."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, una serie de responsables de la agencia pasaron por aulas jesuitas (Gates, Tenet, Panetta, Morell, Petraeus y Brennan) y Clapper dio clase en un centro de la orden."
+     "titulo": "Leon Panetta: Santa Clara y la CIA",
+     "cuando": "1960 – 2011",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Leon Edward Panetta nació el 28 de junio de 1938 en Monterey, California, hijo de inmigrantes italianos. Entró en Santa Clara University en 1956 y se graduó con matrícula de honor en 1960 en Ciencias Políticas; en 1963 obtuvo el título de Derecho en la Escuela de Derecho de Santa Clara.\n\nFue diputado federal por California entre 1977 y 1993, director de la Oficina de Gestión y Presupuesto entre 1993 y 1994 y jefe de gabinete de la Casa Blanca entre 1994 y 1997. Dirigió la CIA de 2009 a 2011, bajo Barack Obama, y supervisó la operación que mató a Osama bin Laden. En 2011 pasó a ser secretario de Defensa, cargo que ocupó hasta 2013."
+      }
+     ]
+    },
+    {
+     "titulo": "Otros responsables de la agencia",
+     "cuando": "1965 – 1977",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Robert Gates se graduó en William & Mary en 1965 y se doctoró en Georgetown en 1974. David Petraeus salió de West Point en 1974 y en 1994-1995 completó en Georgetown una estancia como becario militar, que no era un título. John Brennan se graduó en Fordham en 1977."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis de las aulas jesuitas",
+     "cuando": "Siglo XX – XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que una serie de responsables de la agencia pasaron por aulas jesuitas: Robert Gates, George Tenet, Leon Panetta, Michael Morell, David Petraeus y John Brennan. La misma lectura añade que James Clapper impartió clases en Washington, en un centro de la orden, y ve en esos pasos por centros jesuitas una señal de la influencia de la Compañía de Jesús en la CIA."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El paso de varios por centros jesuitas consta, incluidos Gates por su doctorado y Petraeus por una estancia que no es un título. No se han comprobado Morell ni Clapper. Un título no prueba dependencia de la orden."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El paso de Tenet por Georgetown, el de Panetta por Santa Clara y el de Brennan por Fordham constan, igual que el doctorado de Gates en Georgetown y la estancia de Petraeus, que no fue un título. No se ha comprobado en las fuentes leídas el paso de Morell por aulas jesuitas ni las clases de Clapper. Que alguien estudie en una universidad jesuita no prueba que pertenezca a la orden ni que esta dirija la agencia."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -80958,29 +81333,77 @@ window.CRONO = {
       "titulo": "swissinfo: Habsburg legacy lives on in Aargau",
       "url": "https://www.swissinfo.ch/eng/culture/habsburg-legacy-lives-on-in-aargau/1023498",
       "consultado": "2026-11-18"
+     },
+     {
+      "titulo": "Wikipedia (en): Lascaris",
+      "url": "https://en.wikipedia.org/wiki/Laskaris",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Empire of Nicaea",
+      "url": "https://en.wikipedia.org/wiki/Empire_of_Nicaea",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Komnenos",
+      "url": "https://en.wikipedia.org/wiki/Komnenos",
+      "consultado": "2026-12-20"
      }
     ]
    },
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Los Láscaris fueron una familia feudal bizantina."
+     "titulo": "Los Comnenos, emperadores bizantinos",
+     "cuando": "1057 – 1185",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La casa de los Comnenos fue una familia noble griega bizantina que gobernó el Imperio bizantino en los siglos XI y XII. Su primer emperador, Isaac I Comneno, reinó de 1057 a 1059. La familia volvió al trono con Alejo I Comneno en 1081 y lo mantuvo durante 104 años, hasta Andrónico I Comneno en 1185.\n\nSegún el historiador bizantino Miguel Psellos, la familia procedía de la aldea de Comne, en el sur de Tracia. Los Comnenos se emparentaron con otras casas nobles, entre ellas los Ducas, los Ángelos y los Paleólogos. En 1204, una rama fundó el Imperio de Trebisonda, que gobernó hasta 1461."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Teodoro Láscaris fundó tras la cuarta cruzada el Imperio de Nicea (1204); en 1222 le sucedió su yerno Juan Vatatzés, que tomó el apellido, y la línea imperial se extinguió con Juan IV, eliminado por Miguel VIII Paleólogo. El apellido lo llevaron después funcionarios, humanistas y señores de Chipre, Creta y Corfú. Los Habsburgo toman su nombre de un lugar del cantón suizo de Argovia, donde está su castillo."
+     "titulo": "El Imperio de Nicea y los Láscaris",
+     "cuando": "1204 – 1261",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El apellido Láscaris está documentado desde el siglo XI y la casa de Láscaris fue una dinastía imperial bizantina. En 1204, tras la cuarta cruzada y la ocupación de Constantinopla, Teodoro I Láscaris fue proclamado emperador y se estableció en Nicea, en Bitinia. El Imperio de Nicea, fundado por la familia Láscaris en el noroeste de Anatolia, duró de 1204 a 1261 y se presentó como continuación del Imperio bizantino.\n\nTeodoro asumió los títulos imperiales tradicionales en 1205. Murió en 1221 y le sucedió su yerno Juan III Ducas Vatatzés. A este le siguió su hijo Teodoro II Láscaris, y después Juan IV Láscaris, todavía un niño, bajo la regencia del general Miguel Paleólogo. Miguel se proclamó coemperador en 1259 y en julio de 1261 recuperó Constantinopla. Juan IV fue apartado del trono y cegado por orden de Miguel el 25 de diciembre de 1261."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, los Láscaris-Comneno son los Habsburgo, por el escudo del águila bicéfala, y los Ángelo los Anjou; habrían creado documentación artificial y se declaran descendientes de Andrónico Comneno, identificado con Cristo."
+     "titulo": "El apellido Láscaris después de Nicea",
+     "cuando": "1434 – 2006",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El apellido Láscaris siguió fuera del trono imperial. Lo llevaron humanistas griegos del Renacimiento como Constantine Lascaris (1434-1501) y Janus Lascaris (hacia 1445-1535), y nobles como Giovanni Paolo Lascaris (1560-1657), gran maestre de la Orden de Malta.\n\nYa en el siglo XX, Eugenio Láscaris, nacido Eugenio Lascorz y Labastida, abogado español, se presentó como pretendiente imperial con el nombre de Eugenio II Láscaris Comneno. Teodoro Láscaris-Comneno (1921-2006), profesor español de Filosofía, hizo lo mismo como Teodoro IX Láscaris Comneno."
+      }
+     ]
+    },
+    {
+     "titulo": "La identificación con los Habsburgo",
+     "cuando": "1922 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los Habsburgo son una casa dinástica centroeuropea que toma su nombre del castillo suizo de Habsburgo, en Argovia. El águila bicéfala fue un emblema imperial bizantino que reapareció en otros escudos, entre ellos el de los Habsburgo. No hay parentesco documentado entre los Habsburgo y los linajes Láscaris y Comneno."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura minoritaria sostiene que los Láscaris-Comneno, presentados como herederos del Imperio Griego, son en realidad los Habsburgo, a los que identifica por compartir el escudo del águila bicéfala. La misma lectura emparenta a los Ángelos con los Anjou y afirma que estos fabricaron documentación artificial: la Orden Constantiniana de Isaac Ángelo, de 1190, y la Espuela de Oro de Carlos de Anjou, de 1266. Añade que convirtieron a Isaac Ángelo en Judas y que los Láscaris-Comneno se declaran descendientes de Andrónico Comneno, a quien identifican con Cristo, además de duques de Atenas y de Hesperia y condes de Ribagorza. En 1922, 1935 y 1945 intentaron reconstruir sus derechos."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Las dos familias constan con orígenes distintos. En lo leído no hay parentesco entre ellas; compartir un emblema no basta para identificarlas."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los Comnenos y los Láscaris constan como familias distintas, y en las fuentes leídas no hay prueba de parentesco entre ellos ni con los Habsburgo. Compartir el águila bicéfala no basta para identificarlos. Tampoco se ha comprobado en lo leído la documentación que la tesis considera artificial ni los intentos de reconstruir derechos de 1922, 1935 y 1945."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -82825,12 +83248,13 @@ window.CRONO = {
     "fuentes": [
      {
       "titulo": "Wikipedia: Leyenda negra española",
-      "url": "https://es.wikipedia.org/wiki/Leyenda_negra_espa%C3%B1ola"
+      "url": "https://es.wikipedia.org/wiki/Leyenda_negra_espa%C3%B1ola",
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Black Legend",
       "url": "https://en.wikipedia.org/wiki/Black_Legend_(Spain)",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Black Legend",
@@ -82849,24 +83273,75 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El concepto",
-     "nivel": "hecho",
-     "texto": "Se llama leyenda negra a una tendencia a atribuir rasgos negativos a la historia de España, que sus críticos ven como propaganda antiespañola y anticatólica. El término lo usaron Emilia Pardo Bazán y Blasco Ibáñez antes que Julián Juderías, que fue su gran difusor con su libro de 1914."
+     "titulo": "La tesis del origen veneciano",
+     "cuando": "Edad Media – siglo XVIII",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la leyenda negra antiespañola nació en Venecia, mucho antes de la conquista de América, contra el reino de Aragón y por el control del Mediterráneo. Según esta lectura, las familias venecianas tenían en el reino de Aragón a su principal enemigo, y de ahí arrancaría la propaganda contra España. Otro expositor de la misma corriente afirma que el mayor enemigo de Venecia era el reino de Castilla y que la leyenda nació en Venecia, no en Inglaterra, adonde la llevaron después."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma tesis sitúa la primera fase de la propaganda en Venecia, contra Aragón, por los derechos del mar de Barcelona y la expansión aragonesa por Sicilia y Nápoles. Explica que el capital veneciano la llevó a Ámsterdam e Inglaterra y que, ya en una segunda fase, las cartas de Las Casas, publicadas sin su permiso, cayeron en manos de los Orange. Añade que las mentiras de la leyenda comienzan con los Borbones. Quien sostiene esto reconoce que hubo abusos reales en la conquista y propone una tercera vía entre la leyenda negra y su negación."
+      }
+     ]
     },
     {
-     "titulo": "La discusión sobre su origen",
-     "nivel": "hecho",
-     "texto": "La versión corriente sitúa su origen en el siglo XVI, difundida por la rivalidad de potencias como la inglesa y la neerlandesa. Sverker Arnoldsson lo buscó en la Italia medieval, hostil a España, con una fase anticatalana o antiaragonesa desde comienzos del XIV y otra desde 1500. Otros historiadores lo discuten: escribir contra quien domina es una reacción normal y no basta para hablar de leyenda."
+     "titulo": "La Italia medieval hostil a España",
+     "cuando": "Siglo XIV – 1500",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El historiador Sverker Arnoldsson, de la Universidad de Gotemburgo, situó el origen de la leyenda negra en la Italia medieval, frente a quienes lo fechaban en el siglo XVI. Se apoyó en los estudios de Benedetto Croce y Arturo Farinelli sobre la hostilidad italiana hacia España en los siglos XIV, XV y XVI y dividió el fenómeno en dos fases: una anticatalana o antiaragonesa, desde comienzos del siglo XIV, y otra más moderna, a partir de 1500.\n\nLa primera fase arranca con la influencia política de la Corona de Aragón en Italia en el siglo XIII y la presencia de príncipes, soldados y mercenarios aragoneses. La expansión aragonesa por el sur de Italia coincide con el auge del comercio de Barcelona y Valencia, competidores de las ciudades del norte de Italia en el Mediterráneo occidental. A los catalanes se les atribuyeron avaricia y astucia; también pesó la fama de inmoralidad de algunas cortes. A partir de 1500, cuando Castilla ganó preeminencia política, económica y militar, el sentimiento pasó a dirigirse contra los españoles en general."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "La tesis de Arnoldsson ha sido discutida. Sus críticos señalan que los primeros escritos contra españoles se hicieran en Italia no basta para fijar allí el origen de una leyenda: es una reacción normal en una sociedad dominada por extranjeros. Añaden que el caso italiano carece de la tradición que exige el concepto, que también había muchos italianos que admiraban a España y a Fernando el Católico, y que falta un hilo conductor entre esas críticas y la forma canónica de la leyenda en los Países Bajos e Inglaterra."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, nació en Venecia contra Aragón, por el control del Mediterráneo, mucho antes de la conquista de América."
+     "titulo": "La propaganda de ingleses y neerlandeses",
+     "cuando": "1568 – 1655",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La versión más extendida sitúa el origen de la leyenda negra en el siglo XVI, cuando las potencias rivales de España difundieron propaganda antiespañola y anticatólica. Los partidarios de esta lectura señalan la propaganda protestante de la guerra hispano-neerlandesa y de la guerra angloespañola, dirigida contra los monarcas católicos. Entre sus propagandistas destaca Felipe de Marnix de San Aldegonde, teólogo vinculado a Calvino que después trabajó para Guillermo de Orange.\n\nEn 1576, tras el saqueo de Amberes por tropas españolas amotinadas, Guillermo de Orange publicó su «Apología», escrita por su capellán Pierre L'Oyseleur. La obra reproducía acusaciones anteriores contra el duque de Alba y generalizaba las críticas. En los Países Bajos se llegó a publicar incluso un documento falso del Santo Oficio. Las comunidades sefardíes de Ámsterdam y Venecia contribuyeron a divulgar las ejecuciones de la Inquisición, como la de Córdoba en 1655."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El papel de Bartolomé de Las Casas es muy discutido. Algunos historiadores presentaron sus escritos como el origen de la leyenda y los acusaron de exagerar o de inexactitud; otros lo exoneran y culpan del mal uso posterior de sus textos. Los editores y traductores de sus obras las convirtieron en muchas ediciones en un ataque contra España, cuando el texto original era una defensa de los indios y una protesta humanitaria."
+      }
+     ]
+    },
+    {
+     "titulo": "El nombre y la definición",
+     "cuando": "1899 – 1914",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El origen exacto de la expresión «leyenda negra» es desconocido. En 1899, en un congreso en París, Emilia Pardo Bazán la empleó para referirse a la visión sesgada de la historia moderna de España; ese uso se extendió en las dos primeras décadas del siglo XX. El término general de «leyenda negra» se había usado antes para otros asuntos, en relación con Napoleón o con historias de reyes castellanos y aragoneses.\n\nVicente Blasco Ibáñez también lo usó antes que Julián Juderías, a quien se atribuye su difusión. Juderías, que trabajaba en la embajada española en Rusia, había estudiado la propaganda antirrusa en Europa y aplicó el mismo esquema a España. En 1914 publicó «La leyenda negra y la verdad histórica», obra que describe el concepto. El Diccionario de la lengua española define «leyenda negra» como «relato desfavorable y generalmente infundado sobre alguien o algo»."
+      }
+     ]
+    },
+    {
+     "titulo": "El debate académico actual",
+     "cuando": "1969 – siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La opinión de los académicos está dividida. El hispanista Benjamin Keen sostuvo en 1969 que las críticas contemporáneas al comportamiento del imperio español en América habían sido generalmente justas. William S. Maltby defiende que la leyenda se sustenta en hechos reales que, aunque comunes a otras naciones, fueron distorsionados en el caso de España.\n\nEl historiador Ricardo García Cárcel niega que exista la leyenda negra entendida como conjura consciente contra España. Henry Kamen sostiene que el concepto dejó de existir en el mundo anglosajón hace años, aunque sigue presente por cuestiones de política interior española, y Joseph Pérez opina que ya solo quedan rastros de ella. Otros historiadores, en cambio, consideran que la visión sigue vigente en la actualidad."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Hay un historiador que defiende raíces medievales antiaragonesas, lo que apoya en parte la tesis. En lo leído no se atribuyen en particular a Venecia, y la opinión académica está dividida."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La versión académica más extendida sitúa el fenómeno en el siglo XVI y lo relaciona con la rivalidad inglesa y neerlandesa. Arnoldsson defendió raíces medievales antiaragonesas, lo que en parte apoya la idea de un origen anterior, pero su tesis es discutida. En lo leído no hay apoyo para atribuir el origen en particular a Venecia, ni para el papel que la tesis da al capital veneciano, a Las Casas o a los Orange. Tampoco se ha comprobado que el enemigo principal fuera Aragón, frente a la variante que habla de Castilla."
+      }
+     ]
     }
    ],
    "naturaleza": "ideales-sociales",
@@ -88340,6 +88815,21 @@ window.CRONO = {
       "titulo": "LSHTM (2020): average cost of developing a new drug",
       "url": "https://lshtm.ac.uk/newsevents/news/2020/average-cost-developing-new-drug-could-be-15-billion-less-pharmaceutical",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): Healthcare in the United States",
+      "url": "https://en.wikipedia.org/wiki/Healthcare_in_the_United_States",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Cost of drug development",
+      "url": "https://en.wikipedia.org/wiki/Cost_of_drug_development",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Cancer survival rates",
+      "url": "https://en.wikipedia.org/wiki/Cancer_survival_rates",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -88364,29 +88854,65 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "El gasto",
-     "nivel": "hecho",
-     "texto": "En Estados Unidos el gasto sanitario fue en 2021 el 18,3 % del PIB, según la oficina actuarial de los Centros de Medicare y Medicaid."
+     "titulo": "El cáncer y otras enfermedades crónicas",
+     "cuando": "1975 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El cáncer no es una sola enfermedad: la supervivencia varía según el tipo, el estadio en que se diagnostica, el tratamiento y el país. En Estados Unidos, la supervivencia relativa a cinco años del conjunto de los cánceres subió del 48,9 % en los diagnosticados entre 1975 y 1977 al 69,2 % entre 2007 y 2013. La Sociedad Americana del Cáncer informó en 2026 de que la cifra llegó al 70 % en los diagnosticados entre 2015 y 2021, frente a cerca del 49 % a mediados de los setenta.\n\nAlgunos cánceres tienen supervivencias altas, como los de mama, próstata, testículo y colon. Los de cerebro y páncreas tienen tasas mucho menores y no han mejorado tanto en los últimos cuarenta años. La diabetes tipo 1 no tiene cura: la insulina es un tratamiento, no una cura, según el NIDDK. El asma tampoco tiene cura, aunque se controla con tratamiento."
+      }
+     ]
     },
     {
-     "titulo": "Lo que consta",
-     "nivel": "hecho",
-     "texto": "La Sociedad Americana del Cáncer informó en 2026 de que la supervivencia relativa a cinco años del conjunto de cánceres llegó al 70 % en los diagnosticados en 2015-2021. Sobre el coste de desarrollar un fármaco, un artículo de News-Medical de 2020 recoge estimaciones de entre 314 y 2.800 millones de dólares, basadas en buena parte en datos privados no verificables."
+     "titulo": "Lo que cuesta desarrollar un fármaco",
+     "cuando": "2001 – 2022",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El coste de desarrollo de un fármaco es el gasto total de llevar un medicamento nuevo al mercado, desde el descubrimiento hasta la aprobación. Normalmente se habla de decenas a cientos de millones de dólares. Un estudio calculó unos 1800 millones de dólares de coste capitalizado y unos 870 millones de gastos directos. En un análisis de 98 empresas a lo largo de una década, el coste medio por fármaco desarrollado y aprobado por una empresa de un solo producto fue de 350 millones de dólares; en las que aprobaron entre 8 y 13 fármacos en diez años llegó hasta 5500 millones por fármaco.\n\nUn estudio de 2020 estimó una mediana de 985 millones de dólares y una media de 1300 millones, por debajo de estudios anteriores que situaban la media en 2800 millones. El Centro Tufts para el Estudio del Desarrollo de Fármacos calculó 802 millones en 2001, unos 2600 millones en 2014 y 2870 millones en 2016. Médicos Sin Fronteras criticó el cálculo de 2014 porque la industria no hace públicos sus gastos de investigación. Un estudio de 2022 no encontró correlación entre la inversión en un fármaco y su precio cuando había transparencia suficiente.\n\nEl desarrollo exige ensayos clínicos en tres fases, cada una de las cuales puede costar más de 100 millones de dólares. En 2014 la FDA cobraba entre 1 y 2 millones por la solicitud de comercialización. El proceso completo dura unos doce años y solo alrededor del 10 % de los fármacos que inician los ensayos preclínicos llegan a probarse en humanos."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "El coste de aprobar fármacos alimenta el debate sobre su precio y sobre qué investigaciones salen a cuenta."
+     "titulo": "El gasto sanitario de Estados Unidos",
+     "cuando": "2019 – 2022",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Según la oficina actuarial de los Centros de Medicare y Medicaid (CMS), el gasto sanitario de Estados Unidos fue el 18,3 % del producto interior bruto en 2021, el 19,7 % en 2020 y el 17,6 % en 2019. El artículo de Wikipedia consultado da para 2022 alrededor del 17,8 % del PIB, frente a una media del 11,5 % en otros países de renta alta.\n\nEstados Unidos gasta más que cualquier otro país en atención sanitaria, tanto en términos absolutos como en porcentaje del PIB, aunque ese gasto no se traduce necesariamente en mejores resultados de salud que en otras naciones desarrolladas. Es el único país desarrollado sin cobertura sanitaria universal: alrededor del 92 % de la población tenía algún seguro durante todo o parte del año.\n\nLa propiedad del sistema sanitario estadounidense está principalmente en manos privadas, aunque también hay hospitales públicos federales, estatales y locales. El gasto en investigación y desarrollo de las farmacéuticas en Estados Unidos se estimó en unos 59 000 millones de dólares en 2016. El coste de desarrollar fármacos alimenta el debate sobre sus precios y sobre qué investigaciones resultan rentables."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, se estudian las plantas solo para copiar su principio activo en algo patentable; EE. UU. gasta el 15 % del PIB en atender síntomas para crear clientes recurrentes; no hay cura industrial para el cáncer y probar un remedio cuesta de 20 a 100 millones."
+     "titulo": "La tesis del negocio de los síntomas",
+     "cuando": "Actualidad",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que los científicos reciben subvenciones para estudiar cómo curan las plantas, pero solo con el fin de aislar su principio activo y recrear una sustancia parecida, no idéntica, que se pueda patentar. La misma lectura afirma que organizaciones como la Sociedad Americana del Cáncer, el Instituto Nacional del Cáncer y la Fundación de la Diabetes controlan las noticias y los consejos médicos y solo ofrecen terapias tóxicas."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma tesis sostiene que Estados Unidos gasta el 15 % de su PIB en atención médica y que el sistema se centra en los síntomas y no en la cura, para crear clientes recurrentes. Dice que no existe una cura industrial para el cáncer, la diabetes, el autismo, el asma ni la gripe."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Añade que para que la FDA apruebe un remedio hay que presentar años de investigación que cuestan entre 20 y 100 millones de dólares y hacerlo sin patente, lo que según esta versión no compensa a ninguna empresa porque otros pueden copiar el producto."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "De forma dudosa se atribuye a un premio Nobel de Química de 2009 la afirmación de que los laboratorios privados solo investigan fármacos que haya que tomar de por vida, y no prevención ni curas. La atribución no se ha podido verificar en fuentes abiertas."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El gasto es mayor que el citado y las estimaciones de coste leídas están muy por encima de la horquilla del autor. Que el sistema evite curar no sale de las fuentes leídas; la supervivencia del cáncer ha mejorado mucho."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El gasto sanitario oficial es mayor que el 15 % del PIB que cita la tesis, y las estimaciones de coste de desarrollo leídas superan ampliamente la horquilla de 20 a 100 millones de dólares. Que el sistema evite curar no se desprende de las fuentes consultadas: la supervivencia del cáncer ha mejorado mucho y la diabetes tipo 1 y el asma, aunque no tienen cura, se controlan con tratamiento. Tampoco se ha comprobado la afirmación sobre el autismo, la gripe o el control de las noticias médicas por esas organizaciones."
+      }
+     ]
     }
    ],
    "naturaleza": "banca",
@@ -94967,6 +95493,21 @@ window.CRONO = {
       "titulo": "Lam et al. (2019): ICD-11, impacto en la medicina tradicional china",
       "url": "https://doi.org/10.1007/s40290-019-00295-y",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): Traditional medicine",
+      "url": "https://en.wikipedia.org/wiki/Traditional_medicine",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Acupuncture",
+      "url": "https://en.wikipedia.org/wiki/Acupuncture",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): ICD-11",
+      "url": "https://en.wikipedia.org/wiki/ICD-11",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -94977,6 +95518,67 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Usos y crítica de la medicina tradicional",
+     "cuando": "Antigüedad – 2024",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El uso de hierbas medicinales se remonta unos 5000 años atrás, a los sumerios, los egipcios, los indios y los chinos. En 2024, una encuesta global de la Organización Mundial de la Salud (OMS) recogió que dos tercios de los países informaban de que al menos el 40 % de su población usaba medicina tradicional, complementaria o integrativa; el uso era mayor en países africanos y del sudeste asiático.\n\nLa OMS apoya la integración de esas medicinas, pero advierte de posibles riesgos y pide más investigación sobre su seguridad y eficacia. La medicina tradicional recibe críticas por la falta de evidencia científica y por los riesgos de remedios naturales sin regular y del uso de animales en peligro de extinción."
+      }
+     ]
+    },
+    {
+     "titulo": "La acupuntura bajo revisión",
+     "cuando": "2013 – 2024",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las conclusiones de los ensayos y las revisiones sistemáticas sobre la acupuntura no suelen aportar buenas pruebas de beneficios, lo que sugiere que no es un método eficaz. Hacia 2021 no había evidencia sólida de que sirviera para ninguna afección, salvo el dolor de hombro y la fibromialgia; la prueba para el hombro era de baja calidad y solo incluía dos estudios, y el efecto en la fibromialgia no parecía clínicamente significativo. Una revisión de 2024 concluyó que no era más eficaz que la acupuntura simulada para reducir el dolor de cuello. La investigación científica no ha encontrado evidencia histológica o fisiológica de conceptos como el qi, los meridianos o los puntos de acupuntura.\n\nLa acupuntura es generalmente segura si la aplican profesionales formados con técnicas de agujas limpias y de un solo uso. Sus efectos adversos suelen ser leves, pero se han comunicado neumotórax e infecciones, sobre todo por fallos de esterilidad."
+      }
+     ]
+    },
+    {
+     "titulo": "La Estrategia de la OMS sobre Medicina Tradicional 2014–2023",
+     "cuando": "2014 – 2023",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La OMS publicó la Estrategia sobre Medicina Tradicional 2014–2023, un plan para integrar la medicina tradicional y complementaria en los sistemas de salud. La estrategia apoya a los países en políticas, regulación y normas de formación en prácticas como la acupuntura, y pide pruebas de seguridad y eficacia."
+      }
+     ]
+    },
+    {
+     "titulo": "La CIE-11 y el capítulo de medicina tradicional",
+     "cuando": "2018 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La Clasificación Internacional de Enfermedades CIE-11 se presentó en junio de 2018 y la Asamblea Mundial de la Salud la aprobó el 28 de mayo de 2019; entró en vigor el 1 de enero de 2022. Incluye un capítulo suplementario de trastornos de la medicina tradicional, el capítulo 26. Su primer módulo, TM1, recoge conceptos de las medicinas tradicionales de China, Japón, Corea y Vietnam. En febrero de 2025 se añadió un segundo módulo, TM2, con conceptos del Ayurveda, el Siddha y el Unani; se planea otro sobre homeopatía.\n\nLa OMS ha declarado que ese capítulo «no juzga ni respalda la validez científica de ninguna práctica de medicina tradicional» y que su inclusión busca fines estadísticos y facilitar la investigación y la evaluación. La guía de referencia recomienda usar sus códigos junto con los conceptos de medicina occidental de los capítulos 1 a 25. La decisión ha sido criticada por presunta pseudociencia: editoriales de Nature y Scientific American admitieron que algunas técnicas y hierbas han mostrado eficacia o potencial, pero consideraron que otras son inútiles o dañinas, y acusaron al Gobierno de China de haber empujado a la OMS a incorporar la medicina tradicional china."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis de la OMS contra los tratamientos",
+     "cuando": "Actualidad",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la OMS elabora las pautas académicas para formar a los profesionales de la salud y reconoce que hay pruebas empíricas y científicas de los beneficios de la acupuntura, las terapias manuales y diversas plantas medicinales, pero se muestra contraria a apoyarlas o divulgarlas. La misma tesis afirma que la OMS ha perseguido los tratamientos que no coinciden con los fármacos que ella fomenta."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las fuentes leídas muestran a la OMS apoyando la integración de la medicina tradicional y complementaria, con advertencias sobre riesgos y exigencia de evidencia, no combatiéndola. La afirmación de que persigue los tratamientos que no coinciden con los fármacos que fomenta no se ha podido contrastar. Tampoco se ha comprobado que la OMS reconozca pruebas científicas de beneficios para las terapias manuales o las plantas medicinales en general. La evidencia sobre la acupuntura es en buena parte negativa o débil."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -125255,7 +125857,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Third Temple",
       "url": "https://en.wikipedia.org/wiki/Third_Temple",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Temple Institute",
+      "url": "https://en.wikipedia.org/wiki/Temple_Institute",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -125273,34 +125880,63 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "La esperanza",
-     "nivel": "hecho",
-     "texto": "La visión del santuario transformado de Ezequiel funda expectativas mesiánicas. En la teología judía tradicional el templo depende de la llegada del Mesías, y los rabinos difieren en si lo construirá o bajará del cielo."
+     "titulo": "La esperanza de un tercer templo",
+     "cuando": "Siglo VI a. C. – siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El tercer templo es el templo judío que la tradición espera reconstruido en Jerusalén. Sucedería al primero, destruido hacia el 587 a. C. durante el asedio babilónico, y al segundo, destruido por los romanos en el año 70. La expresión no aparece en la Biblia hebrea, pero la literatura profética, sobre todo la visión de un santuario transformado en el libro de Ezequiel, es la base textual de las expectativas mesiánicas posteriores.\n\nEn la teología judía tradicional el santuario depende de la llegada del Mesías: se construirá o se revelará por intervención divina cuando empiece la era mesiánica. Las autoridades rabínicas discrepan sobre si el Mesías dirigirá la construcción o si el edificio descenderá del cielo ya formado. La liturgia ortodoxa aguarda esa restauración; las corrientes reformista y conservadora han reinterpretado o abandonado en gran medida las plegarias por un culto sacrificial restaurado. En algunas lecturas dispensacionalistas del cristianismo el templo físico restaurado es escenario necesario de los acontecimientos del fin de los tiempos; las tradiciones cristianas históricas y mayoritarias, como el catolicismo, la ortodoxia y la mayoría de las iglesias protestantes, no esperan un tercer templo físico."
+      }
+     ]
     },
     {
-     "titulo": "Los obstáculos",
-     "nivel": "hecho",
-     "texto": "La ley religiosa sobre pureza impide, para la mayoría, pisar las zonas sagradas mientras no haya cenizas de la vaca roja. La explanada, Haram al-Sharif, alberga Al-Aqsa y la Cúpula de la Roca, tercer lugar santo del islam, bajo clérigos musulmanes y con seguridad policial israelí."
+     "titulo": "Intentos de reconstrucción",
+     "cuando": "132 – 637",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la destrucción del segundo templo, la mayoría de los rabinos adoptó la postura de que la ley judía prohíbe reconstruirlo antes de la era de la redención mesiánica. En el siglo II, el emperador Adriano concedió permiso para reconstruir el templo destruido, pero cambió de opinión; la represión de la revuelta de Bar Kokhba terminó con Jerusalén convertida en colonia romana y con los judíos en gran parte desplazados.\n\nEl emperador Juliano (361-363) permitió a los judíos iniciar la reconstrucción del tercer templo, pero el proyecto se abandonó. Las fuentes antiguas lo atribuyen a bolas de fuego que surgían de los cimientos y a un terremoto que destruyó lo hecho; también se ha explicado por el terremoto de Galilea de 363, por la ambivalencia judía, por un sabotaje o por un incendio accidental. En 610 los persas sasánidas dieron el control de Jerusalén a los judíos, que reanudaron los sacrificios, pero los bizantinos recuperaron la zona y los cristianos derribaron lo que se había empezado. Una crónica armenia del siglo VII atribuye a los judíos un nuevo intento de reconstrucción que los árabes impidieron."
+      }
+     ]
     },
     {
-     "titulo": "Quién lo promueve",
-     "nivel": "hecho",
-     "texto": "Una minoría ortodoxa, como el Instituto del Templo, quiere construirlo hoy; el rabino Goren lo defendió desde los años sesenta frente a la prohibición de otros rabinos."
+     "titulo": "Los obstáculos: el monte y la ley religiosa",
+     "cuando": "Siglo VII – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El monte del Templo es hoy la explanada conocida en el islam como Haram al-Sharif, tercer lugar santo del islam, donde se alzan la mezquita de Al-Aqsa y la Cúpula de la Roca. Las dos construcciones fueron erigidas por gobernantes musulmanes hace siglos; el recinto está bajo control de clérigos musulmanes y la seguridad corre a cargo de la policía israelí. Cualquier construcción física alteraría o comprometería esos santuarios, por lo que el proyecto es uno de los principales puntos de fricción religiosa y política del conflicto israelopalestino.\n\nDentro del judaísmo ortodoxo hay un amplio consenso rabínico de que el templo solo puede establecerse tras la llegada del Mesías, y la ley religiosa sobre la pureza ritual prohíbe a la mayoría pisar las zonas sagradas mientras no se recuperen las cenizas de la vaca roja. Los rabinos jefes de Israel reiteraron en 1967 la prohibición de entrar en el monte, y en 2005 se firmó una declaración que la confirmaba; el consenso rabínico del sionismo religioso mantiene esa postura. También sigue abierto el debate arqueológico sobre la ubicación exacta del santuario."
+      }
+     ]
     },
     {
-     "titulo": "Conflicto",
-     "nivel": "hecho",
-     "texto": "En 1996 la apertura de un túnel arqueológico junto al recinto desató disturbios con unos 80 muertos."
+     "titulo": "Quién lo promueve y quién lo financia",
+     "cuando": "1967 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Una minoría ortodoxa quiere construir el tercer templo ahora. El Instituto del Templo, la autodenominada Administración del Monte del Templo y el movimiento Fe Judía en el Monte del Templo y Eretz Israel se proponen levantar el templo en el monte Moriya. El Instituto del Templo, fundado y dirigido por el rabino Israel Ariel y cuyo director general es Dovid Shvartz, fabrica objetos rituales, como los vestidos del sumo sacerdote, y busca terneras rojas para obtener las cenizas de purificación: identificó candidatas en 1997 y 2002 y en septiembre de 2022 trajo cinco de Estados Unidos. Cuenta con el apoyo del empresario neoyorquino Henry Swieca y con dinero público israelí: entre 2008 y 2011 recibió una media anual de 412 000 séqueles de los ministerios de Educación y de Cultura y Deporte, y en 2024 el Ministerio de Patrimonio presupuestó dos millones de séqueles para visitas guiadas al monte.\n\nEl rabino Shlomo Goren defendió desde los años sesenta la construcción del tercer templo y la oración judía en el monte, frente a la prohibición de otros rabinos. En agosto de 1967, poco después de la guerra de los Seis Días, encabezó a unos cincuenta judíos en una oración en la explanada; fue criticado por el Ministerio de Defensa. En 1983 participó en la visita a una cámara subterránea excavada junto al Muro de las Lamentaciones que acabó en una gran pelea entre judíos y árabes y fue sellada con hormigón por la policía.\n\nLa conflictividad del lugar es anterior: en 1996 la apertura de un túnel arqueológico junto al recinto desató disturbios en los que murieron unas 80 personas, en su mayoría palestinas. La visita de Ariel Sharon en 2000 provocó enfrentamientos y coincidió con el inicio de la Segunda Intifada. Desde los años 2010 aumentaron las visitas de políticos de derecha y de grupos judíos organizados, con protestas diplomáticas de Jordania, de dirigentes palestinos y del Waqf."
+      }
+     ]
     },
     {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Guillermo Mas Arellano cita a Pete Hegseth llamando milagros a 1917, 1948 y 1967 y viendo posible restablecer el templo."
+     "titulo": "La tesis: milagros y restablecimiento del templo",
+     "cuando": "Siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura difundida en medios atribuye a Pete Hegseth haber llamado milagros a 1917, 1948 y 1967 y haber sostenido que no hay razón para que no se restablezca el tercer templo en el monte del Templo. La tesis presenta la sucesión de esos acontecimientos como señales que harían posible la reconstrucción."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "No hay plan de Estado en lo leído. La cita de Hegseth no se ha comprobado."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No hay en lo leído un plan de Estado para construir el templo; las iniciativas documentadas son de grupos minoritarios, con subsidios públicos a actividades culturales y educativas. La cita atribuida a Pete Hegseth no se ha comprobado en los artículos consultados. Tampoco está resuelta la disputa sobre la ubicación exacta del santuario histórico ni la oposición mayoritaria de las autoridades religiosas musulmanas, judías y de la comunidad internacional."
+      }
+     ]
     }
    ],
    "naturaleza": "arquitecturas",
@@ -127349,12 +127985,17 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): República de Venecia",
       "url": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_de_Venecia",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Republic of Venice",
       "url": "https://en.wikipedia.org/wiki/Republic_of_Venice",
-      "consultado": "2026-11-27"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Paolo Sarpi",
+      "url": "https://en.wikipedia.org/wiki/Paolo_Sarpi",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -127388,29 +128029,53 @@ window.CRONO = {
    "citas": [],
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Venecia surgió en la laguna, según la tradición en 421, y fue una república en la que el poder efectivo quedó en pocas familias ricas, como los Contarini, Mocenigo o Cornaro."
+     "titulo": "Antecedentes: la república oligárquica",
+     "cuando": "421 – siglo XVI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Según la tradición, Venecia se fundó en el año 421 en la laguna, cuando los habitantes de la región se refugiaron allí ante las invasiones. Con el tiempo se convirtió en una república marítima gobernada por un dux electivo, el Gran Consejo, el Senado y otras asambleas. Desde 1297, con el cierre del Gran Consejo, el poder se concentró en una oligarquía de familias nobles: los Contarini, Bragadin, Barbarigo, Giustinian, Mocenigo, Pisani, Cornaro y Loredan, entre otras.\n\nEsas familias mantuvieron su riqueza hasta los últimos días de la República y acapararon los cargos efectivos. En cambio, otros aristócratas, los llamados «barnabotti», se empobrecieron a causa del declive, conservaban sus derechos de voto en el Gran Consejo y recibían una pensión estatal, mientras la burguesía enriquecida tenía vedado el acceso al gobierno."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "La expansión portuguesa por África y la llegada a América desplazaron el gran comercio al Atlántico, y el tráfico veneciano perdió peso de forma lenta pero inevitable, a la vez que la república se agotaba combatiendo al Imperio otomano."
+     "titulo": "El declive: el comercio se desplaza al Atlántico",
+     "cuando": "1453 – 1718",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La toma de Constantinopla por los turcos en 1453 abrió para Venecia una larga etapa de problemas financieros y políticos. La expansión naval de Portugal por la costa africana y la llegada de España a América desplazaron las grandes corrientes comerciales del Mediterráneo al Atlántico, y el tráfico veneciano perdió importancia de forma lenta pero inevitable. A ello se sumaron el comercio portugués de especias desde la India y una guerra agotadora contra el Imperio otomano. La guerra con los turcos terminó en 1718 con el tratado de Passarowitz, por el que Venecia perdió la Morea; en 1792 su flota mercante se había reducido a 309 naves.\n\nEl historiador económico Jan De Vries sitúa ya a comienzos del siglo XVII un declive notable del poder económico veneciano en el Mediterráneo y lo atribuye a la pérdida del comercio de especias, a una industria textil poco competitiva, a la competencia de una Iglesia católica renovada en la edición de libros, a los efectos de la guerra de los Treinta Años sobre sus socios comerciales y al encarecimiento del algodón y la seda. La República, ocupada por las tropas de Napoleón, desapareció en 1797."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero",
-     "nivel": "hecho",
-     "texto": "Las familias de la oligarquía conservaron su riqueza hasta el final de la República, mientras otros nobles, los «barnabotti», se empobrecían."
+     "titulo": "Sarpi, el fraile que desafió al Papa",
+     "cuando": "1552 – 1623",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Paolo Sarpi nació en Venecia el 14 de agosto de 1552 y murió el 15 de enero de 1623. Era fraile servita, historiador, científico, canonista y político al servicio de la República. En 1606, cuando el papa Paulo V excomulgó a los venecianos y lanzó el interdicto, Sarpi fue nombrado consejero teológico y canónico de la República y defendió la sujeción del clero al poder civil. El clero veneciano, salvo los jesuitas, que fueron expulsados, siguió ejerciendo sus funciones. El conflicto se cerró en abril de 1607 con la mediación de Enrique IV de Francia, que salvó la dignidad papal pero concedió los puntos en litigio.\n\nSarpi escribió la «Historia del concilio de Trento» (1619) y otras obras polémicas, fue amigo y protector de Galileo y mantuvo correspondencia con Francis Bacon y William Harvey. En octubre de 1607 sufrió un atentado con tres puñaladas a manos de unos sicarios que se refugiaron en territorio papal, y sobrevivió. Su última palabra fue «Esto perpetua», un deseo de que la República durara para siempre."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Jorge Guerra, antes de Sarpi Venecia ya preparaba la marcha con agentes en Inglaterra; Contarini abrió el camino al norte y Sarpi provocó la ruptura; el capital pasó a Holanda, a Alemania de forma transitoria y al Reino Unido."
+     "titulo": "La tesis: un traslado planificado del capital al norte",
+     "cuando": "Siglos XV – XVIII",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que, antes de Sarpi, Venecia ya preparaba su marcha con agentes en Inglaterra, entre ellos John Dee y un tal «Sorsi». Ante la aparición de América, la República no habría podido competir, de modo que su capital se fue al norte y creó el imperio anglo. Según esta lectura, Lutero no fue una creación veneciana, pero después la red lo utilizó, y con el calvinismo se edificó un nuevo sistema económico. Sarpi habría forjado la mentalidad materialista del europeo.\n\nLa misma tesis presenta a Sarpi como continuador de la política de Gasparo Contarini de abrir camino al norte de Europa aliándose con los protestantes. A los Giovani no les habría movido la religión, sino salvar el imperio económico veneciano, y Sarpi habría gestionado la red de agentes que trasladó el capital patricio al norte. Contarini habría abierto el camino y Sarpi habría provocado deliberadamente la ruptura que justificara el declive oficial de la Serenísima, pues los patricios habrían previsto su decadencia mucho antes.\n\nEsta corriente afirma también que, cuando Venecia decaía, traspasó su capital a Holanda, después a Alemania de forma transitoria y finalmente al Reino Unido. El poder anglo, al recibir el dinero veneciano, no habría destruido el Vaticano, sino que lo habría reconquistado para manejarlo."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El declive y sus causas conocidas constan. En lo leído no aparece un traslado planificado del capital; que los patricios ricos conservaran su fortuna no dice adónde la llevaron."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El declive económico y político de Venecia y sus causas están documentados. En los artículos leídos hoy no hay prueba de un traslado planificado del capital veneciano al norte: ni los agentes en Inglaterra, ni la dirección de Sarpi, ni el paso del capital por Holanda, Alemania y el Reino Unido, ni la supuesta reconquista del Vaticano. Que las familias ricas conservaran su fortuna hasta el final no dice adónde la llevaron. Tampoco se ha comprobado que Lutero o el calvinismo fueran utilizados por una red veneciana."
+      }
+     ]
     }
    ],
    "naturaleza": "gobiernos",
@@ -128945,6 +129610,21 @@ window.CRONO = {
       "titulo": "ACS: Cancer Statistics, 2026",
       "url": "https://pressroom.cancer.org/cancer-statistics-report-2026",
       "consultado": "2026-11-14"
+     },
+     {
+      "titulo": "Wikipedia (en): Chemotherapy",
+      "url": "https://en.wikipedia.org/wiki/Chemotherapy",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Radiation therapy",
+      "url": "https://en.wikipedia.org/wiki/Radiation_therapy",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): War on cancer",
+      "url": "https://en.wikipedia.org/wiki/War_on_cancer",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -128971,6 +129651,57 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "La guerra contra el cáncer",
+     "cuando": "1971 – siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La «guerra contra el cáncer» la lanzó en 1971 el presidente estadounidense Richard Nixon para buscar una cura mediante más investigación. El Acta Nacional del Cáncer se firmó el 23 de diciembre de 1971 y pretendía mejorar el conocimiento de la biología del cáncer y desarrollar tratamientos más eficaces, como las terapias dirigidas, hasta erradicarlo como gran causa de muerte.\n\nPese a avances notables en algunos tumores, como la leucemia infantil, el cáncer en general sigue siendo una causa importante de muerte, lo que ha alimentado la percepción de que no se avanza lo suficiente. La financiación federal fue creciendo: el Instituto Nacional del Cáncer pasó de unos 2,8 millones de dólares en 1946 a más de 1400 millones en 1972, y en 2009 la administración Obama destinó miles de millones a la investigación oncológica."
+      }
+     ]
+    },
+    {
+     "titulo": "Cómo actúan la quimioterapia y la radioterapia",
+     "cuando": "Siglo XX – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La quimioterapia usa fármacos citotóxicos que interfieren en la división celular o dañan el ADN. Se administra por vía sistémica, llega a todo el cuerpo y puede darse con intención curativa, o solo para prolongar la vida o aliviar síntomas. Su eficacia varía mucho según el tumor y el estadio: puede ser curativa en algunas leucemias, ineficaz en algunos tumores cerebrales o innecesaria en la mayoría de los cánceres de piel no melanomatosos.\n\nComo los fármacos atacan también células normales que se dividen rápido, las de la médula ósea, el aparato digestivo y el folículo piloso, producen efectos secundarios frecuentes: supresión de la médula con disminución de glóbulos y defensas, mucositis y caída del pelo. La radioterapia aplica radiación ionizante que daña el ADN de las células tumorales; los haces se dirigen desde varios ángulos para dar más dosis al tumor y menos a los tejidos sanos, y el tratamiento se fracciona para que las células normales se recuperen."
+      }
+     ]
+    },
+    {
+     "titulo": "Riesgos reconocidos: segundos cánceres y toxicidad",
+     "cuando": "Siglo XX – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tras la quimioterapia o la radioterapia puede aparecer una neoplasia secundaria. La más frecuente es la leucemia mieloide aguda secundaria, sobre todo tras alquilantes o inhibidores de la topoisomerasa. Los supervivientes de cáncer infantil tienen más de trece veces más probabilidades de desarrollar una neoplasia secundaria en los treinta años siguientes al tratamiento, aunque no todo el exceso se atribuye a la quimioterapia.\n\nLa radiación es una causa potencial de cáncer y se observan segundas neoplasias en algunos pacientes; se calcula que la radioterapia es la causa de una pequeña minoría de ellos. El riesgo combinado de glioblastoma o astrocitoma inducido por radiación en los quince años posteriores a la radioterapia inicial está entre el 0,5 % y el 2,7 %. También hay efectos tardíos cardiovasculares, pulmonares y nerviosos, en general dependientes de la dosis."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis: toxicidad, negocio y fraude",
+     "cuando": "Siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la radiación es carcinógena y mutagénica, que la quimioterapia mata glóbulos blancos y deja al organismo más expuesto a más cáncer, y que la cirugía puede causar un sangrado interno que ayuda a las células tumorales a extenderse. Añade que la industria del cáncer supera los 110 000 millones de dólares al año en Estados Unidos, que un paciente típico gasta más de 100 000 y que la agencia reguladora estadounidense, la FDA, no ha aprobado ningún agente no tóxico o no patentado.\n\nLa misma corriente atribuye a James Watson, premio Nobel, la opinión de que el combate oficial contra el cáncer sería un engaño de principio a fin."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Que la quimioterapia y la radioterapia pueden dañar células sanas y provocar segundos cánceres está documentado, sobre todo con dosis altas y combinaciones. Ninguna fuente leída hoy cuantifica el gasto anual de la industria en 110 000 millones ni el desembolso medio de 100 000 dólares por paciente, ni confirma que la FDA no haya aprobado agentes no tóxicos o no patentados. Tampoco se ha comprobado que la cirugía extienda el tumor por sangrado. La frase atribuida a James Watson no aparece en los artículos consultados; que los tratamientos tengan efectos tóxicos no demuestra por sí solo que sean un fraude."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -129211,6 +129942,21 @@ window.CRONO = {
       "titulo": "Mongols in World History: Fragmentation of the Empire after Chinggis's Death (Columbia University, Asia for Educators)",
       "url": "https://afe.easia.columbia.edu/mongols/pop/genghis/seated_pop.htm",
       "consultado": "2026-11-18"
+     },
+     {
+      "titulo": "Wikipedia (en): Division of the Mongol Empire",
+      "url": "https://en.wikipedia.org/wiki/Division_of_the_Mongol_Empire",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Mongol Empire",
+      "url": "https://en.wikipedia.org/wiki/Mongol_Empire",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Genghis Khan",
+      "url": "https://en.wikipedia.org/wiki/Genghis_Khan",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -129224,24 +129970,53 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Antecedentes",
-     "nivel": "hecho",
-     "texto": "Gengis Kan creó el imperio mongol y tuvo cuatro hijos principales."
+     "titulo": "Antecedentes: Gengis Kan y sus cuatro hijos",
+     "cuando": "c. 1162 – 1227",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Temüjin, conocido como Gengis Kan, nació hacia 1162 y en 1206 fue proclamado khan de la nación mongola en una asamblea o kurultai. Unificó las tribus nómadas y creó un imperio que llegó a ser el más extenso y contiguo de la historia. Con su esposa principal, Börte, tuvo cuatro hijos varones: Jochi, Chagatai, Ögedei y Tolui, además de cinco hijas.\n\nGengis concedió a sus hijos tierras y bienes mediante el sistema mongol de appanages o ulus. La paternidad de Jochi era dudosa porque Börte fue secuestrada antes de nacer él, aunque Temüjin lo aceptó como legítimo. Gengis designó heredero a su tercer hijo, Ögedei."
+      }
+     ]
     },
     {
-     "titulo": "Qué pasó",
-     "nivel": "hecho",
-     "texto": "Tras su muerte en 1227 empezó la descentralización: el primogénito heredó los dominios de la Horda de Oro en Rusia, Chagatai Asia central y Ogodei, su sucesor, el norte de China y la tierra mongola; una cuarta parte abarcó Persia y Asia occidental, el Ilkanato. Hacia 1260 los cuatro dominios eran prácticamente independientes."
+     "titulo": "El reparto entre los cuatro ulus",
+     "cuando": "1227 – 1259",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Gengis Kan murió el 18 de agosto de 1227. Tolui ejerció la regencia hasta que Ögedei fue elegido formalmente en el kurultai de 1229. Jochi había muerto antes que su padre; su appanage, a lo largo del río Irtish y hacia Siberia, se convirtió en la Horda de Oro. El de Chagatai comprendía los antiguos territorios qara kitai alrededor de Almaligh, en Turquestán, y dio origen al kanato de Chagatai. Ögedei recibió tierras en Dzungaria y sucedió a su padre al frente del imperio. Tolui recibió tierras cerca de los montes Altái; dos de sus hijos, Möngke y Kublai, llegarían a gobernar el imperio, y otro, Hulagu, fundó el Ilkanato."
+      }
+     ]
     },
     {
-     "titulo": "Qué dicen los autores",
-     "nivel": "tesis",
-     "texto": "Según Rubén Avilés, en la máxima expansión se decretó que los súbditos vivieran en paz y se prohibió a los poderosos oprimir a los pobres, y habla de una división de poderes en tres."
+     "titulo": "La guerra civil y la fractura en cuatro kanatos",
+     "cuando": "1259 – 1304",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Cuando Möngke murió en 1259 sin sucesor declarado, dos kurultais rivales eligieron simultáneamente a sus hermanos Ariq Böke y Kublai, que se enfrentaron en la guerra civil toleida de 1260 a 1264. La autoridad del gran kan sobre el conjunto del imperio quedó gravemente debilitada, y el imperio se fracturó en cuatro kanatos: la Horda de Oro en Europa oriental, el kanato de Chagatai en Asia central, el Ilkanato en Irán y la dinastía Yuan en China.\n\nAunque los emperadores Yuan conservaron el título nominal de gran kan y algún kanato pidió confirmación para entronizar a sus nuevos gobernantes, los cuatro estados fueron en la práctica independientes y cada uno siguió sus propios intereses. En 1304 un tratado de paz entre los kanatos reconoció la supremacía nominal de los Yuan sobre los occidentales, con una base mucho más débil que la de los antiguos jaganes. Las cuatro divisiones cayeron en momentos distintos."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis: una triple división de poderes",
+     "cuando": "Siglo XIII – XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que, en el momento de máxima expansión del imperio, se decretó que los súbditos vivieran en paz y se prohibió a los poderosos oprimir a los pobres, como mensaje del Nuevo Testamento. La misma lectura afirma que se pactó, tutelada por el Gran Khan, una triple división de poderes: los sacerdotes con la autoridad canónica, el patriciado con la civil y la nobleza con la militar, esta última identificada con la Orden del Templo de Salomón."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "El reparto territorial entre las ramas de la familia consta. En lo leído no aparece una separación de poderes entre clero, patriciado y nobleza ni el decreto que describe el autor."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El reparto territorial entre las ramas de la familia y la posterior división en kanatos están documentados. En los artículos leídos hoy no aparece el decreto de paz que prohíbe a los poderosos oprimir a los pobres, ni una separación de poderes entre clero, patriciado y nobleza, ni la vinculación de esa supuesta nobleza con la Orden del Templo de Salomón. Tampoco consta que el Gran Khan tutelara un pacto semejante."
+      }
+     ]
     }
    ],
    "vista": "politica"
@@ -129534,7 +130309,12 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Tulpa",
       "url": "https://es.wikipedia.org/wiki/Tulpa",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Tulpa",
+      "url": "https://en.wikipedia.org/wiki/Tulpa",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -129546,6 +130326,57 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Origen: el sprul-pa budista",
+     "cuando": "Tradición tibetana – siglo XIX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La palabra tulpa procede del sprul-pa del misticismo budista, que suele traducirse como «emisión» o «manifestación». En el budismo tibetano los cuerpos emanados o nirmanakaya, también llamados tulku, se relacionan con la doctrina de los tres cuerpos de Buda; se cree que son emanaciones de seres celestiales, aunque también los practicantes pueden tener las suyas. Así, algunos seguidores consideran al decimocuarto dalái lama la emanación o tulku de Avalokiteśvara.\n\nEstudiosos del budismo señalan que el tulpa tal como lo entiende Occidente es una elaboración de la teosofía a partir de conceptos distintos, el tulku y el sprul-pa. En tibetano la palabra «tulpa» no existiría con ese sentido, y los teósofos terminaron por fundir la noción de emanación religiosa con la de un ser creado por un mago."
+      }
+     ]
+    },
+    {
+     "titulo": "La adaptación teosófica y las formas de pensamiento",
+     "cuando": "1905 – 1969",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En el siglo XX los teósofos convirtieron los conceptos de cuerpo emanado en los de tulpa o «forma de pensamiento». Annie Besant, en su libro «Las formas del pensamiento» (1905), las divide en tres clases: formas con la apariencia de quien las crea, formas que recuerdan objetos o personas y que podrían ser animadas por espíritus naturales o por los muertos, y formas que representan cualidades o emociones. En el ocultismo occidental, William Walker Atkinson describió las formas del pensamiento como objetos etéreos que emanan del aura y que los practicantes pueden proyectar como ilusiones visibles solo para quienes tienen «sentidos astrales despiertos».\n\nLa espiritualista Alexandra David-Néel (1868-1969) dijo haber observado en el Tíbet prácticas de creación de tulpas y las describió como «formaciones mágicas generadas por una poderosa concentración de pensamiento». Sostuvo que un tulpa puede desarrollar mente propia y liberarse del control de su creador, y afirmó haber creado uno con la forma de un monje parecido a Fray Tuck que después tuvo vida propia y hubo que destruir. Ella misma admitió la posibilidad de haber creado su propia alucinación, y que otros lo vieran nunca quedó confirmado."
+      }
+     ]
+    },
+    {
+     "titulo": "El tulpa en la cultura contemporánea",
+     "cuando": "Años 1990 – 2021",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Hoy se llama tulpa a una forma de pensamiento mental dotada de autonomía y voluntad propia, que puede tomar forma de animal, objeto, ser humano o ser fantástico. Se cree que se crea mediante una fuerte creencia y visualización, y que con el tiempo, la atención y el trabajo en él aumentaría su presencia hasta tener conciencia propia. Se distingue del egregor, que sería una manifestación colectiva y no individual.\n\nEl concepto se popularizó y secularizó mediante la ficción, sobre todo en televisión a finales de los años noventa y comienzos de los 2000. A partir de 2009 aparecieron comunidades de creación de tulpas en 4chan y Reddit, con el nombre de «tulpamantes»; sus participantes se definen como «personas reales o casi reales». Las encuestas de Samuel Veissière los sitúan como población principalmente urbana, de clase media, adolescente y joven, de origen euroamericano, que cita la soledad y la ansiedad social como motivo para empezar. El 93,7 % declaró que su experiencia había mejorado su condición; un 76,5 % defendía una explicación neurológica o psicológica, frente a un 8,5 % que apoyaba una explicación metafísica. Algunos dicen percibir a sus tulpas mediante alucinaciones."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis: crear un tulpa, culmen del mago",
+     "cuando": "Siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una corriente ocultista sostiene que crear un tulpa, entendido como un ser con conciencia propia, es para su orden el paso más alto y delicado de la senda del mago."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos leídos hoy describen el tulpa como una creencia y una práctica, no como un ser cuya existencia independiente esté demostrada. La propia testigo que dijo haber creado uno admitió que podía ser una alucinación, y las encuestas recogen experiencias declaradas por los practicantes. Ninguna fuente consultada verifica que existan tulpas con conciencia autónoma, ni documenta los grados o la orden a la que se atribuye esa tesis."
+      }
+     ]
+    }
+   ],
    "vista": "religion"
   },
   {
@@ -133946,12 +134777,17 @@ window.CRONO = {
      {
       "titulo": "Medieval university (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Medieval_university",
-      "consultado": "2026-12-18"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Encyclopedia.com: University, overview",
       "url": "https://encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/university-overview",
       "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (en): University",
+      "url": "https://en.wikipedia.org/wiki/University",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -133970,6 +134806,57 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Qué era la universidad medieval",
+     "cuando": "Siglos VI – XV",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La universidad medieval era una corporación dedicada a la enseñanza superior. Las primeras universidades de Europa occidental aparecieron entre los siglos XI y XV en Italia, Inglaterra, Francia, España, Portugal y Escocia, y se dedicaban a las artes y a las facultades mayores de teología, derecho y medicina. Procedían de escuelas catedralicias y monásticas mucho más antiguas, cuyos primeros indicios se remontan al siglo VI.\n\n«Universitas» designaba al principio solo el gremio escolástico de estudiantes y maestros, y con el tiempo pasó a nombrar una comunidad autorregulada de enseñantes y estudiosos reconocida por la autoridad civil o eclesiástica. Entre las más antiguas está Bolonia (1088), seguida de París (hacia 1150), Oxford (1167), Palencia (1208), Salamanca (1218) y Padua (1222); la fecha exacta de fundación de cada una es difícil de fijar. El papa Gregorio IX reconoció formalmente París con la bula «Parens scientiarum» en 1231."
+      }
+     ]
+    },
+    {
+     "titulo": "Quién pagaba y quién gobernaba",
+     "cuando": "Siglos XI – XV",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las universidades se organizaban según quién pagaba a los maestros. En Bolonia los estudiantes contrataban y pagaban a los profesores, y los estudiantes lo dirigían todo; el derecho era la materia principal. En París los docentes cobraban de la Iglesia, los maestros gobernaban la escuela y la teología era la materia principal; el control de las titulaciones correspondía al canciller de la diócesis. Oxford y Cambridge recibían sobre todo apoyo de la corona y del Estado.\n\nLa Iglesia y los reyes intervenían en su fundación y en sus privilegios. Federico I concedió los primeros privilegios a los estudiantes de Bolonia en 1158, y Alejandro III prohibió en 1179 a los maestros de escuelas catedralicias cobrar por la licencia para enseñar. En el siglo XIII casi la mitad de los altos cargos eclesiásticos estaban ocupados por maestros graduados. La enseñanza se impartía en latín y comprendía las siete artes liberales; la recuperación de Aristóteles y el escolasticismo procuraron armonizar su filosofía con la doctrina cristiana. Algunos historiadores sostienen que la universidad medieval daba más peso a la ciencia que su sucesora moderna y que fue un semillero de la revolución científica."
+      }
+     ]
+    },
+    {
+     "titulo": "La universidad moderna",
+     "cuando": "Siglos XV – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde la Edad Moderna, la universidad europea de estilo latino se extendió por todo el mundo y se convirtió en el modelo dominante de enseñanza superior. Hoy es una institución de educación terciaria e investigación que otorga títulos académicos en varias disciplinas y ofrece estudios de grado y posgrado. La libertad académica se considera una de sus ideas definitorias, con antecedentes en el fuero de Bolonia de 1155 o 1158; en 1988, 430 rectores firmaron la Magna Charta Universitatum. Se discute en qué medida las universidades financiadas con fondos públicos deben rendir cuentas por el uso de esos recursos, y si la investigación y la docencia deben servir a bienes públicos o al conocimiento por sí mismo."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis: control del conocimiento, no expansión",
+     "cuando": "Baja Edad Media – siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que las universidades no son centros de expansión del conocimiento sino de control. Según esta lectura, en la baja Edad Media la Iglesia adaptaba el saber a sus doctrinas, y hoy las universidades solo formarían técnicos de mantenimiento del sistema, con adoctrinamiento en lugar de conocimiento."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Está documentado que la Iglesia y los reyes intervinieron en la fundación, la financiación y los planes de estudio de las universidades medievales, y que el clero ocupó cargos académicos y eclesiásticos. Ninguna fuente leída hoy demuestra que su finalidad fuera únicamente controlar el conocimiento ni que hoy formen solo técnicos de mantenimiento del sistema o practiquen adoctrinamiento. La intención de control es una valoración; cuánto pesa respecto a la investigación y la formación no se puede medir con los datos consultados."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -134380,17 +135267,22 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Thomas McKeown",
       "url": "https://en.wikipedia.org/wiki/Thomas_McKeown_(physician)",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Vaccine hesitancy",
       "url": "https://en.wikipedia.org/wiki/Vaccine_hesitancy",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "OMS: la inmunización ha salvado al menos 154 millones de vidas (24-4-2024)",
       "url": "https://www.who.int/news/item/24-04-2024-global-immunization-efforts-have-saved-at-least-154-million-lives-over-the-past-50-years",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "Wikipedia (en): MMR vaccine and autism",
+      "url": "https://en.wikipedia.org/wiki/MMR_vaccine_and_autism",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -134412,44 +135304,63 @@ window.CRONO = {
    "estado": "aprobado",
    "detalle": [
     {
-     "titulo": "Dos medidas que conviene no mezclar",
-     "nivel": "hecho",
-     "texto": "La mortalidad cuenta cuántos mueren por una enfermedad; la incidencia, cuántos la contraen. Una puede caer mucho sin que caiga la otra. La discusión sobre higiene y vacunas depende de cuál se esté mirando."
-    },
-    {
      "titulo": "La tesis de McKeown sobre la mortalidad",
-     "nivel": "tesis",
-     "texto": "El médico e historiador Thomas McKeown (1912-1988), con datos sobre todo de Inglaterra y Gales, sostuvo que el crecimiento de la población desde finales del siglo XVIII se debió más a la mejor alimentación que a la higiene, la salud pública o la medicina, y que muchas muertes por infecciones habían caído mucho antes de existir tratamientos o vacunas. Su ejemplo repetido era la tuberculosis, en descenso desde el siglo XIX, antes del primer antibiótico eficaz (1947) y de la BCG (1954 en Inglaterra y Gales)."
+     "cuando": "Siglos XVIII – XX",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "El médico, epidemiólogo e historiador de la medicina Thomas McKeown (1912-1988), basándose sobre todo en datos demográficos de Inglaterra y Gales, sostuvo que el crecimiento de la población desde finales del siglo XVIII se debió a la mejora de las condiciones económicas, en especial a una mejor nutrición, más que a la higiene, las medidas de salud pública o la medicina. En su obra «El ascenso moderno de la población» (1976) llegó a cuestionar la eficacia de las reformas sanitarias, la vacunación y la cuarentena. Su argumento más aceptado fue que la medicina curativa tuvo poco peso en la caída de la mortalidad hasta bien entrado el siglo XX."
+      }
+     ]
     },
     {
      "titulo": "Qué respondieron a McKeown",
-     "nivel": "hecho",
-     "texto": "La tesis provocó una discusión de décadas. Se le reprochó simplificar y, como señaló Simon Szreter, descuidar la salud pública: agua potable, alcantarillado, vivienda. Otros autores la han revalorizado. Según el artículo leído, lo que menos se le ha discutido es que la medicina curativa pesó poco en la caída de la mortalidad hasta bien entrado el siglo XX. Ninguna de estas posturas equivale a que las vacunas no funcionen."
+     "cuando": "1976 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "McKeown desarrolló su tesis durante más de tres décadas, entre 1955 y poco antes de morir en 1988. La publicación de «El ascenso moderno de la población» (1976) provocó de inmediato el desacuerdo de los demógrafos, pero también recibió el elogio de críticos de la medicina como Ivan Illich. Desde entonces su obra ha sido muy discutida: unos la consideran simplificadora o «ampliamente desacreditada por la investigación posterior», otros la reivindican y el economista Angus Deaton lo tiene por fundador de la medicina social. La propia Wikipedia recoge que el debate sigue sin cerrarse."
+      }
+     ]
     },
     {
-     "titulo": "La incidencia y las cifras actuales",
-     "nivel": "hecho",
-     "texto": "La Wikipedia en inglés, en su artículo sobre la reticencia a vacunar, resume que la incidencia de las enfermedades prevenibles oscilaba hasta que llegó cada vacuna y entonces cayó casi a cero, y que los datos no apoyan que bastara la higiene. Un estudio coordinado por la OMS calculó en 2024 que la vacunación infantil había evitado al menos 154 millones de muertes en 50 años, 101 millones de ellas de lactantes, y atribuyó a la vacuna del sarampión el 60 % de las vidas salvadas. Es una estimación con modelos, no un recuento."
+     "titulo": "Vacunas, higiene e incidencia",
+     "cuando": "Siglo XX – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La reticencia vacunal es retrasar o rechazar las vacunas pese a su disponibilidad y a las pruebas de su eficacia; la Organización Mundial de la Salud la considera una de las diez principales amenazas sanitarias globales, y puede provocar brotes y muertes por enfermedades prevenibles. El consenso científico de que las vacunas son en general seguras y eficaces es abrumador: como cualquier tratamiento pueden causar reacciones alérgicas graves, pero estas son extremadamente raras y mucho menos frecuentes que los riesgos de las enfermedades que previenen.\n\nLa literatura contraria a las vacunas afirma que la reducción de las enfermedades infecciosas se debe a la mejora del saneamiento y la higiene, o que esas enfermedades ya estaban en declive antes de cada vacuna. Los datos científicos no respaldan esa afirmación: la incidencia de las enfermedades prevenibles oscilaba con el tiempo hasta la introducción de cada vacuna concreta, momento en que caía casi a cero."
+      }
+     ]
     },
     {
-     "titulo": "El autismo",
-     "nivel": "hecho",
-     "texto": "En 1998 Andrew Wakefield y otros publicaron en The Lancet los casos de doce niños, que abrieron la polémica sobre la vacuna triple vírica. Estudios posteriores no la hallaron y en 2011 el BMJ describió los datos como falsificados. En 2009 un tribunal especial de EE. UU. concluyó que las pruebas no mostraban que esa vacuna o el tiomersal causaran autismo. El tiomersal se había pedido retirar en 1999 por precaución. En diciembre de 2025 el comité de seguridad de vacunas de la OMS, tras revisar 31 estudios de 2010 a 2025, reafirmó que no hay relación causal."
+     "titulo": "El autismo, la triple vírica y los ingredientes",
+     "cuando": "1998 – 2020",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En febrero de 1998 «The Lancet» publicó un artículo de Andrew Wakefield y otros sobre doce casos de niños con trastorno del espectro autista aparecidos poco después de la vacuna triple vírica. En rueda de prensa Wakefield sugirió separar las tres dosis, algo que el artículo no respaldaba. Estudios posteriores no hallaron asociación. Se supo que había recibido dinero de demandantes contra fabricantes de vacunas sin declararlo y que podía ganar hasta 43 millones de dólares al año vendiendo pruebas diagnósticas. Diez de sus trece coautores retiraron la interpretación en 2004 y la revista retiró el artículo por completo en 2010; Wakefield fue expulsado del registro médico británico y en 2011 el «British Medical Journal» describió los datos como falsificados. El CDC, la Academia Americana de Pediatría, el Instituto de Medicina de EE. UU., el NHS británico y la revisión Cochrane concluyeron que no hay vínculo entre la triple vírica y el autismo.\n\nEl tiomersal, un conservante con mercurio, se retiró por precaución en 1999 y la incidencia de autismo siguió subiendo después; un tribunal especial de EE. UU. dictaminó en 2009 que las pruebas no demostraban que causara autismo ni disfunción inmune. El formaldehído residual de las vacunas está muy por debajo de los niveles nocivos y el organismo produce de forma natural entre 50 y 70 veces más. La idea de que muchas vacunas a la vez «sobrecargan» el sistema inmune se considera biológicamente implausible."
+      }
+     ]
     },
     {
-     "titulo": "Seguir el dinero, en los dos sentidos",
-     "nivel": "hecho",
-     "texto": "Wakefield recibió fondos de demandantes contra los fabricantes de vacunas sin declararlo, y se informó de que podía ganar hasta 43 millones de dólares al año vendiendo pruebas diagnósticas. En el otro lado, la alianza Gavi, creada en 2000 para ampliar la vacunación en países pobres, tiene entre sus socios fundadores a la OMS, UNICEF y la Fundación Bill y Melinda Gates."
-    },
-    {
-     "titulo": "Qué dice el autor",
-     "nivel": "tesis",
-     "texto": "Rubén Avilés sostiene que tos ferina, difteria, polio y sarampión casi desaparecieron antes de sus vacunas gracias a la higiene; que las vacunas llevan sustancias dañinas, que no hay prueba de su eficacia y que saltan las defensas naturales; y cita aumentos de asma, autismo, trastornos neurológicos y TDAH en vacunados, sin dar fuente."
+     "titulo": "La tesis: higiene, ingredientes dañinos y cifras",
+     "cuando": "Siglo XX – XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la tos ferina, la difteria, la polio y el sarampión casi desaparecieron antes de sus vacunas gracias a la higiene y al saneamiento. La misma corriente afirma que las vacunas contienen formaldehído, mercurio, aluminio, ADN foráneo, restos de fetos abortados y otras sustancias dañinas, que no hay evidencia de su eficacia y que la inyección salta las defensas digestivas: serían «un caballo de Troya», comparable al veneno de la serpiente.\n\nAñade cifras de aumentos en vacunados frente a no vacunados —un 120 % más de asma, un 146 % más de autismo, un 185 % más de trastornos neurológicos y un 317 % más de TDAH— sin dar fuente."
+      }
+     ]
     },
     {
      "titulo": "Lo que queda abierto",
-     "nivel": "hipotesis",
-     "texto": "Hipótesis de Nexus: el argumento de la higiene tiene un apoyo parcial en la caída de la mortalidad antes de las vacunas, y no lo tiene, en lo leído, sobre la desaparición de los casos. Para zanjarlo enfermedad por enfermedad harían falta las series de casos y muertes antes y después de cada vacuna en un mismo país, que aquí no se han reunido. No se han comprobado los porcentajes que cita el autor ni la lista de ingredientes. La página de los CDC sobre el sarampión no se pudo abrir."
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El argumento de la higiene tiene cierto apoyo en la discusión sobre la caída de la mortalidad, pero no en la desaparición de los casos: la incidencia cayó casi a cero con cada vacuna. Ninguna fuente leída hoy aporta los porcentajes de asma, autismo, trastornos neurológicos o TDAH, ni confirma la lista de ingredientes ni la presencia de restos de fetos abortados. Tampoco hay prueba de que la inyección degenere las defensas naturales. Para cerrar del todo el debate harían falta series de casos y muertes antes y después de cada vacuna en un mismo país."
+      }
+     ]
     }
    ],
    "vista": "ciencia"
@@ -217144,9 +218055,85 @@ window.CRONO = {
       "titulo": "UKHSA: escarlatina, guía y datos (GOV.UK)",
       "url": "https://www.gov.uk/government/collections/scarlet-fever-guidance-and-data",
       "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Wikipedia (es): Escarlatina",
+      "url": "https://es.wikipedia.org/wiki/Escarlatina",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Meningitis",
+      "url": "https://es.wikipedia.org/wiki/Meningitis",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Arsénico",
+      "url": "https://es.wikipedia.org/wiki/Ars%C3%A9nico",
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "El arsénico, veneno antiguo",
+     "cuando": "Antigüedad – siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El arsénico es un metaloide extremadamente tóxico que se conoce desde la antigüedad y forma compuestos solubles en agua. Sus sales, los arseniatos, son una fuente importante de contaminación de las aguas subterráneas en regiones con altos niveles de minerales de arsénico de origen natural.\n\nSegún la enciclopedia, la ingesta diaria de hasta 15 μg puede consumirse sin problemas en la dieta, presente en carnes, pescados, vegetales y cereales, y son los peces y crustáceos los que más arsénico contienen."
+      }
+     ]
+    },
+    {
+     "titulo": "La meningitis, de las epidemias al meningococo",
+     "cuando": "1805 – 1887",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La meningitis es una infección que inflama las meninges; en la mayoría de los casos la causan virus y entre el 15 y el 20 % bacterias, entre ellas Neisseria meningitidis, Haemophilus influenzae y Streptococcus pneumoniae. Es poco frecuente pero potencialmente letal.\n\nEl primer brote importante registrado ocurrió en Ginebra en 1805: el médico Gaspard Vieusseux describió la «meningitis epidémica» en una epidemia que causó treinta y tres muertes cerca de la ciudad. En 1887 el bacteriólogo austríaco Anton Weichselbaum describió el meningococo. En los primeros informes la mortalidad era muy alta, superior al noventa por ciento."
+      }
+     ]
+    },
+    {
+     "titulo": "La escarlatina y su bacteria",
+     "cuando": "Siglo XX – 2020",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La escarlatina es una enfermedad infecciosa aguda y febril producida por Streptococcus pyogenes del serogrupo A. Aparece en una pequeña parte de quienes padecen faringitis o infección cutánea estreptocócica, se contagia al toser o estornudar y su período de incubación es de dos a cuatro días. No hay vacuna; se trata con antibióticos, como la penicilina, y las complicaciones pueden incluir enfermedad renal, fiebre reumática y artritis.\n\nA principios del siglo XX fue una de las principales causas de muerte en niños, pero su gravedad ya disminuía antes de la Segunda Guerra Mundial y de los antibióticos, acaso por mejores condiciones de vida o por menor virulencia de la bacteria. Hubo brotes en Hong Kong en 2011 y en el Reino Unido en 2014, y en 2020 se publicó que la infección de la bacteria por tres virus había producido cepas más virulentas."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis: arsénico en el arroz y cambio de forma",
+     "cuando": "Siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la escarlatina procede del arsénico que contiene el arroz y que, según esa versión, el 80 % del arroz europeo llega del delta del Ganges. La misma lectura afirma que la bacteria cambia de forma para eliminar ese arsénico."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis: la meningitis de Asturias y la minería",
+     "cuando": "Siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura sostiene que la caída de la meningitis en Asturias se explica por el fin de la minería y no por la vacunación."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Ninguna de las páginas leídas relaciona el arsénico del arroz con la escarlatina ni con la meningitis, ni explica el cambio de forma de la bacteria. Tampoco hay en ellas datos sobre la procedencia del arroz que se consume en Europa ni sobre la evolución de la meningitis en Asturias y su relación con la minería o con las vacunas. Las fuentes consultadas describen la escarlatina como una infección por Streptococcus pyogenes y la meningitis meningocócica como infección por Neisseria meningitidis."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -218089,9 +219076,85 @@ window.CRONO = {
       "titulo": "Victorian Web: Darwin y Galton",
       "url": "https://victorianweb.org/victorian/science/darwin/darwingalton.html",
       "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Wikipedia (es): Genes Hox",
+      "url": "https://es.wikipedia.org/wiki/Genes_Hox",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Lamarckismo",
+      "url": "https://es.wikipedia.org/wiki/Lamarckismo",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Selección natural",
+      "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_natural",
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "Lamarck y la primera teoría de la evolución",
+     "cuando": "1809",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El naturalista francés Jean-Baptiste Lamarck formuló a principios del siglo XIX la primera teoría de la evolución biológica. En su libro «Filosofía zoológica» (1809) propuso que las formas de vida no habían sido creadas ni eran inmutables, sino que evolucionaban desde formas más simples a medida que los organismos se adaptaban a los cambios del ambiente. Para explicar los cambios propuso la «herencia de los caracteres adquiridos», que la enciclopedia presenta como no demostrada.\n\nSu teoría no se tuvo en cuenta al formularse. Cincuenta años más tarde, con «El origen de las especies», los evolucionistas y el propio Darwin la rescataron para cubrir el vacío que la selección natural dejaba al no explicar la fuente de la variabilidad. A principios del siglo XX el lamarckismo fue desechado ante la barrera de Weismann, aunque desde entonces ha habido quienes lo reivindican."
+      }
+     ]
+    },
+    {
+     "titulo": "Darwin y la selección natural",
+     "cuando": "Siglo XIX – 1930",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Charles Darwin explicó la evolución por selección natural en «El origen de las especies», formulación que también alcanzó de forma independiente Alfred Russel Wallace. La idea se inspiró en el «Ensayo sobre el principio de la población» de Thomas Malthus. La selección natural parte de tres premisas: el rasgo debe ser heredable, debe existir variabilidad entre los individuos y esa variabilidad debe dar lugar a diferencias de supervivencia o éxito reproductor.\n\nEn la síntesis evolutiva moderna, formulada en los años treinta, la selección natural es la causa más destacada de evolución, con genetistas de poblaciones como Ronald Fisher, J. B. S. Haldane y Sewall Wright. La enciclopedia señala que la selección natural se estudia hoy con experimentos de laboratorio y de campo."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué son los genes Hox",
+     "cuando": "1894 – siglo XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El término «homeosis» lo acuñó William Bateson en 1894 para las variaciones en que unas partes del cuerpo muestran características de otras regiones. Calvin Bridges encontró en 1923 mutaciones homeóticas en la mosca Drosophila melanogaster; unas décadas después Edward Lewis aisló y caracterizó el gen responsable del fenotipo bithorax, y se hallaron otras mutaciones como antennapedia, en la que donde deberían estar las antenas crece un par de patas.\n\nLos genes Hox son un grupo de genes selectores homeóticos, uno de los conjuntos más implicados en el desarrollo embrionario. Expresan factores de transcripción con un dominio de unión al ADN muy conservado, el homeodominio, y actúan como control maestro del eje anteroposterior del cuerpo: su orden en el cromosoma se corresponde casi exactamente con el orden en que se expresan a lo largo de ese eje. Los vertebrados tienen cuatro complejos, Hox a, b, c y d. Una alteración de su expresión produce mutaciones homeóticas."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis sobre Lamarck, Darwin y la sociedad",
+     "cuando": "Siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una lectura sostiene que Darwin impuso las ideas de azar y competencia propias de la Inglaterra colonialista, mientras que Lamarck veía adaptación y colaboración. La misma lectura asocia el darwinismo con el eugenismo, el nazismo y el «postcapitalismo»."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis de la evolución a saltos",
+     "cuando": "Siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura defiende que la evolución avanza a saltos tras cataclismos e intoxicaciones, mediante la reordenación de genes Hox durante el desarrollo embrionario. Añade que los microzimas y los virus habrían originado las primeras bacterias y las cianobacterias."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las páginas leídas describen los genes Hox como reguladores del desarrollo embrionario cuyas alteraciones producen mutaciones homeóticas; no presentan la evolución como una sucesión de saltos tras cataclismos ni explican el origen de las bacterias por microzimas y virus. Tampoco tratan la relación del darwinismo con el eugenismo, el nazismo o el postcapitalismo, ni respaldan que la herencia de los caracteres adquiridos esté demostrada."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -218956,6 +220019,21 @@ window.CRONO = {
       "titulo": "Stanford Encyclopedia of Philosophy: Scientific Revolutions",
       "url": "https://plato.stanford.edu/entries/scientific-revolutions/",
       "consultado": "2026-11-15"
+     },
+     {
+      "titulo": "Wikipedia (es): Revolución científica",
+      "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_cient%C3%ADfica",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Positivismo",
+      "url": "https://es.wikipedia.org/wiki/Positivismo",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): René Descartes",
+      "url": "https://es.wikipedia.org/wiki/Ren%C3%A9_Descartes",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -218978,6 +220056,77 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "La filosofía natural antes de la ciencia moderna",
+     "cuando": "Antigüedad – Edad Media",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Desde la Antigüedad, los conceptos de «ciencia» y «filosofía» eran indisociables. En el esquema medieval de las ramas del conocimiento, el arbor scientiarum, la teología presidía el conjunto, y la separación entre ciencias útiles y humanidades, así como el abandono del latín como lengua científica, se fue produciendo con mucha lentitud.\n\nEl silogismo aristotélico se empleó durante toda la Edad Media en las universidades, donde se enseñaba la escolástica contra la que después se alzó el método cartesiano."
+      }
+     ]
+    },
+    {
+     "titulo": "La revolución científica",
+     "cuando": "1543 – 1687",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La revolución científica es el surgimiento de la ciencia moderna durante la Edad Moderna, asociado a los siglos XVI y XVII, en que nuevas ideas en matemáticas, física, astronomía, biología y química transformaron las visiones antiguas de la realidad. Se cita como comienzo la publicación en 1543 de «De revolutionibus orbium coelestium», de Nicolás Copérnico; una primera fase culminó en 1632 con los «Diálogos» de Galileo Galilei, y la culminación se atribuye a la «gran síntesis» de los «Principia» de Isaac Newton (1687), con las leyes del movimiento y de la gravitación universal.\n\nLa enciclopedia señala que las fechas son discutidas y que el proceso continuó a través del siglo XVIII e influyó en la Ilustración. Francis Bacon impulsó la idea de progreso científico y Galileo defendió a Copérnico y desarrolló la ciencia del movimiento. El término «revolución científica» lo acuñó el filósofo e historiador Alexandre Koyré en 1939 y lo popularizó Butterfield; Thomas Kuhn, en 1962, subrayó que los marcos teóricos no pueden compararse directamente."
+      }
+     ]
+    },
+    {
+     "titulo": "Descartes: mente y materia",
+     "cuando": "1628 – 1650",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "René Descartes nació en 1596 en la Turena y murió en Estocolmo en 1650. Su método filosófico y científico, expuesto en las «Reglas para la dirección de la mente» (1628) y en el «Discurso del método» (1637), establece una ruptura con la escolástica y toma como modelo el método matemático, en un intento de acabar con el silogismo aristotélico.\n\nSu filosofía natural rechaza apelar a causas finales y explica los fenómenos naturales en términos mecánicos. Rompió con la tradición aristotélica al establecer un dualismo sustancial entre alma o pensamiento (res cogitans) y cuerpo o extensión (res extensa); consideraba al animal una «máquina»."
+      }
+     ]
+    },
+    {
+     "titulo": "El positivismo y el siglo XIX",
+     "cuando": "1800 – 1962",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El positivismo sostiene que todo conocimiento genuino se limita a los hallazgos «positivos», perceptibles por los sentidos y verificables, y rechaza la metafísica y la teología como fuentes de conocimiento. Su forma moderna la formuló Auguste Comte (1798-1857) a comienzos del siglo XIX, que describió la historia del pensamiento como una evolución por etapas: religiosa, metafísica y científica o positiva.\n\nLa enciclopedia asocia el positivismo con pensadores como Saint-Simon, John Stuart Mill, Charles Darwin, Herbert Spencer, Nietzsche o Ernst Mach. En el siglo XX el énfasis se desplazó hacia la lógica."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis de las tres etapas",
+     "cuando": "Siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el triunfo de la visión materialista se produjo en tres momentos: la interpretación radical de la lógica aristotélica, la separación cartesiana entre pensamiento y materia, y el siglo XIX de Darwin y Marx."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis sobre ciencia, técnica y materia",
+     "cuando": "Siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura distingue entre ciencia y técnica y afirma que no puede hacerse investigación fundamental partiendo de la tecnología, citando el MIT, y que la ciencia de base sigue tan muerta como en el siglo XIX.\n\nConcluye además que el materialismo es una creencia, que la materia resulta de la conciencia, que no hay dualidad onda-partícula y que el electrón sería un toroide; sostiene que la astrología ya podría demostrarse y que quien esto afirma era materialista en 2008."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las páginas leídas describen la revolución científica como un proceso prolongado entre los siglos XVI y XVIII, en el que intervienen Bacon, Copérnico, Galileo, Descartes y Newton, y presentan el positivismo como un movimiento del siglo XIX, no como una secuencia única de tres momentos. No hay en ellas datos sobre el electrón como toroide, sobre la ausencia de dualidad onda-partícula, sobre la demostrabilidad de la astrología, sobre la inversión entre materia y conciencia ni sobre la parálisis de la ciencia de base en el siglo XXI."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -219039,9 +220188,95 @@ window.CRONO = {
       "titulo": "Full Fact: glifosato, vacunas y cáncer (afirmaciones engañosas)",
       "url": "https://fullfact.org/online/monsanto-glyphosate-cancer-vaccines/",
       "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Wikipedia (es): Glifosato",
+      "url": "https://es.wikipedia.org/wiki/Glifosato",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Enfermedad autoinmunitaria",
+      "url": "https://es.wikipedia.org/wiki/Enfermedad_autoinmunitaria",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Glicina",
+      "url": "https://es.wikipedia.org/wiki/Glicina",
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "La glicina y el glifosato",
+     "cuando": "1820 – 2000",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La glicina es uno de los aminoácidos que forman las proteínas y el más pequeño de los veinte; es el único no quiral, no es esencial en la dieta y actúa como neurotransmisor inhibidor. Fue aislada de la gelatina en 1820 por Henri Braconnot y su estructura se describió en 1858.\n\nEl glifosato es un herbicida de amplio espectro, N-fosfonometilglicina, un aminofosfonato análogo del aminoácido natural glicina. Su actividad herbicida la descubrió en 1970 John E. Franz en Monsanto. Mata las plantas inhibiendo la enzima EPSPS, que impide la síntesis de los aminoácidos fenilalanina, tirosina y triptófano; esa ruta no existe en los animales. Es el principio activo de Roundup y el herbicida más utilizado del mundo. La patente de Roundup expiró en 2000 y Bayer compró Monsanto en 2018. Monsanto patentó en algunos países la soja transgénica resistente a glifosato."
+      }
+     ]
+    },
+    {
+     "titulo": "La controversia toxicológica",
+     "cuando": "1993 – 2023",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1993 la Agencia de Protección Ambiental de Estados Unidos y la Organización Mundial de la Salud clasificaron los herbicidas con glifosato como de baja toxicidad. El consenso entre las agencias reguladoras nacionales y las organizaciones científicas es que los usos etiquetados no han demostrado evidencia de carcinogenicidad humana, y la revisión de la Unión Europea concluyó que no había efectos adversos para la salud humana o animal.\n\nEn marzo de 2015, sin embargo, la Agencia Internacional para la Investigación del Cáncer lo clasificó como «probablemente carcinógeno para los seres humanos» (grupo 2A), con evidencia limitada de linfoma no Hodgkin en humanos y convincente en animales de laboratorio. En 2017 la ECHA lo mantuvo como no carcinógeno pero tóxico para la vida acuática, y California lo incluyó en su lista de productos cancerígenos. En 2023 se publicó un estudio que relacionaba la exposición al glifosato con un marcador biológico de daño neurológico."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué es una enfermedad autoinmunitaria",
+     "cuando": "Siglo XX – siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Una enfermedad autoinmunitaria es una alteración causada por el sistema inmunitario del propio individuo, que ataca y destruye sus órganos y tejidos sanos en lugar de protegerlos. Se han identificado más de ochenta, y entre las más comunes la enciclopedia cita la enfermedad celíaca, la diabetes tipo 1, la artritis reumatoide, el lupus eritematoso sistémico y la esclerosis múltiple.\n\nSe acepta que en su aparición intervienen factores ambientales y genes de susceptibilidad: menos del 10 % de las personas con mayor susceptibilidad genética desarrollan la enfermedad, lo que sugiere un desencadenante ambiental. Se han propuesto mecanismos como la imitación molecular o la exposición de autoantígenos por daño en los tejidos."
+      }
+     ]
+    },
+    {
+     "titulo": "El bulo de la celiaquía",
+     "cuando": "2013 – siglo XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 2013 se acusó falsamente al glifosato de ser el causante de la enfermedad celíaca en lugar del gluten. La hipótesis la plantearon Samsel y Seneff en un único artículo y se extendió por los medios, las redes sociales y páginas web. La enciclopedia señala que después se demostró que sus conclusiones no estaban respaldadas por ninguna evidencia científica y que la enfermedad celíaca se describió por primera vez hace unos dos mil años, mucho antes de que se usara el glifosato."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis de la sustitución de glicina",
+     "cuando": "Siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el glifosato es una glicina modificada que sustituye a la glicina en proteínas como la tiroglobulina, las peroxidasas, la insulina o la vaina de mielina. Según esa lectura, los anticuerpos serían «pegatinas» para sacar el glifosato del organismo y no ataques al propio cuerpo, de modo que no habría enfermedades autoinmunes sino cuadros por intoxicación. Las enfermedades autoinmunes tiroideas y hepática vendrían de esa sustitución en la tiroglobulina y en las peroxidasas."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis de las alergias, la celiaquía y las vacunas",
+     "cuando": "Siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "La misma lectura afirma que las alergias y la celiaquía serían reacciones al glifosato, no enfermedades por otras causas. Añade que el glifosato iría en el vial de una vacuna."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las páginas leídas no describen al glifosato como una glicina modificada que sustituya a la glicina en proteínas humanas ni recogen la tesis de los anticuerpos como «pegatinas», la del origen del glifosato de las alergias o la presencia de glifosato en vacunas. La enfermedad celíaca aparece, en cambio, entre las enfermedades autoinmunitarias reconocidas, y la hipótesis de que el glifosato la causara se califica de bulo sin respaldo científico."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -219098,9 +220333,85 @@ window.CRONO = {
       "titulo": "OMS: History of influenza vaccination",
       "url": "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-influenza-vaccination",
       "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Wikipedia (es): Pandemia de gripe de 1918",
+      "url": "https://es.wikipedia.org/wiki/Pandemia_de_gripe_de_1918",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Historia de la radio",
+      "url": "https://es.wikipedia.org/wiki/Historia_de_la_radio",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Vacuna contra la gripe",
+      "url": "https://es.wikipedia.org/wiki/Vacuna_contra_la_gripe",
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "La pandemia de 1918",
+     "cuando": "1917 – 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La pandemia de gripe de 1918, conocida como gripe española, fue causada por un brote del virus de la gripe tipo A, subtipo H1N1. Sus víctimas incluyeron a jóvenes y adultos sanos, y en solo un año acabó con la vida de entre 20 y 40 millones de personas. Se notificó por primera vez el 4 de marzo de 1918 en Fort Riley (Kansas), aunque en el otoño de 1917 hubo una primera oleada en al menos catorce campamentos militares de Estados Unidos.\n\nSe llamó gripe española porque España no participaba en la Primera Guerra Mundial y no censuraba la información. La segunda oleada de 1918 concentró alrededor del 75 % de las muertes; en 1919 la enfermedad fue mucho menos virulenta y en 1920 hubo un último repunte. La tasa de mortalidad no se conoce con exactitud y el origen del virus sigue siendo objeto de debate."
+      }
+     ]
+    },
+    {
+     "titulo": "El virus y su reconstrucción",
+     "cuando": "2001 – 2005",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los científicos han empleado tejidos de víctimas conservados para estudiar y reproducir el virus. El 26 de febrero de 2001 se reconstruyó por primera vez un virus quimera con un segmento del virus de 1918, y el 5 de octubre de 2005 se publicó en «Science» la reconstrucción completa del virus de la gripe de 1918 a partir de muestras históricas de tejidos analizadas por el grupo de Jeffrey Taubenberger, mediante genética inversa y en un laboratorio de bioseguridad de nivel 3 de los CDC.\n\nLas similitudes de la reconstrucción con virus aviarios llevaron a los investigadores a considerar un origen aviar, aunque otros estudios proponen un mamífero no humano. Una de las conclusiones fue que el virus mata por una tormenta de citoquinas."
+      }
+     ]
+    },
+    {
+     "titulo": "La radio en 1918",
+     "cuando": "1873 – 1920",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las bases de la propagación de ondas electromagnéticas las describió Maxwell entre 1861 y 1865, y Hertz demostró su existencia en 1888. Desde 1894 Marconi construyó un sistema comercial de telegrafía inalámbrica y en 1906 Fessenden hizo la primera radiodifusión de audio. La primera emisora que retransmitió regularmente un programa radiofónico de entretenimiento empezó el 20 de agosto de 1920 en Míchigan (WWJ).\n\nLa página sobre la pandemia de 1918 no menciona la radio ni las ondas electromagnéticas entre sus causas."
+      }
+     ]
+    },
+    {
+     "titulo": "Las vacunas",
+     "cuando": "1918 – 1945",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Según la enciclopedia, en 1918 no había vacuna contra la gripe: los primeros estudios eficaces comenzaron en 1931 y en los años cuarenta el ejército de Estados Unidos desarrolló las primeras vacunas inactivadas aprobadas para la gripe, que se usaron en la Segunda Guerra Mundial. Sí se intentaron vacunas y sueros contra varios tipos de neumococos y contra Haemophilus influenzae, entonces considerado el agente causal. La vacuna antigripal actual es anual y puede ser inactivada o viva atenuada; las autorizadas contienen H3N2 y H1N1 del virus tipo A y un virus tipo B."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis de la vacunación y la radio",
+     "cuando": "Siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la gripe de 1918 no fue gripe ni virus de la influenza, sino que la causaron la vacunación masiva del ejército estadounidense, con vacunas de neumococo e influenza, y la implantación de la radio, en un invierno duro y de hambruna. La misma lectura extiende ese patrón al radar y a las gripes posteriores."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Las páginas leídas identifican la pandemia como gripe A (H1N1) y describen la reconstrucción del virus; no atribuyen la pandemia a la radio, al radar ni a vacunas. Subrayan además que en 1918 no existía vacuna antigripal y que las primeras se desarrollaron en las décadas de 1930 y 1940. No se ha encontrado en lo leído ningún dato que relacione las ondas de radio con la gripe de 1918 ni con las posteriores, ni que respalde la hambruna o el invierno duro como causa."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -219893,6 +221204,21 @@ window.CRONO = {
       "titulo": "NOAA, «Can humans drink seawater?»",
       "url": "https://oceanservice.noaa.gov/facts/drinksw.htmL",
       "consultado": "2026-11-18"
+     },
+     {
+      "titulo": "Wikipedia (en): Detoxification (alternative medicine)",
+      "url": "https://en.wikipedia.org/wiki/Detoxification_(alternative_medicine)",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Seawater",
+      "url": "https://en.wikipedia.org/wiki/Seawater",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Liver",
+      "url": "https://en.wikipedia.org/wiki/Liver",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -219904,6 +221230,67 @@ window.CRONO = {
     }
    ],
    "estado": "borrador",
+   "detalle": [
+    {
+     "titulo": "De los purgantes a las curas detox",
+     "cuando": "1830 – 1970",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La desconfianza hacia los purgantes se generalizó hacia la década de 1830. En el siglo XIX, la bioquímica y la microbiología parecieron respaldar la teoría de la auto-intoxicación, pero a principios del siglo XX las prácticas de desintoxicación cayeron rápidamente en desuso. La idea siguió presente en el imaginario popular y entre practicantes de medicinas alternativas, y resurgió con el auge de estas en la década de 1970.\n\nCon el movimiento ecologista, muchas dietas llamadas detox usaron el formato de dieta como plataforma política para denunciar la contaminación. Entre las prácticas que se engloban bajo el nombre de desintoxicación están las dietas, el ayuno, tomar o evitar determinados alimentos y hierbas, la limpieza de colon, la quelación y ciertas terapias intravenosas."
+      }
+     ]
+    },
+    {
+     "titulo": "La crítica científica a las curas detox",
+     "cuando": "2008 – 2015",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Científicos y organismos de salud han criticado el concepto de desintoxicación por su base científica poco sólida y por la falta de pruebas de lo que promete. Las «toxinas» suelen quedar sin definir y hay poca o ninguna evidencia de que se acumulen en los pacientes. La organización británica Sense about Science calificó algunas dietas y productos detox de «pérdida de tiempo y dinero», y la Asociación Británica de Dietética consideró la idea «un sinsentido» y «un mito de marketing».\n\nUna revisión de 2015 de la evidencia clínica concluyó que no hay pruebas convincentes para usar dietas detox con el fin de controlar el peso o eliminar toxinas, y que, por sus costes, afirmaciones sin fundamento y posibles riesgos, los profesionales sanitarios deberían desaconsejarlas. El toxicólogo Alan Boobis advirtió de que los sistemas propios de desintoxicación del cuerpo son sofisticados y versátiles, y de que los tratamientos detox sin probar podrían perturbarlos y hacer más mal que bien.\n\nEl detox sigue siendo popular y se ha convertido en un negocio rentable. Sus defensores suelen atribuir los resultados al efecto placebo, a mejoras psicosomáticas o a la recuperación natural de una enfermedad."
+      }
+     ]
+    },
+    {
+     "titulo": "La pauta de infusiones por ciclos",
+     "cuando": "2021",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una pauta difundida el 1 de febrero de 2021 propone «limpiar» el hígado y los riñones con infusiones de hierbas administradas por ciclos. La misma fuente sostiene que la «mafia farmacéutica» persigue a quienes informan de estas pautas."
+      }
+     ]
+    },
+    {
+     "titulo": "El agua de mar en ayunas",
+     "cuando": "2021",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "La misma pauta recomienda beber un vaso de agua de mar pura en ayunas para limpiar el intestino."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué hacen el hígado, los riñones y el agua de mar",
+     "cuando": "Hoy",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El hígado es un órgano metabólico mayor que realiza la desintoxicación del organismo, además de sintetizar proteínas y otras sustancias necesarias para la digestión. Descompone o transforma muchos productos de desecho y la mayoría de los medicamentos; a veces el metabolito resultante es más tóxico que el fármaco original. Las toxinas se conjugan para poder eliminarse por la bilis o la orina, y el hígado convierte el amoníaco en urea, que se excreta en la orina. Los riñones filtran la sangre y retiran las sustancias dañinas para que se procesen y se eliminen. El concepto comercial de «desintoxicación» no debe confundirse con esa función natural del hígado y los riñones.\n\nEl agua de mar tiene una salinidad media de aproximadamente el 3,5 %, sobre todo de sodio y cloro. Beberla para hidratarse es contraproducente: hay que excretar por la orina más agua para eliminar la sal que la que aporta el agua de mar. La concentración de sodio del agua de mar supera la capacidad máxima de concentración del riñón; si se bebe, el sodio en sangre puede subir hasta niveles tóxicos, sacar agua de las células e interferir en la conducción nerviosa, con riesgo de convulsión y arritmia cardíaca mortales. Los manuales de supervivencia desaconsejan beberla. Un resumen de 163 viajes en balsa estimó una mortalidad del 39 % entre quienes bebieron agua de mar frente al 3 % de quienes no lo hicieron.\n\nAlgunas hierbas pueden interactuar con medicamentos o dañar el hígado, y beber agua de mar en ayunas añade una carga de sodio que puede deshidratar y resultar peligrosa."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No hay pruebas sólidas de que las limpiezas con infusiones eliminen toxinas; el hígado y los riñones ya cumplen esa función. Las fuentes leídas no identifican qué hierbas concretas ni qué ciclos comprende la pauta, ni se ha localizado un ensayo clínico sobre ella. La afirmación de que una mafia farmacéutica persigue a quienes difunden estas pautas no tiene respaldo en lo consultado."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -221919,9 +223306,89 @@ window.CRONO = {
       "titulo": "21 CFR 610.15: Constituent materials (límites de aluminio)",
       "url": "https://www.law.cornell.edu/cfr/text/21/610.15",
       "consultado": "2026-12-07"
+     },
+     {
+      "titulo": "Wikipedia (en): Blood–brain barrier",
+      "url": "https://en.wikipedia.org/wiki/Blood%E2%80%93brain_barrier",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Folic acid",
+      "url": "https://en.wikipedia.org/wiki/Folic_acid",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Vaccines and autism",
+      "url": "https://en.wikipedia.org/wiki/Vaccines_and_autism",
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "La barrera hematoencefálica",
+     "cuando": "Siglo XX – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La barrera hematoencefálica es una frontera muy selectiva y semipermeable de células endoteliales que regula el paso de solutos y sustancias químicas entre la sangre y el sistema nervioso central. La forman células endoteliales de la pared capilar, pies de astrocitos y pericitos. Deja pasar algunas moléculas pequeñas por difusión pasiva y transporta de forma activa nutrientes como la glucosa y los aminoácidos. Restringe patógenos, moléculas grandes o hidrófilas y factores inmunitarios periféricos, y permite el paso de oxígeno, dióxido de carbono, hormonas y pequeñas moléculas no polares.\n\nLa barrera parece ser funcional en el momento del nacimiento. La glicoproteína P, un transportador, ya existe en el endotelio embrionario, y las mediciones de captación cerebral de solutos en sangre mostraron que las células endoteliales del recién nacido son funcionalmente similares a las adultas. No todos los vasos del cerebro tienen estas propiedades: los órganos circunventriculares poseen capilares muy permeables."
+      }
+     ]
+    },
+    {
+     "titulo": "El ácido fólico y el tubo neural",
+     "cuando": "Siglo XX – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El ácido fólico es la forma sintética de la vitamina B9, el folato: el organismo lo convierte en folato. Se usa como suplemento y para fortificar alimentos porque es más estable durante el procesamiento y el almacenamiento. El folato es necesario para fabricar ADN y ARN y para metabolizar aminoácidos. El cuerpo no lo produce y debe obtenerlo de la dieta.\n\nLa deficiencia de folato en el embarazo se relaciona con defectos del tubo neural, como la anencefalia y la espina bífida. Se cree que los niveles bajos al comienzo del embarazo están detrás de más de la mitad de los casos. Los Centros para el Control y la Prevención de Enfermedades de Estados Unidos (CDC) recomiendan 400 microgramos diarios de ácido fólico desde al menos un mes antes del embarazo. Más de 80 países fortifican alimentos con ácido fólico. Un metaanálisis halló un 30 % menos de nacimientos vivos con espina bífida en países con fortificación obligatoria, y algunos países comunicaron descensos superiores al 50 %; en Estados Unidos la fortificación evita cerca de 1300 casos al año.\n\nLa suplementación materna con ácido fólico durante el embarazo se asocia con un menor riesgo de autismo en los hijos en poblaciones asiáticas, europeas y americanas. La deficiencia de folato cerebral, a menudo causada por anticuerpos contra el receptor alfa, es frecuente en el autismo; el tratamiento con ácido folínico parece seguro y puede mejorar algunos síntomas. El ácido fólico alrededor de la concepción sigue recomendado por su papel frente a los defectos del tubo neural."
+      }
+     ]
+    },
+    {
+     "titulo": "Vacunas y autismo: la acusación y su refutación",
+     "cuando": "1998 – 2010",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La idea de un vínculo entre la vacuna triple vírica (MMR) y el autismo se hizo popular tras un artículo de Andrew Wakefield y otros publicado en The Lancet en 1998. El artículo se retiró en 2010 y Wakefield fue expulsado del registro médico británico; se ha descrito como uno de los fraudes médicos más dañinos del último siglo. En 2009 se informó de que había manipulado datos de pacientes, y un artículo del British Medical Journal de 2011 describió cómo lo hizo para llegar a una conclusión predeterminada. La investigación posterior atribuyó a errores de laboratorio el resultado que Wakefield presentó como propio.\n\nInvestigaciones amplias sobre vacunas e ingredientes han mostrado que no causan autismo. La Organización Mundial de la Salud, el NHS británico, los CDC, la FDA y grandes estudios epidemiológicos mantienen que las vacunas son seguras y que el autismo no puede atribuirse a la vacunación. En 2004, el Instituto de Medicina de Estados Unidos concluyó que las pruebas epidemiológicas favorecían rechazar una relación causal entre la triple vírica o las vacunas con timerosal y el autismo. Un tribunal de 2009 negó indemnizaciones a padres que alegaban esa relación.\n\nEl timerosal es un conservante con etilmercurio que se usó en pequeñas cantidades en algunas vacunas de varias dosis. Se retiró de las vacunas comunes de Estados Unidos y la Unión Europea, salvo algunas de gripe, y la idea de que cause autismo se considera refutada. Las sales de aluminio se usan como adyuvante en varias vacunas, entre ellas las de la difteria, el tétanos y la tos ferina, la neumocócica conjugada, la del papiloma humano y la de la hepatitis B, con décadas de seguimiento de seguridad. No hay evidencia científica sustancial de que los adyuvantes de aluminio se relacionen con el autismo. La normativa estadounidense limita el aluminio por dosis a 0,85 mg si se mide por análisis, 1,14 mg si se calcula por lo añadido y 1,25 mg con autorización expresa; los CDC señalan que los adyuvantes pueden causar más reacciones locales y sistémicas."
+      }
+     ]
+    },
+    {
+     "titulo": "El paracetamol en el embarazo",
+     "cuando": "2025",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En septiembre de 2025, la Agencia Europea de Medicamentos (EMA) y la Agencia Española de Medicamentos y Productos Sanitarios (AEMPS) no hallaron pruebas de que el paracetamol tomado durante el embarazo cause autismo. La EMA mantuvo sin cambios sus recomendaciones sobre su uso en el embarazo."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis sobre la barrera, las vacunas y el ácido fólico",
+     "cuando": "Actualidad",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que el niño nace con la barrera hematoencefálica inmadura y que las microondas la hacen más permeable. Según esta tesis, las vacunas llevarían mercurio, aluminio, polisorbato 80, fenol, ADN de células fetales y un fragmento del virus SV40, sustancias que causarían neuroinflamación, se recombinarían con el ADN del niño y provocarían trastornos como dislexia, retraso del habla y autismo."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma tesis afirma que el ácido fólico sintético bloquea el receptor alfa del folato e impide que el folato natural llegue al cerebro y al feto."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La evidencia epidemiológica no apoya que las vacunas causen autismo, y la barrera hematoencefálica parece funcional al nacer. El artículo consultado no menciona las microondas como causa de mayor permeabilidad. Sobre el ácido fólico sintético, las revisiones consideran plausible que el ácido sin metabolizar compita con el folato natural por el receptor alfa, pero no lo han demostrado; la cuestión sigue abierta. El ácido fólico periconcepcional continúa recomendado. No se ha comprobado la neuroinflamación, la recombinación con el ADN del niño ni los trastornos del habla o la dislexia que sostiene la tesis."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -223412,9 +224879,85 @@ window.CRONO = {
       "titulo": "PolitiFact: la prohibición del DDT no detuvo la epidemia de polio; las vacunas sí (2023)",
       "url": "https://www.politifact.com/factchecks/2023/jan/25/instagram-posts/ddt-ban-didnt-stop-us-polio-epidemic-vaccines-did",
       "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Wikipedia (en): Polio",
+      "url": "https://en.wikipedia.org/wiki/Polio",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): DDT",
+      "url": "https://en.wikipedia.org/wiki/DDT",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Polio eradication",
+      "url": "https://en.wikipedia.org/wiki/Polio_eradication",
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "Una enfermedad antigua",
+     "cuando": "Antigüedad – 1909",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La poliomielitis es una enfermedad infecciosa causada por el poliovirus. Existe desde hace miles de años: hay pinturas y esculturas egipcias que muestran a personas con miembros atrofiados, y los restos de una adolescente hallados en una tumba de hace 4000 años en los Emiratos Árabes Unidos presentan síntomas característicos. La primera descripción clínica la dio el médico inglés Michael Underwood en 1789.\n\nLas grandes epidemias comenzaron a finales del siglo XIX en Europa y Estados Unidos. En 1908 se transmitió la enfermedad a monos con líquido de médula espinal filtrado de un niño fallecido, y en 1909 el virus lo identificó el inmunólogo austriaco Karl Landsteiner. Todavía no existían las vacunas ni se usaba el DDT como insecticida."
+      }
+     ]
+    },
+    {
+     "titulo": "El DDT: de insecticida a contaminante",
+     "cuando": "1874 – 2004",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El DDT se sintetizó por primera vez en 1874. Su acción insecticida la descubrió en 1939 el químico suizo Paul Hermann Müller, que recibió el Nobel de Medicina en 1948. Se usó en la segunda mitad de la Segunda Guerra Mundial contra enfermedades transmitidas por insectos, como el tifus y la malaria, y en octubre de 1945 ya estaba a la venta al público en Estados Unidos. Desde los años cuarenta y cincuenta se roció también contra la polio, sin efecto.\n\nEntre 1950 y 1980 se utilizó ampliamente en agricultura, con más de 40 000 toneladas al año en el mundo. En Estados Unidos se aplicaron más de 600 000 toneladas antes de la prohibición de 1972. El uso agrícola alcanzó su máximo en 1959 y la producción en 1963. La publicación en 1962 de «Primavera silenciosa», de Rachel Carson, centró la oposición al DDT. En 1972 se prohibió su uso agrícola en Estados Unidos. El Convenio de Estocolmo sobre contaminantes orgánicos persistentes, en vigor desde 2004, prohibió mundialmente su uso agrícola, pero eximió el uso en salud pública dentro de las directrices de la OMS. El DDT sigue teniendo un uso limitado para controlar vectores de enfermedades como la malaria."
+      }
+     ]
+    },
+    {
+     "titulo": "Las vacunas de Salk y Sabin",
+     "cuando": "1952 – 1979",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La vacuna inactivada por vía inyectable (IPV) la desarrolló Jonas Salk en 1952 en la Universidad de Pittsburgh y se anunció el 12 de abril de 1955. Se basa en poliovirus inactivado con formalina. Con dos dosis, el 90 % o más de las personas desarrolla anticuerpos protectores frente a los tres serotipos, y con tres dosis al menos el 99 % queda inmune.\n\nAlbert Sabin desarrolló después la vacuna oral (OPV), con virus vivo atenuado, que se usa desde 1961. Una sola dosis trivalente produce inmunidad frente a los tres serotipos en alrededor del 50 % de los vacunados; tres dosis generan anticuerpos protectores en la mayoría. Tras la introducción de las vacunas en los años cincuenta, la incidencia de la polio cayó rápidamente. Según los CDC, Estados Unidos pasó de unos 15 000 casos anuales de parálisis en los años cincuenta a unos 10 en los setenta, un descenso que coincidió con la vacuna, no con la retirada del DDT."
+      }
+     ]
+    },
+    {
+     "titulo": "La erradicación mundial",
+     "cuando": "1988 – 2024",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En 1988 comenzó la Iniciativa Mundial para la Erradicación de la Polio, impulsada por la OMS, UNICEF y la Fundación Rotaria, con los CDC y la Fundación Gates. Con las vacunas oral e inactivada, los casos de polio salvaje pasaron de unos 350 000 estimados en 1988 a 30 confirmados en 2022, una reducción superior al 99 %. El poliovirus salvaje de tipo 2 se declaró erradicado en 2015 y el de tipo 3 en 2019; desde entonces todos los casos salvajes son del tipo 1. Hacia octubre de 2023 solo Pakistán y Afganistán seguían siendo endémicos.\n\nLa vacuna oral puede causar, en casos muy raros, polio paralítica asociada a la vacuna, aproximadamente uno por cada 2,7 millones de dosis. En poblaciones con baja cobertura, el virus atenuado puede circular, mutar y recuperar virulencia: es el poliovirus derivado de la vacuna. En 2024 causó 312 casos confirmados de polio paralítica en 21 países, más que los casos de virus salvaje. La vacuna inactivada no tiene ese riesgo, pero es más cara, logísticamente difícil y no produce inmunidad de contacto. En diciembre de 2023 se autorizó una nueva vacuna oral modificada genéticamente (nOPV2) para reducir ese riesgo."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis de la intoxicación por DDT y arseniatos",
+     "cuando": "Actualidad",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la polio fue una intoxicación por DDT y arseniatos de plomo y calcio. Según esta tesis, la caída de los casos se debió a prohibir el DDT y no a la vacuna, que habría causado rebrotes."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La cronología no encaja con la tesis: la polio existe desde la antigüedad, hubo epidemias desde finales del siglo XIX y el virus se transmitió a monos en 1908, décadas antes de que el DDT se usara como insecticida en los años cuarenta. El DDT se roció contra la polio sin efecto, y la caída de los casos coincidió con la vacuna. No se ha encontrado respaldo a que los arseniatos de plomo y calcio causaran la enfermedad. Las vacunas orales sí pueden causar casos rarísimos de polio paralítica asociada a la vacuna y poliovirus derivado de la vacuna, pero no explican el descenso histórico."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -224225,9 +225768,75 @@ window.CRONO = {
       "titulo": "Chemistry World: Mpemba effect in hot water",
       "url": "https://www.chemistryworld.com/news/mpemba-effect-in-hot-water-after-doubt-cast-on-its-existence/2500087.article",
       "consultado": "2026-11-16"
+     },
+     {
+      "titulo": "Wikipedia (en): Properties of water",
+      "url": "https://en.wikipedia.org/wiki/Properties_of_water",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Mpemba effect",
+      "url": "https://en.wikipedia.org/wiki/Mpemba_effect",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Supercooling",
+      "url": "https://en.wikipedia.org/wiki/Supercooling",
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "El agua que sigue líquida bajo cero",
+     "cuando": "1724 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El agua se congela normalmente a 0 °C, pero puede enfriarse por debajo de esa temperatura sin hacerse sólida: es el sobreenfriamiento. El fenómeno lo describió por primera vez Daniel Gabriel Fahrenheit en 1724. El agua pura puede sobreenfriarse a presión estándar hasta su punto de nucleación homogénea, en torno a 231 K (−42 °C), si no se agita mecánicamente. Con agua desmineralizada químicamente pueden alcanzarse hasta −48,3 °C. Para ello el agua debe estar pura y libre de lugares donde se formen cristales.\n\nEl agua sobreenfriada aparece de forma natural en gotas de nubes y en animales y plantas. Si se enfría muy rápido se puede evitar la cristalización y obtener agua vítrea, un sólido amorfo."
+      }
+     ]
+    },
+    {
+     "titulo": "El efecto Mpemba",
+     "cuando": "1963 – 2024",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El efecto Mpemba es la observación de que un líquido muy caliente puede congelarse antes que uno más frío, con volúmenes y condiciones similares. Lleva el nombre del estudiante tanzano Erasto Mpemba, que lo describió en 1963 al notar que una mezcla de helado caliente se congelaba antes que una fría. El físico Denis Osborne repitió el experimento y publicó los resultados con él en 1969. En su prueba, con muestras de 70 ml en vasos de 100 ml, el tiempo hasta empezar a congelarse fue mayor con una temperatura inicial de 25 °C y mucho menor con unos 90 °C.\n\nEl efecto se observó primero en helado y agua, y después en otros coloides, aleaciones magnéticas y sistemas cuánticos. No se da en todos los ambientes ni en todos los montajes experimentales. Los estudios con agua arrojan resultados mezclados: algunos no encuentran un efecto reproducible y los físicos siguen divididos sobre su definición precisa y sus mecanismos. En 2016, Burridge y Linden concluyeron que no había evidencia que apoyara observaciones significativas del efecto; en 2021 se describió una forma de reproducirlo de manera fiable y en 2024 se halló que gotas calientes se congelaban antes que las frías en determinadas condiciones."
+      }
+     ]
+    },
+    {
+     "titulo": "El catálogo y el enlace de hidrógeno",
+     "cuando": "Actualidad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El catálogo de Martin Chaplin, de la London South Bank University, recoge unas 70-74 anomalías del agua, no más de 200. Todas se atribuyen sobre todo al enlace de hidrógeno. En el agua, cada molécula puede formar hasta cuatro enlaces de hidrógeno y se crea una red tridimensional abierta. Otros compuestos como el fluoruro de hidrógeno, el amoniaco o el metanol también forman enlaces de hidrógeno, pero no muestran propiedades anómalas parecidas porque no pueden formar cuatro.\n\nPor ese enlace el hielo es menos denso que el agua líquida, la densidad del agua alcanza su máximo a 3,98 °C y disminuye al enfriarse por debajo, y el agua tiene un punto de ebullición de 100 °C relativamente alto para su masa molecular y una gran capacidad calorífica: 4184 J/(kg·K) a 20 °C, la segunda más alta entre las sustancias heteroatómicas. Su calor de vaporización también es alto. Estas propiedades permiten al agua moderar las variaciones de temperatura del clima terrestre."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis de las más de 200 anomalías",
+     "cuando": "Actualidad",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien afirma que el agua tiene más de 200 propiedades anómalas que contradicen lo que sería esperable y que gracias a ellas existe la vida. Como ejemplo de anomalía sostiene que el agua a 60 °C se congela antes que a 20 °C y que, según la geometría, puede seguir líquida a −40 °C."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El catálogo consultado recoge unas 70-74 anomalías, no más de 200. El efecto Mpemba es discutido: hay experimentos a favor en condiciones muy concretas y otros que dudan de su existencia; el artículo leído no fija el ejemplo de 60 °C frente a 20 °C. Que el agua pueda seguir líquida a −40 °C se debe al sobreenfriamiento de agua pura y libre de núcleos de cristalización, no a una propiedad general. Que las anomalías sean la razón de que exista la vida es una afirmación de la tesis que no se ha comprobado en lo leído."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -224776,6 +226385,21 @@ window.CRONO = {
       "titulo": "Skeptical Inquirer (1999): el «discurso» de Seattle",
       "url": "https://cdn.centerforinquiry.org/wp-content/uploads/sites/29/1999/03/22164948/p44.pdf",
       "consultado": "2026-11-13"
+     },
+     {
+      "titulo": "Wikipedia (en): Indra's net",
+      "url": "https://en.wikipedia.org/wiki/Indra%27s_net",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Huayan",
+      "url": "https://en.wikipedia.org/wiki/Huayan",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Chief Seattle",
+      "url": "https://en.wikipedia.org/wiki/Chief_Seattle",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -224798,6 +226422,71 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "La red en la tradición védica y el budismo Mahayana",
+     "cuando": "Hacia 1000 a. C. – siglo III",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Atharva Veda, compuesto hacia el año 1000 a. C., menciona una red del dios Indra como arma para atrapar enemigos. Según el estudioso Teun Goudriaan, la red también significa magia o ilusión, y el término indrajala, «red de Indra», designó después las prácticas ocultas de los magos. El estudioso Rajiv Malhotra sostiene que esa es la referencia más antigua a la red, pero Alexander Owens considera que exagera su importancia.\n\nEn el budismo Mahayana, la metáfora de la red de Indra se desarrolló en el siglo III en el «Buddhāvataṃsaka Sūtra», el Sutra de la Guirnalda de Budas."
+      }
+     ]
+    },
+    {
+     "titulo": "El Huayan y la red de joyas",
+     "cuando": "Siglos VI – VIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La escuela Huayan, del budismo Mahayana, se desarrolló en China durante la dinastía Tang (618-907) y se basa ante todo en el «Buddhāvataṃsaka Sūtra» y en las obras de sus patriarcas, como Zhiyan (602-668) y Fazang (643-712). La imagen de la red de Indra la desarrolló esta escuela entre los siglos VI y VIII.\n\nEs una red infinita que pertenece al dios védico Indra y cuelga sobre su palacio en el monte Meru. En cada vértice hay una joya facetada, y cada joya refleja a todas las demás; a su vez, cada joya reflejada refleja a todas las otras, en un proceso de reflejos sin fin. La escuela Huayan la usa para describir la interconexión o «interfusión perfecta» de todos los fenómenos del universo, y la interpenetración del microcosmos y el macrocosmos. Según Bryan Van Norden, en esa tradición cada cosa depende, para existir y para ser lo que es, de todas las demás.\n\nEl tercer patriarca, Fazang, usó la red como símil para enseñar. Ante la emperatriz Wu explicó la interpenetración con una estatua de oro de un león: en cada ojo, oreja, miembro y pelo del león hay un león de oro, y en cada pelo entran a la vez todos los leones, hasta el infinito."
+      }
+     ]
+    },
+    {
+     "titulo": "El discurso del jefe Seattle",
+     "cuando": "1854 – 1960",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El jefe Seattle fue un líder de los pueblos duwamish y suquamish. En 1854 pronunció un discurso en su lengua, el lushootseed, ante Isaac Stevens durante una visita a la ciudad de Seattle. El pionero Henry A. Smith tomó notas. En 1887, treinta y tres años después, se reconstruyó un texto a partir de esas notas y se publicó en el «Seattle Sunday Star». Según el historiador Walt Crowley, la versión de Smith estaba «necesariamente filtrada», embellecida y hecha con notas incompletas; no hay corroboración de las palabras exactas.\n\nEn 1929 Clarence C. Bagley imprimió otra versión en su historia del condado de King y le añadió una frase final. La versión de Bagley circuló en panfletos ecologistas. Después, William Arrowsmith y Ted Perry la modificaron y añadieron texto propio. Esas versiones influyeron en ecologistas y activistas por los derechos de los pueblos indígenas en los años sesenta."
+      }
+     ]
+    },
+    {
+     "titulo": "La «trama de la vida» y el guion de 1971",
+     "cuando": "1971",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Las palabras sobre la trama de la vida que se atribuyen al jefe Seattle no son suyas. El texto lo escribió el guionista Ted Perry en 1971 para la película «Home», y los productores lo atribuyeron al jefe Seattle. La idea de que la tierra no pertenece al hombre y de que el hombre es solo un hilo de la trama de la vida procede, por tanto, de ese guion y no del discurso de 1854."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis de la red como matriz holográfica",
+     "cuando": "Actualidad",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la red de Indra describe una matriz de información holográfica en la que cada punto contiene el todo. La misma lectura la relaciona con la abuela araña de los indios norteamericanos y con las palabras del jefe Seattle sobre la trama de la vida, y afirma que los antiguos lo sabían por mirar dentro."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma tesis afirma que la red de Indra ilustra el macrosistema psíquico colectivo: lo que cada uno hace afecta a la totalidad, y la totalidad afecta a cada uno."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La red de Indra consta como metáfora budista de la escuela Huayan, basada en el «Buddhāvataṃsaka Sūtra», para hablar de la interconexión de los fenómenos, no como una matriz física de información. En lo leído no hay apoyo al vínculo con la abuela araña ni a que los antiguos la conocieran mirando dentro. Las palabras del jefe Seattle sobre la trama de la vida son de 1971 y las escribió Ted Perry. Leerla como macrosistema psíquico colectivo es una interpretación contemporánea que no figura en las fuentes consultadas."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -225433,15 +227122,75 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Alchemy (en)",
       "url": "https://en.wikipedia.org/wiki/Alchemy",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia: Classical planet (en)",
       "url": "https://en.wikipedia.org/wiki/Classical_planet",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Metals of antiquity",
+      "url": "https://en.wikipedia.org/wiki/Metals_of_antiquity",
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "Los siete astros errantes",
+     "cuando": "Antigüedad – siglo II",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Un planeta clásico es un objeto visible a simple vista que se desplaza por el cielo sobre el fondo de las estrellas fijas, como si fuera una estrella errante. A simple vista se ven siete: el Sol, la Luna, Venus, Júpiter, Mercurio, Marte y Saturno, ordenados de más brillante a más tenue. Los babilonios ya reconocían siete planetas. Astrónomos griegos como Gémino y Ptolomeo los registraron en la Antigüedad clásica y extendieron el término «planeta», que en griego significa «errante».\n\nLas horas planetarias relacionaban cada día con uno de esos astros y dieron origen a la semana de siete días de los romanos. Hoy, con la definición moderna de planeta, solo cinco de los siete clásicos siguen siendo planetas, junto con la Tierra, Urano y Neptuno."
+      }
+     ]
+    },
+    {
+     "titulo": "Los siete metales de la Antigüedad",
+     "cuando": "Prehistoria – siglo XVIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los siete metales de la Antigüedad son los que el ser humano identificó y usó ya en la prehistoria en África, Europa y Asia: oro, plata, cobre, estaño, plomo, hierro y mercurio. El zinc, el arsénico y el antimonio también se conocían en la Antigüedad, pero no se reconocieron como metales distintos hasta más tarde. Los siete metales antiguos se reconocieron como elementos distintos en la nomenclatura química de 1787.\n\nEn la alquimia occidental, cada planeta clásico se asoció con uno de esos siete metales, de modo que el glifo del metal y el del planeta coinciden. Los alquimistas creían además que los demás metales eran variantes de esos siete: el zinc, por ejemplo, se llamó «estaño indio» o «plata simulada». El enlace entre alquimia y astrología era estrecho."
+      }
+     ]
+    },
+    {
+     "titulo": "La correspondencia entre cielos y metales",
+     "cuando": "Antigüedad tardía – siglo XVIII",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La tabla de correspondencias más común, heredada de la Antigüedad, asigna el oro al Sol; la plata a la Luna; el hierro a Marte; el mercurio a Mercurio; el estaño a Júpiter; el cobre a Venus, y el plomo a Saturno. Las asociaciones se explicaban por las propiedades de cada metal: el brillo amarillo del oro con el Sol; el lustre blanco de la plata con la Luna; el uso del hierro en armas con Marte, dios de la guerra; el mercurio líquido y en movimiento continuo con el dios del comercio; la resistencia del estaño a la herrumbre con Júpiter, protector de Roma; el uso cosmético del cobre con Venus, diosa de la belleza, y la densidad del plomo con Saturno.\n\nEn los escritos alquímicos aparecen los siete planetas clásicos, los siete metales y los dioses romanos asociados a los astros. La alquimia occidental nace de la cosmovisión de la Antigüedad tardía, con elementos de neoplatonismo y cosmología griega. Entre sus objetivos estaban la crisopeya o transmutación de metales viles, como el plomo, en nobles, sobre todo oro; el elixir de inmortalidad; las panaceas y la perfección del cuerpo y del alma mediante la Gran Obra y la piedra filosofal."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis de los metales como principios universales",
+     "cuando": "Actualidad",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que los siete planetas y los siete metales son los mismos principios universales vistos desde el cielo y desde la tierra. Según esta lectura, el oro madura por obra del Sol y los demás metales son «oro imperfecto»."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "La misma tesis lee los glifos planetarios como un círculo, una media luna y una cruz, y ordena la obra menor, lunar, con el plomo, el estaño y la plata, y la obra mayor, solar, con el cobre, el hierro y el oro. Afirma también que hubo alquimistas que lograron transmutar el plomo en oro."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "La correspondencia entre los siete planetas clásicos y los siete metales está documentada en la alquimia occidental. Que sean los mismos principios universales, o que el oro madure por el Sol, es una lectura simbólica que no se ha comprobado. Que los glifos representen un círculo, una media luna y una cruz, y el orden de las obras lunar y solar, no aparece en las fuentes leídas. Tampoco hay en lo leído prueba de que algún alquimista transmutara plomo en oro."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -226076,9 +227825,70 @@ window.CRONO = {
       "titulo": "Cochrane: cribado de cáncer de mama con mamografía (PubMed, 2013)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23737396/",
       "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Wikipedia (en): Overdiagnosis",
+      "url": "https://en.wikipedia.org/wiki/Overdiagnosis",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Metastasis",
+      "url": "https://en.wikipedia.org/wiki/Metastasis",
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "La metástasis: qué se entiende por ella",
+     "cuando": "Siglos XIX – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La metástasis es la diseminación de una enfermedad desde un sitio primario a otro secundario del cuerpo; en cáncer, las células tumorales atraviesan vasos sanguíneos o linfáticos y forman tumores en órganos distantes. El tumor nuevo se llama secundario o metastásico, y sus células se parecen a las del tumor original: si el cáncer de mama se extiende al pulmón, se llama cáncer de mama metastásico, no cáncer de pulmón. Los pulmones, el hígado, el cerebro y los huesos son los destinos más frecuentes de los tumores sólidos; la metástasis coloca al cáncer en estadio IV y es responsable de más del 90 % de las muertes por cáncer.\n\nEl cáncer de mama tiende a dar metástasis en huesos y pulmones. La metástasis es uno de los rasgos que distinguen los tumores malignos de los benignos, y la investigación la explica como una cascada de pasos: las células malignas se desprenden del tumor primario, degradan la matriz extracelular, entran en circulación, salen del vaso y colonizan otro órgano."
+      }
+     ]
+    },
+    {
+     "titulo": "El sobrediagnóstico en el cribado de mama",
+     "cuando": "Siglo XX – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El sobrediagnóstico es el diagnóstico de una enfermedad que nunca causaría síntomas ni muerte en la esperanza de vida normal del paciente. Es un efecto secundario del cribado, que busca cánceres en su fase preclínica asintomática y detecta de forma desproporcionada los tumores de crecimiento lento. Algunos cánceres preclínicos no progresan nunca; otros crecen tan despacio que la persona muere por otra causa antes de que den síntomas.\n\nEl sobrediagnóstico no es lo mismo que un falso positivo ni que un error de diagnóstico: el sobrediagnóstico es un diagnóstico correcto según la definición patológica, pero clínicamente irrelevante. En una persona concreta no puede saberse durante la vida; se deduce sobre todo de estudios de poblaciones, y la mejor prueba es un exceso persistente de cánceres detectados en el grupo cribado de un ensayo aleatorizado años después de terminado."
+      }
+     ]
+    },
+    {
+     "titulo": "Cuánto se sobrediagnostica: las cifras en discusión",
+     "cuando": "Finales del siglo XX – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "En mamografía, el seguimiento a largo plazo del ensayo aleatorizado de Malmö encontró un exceso persistente de 115 cánceres de mama en el grupo cribado quince años después de terminado el ensayo, un 10 % de sobrediagnóstico. Otros análisis de los mismos datos sostuvieron que una cuarta parte de los cánceres detectados por mamografía serían sobrediagnósticos, y una revisión sistemática de programas de cribado habló de un 50 % de sobrediagnóstico, equivalente a que un tercio de los cánceres diagnosticados lo fueran. Las estimaciones, por tanto, varían mucho según el estudio y la forma de calcularlas.\n\nEl daño del sobrediagnóstico es solo perjuicio: físico, por efectos adversos de cirugía, radioterapia y quimioterapia innecesarias; psicológico, por la etiqueta de «paciente con cáncer», y económico, por los costes del tratamiento y del seguro. Cuando se informa a las pacientes del concepto, muchas se preocupan más por el sobrediagnóstico que por los falsos positivos."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis: tumores nuevos sin metástasis",
+     "cuando": "Siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que muchos diagnósticos de cáncer de mama no son cánceres, y que la biopsia, la cirugía y los tratamientos solo añaden intoxicación al organismo. El tumor reaparecería si no se elimina la causa. Desde esta lectura, la metástasis no existiría: lo que se llama así serían tumores primarios nuevos que surgen en tejidos intoxicados.\n\nLa misma tesis advierte de que la inteligencia artificial, alimentada por el dogmatismo médico, podría aumentar el sobrediagnóstico al interpretar imágenes y hallazgos que no corresponden a enfermedad real."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "El sobrediagnóstico del cribado mamográfico está reconocido y se discuten sus cifras; ninguno de los artículos leídos hoy sostiene que la metástasis no exista ni que los tumores metastásicos sean primarios nuevos. La investigación sobre metástasis sigue abierta en cómo sobreviven y migran las células tumorales, cómo se adaptan al órgano de destino y cómo permanecen dormidas. Tampoco se ha comprobado si la inteligencia artificial está aumentando el sobrediagnóstico."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -228766,9 +230576,75 @@ window.CRONO = {
       "titulo": "Wölfel y otros (2020): Virological assessment of hospitalized patients with COVID-2019 (Nature)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/32235945/",
       "consultado": "2026-12-08"
+     },
+     {
+      "titulo": "Wikipedia (en): Exosome (vesicle)",
+      "url": "https://en.wikipedia.org/wiki/Exosome_(vesicle)",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Virus",
+      "url": "https://en.wikipedia.org/wiki/Virus",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Viral culture",
+      "url": "https://en.wikipedia.org/wiki/Viral_culture",
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "Qué son los exosomas",
+     "cuando": "Años 1980 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Los exosomas son vesículas extracelulares unidas a membrana, de unos 30 a 150 nanómetros, que se producen en el compartimento endosomal de la mayoría de las células eucariotas. Se forman por gemación hacia dentro de un endosoma tardío o cuerpo multivesicular, y se liberan al exterior cuando ese cuerpo se fusiona con la membrana plasmática. Aparecen en líquidos biológicos como saliva, sangre, orina y líquido cefalorraquídeo, y también los liberan células cultivadas al medio de crecimiento.\n\nLlevan proteínas, lípidos y ácidos nucleicos (ADN, ARNm y microARN) procedentes de la célula de origen. Entre sus funciones fisiológicas están la coagulación, la gestión de desechos y la comunicación entre células. Se descubrieron en 1983 en el reticulocito en maduración, y el nombre «exosoma» se aplicó a estas vesículas en 1987."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué son los virus",
+     "cuando": "Años 1890 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Un virus es un agente infeccioso submicroscópico que solo se replica dentro de células vivas de otro organismo; infecta toda clase de seres vivos, desde animales y plantas hasta bacterias y arqueas. El primer virus descubierto fue el del mosaico del tabaco, en la década de 1890, y se han descrito más de 16 000 de las millones de especies que se calculan. Su estudio es la virología.\n\nFuera de la célula, los virus existen como partículas víricas o viriones que contienen material genético, ADN o ARN, con la información para fabricar sus proteínas; ese genoma está rodeado por una cubierta proteica, la cápside, y en algunos casos por una envoltura lipídica externa. Cuando infectan una célula, esta suele verse obligada a producir miles de copias del virus. Las infecciones víricas provocan en los animales una respuesta inmune que normalmente las elimina, y contra muchas de ellas existen vacunas."
+      }
+     ]
+    },
+    {
+     "titulo": "Cómo se estudian: cultivos celulares y efectos citopáticos",
+     "cuando": "Siglo XX – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El cultivo viral es una técnica de laboratorio que pone muestras en distintas líneas celulares para ver si el virus consigue infectarlas. Si las células muestran cambios llamados efectos citopáticos, el cultivo se considera positivo. El cultivo viral tradicional fue sustituido en gran parte por el cultivo en vial, que centrifuga la muestra sobre una monocapa de células y reduce el tiempo de detección; en ambos se emplean células humanas y de mono. Así se identifican, entre otros, adenovirus, citomegalovirus, enterovirus, herpes simple, gripe, parainfluenza, rinovirus, virus respiratorio sincitial, varicela zóster, sarampión y paperas; la identificación final suele hacerse por inmunofluorescencia.\n\nLos exosomas, en cambio, son vesículas que la propia célula produce y libera, también en cultivo, sin necesidad de un virus. Los artículos leídos los describen como estructuras distintas de los viriones, con genoma y cápside propios los virus y con carga de la célula huésped los exosomas."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis: los virus serían exosomas y mensajeros",
+     "cuando": "Siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Una corriente sostiene que los virus existen, pero que en realidad son exosomas: partículas que la célula forma para sacar toxinas y enviar instrucciones, por lo que propone llamarlos «mensajeros». Afirma que la virología nunca ha aislado, purificado y secuenciado un virus a partir de una muestra directa de un paciente, que las secuencias proceden de cultivos celulares intoxicados y de errores informáticos, y que las llamadas «variantes» son en realidad toxinas distintas.\n\nEn la misma línea se dice que el virus es una vesícula con la que la célula intoxicada expulsa tóxicos o envía órdenes, y que nunca causa enfermedad. El aislamiento viral se haría con un «caldo» tóxico de antibióticos y antifúngicos sobre células Vero o tumorales, que producirían exosomas confundidos con el virus del paciente.\n\nLa tesis añade que el ébola y las «variantes» serían toxinas diferentes —aluminio, mercurio, plomo, cadmio, glifosato— que el cuerpo expulsa, y que las pruebas diagnósticas se hacen «a la carta»."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos leídos hoy describen los exosomas como vesículas de la propia célula y los virus como partículas con genoma y cápside que infectan y se replican en células vivas; ninguno sostiene que los virus sean solo exosomas ni que no causen enfermedad. No se ha verificado la afirmación de que nunca se haya aislado un virus a partir de una muestra de paciente, ni que las secuencias sean solo errores de cultivos intoxicados. Tampoco se han comprobado las toxinas que se atribuyen al ébola ni el carácter «a la carta» de las pruebas."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -228986,9 +230862,75 @@ window.CRONO = {
       "titulo": "Sociedad Canadiense de Pediatría: profilaxis con vitamina K en recién nacidos",
       "url": "https://cps.ca/documents/position/vitamin-k-prophylaxis-in-newborns",
       "consultado": "2026-12-06"
+     },
+     {
+      "titulo": "Wikipedia (en): Vitamin K",
+      "url": "https://en.wikipedia.org/wiki/Vitamin_K",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Paracetamol",
+      "url": "https://en.wikipedia.org/wiki/Paracetamol",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Fever",
+      "url": "https://en.wikipedia.org/wiki/Fever",
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "La vitamina K y el sangrado del recién nacido",
+     "cuando": "Siglo XX – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La vitamina K es una familia de vitaminas liposolubles que el cuerpo necesita para modificar determinadas proteínas imprescindibles en la coagulación de la sangre. Sin ella, la coagulación se altera gravemente y se producen hemorragias incontroladas. Al recién nacido se le administra vitamina K1 inyectada para prevenir la enfermedad hemorrágica por déficit de vitamina K: sus factores de coagulación están aproximadamente entre el 30 % y el 60 % de los valores del adulto, por la escasa transferencia de la vitamina a través de la placenta y su baja concentración en plasma.\n\nEl sangrado por déficit de vitamina K en la primera semana se calcula entre 1 de cada 60 y 1 de cada 250 recién nacidos. La forma tardía, que aparece entre las dos y las doce semanas, se da sobre todo en lactantes alimentados exclusivamente al pecho sin profilaxis; en ellos se han notificado unos 35 casos por cada 100 000 nacidos vivos. Puede ser grave y provocar hospitalización, daño cerebral y muerte. La inyección intramuscular, administrada poco después del nacimiento, es más eficaz que la vía oral, que exige dosis semanales hasta los tres meses."
+      }
+     ]
+    },
+    {
+     "titulo": "El paracetamol: usos, embarazo y toxicidad",
+     "cuando": "Años 1878 – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El paracetamol o acetaminofén es un analgésico y antipirético que se usa para la fiebre y el dolor leve o moderado. Se vende sin receta con muchos nombres comerciales, es el medicamento más usado para el dolor y la fiebre en Estados Unidos y Europa y figura en la lista de medicamentos esenciales de la Organización Mundial de la Salud. Se sintetizó por primera vez en 1878. A dosis estándar reduce ligeramente la fiebre, aunque es inferior al ibuprofeno en ese efecto y los beneficios de usarlo para la fiebre son discutidos, sobre todo si es de origen vírico.\n\nEs el tratamiento de primera línea del dolor y la fiebre en el embarazo; no se ha establecido una asociación causal con trastornos del neurodesarrollo, mientras que el dolor y la fiebre sin tratar pueden dañar a la madre y al feto. En el adulto, a la dosis máxima diaria recomendada de tres a cuatro gramos, es seguro y eficaz a corto plazo cuando se usa como indica; dosis mayores pueden causar toxicidad e insuficiencia hepática. El paracetamol es hepatotóxico y agota las reservas de glutatión del hígado, que se consume más rápido de lo que se repone. La intoxicación por paracetamol es una de las principales causas de envenenamiento en países ricos y la primera causa de insuficiencia hepática aguda en muchos países; el antídoto, la N-acetilcisteína, ayuda a regenerar el glutatión."
+      }
+     ]
+    },
+    {
+     "titulo": "La fiebre como mecanismo de defensa",
+     "cuando": "Siglo XIX – XXI",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "La fiebre es un síntoma de un mecanismo de defensa contra las infecciones: la temperatura corporal sube porque el hipotálamo eleva su punto de ajuste. La causan muchas enfermedades, desde leves a graves, incluidas infecciones víricas, bacterianas y parasitarias. Evolucionó como mecanismo de defensa, pero los artículos leídos señalan que tratar la fiebre no parece mejorar ni empeorar la evolución; por regla general no hace falta bajarla, y el paracetamol o el ibuprofeno pueden servir para aliviar el dolor o la inflamación asociados. Los niños menores de tres meses y las personas inmunodeprimidas sí requieren atención médica."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis: vitamina K dañina y fiebre necesaria",
+     "cuando": "Siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que la sangre fluida del recién nacido tiene sentido biológico, que la especie lleva 300 000 años sin vitamina K inyectada y que su administración sería intencionadamente dañina. La misma tesis afirma que el paracetamol, también durante el embarazo, daña el hígado y el glutatión, y que la fiebre abre «ventanas» para eliminar tóxicos, por lo que bajarla impediría la desintoxicación."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos leídos hoy presentan la vitamina K inyectada como prevención eficaz de un sangrado neonatal que puede ser grave; ninguno respalda que se administre con intención de dañar. El paracetamol es hepatotóxico y agota el glutatión sobre todo en sobredosis, no a las dosis recomendadas. Tampoco aparece en lo consultado que la fiebre abra ventanas para eliminar tóxicos ni que bajarla impida desintoxicar: se dice que tratar la fiebre no parece cambiar la evolución. Las afirmaciones sobre los 300 000 años y sobre la intencionalidad no se han comprobado."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   },
   {
@@ -229097,10 +231039,71 @@ window.CRONO = {
      {
       "titulo": "Wikipedia: Zodiaco",
       "url": "https://es.wikipedia.org/wiki/Zodiaco",
-      "consultado": "2026-11-22"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Sidereal and tropical astrology",
+      "url": "https://en.wikipedia.org/wiki/Sidereal_and_tropical_astrology",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Zodiac",
+      "url": "https://en.wikipedia.org/wiki/Zodiac",
+      "consultado": "2026-12-20"
      }
     ]
    },
+   "detalle": [
+    {
+     "titulo": "El zodiaco como cinturón celeste",
+     "cuando": "Primer milenio a. C. – siglo XX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El zodiaco o zodíaco es una región del cielo en forma de cinturón o banda de la esfera celeste que se extiende aproximadamente 8° al norte y al sur de la eclíptica, la trayectoria aparente del Sol a través de la esfera celeste a lo largo del año. Dentro de esa banda se encuentran los caminos orbitales de la Luna y de los planetas principales.\n\nEl zodiaco se divide a lo largo de la eclíptica en doce partes iguales llamadas signos, de 30° cada una, que se corresponden aproximadamente con las constelaciones de Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario y Piscis. El sistema y su medida angular de 360° se originaron en la astronomía babilónica durante el primer milenio antes de Cristo; hacia el final del siglo V a. C. los astrónomos babilónicos dividieron la eclíptica en doce signos iguales, según cálculos modernos entre el 409 y el 398 a. C. Los signos astrológicos no coinciden con las constelaciones astronómicas: hay trece constelaciones que tocan la eclíptica, con Ofiuco, y las fechas en que el Sol está en una constelación no son las del signo correspondiente."
+      }
+     ]
+    },
+    {
+     "titulo": "De Babilonia a Grecia y a la astrología occidental",
+     "cuando": "Siglos IV a. C. – siglo II d. C.",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El zodiaco babilónico pasó a la astronomía griega hacia el siglo II a. C. y también al zodiaco hindú. En época romana se usaba ya el zodiaco heredado de la astronomía helenística, y Ptolomeo describió su construcción en el «Almagesto» en el siglo II d. C. Su «Tetrabiblos» puso las bases de la tradición astrológica occidental. El zodiaco hindú emplea el sistema sideral, que se refiere a las estrellas fijas, mientras que el zodiaco tropical, de origen mesopotámico, se divide por las intersecciones de la eclíptica con el ecuador.\n\nDebido a la precesión de los equinoccios, el punto del equinoccio de marzo se ha desplazado de Aries a Piscis, y la época del año en que el Sol está en una constelación ha cambiado desde tiempos babilónicos."
+      }
+     ]
+    },
+    {
+     "titulo": "Sideral y tropical: dos formas de dividir la eclíptica",
+     "cuando": "Siglo XX – 2026",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Tanto la astrología sideral como la tropical dividen la eclíptica en doce signos de 30°, pero parten de referencias distintas. Los sistemas siderales calculan los signos según el cielo observable y tienen en cuenta el aparente movimiento retrógrado de las estrellas fijas, de aproximadamente 1° cada 72 años por la precesión axial de la Tierra; mantienen la alineación entre signos y constelaciones mediante correcciones llamadas ayanamsas, como la de Lahiri, la más usada en la astrología hindú, o la de Fagan-Bradley en la sideral occidental.\n\nLos sistemas tropicales consideran que los 0° de Aries coinciden siempre con el equinoccio de marzo y definen los doce signos a partir de las estaciones, no del cielo observable, sin tener en cuenta la precesión. Ambos sistemas estuvieron alineados hace unos 2000 años y se han ido separando; hacia 2020, con la ayanamsa de Sri Yukteswar, los signos solares quedaban unos 23° por detrás de los tropicales. Así, quien nace entre el 12 de marzo y el 12 de abril sería de Piscis según ese cálculo sideral, mientras que en el tropical le correspondería Aries entre el 21 de marzo y el 19 de abril."
+      }
+     ]
+    },
+    {
+     "titulo": "La tesis: el origen sideral y lunar de la astrología",
+     "cuando": "Siglo XXI",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "Hay quien sostiene que en su origen todas las astrologías eran siderales, basadas en las constelaciones, y lunares. La astrología tropical, basada en los equinoccios y los solsticios, sería una abstracción geométrica que se desarrolla en Occidente, sobre todo en Grecia, ligada a una sociedad más individual y solar. La misma tesis considera que ambos sistemas son válidos y que el tropical funciona bien para los occidentales."
+      }
+     ]
+    },
+    {
+     "titulo": "Lo que queda abierto",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "Los artículos leídos hoy confirman que el zodiaco de doce signos procede de la astronomía babilónica, que el hindú es sideral y que el tropical se basa en los equinoccios y las estaciones, con una separación creciente por la precesión. Ninguno afirma que todas las astrologías primitivas fueran lunares y siderales, ni que la tropical sea una abstracción ligada a una sociedad solar e individual: son afirmaciones que no se han comprobado. Tampoco hay datos en lo consultado sobre la validez de uno u otro sistema ni sobre su mejor ajuste a los occidentales."
+      }
+     ]
+    }
+   ],
    "vista": "ciencia"
   }
  ],
