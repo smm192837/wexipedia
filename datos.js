@@ -1940,9 +1940,10 @@ window.CRONO = {
    },
    "relato": {
     "parrafos": [
-     "En 1776 las colonias inglesas de Norteamérica declaran {{declaracion-de-independencia-eeuu-1776|su independencia}}. En 1789 {{revolucion-francesa-1789|la Revolución francesa}} proclama {{declaracion-de-derechos-1789|derechos}} y derriba el Antiguo Régimen; {{revolucion-haitiana-1791|Haití}} se levanta contra la esclavitud.",
-     "{{guerras-napoleonicas|Las guerras napoleónicas}} extienden y a la vez frenan la revolución. {{congreso-de-viena-1814|El Congreso de Viena}} restaura tronos, pero vuelven los estallidos en {{revoluciones-de-1830|1830}} y {{revoluciones-de-1848|1848}}, y la América española se independiza.",
-     "A la vez, {{revolucion-industrial|la Revolución Industrial}}, nacida en Gran Bretaña, cambia el trabajo, las ciudades y la riqueza. En 1848 aparece {{manifiesto-comunista-1848|el Manifiesto comunista}}."
+     "Mientras {{viaje-de-cook-1768|Cook}} recorre el Pacífico, las colonias inglesas de Norteamérica declaran en 1776 {{declaracion-de-independencia-eeuu-1776|su independencia}} y se dan {{constitucion-de-eeuu-1787|una Constitución}}. En 1789 {{revolucion-francesa-1789|la Revolución francesa}} proclama {{declaracion-de-derechos-1789|derechos}} y derriba el Antiguo Régimen; vienen {{el-terror|el Terror}} y {{18-brumario-1799|el golpe de Napoleón}}. {{revolucion-haitiana-1791|Haití}} se levanta contra la esclavitud.",
+     "{{guerras-napoleonicas|Las guerras napoleónicas}} extienden y a la vez frenan la revolución. España resiste en {{guerra-independencia-espanola|su guerra de independencia}} y aprueba {{constitucion-de-cadiz-1812|la Constitución de Cádiz}}. Napoleón se desangra en {{campana-de-rusia-1812|Rusia}} y cae en {{batalla-de-waterloo-1815|Waterloo}}. {{congreso-de-viena-1814|El Congreso de Viena}} restaura tronos, pero vuelven los estallidos en {{revoluciones-de-1830|1830}} y {{revoluciones-de-1848|1848}}.",
+     "La América española se independiza: en México arranca con {{grito-de-dolores-1810|el Grito de Dolores}}, y en el sur la encabezan {{san-martin-libertador|San Martín}} y {{bolivar-libertador|Bolívar}}, que sueña con {{gran-colombia|la Gran Colombia}}. Brasil {{independencia-de-brasil-1822|se separa de Portugal}}.",
+     "A la vez, {{revolucion-industrial|la Revolución Industrial}}, nacida en Gran Bretaña, cambia el trabajo, las ciudades y la riqueza. {{jenner-vacuna-viruela|Jenner}} ensaya la vacuna y {{induccion-electromagnetica-1831|Faraday}} descubre la inducción. En 1848 aparece {{manifiesto-comunista-1848|el Manifiesto comunista}}."
     ],
     "fuentes": [
      {
@@ -1974,10 +1975,50 @@ window.CRONO = {
       "titulo": "Revoluciones de 1848 — Wikipedia",
       "url": "https://es.wikipedia.org/wiki/Revoluciones_de_1848",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Primer viaje de James Cook",
+      "url": "https://es.wikipedia.org/wiki/Primer_viaje_de_James_Cook",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Invasión napoleónica de Rusia",
+      "url": "https://es.wikipedia.org/wiki/Invasi%C3%B3n_napole%C3%B3nica_de_Rusia",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Batalla de Waterloo",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Waterloo",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Grito de Dolores",
+      "url": "https://es.wikipedia.org/wiki/Grito_de_Dolores",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): José de San Martín",
+      "url": "https://es.wikipedia.org/wiki/Jos%C3%A9_de_San_Mart%C3%ADn",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Simón Bolívar",
+      "url": "https://es.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Gran Colombia",
+      "url": "https://es.wikipedia.org/wiki/Gran_Colombia",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Inducción electromagnética",
+      "url": "https://es.wikipedia.org/wiki/Inducci%C3%B3n_electromagn%C3%A9tica",
+      "consultado": "2026-12-20"
      }
     ]
    },
-   "revisado": "2026-12-20 contrastador",
+   "revisado": "2026-12-20 contrastador (ampliado)",
    "ejemplos": [
     "josefinismo",
     "familia-rothschild",
@@ -2016,8 +2057,10 @@ window.CRONO = {
    },
    "relato": {
     "parrafos": [
-     "La segunda mitad del siglo XIX es la del ferrocarril, el acero, la electricidad y las grandes migraciones. Se unifican Italia y Alemania, y Japón se moderniza a marchas forzadas con {{restauracion-meiji-1868|la Restauración Meiji}}.",
-     "Las potencias europeas se lanzan al imperio: {{guerras-del-opio|las guerras del opio}} abren China, {{conferencia-de-berlin-1884|la conferencia de Berlín}} ordena el reparto de África y la India queda bajo la Corona británica.",
+     "La segunda mitad del siglo XIX es la del ferrocarril, el acero, la electricidad y las grandes migraciones: {{segunda-revolucion-industrial|una segunda revolución industrial}}. {{primer-cable-transatlantico-1858|Un cable cruza el Atlántico}}, {{invencion-del-telefono|llega el teléfono}} y {{primer-ferrocarril-transcontinental-1869|el ferrocarril une las costas}} de Estados Unidos, que antes se ha partido en {{guerra-de-secesion|una guerra civil}} decidida en buena parte en {{batalla-de-gettysburg-1863|Gettysburg}}.",
+     "{{unificacion-italiana|Se unifican Italia}} y {{unificacion-alemana-1871|Alemania}}, París ensaya {{comuna-de-paris-1871|la Comuna}} y Japón se moderniza a marchas forzadas con {{restauracion-meiji-1868|la Restauración Meiji}}.",
+     "Las potencias europeas se lanzan al imperio: {{guerras-del-opio|las guerras del opio}} abren China, {{conferencia-de-berlin-1884|la conferencia de Berlín}} ordena {{reparto-de-africa|el reparto de África}} y, tras {{rebelion-de-la-india-1857|la rebelión de 1857}}, la India queda {{india-britanica|bajo la Corona británica}}.",
+     "El saber se mueve deprisa: {{origen-de-las-especies|Darwin}}, la disputa entre {{controversia-bechamp-pasteur|Béchamp y Pasteur}}, {{impresionismo|la pintura impresionista}}, {{psicoanalisis-freud|Freud}} y {{relatividad-especial|la relatividad}}.",
      "Crecen el movimiento obrero y los nacionalismos. Estallan revoluciones en {{revolucion-rusa-1905|Rusia en 1905}}, {{revolucion-mexicana-1910|México en 1910}} y {{revolucion-de-xinhai-1911|China en 1911}}, donde cae el imperio. La rivalidad entre potencias desemboca en 1914 en la Gran Guerra."
     ],
     "fuentes": [
@@ -2055,10 +2098,45 @@ window.CRONO = {
       "titulo": "India británica — Wikipedia",
       "url": "https://es.wikipedia.org/wiki/India_británica",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Segunda Revolución Industrial",
+      "url": "https://es.wikipedia.org/wiki/Segunda_Revoluci%C3%B3n_Industrial",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Teléfono",
+      "url": "https://es.wikipedia.org/wiki/Tel%C3%A9fono",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Batalla de Gettysburg",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Gettysburg",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Reparto de África",
+      "url": "https://es.wikipedia.org/wiki/Reparto_de_%C3%81frica",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): India británica",
+      "url": "https://es.wikipedia.org/wiki/India_brit%C3%A1nica",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Impresionismo",
+      "url": "https://es.wikipedia.org/wiki/Impresionismo",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Psicoanálisis",
+      "url": "https://es.wikipedia.org/wiki/Psicoan%C3%A1lisis",
+      "consultado": "2026-12-20"
      }
     ]
    },
-   "revisado": "2026-12-20 contrastador",
+   "revisado": "2026-12-20 contrastador (ampliado)",
    "ejemplos": [
     "revoluciones-de-1848",
     "guerra-de-crimea",
@@ -16528,6 +16606,41 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "batalla-de-gettysburg-1863",
+   "tipo": "hecho",
+   "titulo": "La batalla de Gettysburg",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1863,
+    "texto": "1-3 de julio de 1863",
+    "fuente": "oficial"
+   },
+   "resumen": "La batalla con más bajas de Estados Unidos, victoria de la Unión y punto de inflexión de la guerra de Secesión.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La batalla con más bajas de Estados Unidos, victoria de la Unión y punto de inflexión de la guerra de Secesión.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Batalla de Gettysburg",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Gettysburg",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-de-secesion",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "batalla-de-guadalete-711",
    "tipo": "hecho",
    "titulo": "La batalla de Guadalete (711)",
@@ -17316,6 +17429,41 @@ window.CRONO = {
      "texto": "Las cifras de la ficha técnica no coinciden con otras de la misma página, que tiene una etiqueta de fuentes poco fiables. El destino del botín del rey José (cuadros regalados a Wellington) solo se leyó resumido. Una sola fuente."
     }
    ],
+   "vista": "politica"
+  },
+  {
+   "id": "batalla-de-waterloo-1815",
+   "tipo": "hecho",
+   "titulo": "La batalla de Waterloo",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1815,
+    "texto": "18 de junio de 1815",
+    "fuente": "oficial"
+   },
+   "resumen": "Último combate de Napoleón, derrotado por el ejército aliado de Wellington y el prusiano de Blücher.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Último combate de Napoleón, derrotado por el ejército aliado de Wellington y el prusiano de Blücher.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Batalla de Waterloo",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Waterloo",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "campana-de-rusia-1812",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "politica"
   },
   {
@@ -19434,6 +19582,43 @@ window.CRONO = {
     }
    ],
    "naturaleza": "ideales-sociales",
+   "vista": "politica"
+  },
+  {
+   "id": "bolivar-libertador",
+   "tipo": "hecho",
+   "titulo": "Bolívar, el Libertador",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1813,
+    "texto": "1813-1830",
+    "fuente": "oficial",
+    "hasta": 1830,
+    "aprox": true
+   },
+   "resumen": "Militar y político venezolano que encabezó la independencia de las actuales Venezuela, Colombia, Ecuador y Panamá y fue decisivo en la del Perú.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Militar y político venezolano que encabezó la independencia de las actuales Venezuela, Colombia, Ecuador y Panamá y fue decisivo en la del Perú.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Simón Bolívar",
+      "url": "https://es.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "independencias-hispanoamericanas-1809",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "politica"
   },
   {
@@ -21577,6 +21762,41 @@ window.CRONO = {
      "texto": "La ficha no tiene autores registrados. Lo comprobado son las acusaciones de la prensa y de un exempleado, y que los expertos dudan de que los métodos tuvieran la eficacia que la empresa decía. No consta en esta fuente si hubo condenas, qué decisiones judiciales hubo en cada país, ni cuánto influyó realmente en el resultado de unas elecciones. Siguiendo la regla de seguir el dinero y el poder, el dato claro es quién financió (Mercer, Bannon) y para quién trabajó (campañas de Cruz y de Trump); qué efecto tuvo en el voto queda como tema abierto, no como dato."
     }
    ],
+   "vista": "politica"
+  },
+  {
+   "id": "campana-de-rusia-1812",
+   "tipo": "hecho",
+   "titulo": "La campaña de Rusia",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1812,
+    "texto": "1812",
+    "fuente": "oficial"
+   },
+   "resumen": "La invasión de Napoleón redujo su ejército a menos de una quinta parte y marcó un giro en las guerras napoleónicas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La invasión de Napoleón redujo su ejército a menos de una quinta parte y marcó un giro en las guerras napoleónicas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Invasión napoleónica de Rusia",
+      "url": "https://es.wikipedia.org/wiki/Invasi%C3%B3n_napole%C3%B3nica_de_Rusia",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerras-napoleonicas",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "politica"
   },
   {
@@ -57675,6 +57895,43 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "gran-colombia",
+   "tipo": "hecho",
+   "titulo": "La Gran Colombia",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1819,
+    "texto": "desde 1819",
+    "fuente": "oficial",
+    "hasta": 1831,
+    "aprox": true
+   },
+   "resumen": "República proclamada en Angostura que unió Nueva Granada y Venezuela, a las que se sumaron Panamá y las provincias de Quito y Guayaquil.",
+   "segun": [],
+   "oficial": {
+    "resumen": "República proclamada en Angostura que unió Nueva Granada y Venezuela, a las que se sumaron Panamá y las provincias de Quito y Guayaquil.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Gran Colombia",
+      "url": "https://es.wikipedia.org/wiki/Gran_Colombia",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "bolivar-libertador",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "gran-hambruna-irlandesa-1845",
    "tipo": "hecho",
    "titulo": "La Gran Hambruna irlandesa (1845-1849)",
@@ -58673,6 +58930,36 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "vista": "religion"
+  },
+  {
+   "id": "grito-de-dolores-1810",
+   "tipo": "hecho",
+   "titulo": "El Grito de Dolores",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1810,
+    "texto": "16 de septiembre de 1810",
+    "fuente": "oficial"
+   },
+   "resumen": "El cura Miguel Hidalgo llamó a levantarse en armas: así empezó la guerra de independencia de México.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El cura Miguel Hidalgo llamó a levantarse en armas: así empezó la guerra de independencia de México.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Grito de Dolores",
+      "url": "https://es.wikipedia.org/wiki/Grito_de_Dolores",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
   },
   {
    "id": "grupo-de-la-mesa-redonda",
@@ -68502,6 +68789,36 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "impresionismo",
+   "tipo": "hecho",
+   "titulo": "El impresionismo",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": 1874,
+    "texto": "1874",
+    "fuente": "oficial"
+   },
+   "resumen": "Movimiento artístico que tomó su nombre, puesto con desprecio por un crítico, de un cuadro de Monet expuesto en París.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Movimiento artístico que tomó su nombre, puesto con desprecio por un crítico, de un cuadro de Monet expuesto en París.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Impresionismo",
+      "url": "https://es.wikipedia.org/wiki/Impresionismo",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
    "id": "in-eminenti-apostolatus-1738",
    "tipo": "hecho",
    "titulo": "Bula In eminenti apostolatus specula (1738)",
@@ -69148,6 +69465,42 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "india-britanica",
+   "tipo": "hecho",
+   "titulo": "La India británica",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1858,
+    "texto": "1858-1947",
+    "fuente": "oficial",
+    "hasta": 1947
+   },
+   "resumen": "Régimen colonial del Imperio británico en el subcontinente indio, con gobierno directo y Estados principescos bajo tutela.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Régimen colonial del Imperio británico en el subcontinente indio, con gobierno directo y Estados principescos bajo tutela.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): India británica",
+      "url": "https://es.wikipedia.org/wiki/India_brit%C3%A1nica",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "rebelion-de-la-india-1857",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "indice-libros-prohibidos-1564",
    "tipo": "hecho",
    "titulo": "El Índice de libros prohibidos (1564)",
@@ -69202,6 +69555,36 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "induccion-electromagnetica-1831",
+   "tipo": "hecho",
+   "titulo": "Faraday descubre la inducción",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1831,
+    "texto": "1831",
+    "fuente": "oficial"
+   },
+   "resumen": "Michael Faraday descubrió que un campo magnético variable produce corriente en un conductor.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Michael Faraday descubrió que un campo magnético variable produce corriente en un conductor.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Inducción electromagnética",
+      "url": "https://es.wikipedia.org/wiki/Inducci%C3%B3n_electromagn%C3%A9tica",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
   },
   {
    "id": "infalibilidad-papal-1870",
@@ -70896,6 +71279,37 @@ window.CRONO = {
     }
    ],
    "vista": "politica"
+  },
+  {
+   "id": "invencion-del-telefono",
+   "tipo": "hecho",
+   "titulo": "La invención del teléfono",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1854,
+    "texto": "1854-1876",
+    "fuente": "oficial",
+    "hasta": 1876
+   },
+   "resumen": "Antonio Meucci construyó un primer prototipo en 1854 y Alexander Graham Bell fue el primero en patentarlo formalmente, en 1876.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Antonio Meucci construyó un primer prototipo en 1854 y Alexander Graham Bell fue el primero en patentarlo formalmente, en 1876.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Teléfono",
+      "url": "https://es.wikipedia.org/wiki/Tel%C3%A9fono",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
   },
   {
    "id": "investidura-doctores-ritual-iniciatico",
@@ -96536,6 +96950,37 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "psicoanalisis-freud",
+   "tipo": "hecho",
+   "titulo": "Freud funda el psicoanálisis",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1896,
+    "texto": "hacia 1896",
+    "fuente": "oficial",
+    "aprox": true
+   },
+   "resumen": "Práctica terapéutica y de investigación de la vida psíquica fundada por el neurólogo austríaco Sigmund Freud.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Práctica terapéutica y de investigación de la vida psíquica fundada por el neurólogo austríaco Sigmund Freud.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Psicoanálisis",
+      "url": "https://es.wikipedia.org/wiki/Psicoan%C3%A1lisis",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
    "id": "purga-pulkovo-1936",
    "tipo": "hecho",
    "titulo": "Detenciones en el observatorio de Púlkovo",
@@ -99755,6 +100200,42 @@ window.CRONO = {
    "estado": "aprobado",
    "solo_oficial": true,
    "vista": "ciencia"
+  },
+  {
+   "id": "reparto-de-africa",
+   "tipo": "hecho",
+   "titulo": "El reparto de África",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1881,
+    "texto": "1881-1914",
+    "fuente": "oficial",
+    "hasta": 1914
+   },
+   "resumen": "Las potencias europeas ocuparon casi todo el continente; en 1914 solo Etiopía y Liberia seguían independientes.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Las potencias europeas ocuparon casi todo el continente; en 1914 solo Etiopía y Liberia seguían independientes.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Reparto de África",
+      "url": "https://es.wikipedia.org/wiki/Reparto_de_%C3%81frica",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "conferencia-de-berlin-1884",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
   },
   {
    "id": "repartos-de-polonia-1772",
@@ -105899,6 +106380,43 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "san-martin-libertador",
+   "tipo": "hecho",
+   "titulo": "San Martín y la independencia del sur",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1812,
+    "texto": "1812-1822",
+    "fuente": "oficial",
+    "hasta": 1822,
+    "aprox": true
+   },
+   "resumen": "Militar argentino conocido como libertador de Argentina y Chile y uno de los artífices de la independencia del Perú.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Militar argentino conocido como libertador de Argentina y Chile y uno de los artífices de la independencia del Perú.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): José de San Martín",
+      "url": "https://es.wikipedia.org/wiki/Jos%C3%A9_de_San_Mart%C3%ADn",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "bolivar-libertador",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "santa-alianza-1815",
    "tipo": "hecho",
    "titulo": "La Santa Alianza (1815)",
@@ -107225,6 +107743,37 @@ window.CRONO = {
      "texto": "La República emprendió la autonomía regional y la separación de la Iglesia, lo que polarizó el país."
     }
    ],
+   "vista": "politica"
+  },
+  {
+   "id": "segunda-revolucion-industrial",
+   "tipo": "hecho",
+   "titulo": "La Segunda Revolución Industrial",
+   "carril": "politica-economia",
+   "temas": [],
+   "fecha": {
+    "desde": 1870,
+    "texto": "hacia 1870-1914",
+    "fuente": "oficial",
+    "hasta": 1914,
+    "aprox": true
+   },
+   "resumen": "Aceleración de la industria con nuevas fuentes de energía como el gas y la electricidad, el acero, el petróleo y nuevos transportes.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Aceleración de la industria con nuevas fuentes de energía como el gas y la electricidad, el acero, el petróleo y nuevos transportes.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Segunda Revolución Industrial",
+      "url": "https://es.wikipedia.org/wiki/Segunda_Revoluci%C3%B3n_Industrial",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "politica"
   },
   {
@@ -120107,6 +120656,37 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): De humani corporis fabrica",
       "url": "https://es.wikipedia.org/wiki/De_humani_corporis_fabrica",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "viaje-de-cook-1768",
+   "tipo": "hecho",
+   "titulo": "El primer viaje de James Cook",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1768,
+    "texto": "1768-1771",
+    "fuente": "oficial",
+    "hasta": 1771
+   },
+   "resumen": "Expedición de la Royal Navy y la Royal Society al Pacífico sur a bordo del Endeavour, con fines científicos y geopolíticos; dio la vuelta al mundo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Expedición de la Royal Navy y la Royal Society al Pacífico sur a bordo del Endeavour, con fines científicos y geopolíticos; dio la vuelta al mundo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Primer viaje de James Cook",
+      "url": "https://es.wikipedia.org/wiki/Primer_viaje_de_James_Cook",
       "consultado": "2026-12-20"
      }
     ]
