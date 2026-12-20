@@ -7270,7 +7270,7 @@ window.CRONO = {
      "obra": "mientras-dormiamos",
      "ubicacion": "cap. 3, pp. 166–169",
      "url": null,
-     "resumen": "Según Nocera, el 25-9-2015 la asamblea nº 70 de la ONU lanza la Agenda 2030, con presencia del papa Francisco y de Obama, cuyos 17 objetivos buscan acelerar el control de los recursos del planeta y de las necesidades humanas; repasa varios objetivos (1, 2, 3, 4, 6, 7, 8, 9, 13, 14, 15) como apariencia de protección y cita el Pacto de Migración como primer choque; dice que la ONU gastó unos 5.400 millones de dólares en 2018–2019.",
+     "resumen": "Según Nocera, la ONU sustituyó a la Liga de Naciones; el 25-9-2015 la asamblea nº 70 lanzó la Agenda 2030, con presencia del papa Francisco y de Obama, y sus 17 objetivos buscan controlar los recursos y las necesidades humanas. Añade que el «Sistema de las Naciones Unidas» tiene casi 100 organizaciones y que su presupuesto de 2018–2019 fue de unos 5.400 millones de dólares.",
      "contradice": []
     },
     {
@@ -7278,7 +7278,7 @@ window.CRONO = {
      "obra": "universidades-y-poder-saliendo-caverna",
      "ubicacion": "1:05:25–1:05:58 (voz probable)",
      "url": null,
-     "resumen": "Dice que, a diferencia de lo anterior, con la Agenda 2030 la ONU y la UNESCO sí inculcan lo que considera un falso ecologismo y la ideología de género para dañar a la sociedad.",
+     "resumen": "Sostiene que lo que la ONU y la UNESCO decían hasta ahora era irrelevante, pero que con la Agenda 2030 sí es grave: inculcan un falso ecologismo y la ideología de género, que considera gravísimos, para envenenar a la sociedad.",
      "contradice": [],
      "coincide": []
     }
@@ -7448,7 +7448,7 @@ window.CRONO = {
       },
       {
        "nivel": "tesis",
-       "texto": "Hay quien afirma que, a diferencia de lo anterior, con la Agenda 2030 la ONU y la UNESCO sí inculcan un falso ecologismo y la ideología de género para dañar a la sociedad."
+       "texto": "Hay quien afirma que, a diferencia de lo anterior, con la Agenda 2030 la ONU y la UNESCO sí inculcan un falso ecologismo y la ideología de género para envenenar a la sociedad."
       }
      ]
     },
@@ -14268,7 +14268,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Fundado en 1694; la ley la impulsó Charles Montagu, ministro de Hacienda. Fue privado hasta su nacionalización en 1946 y nunca perteneció a los Rothschild, aunque la casa Rothschild de Londres fue un banco muy influyente en el siglo XIX. Es el banco central del Reino Unido: emite y controla la circulación de la libra esterlina y fija la política monetaria mediante su Comité de Política Monetaria. Se creó en 1694 para actuar como banquero y gestor de la deuda del Gobierno inglés; es el segundo banco central más antiguo del mundo, tras el de Suecia (1668), y se ha tomado como modelo de la mayoría de los bancos centrales modernos. Se financió con una suscripción pública de 1,2 millones de libras (unos 1.520 suscriptores, entre ellos Guillermo III y María II con 10.000 libras) para prestar al Gobierno en la guerra contra Francia.",
+    "resumen": "Fundado en 1694; la ley la impulsó Charles Montagu, ministro de Hacienda. Fue privado hasta su nacionalización en 1946 y nunca perteneció a los Rothschild, aunque la casa Rothschild de Londres fue un banco muy influyente en el siglo XIX. Es el banco central del Reino Unido: emite y controla la circulación de la libra esterlina y fija la política monetaria mediante su Comité de Política Monetaria. Se creó en 1694 para actuar como banquero y gestor de la deuda del Gobierno inglés; es el segundo banco central más antiguo del mundo, tras el de Suecia (1668), y se ha tomado como modelo de la mayoría de los bancos centrales modernos. Se financió con una suscripción pública de 1,2 millones de libras (unos 1.520 suscriptores, entre ellos Guillermo III y María II con 10.000 libras) para prestar al Gobierno en la guerra contra Francia. La Compañía de las Indias Orientales, fundada en 1600 para el comercio con Asia, era una sociedad distinta: las fuentes consultadas no registran que participara en la fundación del Banco ni que este se financiara con capital veneciano.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Banco de Inglaterra",
@@ -14289,6 +14289,26 @@ window.CRONO = {
       "titulo": "Bank of England Museum: Why was the Bank of England founded?",
       "url": "https://www.bankofengland.co.uk/museum/online-collections/blog/why-was-the-bank-of-england-founded",
       "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Bank of England: Who owns the Bank of England?",
+      "url": "https://www.bankofengland.co.uk/explainers/who-owns-the-bank-of-england",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Bank of England Archive: Index to Original Subscribers to Bank Stock 1694",
+      "url": "https://www.bankofengland.co.uk/archive/index-to-original-subscribers-to-bank-stock-1694",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Legislation.gov.uk: Bank of England Act 1694",
+      "url": "https://www.legislation.gov.uk/aep/WillandMar/5-6/20/introduction",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): East India Company",
+      "url": "https://en.wikipedia.org/wiki/East_India_Company",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -27154,7 +27174,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "La casa de Orange-Nassau es una rama de la casa de Nassau que ha tenido un papel central en la historia de los Países Bajos. Guillermo de Orange, llamado el Taciturno y «Padre de la Patria», organizó la revuelta de los holandeses contra el dominio español, que tras más de ochenta años de guerra llevó a la creación de las Provincias Unidas. Varios miembros de la casa ejercieron como estatúderes durante la guerra y la independencia. La dinastía nació del matrimonio entre Enrique III de Nassau-Breda y Claudia de Châlon; su hijo René de Châlon fue el primero en adoptar el apellido Orange-Nassau. En 1815, tras un largo periodo republicano, los Países Bajos se convirtieron en una monarquía gobernada por la casa. A finales del siglo XVII un miembro de la familia, Guillermo III, fue además rey de Inglaterra tras la Revolución Gloriosa.",
+    "resumen": "La casa de Orange-Nassau es una rama de la casa de Nassau que ha tenido un papel central en la historia de los Países Bajos. Guillermo de Orange, llamado el Taciturno y «Padre de la Patria», organizó la revuelta de los holandeses contra el dominio español, que tras más de ochenta años de guerra llevó a la creación de las Provincias Unidas. Varios miembros de la casa ejercieron como estatúderes durante la guerra y la independencia. La dinastía nació del matrimonio entre Enrique III de Nassau-Breda y Claudia de Châlon; su hijo René de Châlon fue el primero en adoptar el apellido Orange-Nassau. En 1815, tras un largo periodo republicano, los Países Bajos se convirtieron en una monarquía gobernada por la casa. A finales del siglo XVII, Guillermo III, estatúder de las Provincias Unidas, aceptó la invitación de siete destacados ingleses, desembarcó con un ejército neerlandés en Brixham el 5 de noviembre de 1688 y, tras la huida de Jacobo II, reinó junto a su esposa María II. La expedición se sufragó sobre todo con fondos neerlandeses (un préstamo de cuatro millones de florines en Ámsterdam y dos millones más del banquero Francisco Lopes Suasso). No hay constancia en las fuentes consultadas de financiación veneciana de los Orange: algunos autores, como Rita Monaldi y Francesco Sorti, han sostenido que fondos de la familia del papa Inocencio XI, los Odescalchi, llegaron a Guillermo III mediante intermediarios en Venecia y Ámsterdam, pero no se ha encontrado respaldo de esa tesis en las obras académicas consultadas. La Revolución Gloriosa figura en las fuentes como la deposición de Jacobo II y la entronización de Guillermo y María, no como un plan para crear una banca central; el Banco de Inglaterra se fundó en 1694 para financiar la guerra contra Francia.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Casa de Orange-Nassau",
@@ -27175,6 +27195,31 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guillermo III de Inglaterra",
       "url": "https://es.wikipedia.org/wiki/Guillermo_III_de_Inglaterra",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Joh. de Vries: «Banking and Insurance in the age of William III», en J. O. North y P. W. Klein (eds.), Science and Culture under William and Mary (KNAW, 1992)",
+      "url": "https://dwc.knaw.nl/DL/publications/PU00009679.pdf",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Glorious Revolution",
+      "url": "https://en.wikipedia.org/wiki/Glorious_Revolution",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): 1688 invasion of England",
+      "url": "https://en.wikipedia.org/wiki/1688_invasion_of_England",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "NRC Handelsblad: «'Willem III spande samen met paus'» (26-09-2001)",
+      "url": "https://www.nrc.nl/nieuws/2001/09/26/willem-iii-spande-samen-met-paus-7558522-a1091848",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Bank of England Museum: Why was the Bank of England founded?",
+      "url": "https://www.bankofengland.co.uk/museum/online-collections/blog/why-was-the-bank-of-england-founded",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -70355,7 +70400,7 @@ window.CRONO = {
      "obra": "conjura-veneciana-monarquia-hispanica",
      "ubicacion": "1:05:11–1:10:10",
      "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
-     "resumen": "Según Pit, que cita a la filóloga André Mansau (cartas de Sarpi y documentos del Palacio Ducal): la «conjura» habría sido una trama de los servicios secretos venecianos, un montaje de falsa bandera, para expulsar de su mar a las flotas española, genovesa y francesa. Pit también lee una frase atribuida a Sarpi sobre redactar un relato «verdadero y completo» y publicar las cartas de los rebeldes.",
+     "resumen": "Según Pit, que cita a la filóloga Andrée Mansau (cartas de Sarpi y documentos del Palacio Ducal): la «conjura» habría sido una trama de los servicios secretos venecianos, un montaje de falsa bandera, para expulsar de su mar a las flotas española, genovesa y francesa. Pit también lee una frase atribuida a Sarpi sobre redactar un relato «verdadero y completo» y publicar las cartas de los rebeldes.",
      "contradice": []
     },
     {
@@ -70523,7 +70568,14 @@ window.CRONO = {
      ]
     }
    ],
-   "citas": [],
+   "citas": [
+    {
+     "resumen": "Parecer de los consultores en derecho de Venecia (28-11-1618), atribuido a Paolo Sarpi: el relato de la conjura debía ser verdadero y entero, y había que añadir copia de las cartas y escritos hallados a los rebeldes para que lo publicado resultara verosímil y confirmado.",
+     "atribuida_a": "Paolo Sarpi (consultor en derecho; parecer de 28-11-1618)",
+     "verificacion": "verificada",
+     "fuente": "Eugenia Levi, «Per la congiura contro Venezia nel 1618: una relatione di Fra' Paolo Sarpi», Nuovo Archivio Veneto, año IX, t. XVII (1899), pp. 15-17 (https://archive.org/details/NuovoArchivioVeneto17): transcripción del parecer de los consultores de 28-11-1618, copia del autógrafo de Sarpi en el Archivio dei Frari, Cons. in jure, F. 13. Cfr. Andrée Mansau, «1618: ¿Conjuración de los españoles contra Venecia o Venecia contra los españoles?», Actas del VII Congreso de la AIH (1982), pp. 727-728 (https://cvc.cervantes.es/literatura/aih/pdf/07/aih_07_2_020.pdf). Consultado el 2026-12-20."
+    }
+   ],
    "conexiones": [
     {
      "id": "union-protestante-liga-catolica",
@@ -76257,7 +76309,15 @@ window.CRONO = {
      "obra": "conjura-veneciana-monarquia-hispanica",
      "ubicacion": "1:23:53–1:46:16",
      "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
-     "resumen": "Tesis del autor: los jesuitas educaron a los criollos en ideas ilustradas y, tras su expulsión, sus alumnos pasaron a las logias, que rompieron los virreinatos con apoyo británico (dinero, armas, barcos); Hidalgo, Morelos y Túpac Amaru II pedían justicia y no separarse de España. Pit aporta préstamos de la City de 1822-1825 y el plan Maitland.",
+     "resumen": "Tesis del autor: los jesuitas educaron a los criollos en ideas ilustradas y, tras su expulsión, sus alumnos pasaron a las logias, que rompieron los virreinatos; Inglaterra apoyó con dinero, armas y barcos. Pit aporta préstamos de la City de 1822-1825 y el plan Maitland.",
+     "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "1:39:46–1:46:16",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Tesis del autor: Túpac Amaru II y los líderes novohispanos (Hidalgo, Morelos, Iturbide, Guerrero, Bravo, Zavala) no pedían separarse de España sino acabar con los abusos; la propaganda posterior los erigió como líderes de la independencia. La lucha en México fue entre masonerías (rito de York y rito escocés).",
      "contradice": []
     },
     {
@@ -76270,7 +76330,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Entre 1809 y 1829 se enfrentaron en el Imperio español los partidarios de mantener la autoridad de la Corona y los de la independencia, que vencieron y formaron nuevos Estados. Se consideran también guerras civiles. Financiación: el 13-3-1822 Colombia contrató en París con Herring, Graham y Powles un préstamo de 2 millones de libras nominales, con descuento inicial del 20 % (unos 1,6 millones efectivos) y un 6 % de interés; en 1824 se negoció otro con B. A. Goldschmidt, que quebró en 1826. Las cifras de Chile y Perú y el total de 4,75 millones de 1824 no se han podido confirmar.",
+    "resumen": "Entre 1809 y 1829 se enfrentaron en el Imperio español los partidarios de mantener la autoridad de la Corona y los de la independencia, que vencieron y formaron nuevos Estados; se consideran también guerras civiles. En la financiación intervinieron préstamos de la City: Chile emitió 1.000.000 de libras nominales en 1822 (Hullet Brothers, 6 %, colocadas al 70 %); Perú contrató en 1822 un primer empréstito de 1,2 millones con Thomas Kinder, colocado en dos partidas (450.000 en 1822 y 750.000 en 1824), y otro de 616.000 en 1825; la Gran Colombia contrató 2.000.000 en 1822 con Herring, Graham y Powles (al 80 %, 6 %) y 4.750.000 en 1824 con B. A. Goldschmidt (6 %; precio de emisión del 88,5 % según Marichal), casa que quebró en 1826. De este último, la cuenta oficial de la época rebaja 1.384.652 libras (descuento inicial del 15 %, comisión del 2 %, gastos y dividendos anticipados), dejando 3.365.348 de valor efectivo y, tras la quiebra, 2.992.531. El plan Maitland, atribuido a Thomas Maitland (1800), proyectaba atacar Buenos Aires, cruzar los Andes, tomar Chile y liberar Perú; según historiadores argentinos, San Martín lo conoció en Londres y lo siguió, aunque nunca se ejecutó formalmente. La tradición guadalupana se remonta a 1531; los jesuitas llegaron a Nueva España en 1572, cuando la devoción ya existía, y la impulsaron, pero no consta que la provocaran.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Guerras de independencia hispanoamericanas",
@@ -76300,6 +76360,31 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (en): Maitland Plan",
       "url": "https://en.wikipedia.org/wiki/Maitland_Plan",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Banco de la República (Colombia), Enciclopedia Banrepcultural: Financiación de la independencia",
+      "url": "https://enciclopedia.banrepcultural.org/index.php?title=Financiaci%C3%B3n_de_la_independencia",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Carlos Marichal: Historia mínima de la deuda externa de Latinoamérica, 1820-2010 (El Colegio de México, 2014), cuadro 1.1",
+      "url": "https://archive.org/download/marichal-c.-historia-minima-de-la-deuda-externa-de-latinoamerica-2014/Marichal%2C%20C.%20-%20Historia%20M%C3%ADnima%20de%20La%20deuda%20externa%20de%20Latinoam%C3%A9rica%20%5B2014%5D.pdf",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Aníbal Galindo: Estudios económicos y fiscales (Biblioteca Popular de Economía ANIF-Colcultura, Bogotá, 1978), cuenta del empréstito de 1824",
+      "url": "https://sogeocol.edu.co/documentos/est_econ_y_fisc.pdf",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "INAH: El Museo Nacional del Virreinato abre exposición sobre la historia de la Orden Jesuita (Boletín 329, 27-5-2023)",
+      "url": "https://inah.gob.mx/images/boletines/2023/329/Boletin%20329.pdf",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Blanca López de Mariscal y Nancy Joe Dyer (eds.): El sermón novohispano como texto de cultura. Ocho estudios (IDEA, 2012), sobre la devoción guadalupana antes de 1572",
+      "url": "https://dadun.unav.edu/server/api/core/bitstreams/a832d02b-1e6a-408a-bb26-e545d32c4825/content",
       "consultado": "2026-12-20"
      }
     ]
@@ -129283,7 +129368,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Transmitir por un solo conductor es posible mediante ondas de superficie (línea de Goubau, 1950), práctica a frecuencias muy altas. S. V. Avramenko figura con una patente rusa de 1998 sobre este asunto, citada en patentes posteriores; la cifra de 25 kW no se ha comprobado.",
+    "resumen": "La patente rusa RU2108649C1 (presentada en 1995 y publicada en 1998 por S. V. Avramenko) describe la alimentación de un consumidor por un solo conductor —su otro polo va a tierra o a una capacidad— mediante resonancia en un transformador de alta frecuencia (0,5–100 kHz); no indica potencia ni distancia. Dos trabajos universitarios posteriores describen una demostración suya de 1,3 kW por un hilo de tungsteno de 2,75 m: el de 2014 la fecha en julio de 1990, ambos remiten a prensa de divulgación y discrepan en el grosor del hilo. El boletín del VIESH (2005), institución donde colaboró Avramenko, cita equipos suyos de 10–100 W. No se ha verificado la cifra de 25 kW ni la intervención del ministro de energía ruso.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Single-wire transmission line",
@@ -129294,6 +129379,26 @@ window.CRONO = {
       "titulo": "Patente RU2409883C1 (Strebkov y otros), que cita la de Avramenko",
       "url": "https://patents.google.com/patent/RU2409883C1/en",
       "consultado": "2026-12-08"
+     },
+     {
+      "titulo": "Patente RU2108649C1 (S. V. Avramenko): «Способ питания электротехнических устройств и устройство для его осуществления» (presentada el 11-4-1995, publicada el 10-4-1998)",
+      "url": "https://patents.google.com/patent/RU2108649C1/ru",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Ilyin y Glushkov: «Уточнение физических основ передачи электроэнергии по одному проводу», Universidad Politécnica de Tomsk, conferencia de jóvenes científicos, 2010 (1,3 kW; 2,75 m; 8 kHz; hilo de 15 μm; cita a Zaev, 1991)",
+      "url": "https://www.lib.tpu.ru/fulltext/c/2010/C46/C46.pdf",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Zhukenov, Mukhtar y Asenova: «Принципы организации однопроводной системы электропередач», Вестник ПГУ, serie de física y matemáticas, 2014, n.º 4 (julio de 1990; 1,3 kW; 2,75 m; hilo de 20 μm; cita a Zaev, 1994)",
+      "url": "https://vestnik-pm.tou.edu.kz/storage/journals/fizmat_4_2014.pdf",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "D. S. Strebkov: «Развитие резонансных методов передачи электрической энергии в России», Вестник ГНУ ВИЭСХ, 2005, n.º 1, pp. 65–74 (equipos de Avramenko de 10–100 W; instalación de 100 W; fallecimiento en 2003)",
+      "url": "https://vestnik.vieshvim.ru/wp-content/uploads/2015/03/2005-01.pdf",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -129303,7 +129408,7 @@ window.CRONO = {
      "nota": "El autor lo presenta como apoyo."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "vista": "ciencia"
   },
   {
@@ -153411,7 +153516,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "oficial": {
-    "resumen": "Cristóbal Colón (Cristoforo Colombo) nació entre agosto y octubre de 1451, según la opinión mayoritaria en Génova, y murió el 20 de mayo de 1506 en Valladolid. La inmensa mayoría de los especialistas se apoya en el testamento de 1498 y en documentos de Génova y Savona; las hipótesis alternativas sobre su origen, entre ellas la de que fuera Pedro Madruga, no tienen aceptación académica y no se han podido contrastar aquí con fuente abierta. Sobre la dispensa del matrimonio de Fernando e Isabel (primos segundos): según las fuentes consultadas, la boda de octubre de 1469 en Valladolid se apoyó en una bula falsificada, atribuida a Pío II; se señala al arzobispo Alfonso Carrillo o al nuncio Antonio de Véneris como posibles autores, sin fuente primaria. El legado Rodrigo Borgia regularizó el matrimonio hacia 1471-1472 (las fuentes discrepan entre 1471, bula de Sixto IV, y 1472).",
+    "resumen": "Cristóbal Colón (Cristoforo Colombo) nació entre agosto y octubre de 1451, según la opinión mayoritaria en Génova, y murió el 20 de mayo de 1506 en Valladolid. La inmensa mayoría de los especialistas se apoya en el testamento de 1498 y en documentos de Génova y Savona; las hipótesis alternativas sobre su origen, entre ellas la de que fuera Pedro Madruga, no tienen aceptación académica y no se han podido contrastar aquí con fuente abierta. Sobre la dispensa del matrimonio de Fernando e Isabel (primos segundos): según las fuentes consultadas, la boda de octubre de 1469 en Valladolid se apoyó en una bula falsificada, atribuida a Pío II; se señala al arzobispo Alfonso Carrillo o al nuncio Antonio de Véneris como posibles autores, sin fuente primaria. El legado Rodrigo Borgia regularizó el matrimonio hacia 1471-1472 (las fuentes discrepan entre 1471, bula de Sixto IV, y 1472). No hay constancia en las fuentes consultadas de que Colón, Venecia, el papado ni los Borgia conocieran América antes de 1492: la historiografía mayoritaria duda de que Colón tuviera noticia de los asentamientos nórdicos anteriores y las teorías sobre un piloto previo (el prenauta) no están probadas. La bula Inter caetera de Alejandro VI es de mayo de 1493, posterior al primer viaje. Rodrigo Borgia fue arzobispo de Valencia y cardenal legado, no obispo de Gandía, antes de ser papa.",
     "fuentes": [
      {
       "titulo": "Britannica: Christopher Columbus",
@@ -153442,6 +153547,31 @@ window.CRONO = {
       "titulo": "EBSCO Research Starters: Marriage of Ferdinand and Isabella",
       "url": "https://www.ebsco.com/research-starters/history/marriage-ferdinand-and-isabella",
       "consultado": "2026-12-18"
+     },
+     {
+      "titulo": "Wikipedia (en): Inter caetera",
+      "url": "https://en.wikipedia.org/wiki/Inter_caetera",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Pope Alexander VI",
+      "url": "https://en.wikipedia.org/wiki/Pope_Alexander_VI",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Alonso Sánchez de Huelva",
+      "url": "https://es.wikipedia.org/wiki/Alonso_S%C3%A1nchez_de_Huelva",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Pre-Columbian transoceanic contact theories",
+      "url": "https://en.wikipedia.org/wiki/Pre-Columbian_trans-oceanic_contact_theories",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Real Academia de la Historia, Historia Hispánica: Alonso Sánchez de Huelva",
+      "url": "https://historia-hispanica.rah.es/biografias/41410-alonso-sanchez-de-huelva",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -162905,7 +163035,7 @@ window.CRONO = {
      "obra": "conjura-veneciana-monarquia-hispanica",
      "ubicacion": "1:06:28–1:09:55",
      "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
-     "resumen": "Según Pit: Quevedo, asesor del duque de Osuna, fue acusado de espía en la conjura de 1618 y huyó disfrazado de mendigo; en la sátira de El mundo caduco acusa a Venecia de falsa ortodoxia y de pactar con los turcos.",
+     "resumen": "Según Pit: Quevedo, asesor del duque de Osuna, fue acusado de espía en la conjura de 1618 y huyó disfrazado de mendigo; en la sátira de El mundo caduco presenta a Venecia como hipócrita en religión —su religión es la que más le conviene— y dice que, mientras presume de limpiar el Adriático de corsarios, deja navegar libres por él a turcos, moros y holandeses.",
      "contradice": []
     },
     {
@@ -162973,10 +163103,10 @@ window.CRONO = {
    },
    "citas": [
     {
-     "resumen": "El que gobierne como tirano será castigado: la advertencia de «Política de Dios»",
+     "resumen": "Advertencia de Quevedo a los gobernantes que obran como tiranos: Dios los castigará y su castigo servirá de escarmiento a los venideros. No es cita literal: parafrasea la «Prefación» de la Parte II de «Política de Dios».",
      "atribuida_a": "Francisco de Quevedo",
-     "verificacion": "sin-comprobar",
-     "fuente": "Política de Dios, gobierno de Cristo: texto no abierto"
+     "verificacion": "verificada",
+     "fuente": "Francisco de Quevedo, «Política de Dios, gobierno de Cristo», Parte II, «Prefación a los hombres mortales…»: texto en Wikisource (https://es.wikisource.org/wiki/Pol%C3%ADtica_de_Dios,_gobierno_de_Cristo/Parte_II), cotejado con la edición electrónica de clerus.org (https://www.clerus.org/bibliaclerusonline/es/jwk.htm). Consultado el 2026-12-20. La advertencia se dirige a pontífices, emperadores, reyes y príncipes; la cita de la ficha es paráfrasis, no literal."
     }
    ],
    "detalle": [
@@ -163043,7 +163173,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "No se sabe con certeza si Quevedo estuvo en Venecia en 1618. La huida disfrazado de mendigo no aparece en el artículo leído hoy, ni la cita sobre el castigo del tirano se ha comprobado en el texto de Política de Dios."
+       "texto": "No se sabe con certeza si Quevedo estuvo en Venecia en 1618. La huida disfrazado de mendigo no aparece en el artículo leído hoy."
       }
      ]
     }
@@ -165071,9 +165201,17 @@ window.CRONO = {
     {
      "autor": "jorge-guerra",
      "obra": "conjura-veneciana-monarquia-hispanica",
-     "ubicacion": "18:39–23:04; 35:15–36:15",
+     "ubicacion": "18:39–19:30",
      "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
-     "resumen": "Tesis del autor: Contarini, reformista, envió a su tío (nombre dudoso en la transcripción) a Inglaterra para provocar el divorcio de Enrique VIII y Catalina de Aragón, y presentó a Loyola al Papa porque los venecianos veían en la Compañía una forma de encender Europa; la Reforma habría surgido espontánea y Venecia la aprovechó.",
+     "resumen": "Tesis del autor: Contarini envió a su tío «Sorsi» (nombre dudoso en la transcripción), al que presenta como famoso cabalista, para provocar el divorcio de Enrique VIII y Catalina de Aragón; según él, fue una puñalada a España y un camino para Venecia en Inglaterra.",
+     "contradice": []
+    },
+    {
+     "autor": "jorge-guerra",
+     "obra": "conjura-veneciana-monarquia-hispanica",
+     "ubicacion": "20:44–23:04; 35:15–36:15",
+     "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
+     "resumen": "Tesis del autor: Contarini era reformista dentro de la Iglesia; no cree que Venecia provocara a Lutero, que surgió de manera espontánea, pero sí que los estrategas venecianos lo usaron como arma mientras él presentaba a Loyola al papa. Los patricios veían en la Compañía una forma de encender Europa contra el protestantismo.",
      "contradice": []
     },
     {
@@ -165081,7 +165219,7 @@ window.CRONO = {
      "obra": "imperio-britanico-saliendo-caverna",
      "ubicacion": "26:16",
      "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=1576s",
-     "resumen": "Según el autor, Gasparo Contarini envió a Francesco Zorzi, que buscó en la Biblia la justificación del divorcio de Enrique VIII; a su juicio el cisma lo provocó el interés veneciano. Añade que De harmonia mundi sembró en Inglaterra las primeras semillas de la masonería. Vicente Miró, en el mismo programa, no ve documentación de que la influencia veneciana fuera decisiva.",
+     "resumen": "Según el autor, Gasparo Contarini envió a Francesco Zorzi (la transcripción automática deforma el nombre), que buscó en la Biblia la justificación del divorcio de Enrique VIII; a su juicio el cisma lo provocó el interés veneciano. Añade que De harmonia mundi sembró en Inglaterra las primeras semillas de la masonería. Vicente Miró, en el mismo programa, no ve documentación de que la influencia veneciana fuera decisiva.",
      "contradice": []
     },
     {
@@ -165094,7 +165232,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Patricio y diplomático veneciano, cardenal desde 1535. Defendió la reforma de la Iglesia y en la Dieta de Ratisbona (1541) intentó un acuerdo con los luteranos que fracasó. Murió en 1542, diez años antes de que naciera Sarpi.",
+    "resumen": "Patricio y diplomático veneciano, cardenal desde 1535; defendió la reforma de la Iglesia y en la Dieta de Ratisbona (1541) intentó un acuerdo con los luteranos que fracasó. En la aprobación de la Compañía de Jesús desempeñó un papel de primer plano: se ocupó de obtener el visto bueno pontificio a la fórmula del Instituto y medió entre Pablo III y el cardenal Ghinucci, redactor de la bula Regimini militantis Ecclesiae (27-9-1540); Ignacio de Loyola le reconoció esa responsabilidad; el propio Contarini atestiguó que leyó al papa los cinco decretos de la fórmula en Tivoli y que este los aprobó; no consta que presentara a Loyola en persona. El franciscano y cabalista Francesco Zorzi (Giorgi, 1466-1540), autor de De harmonia mundi, fue consultado por un emisario de Enrique VIII sobre la nulidad de su matrimonio con Catalina de Aragón y dio un parecer favorable; el Consejo de los Diez le ordenó abstenerse en mayo de 1530, y las fuentes lo sitúan en Venecia y Roma, sin recoger un viaje suyo a Inglaterra. No consta que Zorzi fuera pariente de Contarini; el DBI los presenta como amigos. Murió en 1542, diez años antes de que naciera Sarpi.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Gasparo Contarini",
@@ -165105,6 +165243,46 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Gasparo Contarini",
       "url": "https://en.wikipedia.org/wiki/Gasparo_Contarini",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Treccani, Dizionario Biografico degli Italiani: ZORZI, Francesco (Michele Camaioni, vol. 100, 2020)",
+      "url": "https://www.treccani.it/enciclopedia/francesco-zorzi_(Dizionario-Biografico)/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Treccani, Dizionario Biografico degli Italiani: CONTARINI, Gasparo (Gigliola Fragnito, vol. 28, 1983)",
+      "url": "https://www.treccani.it/enciclopedia/gasparo-contarini_(Dizionario-Biografico)/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "British History Online: Calendar of State Papers Relating to English Affairs in the Archives of Venice, vol. 4, 1527-1533 — Venice: May 1530",
+      "url": "https://www.british-history.ac.uk/cal-state-papers/venice/vol4/pp241-244",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "British History Online: Calendar of State Papers Relating to English Affairs in the Archives of Venice, vol. 4, 1527-1533 — Venice: August 1530",
+      "url": "https://www.british-history.ac.uk/cal-state-papers/venice/vol4/pp251-253",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Regimini militantis Ecclesiae",
+      "url": "https://en.wikipedia.org/wiki/Regimini_militantis_Ecclesiae",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Francesco Giorgi",
+      "url": "https://en.wikipedia.org/wiki/Francesco_Giorgi",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "André Gaby: O esoterismo musical de Francesco Zorzi (1466-1540) na obra De harmonia mundi totius (1525), Mirabilia Journal 33 (2021/2)",
+      "url": "https://dialnet.unirioja.es/descarga/articulo/9039630.pdf",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Portal to Jesuit Studies (Boston College): Cum Ex Plurium (1539), con la atestiguación de Contarini",
+      "url": "https://jesuitportal.bc.edu/research/documents/1539_CumExPlurium/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -165167,11 +165345,11 @@ window.CRONO = {
       },
       {
        "nivel": "tesis",
-       "texto": "En esa misma línea, algunos sostienen que fue él quien llevó a Loyola ante el papa, porque en Venecia se veía a la nueva orden como un medio de prender fuego a Europa; según esa lectura, la Reforma brotó por sí sola y Venecia sacó provecho de ella. La versión oficial no menciona esa presentación ni ese cálculo veneciano."
+       "texto": "En esa misma línea, algunos sostienen que fue él quien llevó a Loyola ante el papa, porque en Venecia se veía a la nueva orden como un medio de prender fuego a Europa; según esa lectura, la Reforma brotó por sí sola y Venecia sacó provecho de ella. La versión oficial recoge que llevó la fórmula del Instituto al papa, pero no que presentara a Loyola en persona ni ese cálculo veneciano."
       },
       {
        "nivel": "tesis",
-       "texto": "Otra lectura afirma que este reformista mandó a un tío suyo a Inglaterra —su nombre es dudoso en la transcripción— con el fin de que Enrique VIII se divorciara de Catalina de Aragón. La versión oficial no menciona ese envío ni relación alguna con el divorcio."
+       "texto": "Otra lectura afirma que este reformista mandó a un tío suyo a Inglaterra —en la transcripción, «Sorsi», nombre dudoso— con el fin de que Enrique VIII se divorciara de Catalina de Aragón. Las fuentes identifican a ese cabalista con Francesco Zorzi, pero no consta que fuera pariente de Contarini ni que viajara a Inglaterra; sí consta que Zorzi fue consultado sobre el divorcio."
       }
      ]
     },
@@ -165200,7 +165378,7 @@ window.CRONO = {
      "partes": [
       {
        "nivel": "hipotesis",
-       "texto": "El diálogo de Contarini con los protestantes, su intento de acuerdo en Ratisbona y su intervención en la aprobación papal de la Compañía de Jesús constan en las fuentes. En cambio, no consta que controlara a Loyola, que enviara a su tío a Inglaterra para provocar el divorcio de Enrique VIII ni que abriera con los protestantes una vía estratégica veneciana: son afirmaciones de algunos autores que la versión oficial no recoge. El nombre del supuesto tío figura dudoso en la transcripción, y ninguna fuente leída identifica qué sería la «nobleza negra» veneciana."
+       "texto": "El diálogo de Contarini con los protestantes, su intento de acuerdo en Ratisbona y su intervención en la aprobación papal de la Compañía de Jesús constan en las fuentes. En cambio, no consta que controlara a Loyola, que enviara a su tío a Inglaterra para provocar el divorcio de Enrique VIII ni que abriera con los protestantes una vía estratégica veneciana: son afirmaciones de algunos autores que la versión oficial no recoge. El nombre que da la transcripción («Sorsi») corresponde con probabilidad a Francesco Zorzi, consultor de Enrique VIII en el divorcio, pero no consta que fuera tío de Contarini; ninguna fuente leída identifica qué sería la «nobleza negra» veneciana."
       }
      ]
     }
@@ -166836,7 +167014,7 @@ window.CRONO = {
      "obra": "misterio-del-agua",
      "ubicacion": "min. 20:37",
      "url": null,
-     "resumen": "Según Artur Sala, Pollack es la figura más conocida de la nueva ciencia del agua y ha publicado un artículo sobre respirar electrones.",
+     "resumen": "Según Artur Sala, Gerald Pollack descubrió el agua estructurada EZ (zona de exclusión); la presenta como base de su charla y recomienda vídeos y un libro para estudiarla.",
      "contradice": [],
      "coincide": []
     },
@@ -166851,7 +167029,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Bioingeniero estadounidense, profesor de bioingeniería en la Universidad de Washington. Es conocido por defender la existencia de una «cuarta fase» del agua y por sus libros sobre el agua celular, tesis que difunde sobre todo fuera de los circuitos académicos mayoritarios. Se doctoró en ingeniería biomédica en la Universidad de Pensilvania en 1968. Su currículo no da el año de nacimiento; dos directorios biográficos lo sitúan en 1939 y 1940.",
+    "resumen": "Bioingeniero estadounidense, profesor de bioingeniería en la Universidad de Washington. Es conocido por defender la existencia de una «cuarta fase» del agua y por sus libros sobre el agua celular, tesis que difunde sobre todo fuera de los circuitos académicos mayoritarios. Se doctoró en ingeniería biomédica en la Universidad de Pensilvania en 1968; su currículo y las autoridades bibliográficas consultadas no dan el año de nacimiento. Una biografía de la Academia de Ciencias y Artes de la República Srpska y Prabook lo sitúan en 1940, frente a 1939 de bucket.foundation, por lo que se deja como aproximado.",
     "fuentes": [
      {
       "titulo": "Gerald Pollack — Department of Bioengineering, University of Washington",
@@ -166866,27 +167044,42 @@ window.CRONO = {
      {
       "titulo": "Library of Congress, autoridad de nombres n79091575 (sin año de nacimiento)",
       "url": "https://id.loc.gov/authorities/names/n79091575.html",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "bucket.foundation: Gerald Pollack (da 1939; no es fuente primaria)",
       "url": "https://www.bucket.foundation/canon/biophysics/figures/pollack",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-20"
      },
      {
-      "titulo": "Prabook: Gerald Harvey Pollack (da 1940; resultado de búsqueda, página no abierta)",
+      "titulo": "Prabook: Gerald Harvey Pollack (da 1940; directorio biográfico, página abierta)",
       "url": "https://prabook.com/web/gerald_harvey.pollack/834848",
-      "consultado": "2026-11-28"
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "Wikipedia (en): Exclusion zone (physics)",
       "url": "https://en.wikipedia.org/wiki/Exclusion_zone_(physics)",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Academia de Ciencias y Artes de la República Srpska: biografía de Gerald H. Pollack (académico extranjero desde 2012; dice nacido en 1940 en Nueva York)",
+      "url": "https://anurs.org/sajt/doc/File/clanovi_bibliografije/Dzerald_Polak_biografija.docx",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikidata: Gerald H. Pollack (Q93006420; sin fecha de nacimiento)",
+      "url": "https://www.wikidata.org/wiki/Q93006420",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "GND (Deutsche Nationalbibliothek): Pollack, Gerald H., registro 1058272071 (sin fecha de nacimiento; visto en lobid.org)",
+      "url": "https://lobid.org/gnd/1058272071",
+      "consultado": "2026-12-20"
      }
     ]
    },
    "conexiones": [],
-   "estado": "borrador",
+   "estado": "aprobado",
    "citas": [],
    "vivo": true,
    "detalle": [
@@ -184884,7 +185077,7 @@ window.CRONO = {
    "resumen": "Bioquímico estadounidense (1944-2019) que ideó en 1983, en la empresa Cetus, la reacción en cadena de la polimerasa (PCR), la técnica que copia millones de veces un trozo concreto de ADN. Ganó por ella el Nobel de Química de 1993. Fuera de su campo negó que el VIH cause el sida y rechazó el cambio climático y el agujero de la capa de ozono.",
    "segun": [],
    "oficial": {
-    "resumen": "Kary Banks Mullis nació el 28 de diciembre de 1944 en Lenoir (Carolina del Norte) y murió el 7 de agosto de 2019 en Newport Beach (California), a los 74 años. Se licenció en química en Georgia Tech (1966) y se doctoró en bioquímica en Berkeley (1973). Trabajando como químico de ADN en Cetus Corporation (Emeryville, California) ideó en 1983 la PCR. Compartió el Nobel de Química de 1993 con Michael Smith; la mitad de Mullis fue «por la invención del método de la reacción en cadena de la polimerasa». Fue muy criticado por sus posturas fuera de su campo: negó que el VIH cause el sida, discutió el cambio climático y el agujero de ozono y defendió la astrología.",
+    "resumen": "Kary Banks Mullis nació el 28 de diciembre de 1944 en Lenoir (Carolina del Norte) y murió el 7 de agosto de 2019 en Newport Beach (California), a los 74 años; según su mujer, Nancy Cosgrove Mullis, fue un fallo cardiaco y respiratorio causado por una neumonía. Se licenció en química en Georgia Tech (1966) y se doctoró en bioquímica en Berkeley (1973). Trabajando como químico de ADN en Cetus Corporation (Emeryville, California) ideó en 1983 la PCR. Compartió el Nobel de Química de 1993 con Michael Smith; la mitad de Mullis fue «por la invención del método de la reacción en cadena de la polimerasa». Fue muy criticado por sus posturas fuera de su campo: negó que el VIH cause el sida, discutió el cambio climático y el agujero de ozono y defendió la astrología.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Kary Mullis",
@@ -184897,14 +185090,14 @@ window.CRONO = {
       "consultado": "2026-12-16"
      },
      {
-      "titulo": "Nobel Prize: Nobel de Química 1993 (resumen y motivación; leído por resultado de búsqueda, la página dio error 403)",
+      "titulo": "Nobel Prize: Nobel de Química 1993 (resumen y motivación; página abierta)",
       "url": "https://www.nobelprize.org/prizes/chemistry/1993/summary/",
-      "consultado": "2026-12-16"
+      "consultado": "2026-12-20"
      },
      {
-      "titulo": "Associated Press en HeraldNet: «Kary Mullis, quirky Nobel laureate, dies» (13-8-2019; leído por resultado de búsqueda)",
-      "url": "https://www.heraldnet.com/nation-world/kary-mullis-quirky-nobel-laureate-dies",
-      "consultado": "2026-12-16"
+      "titulo": "Los Angeles Times (reproducido en HeraldNet): «Kary Mullis, quirky Nobel laureate, dies», de Dorany Pineda (13-8-2019; página abierta)",
+      "url": "https://www.heraldnet.com/2019/08/13/kary-mullis-quirky-nobel-laureate-dies/",
+      "consultado": "2026-12-20"
      },
      {
       "titulo": "The Scientist: «Kary Mullis, Inventor of the PCR Technique, Dies» (2019; leído por resultado de búsqueda)",
@@ -184912,14 +185105,34 @@ window.CRONO = {
       "consultado": "2026-12-16"
      },
      {
-      "titulo": "Publishers Weekly: reseña de «Dancing Naked in the Mind Field» (leído por resultado de búsqueda)",
+      "titulo": "Publishers Weekly: reseña de «Dancing Naked in the Mind Field» (3-8-1998; página abierta)",
       "url": "https://www.publishersweekly.com/9780679442554",
-      "consultado": "2026-12-16"
+      "consultado": "2026-12-20"
      },
      {
-      "titulo": "Kirkus Reviews: reseña de «Dancing Naked in the Mind Field» (31-8-1998; leído por resultado de búsqueda)",
+      "titulo": "Kirkus Reviews: reseña de «Dancing Naked in the Mind Field» (31-8-1998; página abierta)",
       "url": "https://www.kirkusreviews.com/book-reviews/a/kary-mullis-2/dancing-naked-in-the-mind-field/",
-      "consultado": "2026-12-16"
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Nobel Prize: Kary B. Mullis, facts (nacido el 28-12-1944 en Lenoir; muerto el 7-8-2019 en Newport Beach; página abierta)",
+      "url": "https://www.nobelprize.org/prizes/chemistry/1993/mullis/facts/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Los Angeles Times: «Kary Mullis, quirky Nobel laureate whose DNA discovery changed the science world, dies», de Dorany Pineda (13-8-2019; página completa abierta)",
+      "url": "https://www.latimes.com/obituaries/story/2019-08-13/kary-mullis-dna-nobel-prize",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "The New York Times (reproducido en Honolulu Star-Advertiser): «Kary B. Mullis, 74, found new way to analyze DNA» (15-8-2019; página completa abierta; en el NYT original la página dio 403)",
+      "url": "https://www.staradvertiser.com/2019/08/15/news/kary-b-mullis-74-found-new-way-to-analyze-dna/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "The Washington Post (republicado en Portland Press Herald): «Kary Mullis, unconventional Nobel laureate who unlocked DNA research, dies at 74», de Martin Weil (13-8-2019; página completa abierta)",
+      "url": "https://www.pressherald.com/2019/08/13/kary-mullis-unconventional-nobel-laureate-who-unlocked-dna-research-dies-at-74/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -184938,7 +185151,7 @@ window.CRONO = {
      "nota": "Montagnier identificó el VIH en 1983, el mismo año en que Mullis ideó la PCR; los dos acabaron criticados por ideas fuera de su campo."
     }
    ],
-   "estado": "borrador",
+   "estado": "aprobado",
    "solo_oficial": true,
    "detalle": [
     {
@@ -184964,12 +185177,12 @@ window.CRONO = {
     {
      "titulo": "Muerte",
      "nivel": "hecho",
-     "texto": "Murió el 7 de agosto de 2019 en su casa de Newport Beach (California), a los 74 años. La Associated Press, citando a su mujer, Nancy Cosgrove Mullis, dijo que de neumonía; según el resultado de búsqueda, Los Angeles Times habló de un fallo cardiaco y respiratorio."
+     "texto": "Murió el 7 de agosto de 2019 en su casa de Newport Beach (California), a los 74 años. Según su mujer, Nancy Cosgrove Mullis, recogida por el diario Los Angeles Times, murió de un fallo cardiaco y respiratorio; The New York Times añade que ese fallo fue causado por una neumonía y The Washington Post resume la causa como neumonía."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "La causa exacta de la muerte, con dos versiones. El año de la venta a Roche no lo dan las fuentes sobre Mullis. Sin abrir: la página del Nobel, las necrológicas y las reseñas del libro (solo vistas en resultados de búsqueda). Ningún autor de cabecera de Wexipedia habla de Mullis. Nada de lo leído recoge que Mullis se pronunciara sobre usar la PCR para diagnosticar infecciones."
+     "texto": "El año de la venta a Roche no lo dan las fuentes sobre Mullis. Ningún autor de cabecera de Wexipedia habla de Mullis. Nada de lo leído recoge que Mullis se pronunciara sobre usar la PCR para diagnosticar infecciones. La página del Nobel y las necrológicas citadas sí se abrieron; The Scientist devolvió un error 403 y solo consta por resultado de búsqueda."
     }
    ],
    "vista": "ciencia"
