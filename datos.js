@@ -16358,6 +16358,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Barroco",
       "url": "https://es.wikipedia.org/wiki/Barroco",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Smarthistory: El Barroco",
+      "url": "https://smarthistory.org/?p=419",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -16857,6 +16862,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Batalla de Francia",
       "url": "https://es.wikipedia.org/wiki/Batalla_de_Francia",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Imperial War Museums: La caída de Francia",
+      "url": "https://www.iwm.org.uk/history/second-world-war/battle-of-france",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -16892,6 +16902,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Batalla de Gettysburg",
       "url": "https://es.wikipedia.org/wiki/Batalla_de_Gettysburg",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "National Park Service: La batalla de Gettysburg",
+      "url": "https://www.nps.gov/gett/learn/historyculture/gettysburg-overview.htm",
       "consultado": "2026-12-20"
      }
     ]
@@ -16992,6 +17007,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Batalla de Inglaterra",
       "url": "https://es.wikipedia.org/wiki/Batalla_de_Inglaterra",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Imperial War Museums: La batalla de Inglaterra",
+      "url": "https://www.iwm.org.uk/history/second-world-war/battle-of-britain",
       "consultado": "2026-12-20"
      }
     ]
@@ -17475,6 +17495,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Batalla de Poitiers (732)",
       "url": "https://es.wikipedia.org/wiki/Batalla_de_Poitiers_(732)",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "World History Encyclopedia: La batalla de Poitiers",
+      "url": "https://www.worldhistory.org/article/1809/the-legacy-of-charles-martel--the-battle-of-tours/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -17566,6 +17591,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Batalla de Stalingrado",
       "url": "https://es.wikipedia.org/wiki/Batalla_de_Stalingrado",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "History.com: La batalla de Stalingrado",
+      "url": "https://www.history.com/topics/world-war-ii/battle-of-stalingrad",
       "consultado": "2026-12-20"
      }
     ]
@@ -20848,6 +20878,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Salida del Reino Unido de la Unión Europea",
       "url": "https://es.wikipedia.org/wiki/Salida_del_Reino_Unido_de_la_Uni%C3%B3n_Europea",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "House of Commons Library: El brexit",
+      "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-7639/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -22022,6 +22057,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Califato abasí",
       "url": "https://es.wikipedia.org/wiki/Califato_abas%C3%AD",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Metropolitan Museum of Art: El califato abasí de Bagdad",
+      "url": "https://www.metmuseum.org/toah/hd/abba/hd_abba.htm",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -22583,6 +22623,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Caral",
       "url": "https://es.wikipedia.org/wiki/Caral",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "UNESCO: Caral, la ciudad más antigua de América",
+      "url": "https://whc.unesco.org/en/list/1269/",
       "consultado": "2026-12-20"
      }
     ]
@@ -29166,6 +29211,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): ChatGPT",
       "url": "https://es.wikipedia.org/wiki/ChatGPT",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "OpenAI: ChatGPT y la inteligencia artificial generativa",
+      "url": "https://openai.com/index/chatgpt/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -30120,6 +30170,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Civilización del valle del Indo",
       "url": "https://es.wikipedia.org/wiki/Civilizaci%C3%B3n_del_valle_del_Indo",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "World History Encyclopedia: La civilización del valle del Indo",
+      "url": "https://www.worldhistory.org/Indus_Valley_Civilization/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -30152,6 +30207,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Civilización micénica",
       "url": "https://es.wikipedia.org/wiki/Civilizaci%C3%B3n_mic%C3%A9nica",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "World History Encyclopedia: La civilización micénica",
+      "url": "https://www.worldhistory.org/Mycenaean_Civilization/",
       "consultado": "2026-12-20"
      }
     ]
@@ -30395,6 +30455,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Clodoveo I",
       "url": "https://es.wikipedia.org/wiki/Clodoveo_I",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Clodoveo unifica a los francos",
+      "url": "https://ebsco.com/research-starters/biography/clovis",
       "consultado": "2026-12-20"
      }
     ]
@@ -30980,6 +31045,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Código de Hammurabi",
       "url": "https://es.wikipedia.org/wiki/C%C3%B3digo_de_Hammurabi",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Musée du Louvre: El código de Hammurabi",
+      "url": "https://www.louvre.fr/en/the-code-of-hammurabi",
       "consultado": "2026-12-20"
      }
     ]
@@ -36302,6 +36372,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Alejandro Magno",
       "url": "https://es.wikipedia.org/wiki/Alejandro_Magno",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Encyclopaedia Britannica (resumen): Las conquistas de Alejandro Magno",
+      "url": "https://www.eb.com/summary/Alexander-the-Great",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -41398,6 +41473,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Cultura nazca",
       "url": "https://es.wikipedia.org/wiki/Cultura_nazca",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Lumen Learning: La cultura nazca",
+      "url": "https://courses.lumenlearning.com/suny-hccc-worldcivilization/chapter/the-nazca/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -43096,6 +43176,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Batalla de Normandía",
       "url": "https://es.wikipedia.org/wiki/Batalla_de_Normand%C3%ADa",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Imperial War Museums: El desembarco de Normandía",
+      "url": "https://www.iwm.org.uk/history/second-world-war/d-day/d-day-explained",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -44431,6 +44516,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Dinastía Han",
       "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Han",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Metropolitan Museum of Art: La dinastía Han",
+      "url": "https://www.metmuseum.org/essays/han-dynasty-206-b-c-220-a-d",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -44467,6 +44557,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Dinastía Ming",
       "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Ming",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Metropolitan Museum of Art: La China de los Ming",
+      "url": "https://www.metmuseum.org/essays/ming-dynasty-1368-1644",
       "consultado": "2026-12-20"
      }
     ]
@@ -44505,6 +44600,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Dinastía Qin",
       "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Qin",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Metropolitan Museum of Art: La dinastía Qin unifica China",
+      "url": "https://www.metmuseum.org/essays/qin-dynasty-221-206-b-c",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -44541,6 +44641,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Dinastía Qing",
       "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Qing",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Metropolitan Museum of Art: La China de los Qing",
+      "url": "https://www.metmuseum.org/essays/the-qing-dynasty-1644-1911-painting",
       "consultado": "2026-12-20"
      }
     ]
@@ -44611,6 +44716,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Dinastía Shang",
       "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Shang",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "World History Encyclopedia: La dinastía Shang",
+      "url": "https://www.worldhistory.org/Shang_Dynasty/",
       "consultado": "2026-12-20"
      }
     ]
@@ -44722,6 +44832,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Dinastía Zhou",
       "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Zhou",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "World History Encyclopedia: La dinastía Zhou",
+      "url": "https://www.worldhistory.org/Zhou_Dynasty/",
       "consultado": "2026-12-20"
      }
     ]
@@ -46988,6 +47103,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Edicto de Milán",
       "url": "https://es.wikipedia.org/wiki/Edicto_de_Mil%C3%A1n",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Christianity Today: El llamado Edicto de Milán",
+      "url": "https://www.christianitytoday.com/history/issues/issue-28/313-edict-of-milan.html",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -49193,6 +49313,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Confucio",
       "url": "https://es.wikipedia.org/wiki/Confucio",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Internet Encyclopedia of Philosophy: Confucio y el confucianismo",
+      "url": "https://iep.utm.edu/confucius/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -49229,6 +49354,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Buda Gautama",
       "url": "https://es.wikipedia.org/wiki/Buda_Gautama",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "World History Encyclopedia: El Buda y el origen del budismo",
+      "url": "https://www.worldhistory.org/article/493/the-dates-of-the-buddha/",
       "consultado": "2026-12-20"
      }
     ]
@@ -49456,6 +49586,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Época vikinga",
       "url": "https://es.wikipedia.org/wiki/%C3%89poca_vikinga",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "World History Encyclopedia: La era vikinga",
+      "url": "https://www.worldhistory.org/timeline/Vikings",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -49597,6 +49732,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Escritura cuneiforme",
       "url": "https://es.wikipedia.org/wiki/Escritura_cuneiforme",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Archaeology Magazine: La escritura cuneiforme",
+      "url": "https://archaeology.org/issues/may-june-2016/collection/cuneiform-last-tablets/the-worlds-oldest-writing/",
       "consultado": "2026-12-20"
      }
     ]
@@ -51051,6 +51191,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Estado Islámico",
       "url": "https://es.wikipedia.org/wiki/Estado_Isl%C3%A1mico",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Institute for the Study of War: El califato del Estado Islámico",
+      "url": "https://www.iswresearch.org/2014/06/the-islamic-state-announces-caliphate.html",
       "consultado": "2026-12-20"
      }
     ]
@@ -55500,6 +55645,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Feudalismo",
       "url": "https://es.wikipedia.org/wiki/Feudalismo",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "World History Encyclopedia: El feudalismo",
+      "url": "https://www.worldhistory.org/Feudalism/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -58673,6 +58823,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Gran Colombia",
       "url": "https://es.wikipedia.org/wiki/Gran_Colombia",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Encyclopedia.com: La Gran Colombia",
+      "url": "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/gran-colombia",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -59714,6 +59869,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Grito de Dolores",
       "url": "https://es.wikipedia.org/wiki/Grito_de_Dolores",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "History.com: El Grito de Dolores",
+      "url": "https://www.history.com/this-day-in-history/september-16/mexican-war-of-independence-begins",
       "consultado": "2026-12-20"
      }
     ]
@@ -65326,6 +65486,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Guerras de religión de Francia",
       "url": "https://es.wikipedia.org/wiki/Guerras_de_religi%C3%B3n_de_Francia",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "EBSCO Research Starters: Las guerras de religión de Francia",
+      "url": "https://ebsco.com/research-starters/religion-and-philosophy/french-wars-religion",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -65536,6 +65701,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Guerras púnicas",
       "url": "https://es.wikipedia.org/wiki/Guerras_p%C3%BAnicas",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "World History Encyclopedia: Las guerras púnicas",
+      "url": "https://www.worldhistory.org/Punic_Wars/",
       "consultado": "2026-12-20"
      }
     ]
@@ -66031,6 +66201,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Hégira",
       "url": "https://es.wikipedia.org/wiki/H%C3%A9gira",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "History.com: La Hégira",
+      "url": "https://www.history.com/this-day-in-history/september-27/muhammad-completes-hegira",
       "consultado": "2026-12-20"
      }
     ]
@@ -68468,6 +68643,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Imperio aqueménida",
       "url": "https://es.wikipedia.org/wiki/Imperio_aquem%C3%A9nida",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Metropolitan Museum of Art: El imperio persa aqueménida",
+      "url": "https://www.metmuseum.org/essays/the-achaemenid-persian-empire-550-330-b-c",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -68676,6 +68856,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Imperio de Ghana",
       "url": "https://es.wikipedia.org/wiki/Imperio_de_Ghana",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "World History Encyclopedia: El imperio de Ghana",
+      "url": "https://www.worldhistory.org/Ghana_Empire/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -68852,6 +69037,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Imperio gupta",
       "url": "https://es.wikipedia.org/wiki/Imperio_gupta",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "World History Encyclopedia: El imperio gupta",
+      "url": "https://www.worldhistory.org/Gupta_Empire",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -68885,6 +69075,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Hititas",
       "url": "https://es.wikipedia.org/wiki/Hititas",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "World History Encyclopedia: Los hititas",
+      "url": "https://www.worldhistory.org/hittites/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -68917,6 +69112,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Imperio incaico",
       "url": "https://es.wikipedia.org/wiki/Imperio_incaico",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "History.com: El imperio inca",
+      "url": "https://www.history.com/topics/inca",
       "consultado": "2026-12-20"
      }
     ]
@@ -69021,6 +69221,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Imperio Maurya",
       "url": "https://es.wikipedia.org/wiki/Imperio_Maurya",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Metropolitan Museum of Art: El imperio maurya",
+      "url": "https://www.metmuseum.org/essays/mauryan-empire-ca-323-185-b-c",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -69058,6 +69263,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Imperio mogol",
       "url": "https://es.wikipedia.org/wiki/Imperio_mogol",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Encyclopedia.com: El imperio mogol de la India",
+      "url": "https://www.encyclopedia.com/history/asia-and-africa/south-asian-history/mughal",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -69090,6 +69300,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Imperio mongol",
       "url": "https://es.wikipedia.org/wiki/Imperio_mongol",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "EBSCO Research Starters: El imperio mongol",
+      "url": "https://www.ebsco.com/research-starters/history/genghis-khan-founds-mongol-empire",
       "consultado": "2026-12-20"
      }
     ]
@@ -69198,6 +69413,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Imperio parto",
       "url": "https://es.wikipedia.org/wiki/Imperio_parto",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Metropolitan Museum of Art: El imperio parto",
+      "url": "https://www.metmuseum.org/toah/hd/part/hd_part.htm",
       "consultado": "2026-12-20"
      }
     ]
@@ -69504,6 +69724,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Imperio sasánida",
       "url": "https://es.wikipedia.org/wiki/Imperio_sas%C3%A1nida",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Metropolitan Museum of Art: El imperio sasánida",
+      "url": "https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d",
       "consultado": "2026-12-20"
      }
     ]
@@ -70421,6 +70646,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Inducción electromagnética",
       "url": "https://es.wikipedia.org/wiki/Inducci%C3%B3n_electromagn%C3%A9tica",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "American Physical Society: Faraday descubre la inducción",
+      "url": "https://www.aps.org/apsnews/2001/08/faraday-electromagnetism",
       "consultado": "2026-12-20"
      }
     ]
@@ -72148,6 +72378,16 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Teléfono",
       "url": "https://es.wikipedia.org/wiki/Tel%C3%A9fono",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Tribunal Supremo de EE. UU. (Justia): La invención del teléfono",
+      "url": "https://law.justia.com/cases/federal/us/126/1/",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Congreso de EE. UU., resolución H.Res. 269: La invención del teléfono",
+      "url": "https://www.congress.gov/107/bills/hres269/BILLS-107hres269eh.pdf",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -72837,6 +73077,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Jamestown (Virginia)",
       "url": "https://es.wikipedia.org/wiki/Jamestown_(Virginia)",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "National Park Service: Jamestown, primera colonia inglesa permanente",
+      "url": "https://www.nps.gov/jame/learn/historyculture/a-short-history-of-jamestown.htm",
       "consultado": "2026-12-20"
      }
     ]
@@ -76766,6 +77011,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Leyes de Kepler",
       "url": "https://es.wikipedia.org/wiki/Leyes_de_Kepler",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "MacTutor, University of St Andrews: Las leyes de Kepler",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Keplers_laws/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -77455,6 +77705,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Liga Hanseática",
       "url": "https://es.wikipedia.org/wiki/Liga_Hanse%C3%A1tica",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "History Today: La Liga Hanseática",
+      "url": "https://www.historytoday.com/archive/feature/hanseatic-league-europes-first-common-market",
       "consultado": "2026-12-20"
      }
     ]
@@ -78196,6 +78451,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Luis XIV de Francia",
       "url": "https://es.wikipedia.org/wiki/Luis_XIV_de_Francia",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Château de Versailles: El reinado del Rey Sol",
+      "url": "https://en.chateauversailles.fr/discover/history/great-characters/louis-xiv",
       "consultado": "2026-12-20"
      }
     ]
@@ -80939,6 +81199,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Civilización mexica",
       "url": "https://es.wikipedia.org/wiki/Civilizaci%C3%B3n_mexica",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "World History Encyclopedia: Los mexicas y Tenochtitlan",
+      "url": "https://www.worldhistory.org/Aztec_Empire/",
       "consultado": "2026-12-20"
      }
     ]
@@ -94134,6 +94399,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Penicilina",
       "url": "https://es.wikipedia.org/wiki/Penicilina",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Premio Nobel: La penicilina",
+      "url": "https://www.nobelprize.org/prizes/medicine/1945/summary/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -94397,6 +94667,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Perestroika",
       "url": "https://es.wikipedia.org/wiki/Perestroika",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "History.com: La perestroika",
+      "url": "https://www.history.com/topics/russia/perestroika-and-glasnost",
       "consultado": "2026-12-20"
      }
     ]
@@ -98017,6 +98292,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Psicoanálisis",
       "url": "https://es.wikipedia.org/wiki/Psicoan%C3%A1lisis",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Internet Encyclopedia of Philosophy: Freud funda el psicoanálisis",
+      "url": "https://iep.utm.edu/page/freud",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -98366,6 +98646,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Querella de las investiduras",
       "url": "https://es.wikipedia.org/wiki/Querella_de_las_investiduras",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "EBSCO Research Starters: La querella de las investiduras",
+      "url": "https://ebsco.com/research-starters/history/investiture-controversy",
       "consultado": "2026-12-20"
      }
     ]
@@ -101147,6 +101432,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Reino visigodo de Toledo",
       "url": "https://es.wikipedia.org/wiki/Reino_visigodo_de_Toledo",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Encyclopedia.com: El reino visigodo de Toledo",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/visigoths",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -101248,6 +101538,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Renacimiento",
       "url": "https://es.wikipedia.org/wiki/Renacimiento",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "History.com: El Renacimiento",
+      "url": "https://www.history.com/topics/renaissance/renaissance",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -101279,6 +101574,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Reparto de África",
       "url": "https://es.wikipedia.org/wiki/Reparto_de_%C3%81frica",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Encyclopedia.com: El reparto de África",
+      "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/scramble-africa",
       "consultado": "2026-12-20"
      }
     ]
@@ -101374,6 +101674,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): República de las Dos Naciones",
       "url": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_de_las_Dos_Naciones",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Encyclopedia.com: La Mancomunidad polaco-lituana",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/poland-lithuania-commonwealth-1569-1795",
       "consultado": "2026-12-20"
      }
     ]
@@ -107187,6 +107492,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Saladino",
       "url": "https://es.wikipedia.org/wiki/Saladino",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "World History Encyclopedia: Saladino, sultán de Egipto y Siria",
+      "url": "https://www.worldhistory.org/Saladin/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -107491,6 +107801,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): José de San Martín",
       "url": "https://es.wikipedia.org/wiki/Jos%C3%A9_de_San_Mart%C3%ADn",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Encyclopedia.com: San Martín y la independencia del sur",
+      "url": "https://www.encyclopedia.com/people/history/latin-american-history-biographies/jose-de-san-martin",
       "consultado": "2026-12-20"
      }
     ]
@@ -108858,6 +109173,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Segunda Revolución Industrial",
       "url": "https://es.wikipedia.org/wiki/Segunda_Revoluci%C3%B3n_Industrial",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Encyclopedia.com: La Segunda Revolución Industrial",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/industrial-revolution-second",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -109539,6 +109859,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Shogunato Tokugawa",
       "url": "https://es.wikipedia.org/wiki/Shogunato_Tokugawa",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "University of Pittsburgh: El Japón de los Tokugawa",
+      "url": "https://japanpitt.pitt.edu/node/391",
       "consultado": "2026-12-20"
      }
     ]
@@ -111222,6 +111547,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Sputnik 1",
       "url": "https://es.wikipedia.org/wiki/Sputnik_1",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "NASA: Sputnik, el primer satélite",
+      "url": "https://www.nasa.gov/history/sputnik/index.html",
       "consultado": "2026-12-20"
      }
     ]
@@ -121812,6 +122142,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): De humani corporis fabrica",
       "url": "https://es.wikipedia.org/wiki/De_humani_corporis_fabrica",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "National Library of Medicine: Vesalio publica su anatomía",
+      "url": "https://circulatingnow.nlm.nih.gov/2014/12/16/nlms-unique-de-fabrica/",
+      "consultado": "2026-12-20"
      }
     ]
    },
@@ -121843,6 +122178,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Primer viaje de James Cook",
       "url": "https://es.wikipedia.org/wiki/Primer_viaje_de_James_Cook",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Smithsonian Institution Archives: El primer viaje de James Cook",
+      "url": "https://siarchives.si.edu/collections/auth_exp_fbr_eace0016",
       "consultado": "2026-12-20"
      }
     ]
@@ -124281,6 +124621,11 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): World Wide Web",
       "url": "https://es.wikipedia.org/wiki/World_Wide_Web",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "CERN: La World Wide Web",
+      "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/",
       "consultado": "2026-12-20"
      }
     ]
