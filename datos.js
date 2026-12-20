@@ -1477,10 +1477,13 @@ window.CRONO = {
    },
    "relato": {
     "parrafos": [
-     "Por convención va de la caída de Roma en 476 a la de Constantinopla en 1453, o a 1492. En Occidente se mezclan la herencia romana, los pueblos germánicos y la Iglesia. La expansión del islam desde el siglo VII rompe la unidad del Mediterráneo.",
-     "En el año 800 el papa León III corona emperador a Carlomagno ({{coronacion-carlomagno-800|la coronación}}), que ordena el reino, la moneda y la escuela. Después se afirman el feudalismo y el poder del papado.",
-     "Entre los siglos XI y XIII las cruzadas llevan ejércitos cristianos a Oriente y dan origen a órdenes como {{orden-del-temple|la del Temple}}, que acabará haciendo también de banco. Las ciudades italianas levantan las primeras grandes finanzas: {{banco-de-venecia-1157|Venecia}}, {{banco-de-san-giorgio-1407|San Giorgio}} y, más tarde, {{banco-medici|los Médici}}.",
-     "El siglo XIV trae la peste negra, hambres y guerras. {{imprenta-de-gutenberg-1450|La imprenta}}, hacia 1450, y {{caida-constantinopla-1453|la toma de Constantinopla por los otomanos}} cierran la época."
+     "Por convención va de la caída de Roma en 476 a la de Constantinopla en 1453, o a 1492. En Occidente se mezclan la herencia romana, los pueblos germánicos y la Iglesia: {{clodoveo-rey-de-los-francos|Clodoveo}} une a los francos y en Hispania se asienta {{reino-visigodo-de-toledo|el reino visigodo de Toledo}}. En Oriente, {{justiniano-emperador-de-oriente|Justiniano}} intenta recomponer el Imperio.",
+     "En 622 {{hegira-622|la Hégira}} abre la era del islam. {{califato-omeya|Los omeyas}} gobiernan desde Damasco y su expansión rompe la unidad del Mediterráneo; llegan a Hispania, y en {{batalla-de-poitiers-732|Poitiers}} los francos frenan su avance. {{califato-abasi|Los abasíes}} hacen de Bagdad un gran centro del saber.",
+     "En el año 800 el papa León III corona emperador a Carlomagno ({{coronacion-carlomagno-800|la coronación}}), que ordena el reino, la moneda y la escuela. {{tratado-de-verdun-843|En Verdún}} sus nietos se reparten el imperio, y de la idea imperial nace {{sacro-imperio-romano-germanico|el Sacro Imperio}}. Mientras, {{era-vikinga|los vikingos}} recorren costas y ríos, en el este se forma {{rus-de-kiev|la Rus de Kiev}} y se afirma {{feudalismo|el feudalismo}}.",
+     "La Iglesia se parte en {{cisma-de-oriente-1054|1054}} entre Roma y Oriente, y papas y emperadores pelean en {{querella-de-las-investiduras|la querella de las investiduras}}. {{primera-cruzada-1095|La primera cruzada}} lleva ejércitos a Tierra Santa y da origen a órdenes como {{orden-del-temple|la del Temple}}, que acabará haciendo también de banco. {{saladino-sultan|Saladino}} encabeza la respuesta, {{cuarta-cruzada-1204|la cuarta cruzada}} saquea Constantinopla y {{cuarto-concilio-de-letran-1215|Letrán IV}} persigue la herejía.",
+     "Es también tiempo de {{arte-gotico|catedrales góticas}}, de universidades y de {{tomas-de-aquino-escolastica|Tomás de Aquino}}. El comercio se organiza en {{liga-hanseatica|la Liga Hanseática}} y las ciudades italianas levantan las primeras grandes finanzas: {{banco-de-venecia-1157|Venecia}}, {{banco-de-san-giorgio-1407|San Giorgio}} y, más tarde, {{banco-medici|los Médici}}.",
+     "Fuera de Europa, China vive las épocas {{dinastia-tang|Tang}} y {{dinastia-song|Song}}, que estrena el papel moneda; Japón pasa del {{periodo-heian|periodo Heian}} al {{shogunato-kamakura|primer shogunato}} y Camboya levanta {{imperio-jemer|Angkor}}. {{imperio-mongol|Los mongoles}} forman un imperio inmenso, por cuyas rutas circula el relato de {{viajes-de-marco-polo|Marco Polo}}. En África destacan {{imperio-de-ghana|Ghana}} y {{imperio-de-mali|Mali}}; en América, {{cultura-maya|los mayas}}, {{mexicas-tenochtitlan|los mexicas}} y {{imperio-incaico|los incas}}.",
+     "El siglo XIV trae {{peste-negra|la peste negra}}, hambres, guerras y {{cisma-de-occidente|dos y hasta tres papas a la vez}}, que cierra {{concilio-de-constanza|Constanza}}. {{dinastia-ming|Los Ming}} echan a los mongoles de China y en Francia aparece {{juana-de-arco|Juana de Arco}}. {{imperio-otomano|Los otomanos}} crecen; {{imprenta-de-gutenberg-1450|la imprenta}}, hacia 1450, y {{caida-constantinopla-1453|la toma de Constantinopla}} cierran la época."
     ],
     "fuentes": [
      {
@@ -1502,10 +1505,205 @@ window.CRONO = {
       "titulo": "Orden del Temple — Wikipedia",
       "url": "https://es.wikipedia.org/wiki/Orden_del_Temple",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Clodoveo I",
+      "url": "https://es.wikipedia.org/wiki/Clodoveo_I",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Reino visigodo de Toledo",
+      "url": "https://es.wikipedia.org/wiki/Reino_visigodo_de_Toledo",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Justiniano I",
+      "url": "https://es.wikipedia.org/wiki/Justiniano_I",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Hégira",
+      "url": "https://es.wikipedia.org/wiki/H%C3%A9gira",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Califato omeya",
+      "url": "https://es.wikipedia.org/wiki/Califato_omeya",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Batalla de Poitiers (732)",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Poitiers_(732)",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Califato abasí",
+      "url": "https://es.wikipedia.org/wiki/Califato_abas%C3%AD",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Dinastía Tang",
+      "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Tang",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Dinastía Song",
+      "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Song",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Período Heian",
+      "url": "https://es.wikipedia.org/wiki/Per%C3%ADodo_Heian",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Shogunato Kamakura",
+      "url": "https://es.wikipedia.org/wiki/Shogunato_Kamakura",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Imperio jemer",
+      "url": "https://es.wikipedia.org/wiki/Imperio_jemer",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Época vikinga",
+      "url": "https://es.wikipedia.org/wiki/%C3%89poca_vikinga",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Tratado de Verdún",
+      "url": "https://es.wikipedia.org/wiki/Tratado_de_Verd%C3%BAn",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Rus de Kiev",
+      "url": "https://es.wikipedia.org/wiki/Rus_de_Kiev",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Feudalismo",
+      "url": "https://es.wikipedia.org/wiki/Feudalismo",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Sacro Imperio Romano Germánico",
+      "url": "https://es.wikipedia.org/wiki/Sacro_Imperio_Romano_Germ%C3%A1nico",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Cisma de Oriente",
+      "url": "https://es.wikipedia.org/wiki/Cisma_de_Oriente",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Querella de las investiduras",
+      "url": "https://es.wikipedia.org/wiki/Querella_de_las_investiduras",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Primera cruzada",
+      "url": "https://es.wikipedia.org/wiki/Primera_cruzada",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Saladino",
+      "url": "https://es.wikipedia.org/wiki/Saladino",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Cuarta cruzada",
+      "url": "https://es.wikipedia.org/wiki/Cuarta_cruzada",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): IV Concilio de Letrán",
+      "url": "https://es.wikipedia.org/wiki/IV_Concilio_de_Letr%C3%A1n",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Imperio mongol",
+      "url": "https://es.wikipedia.org/wiki/Imperio_mongol",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Tomás de Aquino",
+      "url": "https://es.wikipedia.org/wiki/Tom%C3%A1s_de_Aquino",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Arte gótico",
+      "url": "https://es.wikipedia.org/wiki/Arte_g%C3%B3tico",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Liga Hanseática",
+      "url": "https://es.wikipedia.org/wiki/Liga_Hanse%C3%A1tica",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Marco Polo",
+      "url": "https://es.wikipedia.org/wiki/Marco_Polo",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Peste negra",
+      "url": "https://es.wikipedia.org/wiki/Peste_negra",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Cisma de Occidente",
+      "url": "https://es.wikipedia.org/wiki/Cisma_de_Occidente",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Concilio de Constanza",
+      "url": "https://es.wikipedia.org/wiki/Concilio_de_Constanza",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Juana de Arco",
+      "url": "https://es.wikipedia.org/wiki/Juana_de_Arco",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Dinastía Ming",
+      "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Ming",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Imperio otomano",
+      "url": "https://es.wikipedia.org/wiki/Imperio_otomano",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Imperio de Ghana",
+      "url": "https://es.wikipedia.org/wiki/Imperio_de_Ghana",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Imperio de Mali",
+      "url": "https://es.wikipedia.org/wiki/Imperio_de_Mali",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Cultura maya",
+      "url": "https://es.wikipedia.org/wiki/Cultura_maya",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Civilización mexica",
+      "url": "https://es.wikipedia.org/wiki/Civilizaci%C3%B3n_mexica",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Imperio incaico",
+      "url": "https://es.wikipedia.org/wiki/Imperio_incaico",
+      "consultado": "2026-12-20"
      }
     ]
    },
-   "revisado": "2026-12-20 contrastador",
+   "revisado": "2026-12-20 contrastador (ampliado)",
    "ejemplos": [
     "tercer-concilio-de-toledo-589",
     "batalla-de-guadalete-711",
@@ -1544,9 +1742,11 @@ window.CRONO = {
    },
    "relato": {
     "parrafos": [
-     "En 1492 los europeos llegan a América y en pocas décadas las potencias atlánticas reparten rutas y territorios. La plata americana y el aumento de la población traen {{revolucion-de-los-precios|una larga subida de precios}}.",
-     "La Iglesia de Occidente se rompe con {{reforma-protestante-1517|la Reforma de Lutero}} en 1517. La Iglesia católica responde con la Contrarreforma: {{compania-de-jesus|la Compañía de Jesús}}, la Inquisición y {{concilio-trento|el concilio de Trento}}. La guerra de los Treinta Años acaba en {{paz-de-westfalia-1648|la paz de Westfalia}} de 1648, punto de partida de un nuevo equilibrio europeo.",
-     "La ciencia cambia de método y culmina en {{principia-newton-1687|los Principia de Newton}}. Inglaterra limita a su rey en {{revolucion-gloriosa-1688|la Revolución Gloriosa}} y en 1694 nace {{banco-de-inglaterra|el Banco de Inglaterra}}. El siglo XVIII es el de la Ilustración."
+     "{{renacimiento|El Renacimiento}}, nacido en Florencia, pone al hombre y a la Antigüedad en el centro. En 1492 los europeos llegan a América: {{conquista-de-mexico-1521|cae Tenochtitlan}} y después {{conquista-del-imperio-incaico|el imperio inca}}. La plata americana y el aumento de la población traen {{revolucion-de-los-precios|una larga subida de precios}}, y crece {{comercio-atlantico-de-esclavos|la trata de esclavos africanos}}.",
+     "La Iglesia de Occidente se rompe con {{reforma-protestante-1517|la Reforma de Lutero}} en 1517. La Iglesia católica responde con la Contrarreforma: {{compania-de-jesus|la Compañía de Jesús}}, la Inquisición y {{concilio-trento|el concilio de Trento}}. Vienen {{guerras-de-religion-de-francia|las guerras de religión en Francia}} y la guerra de los Treinta Años, que acaba en {{paz-de-westfalia-1648|la paz de Westfalia}} de 1648, punto de partida de un nuevo equilibrio europeo.",
+     "El mundo no gira solo en torno a Europa. {{soliman-el-magnifico|Solimán}} lleva a los otomanos a su cima, {{dinastia-safavida|los safávidas}} hacen chií a Persia, {{imperio-mogol|los mogoles}} dominan la India, {{dinastia-qing|los Qing}} sustituyen a los Ming y Japón queda bajo {{shogunato-tokugawa|los Tokugawa}}. En África están {{imperio-songhai|Songhai}} y {{reino-del-congo|el Congo}}.",
+     "La ciencia cambia de método en {{revolucion-cientifica|la revolución científica}}: {{heliocentrismo|el Sol pasa al centro}}, {{vesalio-fabrica-1543|Vesalio}} mira el cuerpo por dentro, {{leyes-de-kepler|Kepler}} describe las órbitas, {{galileo-galilei-ciencia|Galileo}} apunta el telescopio y {{discurso-del-metodo-1637|Descartes}} busca un método, hasta {{principia-newton-1687|los Principia de Newton}}. Es la época del {{barroco|Barroco}}.",
+     "En política conviven el absolutismo de {{luis-xiv-rey-sol|Luis XIV}}, la nobleza electora de {{republica-de-las-dos-naciones|Polonia-Lituania}} y las reformas de {{pedro-el-grande|Pedro el Grande}} en Rusia. Inglaterra ensaya {{mancomunidad-de-inglaterra-1649|la república}}, funda {{jamestown-1607|Jamestown}} en América, limita a su rey en {{revolucion-gloriosa-1688|la Revolución Gloriosa}} y en 1694 crea {{banco-de-inglaterra|su Banco}}. El siglo XVIII es el de la Ilustración."
     ],
     "fuentes": [
      {
@@ -1578,10 +1778,130 @@ window.CRONO = {
       "titulo": "Banco de Inglaterra — Wikipedia",
       "url": "https://es.wikipedia.org/wiki/Banco_de_Inglaterra",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Renacimiento",
+      "url": "https://es.wikipedia.org/wiki/Renacimiento",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): De humani corporis fabrica",
+      "url": "https://es.wikipedia.org/wiki/De_humani_corporis_fabrica",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Teoría heliocéntrica",
+      "url": "https://es.wikipedia.org/wiki/Teor%C3%ADa_helioc%C3%A9ntrica",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Leyes de Kepler",
+      "url": "https://es.wikipedia.org/wiki/Leyes_de_Kepler",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Galileo Galilei",
+      "url": "https://es.wikipedia.org/wiki/Galileo_Galilei",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Discurso del método",
+      "url": "https://es.wikipedia.org/wiki/Discurso_del_m%C3%A9todo",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Revolución científica",
+      "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_cient%C3%ADfica",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Barroco",
+      "url": "https://es.wikipedia.org/wiki/Barroco",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Conquista de México-Tenochtitlan",
+      "url": "https://es.wikipedia.org/wiki/Conquista_de_M%C3%A9xico-Tenochtitlan",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Conquista del Imperio incaico",
+      "url": "https://es.wikipedia.org/wiki/Conquista_del_Imperio_incaico",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Comercio atlántico de esclavos",
+      "url": "https://es.wikipedia.org/wiki/Comercio_atl%C3%A1ntico_de_esclavos",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Guerras de religión de Francia",
+      "url": "https://es.wikipedia.org/wiki/Guerras_de_religi%C3%B3n_de_Francia",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Solimán el Magnífico",
+      "url": "https://es.wikipedia.org/wiki/Solim%C3%A1n_el_Magn%C3%ADfico",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Dinastía safávida",
+      "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_saf%C3%A1vida",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Imperio mogol",
+      "url": "https://es.wikipedia.org/wiki/Imperio_mogol",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Shogunato Tokugawa",
+      "url": "https://es.wikipedia.org/wiki/Shogunato_Tokugawa",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Dinastía Qing",
+      "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Qing",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Imperio songhai",
+      "url": "https://es.wikipedia.org/wiki/Imperio_songhai",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Reino del Congo",
+      "url": "https://es.wikipedia.org/wiki/Reino_del_Congo",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Luis XIV de Francia",
+      "url": "https://es.wikipedia.org/wiki/Luis_XIV_de_Francia",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Mancomunidad de Inglaterra",
+      "url": "https://es.wikipedia.org/wiki/Mancomunidad_de_Inglaterra",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Pedro I de Rusia",
+      "url": "https://es.wikipedia.org/wiki/Pedro_I_de_Rusia",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): República de las Dos Naciones",
+      "url": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_de_las_Dos_Naciones",
+      "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (es): Jamestown (Virginia)",
+      "url": "https://es.wikipedia.org/wiki/Jamestown_(Virginia)",
+      "consultado": "2026-12-20"
      }
     ]
    },
-   "revisado": "2026-12-20 contrastador",
+   "revisado": "2026-12-20 contrastador (ampliado)",
    "ejemplos": [
     "asiento-de-negros",
     "guerra-de-granada-1482",
@@ -8715,6 +9035,38 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "arte-gotico",
+   "tipo": "hecho",
+   "titulo": "El arte gótico",
+   "carril": "religion",
+   "naturaleza": "arquitecturas",
+   "temas": [],
+   "fecha": {
+    "desde": 1140,
+    "texto": "desde 1140",
+    "fuente": "oficial",
+    "hasta": 1500,
+    "aprox": true
+   },
+   "resumen": "Estilo nacido en el norte de Francia, con la reforma de la abadía de Saint-Denis, y extendido por Europa occidental hasta el Renacimiento.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Estilo nacido en el norte de Francia, con la reforma de la abadía de Saint-Denis, y extendido por Europa occidental hasta el Renacimiento.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Arte gótico",
+      "url": "https://es.wikipedia.org/wiki/Arte_g%C3%B3tico",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "religion"
+  },
+  {
    "id": "artes-liberales-trivium-quadrivium",
    "tipo": "hecho",
    "titulo": "Las artes liberales (trivium y quadrivium)",
@@ -15676,6 +16028,38 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "barroco",
+   "tipo": "hecho",
+   "titulo": "El Barroco",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": 1600,
+    "texto": "siglo XVII y principios del XVIII",
+    "fuente": "oficial",
+    "hasta": 1720,
+    "aprox": true
+   },
+   "resumen": "Periodo cultural y artístico de Europa occidental y sus colonias, sobre todo Iberoamérica.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Periodo cultural y artístico de Europa occidental y sus colonias, sobre todo Iberoamérica.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Barroco",
+      "url": "https://es.wikipedia.org/wiki/Barroco",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
    "id": "basilea-ginebra-eje-segun-nocera",
    "tipo": "hecho",
    "titulo": "El eje Basilea–Ginebra",
@@ -16651,6 +17035,41 @@ window.CRONO = {
      "texto": "La introducción es una sola frase: la captura de Francisco I no está en ella y no se afirma aquí. Segunda fuente añadida el 11-12-2026."
     }
    ],
+   "vista": "politica"
+  },
+  {
+   "id": "batalla-de-poitiers-732",
+   "tipo": "hecho",
+   "titulo": "La batalla de Poitiers",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 732,
+    "texto": "10 de octubre de 732",
+    "fuente": "oficial"
+   },
+   "resumen": "Los francos de Carlos Martel vencieron cerca de Tours a un ejército de al-Ándalus, frenando su avance hacia el norte.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Los francos de Carlos Martel vencieron cerca de Tours a un ejército de al-Ándalus, frenando su avance hacia el norte.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Batalla de Poitiers (732)",
+      "url": "https://es.wikipedia.org/wiki/Batalla_de_Poitiers_(732)",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "califato-omeya",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "politica"
   },
   {
@@ -20923,6 +21342,42 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "califato-abasi",
+   "tipo": "hecho",
+   "titulo": "El califato abasí de Bagdad",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 750,
+    "texto": "750-1258",
+    "fuente": "oficial",
+    "hasta": 1258
+   },
+   "resumen": "Dinastía que derribó a los omeyas y llevó la capital a Bagdad, uno de los grandes centros de la civilización de su tiempo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Dinastía que derribó a los omeyas y llevó la capital a Bagdad, uno de los grandes centros de la civilización de su tiempo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Califato abasí",
+      "url": "https://es.wikipedia.org/wiki/Califato_abas%C3%AD",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "califato-omeya",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "califato-de-cordoba",
    "tipo": "hecho",
    "titulo": "El califato de Córdoba (929-1031)",
@@ -20989,6 +21444,42 @@ window.CRONO = {
      "texto": "Economía, ejército y relación con los reinos cristianos no se leyeron. Segunda fuente añadida el 11-12-2026."
     }
    ],
+   "vista": "politica"
+  },
+  {
+   "id": "califato-omeya",
+   "tipo": "hecho",
+   "titulo": "El califato omeya",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 661,
+    "texto": "661-750",
+    "fuente": "oficial",
+    "hasta": 750
+   },
+   "resumen": "Segundo de los grandes califatos tras la muerte de Mahoma, con capital en Damasco; la familia gobernó después en al-Ándalus desde Córdoba.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Segundo de los grandes califatos tras la muerte de Mahoma, con capital en Damasco; la familia gobernó después en al-Ándalus desde Córdoba.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Califato omeya",
+      "url": "https://es.wikipedia.org/wiki/Califato_omeya",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "hegira-622",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "politica"
   },
   {
@@ -28547,6 +29038,65 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "cisma-de-occidente",
+   "tipo": "hecho",
+   "titulo": "El Cisma de Occidente",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 1378,
+    "texto": "1378-1417",
+    "fuente": "oficial",
+    "hasta": 1417
+   },
+   "resumen": "Dos papas, y desde 1410 tres, se disputaron la autoridad de la Iglesia católica.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Dos papas, y desde 1410 tres, se disputaron la autoridad de la Iglesia católica.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Cisma de Occidente",
+      "url": "https://es.wikipedia.org/wiki/Cisma_de_Occidente",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "religion"
+  },
+  {
+   "id": "cisma-de-oriente-1054",
+   "tipo": "hecho",
+   "titulo": "El Cisma de Oriente",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 1054,
+    "texto": "1054",
+    "fuente": "oficial"
+   },
+   "resumen": "Ruptura entre la Iglesia católica y la ortodoxa, fruto de un largo distanciamiento teológico y político que sigue hasta hoy.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Ruptura entre la Iglesia católica y la ortodoxa, fruto de un largo distanciamiento teológico y político que sigue hasta hoy.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Cisma de Oriente",
+      "url": "https://es.wikipedia.org/wiki/Cisma_de_Oriente",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "religion"
+  },
+  {
    "id": "cisma-de-utrecht",
    "tipo": "hecho",
    "titulo": "El cisma de Utrecht (siglo XVIII)",
@@ -29064,6 +29614,37 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "clodoveo-rey-de-los-francos",
+   "tipo": "hecho",
+   "titulo": "Clodoveo unifica a los francos",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 481,
+    "texto": "481-511",
+    "fuente": "oficial",
+    "hasta": 511
+   },
+   "resumen": "Clodoveo sometió a los demás pueblos francos, unificó casi toda la Galia, puso su capital en París y fundó la dinastía merovingia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Clodoveo sometió a los demás pueblos francos, unificó casi toda la Galia, puso su capital en París y fundó la dinastía merovingia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Clodoveo I",
+      "url": "https://es.wikipedia.org/wiki/Clodoveo_I",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
   },
   {
    "id": "club-bilderberg",
@@ -30308,6 +30889,37 @@ window.CRONO = {
      ]
     }
    ],
+   "vista": "politica"
+  },
+  {
+   "id": "comercio-atlantico-de-esclavos",
+   "tipo": "hecho",
+   "titulo": "La trata atlántica de esclavos",
+   "carril": "politica-economia",
+   "temas": [],
+   "fecha": {
+    "desde": 1501,
+    "texto": "siglos XVI-XIX",
+    "fuente": "oficial",
+    "hasta": 1866,
+    "aprox": true
+   },
+   "resumen": "Transporte forzado de africanos esclavizados a América y Europa, en su mayoría capturados en África central y occidental.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Transporte forzado de africanos esclavizados a América y Europa, en su mayoría capturados en África central y occidental.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Comercio atlántico de esclavos",
+      "url": "https://es.wikipedia.org/wiki/Comercio_atl%C3%A1ntico_de_esclavos",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "politica"
   },
   {
@@ -32203,6 +32815,42 @@ window.CRONO = {
     }
    ],
    "naturaleza": "tratados-y-escritos",
+   "vista": "religion"
+  },
+  {
+   "id": "concilio-de-constanza",
+   "tipo": "hecho",
+   "titulo": "El concilio de Constanza",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1414,
+    "texto": "1414-1418",
+    "fuente": "oficial",
+    "hasta": 1418
+   },
+   "resumen": "Concilio que puso fin al Gran Cisma y condenó a Jan Huss.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Concilio que puso fin al Gran Cisma y condenó a Jan Huss.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Concilio de Constanza",
+      "url": "https://es.wikipedia.org/wiki/Concilio_de_Constanza",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "cisma-de-occidente",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "religion"
   },
   {
@@ -34293,6 +34941,42 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "conquista-de-mexico-1521",
+   "tipo": "hecho",
+   "titulo": "La conquista de México-Tenochtitlan",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1519,
+    "texto": "1519-1521",
+    "fuente": "oficial",
+    "hasta": 1521
+   },
+   "resumen": "Hernán Cortés, aliado con pueblos indígenas como los de Tlaxcala, sitió y tomó la capital mexica el 13 de agosto de 1521.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Hernán Cortés, aliado con pueblos indígenas como los de Tlaxcala, sitió y tomó la capital mexica el 13 de agosto de 1521.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Conquista de México-Tenochtitlan",
+      "url": "https://es.wikipedia.org/wiki/Conquista_de_M%C3%A9xico-Tenochtitlan",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "mexicas-tenochtitlan",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "conquista-de-sevilla-1248",
    "tipo": "hecho",
    "titulo": "La conquista de Sevilla (1248)",
@@ -34461,6 +35145,43 @@ window.CRONO = {
      "texto": "Leída solo la introducción de la fuente; falta una segunda fuente y el detalle de actores e intereses económicos."
     }
    ],
+   "vista": "politica"
+  },
+  {
+   "id": "conquista-del-imperio-incaico",
+   "tipo": "hecho",
+   "titulo": "La conquista del imperio inca",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1532,
+    "texto": "siglo XVI",
+    "fuente": "oficial",
+    "hasta": 1572,
+    "aprox": true
+   },
+   "resumen": "La monarquía hispánica incorporó los territorios incas en expediciones salidas de Panamá, con Francisco Pizarro y Diego de Almagro entre sus jefes.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La monarquía hispánica incorporó los territorios incas en expediciones salidas de Panamá, con Francisco Pizarro y Diego de Almagro entre sus jefes.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Conquista del Imperio incaico",
+      "url": "https://es.wikipedia.org/wiki/Conquista_del_Imperio_incaico",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "imperio-incaico",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "politica"
   },
   {
@@ -39363,6 +40084,72 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "cuarta-cruzada-1204",
+   "tipo": "hecho",
+   "titulo": "La cuarta cruzada saquea Constantinopla",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1202,
+    "texto": "1202-1204",
+    "fuente": "oficial",
+    "hasta": 1204
+   },
+   "resumen": "Proclamada por Inocencio III para recuperar Tierra Santa, se desvió y terminó saqueando Constantinopla y creando el efímero Imperio latino.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Proclamada por Inocencio III para recuperar Tierra Santa, se desvió y terminó saqueando Constantinopla y creando el efímero Imperio latino.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Cuarta cruzada",
+      "url": "https://es.wikipedia.org/wiki/Cuarta_cruzada",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "primera-cruzada-1095",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
+   "id": "cuarto-concilio-de-letran-1215",
+   "tipo": "hecho",
+   "titulo": "El IV Concilio de Letrán",
+   "carril": "religion",
+   "naturaleza": "tratados-y-escritos",
+   "temas": [],
+   "fecha": {
+    "desde": 1215,
+    "texto": "1215",
+    "fuente": "oficial"
+   },
+   "resumen": "Concilio convocado por Inocencio III que condenó las herejías albigense y cátara y trató de fe y costumbres.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Concilio convocado por Inocencio III que condenó las herejías albigense y cátara y trató de fe y costumbres.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): IV Concilio de Letrán",
+      "url": "https://es.wikipedia.org/wiki/IV_Concilio_de_Letr%C3%A1n",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "religion"
+  },
+  {
    "id": "cuarto-reich",
    "tipo": "hecho",
    "titulo": "El cuarto Reich",
@@ -39750,6 +40537,38 @@ window.CRONO = {
    "estado": "aprobado",
    "solo_oficial": true,
    "vista": "religion"
+  },
+  {
+   "id": "cultura-maya",
+   "tipo": "hecho",
+   "titulo": "La civilización maya",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": -1999,
+    "texto": "más de dos milenios",
+    "fuente": "oficial",
+    "hasta": 1500,
+    "aprox": true
+   },
+   "resumen": "Civilización mesoamericana del actual sur de México y Centroamérica, con uno de los pocos sistemas de escritura plenamente desarrollados de América.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Civilización mesoamericana del actual sur de México y Centroamérica, con uno de los pocos sistemas de escritura plenamente desarrollados de América.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Cultura maya",
+      "url": "https://es.wikipedia.org/wiki/Cultura_maya",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
   },
   {
    "id": "cultura-nazca",
@@ -42773,6 +43592,42 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "dinastia-ming",
+   "tipo": "hecho",
+   "titulo": "La China de los Ming",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1368,
+    "texto": "1368-1644",
+    "fuente": "oficial",
+    "hasta": 1644
+   },
+   "resumen": "Dinastía que sucedió a la mongol Yuan, con capital en Pekín; fue la última gobernada por la etnia han.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Dinastía que sucedió a la mongol Yuan, con capital en Pekín; fue la última gobernada por la etnia han.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Dinastía Ming",
+      "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Ming",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "imperio-mongol",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "dinastia-qin",
    "tipo": "hecho",
    "titulo": "La dinastía Qin unifica China",
@@ -42809,6 +43664,73 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "dinastia-qing",
+   "tipo": "hecho",
+   "titulo": "La China de los Qing",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1644,
+    "texto": "1644-1912",
+    "fuente": "oficial",
+    "hasta": 1912
+   },
+   "resumen": "Última dinastía imperial, de origen manchú, que fijó la base territorial de la China moderna.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Última dinastía imperial, de origen manchú, que fijó la base territorial de la China moderna.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Dinastía Qing",
+      "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Qing",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "dinastia-ming",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
+   "id": "dinastia-safavida",
+   "tipo": "hecho",
+   "titulo": "La Persia safávida",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1501,
+    "texto": "1501-1736",
+    "fuente": "oficial",
+    "hasta": 1736
+   },
+   "resumen": "Dinastía que gobernó Irán e hizo del chiismo duodecimano la religión oficial.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Dinastía que gobernó Irán e hizo del chiismo duodecimano la religión oficial.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Dinastía safávida",
+      "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_saf%C3%A1vida",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "dinastia-shang",
    "tipo": "hecho",
    "titulo": "La dinastía Shang",
@@ -42830,6 +43752,73 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Dinastía Shang",
       "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Shang",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
+   "id": "dinastia-song",
+   "tipo": "hecho",
+   "titulo": "La China de los Song",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 960,
+    "texto": "960-1279",
+    "fuente": "oficial",
+    "hasta": 1279
+   },
+   "resumen": "Primer gobierno del mundo en usar papel moneda y primero en China con armada permanente; con él se documentan los primeros usos de la pólvora.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Primer gobierno del mundo en usar papel moneda y primero en China con armada permanente; con él se documentan los primeros usos de la pólvora.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Dinastía Song",
+      "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Song",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "dinastia-tang",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
+   "id": "dinastia-tang",
+   "tipo": "hecho",
+   "titulo": "La China de los Tang",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 618,
+    "texto": "618-907",
+    "fuente": "oficial",
+    "hasta": 907
+   },
+   "resumen": "Dinastía vista como una edad de oro cosmopolita; su capital, Chang'an, era la ciudad más poblada del mundo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Dinastía vista como una edad de oro cosmopolita; su capital, Chang'an, era la ciudad más poblada del mundo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Dinastía Tang",
+      "url": "https://es.wikipedia.org/wiki/Dinast%C3%ADa_Tang",
       "consultado": "2026-12-20"
      }
     ]
@@ -43272,6 +44261,36 @@ window.CRONO = {
    ],
    "naturaleza": "ideales-sociales",
    "vista": "politica"
+  },
+  {
+   "id": "discurso-del-metodo-1637",
+   "tipo": "hecho",
+   "titulo": "El Discurso del método",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": 1637,
+    "texto": "1637",
+    "fuente": "oficial"
+   },
+   "resumen": "Obra principal de Descartes, publicada sin firma en Leiden, sobre cómo conducir la razón y buscar la verdad en las ciencias.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Obra principal de Descartes, publicada sin firma en Leiden, sobre cómo conducir la razón y buscar la verdad en las ciencias.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Discurso del método",
+      "url": "https://es.wikipedia.org/wiki/Discurso_del_m%C3%A9todo",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
   },
   {
    "id": "discurso-eisenhower-complejo-militar-industrial",
@@ -47526,6 +48545,37 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "vista": "ciencia"
+  },
+  {
+   "id": "era-vikinga",
+   "tipo": "hecho",
+   "titulo": "La era vikinga",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 793,
+    "texto": "793-1066",
+    "fuente": "oficial",
+    "hasta": 1066
+   },
+   "resumen": "Los escandinavos, guerreros y comerciantes, atacaron y exploraron gran parte de Europa y llegaron a Asia, África y Norteamérica.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Los escandinavos, guerreros y comerciantes, atacaron y exploraron gran parte de Europa y llegaron a Asia, África y Norteamérica.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Época vikinga",
+      "url": "https://es.wikipedia.org/wiki/%C3%89poca_vikinga",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
   },
   {
    "id": "escandalo-iran-contra-1985",
@@ -53501,6 +54551,38 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "feudalismo",
+   "tipo": "hecho",
+   "titulo": "El feudalismo",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 801,
+    "texto": "Alta y Baja Edad Media",
+    "fuente": "oficial",
+    "hasta": 1400,
+    "aprox": true
+   },
+   "resumen": "Sistema político de Europa occidental en el que el poder se repartía desde el rey hacia una nobleza local con mucha autonomía. No hay acuerdo sobre cuándo empieza ni cuándo acaba.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Sistema político de Europa occidental en el que el poder se repartía desde el rey hacia una nobleza local con mucha autonomía. No hay acuerdo sobre cuándo empieza ni cuándo acaba.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Feudalismo",
+      "url": "https://es.wikipedia.org/wiki/Feudalismo",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "fiebre-del-oro-de-california-1848",
    "tipo": "hecho",
    "titulo": "La fiebre del oro de California (1848-1855)",
@@ -54696,6 +55778,42 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "galileo-galilei-ciencia",
+   "tipo": "hecho",
+   "titulo": "Galileo y la nueva astronomía",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1609,
+    "texto": "1609-1642",
+    "fuente": "oficial",
+    "hasta": 1642
+   },
+   "resumen": "Galileo mejoró el telescopio, hizo observaciones decisivas y apoyó la revolución de Copérnico.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Galileo mejoró el telescopio, hizo observaciones decisivas y apoyó la revolución de Copérnico.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Galileo Galilei",
+      "url": "https://es.wikipedia.org/wiki/Galileo_Galilei",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "heliocentrismo",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
   },
   {
    "id": "garduna",
@@ -63130,6 +64248,37 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "guerras-de-religion-de-francia",
+   "tipo": "hecho",
+   "titulo": "Las guerras de religión de Francia",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1562,
+    "texto": "1562-1598",
+    "fuente": "oficial",
+    "hasta": 1598
+   },
+   "resumen": "Ocho guerras civiles entre católicos y calvinistas hugonotes, atizadas por las rivalidades entre casas nobles.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Ocho guerras civiles entre católicos y calvinistas hugonotes, atizadas por las rivalidades entre casas nobles.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Guerras de religión de Francia",
+      "url": "https://es.wikipedia.org/wiki/Guerras_de_religi%C3%B3n_de_Francia",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "guerras-del-opio",
    "tipo": "hecho",
    "titulo": "Guerras del Opio (1839-1860)",
@@ -63797,6 +64946,70 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "hegira-622",
+   "tipo": "hecho",
+   "titulo": "La Hégira",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 622,
+    "texto": "622",
+    "fuente": "oficial"
+   },
+   "resumen": "Migración de Mahoma y sus seguidores de La Meca a Yatrib, después Medina, porque los jefes de La Meca no aceptaban su enseñanza.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Migración de Mahoma y sus seguidores de La Meca a Yatrib, después Medina, porque los jefes de La Meca no aceptaban su enseñanza.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Hégira",
+      "url": "https://es.wikipedia.org/wiki/H%C3%A9gira",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "religion"
+  },
+  {
+   "id": "heliocentrismo",
+   "tipo": "hecho",
+   "titulo": "El heliocentrismo",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1543,
+    "texto": "siglo XVI",
+    "fuente": "oficial"
+   },
+   "resumen": "Modelo en el que la Tierra y los planetas giran alrededor del Sol. Ya lo propuso Aristarco de Samos; en el siglo XVI recibió un modelo matemático completo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Modelo en el que la Tierra y los planetas giran alrededor del Sol. Ya lo propuso Aristarco de Samos; en el siglo XVI recibió un modelo matemático completo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Teoría heliocéntrica",
+      "url": "https://es.wikipedia.org/wiki/Teor%C3%ADa_helioc%C3%A9ntrica",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "renacimiento",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
   },
   {
    "id": "hermanos-moravos",
@@ -66362,6 +67575,74 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "imperio-de-ghana",
+   "tipo": "hecho",
+   "titulo": "El imperio de Ghana",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 801,
+    "texto": "hasta 1240 (inicio incierto)",
+    "fuente": "oficial",
+    "hasta": 1240,
+    "aprox": true
+   },
+   "resumen": "Imperio de África occidental, al sur del Sahara, que sus habitantes llamaban Wagadu.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Imperio de África occidental, al sur del Sahara, que sus habitantes llamaban Wagadu.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Imperio de Ghana",
+      "url": "https://es.wikipedia.org/wiki/Imperio_de_Ghana",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
+   "id": "imperio-de-mali",
+   "tipo": "hecho",
+   "titulo": "El imperio de Mali",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1235,
+    "texto": "1235-1546",
+    "fuente": "oficial",
+    "hasta": 1546
+   },
+   "resumen": "Estado de África occidental fundado por Sundiata Keïta, célebre por la riqueza de sus gobernantes, sobre todo Mansa Musa.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Estado de África occidental fundado por Sundiata Keïta, célebre por la riqueza de sus gobernantes, sobre todo Mansa Musa.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Imperio de Mali",
+      "url": "https://es.wikipedia.org/wiki/Imperio_de_Mali",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "imperio-de-ghana",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "imperio-espanol",
    "tipo": "hecho",
    "titulo": "Imperio español (siglos XV-XX)",
@@ -66532,6 +67813,69 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "imperio-incaico",
+   "tipo": "hecho",
+   "titulo": "El imperio inca",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1438,
+    "texto": "siglos XV-XVI",
+    "fuente": "oficial",
+    "hasta": 1533,
+    "aprox": true
+   },
+   "resumen": "El imperio más extenso de la América anterior a Colón, surgido de la expansión del Cuzco por los Andes.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El imperio más extenso de la América anterior a Colón, surgido de la expansión del Cuzco por los Andes.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Imperio incaico",
+      "url": "https://es.wikipedia.org/wiki/Imperio_incaico",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
+   "id": "imperio-jemer",
+   "tipo": "hecho",
+   "titulo": "El imperio jemer de Angkor",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 802,
+    "texto": "802-1431",
+    "fuente": "oficial",
+    "hasta": 1431
+   },
+   "resumen": "Imperio del Sudeste Asiático, centrado en el norte de Camboya, que dominó buena parte de la región.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Imperio del Sudeste Asiático, centrado en el norte de Camboya, que dominó buena parte de la región.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Imperio jemer",
+      "url": "https://es.wikipedia.org/wiki/Imperio_jemer",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "imperio-kushan",
    "tipo": "hecho",
    "titulo": "El imperio kushán",
@@ -66601,6 +67945,69 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "imperio-mogol",
+   "tipo": "hecho",
+   "titulo": "El imperio mogol de la India",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1526,
+    "texto": "1526-1857",
+    "fuente": "oficial",
+    "hasta": 1857
+   },
+   "resumen": "Estado islámico fundado por Babur que en su apogeo abarcó casi toda la India, Pakistán y Bangladés.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Estado islámico fundado por Babur que en su apogeo abarcó casi toda la India, Pakistán y Bangladés.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Imperio mogol",
+      "url": "https://es.wikipedia.org/wiki/Imperio_mogol",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
+   "id": "imperio-mongol",
+   "tipo": "hecho",
+   "titulo": "El imperio mongol",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1206,
+    "texto": "desde 1206",
+    "fuente": "oficial",
+    "hasta": 1368,
+    "aprox": true
+   },
+   "resumen": "Fundado por Gengis Kan, fue el mayor imperio de territorios continuos de la historia, desde Manchuria hasta el Danubio.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Fundado por Gengis Kan, fue el mayor imperio de territorios continuos de la historia, desde Manchuria hasta el Danubio.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Imperio mongol",
+      "url": "https://es.wikipedia.org/wiki/Imperio_mongol",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "imperio-neoasirio",
    "tipo": "hecho",
    "titulo": "El imperio neoasirio",
@@ -66621,6 +68028,38 @@ window.CRONO = {
      {
       "titulo": "Wikipedia (es): Imperio neoasirio",
       "url": "https://es.wikipedia.org/wiki/Imperio_neoasirio",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
+   "id": "imperio-otomano",
+   "tipo": "hecho",
+   "titulo": "El imperio otomano",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1299,
+    "texto": "hacia 1299-1922",
+    "fuente": "oficial",
+    "hasta": 1922,
+    "aprox": true
+   },
+   "resumen": "Estado multiétnico de la dinastía osmanlí, que empezó como un pequeño principado de Anatolia y creció hasta ser una gran potencia.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Estado multiétnico de la dinastía osmanlí, que empezó como un pequeño principado de Anatolia y creció hasta ser una gran potencia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Imperio otomano",
+      "url": "https://es.wikipedia.org/wiki/Imperio_otomano",
       "consultado": "2026-12-20"
      }
     ]
@@ -66960,6 +68399,43 @@ window.CRONO = {
    "conexiones": [
     {
      "id": "imperio-parto",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
+   "id": "imperio-songhai",
+   "tipo": "hecho",
+   "titulo": "El imperio songhai",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1401,
+    "texto": "siglos XV y XVI",
+    "fuente": "oficial",
+    "hasta": 1591,
+    "aprox": true
+   },
+   "resumen": "Uno de los mayores imperios islámicos de África occidental, a orillas del Níger, con capital en Gao.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Uno de los mayores imperios islámicos de África occidental, a orillas del Níger, con capital en Gao.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Imperio songhai",
+      "url": "https://es.wikipedia.org/wiki/Imperio_songhai",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "imperio-de-mali",
      "nota": "Relacionado."
     }
    ],
@@ -70082,6 +71558,35 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "jamestown-1607",
+   "tipo": "hecho",
+   "titulo": "Jamestown, primera colonia inglesa permanente",
+   "carril": "politica-economia",
+   "temas": [],
+   "fecha": {
+    "desde": 1607,
+    "texto": "1607",
+    "fuente": "oficial"
+   },
+   "resumen": "Primer asentamiento inglés permanente en lo que hoy es Estados Unidos, a orillas del río James.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Primer asentamiento inglés permanente en lo que hoy es Estados Unidos, a orillas del río James.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Jamestown (Virginia)",
+      "url": "https://es.wikipedia.org/wiki/Jamestown_(Virginia)",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "jansenismo-1640",
    "tipo": "hecho",
    "titulo": "El jansenismo (desde 1640)",
@@ -71251,6 +72756,42 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "juana-de-arco",
+   "tipo": "hecho",
+   "titulo": "Juana de Arco",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1429,
+    "texto": "1429-1431",
+    "fuente": "oficial",
+    "hasta": 1431
+   },
+   "resumen": "Campesina sin formación militar que dirigió ejércitos franceses en la guerra de los Cien Años; fue quemada a los 19 años y canonizada siglos después.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Campesina sin formación militar que dirigió ejércitos franceses en la guerra de los Cien Años; fue quemada a los 19 años y canonizada siglos después.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Juana de Arco",
+      "url": "https://es.wikipedia.org/wiki/Juana_de_Arco",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "guerra-de-los-cien-anos",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "judios-en-la-unificacion-italiana",
    "tipo": "hecho",
    "titulo": "Los judíos y la unificación de Italia",
@@ -71720,6 +73261,37 @@ window.CRONO = {
     }
    ],
    "vista": "ciencia"
+  },
+  {
+   "id": "justiniano-emperador-de-oriente",
+   "tipo": "hecho",
+   "titulo": "Justiniano intenta restaurar el Imperio",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 527,
+    "texto": "527-565",
+    "fuente": "oficial",
+    "hasta": 565
+   },
+   "resumen": "Emperador de Oriente que quiso revivir la grandeza de Roma y reconquistó buena parte de los territorios perdidos de Occidente.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Emperador de Oriente que quiso revivir la grandeza de Roma y reconquistó buena parte de los territorios perdidos de Occidente.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Justiniano I",
+      "url": "https://es.wikipedia.org/wiki/Justiniano_I",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
   },
   {
    "id": "juventudes-hitlerianas-1926",
@@ -73893,6 +75465,42 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "leyes-de-kepler",
+   "tipo": "hecho",
+   "titulo": "Las leyes de Kepler",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1609,
+    "texto": "1609-1619",
+    "fuente": "oficial",
+    "hasta": 1619
+   },
+   "resumen": "Tres leyes del movimiento de los planetas, formuladas a partir de las observaciones de Tycho Brahe.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Tres leyes del movimiento de los planetas, formuladas a partir de las observaciones de Tycho Brahe.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Leyes de Kepler",
+      "url": "https://es.wikipedia.org/wiki/Leyes_de_Kepler",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "heliocentrismo",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
    "id": "leyes-de-navegacion-1651",
    "tipo": "hecho",
    "titulo": "Las Leyes de Navegación inglesas (1651)",
@@ -74543,6 +76151,38 @@ window.CRONO = {
    ],
    "naturaleza": "ideales-sociales",
    "vista": "politica"
+  },
+  {
+   "id": "liga-hanseatica",
+   "tipo": "hecho",
+   "titulo": "La Liga Hanseática",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1180,
+    "texto": "finales del siglo XII - siglo XVII",
+    "fuente": "oficial",
+    "hasta": 1669,
+    "aprox": true
+   },
+   "resumen": "Federación comercial y defensiva de mercaderes y ciudades del Báltico y el norte de Alemania, encabezada por Lübeck.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Federación comercial y defensiva de mercaderes y ciudades del Báltico y el norte de Alemania, encabezada por Lübeck.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Liga Hanseática",
+      "url": "https://es.wikipedia.org/wiki/Liga_Hanse%C3%A1tica",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "economia"
   },
   {
    "id": "linaje-romano-gregorio-i",
@@ -75254,6 +76894,37 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "luis-xiv-rey-sol",
+   "tipo": "hecho",
+   "titulo": "El reinado del Rey Sol",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1643,
+    "texto": "1643-1715",
+    "fuente": "oficial",
+    "hasta": 1715
+   },
+   "resumen": "Luis XIV reinó 72 años, símbolo del absolutismo en Europa, y gobernó en persona desde 1661.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Luis XIV reinó 72 años, símbolo del absolutismo en Europa, y gobernó en persona desde 1661.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Luis XIV de Francia",
+      "url": "https://es.wikipedia.org/wiki/Luis_XIV_de_Francia",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "lunes-negro-1987",
    "tipo": "hecho",
    "titulo": "El lunes negro de 1987",
@@ -75809,6 +77480,42 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "vista": "ciencia"
+  },
+  {
+   "id": "mancomunidad-de-inglaterra-1649",
+   "tipo": "hecho",
+   "titulo": "La república inglesa",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1649,
+    "texto": "1649-1660",
+    "fuente": "oficial",
+    "hasta": 1660
+   },
+   "resumen": "Tras ejecutar a Carlos I se abolió la monarquía y se gobernó Inglaterra como Mancomunidad.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Tras ejecutar a Carlos I se abolió la monarquía y se gobernó Inglaterra como Mancomunidad.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Mancomunidad de Inglaterra",
+      "url": "https://es.wikipedia.org/wiki/Mancomunidad_de_Inglaterra",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "revolucion-inglesa-1642",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
   },
   {
    "id": "mandato-britanico-de-palestina",
@@ -77920,6 +79627,38 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "mexicas-tenochtitlan",
+   "tipo": "hecho",
+   "titulo": "Los mexicas y Tenochtitlan",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1325,
+    "texto": "siglos XIV-XVI",
+    "fuente": "oficial",
+    "hasta": 1521,
+    "aprox": true
+   },
+   "resumen": "Pueblo nahua, llamado azteca por la historiografía tradicional, fundador de México-Tenochtitlan y centro de uno de los mayores estados de Mesoamérica.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Pueblo nahua, llamado azteca por la historiografía tradicional, fundador de México-Tenochtitlan y centro de uno de los mayores estados de Mesoamérica.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Civilización mexica",
+      "url": "https://es.wikipedia.org/wiki/Civilizaci%C3%B3n_mexica",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
   },
   {
    "id": "mil-novecientos-ochenta-y-cuatro-1949",
@@ -90909,6 +92648,37 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "pedro-el-grande",
+   "tipo": "hecho",
+   "titulo": "Pedro el Grande moderniza Rusia",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1682,
+    "texto": "1682-1725",
+    "fuente": "oficial",
+    "hasta": 1725
+   },
+   "resumen": "Pedro I occidentalizó y amplió Rusia hasta convertirla en una de las grandes potencias europeas.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Pedro I occidentalizó y amplió Rusia hasta convertirla en una de las grandes potencias europeas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Pedro I de Rusia",
+      "url": "https://es.wikipedia.org/wiki/Pedro_I_de_Rusia",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "pedro-i-reforma-calendario-1700",
    "tipo": "hecho",
    "titulo": "Pedro I cambia el calendario ruso (1700)",
@@ -91280,6 +93050,37 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "periodo-heian",
+   "tipo": "hecho",
+   "titulo": "El Japón del periodo Heian",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 794,
+    "texto": "794-1185",
+    "fuente": "oficial",
+    "hasta": 1185
+   },
+   "resumen": "Última etapa clásica de Japón, con capital en la actual Kioto, cumbre de la corte imperial y de su poesía y literatura.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Última etapa clásica de Japón, con capital en la actual Kioto, cumbre de la corte imperial y de su poesía y literatura.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Período Heian",
+      "url": "https://es.wikipedia.org/wiki/Per%C3%ADodo_Heian",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "perro-jaytee-sheldrake",
    "tipo": "hecho",
    "titulo": "El perro Jaytee y la telepatía según Sheldrake",
@@ -91329,6 +93130,37 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
+   "id": "peste-negra",
+   "tipo": "hecho",
+   "titulo": "La peste negra",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1347,
+    "texto": "1347-1353 (máximo)",
+    "fuente": "oficial",
+    "hasta": 1353
+   },
+   "resumen": "La pandemia de peste más devastadora conocida: se calcula que mató entre el 30 y el 60 % de la población europea.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La pandemia de peste más devastadora conocida: se calcula que mató entre el 30 y el 60 % de la población europea.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Peste negra",
+      "url": "https://es.wikipedia.org/wiki/Peste_negra",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "ciencia"
   },
   {
@@ -93288,6 +95120,41 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "primera-cruzada-1095",
+   "tipo": "hecho",
+   "titulo": "La primera cruzada",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 1095,
+    "texto": "1095-1099",
+    "fuente": "oficial",
+    "hasta": 1099
+   },
+   "resumen": "Campaña militar y peregrinación armada para recuperar Tierra Santa, que abrió dos siglos de cruzadas y reinos cristianos en Oriente.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Campaña militar y peregrinación armada para recuperar Tierra Santa, que abrió dos siglos de cruzadas y reinos cristianos en Oriente.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Primera cruzada",
+      "url": "https://es.wikipedia.org/wiki/Primera_cruzada",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "cisma-de-oriente-1054",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "religion"
+  },
+  {
    "id": "primera-guerra-anglo-afgana-1839",
    "tipo": "hecho",
    "titulo": "La primera guerra anglo-afgana (1839-1842)",
@@ -94986,6 +96853,41 @@ window.CRONO = {
     }
    ],
    "vista": "ciencia"
+  },
+  {
+   "id": "querella-de-las-investiduras",
+   "tipo": "hecho",
+   "titulo": "La querella de las investiduras",
+   "carril": "religion",
+   "temas": [],
+   "fecha": {
+    "desde": 1075,
+    "texto": "hacia 1075-1122",
+    "fuente": "oficial",
+    "hasta": 1122
+   },
+   "resumen": "Disputa entre papas y emperadores sobre quién nombraba los cargos de la Iglesia, resuelta en el concordato de Worms.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Disputa entre papas y emperadores sobre quién nombraba los cargos de la Iglesia, resuelta en el concordato de Worms.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Querella de las investiduras",
+      "url": "https://es.wikipedia.org/wiki/Querella_de_las_investiduras",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "sacro-imperio-romano-germanico",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "religion"
   },
   {
    "id": "querella-de-los-ritos",
@@ -97464,6 +99366,38 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "reino-del-congo",
+   "tipo": "hecho",
+   "titulo": "El reino del Congo",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1390,
+    "texto": "siglos XIV-XIX",
+    "fuente": "oficial",
+    "hasta": 1857,
+    "aprox": true
+   },
+   "resumen": "Reino de África central gobernado por el manicongo, que se extendió desde el Atlántico hacia el interior.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Reino de África central gobernado por el manicongo, que se extendió desde el Atlántico hacia el interior.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Reino del Congo",
+      "url": "https://es.wikipedia.org/wiki/Reino_del_Congo",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "reino-dos-sicilias",
    "tipo": "hecho",
    "titulo": "El reino de las Dos Sicilias",
@@ -97692,6 +99626,42 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "reino-visigodo-de-toledo",
+   "tipo": "hecho",
+   "titulo": "El reino visigodo de Toledo",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 507,
+    "texto": "507-711",
+    "fuente": "oficial",
+    "hasta": 711
+   },
+   "resumen": "Estado hispanogodo surgido tras la caída de Roma; después de la derrota de Vouillé, los visigodos se replegaron a Hispania y llevaron la capital a Toledo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Estado hispanogodo surgido tras la caída de Roma; después de la derrota de Vouillé, los visigodos se replegaron a Hispania y llevaron la capital a Toledo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Reino visigodo de Toledo",
+      "url": "https://es.wikipedia.org/wiki/Reino_visigodo_de_Toledo",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "batalla-de-guadalete-711",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "relatividad-especial",
    "tipo": "hecho",
    "titulo": "Relatividad especial",
@@ -97755,6 +99725,38 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "renacimiento",
+   "tipo": "hecho",
+   "titulo": "El Renacimiento",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": 1401,
+    "texto": "siglos XV y XVI",
+    "fuente": "oficial",
+    "hasta": 1600,
+    "aprox": true
+   },
+   "resumen": "Movimiento cultural nacido en Florencia que se extendió por Europa, movido por el humanismo, con cambios en las artes y las ciencias.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Movimiento cultural nacido en Florencia que se extendió por Europa, movido por el humanismo, con cambios en las artes y las ciencias.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Renacimiento",
+      "url": "https://es.wikipedia.org/wiki/Renacimiento",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
    "id": "repartos-de-polonia-1772",
    "tipo": "hecho",
    "titulo": "Los repartos de Polonia (1772-1795)",
@@ -97810,6 +99812,37 @@ window.CRONO = {
      "texto": "La fuente menciona el soborno de nobles influyentes por las potencias vecinas y una autoridad central débil. En el último reparto Rusia se quedó con cerca de la mitad."
     }
    ],
+   "vista": "politica"
+  },
+  {
+   "id": "republica-de-las-dos-naciones",
+   "tipo": "hecho",
+   "titulo": "La Mancomunidad polaco-lituana",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1569,
+    "texto": "1569-1795",
+    "fuente": "oficial",
+    "hasta": 1795
+   },
+   "resumen": "Unión de Polonia y Lituania con rey electo, uno de los Estados más extensos y poblados de Europa en los siglos XVI y XVII.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Unión de Polonia y Lituania con rey electo, uno de los Estados más extensos y poblados de Europa en los siglos XVI y XVII.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): República de las Dos Naciones",
+      "url": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_de_las_Dos_Naciones",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "politica"
   },
   {
@@ -99400,6 +101433,38 @@ window.CRONO = {
    "naturaleza": "gobiernos",
    "solo_oficial": true,
    "vista": "politica"
+  },
+  {
+   "id": "revolucion-cientifica",
+   "tipo": "hecho",
+   "titulo": "La revolución científica",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1543,
+    "texto": "siglos XVI y XVII",
+    "fuente": "oficial",
+    "hasta": 1700,
+    "aprox": true
+   },
+   "resumen": "Surgimiento de la ciencia moderna, cuyas ideas en matemáticas, física, astronomía, biología y química transformaron la visión de la realidad.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Surgimiento de la ciencia moderna, cuyas ideas en matemáticas, física, astronomía, biología y química transformaron la visión de la realidad.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Revolución científica",
+      "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_cient%C3%ADfica",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
   },
   {
    "id": "revolucion-cubana",
@@ -102857,6 +104922,38 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "rus-de-kiev",
+   "tipo": "hecho",
+   "titulo": "La Rus de Kiev",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 862,
+    "texto": "finales del siglo IX - mediados del XIII",
+    "fuente": "oficial",
+    "hasta": 1250,
+    "aprox": true
+   },
+   "resumen": "Federación de tribus eslavas orientales regida por la dinastía Rúrik, que llegó a extenderse del Báltico al mar Negro.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Federación de tribus eslavas orientales regida por la dinastía Rúrik, que llegó a extenderse del Báltico al mar Negro.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Rus de Kiev",
+      "url": "https://es.wikipedia.org/wiki/Rus_de_Kiev",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "ruta-de-la-seda",
    "tipo": "hecho",
    "titulo": "La Ruta de la Seda",
@@ -103259,6 +105356,42 @@ window.CRONO = {
    "vista": "religion"
   },
   {
+   "id": "sacro-imperio-romano-germanico",
+   "tipo": "hecho",
+   "titulo": "El Sacro Imperio Romano Germánico",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 962,
+    "texto": "Edad Media - 1806",
+    "fuente": "oficial",
+    "hasta": 1806
+   },
+   "resumen": "Entidad política del centro y oeste de Europa bajo un emperador que pretendía continuar el imperio de Carlomagno.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Entidad política del centro y oeste de Europa bajo un emperador que pretendía continuar el imperio de Carlomagno.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Sacro Imperio Romano Germánico",
+      "url": "https://es.wikipedia.org/wiki/Sacro_Imperio_Romano_Germ%C3%A1nico",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "tratado-de-verdun-843",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "saeculum-obscurum-904",
    "tipo": "hecho",
    "titulo": "Saeculum obscurum y la «pornocracia» (904)",
@@ -103461,6 +105594,42 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
+  },
+  {
+   "id": "saladino-sultan",
+   "tipo": "hecho",
+   "titulo": "Saladino, sultán de Egipto y Siria",
+   "carril": "politica-economia",
+   "naturaleza": "conflictos-belicos",
+   "temas": [],
+   "fecha": {
+    "desde": 1174,
+    "texto": "1174-1193",
+    "fuente": "oficial",
+    "hasta": 1193
+   },
+   "resumen": "Gobernante de origen kurdo, fundador de la dinastía ayubí y figura principal del bando musulmán en la tercera cruzada.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Gobernante de origen kurdo, fundador de la dinastía ayubí y figura principal del bando musulmán en la tercera cruzada.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Saladino",
+      "url": "https://es.wikipedia.org/wiki/Saladino",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "primera-cruzada-1095",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
   },
   {
    "id": "saludo-bellamy",
@@ -105672,6 +107841,73 @@ window.CRONO = {
    "vista": "economia"
   },
   {
+   "id": "shogunato-kamakura",
+   "tipo": "hecho",
+   "titulo": "El primer shogunato japonés",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1185,
+    "texto": "1185-1333",
+    "fuente": "oficial",
+    "hasta": 1333
+   },
+   "resumen": "Primer gobierno militar feudal de Japón, con capital en Kamakura; desde 1203 mandaron de hecho los regentes del clan Hōjō.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Primer gobierno militar feudal de Japón, con capital en Kamakura; desde 1203 mandaron de hecho los regentes del clan Hōjō.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Shogunato Kamakura",
+      "url": "https://es.wikipedia.org/wiki/Shogunato_Kamakura",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
+   "id": "shogunato-tokugawa",
+   "tipo": "hecho",
+   "titulo": "El Japón de los Tokugawa",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1603,
+    "texto": "1603-1868",
+    "fuente": "oficial",
+    "hasta": 1868
+   },
+   "resumen": "Tercer y último shogunato, instaurado por Tokugawa Ieyasu, que gobernó todo Japón desde Edo.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Tercer y último shogunato, instaurado por Tokugawa Ieyasu, que gobernó todo Japón desde Edo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Shogunato Tokugawa",
+      "url": "https://es.wikipedia.org/wiki/Shogunato_Tokugawa",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "shogunato-kamakura",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "politica"
+  },
+  {
    "id": "sigilo-magico",
    "tipo": "hecho",
    "titulo": "El sigilo mágico",
@@ -107218,6 +109454,42 @@ window.CRONO = {
      "texto": "En los años setenta el gobierno de Gierek financió con préstamos de bancos occidentales la modernización y el consumo. La elección de Juan Pablo II en 1978 y su visita de 1979 movilizaron a la sociedad."
     }
    ],
+   "vista": "politica"
+  },
+  {
+   "id": "soliman-el-magnifico",
+   "tipo": "hecho",
+   "titulo": "Solimán el Magnífico",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 1520,
+    "texto": "1520-1566",
+    "fuente": "oficial",
+    "hasta": 1566
+   },
+   "resumen": "Sultán que llevó el imperio otomano a su mayor altura; los turcos lo llaman el Legislador.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Sultán que llevó el imperio otomano a su mayor altura; los turcos lo llaman el Legislador.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Solimán el Magnífico",
+      "url": "https://es.wikipedia.org/wiki/Solim%C3%A1n_el_Magn%C3%ADfico",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "imperio-otomano",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "politica"
   },
   {
@@ -111131,6 +113403,37 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "tomas-de-aquino-escolastica",
+   "tipo": "hecho",
+   "titulo": "Tomás de Aquino y la escolástica",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": 1225,
+    "texto": "1225-1274",
+    "fuente": "oficial",
+    "hasta": 1274
+   },
+   "resumen": "Fraile dominico, teólogo y filósofo, principal representante de la enseñanza escolástica.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Fraile dominico, teólogo y filósofo, principal representante de la enseñanza escolástica.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Tomás de Aquino",
+      "url": "https://es.wikipedia.org/wiki/Tom%C3%A1s_de_Aquino",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
    "id": "torches-of-freedom-1929",
    "tipo": "hecho",
    "titulo": "Torches of Freedom (1929)",
@@ -112781,6 +115084,41 @@ window.CRONO = {
      "texto": "Fueron veintitrés tratados y convenios: Francia y Austria pactaron en Rastatt en marzo de 1714, España y Portugal en febrero de 1715, y Austria no firmó con España hasta 1725."
     }
    ],
+   "vista": "politica"
+  },
+  {
+   "id": "tratado-de-verdun-843",
+   "tipo": "hecho",
+   "titulo": "El tratado de Verdún reparte el imperio carolingio",
+   "carril": "politica-economia",
+   "naturaleza": "gobiernos",
+   "temas": [],
+   "fecha": {
+    "desde": 843,
+    "texto": "agosto de 843",
+    "fuente": "oficial"
+   },
+   "resumen": "Los tres hijos de Ludovico Pío, nietos de Carlomagno, se repartieron el imperio, lo que acentuó sus divisiones.",
+   "segun": [],
+   "oficial": {
+    "resumen": "Los tres hijos de Ludovico Pío, nietos de Carlomagno, se repartieron el imperio, lo que acentuó sus divisiones.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Tratado de Verdún",
+      "url": "https://es.wikipedia.org/wiki/Tratado_de_Verd%C3%BAn",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "coronacion-carlomagno-800",
+     "nota": "Relacionado."
+    }
+   ],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "politica"
   },
   {
@@ -117747,6 +120085,67 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
+   "vista": "politica"
+  },
+  {
+   "id": "vesalio-fabrica-1543",
+   "tipo": "hecho",
+   "titulo": "Vesalio publica su anatomía",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1543,
+    "texto": "1543",
+    "fuente": "oficial"
+   },
+   "resumen": "La obra de Andrés Vesalio sobre el cuerpo humano se basó en la observación directa y corrigió errores anatómicos admitidos.",
+   "segun": [],
+   "oficial": {
+    "resumen": "La obra de Andrés Vesalio sobre el cuerpo humano se basó en la observación directa y corrigió errores anatómicos admitidos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): De humani corporis fabrica",
+      "url": "https://es.wikipedia.org/wiki/De_humani_corporis_fabrica",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
+   "vista": "ciencia"
+  },
+  {
+   "id": "viajes-de-marco-polo",
+   "tipo": "hecho",
+   "titulo": "Los viajes de Marco Polo",
+   "carril": "politica-economia",
+   "temas": [],
+   "fecha": {
+    "desde": 1271,
+    "texto": "finales del siglo XIII",
+    "fuente": "oficial",
+    "hasta": 1295,
+    "aprox": true
+   },
+   "resumen": "El relato atribuido al mercader veneciano dio a conocer en Europa Asia central y China. Algunos historiadores discuten que hiciera todo el viaje.",
+   "segun": [],
+   "oficial": {
+    "resumen": "El relato atribuido al mercader veneciano dio a conocer en Europa Asia central y China. Algunos historiadores discuten que hiciera todo el viaje.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Marco Polo",
+      "url": "https://es.wikipedia.org/wiki/Marco_Polo",
+      "consultado": "2026-12-20"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "solo_oficial": true,
    "vista": "politica"
   },
   {
