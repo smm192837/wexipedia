@@ -8059,7 +8059,7 @@ window.CRONO = {
     "desde": 2015,
     "texto": "25 de septiembre de 2015"
    },
-   "resumen": "Agenda para el Desarrollo Sostenible aprobada por la Asamblea General de la ONU el 25 de septiembre de 2015 (resolución 70/1), con 17 objetivos y 169 metas.",
+   "resumen": "La Agenda 2030 para el Desarrollo Sostenible es un compromiso internacional aprobado por consenso por la Asamblea General de las Naciones Unidas el 25 de septiembre de 2015, en una cumbre celebrada en Nueva York. Sus antecedentes están en el informe Brundtland de 1987 y en los Objetivos de Desarrollo del Milenio, fijados en 2000 con horizonte en 2015. Comprende diecisiete Objetivos de Desarrollo Sostenible y 169 metas, que abarcan desde el fin de la pobreza y el hambre hasta la salud, la educación, la igualdad de género, el agua y la energía. No establece un mecanismo único de aplicación: cada Estado los adapta a sus prioridades y no hay sanciones para quien no los cumpla; no es un tratado vinculante. Su coste se estima en billones de dólares al año y se busca financiación pública y privada, muy por encima del presupuesto ordinario de la ONU. El seguimiento lo hace un foro político de alto nivel. Los avances son desiguales y la propia organización considera el ritmo insuficiente, y ha encontrado oposición política en algunos países, como la de Vox en España.",
    "segun": [
     {
      "autor": "giuseppe-nocera",
@@ -8080,7 +8080,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "La Agenda 2030 para el Desarrollo Sostenible se aprobó por la Asamblea General el 25-9-2015 (resolución A/RES/70/1) con 17 objetivos y 169 metas. Que su fin real sea un gobierno mundial no forma parte de la versión académica. El papa Francisco habló ante la Asamblea General la mañana del 25-9-2015, antes de que se adoptara la Agenda por aclamación; Obama aparece en el archivo de la ONU con un discurso fechado el 27-9-2015, en la misma cumbre. El presupuesto ordinario de la ONU para el bienio 2018-2019 se aprobó en unos 5.400 millones de dólares (5.396 según la ONU), la cifra que maneja Nocera.",
+    "resumen": "La Agenda 2030 para el Desarrollo Sostenible es un compromiso internacional aprobado por consenso por la Asamblea General de las Naciones Unidas el 25 de septiembre de 2015, en una cumbre celebrada en Nueva York. Sus antecedentes están en el informe Brundtland de 1987 y en los Objetivos de Desarrollo del Milenio, fijados en 2000 con horizonte en 2015. Comprende diecisiete Objetivos de Desarrollo Sostenible y 169 metas, que abarcan desde el fin de la pobreza y el hambre hasta la salud, la educación, la igualdad de género, el agua y la energía. No establece un mecanismo único de aplicación: cada Estado los adapta a sus prioridades y no hay sanciones para quien no los cumpla; no es un tratado vinculante. Su coste se estima en billones de dólares al año y se busca financiación pública y privada, muy por encima del presupuesto ordinario de la ONU. El seguimiento lo hace un foro político de alto nivel. Los avances son desiguales y la propia organización considera el ritmo insuficiente, y ha encontrado oposición política en algunos países, como la de Vox en España. Que su fin real sea un gobierno mundial no forma parte de la versión académica.",
     "fuentes": [
      {
       "titulo": "ONU: Agenda 2030",
@@ -10449,7 +10449,7 @@ window.CRONO = {
     "desde": 1969,
     "fuente": "oficial"
    },
-   "resumen": "ARPANET fue la red de ordenadores creada por encargo del Departamento de Defensa de EE. UU. para comunicar instituciones académicas y estatales; fue la base de internet.",
+   "resumen": "ARPANET fue la red de ordenadores que dio origen a internet. La impulsó la agencia de proyectos avanzados del Departamento de Defensa de Estados Unidos, ARPA (hoy DARPA), creada en 1958 como respuesta al lanzamiento soviético del satélite Sputnik. Sus antecedentes teóricos están en los trabajos de Paul Baran en la corporación RAND sobre una red capaz de sobrevivir a un ataque nuclear, con múltiples caminos y mensajes divididos en fragmentos. El plan para una red de intercambio de recursos se aprobó en junio de 1968 y ese diciembre se encargó a la empresa BBN la construcción de los procesadores que conectarían los equipos. El primer mensaje se envió el 29 de octubre de 1969 entre la Universidad de California en Los Ángeles y el Instituto de Investigación de Stanford. En 1971 había 24 ordenadores conectados, en 1981 eran 213 y en 1983 llegaron a 500, año en que comenzó la transición a los protocolos TCP/IP. La red se desmanteló en febrero de 1990, cuando otras redes aseguraban ya la expansión y comercialización de la red mundial.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -10461,7 +10461,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: ARPANET (Advanced Research Projects Agency Network) fue una red de computadoras creada por encargo del Departamento de Defensa de EE. UU. para comunicar instituciones académicas y estatales. Su primer nodo estuvo en UCLA y fue la espina dorsal de internet hasta que se desmanteló, el 28-2-1990, tras la transición a los protocolos TCP/IP que empezó en 1983. ARPANET la creó ARPA (hoy DARPA), agencia del Departamento de Defensa de EE. UU. fundada en 1958; el primer mensaje se envió el 29 de octubre de 1969 entre UCLA y el Instituto de Investigación de Stanford. No hay vínculo documentado con la familia Bush. Época y lugar: Estados Unidos, en la Guerra Fría (1945-1991).",
+    "resumen": "ARPANET fue la red de ordenadores que dio origen a internet. La impulsó la agencia de proyectos avanzados del Departamento de Defensa de Estados Unidos, ARPA (hoy DARPA), creada en 1958 como respuesta al lanzamiento soviético del satélite Sputnik. Sus antecedentes teóricos están en los trabajos de Paul Baran en la corporación RAND sobre una red capaz de sobrevivir a un ataque nuclear, con múltiples caminos y mensajes divididos en fragmentos. El plan para una red de intercambio de recursos se aprobó en junio de 1968 y ese diciembre se encargó a la empresa BBN la construcción de los procesadores que conectarían los equipos. El primer mensaje se envió el 29 de octubre de 1969 entre la Universidad de California en Los Ángeles y el Instituto de Investigación de Stanford. En 1971 había 24 ordenadores conectados, en 1981 eran 213 y en 1983 llegaron a 500, año en que comenzó la transición a los protocolos TCP/IP. La red se desmanteló en febrero de 1990, cuando otras redes aseguraban ya la expansión y comercialización de la red mundial. No hay vínculo documentado con la familia Bush.",
     "fuentes": [
      {
       "titulo": "El Derecho: 50 años de la primera conexión de ARPANET",
@@ -10699,7 +10699,7 @@ window.CRONO = {
     "texto": "20 de diciembre de 1973",
     "fuente": "oficial"
    },
-   "resumen": "ETA mata al presidente del Gobierno de Franco (Operación Ogro).",
+   "resumen": "El asesinato de Carrero Blanco fue el atentado con el que la organización ETA mató el 20 de diciembre de 1973 al almirante Luis Carrero Blanco, presidente del Gobierno de la dictadura de Franco. Carrero acompañaba a Franco desde 1941 y había sido su máximo asesor; asumía cada vez más las tareas de gobierno a medida que el dictador envejecía. La acción, llamada Operación Ogro, se preparó durante más de un año. Aquella mañana, tras oír misa en una iglesia madrileña, el coche del almirante circulaba por la calle Claudio Coello cuando los terroristas activaron las cargas a su paso. Fue el mayor golpe contra el régimen desde el final de la Guerra Civil: los sectores más inmovilistas, el llamado búnker, salieron reforzados y lograron que Franco nombrara sucesor a Carlos Arias Navarro. La investigación quedó archivada al comienzo de la Transición y los autores no llegaron a ser juzgados, al beneficiarse de la amnistía de 1977. Han circulado muchas teorías conspirativas que implican a la CIA y a otros poderes, entre ellas la que difundió la agencia soviética Tass.",
    "segun": [
     {
      "autor": "jordi-barea",
@@ -10727,7 +10727,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Atentado de ETA del 20 de diciembre de 1973, llamado Operación Ogro, contra el almirante Luis Carrero Blanco, presidente del Gobierno durante la dictadura. Fue el mayor golpe contra el régimen desde 1939; el sector más inmovilista (el «búnker») salió reforzado y logró que Franco nombrara a Carlos Arias Navarro.",
+    "resumen": "El asesinato de Carrero Blanco fue el atentado con el que la organización ETA mató el 20 de diciembre de 1973 al almirante Luis Carrero Blanco, presidente del Gobierno de la dictadura de Franco. Carrero acompañaba a Franco desde 1941 y había sido su máximo asesor; asumía cada vez más las tareas de gobierno a medida que el dictador envejecía. La acción, llamada Operación Ogro, se preparó durante más de un año. Aquella mañana, tras oír misa en una iglesia madrileña, el coche del almirante circulaba por la calle Claudio Coello cuando los terroristas activaron las cargas a su paso. Fue el mayor golpe contra el régimen desde el final de la Guerra Civil: los sectores más inmovilistas, el llamado búnker, salieron reforzados y lograron que Franco nombrara sucesor a Carlos Arias Navarro. La investigación quedó archivada al comienzo de la Transición y los autores no llegaron a ser juzgados, al beneficiarse de la amnistía de 1977. Han circulado muchas teorías conspirativas que implican a la CIA y a otros poderes, entre ellas la que difundió la agencia soviética Tass.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Asesinato de Carrero Blanco",
@@ -11407,7 +11407,7 @@ window.CRONO = {
     "texto": "22 de noviembre de 1963",
     "fuente": "oficial"
    },
-   "resumen": "Kennedy fue asesinado en Dallas el 22 de noviembre de 1963. La Comisión Warren concluyó en 1964 que Lee Harvey Oswald actuó solo, mientras que el HSCA sostuvo en 1979 que probablemente hubo una conspiración; la película de Zapruder fue prueba esencial de la investigación y las conclusiones han sido discutidas y también respaldadas por estudios posteriores.",
+   "resumen": "John Fitzgerald Kennedy, 35.º presidente de Estados Unidos, fue asesinado a tiros el 22 de noviembre de 1963 en la plaza Dealey de Dallas, mientras recorría la ciudad en un coche descapotable; el gobernador de Texas, John Connally, resultó herido de gravedad. Lee Harvey Oswald fue detenido poco después, acusado de la muerte del presidente y de la de un policía, y siempre negó haber disparado contra Kennedy. El nuevo presidente, Lyndon B. Johnson, creó la Comisión Warren, que en 1964 concluyó que los disparos salieron de una ventana del sexto piso de un almacén de libros escolares y que hubo tres. En 1979 un comité de la Cámara de Representantes sostuvo que Oswald hizo tres disparos pero que había una alta probabilidad de un segundo tirador, apoyándose en un análisis acústico. En 1982 un comité de la Academia Nacional de Ciencias concluyó que esos datos no demostraban tal disparo. Entre 1994 y 1998 una junta específica reunió y desclasificó millones de páginas. La película que rodó Abraham Zapruder es la prueba gráfica más conocida. El magnicidio sigue siendo objeto de teorías conspirativas.",
    "segun": [
     {
      "autor": "guillermo-masarellano",
@@ -11483,7 +11483,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Kennedy fue asesinado en Dallas el 22 de noviembre de 1963. La Comisión Warren (1964) concluyó que actuó solo Lee Harvey Oswald; el comité de la Cámara (HSCA, informe de 1979) concluyó que fue «probablemente» asesinado como resultado de una conspiración, sin identificarla, apoyándose sobre todo en el análisis de una grabación acústica de la policía de Dallas (Dictabelt) que indicaba un cuarto disparo. Un panel de la Academia Nacional de Ciencias (1982) concluyó que los datos acústicos fiables no respaldan un segundo tirador; la controversia sigue abierta. Los Kennedy y los Fitzgerald descienden de emigrantes irlandeses católicos del siglo XIX, no de la nobleza europea.",
+    "resumen": "John Fitzgerald Kennedy, 35.º presidente de Estados Unidos, fue asesinado a tiros el 22 de noviembre de 1963 en la plaza Dealey de Dallas, mientras recorría la ciudad en un coche descapotable; el gobernador de Texas, John Connally, resultó herido de gravedad. Lee Harvey Oswald fue detenido poco después, acusado de la muerte del presidente y de la de un policía, y siempre negó haber disparado contra Kennedy. El nuevo presidente, Lyndon B. Johnson, creó la Comisión Warren, que en 1964 concluyó que los disparos salieron de una ventana del sexto piso de un almacén de libros escolares y que hubo tres. En 1979 un comité de la Cámara de Representantes sostuvo que Oswald hizo tres disparos pero que había una alta probabilidad de un segundo tirador, apoyándose en un análisis acústico. En 1982 un comité de la Academia Nacional de Ciencias concluyó que esos datos no demostraban tal disparo. Entre 1994 y 1998 una junta específica reunió y desclasificó millones de páginas. La película que rodó Abraham Zapruder es la prueba gráfica más conocida. El magnicidio sigue siendo objeto de teorías conspirativas. Los Kennedy y los Fitzgerald descienden de emigrantes irlandeses católicos del siglo XIX, no de la nobleza europea.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Asesinato de John F. Kennedy",
@@ -12876,7 +12876,7 @@ window.CRONO = {
     "desde": 2001,
     "fuente": "oficial"
    },
-   "resumen": "El 11 de septiembre de 2001 la red Al Qaeda secuestró cuatro aviones en EE. UU. y murieron casi 3.000 personas. La Comisión del 11S (2004) documentó los fallos de inteligencia previos.",
+   "resumen": "Los atentados del 11 de septiembre de 2001 fueron cuatro secuestros de aviones comerciales en Estados Unidos, concebidos y ejecutados por la red Al Qaeda, que dirigía Osama bin Laden. La idea la había propuesto Jalid Sheij Mohamed en 1996. Los diecinueve secuestradores, quince de ellos saudíes, estrellaron dos aviones contra las Torres Gemelas de Nueva York, que se derrumbaron esa mañana, y uno contra el Pentágono; el cuarto cayó sin alcanzar su objetivo. Murieron 2.996 personas, entre ellas 343 bomberos. La investigación técnica atribuyó el colapso de las torres a los daños de los impactos y a los incendios, que debilitaron el acero. La comisión oficial documentó que hubo avisos dispersos de inteligencia que no se compartieron. Bin Laden acabó reconociendo la autoría. La respuesta incluyó la Ley Patriótica, la invasión de Afganistán, el campo de detención de Guantánamo y la llamada guerra contra el terrorismo. Las teorías de que fue un montaje interno no tienen respaldo en las investigaciones oficiales. El impacto económico fue inmediato: las bolsas estadounidenses no abrieron hasta el día 17 y sufrieron una fuerte caída.",
    "segun": [
     {
      "autor": "jorge-guerra",
@@ -12960,7 +12960,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "El 11 de septiembre de 2001 la red Al Qaeda secuestró cuatro aviones en EE. UU. y murieron casi 3.000 personas. La Comisión del 11S (2004) documentó los fallos de inteligencia previos. Las teorías de que fue un montaje interno no tienen respaldo en las investigaciones.",
+    "resumen": "Los atentados del 11 de septiembre de 2001 fueron cuatro secuestros de aviones comerciales en Estados Unidos, concebidos y ejecutados por la red Al Qaeda, que dirigía Osama bin Laden. La idea la había propuesto Jalid Sheij Mohamed en 1996. Los diecinueve secuestradores, quince de ellos saudíes, estrellaron dos aviones contra las Torres Gemelas de Nueva York, que se derrumbaron esa mañana, y uno contra el Pentágono; el cuarto cayó sin alcanzar su objetivo. Murieron 2.996 personas, entre ellas 343 bomberos. La investigación técnica atribuyó el colapso de las torres a los daños de los impactos y a los incendios, que debilitaron el acero. La comisión oficial documentó que hubo avisos dispersos de inteligencia que no se compartieron. Bin Laden acabó reconociendo la autoría. La respuesta incluyó la Ley Patriótica, la invasión de Afganistán, el campo de detención de Guantánamo y la llamada guerra contra el terrorismo. Las teorías de que fue un montaje interno no tienen respaldo en las investigaciones oficiales. El impacto económico fue inmediato: las bolsas estadounidenses no abrieron hasta el día 17 y sufrieron una fuerte caída.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Atentados del 11 de septiembre de 2001",
@@ -21474,7 +21474,7 @@ window.CRONO = {
     "desde": 1988,
     "fuente": "oficial"
    },
-   "resumen": "Gestora de inversiones fundada en 1988, la mayor del mundo por activos gestionados, que son de sus clientes; es accionista institucional de muchas grandes empresas.",
+   "resumen": "BlackRock es una gestora de inversiones estadounidense fundada en 1988 por Larry Fink junto a un grupo de socios, que comenzó en la renta fija y la gestión de riesgos para clientes institucionales con el apoyo del grupo Blackstone. Salió a bolsa en 1999 y en 2009 compró a Barclays su filial de inversiones, con los fondos cotizados iShares. Su sistema informático Aladdin, creado para uso propio, se convirtió en infraestructura de análisis de riesgos para terceros. Durante la crisis de 2007-2008 y en 2020, el Tesoro y la Reserva Federal le encargaron analizar y administrar activos. Invierte el dinero de sus clientes, y por el tamaño de sus fondos figura entre los mayores accionistas de muchas grandes empresas. En 2022 firmó un memorando con Ucrania para diseñar un marco de inversión para la reconstrucción y en 2024 lanzó un fondo cotizado de bitcoin. Su tamaño y posibles conflictos de interés son objeto de debate, ha sido criticada por sus inversiones en carbón y por su apoyo a Palantir y empresas militares, y los reguladores han alertado sobre el riesgo de un fallo de Aladdin.",
    "segun": [
     {
      "autor": "giuseppe-nocera",
@@ -21510,7 +21510,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "BlackRock se fundó en 1988 y es la mayor gestora de activos del mundo; con Vanguard y State Street es accionista institucional de muchas grandes empresas. En noviembre de 2022 su filial de asesoría firmó un memorando con el Ministerio de Economía de Ucrania para diseñar un marco de inversión para la reconstrucción, y en 2025 Bloomberg informó de que había paralizado la búsqueda de inversores para ese fondo. Los activos que gestiona (15,3 billones de dólares en 2026, según Wikipedia) son de sus clientes: compararlos con los activos de una empresa o con el PIB de un país no mide lo mismo, y esos múltiplos no se han comprobado.",
+    "resumen": "BlackRock es una gestora de inversiones estadounidense fundada en 1988 por Larry Fink junto a un grupo de socios, que comenzó en la renta fija y la gestión de riesgos para clientes institucionales con el apoyo del grupo Blackstone. Salió a bolsa en 1999 y en 2009 compró a Barclays su filial de inversiones, con los fondos cotizados iShares. Su sistema informático Aladdin, creado para uso propio, se convirtió en infraestructura de análisis de riesgos para terceros. Durante la crisis de 2007-2008 y en 2020, el Tesoro y la Reserva Federal le encargaron analizar y administrar activos. Invierte el dinero de sus clientes, y por el tamaño de sus fondos figura entre los mayores accionistas de muchas grandes empresas. En 2022 firmó un memorando con Ucrania para diseñar un marco de inversión para la reconstrucción y en 2024 lanzó un fondo cotizado de bitcoin. Su tamaño y posibles conflictos de interés son objeto de debate, ha sido criticada por sus inversiones en carbón y por su apoyo a Palantir y empresas militares, y los reguladores han alertado sobre el riesgo de un fallo de Aladdin. Los activos que gestiona (15,3 billones de dólares en 2026, según Wikipedia) son de sus clientes: compararlos con los activos de una empresa o con el PIB de un país no mide lo mismo, y esos múltiplos no se han comprobado.",
     "fuentes": [
      {
       "titulo": "Wikipedia: BlackRock",
@@ -21876,7 +21876,7 @@ window.CRONO = {
     "desde": 2019,
     "texto": "17 y 19-10-2019"
    },
-   "resumen": "Matrimonio de Jean-Christophe Napoléon con la condesa Olimpia von und zu Arco-Zinneberg: por lo civil el 17 de octubre de 2019 en Neuilly-sur-Seine y por la Iglesia el 19 en Les Invalides, en París.",
+   "resumen": "En octubre de 2019 se celebró la boda de Jean-Christophe Napoléon, pretendiente a la jefatura de la Casa Imperial de Francia, con la condesa Olympia von und zu Arco-Zinneberg. El matrimonio civil tuvo lugar el 17 de octubre en Neuilly-sur-Seine y el religioso dos días después en la catedral de San Luis de los Inválidos, en París, oficiado por el obispo de las Fuerzas Armadas francesas; la cena posterior se celebró en el castillo de Fontainebleau. Él nació en 1986 y es hijo de Charles Napoléon y de Béatrice de Borbón-Dos Sicilias. Ella nació en Múnich en 1988, hija del conde Riprand von Arco-Zinneberg, bisnieto del rey Luis III de Baviera, y de la archiduquesa María Beatriz de Austria-Este, y es bisnieta del último emperador de Austria, Carlos I. Entre los invitados hubo miembros de varias casas reales europeas. Fue la primera boda entre Habsburgo y Bonaparte desde que Napoleón I se casó con María Luisa de Austria en 1810. El matrimonio tiene dos hijos, nacidos en 2022 y 2026.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -21888,7 +21888,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Jean-Christophe y la condesa Olimpia von und zu Arco-Zinneberg (nacida en Múnich en 1988) se casaron por lo civil el 17-10-2019 en Neuilly-sur-Seine y por la Iglesia el 19-10-2019 en Les Invalides, en París. Es hija del conde Riprand von Arco-Zinneberg, bisnieto del rey Luis III de Baviera, y de la archiduquesa María Beatriz de Austria-Este, hija del archiduque Roberto y de Margarita de Saboya-Aosta. Fue la primera boda entre Habsburgo y Bonaparte en más de dos siglos. Una fuente la describe como sobrina lejana, no descendiente, de María Luisa; sin confirmar.",
+    "resumen": "En octubre de 2019 se celebró la boda de Jean-Christophe Napoléon, pretendiente a la jefatura de la Casa Imperial de Francia, con la condesa Olympia von und zu Arco-Zinneberg. El matrimonio civil tuvo lugar el 17 de octubre en Neuilly-sur-Seine y el religioso dos días después en la catedral de San Luis de los Inválidos, en París, oficiado por el obispo de las Fuerzas Armadas francesas; la cena posterior se celebró en el castillo de Fontainebleau. Él nació en 1986 y es hijo de Charles Napoléon y de Béatrice de Borbón-Dos Sicilias. Ella nació en Múnich en 1988, hija del conde Riprand von Arco-Zinneberg, bisnieto del rey Luis III de Baviera, y de la archiduquesa María Beatriz de Austria-Este, y es bisnieta del último emperador de Austria, Carlos I. Entre los invitados hubo miembros de varias casas reales europeas. Fue la primera boda entre Habsburgo y Bonaparte desde que Napoleón I se casó con María Luisa de Austria en 1810. El matrimonio tiene dos hijos, nacidos en 2022 y 2026. Una fuente la describe como sobrina lejana, no descendiente, de María Luisa; sin confirmar.",
     "fuentes": [
      {
       "titulo": "Wikipedia — Olympia, Princess Napoléon",
@@ -26925,7 +26925,7 @@ window.CRONO = {
    "carril": "politica-economia",
    "temas": [],
    "fecha": null,
-   "resumen": "Casa principesca alemana con varias ramas, entre ellas Hesse-Kassel y Hesse-Darmstadt; alquiló tropas a otros Estados, sobre todo a Gran Bretaña.",
+   "resumen": "La casa de Hesse es una dinastía principesca alemana, dividida en varias ramas, cuyo origen se remonta a 1241, cuando Sofía de Turingia se casó con Enrique II de Brabante. Las principales fueron Hesse-Kassel y Hesse-Darmstadt. En el siglo XVIII Hesse-Kassel, el estado más militarizado de Europa, fue el mayor proveedor de tropas alquiladas a otras potencias, sobre todo a Gran Bretaña, por ejemplo en la guerra de independencia de Estados Unidos. El banquero Mayer Amschel Rothschild, del gueto judío de Fráncfort, hizo carrera como agente de la corte desde 1769 y administró las finanzas de Guillermo IX de Hesse-Kassel. De una línea morganática de Hesse-Darmstadt salieron los Battenberg, que en 1917 adoptaron el nombre de Mountbatten, apellido que el príncipe Felipe tomó de su familia materna, aunque su línea paterna era la de Glücksburg. Prusia anexionó Hesse-Kassel en 1866 y en 1918 se abolió la monarquía en Hesse-Darmstadt; la línea masculina de esta se extinguió en 1968. Los soldados de Hesse llegaron a combatir en bandos opuestos de un mismo conflicto, como la guerra de Sucesión de Austria.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -26945,7 +26945,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Casa principesca alemana con varias ramas (Hesse-Kassel, Hesse-Darmstadt). Alquiló tropas a otros Estados, sobre todo a Gran Bretaña, por ejemplo en la guerra de independencia de EE. UU. Los Battenberg, rama morganática de Hesse-Darmstadt, adoptaron en 1917 el nombre Mountbatten. El príncipe Felipe, de la casa de Glücksburg por línea paterna, tomó en 1947 ese apellido de su familia materna; desde 1960 algunos descendientes de Isabel II usan Mountbatten-Windsor, pero la casa real sigue siendo Windsor, así que no es su línea masculina. Mayer Amschel Rothschild hizo carrera como agente de la corte (1769) y banquero de Guillermo IX de Hesse-Kassel, cuyas finanzas administró.",
+    "resumen": "La casa de Hesse es una dinastía principesca alemana, dividida en varias ramas, cuyo origen se remonta a 1241, cuando Sofía de Turingia se casó con Enrique II de Brabante. Las principales fueron Hesse-Kassel y Hesse-Darmstadt. En el siglo XVIII Hesse-Kassel, el estado más militarizado de Europa, fue el mayor proveedor de tropas alquiladas a otras potencias, sobre todo a Gran Bretaña, por ejemplo en la guerra de independencia de Estados Unidos. El banquero Mayer Amschel Rothschild, del gueto judío de Fráncfort, hizo carrera como agente de la corte desde 1769 y administró las finanzas de Guillermo IX de Hesse-Kassel. De una línea morganática de Hesse-Darmstadt salieron los Battenberg, que en 1917 adoptaron el nombre de Mountbatten, apellido que el príncipe Felipe tomó de su familia materna, aunque su línea paterna era la de Glücksburg. Prusia anexionó Hesse-Kassel en 1866 y en 1918 se abolió la monarquía en Hesse-Darmstadt; la línea masculina de esta se extinguió en 1968. Los soldados de Hesse llegaron a combatir en bandos opuestos de un mismo conflicto, como la guerra de Sucesión de Austria.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Mountbatten family (resultado de búsqueda)",
@@ -28429,7 +28429,7 @@ window.CRONO = {
    "carril": "politica-economia",
    "temas": [],
    "fecha": null,
-   "resumen": "Dinastía que reinó en Italia (1861–1946).",
+   "resumen": "La casa de Saboya es una antigua dinastía originaria del ducado de Saboya que en los siglos XIX y XX llegó a reinar en Italia y, entre 1871 y 1873, en España. En 1388 adquirió Niza, que le dio salida al mar, y en 1416 Amadeo VIII fue reconocido como primer duque. Gobernó el Reino de Cerdeña, que tuvo como protectorado a Mónaco entre 1815 y 1861; en 1848 Carlos Alberto concedió el Estatuto Albertino, base jurídica del futuro Reino de Italia. Víctor Manuel III reinó de 1900 a 1946, periodo marcado por el ascenso del fascismo, la conquista de Etiopía y la caída de Mussolini. La monarquía italiana terminó en 1946. Tras la muerte de Humberto II en 1983 la jefatura de la casa quedó disputada entre su hijo y la rama de Aosta. De esta última es Aimón de Saboya-Aosta, nacido en 1967, que ha trabajado en Rusia para la empresa Pirelli y desde 2019 es embajador de la Orden de Malta ante Moscú. A finales del siglo XVII Saboya se sumó a las guerras contra Luis XIV de Francia.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -28505,7 +28505,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Mónaco fue protectorado del Reino de Cerdeña, de los Saboya, entre 1815 y 1861; hoy es un principado soberano. El primer casino público fue el Ridotto de Venecia (1638). Los Saboya reinaron en Italia hasta 1946. Aimone de Saboya-Aosta fue nombrado director general de Pirelli en 2000 y en 2013 consejero delegado de Pirelli Tyre para Rusia y los países nórdicos; es embajador de la Orden de Malta ante Rusia y en 2020 presentó sus credenciales a Putin. No se ha encontrado respaldo para una medalla a Putin en 2003.",
+    "resumen": "La casa de Saboya es una antigua dinastía originaria del ducado de Saboya que en los siglos XIX y XX llegó a reinar en Italia y, entre 1871 y 1873, en España. En 1388 adquirió Niza, que le dio salida al mar, y en 1416 Amadeo VIII fue reconocido como primer duque. Gobernó el Reino de Cerdeña, que tuvo como protectorado a Mónaco entre 1815 y 1861; en 1848 Carlos Alberto concedió el Estatuto Albertino, base jurídica del futuro Reino de Italia. Víctor Manuel III reinó de 1900 a 1946, periodo marcado por el ascenso del fascismo, la conquista de Etiopía y la caída de Mussolini. La monarquía italiana terminó en 1946. Tras la muerte de Humberto II en 1983 la jefatura de la casa quedó disputada entre su hijo y la rama de Aosta. De esta última es Aimón de Saboya-Aosta, nacido en 1967, que ha trabajado en Rusia para la empresa Pirelli y desde 2019 es embajador de la Orden de Malta ante Moscú. A finales del siglo XVII Saboya se sumó a las guerras contra Luis XIV de Francia. No se ha encontrado respaldo para una medalla a Putin en 2003.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Casa de Saboya",
@@ -29839,7 +29839,7 @@ window.CRONO = {
     "religion"
    ],
    "fecha": null,
-   "resumen": "Los Massimo son una de las grandes familias nobles de Roma, príncipes de Arsoli y duques de Rignano, con palacio propio en la ciudad (el Palazzo Massimo alle Colonne).",
+   "resumen": "La familia Massimo es una de las grandes casas aristocráticas de Roma, miembro de la nobleza papal desde el siglo XVI y elevada al rango principesco en 1826. Sus miembros llevan los títulos de príncipes de Arsoli y duques de Rignano y tienen en la ciudad el Palazzo Massimo alle Colonne. Según una obra de 1556, descienden de la antigua gens Fabia romana; su historia mejor documentada arranca hacia el año 950, y la genealogía que sostiene la propia familia empieza con un comerciante de lana de 1347. Fueron grandes mecenas: protegieron a los impresores alemanes Pannartz y Sweynheim, que en su palacio imprimieron los primeros libros de Italia, y en el siglo XVII un cardenal de la familia fue mecenas de Velázquez y Poussin. Emparentaron con casas europeas como la de Sajonia y, más recientemente, con la de Saboya y los Borghese. Se les ha atribuido la pertenencia de dos papas santos a la familia, atribución que en general se considera legendaria. No hay constancia de que controlen organizaciones como el Vaticano o la Orden de Malta.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -29891,7 +29891,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Los Massimo son una de las grandes familias nobles de Roma, príncipes de Arsoli y duques de Rignano, con palacio propio en la ciudad (el Palazzo Massimo alle Colonne). Reclaman descender de la gens Fabia romana y han emparentado con la nobleza europea. A la familia se le atribuyen dos papas santos, Anastasio I y Pascual I, atribución que en general se considera legendaria. No hay constancia de que posean mafias, el Vaticano ni la Orden de Malta.",
+    "resumen": "La familia Massimo es una de las grandes casas aristocráticas de Roma, miembro de la nobleza papal desde el siglo XVI y elevada al rango principesco en 1826. Sus miembros llevan los títulos de príncipes de Arsoli y duques de Rignano y tienen en la ciudad el Palazzo Massimo alle Colonne. Según una obra de 1556, descienden de la antigua gens Fabia romana; su historia mejor documentada arranca hacia el año 950, y la genealogía que sostiene la propia familia empieza con un comerciante de lana de 1347. Fueron grandes mecenas: protegieron a los impresores alemanes Pannartz y Sweynheim, que en su palacio imprimieron los primeros libros de Italia, y en el siglo XVII un cardenal de la familia fue mecenas de Velázquez y Poussin. Emparentaron con casas europeas como la de Sajonia y, más recientemente, con la de Saboya y los Borghese. Se les ha atribuido la pertenencia de dos papas santos a la familia, atribución que en general se considera legendaria. No hay constancia de que controlen organizaciones como el Vaticano o la Orden de Malta. No hay constancia de que posean mafias, el Vaticano ni la Orden de Malta.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Massimo (familia)",
@@ -31786,7 +31786,7 @@ window.CRONO = {
     "desde": 1965,
     "texto": "1965 (fundación)"
    },
-   "resumen": "Organización fundada por Philip Berg que difunde la cábala en Los Ángeles y Nueva York, con famosos entre sus seguidores.",
+   "resumen": "El Centro Internacional de Cábala, o Kabbalah Centre, es una organización sin ánimo de lucro que difunde una presentación de la cábala desarrollada por Philip Berg y su esposa Karen. Se fundó en Estados Unidos en 1965, al principio como una editorial llamada Instituto Nacional para la Investigación de la Cábala, por Philip Berg y el rabino Levi Isaac Krakovsky. El centro de Los Ángeles se abrió en 1984 y, tras la muerte de Berg, su viuda y su hijo asumieron la dirección espiritual. Cuenta con más de cincuenta sedes en el mundo, entre ellas las de Los Ángeles, Nueva York, Londres y Toronto. Ofrece cursos sobre el Zóhar y enseñanzas cabalísticas, en línea y en grupos de estudio, y sostiene que no es una alternativa a las religiones, sino un complemento, presentándolas como ramas de una sabiduría universal. La cantante Madonna es su seguidora más conocida. La agencia tributaria estadounidense investigó al centro y a la fundación Raising Malawi sin que se presentaran cargos penales, y varias demandas civiles de antiguos seguidores por fraude y uso indebido de donativos acabaron en arbitraje o fueron desestimadas.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -31798,7 +31798,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "El Centro de la Cábala (Kabbalah Centre) lo fundó Philip Berg en 1965 y tiene sedes en Los Ángeles y Nueva York; difunde una versión popular de la cábala judía y ha tenido seguidores famosos como Madonna. Ha recibido críticas por su funcionamiento económico y por mezclar misticismo con autoayuda, pero no consta que sea una tapadera de la familia Massimo ni que el cine sea una forma de magia.",
+    "resumen": "El Centro Internacional de Cábala, o Kabbalah Centre, es una organización sin ánimo de lucro que difunde una presentación de la cábala desarrollada por Philip Berg y su esposa Karen. Se fundó en Estados Unidos en 1965, al principio como una editorial llamada Instituto Nacional para la Investigación de la Cábala, por Philip Berg y el rabino Levi Isaac Krakovsky. El centro de Los Ángeles se abrió en 1984 y, tras la muerte de Berg, su viuda y su hijo asumieron la dirección espiritual. Cuenta con más de cincuenta sedes en el mundo, entre ellas las de Los Ángeles, Nueva York, Londres y Toronto. Ofrece cursos sobre el Zóhar y enseñanzas cabalísticas, en línea y en grupos de estudio, y sostiene que no es una alternativa a las religiones, sino un complemento, presentándolas como ramas de una sabiduría universal. La cantante Madonna es su seguidora más conocida. La agencia tributaria estadounidense investigó al centro y a la fundación Raising Malawi sin que se presentaran cargos penales, y varias demandas civiles de antiguos seguidores por fraude y uso indebido de donativos acabaron en arbitraje o fueron desestimadas. Ha recibido críticas por su funcionamiento económico y por mezclar misticismo con autoayuda, pero no consta que sea una tapadera de la familia Massimo ni que el cine sea una forma de magia.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Kabbalah Centre",
@@ -32635,7 +32635,7 @@ window.CRONO = {
    "naturaleza": "teoria-alternativa",
    "temas": [],
    "fecha": null,
-   "resumen": "Las operaciones de la sanadora mexicana Doña Pachita, que cuenta el investigador Jacobo Grinberg y que la versión oficial considera trucos.",
+   "resumen": "Las «curaciones imposibles» de Doña Pachita son las operaciones que la sanadora mexicana Bárbara Guerrero, conocida como Pachita, realizaba con las manos y con las que, según se relata, curaba enfermedades e incluso practicaba injertos de órganos. El neurofisiólogo y psicólogo Jacobo Grinberg (1946-1994), formado en la UNAM y fundador del Instituto Nacional para el Estudio de la Conciencia, describió su trabajo con ella en el libro «Pachita», de la serie Los chamanes de México; su obra sobre chamanismo y telepatía fue criticada por la comunidad científica. Prácticas como esta se conocen como cirugía psíquica: el practicante crea la ilusión de operar con las manos desnudas mediante juegos de manos, sangre falsa y restos de animales, trucos que los magos experimentados reconocen. La Comisión Federal de Comercio de Estados Unidos la calificó en 1975 de engaño total y la Sociedad Americana del Cáncer no halló beneficio objetivo y desaconsejó acudir a ella, porque puede alejar al enfermo de un tratamiento médico real. La falta de dolor de los pacientes se ha atribuido a una especie de hipnosis.",
    "segun": [
     {
      "autor": "nacho-lopez-cabanas",
@@ -32648,7 +32648,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: las operaciones de la sanadora mexicana Doña Pachita, que cuenta el investigador Jacobo Grinberg y que la versión oficial considera trucos. La llamada «cirugía psíquica» se considera un fraude basado en trucos de manos; la Comisión Federal de Comercio de EE. UU. la calificó en 1975 de «engaño total» y la Sociedad Americana del Cáncer no halló beneficio objetivo y desaconseja acudir a ella, porque puede apartar de un tratamiento médico real. Pachita (Oaxaca, m. 1979) figura en informes de parapsicología como cirujana psíquica muy conocida en los años 60, sin verificación independiente de sus operaciones.",
+    "resumen": "Las «curaciones imposibles» de Doña Pachita son las operaciones que la sanadora mexicana Bárbara Guerrero, conocida como Pachita, realizaba con las manos y con las que, según se relata, curaba enfermedades e incluso practicaba injertos de órganos. El neurofisiólogo y psicólogo Jacobo Grinberg (1946-1994), formado en la UNAM y fundador del Instituto Nacional para el Estudio de la Conciencia, describió su trabajo con ella en el libro «Pachita», de la serie Los chamanes de México; su obra sobre chamanismo y telepatía fue criticada por la comunidad científica. Prácticas como esta se conocen como cirugía psíquica: el practicante crea la ilusión de operar con las manos desnudas mediante juegos de manos, sangre falsa y restos de animales, trucos que los magos experimentados reconocen. La Comisión Federal de Comercio de Estados Unidos la calificó en 1975 de engaño total y la Sociedad Americana del Cáncer no halló beneficio objetivo y desaconsejó acudir a ella, porque puede alejar al enfermo de un tratamiento médico real. La falta de dolor de los pacientes se ha atribuido a una especie de hipnosis. Pachita (Oaxaca, m. 1979) figura en informes de parapsicología como cirujana psíquica muy conocida en los años 60, sin verificación independiente de sus operaciones.",
     "fuentes": [
      {
       "titulo": "Psychic surgery (resumen enciclopédico, con FTC 1975 y ACS 1990)",
@@ -33488,7 +33488,7 @@ window.CRONO = {
     "fuente": "oficial",
     "texto": "1954 (primera conferencia)"
    },
-   "resumen": "Conferencia anual privada iniciada en 1954 en el hotel Bilderberg (Oosterbeek, Países Bajos), impulsada entre otros por el príncipe Bernardo de los Países Bajos.",
+   "resumen": "El Club Bilderberg es una conferencia privada anual que reúne a dirigentes de Europa y Norteamérica. Toma su nombre del hotel de Oosterbeek (Países Bajos) donde se celebró la primera reunión, en 1954. La idea partió del político polaco exiliado Józef Retinger, preocupado por el creciente antiamericanismo en Europa occidental, y contó con el impulso del príncipe Bernardo de los Países Bajos, que antes había pertenecido al partido nazi y a las SS. Tras el éxito del primer encuentro se decidió convocarlo cada año y crear un comité de dirección, con Retinger como secretario permanente; en 1960 le sucedió Ernst van der Beugel. Suelen asistir entre 120 y 150 personas de la política, la industria, las finanzas, la OTAN, la universidad y los medios, sin presencia de prensa. Según sus promotores, en las reuniones no se votan resoluciones ni se emiten declaraciones. En 1976 el escándalo de los sobornos de la empresa Lockheed afectó al príncipe, que en una entrevista publicada tras su muerte admitió haberlos aceptado. El hermetismo del foro ha recibido críticas por falta de transparencia y por el encuentro de altos cargos con grupos de presión empresariales.",
    "segun": [
     {
      "autor": "jorge-guerra",
@@ -33532,7 +33532,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Conferencia anual privada iniciada en 1954 en el hotel Bilderberg (Oosterbeek, Países Bajos), impulsada entre otros por el príncipe Bernardo de los Países Bajos. Reúne a políticos, empresarios y académicos de Europa y Norteamérica.",
+    "resumen": "El Club Bilderberg es una conferencia privada anual que reúne a dirigentes de Europa y Norteamérica. Toma su nombre del hotel de Oosterbeek (Países Bajos) donde se celebró la primera reunión, en 1954. La idea partió del político polaco exiliado Józef Retinger, preocupado por el creciente antiamericanismo en Europa occidental, y contó con el impulso del príncipe Bernardo de los Países Bajos, que antes había pertenecido al partido nazi y a las SS. Tras el éxito del primer encuentro se decidió convocarlo cada año y crear un comité de dirección, con Retinger como secretario permanente; en 1960 le sucedió Ernst van der Beugel. Suelen asistir entre 120 y 150 personas de la política, la industria, las finanzas, la OTAN, la universidad y los medios, sin presencia de prensa. Según sus promotores, en las reuniones no se votan resoluciones ni se emiten declaraciones. En 1976 el escándalo de los sobornos de la empresa Lockheed afectó al príncipe, que en una entrevista publicada tras su muerte admitió haberlos aceptado. El hermetismo del foro ha recibido críticas por falta de transparencia y por el encuentro de altos cargos con grupos de presión empresariales.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Club Bilderberg",
@@ -33689,7 +33689,7 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "fecha_autor": "década de 1970",
-   "resumen": "Club de donantes ricos creado para financiar el WWF.",
+   "resumen": "El Club de los 1001 es el nombre con que se conoce a los aportantes de The 1001: A Nature Trust, un fondo financiero creado en 1970 para sostener al World Wildlife Fund (WWF), fundado en 1961. La organización necesitaba dinero para su administración, porque las donaciones recibidas hasta 1968 quedaban muy por debajo de lo que se proponía gastar. El impulso fue del entonces presidente del WWF, el príncipe Bernardo de los Países Bajos, con ayuda del empresario sudafricano Anton Rupert, del grupo Rembrandt, del tabaco y los bienes de lujo. Con Charles de Haes, ejecutivo de la tabaquera Rothmans, se invitó a mil donantes mediante cartas personalizadas del príncipe. La pertenencia es confidencial y el WWF no da información sobre ella, aunque las listas de socios se imprimían cada año para los miembros y se conservan copias en algunos archivos. Bernardo estuvo después relacionado con la Operación Lock, una iniciativa clandestina contra el furtivismo que la inteligencia militar sudafricana llegó a infiltrar. La falta de listas públicas ha favorecido teorías conspirativas sobre el club.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -33701,7 +33701,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "El Club de los 1001 («The 1001: A Nature Trust») se creó en 1970 por iniciativa de Bernardo de Holanda y Anton Rupert: 1.001 donantes aportaban 10.000 dólares al WWF.",
+    "resumen": "El Club de los 1001 es el nombre con que se conoce a los aportantes de The 1001: A Nature Trust, un fondo financiero creado en 1970 para sostener al World Wildlife Fund (WWF), fundado en 1961. La organización necesitaba dinero para su administración, porque las donaciones recibidas hasta 1968 quedaban muy por debajo de lo que se proponía gastar. El impulso fue del entonces presidente del WWF, el príncipe Bernardo de los Países Bajos, con ayuda del empresario sudafricano Anton Rupert, del grupo Rembrandt, del tabaco y los bienes de lujo. Con Charles de Haes, ejecutivo de la tabaquera Rothmans, se invitó a mil donantes mediante cartas personalizadas del príncipe. La pertenencia es confidencial y el WWF no da información sobre ella, aunque las listas de socios se imprimían cada año para los miembros y se conservan copias en algunos archivos. Bernardo estuvo después relacionado con la Operación Lock, una iniciativa clandestina contra el furtivismo que la inteligencia militar sudafricana llegó a infiltrar. La falta de listas públicas ha favorecido teorías conspirativas sobre el club.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Anton Rupert",
@@ -37862,7 +37862,7 @@ window.CRONO = {
    "fecha": {
     "desde": 2024
    },
-   "resumen": "En mayo de 2024 un jurado de Manhattan declaró a Donald Trump culpable de 34 delitos graves de falsificación de registros comerciales; en enero de 2025 la condena quedó registrada sin pena de prisión ni libertad vigilada. Afrontó además procesos civiles, como el de fraude en la valoración de sus activos inmobiliarios.",
+   "resumen": "En mayo de 2024 un jurado de Manhattan declaró a Donald Trump culpable de 34 delitos graves de falsificación de registros comerciales, relacionados con el pago a la actriz Stormy Daniels, que sostiene haber tenido relaciones con él en 2006. La fiscalía del distrito, dirigida por Alvin Bragg, obtuvo la imputación en marzo de 2023, la primera acusación penal contra un presidente o expresidente de Estados Unidos, y fue el primero condenado por un delito grave. En enero de 2025 el juez impuso una pena de libertad incondicional, sin prisión ni libertad vigilada, y la defensa apeló. En paralelo afrontó un proceso civil de fraude por valoraciones inmobiliarias en Nueva York; antes, en 2016, había pactado el caso de Trump University. Además hubo causas penales federales sobre documentos clasificados y sobre el intento de revertir las elecciones de 2020, que acabaron archivadas, y la de Georgia, contra Trump y otros 18 acusados, terminó en noviembre de 2025 al retirar el fiscal los cargos. Cada cargo podía castigarse con hasta cuatro años de prisión, aunque el juez podía no imponerla.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -37874,7 +37874,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "En mayo de 2024 un jurado de Manhattan declaró a Donald Trump culpable de 34 delitos graves de falsificación de registros comerciales por el pago a la actriz Stormy Daniels. En enero de 2025 el juez Juan Merchan le impuso una «unconditional discharge»: la condena queda registrada pero sin pena de prisión ni libertad vigilada. En paralelo afrontó otros procesos civiles, como el de fraude en la valoración de sus activos inmobiliarios.",
+    "resumen": "En mayo de 2024 un jurado de Manhattan declaró a Donald Trump culpable de 34 delitos graves de falsificación de registros comerciales, relacionados con el pago a la actriz Stormy Daniels, que sostiene haber tenido relaciones con él en 2006. La fiscalía del distrito, dirigida por Alvin Bragg, obtuvo la imputación en marzo de 2023, la primera acusación penal contra un presidente o expresidente de Estados Unidos, y fue el primero condenado por un delito grave. En enero de 2025 el juez impuso una pena de libertad incondicional, sin prisión ni libertad vigilada, y la defensa apeló. En paralelo afrontó un proceso civil de fraude por valoraciones inmobiliarias en Nueva York; antes, en 2016, había pactado el caso de Trump University. Además hubo causas penales federales sobre documentos clasificados y sobre el intento de revertir las elecciones de 2020, que acabaron archivadas, y la de Georgia, contra Trump y otros 18 acusados, terminó en noviembre de 2025 al retirar el fiscal los cargos. Cada cargo podía castigarse con hasta cuatro años de prisión, aunque el juez podía no imponerla.",
     "fuentes": [
      {
       "titulo": "Prosecution of Donald Trump in New York",
@@ -40071,7 +40071,7 @@ window.CRONO = {
    "fecha": {
     "desde": 1963
    },
-   "resumen": "Organización empresarial fundada en 1963 por David Rockefeller, a petición del presidente Kennedy, con el nombre de Business Group for Latin America, para contrarrestar la influencia de Fidel Castro en la región; reúne a ejecutivos y gobernantes en conferencias.",
+   "resumen": "El Council of the Americas, o Consejo de las Américas, es una organización empresarial estadounidense cuyo objetivo declarado es promover el libre comercio, la democracia y los mercados abiertos en el continente, desde Canadá hasta Sudamérica. Surgió tras la revolución cubana: la administración de John F. Kennedy impulsó la creación de un grupo empresarial para que las empresas combatieran la influencia de Fidel Castro en América Latina. David Rockefeller lo fundó en 1963, a petición del presidente, con el nombre de Business Group for Latin America. En 1965, con casi treinta empresas, se reorganizó como Council for Latin America, nombre que después pasó a ser el actual. El Gobierno de Kennedy concedió garantías de inversión a las empresas participantes, y con el tiempo el consejo llegó a reunir a más de doscientas grandes compañías, que concentran la mayor parte de la inversión privada estadounidense en la región. Sus miembros se comprometen con el desarrollo económico y social, el imperio de la ley y la democracia. Organiza encuentros con inversores y políticos, como el que acogió en 2017 a Jair Bolsonaro antes de su candidatura presidencial.",
    "segun": [
     {
      "autor": "giuseppe-nocera",
@@ -40083,7 +40083,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "El Council of the Americas lo fundó en 1963 David Rockefeller como Business Group for Latin America, a petición del presidente Kennedy, para que las empresas contrarrestaran la influencia de Fidel Castro en la región; reúne a ejecutivos y gobernantes en conferencias. Que sea un instrumento de control global es tesis de Nocera.",
+    "resumen": "El Council of the Americas, o Consejo de las Américas, es una organización empresarial estadounidense cuyo objetivo declarado es promover el libre comercio, la democracia y los mercados abiertos en el continente, desde Canadá hasta Sudamérica. Surgió tras la revolución cubana: la administración de John F. Kennedy impulsó la creación de un grupo empresarial para que las empresas combatieran la influencia de Fidel Castro en América Latina. David Rockefeller lo fundó en 1963, a petición del presidente, con el nombre de Business Group for Latin America. En 1965, con casi treinta empresas, se reorganizó como Council for Latin America, nombre que después pasó a ser el actual. El Gobierno de Kennedy concedió garantías de inversión a las empresas participantes, y con el tiempo el consejo llegó a reunir a más de doscientas grandes compañías, que concentran la mayor parte de la inversión privada estadounidense en la región. Sus miembros se comprometen con el desarrollo económico y social, el imperio de la ley y la democracia. Organiza encuentros con inversores y políticos, como el que acogió en 2017 a Jair Bolsonaro antes de su candidatura presidencial. Que sea un instrumento de control global es tesis de Nocera.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Americas Society / Council of the Americas",
@@ -42599,7 +42599,7 @@ window.CRONO = {
     "politica-economia"
    ],
    "fecha": null,
-   "resumen": "La Santa Sede es el gobierno de la Iglesia católica; el Estado de la Ciudad del Vaticano nació con los Pactos de Letrán, firmados el 11 de febrero de 1929 por el cardenal Gasparri y Mussolini, jefe del Gobierno del rey Víctor Manuel III.",
+   "resumen": "La llamada «Corporación Vaticano» alude a la idea de que la Iglesia funciona como una empresa dueña del mundo. Lo documentado es distinto. La Santa Sede es el gobierno de la Iglesia católica, que mantiene las relaciones diplomáticas, y el Estado de la Ciudad del Vaticano es su soporte territorial, de unas 44 hectáreas. El papa es su jefe y concentra los poderes. Los Estados Pontificios, el poder temporal de los papas, comenzaron en 756 y se perdieron entre 1860 y 1870 ante el Reino de Italia. El Estado actual nació de los Pactos de Letrán, firmados el 11 de febrero de 1929 por el cardenal Gasparri, en nombre de Pío XI, y por Mussolini, en nombre del rey Víctor Manuel III, con una compensación económica por los territorios perdidos; el concordato se revisó en 1984. Se financia sobre todo con aportaciones de fieles, donaciones, museos e inmuebles, y sus finanzas sufrieron escándalos como la quiebra del Banco Ambrosiano. En 2023 el Vaticano repudió la «doctrina del descubrimiento». No hay respaldo para que sea dueño del planeta.",
    "segun": [
     {
      "autor": "jorge-guerra",
@@ -42699,7 +42699,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "La Santa Sede es el gobierno de la Iglesia católica; el Estado de la Ciudad del Vaticano nació con los Pactos de Letrán, firmados el 11 de febrero de 1929 por el cardenal Gasparri y Mussolini, jefe del Gobierno del rey Víctor Manuel III. Bulas del siglo XV como Inter caetera (1493) respaldaron el reparto colonial de tierras, pero hoy no tienen valor jurídico y en 2023 el Vaticano rechazó la llamada «doctrina del descubrimiento» y dijo que esas bulas nunca fueron expresión de la fe católica. La Iglesia tiene unos 407.000 sacerdotes. Que el Vaticano sea dueño del planeta no tiene respaldo en las fuentes de referencia. Muchos sacerdotes han sido condenados por abusos en tribunales civiles de varios países. La infalibilidad papal se definió en 1870 y se limita a la doctrina de fe y costumbres. El cargo honorífico de príncipe asistente al solio fue de los Colonna y los Orsini; Pío XII se lo retiró a Filippo Orsini en 1958 y Alessandro Torlonia entró en él en 1962. La reforma de 1968 le quitó el carácter hereditario; según Wikipedia, Aspreno Colonna y Torlonia lo conservaron personalmente hasta su muerte (1987 y 2017) y hoy está en desuso. La Bula de Oro de 1356 regula la elección del emperador germánico, no Inglaterra; Juan sin Tierra hizo de Inglaterra un feudo del papado en 1213.",
+    "resumen": "La llamada «Corporación Vaticano» alude a la idea de que la Iglesia funciona como una empresa dueña del mundo. Lo documentado es distinto. La Santa Sede es el gobierno de la Iglesia católica, que mantiene las relaciones diplomáticas, y el Estado de la Ciudad del Vaticano es su soporte territorial, de unas 44 hectáreas. El papa es su jefe y concentra los poderes. Los Estados Pontificios, el poder temporal de los papas, comenzaron en 756 y se perdieron entre 1860 y 1870 ante el Reino de Italia. El Estado actual nació de los Pactos de Letrán, firmados el 11 de febrero de 1929 por el cardenal Gasparri, en nombre de Pío XI, y por Mussolini, en nombre del rey Víctor Manuel III, con una compensación económica por los territorios perdidos; el concordato se revisó en 1984. Se financia sobre todo con aportaciones de fieles, donaciones, museos e inmuebles, y sus finanzas sufrieron escándalos como la quiebra del Banco Ambrosiano. En 2023 el Vaticano repudió la «doctrina del descubrimiento». No hay respaldo para que sea dueño del planeta. Que el Vaticano sea dueño del planeta no tiene respaldo en las fuentes de referencia.",
     "fuentes": [
      {
       "titulo": "ACI Prensa: el Vaticano celebra 91 años de los Pactos Lateranenses",
@@ -43458,7 +43458,7 @@ window.CRONO = {
    "carril": "politica-economia",
    "temas": [],
    "fecha": null,
-   "resumen": "El Banco de Inglaterra explicó en 2014 que la mayor parte del dinero lo crean los bancos comerciales al conceder préstamos: el préstamo genera a la vez un depósito, un apunte en la cuenta.",
+   "resumen": "La afirmación de que los bancos crean dinero al prestar describe cómo funciona en buena parte el sistema monetario actual. En un artículo de su boletín del 14 de marzo de 2014, el Banco de Inglaterra explicó que la mayor parte del dinero de la economía moderna lo crean los bancos comerciales cuando conceden préstamos. En la banca de reserva fraccionaria, las entidades que reciben depósitos mantienen solo una parte como reserva, en efectivo o en el banco central, y prestan el resto, con lo que aumenta la masa monetaria. También crean dinero los bancos centrales, que emiten reservas y compran activos; su punto de encuentro internacional es el Banco de Pagos Internacionales, fundado en 1930. Esta capacidad no es ilimitada: la restringen la regulación, la política monetaria y la demanda de crédito. En 2025 circuló en redes la noticia de que un juez español habría reconocido que el dinero de las hipotecas no existía antes de firmarse el contrato, caso que un verificador mantenía sin comprobar. El Banco de Pagos Internacionales se creó además para supervisar el pago de las reparaciones de la Primera Guerra Mundial.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -43470,7 +43470,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "El Banco de Inglaterra explicó en 2014 que la mayor parte del dinero lo crean los bancos comerciales al conceder préstamos: el préstamo genera a la vez un depósito, un apunte en la cuenta. Esa creación está limitada por la regulación, la política monetaria y la demanda de crédito. Sobre el caso de Granada no se ha encontrado la resolución; se parece a una historia que circula en redes desde noviembre de 2025 (un abogado que, tras unas 300 demandas, habría logrado una sentencia que reconocería que el dinero prestado no existe antes de firmar), que Maldita.es tiene abierta y sin verificar.",
+    "resumen": "La afirmación de que los bancos crean dinero al prestar describe cómo funciona en buena parte el sistema monetario actual. En un artículo de su boletín del 14 de marzo de 2014, el Banco de Inglaterra explicó que la mayor parte del dinero de la economía moderna lo crean los bancos comerciales cuando conceden préstamos. En la banca de reserva fraccionaria, las entidades que reciben depósitos mantienen solo una parte como reserva, en efectivo o en el banco central, y prestan el resto, con lo que aumenta la masa monetaria. También crean dinero los bancos centrales, que emiten reservas y compran activos; su punto de encuentro internacional es el Banco de Pagos Internacionales, fundado en 1930. Esta capacidad no es ilimitada: la restringen la regulación, la política monetaria y la demanda de crédito. En 2025 circuló en redes la noticia de que un juez español habría reconocido que el dinero de las hipotecas no existía antes de firmarse el contrato, caso que un verificador mantenía sin comprobar. El Banco de Pagos Internacionales se creó además para supervisar el pago de las reparaciones de la Primera Guerra Mundial. Sobre el caso de Granada no se ha encontrado la resolución; se parece a una historia que circula en redes desde noviembre de 2025 (un abogado que, tras unas 300 demandas, habría logrado una sentencia que reconocería que el dinero prestado no existe antes de firmar), que Maldita.es tiene abierta y sin verificar.",
     "fuentes": [
      {
       "titulo": "Bank of England: Money creation in the modern economy (2014)",
@@ -43936,7 +43936,7 @@ window.CRONO = {
     "texto": "2007–2009",
     "fuente": "oficial"
    },
-   "resumen": "La crisis financiera de 2007-2008 empezó con el estallido de la burbuja inmobiliaria de Estados Unidos y las hipotecas de alto riesgo, y se agravó con la quiebra de Lehman Brothers en septiembre de 2008. Provocó la Gran Recesión y después la crisis de la deuda europea.",
+   "resumen": "La crisis financiera de 2007-2008 fue la gran crisis que estalló en Estados Unidos con el hundimiento de la burbuja inmobiliaria y las hipotecas de alto riesgo, y que dio paso a una profunda recesión. Antes, la Reserva Federal había bajado los tipos hasta el 1 % y los precios de la vivienda se habían disparado, en un marco en el que se había permitido mezclar banca comercial y de inversión. En 2007 cayeron prestamistas y fondos expuestos a esas hipotecas, y en marzo de 2008 el banco Bear Stearns se quedó sin liquidez y fue vendido a JPMorgan Chase. En septiembre quebró Lehman Brothers. Gobiernos y bancos centrales respondieron con enormes inyecciones de liquidez y rescates; solo Estados Unidos habilitó 700.000 millones de dólares. El paro estadounidense llegó al 11 % en 2009 y los grandes bancos perdieron más de un billón de dólares. Después se aprobaron reformas como la ley Dodd-Frank y las normas de Basilea III. La rendición de cuentas fue escasa y China salió reforzada. El producto interior bruto real de Estados Unidos cayó un 8,4 % en el cuarto trimestre de 2008.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -43965,7 +43965,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "La crisis financiera de 2007-2008 empezó con el estallido de la burbuja inmobiliaria de Estados Unidos y las hipotecas de alto riesgo, y se agravó con la quiebra de Lehman Brothers en septiembre de 2008. Provocó la Gran Recesión y después la crisis de la deuda europea. En 2009 el jefe de la ONU contra la droga, Antonio Maria Costa, dijo que dinero del narcotráfico había dado liquidez a algunos bancos, sin nombrarlos.",
+    "resumen": "La crisis financiera de 2007-2008 fue la gran crisis que estalló en Estados Unidos con el hundimiento de la burbuja inmobiliaria y las hipotecas de alto riesgo, y que dio paso a una profunda recesión. Antes, la Reserva Federal había bajado los tipos hasta el 1 % y los precios de la vivienda se habían disparado, en un marco en el que se había permitido mezclar banca comercial y de inversión. En 2007 cayeron prestamistas y fondos expuestos a esas hipotecas, y en marzo de 2008 el banco Bear Stearns se quedó sin liquidez y fue vendido a JPMorgan Chase. En septiembre quebró Lehman Brothers. Gobiernos y bancos centrales respondieron con enormes inyecciones de liquidez y rescates; solo Estados Unidos habilitó 700.000 millones de dólares. El paro estadounidense llegó al 11 % en 2009 y los grandes bancos perdieron más de un billón de dólares. Después se aprobaron reformas como la ley Dodd-Frank y las normas de Basilea III. La rendición de cuentas fue escasa y China salió reforzada. El producto interior bruto real de Estados Unidos cayó un 8,4 % en el cuarto trimestre de 2008. En 2009 el jefe de la ONU contra la droga, Antonio Maria Costa, dijo que dinero del narcotráfico había dado liquidez a algunos bancos, sin nombrarlos.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Crisis financiera de 2008",
@@ -44757,7 +44757,7 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "fecha_autor": "1970",
-   "resumen": "Los cuadernos privados de Pasteur, guardados por su familia, pasaron a la Biblioteca Nacional de Francia.",
+   "resumen": "Los cuadernos de laboratorio de Louis Pasteur (1822-1895) son las anotaciones privadas del químico y microbiólogo francés, considerado uno de los fundadores de la bacteriología moderna por sus trabajos sobre la fermentación, la pasteurización y las vacunas contra el carbunco y la rabia. En 1878 pidió a su familia que no los enseñara nunca a nadie. Tras su muerte siguieron en manos de sus herederos hasta que en 1964 su nieto Louis Pasteur Vallery-Radot donó los archivos a la Biblioteca Nacional de Francia: 191 volúmenes y 152 cuadernos. Permiten comparar lo que Pasteur anotaba con lo que publicaba. En 1995, centenario de su muerte, el historiador estadounidense Gerald L. Geison publicó La ciencia privada de Louis Pasteur, donde mostraba discrepancias; por ejemplo, Pasteur escribió que había probado la vacuna antirrábica en cincuenta perros antes de usarla en personas, y según los cuadernos fueron once. El libro provocó una gran polémica: unos elogiaron que abriera el secreto del laboratorio y otros lo tomaron como un ataque a la ciencia. En las fuentes consultadas no aparece ninguna nota que dé la razón a su rival Béchamp.",
    "segun": [
     {
      "autor": "artur-sala",
@@ -44789,7 +44789,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: los cuadernos de laboratorio privados de Pasteur, que su familia guardó y donó a la Biblioteca Nacional de Francia, y que permiten comparar lo que anotaba con lo que publicaba. Louis Pasteur Vallery-Radot, nieto de Pasteur, donó sus archivos (191 volúmenes, 152 cuadernos) a la Biblioteca Nacional de Francia en 1964. Geison los estudió y en 1995 mostró diferencias entre lo que Pasteur publicaba y lo que anotaba (vacunas del carbunco y de la rabia). Las fuentes consultadas no recogen ninguna nota de Pasteur que dé la razón a Béchamp; el propio autor dice no haber visto la prueba. Época y lugar: Francia, donde la familia de Pasteur donó los cuadernos en 1964, en la Guerra Fría.",
+    "resumen": "Los cuadernos de laboratorio de Louis Pasteur (1822-1895) son las anotaciones privadas del químico y microbiólogo francés, considerado uno de los fundadores de la bacteriología moderna por sus trabajos sobre la fermentación, la pasteurización y las vacunas contra el carbunco y la rabia. En 1878 pidió a su familia que no los enseñara nunca a nadie. Tras su muerte siguieron en manos de sus herederos hasta que en 1964 su nieto Louis Pasteur Vallery-Radot donó los archivos a la Biblioteca Nacional de Francia: 191 volúmenes y 152 cuadernos. Permiten comparar lo que Pasteur anotaba con lo que publicaba. En 1995, centenario de su muerte, el historiador estadounidense Gerald L. Geison publicó La ciencia privada de Louis Pasteur, donde mostraba discrepancias; por ejemplo, Pasteur escribió que había probado la vacuna antirrábica en cincuenta perros antes de usarla en personas, y según los cuadernos fueron once. El libro provocó una gran polémica: unos elogiaron que abriera el secreto del laboratorio y otros lo tomaron como un ataque a la ciencia. En las fuentes consultadas no aparece ninguna nota que dé la razón a su rival Béchamp. Las fuentes consultadas no recogen ninguna nota de Pasteur que dé la razón a Béchamp; el propio autor dice no haber visto la prueba.",
     "fuentes": [
      {
       "titulo": "BnF: Bibliografía del bicentenario de Pasteur (2022)",
@@ -48676,7 +48676,7 @@ window.CRONO = {
    "carril": "politica-economia",
    "temas": [],
    "fecha": null,
-   "resumen": "Clasificación que reparte el poder en dieciséis fuentes (salud, energía, tecnología y aprendizaje), entre las que no está el dinero. Es una propuesta propia que no se ha localizado en la bibliografía académica consultada.",
+   "resumen": "El esquema de las dieciséis fuentes de poder es una clasificación propuesta por un autor sobre los orígenes del poder en la sociedad, y no figura entre las tipologías académicas más citadas. En ciencia política, el poder es la capacidad de dirigir las acciones y la conducta de otros. Suele ejercerse mediante cargos de gobierno con autoridad sobre los Estados, pero no se limita a la fuerza: puede actuar también por medios difusos, como las instituciones. La autoridad designa el poder percibido como legítimo, y los estudiosos distinguen entre poder blando y poder duro. El concepto ha sido muy debatido: Robert Dahl lo entendía como una relación entre personas en la que una puede mandar sobre otra, y Hannah Arendt lo separó de la mera capacidad de usar la violencia. La clasificación más conocida es la de John French y Bertram Raven, que en 1959 distinguieron cinco bases del poder social: coercitiva, de recompensa, legítima, referente y experta; en 1965 Raven añadió una sexta, la informativa. Se usa para analizar cómo se logra cambiar la conducta de otros.",
    "segun": [
     {
      "autor": "giuseppe-nocera",
@@ -48688,7 +48688,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "El esquema de dieciséis fuentes de poder es una clasificación propia de Nocera: no se ha localizado en la bibliografía académica consultada. Las tipologías del poder más citadas son la de Dahl (1957), que lo define como una relación entre actores, y la de French y Raven (1959), con cinco bases: coercitiva, de recompensa, legítima, referente y experta.",
+    "resumen": "El esquema de las dieciséis fuentes de poder es una clasificación propuesta por un autor sobre los orígenes del poder en la sociedad, y no figura entre las tipologías académicas más citadas. En ciencia política, el poder es la capacidad de dirigir las acciones y la conducta de otros. Suele ejercerse mediante cargos de gobierno con autoridad sobre los Estados, pero no se limita a la fuerza: puede actuar también por medios difusos, como las instituciones. La autoridad designa el poder percibido como legítimo, y los estudiosos distinguen entre poder blando y poder duro. El concepto ha sido muy debatido: Robert Dahl lo entendía como una relación entre personas en la que una puede mandar sobre otra, y Hannah Arendt lo separó de la mera capacidad de usar la violencia. La clasificación más conocida es la de John French y Bertram Raven, que en 1959 distinguieron cinco bases del poder social: coercitiva, de recompensa, legítima, referente y experta; en 1965 Raven añadió una sexta, la informativa. Se usa para analizar cómo se logra cambiar la conducta de otros. El esquema de dieciséis fuentes de poder es una clasificación propia de Nocera: no se ha localizado en la bibliografía académica consultada.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Power (political science)",
@@ -49403,7 +49403,7 @@ window.CRONO = {
    "carril": "politica-economia",
    "temas": [],
    "fecha": null,
-   "resumen": "Monedas digitales de bancos centrales.",
+   "resumen": "El dinero digital de banco central es una forma electrónica de la moneda oficial que varios países estudian o prueban, y alimenta el debate sobre un posible fin del efectivo. China empezó a investigarlo en 2014 y en abril de 2020 inició pruebas de su yuan digital en cuatro ciudades, ampliadas después; es moneda de curso legal, con el mismo valor que billetes y monedas, y su banco central declaró que quería sustituir parcialmente el efectivo y combatir el blanqueo y otros delitos. El Banco Central Europeo publicó en 2020 su primer informe sobre un euro digital, pensado como complemento del efectivo, y en 2023 la Comisión Europea propuso darle curso legal, a expensas de la decisión de los Estados y del Parlamento, con una posible implantación desde 2028. El proyecto tiene resistencias en el sector bancario y dudas sobre su seguridad y privacidad. En el mismo contexto se discute el rescate interno o «bail-in», por el que acreedores y depositantes de un banco en dificultades asumen parte de las pérdidas en lugar de los contribuyentes.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -49431,7 +49431,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "China prueba el yuan digital desde 2020 y el BCE prepara un euro digital, que según sus propuestas convivirá con el efectivo. En la UE, el rescate interno (bail-in, 2014) permite usar depósitos de más de 100.000 € para recapitalizar un banco.",
+    "resumen": "El dinero digital de banco central es una forma electrónica de la moneda oficial que varios países estudian o prueban, y alimenta el debate sobre un posible fin del efectivo. China empezó a investigarlo en 2014 y en abril de 2020 inició pruebas de su yuan digital en cuatro ciudades, ampliadas después; es moneda de curso legal, con el mismo valor que billetes y monedas, y su banco central declaró que quería sustituir parcialmente el efectivo y combatir el blanqueo y otros delitos. El Banco Central Europeo publicó en 2020 su primer informe sobre un euro digital, pensado como complemento del efectivo, y en 2023 la Comisión Europea propuso darle curso legal, a expensas de la decisión de los Estados y del Parlamento, con una posible implantación desde 2028. El proyecto tiene resistencias en el sector bancario y dudas sobre su seguridad y privacidad. En el mismo contexto se discute el rescate interno o «bail-in», por el que acreedores y depositantes de un banco en dificultades asumen parte de las pérdidas en lugar de los contribuyentes.",
     "fuentes": [
      {
       "titulo": "BCE: Euro digital",
@@ -49846,7 +49846,7 @@ window.CRONO = {
     "texto": "17-1-1961"
    },
    "fecha_autor": "1955",
-   "resumen": "El 17-1-1961 Dwight D. Eisenhower pronunció por televisión su último discurso público como presidente de Estados Unidos, conocido sobre todo por advertir contra la influencia del «complejo militar-industrial».",
+   "resumen": "El discurso de despedida de Dwight D. Eisenhower fue su último mensaje público como presidente de Estados Unidos, emitido por televisión el 17 de enero de 1961, diecisiete días antes de la toma de posesión de Kennedy. Eisenhower había gobernado dos mandatos completos, desde 1953, en un periodo de expansión económica mientras se profundizaba la Guerra Fría, y preparó el texto desde 1959 con su hermano Milton y sus redactores, entre ellos Malcolm Moos, a lo largo de al menos veintiún borradores. Se recuerda sobre todo por advertir contra la influencia del «complejo militar-industrial»: señaló que el país había tenido que crear una industria armamentística permanente de grandes proporciones, que en el sector de la defensa trabajaban tres millones y medio de personas y que el gasto anual en seguridad militar superaba los ingresos netos de todas las corporaciones estadounidenses. El discurso fue más amplio que esa advertencia. La expresión ganó aceptación durante la guerra de Vietnam y comentaristas posteriores han opinado que varios de los temores que planteó se cumplieron.",
    "segun": [
     {
      "autor": "guillermo-masarellano",
@@ -49858,7 +49858,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "El 17-1-1961 Dwight D. Eisenhower, 34.º presidente de Estados Unidos, pronunció su último discurso público como presidente en una emisión de televisión. Es conocido sobre todo por advertir contra la influencia del «complejo militar-industrial», pero también habló del gasto masivo y del déficit, y de la posible dominación de la ciencia por la financiación federal y de la política pública por una «élite científico-tecnológica». No fue en 1955.",
+    "resumen": "El discurso de despedida de Dwight D. Eisenhower fue su último mensaje público como presidente de Estados Unidos, emitido por televisión el 17 de enero de 1961, diecisiete días antes de la toma de posesión de Kennedy. Eisenhower había gobernado dos mandatos completos, desde 1953, en un periodo de expansión económica mientras se profundizaba la Guerra Fría, y preparó el texto desde 1959 con su hermano Milton y sus redactores, entre ellos Malcolm Moos, a lo largo de al menos veintiún borradores. Se recuerda sobre todo por advertir contra la influencia del «complejo militar-industrial»: señaló que el país había tenido que crear una industria armamentística permanente de grandes proporciones, que en el sector de la defensa trabajaban tres millones y medio de personas y que el gasto anual en seguridad militar superaba los ingresos netos de todas las corporaciones estadounidenses. El discurso fue más amplio que esa advertencia. La expresión ganó aceptación durante la guerra de Vietnam y comentaristas posteriores han opinado que varios de los temores que planteó se cumplieron. No fue en 1955.",
     "fuentes": [
      {
       "titulo": "Britannica: military-industrial complex",
@@ -51284,7 +51284,7 @@ window.CRONO = {
     "desde": 1952,
     "fuente": "oficial"
    },
-   "resumen": "Sistema de clasificación de los trastornos mentales editado por la Asociación Estadounidense de Psiquiatría; la ficha trata de su primer manual.",
+   "resumen": "El Manual diagnóstico y estadístico de los trastornos mentales (DSM) es la clasificación que edita la Asociación Estadounidense de Psiquiatría para definir los trastornos mentales y sus criterios diagnósticos. Su origen está en la necesidad de hacer estadísticas en censos y hospitales: en 1917 se publicó una guía para asilos con 22 diagnósticos y en 1945 el Ejército elaboró la suya. La primera edición, aprobada en 1951 y publicada en 1952, recogía 106 trastornos e incluía la homosexualidad, que salió del manual en 1973-1974 tras protestas y una votación. El DSM-III (1980), dirigido por Robert Spitzer, introdujo criterios definidos en 265 categorías y se difundió por todo el mundo. Lo usan clínicos, reguladores de fármacos, aseguradoras, farmacéuticas y tribunales. Se ha informado de que cerca de la mitad de quienes definieron los trastornos del DSM-IV y alrededor del 69 % de los psiquiatras del DSM-5 tuvieron relaciones económicas con la industria farmacéutica. La última edición revisada, DSM-5-TR, es de 2022. Se discuten la fiabilidad y validez de muchos diagnósticos, las fronteras entre enfermedad y normalidad, el sesgo cultural y la medicalización del sufrimiento.",
    "segun": [
     {
      "autor": "nacho-lopez-cabanas",
@@ -51296,7 +51296,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: el Manual diagnóstico y estadístico de los trastornos mentales (DSM) lo edita la Asociación Estadounidense de Psiquiatría (APA). Es un sistema de clasificación de los trastornos mentales que da descripciones de las categorías diagnósticas para que clínicos e investigadores de las ciencias de la salud puedan diagnosticar, estudiar e intercambiar información sobre ellos. El DSM es el manual de la Asociación Estadounidense de Psiquiatría (desde 1952) que define los trastornos mentales y sus criterios diagnósticos. Estudios han documentado vínculos económicos de sus panelistas con la industria farmacéutica: en el DSM-IV, todos los miembros de dos paneles (psicóticos y del estado de ánimo); en el DSM-5-TR, cerca del 60 % de 92 médicos recibió pagos de la industria. Ninguna de las fuentes consultadas dice que el manual indique qué fármacos usar. Época y lugar: Estados Unidos, en la Guerra Fría (1945-1991).",
+    "resumen": "El Manual diagnóstico y estadístico de los trastornos mentales (DSM) es la clasificación que edita la Asociación Estadounidense de Psiquiatría para definir los trastornos mentales y sus criterios diagnósticos. Su origen está en la necesidad de hacer estadísticas en censos y hospitales: en 1917 se publicó una guía para asilos con 22 diagnósticos y en 1945 el Ejército elaboró la suya. La primera edición, aprobada en 1951 y publicada en 1952, recogía 106 trastornos e incluía la homosexualidad, que salió del manual en 1973-1974 tras protestas y una votación. El DSM-III (1980), dirigido por Robert Spitzer, introdujo criterios definidos en 265 categorías y se difundió por todo el mundo. Lo usan clínicos, reguladores de fármacos, aseguradoras, farmacéuticas y tribunales. Se ha informado de que cerca de la mitad de quienes definieron los trastornos del DSM-IV y alrededor del 69 % de los psiquiatras del DSM-5 tuvieron relaciones económicas con la industria farmacéutica. La última edición revisada, DSM-5-TR, es de 2022. Se discuten la fiabilidad y validez de muchos diagnósticos, las fronteras entre enfermedad y normalidad, el sesgo cultural y la medicalización del sufrimiento. Ninguna de las fuentes consultadas dice que el manual indique qué fármacos usar.",
     "fuentes": [
      {
       "titulo": "Cosgrove et al. (2006): Financial ties between DSM-IV panel members and the pharmaceutical industry",
@@ -54690,7 +54690,7 @@ window.CRONO = {
     "hasta": 2016,
     "fuente": "oficial"
    },
-   "resumen": "El brote de ébola de 2014–2016 en África occidental; la ficha recoge la tesis de un autor sobre su origen y la compara con lo documentado. La epidemia de 2014–2016 en Guinea, Liberia y Sierra Leona fue la mayor de la historia: unos 28.600 casos y 11.300 muertes según la OMS.",
+   "resumen": "La epidemia de ébola de 2014-2016 en África occidental fue el mayor brote de esta enfermedad conocido y el primero que alcanzó proporciones epidémicas. Se cree que el primer caso fue un niño de Méliandou (Guinea), fallecido en diciembre de 2013, y la enfermedad se extendió sobre todo por Guinea, Liberia y Sierra Leona, con brotes menores en Nigeria y Malí. Según la Organización Mundial de la Salud (OMS), hubo unos 28.600 casos y 11.300 muertes. La pobreza extrema, los sistemas sanitarios disfuncionales, la desconfianza hacia los gobiernos tras años de guerra y la demora de meses en responder dificultaron el control. La OMS fue muy criticada por su tardanza, Médicos Sin Fronteras denunció la falta de ayuda internacional y un borrador interno admitió errores de casi todos los implicados. El Banco Mundial movilizó más de 1.600 millones de dólares. No hubo vacunación masiva durante el brote: la vacuna rVSV-ZEBOV, desarrollada en Canadá y asumida después por Merck, se probó en 2015 en un ensayo de vacunación en anillo en Guinea.",
    "segun": [
     {
      "autor": "guillermo-masarellano",
@@ -54702,7 +54702,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: el brote de ébola de 2014–2016 en África occidental; la ficha recoge la tesis de un autor sobre su origen y la compara con lo documentado. La epidemia de 2014–2016 en Guinea, Liberia y Sierra Leona fue la mayor de la historia: unos 28.600 casos y 11.300 muertes según la OMS. No hubo vacunación masiva: la vacuna rVSV-ZEBOV (Ervebo, de Merck) se probó en un ensayo en Guinea en 2015 y no se autorizó hasta 2019 (UE en noviembre, EE. UU. en diciembre). Época y lugar: Guinea, Liberia y Sierra Leona (África occidental), 2014-2016.",
+    "resumen": "La epidemia de ébola de 2014-2016 en África occidental fue el mayor brote de esta enfermedad conocido y el primero que alcanzó proporciones epidémicas. Se cree que el primer caso fue un niño de Méliandou (Guinea), fallecido en diciembre de 2013, y la enfermedad se extendió sobre todo por Guinea, Liberia y Sierra Leona, con brotes menores en Nigeria y Malí. Según la Organización Mundial de la Salud (OMS), hubo unos 28.600 casos y 11.300 muertes. La pobreza extrema, los sistemas sanitarios disfuncionales, la desconfianza hacia los gobiernos tras años de guerra y la demora de meses en responder dificultaron el control. La OMS fue muy criticada por su tardanza, Médicos Sin Fronteras denunció la falta de ayuda internacional y un borrador interno admitió errores de casi todos los implicados. El Banco Mundial movilizó más de 1.600 millones de dólares. No hubo vacunación masiva durante el brote: la vacuna rVSV-ZEBOV, desarrollada en Canadá y asumida después por Merck, se probó en 2015 en un ensayo de vacunación en anillo en Guinea.",
     "fuentes": [
      {
       "titulo": "OMS: Enfermedad por el virus del Ebola",
@@ -57454,7 +57454,7 @@ window.CRONO = {
    "fecha": {
     "desde": 1978
    },
-   "resumen": "El Informe 2247 del Ejército de Estados Unidos (1978), una revisión de la literatura sobre las transmutaciones biológicas de Kervran y Komaki.",
+   "resumen": "El Informe 2247 del Ejército de Estados Unidos, fechado en mayo de 1978 y titulado «Desarrollo de energía a partir de transmutaciones elementales en sistemas biológicos», es una revisión de publicaciones ajenas sobre las llamadas transmutaciones biológicas, sobre todo las del ingeniero francés Corentin Louis Kervran (1901-1983) y el japonés Komaki. Lo firma Solomon Goldfein, de un laboratorio del mando de investigación y desarrollo de equipos del Ejército en Fort Belvoir (Virginia). Está marcado como de distribución pública e ilimitada, sin mención de secreto, y no contiene experimentos propios. Su resumen plantea primero que, dando por supuestas esas transmutaciones, habría un excedente de energía, y concluye después que ocurren en los organismos y probablemente con ganancia neta, apoyándose en trabajos de otros y en cálculos propios. La física, la química y la biología conocidas no admiten tales transmutaciones y la idea se considera sin base científica, por lo que el informe no constituye una confirmación experimental de Kervran. Sus defensores la incorporaron a proyectos de agricultura orgánica y a la dietética macrobiótica.",
    "segun": [
     {
      "autor": "artur-sala",
@@ -57467,7 +57467,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: el Informe 2247 del Ejército de Estados Unidos (1978), una revisión de la literatura sobre las transmutaciones biológicas de Kervran y Komaki. El Informe 2247 (mayo de 1978, Mobility Equipment R&D Command, Fort Belvoir) es una revisión de la literatura sobre transmutaciones biológicas escrita por Solomon Goldfein, de distribución pública y sin experimentos propios. Su resumen plantea primero que, dando por supuestas esas transmutaciones, habría un excedente de energía, y concluye después que ocurren en los organismos, probablemente con ganancia neta de energía. Se apoya en publicaciones ajenas: no es un experimento secreto ni una confirmación experimental, y la comunidad científica no acepta esas transmutaciones. Época y lugar: Estados Unidos, en la Guerra Fría (1945-1991).",
+    "resumen": "El Informe 2247 del Ejército de Estados Unidos, fechado en mayo de 1978 y titulado «Desarrollo de energía a partir de transmutaciones elementales en sistemas biológicos», es una revisión de publicaciones ajenas sobre las llamadas transmutaciones biológicas, sobre todo las del ingeniero francés Corentin Louis Kervran (1901-1983) y el japonés Komaki. Lo firma Solomon Goldfein, de un laboratorio del mando de investigación y desarrollo de equipos del Ejército en Fort Belvoir (Virginia). Está marcado como de distribución pública e ilimitada, sin mención de secreto, y no contiene experimentos propios. Su resumen plantea primero que, dando por supuestas esas transmutaciones, habría un excedente de energía, y concluye después que ocurren en los organismos y probablemente con ganancia neta, apoyándose en trabajos de otros y en cálculos propios. La física, la química y la biología conocidas no admiten tales transmutaciones y la idea se considera sin base científica, por lo que el informe no constituye una confirmación experimental de Kervran. Sus defensores la incorporaron a proyectos de agricultura orgánica y a la dietética macrobiótica.",
     "fuentes": [
      {
       "titulo": "U.S. Army MERADCOM, Informe 2247 (Goldfein, mayo 1978)",
@@ -57787,7 +57787,7 @@ window.CRONO = {
     "texto": "18 de octubre de 2019"
    },
    "fecha_autor": "«apenas meses antes del nefasto marzo del año 2020»",
-   "resumen": "Ejercicio de mesa sobre una pandemia ficticia de coronavirus organizado por Johns Hopkins, el Foro Económico Mundial y la Fundación Gates.",
+   "resumen": "El Evento 201 fue un ejercicio de mesa sobre una pandemia ficticia que se celebró el 18 de octubre de 2019 en Nueva York, organizado por el Centro de Seguridad Sanitaria de la Universidad Johns Hopkins junto con el Foro Económico Mundial y la Fundación Bill y Melinda Gates. Duró unas tres horas y media y planteaba un nuevo coronavirus imaginario, con 65 millones de muertes proyectadas y sin posibilidad de vacuna en el primer año, ante el que quince participantes de empresas y organismos debían ensayar la respuesta. El centro había organizado antes otros ejercicios, como Dark Winter, sobre un ataque de viruela, en 2001. Sus organizadores publicaron siete recomendaciones, entre ellas la cooperación entre sector público y privado, reforzar las reservas de vacunas y tratamientos, mantener los viajes y el comercio y combatir la desinformación. Pocos meses después estalló la pandemia de COVID-19, cuyo primer brote se detectó en Wuhan en diciembre de 2019. El centro aclaró en 2020 que el ejercicio no había sido una predicción. El centro organizador, fundado en 1998, trabaja en preparación ante epidemias, armas biológicas y bioseguridad.",
    "segun": [
     {
      "autor": "jorge-guerra",
@@ -57800,7 +57800,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: una simulación en mesa de una pandemia ficticia, celebrada el 18 de octubre de 2019, para ensayar la respuesta de gobiernos y empresas. El Evento 201 fue un ejercicio de mesa de 3,5 horas celebrado el 18-10-2019 en Nueva York por el Centro de Seguridad Sanitaria de Johns Hopkins con el Foro Económico Mundial y la Fundación Gates; simulaba un coronavirus zoonótico ficticio con 65 millones de muertes a los 18 meses. Johns Hopkins aclaró en 2020 que no era una predicción y que el virus del ejercicio no se parecía al nuevo coronavirus. Época y lugar: Nueva York (Estados Unidos), pocos meses antes de la pandemia de COVID-19.",
+    "resumen": "El Evento 201 fue un ejercicio de mesa sobre una pandemia ficticia que se celebró el 18 de octubre de 2019 en Nueva York, organizado por el Centro de Seguridad Sanitaria de la Universidad Johns Hopkins junto con el Foro Económico Mundial y la Fundación Bill y Melinda Gates. Duró unas tres horas y media y planteaba un nuevo coronavirus imaginario, con 65 millones de muertes proyectadas y sin posibilidad de vacuna en el primer año, ante el que quince participantes de empresas y organismos debían ensayar la respuesta. El centro había organizado antes otros ejercicios, como Dark Winter, sobre un ataque de viruela, en 2001. Sus organizadores publicaron siete recomendaciones, entre ellas la cooperación entre sector público y privado, reforzar las reservas de vacunas y tratamientos, mantener los viajes y el comercio y combatir la desinformación. Pocos meses después estalló la pandemia de COVID-19, cuyo primer brote se detectó en Wuhan en diciembre de 2019. El centro aclaró en 2020 que el ejercicio no había sido una predicción. El centro organizador, fundado en 1998, trabaja en preparación ante epidemias, armas biológicas y bioseguridad. Johns Hopkins aclaró en 2020 que no era una predicción y que el virus del ejercicio no se parecía al nuevo coronavirus.",
     "fuentes": [
      {
       "titulo": "Johns Hopkins CHS: Event 201",
@@ -58573,7 +58573,7 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "fecha_autor": "1962",
-   "resumen": "Un jardín en botella sellada sigue vivo décadas después. Un jardín cerrado en una garrafa de vidrio, plantado por David Latimer en 1960, que sigue vivo sin que se le añada nada desde 1972.",
+   "resumen": "La planta en la botella cerrada de David Latimer es un jardín en una garrafa de vidrio que se ha mantenido vivo durante décadas sin apenas intervención. Latimer, un ingeniero eléctrico jubilado inglés de Surrey, plantó en 1960 una tradescantia en una garrafa de unos diez galones, la regó por última vez en 1972 y la selló con un corcho. Según la información publicada en 2013, la botella seguía cerrada, a unos dos metros de una ventana, y él la giraba de vez en cuando sin podar la planta. Se trata de un ejemplo de terrario cerrado: la luz del sol aporta la energía, la planta fija dióxido de carbono y agua mediante la fotosíntesis y libera oxígeno, y los microorganismos del suelo descomponen los restos vegetales y devuelven dióxido de carbono, mientras el agua se recicla dentro del recipiente. La materia de la planta procede de esas sustancias, no se crea de la nada. Los ecosistemas cerrados pequeños suelen ser frágiles por su escasa biodiversidad, y el caso se difunde ampliamente sin que se cite un estudio científico que lo documente.",
    "segun": [
     {
      "autor": "artur-sala",
@@ -58586,7 +58586,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: un jardín cerrado en una garrafa de vidrio, plantado por David Latimer en 1960, que sigue vivo sin que se le añada nada desde 1972. David Latimer plantó en 1960 una tradescantia en una garrafa de vidrio de 10 galones, la regó por última vez en 1972 y la selló. La planta sobrevive por un ciclo cerrado de fotosíntesis y descomposición: su masa procede del CO₂ y del agua, no de materia creada.",
+    "resumen": "La planta en la botella cerrada de David Latimer es un jardín en una garrafa de vidrio que se ha mantenido vivo durante décadas sin apenas intervención. Latimer, un ingeniero eléctrico jubilado inglés de Surrey, plantó en 1960 una tradescantia en una garrafa de unos diez galones, la regó por última vez en 1972 y la selló con un corcho. Según la información publicada en 2013, la botella seguía cerrada, a unos dos metros de una ventana, y él la giraba de vez en cuando sin podar la planta. Se trata de un ejemplo de terrario cerrado: la luz del sol aporta la energía, la planta fija dióxido de carbono y agua mediante la fotosíntesis y libera oxígeno, y los microorganismos del suelo descomponen los restos vegetales y devuelven dióxido de carbono, mientras el agua se recicla dentro del recipiente. La materia de la planta procede de esas sustancias, no se crea de la nada. Los ecosistemas cerrados pequeños suelen ser frágiles por su escasa biodiversidad, y el caso se difunde ampliamente sin que se cite un estudio científico que lo documente.",
     "fuentes": [
      {
       "titulo": "Snopes: bottle garden 1960",
@@ -59154,7 +59154,7 @@ window.CRONO = {
     "texto": "años 70; artículo de réplica en 1990",
     "fuente": "oficial"
    },
-   "resumen": "Qué es: unas observaciones con un telescopio cerrado a la luz con las que se afirmó registrar una señal instantánea de los astros en posiciones distintas de la visible.",
+   "resumen": "Las observaciones con el telescopio tapado son unas mediciones atribuidas al astrónomo soviético Nikolái Kozyrev (1908-1983), en las que se afirmaba registrar, con el telescopio cerrado a la luz, una señal instantánea de los astros en posiciones distintas de las visibles. Kozyrev, del Observatorio de Púlkovo y conocido por haber observado en 1958 un fenómeno luminoso en el cráter lunar Alphonsus, sostenía una teoría causal del tiempo que una comisión de la Academia de Ciencias de la URSS examinó en 1960 sin poder sacar conclusiones firmes. Siguió buscando su confirmación experimental. Su texto de 1967 describe experimentos de laboratorio con giroscopios y balanzas de torsión, sin observaciones astronómicas de ese tipo. En 1990 M. M. Lavrentiev y otros investigadores de Novosibirsk publicaron en una revista de la Academia una nota titulada «Sobre el registro de la posición real del Sol». La física no reconoce una señal instantánea ni la teoría causal de Kozyrev, y hay quien sostiene que este nada tuvo que ver con las observaciones que llevan su nombre.",
    "segun": [
     {
      "autor": "artur-sala",
@@ -59176,7 +59176,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "En 1990 M. Lavrentiev y colaboradores publicaron en Doklady Akademii Nauk una nota «sobre el registro de la posición verdadera del Sol». La física no reconoce una señal instantánea ni la teoría causal de Kozyrev, que una comisión de la Academia de Ciencias de la URSS (1960) consideró sin axiomática clara y con experimentos insuficientes. Un físico citado por la Wikipedia en ruso sostiene que Kozyrev nada tiene que ver con las observaciones «con la tapa cerrada» que llevan su nombre. No se ha abierto el artículo de 1990 ni los de Kozyrev.",
+    "resumen": "Las observaciones con el telescopio tapado son unas mediciones atribuidas al astrónomo soviético Nikolái Kozyrev (1908-1983), en las que se afirmaba registrar, con el telescopio cerrado a la luz, una señal instantánea de los astros en posiciones distintas de las visibles. Kozyrev, del Observatorio de Púlkovo y conocido por haber observado en 1958 un fenómeno luminoso en el cráter lunar Alphonsus, sostenía una teoría causal del tiempo que una comisión de la Academia de Ciencias de la URSS examinó en 1960 sin poder sacar conclusiones firmes. Siguió buscando su confirmación experimental. Su texto de 1967 describe experimentos de laboratorio con giroscopios y balanzas de torsión, sin observaciones astronómicas de ese tipo. En 1990 M. M. Lavrentiev y otros investigadores de Novosibirsk publicaron en una revista de la Academia una nota titulada «Sobre el registro de la posición real del Sol». La física no reconoce una señal instantánea ni la teoría causal de Kozyrev, y hay quien sostiene que este nada tuvo que ver con las observaciones que llevan su nombre. No se ha abierto el artículo de 1990 ni los de Kozyrev.",
     "fuentes": [
      {
       "titulo": "Doklady Akademii Nauk 315 (1990), ficha del artículo de Lavrentiev et al.",
@@ -61770,7 +61770,7 @@ window.CRONO = {
     "desde": 2015,
     "texto": "2015"
    },
-   "resumen": "La OMS se financia con cuotas de sus 194 Estados miembros y con contribuciones voluntarias; estas últimas son ya en torno al 80 % de su presupuesto (en 2014: 2.002 millones de dólares voluntarios frente a 492 millones de cuotas).",
+   "resumen": "La financiación de la Organización Mundial de la Salud (OMS), creada en 1948, depende en buena parte de aportaciones voluntarias de Estados y de entidades privadas, además de las cuotas obligatorias de sus miembros. La Fundación Bill y Melinda Gates, lanzada en 2000, es desde hace años uno de sus principales donantes: en 2015 aportó unos 185 millones de dólares, lo que la situaba como primer donante privado y tercero en la lista general, y según un análisis publicado en una revista médica dio el 9,5 % de los ingresos de la organización entre 2010 y 2023, solo por detrás de Estados Unidos; sus autores advierten de la dependencia que eso genera. En 2015 las compañías farmacéuticas contribuyeron con unos 92 millones entre dinero y especie. La Organización Panamericana de la Salud, oficina regional de la OMS para las Américas, busca además fondos externos para programas especiales. Ante la dependencia de las donaciones, en 2022 la Asamblea Mundial de la Salud aprobó elevar de forma gradual las cuotas obligatorias hasta la mitad del presupuesto base.",
    "segun": [
     {
      "autor": "jorge-guerra",
@@ -61801,7 +61801,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "La OMS se financia con cuotas de sus 194 Estados miembros y con contribuciones voluntarias; estas últimas han llegado a ser en torno al 80 % de su presupuesto (en 2014: 2.002 millones de dólares voluntarios frente a 492 millones de cuotas). La Fundación Gates es desde hace años uno de sus mayores donantes: unos 256 millones de dólares en 2014 y el 9,5 % de los ingresos entre 2010 y 2023, según un análisis en BMJ Global Health; en ese periodo fue el segundo financiador tras EE. UU. Sobre la OPS (oficina regional de la OMS para las Américas): según una investigación de Reuters del 19-10-2012, en 2012 aceptó 50.000 dólares de Coca-Cola y 150.000 de Nestlé y de Unilever (coincide con lo que cita el autor); en esa fuente no consta Pepsi. La OMS discrepó por los conflictos de interés y la OPS respondió que el sector privado no intervenía en sus decisiones. Los 185 millones de 2015 y el programa de Cobertura Universal siguen sin contrastar, y las fuentes consultadas no dicen que la mayor parte venga de la industria farmacéutica. En 2025 la Fundación Gates fue el mayor contribuyente voluntario, con 321,7 millones de dólares de los 2.455,8 del fondo general (cerca del 13 %), por delante de Gavi (295,8) y la Comisión Europea (250,8). En 2026-2027 las cuotas cubren cerca de una cuarta parte del presupuesto base. Ese año las farmacéuticas también aportaron directamente al menos 32 millones de dólares (cerca del 1,3 % del fondo general), sobre todo Sanofi, GSK y Seqirus.",
+    "resumen": "La financiación de la Organización Mundial de la Salud (OMS), creada en 1948, depende en buena parte de aportaciones voluntarias de Estados y de entidades privadas, además de las cuotas obligatorias de sus miembros. La Fundación Bill y Melinda Gates, lanzada en 2000, es desde hace años uno de sus principales donantes: en 2015 aportó unos 185 millones de dólares, lo que la situaba como primer donante privado y tercero en la lista general, y según un análisis publicado en una revista médica dio el 9,5 % de los ingresos de la organización entre 2010 y 2023, solo por detrás de Estados Unidos; sus autores advierten de la dependencia que eso genera. En 2015 las compañías farmacéuticas contribuyeron con unos 92 millones entre dinero y especie. La Organización Panamericana de la Salud, oficina regional de la OMS para las Américas, busca además fondos externos para programas especiales. Ante la dependencia de las donaciones, en 2022 la Asamblea Mundial de la Salud aprobó elevar de forma gradual las cuotas obligatorias hasta la mitad del presupuesto base. Sobre la OPS (oficina regional de la OMS para las Américas): según una investigación de Reuters del 19-10-2012, en 2012 aceptó 50.000 dólares de Coca-Cola y 150.000 de Nestlé y de Unilever (coincide con lo que cita el autor); en esa fuente no consta Pepsi.",
     "fuentes": [
      {
       "titulo": "KEI: WHO donors in 2014 (informe financiero de la OMS)",
@@ -62038,7 +62038,7 @@ window.CRONO = {
     "desde": 1971,
     "fuente": "oficial"
    },
-   "resumen": "El Foro Económico Mundial es una fundación suiza que reúne cada año en Davos a dirigentes políticos, empresariales y académicos. El Foro Económico Mundial lo fundó Klaus Schwab en 1971 como Foro Europeo de Gestión; adoptó su nombre actual en 1987. Tiene su sede en Ginebra y su reunión anual se celebra en Davos (Suiza), con asistencia de dirigentes políticos y empresariales.",
+   "resumen": "El Foro Económico Mundial, conocido como Foro de Davos, es una organización que reúne cada año a dirigentes políticos y empresariales en la localidad suiza de Davos. Lo fundó el 24 de enero de 1971 Klaus Schwab, profesor de política empresarial en la Universidad de Ginebra, y en febrero de ese año celebró su primer simposio europeo de gestión. En 1973 la caída del sistema de cambios fijos de Bretton Woods y la guerra del Yom Kippur ampliaron su temario a asuntos económicos y sociales, en 1974 invitó por primera vez a líderes políticos y en 1987 adoptó su nombre actual. Se financia con las cuotas de unas mil empresas, en su mayoría multinacionales. Fue blanco de las protestas antiglobalización a finales de los noventa y las organizaciones no gubernamentales lo han usado para denunciar la desigualdad. En 2020 lanzó el llamado «Gran Reinicio», presentado por Schwab y el entonces príncipe Carlos, para repensar el capitalismo tras la pandemia. Su reunión de 2025, con unos tres mil líderes, giró en torno a la inteligencia artificial, la energía y el comercio.",
    "segun": [
     {
      "autor": "jorge-guerra",
@@ -62090,7 +62090,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "El Foro Económico Mundial lo fundó Klaus Schwab en 1971 como Foro Europeo de Gestión; adoptó su nombre actual en 1987. Tiene su sede en Ginebra y su reunión anual se celebra en Davos (Suiza), con asistencia de dirigentes políticos y empresariales.",
+    "resumen": "El Foro Económico Mundial, conocido como Foro de Davos, es una organización que reúne cada año a dirigentes políticos y empresariales en la localidad suiza de Davos. Lo fundó el 24 de enero de 1971 Klaus Schwab, profesor de política empresarial en la Universidad de Ginebra, y en febrero de ese año celebró su primer simposio europeo de gestión. En 1973 la caída del sistema de cambios fijos de Bretton Woods y la guerra del Yom Kippur ampliaron su temario a asuntos económicos y sociales, en 1974 invitó por primera vez a líderes políticos y en 1987 adoptó su nombre actual. Se financia con las cuotas de unas mil empresas, en su mayoría multinacionales. Fue blanco de las protestas antiglobalización a finales de los noventa y las organizaciones no gubernamentales lo han usado para denunciar la desigualdad. En 2020 lanzó el llamado «Gran Reinicio», presentado por Schwab y el entonces príncipe Carlos, para repensar el capitalismo tras la pandemia. Su reunión de 2025, con unos tres mil líderes, giró en torno a la inteligencia artificial, la energía y el comercio.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Foro Económico Mundial",
@@ -69473,7 +69473,7 @@ window.CRONO = {
     "desde": 2022,
     "fuente": "oficial"
    },
-   "resumen": "Invasión rusa a gran escala desde 2022.",
+   "resumen": "La guerra de Ucrania es el conflicto armado desencadenado por la invasión rusa a gran escala del 24 de febrero de 2022, el mayor ataque contra un país europeo desde la Segunda Guerra Mundial. Sus antecedentes incluyen la independencia de Ucrania, que en 1994 renunció a las armas nucleares a cambio de garantías sobre su integridad, las revoluciones de 2004 y 2013-2014, la anexión rusa de Crimea en 2014 y la guerra del Dombás, que los acuerdos de Minsk no lograron cerrar. Antes de invadir, Rusia concentró tropas y Putin negó que existiera una nación ucraniana separada. Ucrania recuperó terreno en 2022 y en 2024 entró en la región rusa de Kursk, y los drones pasaron a dominar el combate. La Asamblea General de la ONU condenó la invasión, el Tribunal Penal Internacional imputó a Putin y a mandos militares, y las sanciones y la ayuda a Ucrania movieron sumas enormes. La cifra de muertos se desconoce, pero la guerra ha causado decenas de miles de víctimas civiles y cientos de miles de militares.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -69509,7 +69509,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Rusia invadió Ucrania el 24 de febrero de 2022. La guerra se ha cubierto ampliamente, con limitaciones de acceso en el frente y decenas de periodistas muertos. En partes del Donbás había apoyo prorruso antes de 2014; los sondeos en territorio ocupado no son fiables.",
+    "resumen": "La guerra de Ucrania es el conflicto armado desencadenado por la invasión rusa a gran escala del 24 de febrero de 2022, el mayor ataque contra un país europeo desde la Segunda Guerra Mundial. Sus antecedentes incluyen la independencia de Ucrania, que en 1994 renunció a las armas nucleares a cambio de garantías sobre su integridad, las revoluciones de 2004 y 2013-2014, la anexión rusa de Crimea en 2014 y la guerra del Dombás, que los acuerdos de Minsk no lograron cerrar. Antes de invadir, Rusia concentró tropas y Putin negó que existiera una nación ucraniana separada. Ucrania recuperó terreno en 2022 y en 2024 entró en la región rusa de Kursk, y los drones pasaron a dominar el combate. La Asamblea General de la ONU condenó la invasión, el Tribunal Penal Internacional imputó a Putin y a mandos militares, y las sanciones y la ayuda a Ucrania movieron sumas enormes. La cifra de muertos se desconoce, pero la guerra ha causado decenas de miles de víctimas civiles y cientos de miles de militares. En partes del Donbás había apoyo prorruso antes de 2014; los sondeos en territorio ocupado no son fiables.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Invasión rusa de Ucrania",
@@ -70559,7 +70559,7 @@ window.CRONO = {
     "desde": 2026,
     "fuente": "oficial"
    },
-   "resumen": "Guerra que empezó el 28 de febrero de 2026 con ataques conjuntos de Estados Unidos e Israel contra Irán; tras el alto el fuego del 8 de abril ha habido acuerdos parciales y nuevos choques, y en noviembre de 2026 seguían las negociaciones para reabrir el estrecho de Ormuz.",
+   "resumen": "La guerra de Irán de 2026 comenzó el 28 de febrero con cientos de ataques aéreos de Estados Unidos e Israel que mataron al líder supremo Alí Jameneí y a otros altos cargos. Washington alegó el cambio de régimen, impedir el arma nuclear y la represión de manifestantes; los críticos la consideran una guerra de agresión, y el secretario general de la ONU y muchos países la condenaron. Tiene como antecedentes el golpe de 1953 contra Mosaddeq, la revolución de 1979, la muerte del general Soleimani en 2020 y los enfrentamientos regionales tras 2023. Irán respondió atacando a aliados estadounidenses del Golfo y cerrando el estrecho de Ormuz. El 8 de abril empezó un alto el fuego mediado por Pakistán, pero las conversaciones fracasaron, Estados Unidos bloqueó los puertos iraníes y en septiembre se reanudaron los ataques. La guerra provocó la mayor interrupción del suministro de petróleo conocida, inflación y una crisis del coste de la vida; en noviembre continuaban las negociaciones para reabrir Ormuz. El mando estadounidense calculó en 25.000 millones de dólares los ingresos petroleros que el bloqueo había quitado a Irán hasta octubre.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -70667,7 +70667,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Empezó el 28 de febrero de 2026 con ataques conjuntos de EE. UU. e Israel que mataron al líder supremo Alí Jameneí, tras negociaciones nucleares fallidas; Irán respondió atacando a aliados de EE. UU. en el Golfo y cerró el estrecho de Ormuz. Desde el alto el fuego del 8 de abril ha habido acuerdos parciales y nuevos choques, sobre todo en Ormuz, y en noviembre de 2026 seguían las negociaciones para reabrirlo. En marzo Irán barajó dejar pasar petroleros si la carga se pagaba en yuanes; luego anunció peajes en criptomonedas, y en abril su banco central dijo cobrarlos «en metálico», sin precisar la divisa. Prometió a China «concesiones especiales» en ese pago. EE. UU. y los países del Golfo rechazan cualquier peaje. No consta ningún papel de los Pallavicini.",
+    "resumen": "La guerra de Irán de 2026 comenzó el 28 de febrero con cientos de ataques aéreos de Estados Unidos e Israel que mataron al líder supremo Alí Jameneí y a otros altos cargos. Washington alegó el cambio de régimen, impedir el arma nuclear y la represión de manifestantes; los críticos la consideran una guerra de agresión, y el secretario general de la ONU y muchos países la condenaron. Tiene como antecedentes el golpe de 1953 contra Mosaddeq, la revolución de 1979, la muerte del general Soleimani en 2020 y los enfrentamientos regionales tras 2023. Irán respondió atacando a aliados estadounidenses del Golfo y cerrando el estrecho de Ormuz. El 8 de abril empezó un alto el fuego mediado por Pakistán, pero las conversaciones fracasaron, Estados Unidos bloqueó los puertos iraníes y en septiembre se reanudaron los ataques. La guerra provocó la mayor interrupción del suministro de petróleo conocida, inflación y una crisis del coste de la vida; en noviembre continuaban las negociaciones para reabrir Ormuz. El mando estadounidense calculó en 25.000 millones de dólares los ingresos petroleros que el bloqueo había quitado a Irán hasta octubre. No consta ningún papel de los Pallavicini.",
     "fuentes": [
      {
       "titulo": "El Universal (Colombia), con EFE: cronología de los tres primeros meses (28-5-2026)",
@@ -74513,7 +74513,7 @@ window.CRONO = {
    "fecha": {
     "desde": 1958
    },
-   "resumen": "IESE y ESADE son dos escuelas de negocios de Barcelona fundadas en 1958: el IESE lo creó el Opus Dei y ESADE un grupo de empresarios con la Compañía de Jesús.",
+   "resumen": "En 1958 nacieron en Barcelona dos escuelas de dirección de empresas ligadas a instituciones católicas: el IESE, del Opus Dei, y ESADE, con la Compañía de Jesús. El IESE surgió del encargo que en 1957 hizo Josemaría Escrivá de Balaguer, fundador del Opus Dei, a Antonio Valero de crear una escuela para dirigentes basada en valores cristianos; se constituyó como centro de posgrado de la Universidad de Navarra, inició su primer curso en noviembre de 1958 y confió los aspectos doctrinales y espirituales al Opus Dei. ESADE se fundó por iniciativa de un grupo de empresarios y de los jesuitas, con el nombre de Escuela Superior de Administración y Dirección de Empresas. En 1963 el IESE creó un comité con la Harvard Business School y poco después puso en marcha su MBA, presentado como el primer programa de dos años de este tipo en Europa; desde 1967 ayudó además a crear escuelas de negocios en México y en otros países. ESADE abrió campus en Madrid en 1982, creó su Facultad de Derecho en 1993 y en 1995 se integró en la Universidad Ramon Llull.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -74541,7 +74541,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "oficial": {
-    "resumen": "El IESE lo creó el Opus Dei en Barcelona en 1958 (primer curso en noviembre) y ESADE se fundó el mismo año por un grupo de empresarios con la Compañía de Jesús; las dos fechas del autor coinciden. Del resto de su cronología, la Reserva Federal se creó en 1913, la conferencia de Bretton Woods fue en 1944, la ONU nació en 1945 e Israel en 1948; el Concilio Vaticano II se anunció en 1959, pero se celebró de 1962 a 1965.",
+    "resumen": "En 1958 nacieron en Barcelona dos escuelas de dirección de empresas ligadas a instituciones católicas: el IESE, del Opus Dei, y ESADE, con la Compañía de Jesús. El IESE surgió del encargo que en 1957 hizo Josemaría Escrivá de Balaguer, fundador del Opus Dei, a Antonio Valero de crear una escuela para dirigentes basada en valores cristianos; se constituyó como centro de posgrado de la Universidad de Navarra, inició su primer curso en noviembre de 1958 y confió los aspectos doctrinales y espirituales al Opus Dei. ESADE se fundó por iniciativa de un grupo de empresarios y de los jesuitas, con el nombre de Escuela Superior de Administración y Dirección de Empresas. En 1963 el IESE creó un comité con la Harvard Business School y poco después puso en marcha su MBA, presentado como el primer programa de dos años de este tipo en Europa; desde 1967 ayudó además a crear escuelas de negocios en México y en otros países. ESADE abrió campus en Madrid en 1982, creó su Facultad de Derecho en 1993 y en 1995 se integró en la Universidad Ramon Llull. El IESE lo creó el Opus Dei en Barcelona en 1958 (primer curso en noviembre) y ESADE se fundó el mismo año por un grupo de empresarios con la Compañía de Jesús; las dos fechas del autor coinciden.",
     "fuentes": [
      {
       "titulo": "Enciclopèdia Catalana: IESE",
@@ -78187,7 +78187,7 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "fecha_autor": "«comienzos de los años 60»",
-   "resumen": "«The Report from Iron Mountain» se publicó en 1967 como supuesto informe secreto de un grupo de estudio del gobierno de EE. UU. Era una sátira antibelicista escrita por Leonard Lewin, que admitió en 1972 que era una farsa.",
+   "resumen": "El Informe de Iron Mountain es un libro publicado en 1967 por la editorial Dial Press como si fuera un informe secreto filtrado de un grupo de estudio del Gobierno de Estados Unidos, encargado de planificar el paso de una economía de guerra a una de paz. Sostiene que la paz mundial podría hundir al país y que la guerra, u otra amenaza exterior, es necesaria para la estabilidad social. En realidad se trata de una sátira antibelicista y una parodia de los estudios de la corporación RAND. La idea surgió de Victor Navasky y otros editores de la revista satírica Monocle, después de leer que la bolsa había caído por un «susto de paz». El texto lo escribió Leonard C. Lewin (1916-1999), con ayuda del economista John Kenneth Galbraith y de editores de la revista, y la editorial aceptó publicarlo como no ficción. Al salir, algunos lectores dudaron si era real: una revista de actualidad llegó a afirmar que había confirmado su autenticidad. Lewin admitió en 1972 que era una farsa, aunque hay quien todavía lo toma por un documento auténtico.",
    "segun": [
     {
      "autor": "jorge-guerra",
@@ -78200,7 +78200,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "«The Report from Iron Mountain» se publicó en 1967 (Dial Press) como supuesto informe secreto de un grupo de estudio del gobierno de EE. Los autores lo hicieron como sátira antibelicista: Leonard Lewin escribió el texto, con Victor Navasky, John Kenneth Galbraith y otros, y Lewin admitió en 1972 que era una farsa, aunque algunos siguen tomándolo por un documento real. Por eso no hay una versión oficial de un «plan» que lo respalde.",
+    "resumen": "El Informe de Iron Mountain es un libro publicado en 1967 por la editorial Dial Press como si fuera un informe secreto filtrado de un grupo de estudio del Gobierno de Estados Unidos, encargado de planificar el paso de una economía de guerra a una de paz. Sostiene que la paz mundial podría hundir al país y que la guerra, u otra amenaza exterior, es necesaria para la estabilidad social. En realidad se trata de una sátira antibelicista y una parodia de los estudios de la corporación RAND. La idea surgió de Victor Navasky y otros editores de la revista satírica Monocle, después de leer que la bolsa había caído por un «susto de paz». El texto lo escribió Leonard C. Lewin (1916-1999), con ayuda del economista John Kenneth Galbraith y de editores de la revista, y la editorial aceptó publicarlo como no ficción. Al salir, algunos lectores dudaron si era real: una revista de actualidad llegó a afirmar que había confirmado su autenticidad. Lewin admitió en 1972 que era una farsa, aunque hay quien todavía lo toma por un documento auténtico. Por eso no hay una versión oficial de un «plan» que lo respalde.",
     "fuentes": [
      {
       "titulo": "Wikipedia: The Report from Iron Mountain",
@@ -79371,7 +79371,7 @@ window.CRONO = {
     "desde": 1951,
     "fuente": "autor"
    },
-   "resumen": "La Internacional Socialista es una organización mundial de partidos socialistas, socialdemócratas y laboristas. La Internacional Socialista se refundó en Fráncfort en 1951 como heredera de la Segunda Internacional (1889) y tiene sede en Londres.",
+   "resumen": "La Internacional Socialista es una organización mundial de partidos socialistas, socialdemócratas y laboristas, refundada en un congreso celebrado en Fráncfort del 30 de junio al 3 de julio de 1951. Es heredera de la Segunda Internacional, creada en París en 1889, y de la Internacional Obrera y Socialista, activa entre 1923 y 1940; la Primera Internacional había nacido en Londres en 1864. Tras la Segunda Guerra Mundial, varias conferencias y un comité de enlace prepararon su reconstrucción. Su declaración fundacional criticaba a la vez el capitalismo sin control y el comunismo soviético, al que llamaba nuevo imperialismo. Durante años trató Latinoamérica como zona de influencia estadounidense y no denunció el golpe de Guatemala de 1954, pero el golpe de Chile de 1973 cambió su actitud y desde 1976 sumó partidos de fuera de Europa. En los años ochenta apoyó mayoritariamente al sandinismo. En 2011 expulsó a los partidos gobernantes de Túnez y Egipto, y en 2013 el SPD alemán y otros fundaron la Alianza Progresista alegando que era antidemocrática y anticuada. En 2022 expulsó a un partido ruso que apoyó la invasión de Ucrania. Hoy reúne 132 partidos y organizaciones y la preside Pedro Sánchez.",
    "segun": [
     {
      "autor": "giuseppe-nocera",
@@ -79383,7 +79383,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "La Internacional Socialista se refundó en Fráncfort en 1951 como heredera de la Segunda Internacional (1889) y tiene sede en Londres. Los lazos que Nocera describe con tiranías son su interpretación. El congreso fundacional de Fráncfort se celebró del 30-6 al 3-7-1951; la Internacional Socialista, según su propia web, tiene estatus consultivo de categoría I ante la ONU. Su predecesora, la Internacional Obrera y Socialista, se disolvió en 1940.",
+    "resumen": "La Internacional Socialista es una organización mundial de partidos socialistas, socialdemócratas y laboristas, refundada en un congreso celebrado en Fráncfort del 30 de junio al 3 de julio de 1951. Es heredera de la Segunda Internacional, creada en París en 1889, y de la Internacional Obrera y Socialista, activa entre 1923 y 1940; la Primera Internacional había nacido en Londres en 1864. Tras la Segunda Guerra Mundial, varias conferencias y un comité de enlace prepararon su reconstrucción. Su declaración fundacional criticaba a la vez el capitalismo sin control y el comunismo soviético, al que llamaba nuevo imperialismo. Durante años trató Latinoamérica como zona de influencia estadounidense y no denunció el golpe de Guatemala de 1954, pero el golpe de Chile de 1973 cambió su actitud y desde 1976 sumó partidos de fuera de Europa. En los años ochenta apoyó mayoritariamente al sandinismo. En 2011 expulsó a los partidos gobernantes de Túnez y Egipto, y en 2013 el SPD alemán y otros fundaron la Alianza Progresista alegando que era antidemocrática y anticuada. En 2022 expulsó a un partido ruso que apoyó la invasión de Ucrania. Hoy reúne 132 partidos y organizaciones y la preside Pedro Sánchez. Los lazos que Nocera describe con tiranías son su interpretación.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Internacional Socialista",
@@ -80365,7 +80365,7 @@ window.CRONO = {
     "desde": 2019
    },
    "fecha_autor": "abril 2019",
-   "resumen": "Concesión de marcas chinas a empresas de Ivanka Trump, citando el libro de Dan Alexander.",
+   "resumen": "Las marcas de Ivanka Trump aprobadas en China son los registros que la oficina china de marcas concedió a sus empresas mientras su padre, Donald Trump, era presidente de Estados Unidos y ambos países mantenían una guerra comercial iniciada en 2018. Ivanka Trump, nacida en Manhattan en 1981 y graduada en Economía en Wharton, trabajaba entonces en la Casa Blanca y conservó la propiedad de sus negocios. En enero de 2019 se dio aprobación preliminar a varias marcas nuevas, entre ellas de guarderías, gafas de sol, vestidos de novia e intermediación, tasación de arte y recaudación benéfica. Sus representantes alegaron que se buscaba proteger su nombre frente a registros oportunistas, y un funcionario chino sostuvo que las solicitudes se tramitaban según el procedimiento habitual. Según un libro citado por una revista económica, China llegó a concederle 41 marcas hasta abril de 2019, y las pedidas tras la llegada de su padre a la presidencia se aprobaron más deprisa. El caso suscitó críticas de expertos en ética por conflicto de intereses.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -80377,7 +80377,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "La Oficina de Marcas de China concedió a empresas de Ivanka Trump varias marcas mientras su padre era presidente y su administración negociaba con Pekín; en enero de 2019 se aprobaron cinco más, entre ellas para vestidos de novia, gafas de sol y servicios de intermediación. La coincidencia suscitó dudas éticas por conflicto de intereses, y sus representantes alegaron que buscaba proteger su nombre frente a registros oportunistas.",
+    "resumen": "Las marcas de Ivanka Trump aprobadas en China son los registros que la oficina china de marcas concedió a sus empresas mientras su padre, Donald Trump, era presidente de Estados Unidos y ambos países mantenían una guerra comercial iniciada en 2018. Ivanka Trump, nacida en Manhattan en 1981 y graduada en Economía en Wharton, trabajaba entonces en la Casa Blanca y conservó la propiedad de sus negocios. En enero de 2019 se dio aprobación preliminar a varias marcas nuevas, entre ellas de guarderías, gafas de sol, vestidos de novia e intermediación, tasación de arte y recaudación benéfica. Sus representantes alegaron que se buscaba proteger su nombre frente a registros oportunistas, y un funcionario chino sostuvo que las solicitudes se tramitaban según el procedimiento habitual. Según un libro citado por una revista económica, China llegó a concederle 41 marcas hasta abril de 2019, y las pedidas tras la llegada de su padre a la presidencia se aprobaron más deprisa. El caso suscitó críticas de expertos en ética por conflicto de intereses.",
     "fuentes": [
      {
       "titulo": "China grants 5 new trademarks to Ivanka Trump",
@@ -82937,7 +82937,7 @@ window.CRONO = {
     "desde": 1958,
     "fuente": "oficial"
    },
-   "resumen": "Kozyrev registra una posible emisión de gases en la Luna.",
+   "resumen": "El 3 de noviembre de 1958, el astrónomo soviético Nikolái Kozyrev observó el cráter lunar Alphonsus y registró en su espectro bandas de carbono, que interpretó como una emisión de gas procedente del interior de la Luna, es decir, como indicio de actividad volcánica o relacionada. Kozyrev (nacido en San Petersburgo en 1908) trabajaba desde 1931 en el Observatorio de Púlkovo y era considerado uno de los astrofísicos más prometedores de su país. Alphonsus es un antiguo cráter de impacto de las tierras altas lunares, con cráteres de halo oscuro que algunos creen volcánicos y otros atribuyen a impactos; los cambios breves de luz o aspecto en la superficie se conocen como fenómenos lunares transitorios. Quince días después, dos observadores de San Diego dijeron haber visto una nube difusa que ocultó el pico central del cráter. La interpretación fue discutida: en 1966 Harold Urey escribió que los especialistas en espectroscopia de bandas eran muy escépticos, y añadió que los protones de alta energía probablemente habrían eliminado el grafito. No se ha admitido como un descubrimiento de volcanismo lunar.",
    "segun": [
     {
      "autor": "nacho-lopez-cabanas",
@@ -82949,7 +82949,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: una observación del astrónomo Nikolái Kozyrev, el 3 de noviembre de 1958, del cráter Alphonsus, donde creyó ver gas saliendo del interior de la Luna. El 3-11-1958 Kozyrev observó el cráter lunar Alphonsus y registró en su espectro bandas de carbono que interpretó como una emisión de gas del interior lunar. Es una observación «discutida»: un informe de la NASA la calificó de poco convincente, y las misiones lunares no han hallado pruebas. No consta como un «descubrimiento» de actividad volcánica admitido. Época y lugar: Unión Soviética, en la Guerra Fría (1945-1991).",
+    "resumen": "El 3 de noviembre de 1958, el astrónomo soviético Nikolái Kozyrev observó el cráter lunar Alphonsus y registró en su espectro bandas de carbono, que interpretó como una emisión de gas procedente del interior de la Luna, es decir, como indicio de actividad volcánica o relacionada. Kozyrev (nacido en San Petersburgo en 1908) trabajaba desde 1931 en el Observatorio de Púlkovo y era considerado uno de los astrofísicos más prometedores de su país. Alphonsus es un antiguo cráter de impacto de las tierras altas lunares, con cráteres de halo oscuro que algunos creen volcánicos y otros atribuyen a impactos; los cambios breves de luz o aspecto en la superficie se conocen como fenómenos lunares transitorios. Quince días después, dos observadores de San Diego dijeron haber visto una nube difusa que ocultó el pico central del cráter. La interpretación fue discutida: en 1966 Harold Urey escribió que los especialistas en espectroscopia de bandas eran muy escépticos, y añadió que los protones de alta energía probablemente habrían eliminado el grafito. No se ha admitido como un descubrimiento de volcanismo lunar. No consta como un «descubrimiento» de actividad volcánica admitido.",
     "fuentes": [
      {
       "titulo": "Britannica: Nikolay Aleksandrovich Kozyrev",
@@ -83638,7 +83638,7 @@ window.CRONO = {
    "fecha": {
     "desde": 2015
    },
-   "resumen": "Laudato si', publicada en junio de 2015, es la encíclica del papa Francisco sobre el cuidado de la casa común: presenta el cambio climático como un problema moral y ecológico y pide cambiar los modelos de producción y consumo.",
+   "resumen": "Laudato si' es la encíclica del papa Francisco sobre el cuidado de la casa común. Firmada el 24 de mayo de 2015 y presentada el 18 de junio, es la segunda de su pontificado y la primera escrita íntegramente por él. Hace una crítica severa del consumismo y del desarrollo irresponsable y pide una acción mundial rápida y unida contra la degradación ambiental y el cambio climático, con la propuesta de una ecología integral. Tuvo gran eco en la prensa internacional, centrado en las cuestiones ambientales, y la investigación académica ha estudiado sobre todo su significado y mucho menos su impacto real. En septiembre de ese año Francisco visitó la sede de las Naciones Unidas en Nueva York y habló ante la Asamblea General el día en que esta adoptó la Agenda 2030 para el Desarrollo Sostenible, con sus diecisiete objetivos; después visitó el museo y memorial del 11 de septiembre. Ya en 2019 una delegación ligada a la Compañía de Jesús participó por primera vez en el foro de la ONU que revisa esos objetivos, en Nueva York.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -83650,7 +83650,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Laudato si', publicada en junio de 2015, es la encíclica del papa Francisco sobre el cuidado de la casa común: presenta el cambio climático como un problema moral y ecológico y pide cambiar los modelos de producción y consumo. El 25 de septiembre de 2015, Francisco intervino ante la Asamblea General de la ONU en la misma jornada en que se adoptó la Agenda 2030 de Desarrollo Sostenible.",
+    "resumen": "Laudato si' es la encíclica del papa Francisco sobre el cuidado de la casa común. Firmada el 24 de mayo de 2015 y presentada el 18 de junio, es la segunda de su pontificado y la primera escrita íntegramente por él. Hace una crítica severa del consumismo y del desarrollo irresponsable y pide una acción mundial rápida y unida contra la degradación ambiental y el cambio climático, con la propuesta de una ecología integral. Tuvo gran eco en la prensa internacional, centrado en las cuestiones ambientales, y la investigación académica ha estudiado sobre todo su significado y mucho menos su impacto real. En septiembre de ese año Francisco visitó la sede de las Naciones Unidas en Nueva York y habló ante la Asamblea General el día en que esta adoptó la Agenda 2030 para el Desarrollo Sostenible, con sus diecisiete objetivos; después visitó el museo y memorial del 11 de septiembre. Ya en 2019 una delegación ligada a la Compañía de Jesús participó por primera vez en el foro de la ONU que revisa esos objetivos, en Nueva York.",
     "fuentes": [
      {
       "titulo": "El Papa Francisco presenta su encíclica sobre clima y medio ambiente",
@@ -86647,7 +86647,7 @@ window.CRONO = {
     "texto": "años 70 (descubierta en 1981)",
     "fuente": "oficial"
    },
-   "resumen": "Logia masónica que Licio Gelli convirtió en una red secreta de políticos, militares, empresarios y periodistas. La lista de miembros apareció en 1981 y la logia se disolvió por ley en 1982.",
+   "resumen": "Propaganda Due, conocida como P2, fue una logia masónica italiana que existía desde 1877 y que, bajo Licio Gelli, al frente desde 1970, se convirtió en una red de influencia en la magistratura, el Parlamento, las fuerzas armadas y la prensa, con actividades también en Uruguay, Brasil y Argentina. En 1976 el Gran Oriente de Italia le retiró el reconocimiento. Las conexiones del banquero Roberto Calvi, presidente del Banco Ambrosiano, con Gelli llevaron a la policía a registrar en marzo de 1981 la casa de este en Arezzo, donde halló una lista de más de 900 adherentes, entre ellos altos funcionarios del Estado y dos antiguos primeros ministros. Una comisión parlamentaria presidida por Tina Anselmi concluyó que era una organización criminal sin reconocimiento legal, aunque no halló pruebas de delitos concretos que se le hubieran encargado. Gelli y un general miembro de la logia fueron condenados en firme en 1995 por obstruir la investigación de la matanza de la estación de Bolonia de 1980. Se ha discutido su papel en el asesinato de Aldo Moro.",
    "segun": [
     {
      "autor": "guillermo-masarellano",
@@ -86667,7 +86667,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Logia masónica que Licio Gelli convirtió en una red secreta de políticos, militares, empresarios y periodistas. La lista de miembros apareció en 1981 y la logia se disolvió por ley en 1982. Estuvo implicada en el escándalo del Banco Ambrosiano, ligado al banco vaticano (IOR). La lista salió de un registro judicial en casa de Gelli, no de una revelación voluntaria. No consta que naciera de Gladio.",
+    "resumen": "Propaganda Due, conocida como P2, fue una logia masónica italiana que existía desde 1877 y que, bajo Licio Gelli, al frente desde 1970, se convirtió en una red de influencia en la magistratura, el Parlamento, las fuerzas armadas y la prensa, con actividades también en Uruguay, Brasil y Argentina. En 1976 el Gran Oriente de Italia le retiró el reconocimiento. Las conexiones del banquero Roberto Calvi, presidente del Banco Ambrosiano, con Gelli llevaron a la policía a registrar en marzo de 1981 la casa de este en Arezzo, donde halló una lista de más de 900 adherentes, entre ellos altos funcionarios del Estado y dos antiguos primeros ministros. Una comisión parlamentaria presidida por Tina Anselmi concluyó que era una organización criminal sin reconocimiento legal, aunque no halló pruebas de delitos concretos que se le hubieran encargado. Gelli y un general miembro de la logia fueron condenados en firme en 1995 por obstruir la investigación de la matanza de la estación de Bolonia de 1980. Se ha discutido su papel en el asesinato de Aldo Moro. No consta que naciera de Gladio.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Propaganda Due",
@@ -86820,7 +86820,7 @@ window.CRONO = {
     "margen": 1,
     "texto": "2021"
    },
-   "resumen": "Logias inglesas cedidas como centros de vacunación del covid.",
+   "resumen": "Durante la campaña de vacunación contra la COVID-19 en el Reino Unido, varios locales masónicos se usaron como centros de vacunación. La campaña británica comenzó el 8 de diciembre de 2020 y priorizó a las personas más vulnerables por grupos de edad. En febrero de 2021 la Gran Logia Unida de Inglaterra, que gobierna a la mayoría de los masones de Inglaterra y Gales y remonta su origen a 1717, animó a sus miembros a hacer voluntariado y ofreció sus locales para administrar las vacunas. Varios edificios funcionaron como centros atendidos por personal del servicio público de salud: Halsey Hall, en Hertfordshire, desde el 15 de enero, con capacidad prevista de hasta mil dosis diarias, y el centro masónico de Welling, donde se vacunó a más de dos mil personas en dos días. El informe anual de la logia confirma también salas en Cheshire, Gales del Sur y Kent, con miembros como acomodadores y algunos administrando vacunas. Fue una cesión de espacios y voluntarios, no una campaña sanitaria propia de la masonería.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -86832,7 +86832,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "En febrero de 2021 la Gran Logia Unida de Inglaterra animó a sus miembros a hacer voluntariado y ofreció sus locales para administrar las vacunas de la covid-19; varios edificios masónicos, como Halsey Hall en Hertfordshire, funcionaron como centros de vacunación atendidos por personal del NHS. Fue una cesión de espacios y de voluntarios, no una campaña sanitaria propia de la masonería.",
+    "resumen": "Durante la campaña de vacunación contra la COVID-19 en el Reino Unido, varios locales masónicos se usaron como centros de vacunación. La campaña británica comenzó el 8 de diciembre de 2020 y priorizó a las personas más vulnerables por grupos de edad. En febrero de 2021 la Gran Logia Unida de Inglaterra, que gobierna a la mayoría de los masones de Inglaterra y Gales y remonta su origen a 1717, animó a sus miembros a hacer voluntariado y ofreció sus locales para administrar las vacunas. Varios edificios funcionaron como centros atendidos por personal del servicio público de salud: Halsey Hall, en Hertfordshire, desde el 15 de enero, con capacidad prevista de hasta mil dosis diarias, y el centro masónico de Welling, donde se vacunó a más de dos mil personas en dos días. El informe anual de la logia confirma también salas en Cheshire, Gales del Sur y Kent, con miembros como acomodadores y algunos administrando vacunas. Fue una cesión de espacios y voluntarios, no una campaña sanitaria propia de la masonería.",
     "fuentes": [
      {
       "titulo": "UGLE, «Freemasons invited to volunteer for vaccination drive» (10-02-2021)",
@@ -86953,7 +86953,7 @@ window.CRONO = {
     "aprox": true,
     "texto": "década de 1960"
    },
-   "resumen": "En los años 60 ocho países habrían manipulado el precio del oro desde el BPI para sostenerlo en 35 dólares; su sucesor sería el Comité de Mercado.",
+   "resumen": "El London Gold Pool fue un acuerdo de cooperación entre ocho bancos centrales, el de Estados Unidos y siete europeos, para defender el precio oficial del oro en 35 dólares la onza mediante intervenciones en el mercado de Londres. Se enmarcaba en el sistema de Bretton Woods, acordado en 1944 por delegados de 44 países, del que salieron el Fondo Monetario Internacional y el Banco Mundial. El pacto se cerró en noviembre de 1961: cada país aportaba oro a un fondo común y Estados Unidos se comprometía a igualar las aportaciones de los demás. Funcionó unos seis años, pero hacia 1965 ya no podía compensar la salida de reservas, agravada por la expansión monetaria estadounidense, en parte para financiar la guerra de Vietnam. En marzo de 1968, ante una fuerte demanda, se cerró el mercado londinense y se celebró una conferencia en Washington. El Banco de Pagos Internacionales, fundado en 1930 y propiedad de bancos centrales, sitúa en las reuniones de aquel fondo el origen de su actual Comité de Mercado, hoy formado por altos cargos de 27 bancos centrales, aunque no es su heredero formal.",
    "segun": [
     {
      "autor": "jorge-guerra",
@@ -86974,7 +86974,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "oficial": {
-    "resumen": "El London Gold Pool fue un acuerdo de ocho bancos centrales (el de EE. UU. y siete europeos) para defender el precio oficial del oro, 35 dólares la onza, en el mercado de Londres. Se creó en noviembre de 1961 y se hundió en marzo de 1968. Lo gestionaban el BPI y el Banco de Inglaterra: en Basilea se coordinaban las decisiones y en Londres las ejecutaba el Banco de Inglaterra. El autor acierta en el fondo; el Comité de Mercado del BPI actual no es heredero formal del Pool, aunque el BPI sitúa ahí su origen.",
+    "resumen": "El London Gold Pool fue un acuerdo de cooperación entre ocho bancos centrales, el de Estados Unidos y siete europeos, para defender el precio oficial del oro en 35 dólares la onza mediante intervenciones en el mercado de Londres. Se enmarcaba en el sistema de Bretton Woods, acordado en 1944 por delegados de 44 países, del que salieron el Fondo Monetario Internacional y el Banco Mundial. El pacto se cerró en noviembre de 1961: cada país aportaba oro a un fondo común y Estados Unidos se comprometía a igualar las aportaciones de los demás. Funcionó unos seis años, pero hacia 1965 ya no podía compensar la salida de reservas, agravada por la expansión monetaria estadounidense, en parte para financiar la guerra de Vietnam. En marzo de 1968, ante una fuerte demanda, se cerró el mercado londinense y se celebró una conferencia en Washington. El Banco de Pagos Internacionales, fundado en 1930 y propiedad de bancos centrales, sitúa en las reuniones de aquel fondo el origen de su actual Comité de Mercado, hoy formado por altos cargos de 27 bancos centrales, aunque no es su heredero formal. El autor acierta en el fondo; el Comité de Mercado del BPI actual no es heredero formal del Pool, aunque el BPI sitúa ahí su origen.",
     "fuentes": [
      {
       "titulo": "BPI: historia del Comité de Mercado",
@@ -89843,7 +89843,7 @@ window.CRONO = {
     "aprox": true,
     "fuente": "oficial"
    },
-   "resumen": "La teoría de Nikolái Kozyrev, de 1958, según la cual el tiempo es una fuerza activa. Kozyrev expuso su «mecánica causal», en la que el tiempo es una fuerza activa, en 1958.",
+   "resumen": "La teoría del tiempo de Nikolái Kozyrev, también llamada mecánica causal, sostiene que el tiempo es una fuerza activa que genera energía en el universo. Su autor (1908-1983), astrónomo y astrofísico soviético del Observatorio de Púlkovo, desarrolló esas ideas desde finales de los años cuarenta y las expuso en 1958 en el libro Mecánica causal o asimétrica en aproximación lineal. Sostenía que la energía de las estrellas no podía explicarse solo por reacciones termonucleares e intentó aplicar su teoría a ese problema, mientras la física establecida explica la energía del Sol por fusión nuclear. Tras un artículo muy elogioso publicado en la prensa literaria en 1959, físicos soviéticos destacados como Ígor Tamm la criticaron en Pravda, y en enero de 1960 la Academia de Ciencias de la URSS nombró una comisión para examinarla, que concluyó que no permitía sacar conclusiones firmes. No forma parte de la física aceptada. Kozyrev siguió trabajando en su confirmación experimental hasta su muerte y sus ideas tuvieron continuadores, algunos de cuyos trabajos, como los de campos de torsión, se consideran hoy pseudocientíficos.",
    "segun": [
     {
      "autor": "nacho-lopez-cabanas",
@@ -89911,7 +89911,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: la teoría de Nikolái Kozyrev, de 1958, según la cual el tiempo es una fuerza activa. Kozyrev expuso su «mecánica causal», en la que el tiempo es una fuerza activa, en 1958. Físicos soviéticos destacados (Artsimovich, Kapitsa, Tamm) la criticaron severamente y no forma parte de la física aceptada. La física oficial explica la energía del Sol por fusión nuclear. Época y lugar: Unión Soviética, en la Guerra Fría (1958).",
+    "resumen": "La teoría del tiempo de Nikolái Kozyrev, también llamada mecánica causal, sostiene que el tiempo es una fuerza activa que genera energía en el universo. Su autor (1908-1983), astrónomo y astrofísico soviético del Observatorio de Púlkovo, desarrolló esas ideas desde finales de los años cuarenta y las expuso en 1958 en el libro Mecánica causal o asimétrica en aproximación lineal. Sostenía que la energía de las estrellas no podía explicarse solo por reacciones termonucleares e intentó aplicar su teoría a ese problema, mientras la física establecida explica la energía del Sol por fusión nuclear. Tras un artículo muy elogioso publicado en la prensa literaria en 1959, físicos soviéticos destacados como Ígor Tamm la criticaron en Pravda, y en enero de 1960 la Academia de Ciencias de la URSS nombró una comisión para examinarla, que concluyó que no permitía sacar conclusiones firmes. No forma parte de la física aceptada. Kozyrev siguió trabajando en su confirmación experimental hasta su muerte y sus ideas tuvieron continuadores, algunos de cuyos trabajos, como los de campos de torsión, se consideran hoy pseudocientíficos.",
     "fuentes": [
      {
       "titulo": "Memoria sobre la obra de Kozyrev (rmi.tsu.ge, vol. 12)",
@@ -91484,7 +91484,7 @@ window.CRONO = {
     "fuente": "autor"
    },
    "fecha_autor": "«hoy en día, 2023»",
-   "resumen": "Tesis según la cual casas reales y nobles tienen participaciones importantes en farmacéuticas, petroleras, bancos y fabricantes de coches. En los accionariados comprobados, los de Shell y Bayer, el capital está repartido entre fondos y no consta una participación significativa de las casas citadas.",
+   "resumen": "La idea de que las casas reales europeas controlan grandes multinacionales como accionistas no está respaldada por los registros de accionariado consultados en 2023. Es cierto que las monarquías conservan patrimonios y participaciones, unas públicas y otras privadas, lo que alimenta esa creencia. Pero en las dos empresas comprobadas el capital está muy repartido entre fondos y gestoras. En Shell, compañía energética nacida en 1907 de la unión de la Royal Dutch Petroleum neerlandesa y la «Shell» Transport and Trading británica, hoy con sede en Londres, el mayor accionista declarado es BlackRock, con un 8,27 %. En Bayer, farmacéutica alemana fundada en 1863 que lanzó la aspirina y tiene su sede en Leverkusen, ningún accionista supera el 4 % y el mayor es Amundi, con un 3,19 %. En ninguno de los dos casos consta una participación significativa de las casas reales citadas. Solo se han revisado esas dos empresas, de modo que no cabe extender la conclusión a otras compañías. La unión de 1907 buscaba competir a escala mundial con la estadounidense Standard Oil.",
    "segun": [
     {
      "autor": "giuseppe-nocera",
@@ -91528,7 +91528,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "En los accionariados consultados el capital está atomizado entre fondos institucionales: en Shell el mayor accionista declarado es BlackRock (un 8,27 %) y en Bayer ninguno supera el 4 % (Amundi, un 3,19 %). No consta en esos registros una participación significativa de las casas reales que cita el autor. Solo se han comprobado Shell y Bayer, no el resto de empresas.",
+    "resumen": "La idea de que las casas reales europeas controlan grandes multinacionales como accionistas no está respaldada por los registros de accionariado consultados en 2023. Es cierto que las monarquías conservan patrimonios y participaciones, unas públicas y otras privadas, lo que alimenta esa creencia. Pero en las dos empresas comprobadas el capital está muy repartido entre fondos y gestoras. En Shell, compañía energética nacida en 1907 de la unión de la Royal Dutch Petroleum neerlandesa y la «Shell» Transport and Trading británica, hoy con sede en Londres, el mayor accionista declarado es BlackRock, con un 8,27 %. En Bayer, farmacéutica alemana fundada en 1863 que lanzó la aspirina y tiene su sede en Leverkusen, ningún accionista supera el 4 % y el mayor es Amundi, con un 3,19 %. En ninguno de los dos casos consta una participación significativa de las casas reales citadas. Solo se han revisado esas dos empresas, de modo que no cabe extender la conclusión a otras compañías. La unión de 1907 buscaba competir a escala mundial con la estadounidense Standard Oil. No consta en esos registros una participación significativa de las casas reales que cita el autor.",
     "fuentes": [
      {
       "titulo": "ADVFN: Shell plc (SHEL) holders",
@@ -95042,7 +95042,7 @@ window.CRONO = {
     "texto": "años 50",
     "fuente": "autor"
    },
-   "resumen": "En los años 50 trabajaron en Egipto varios exnazis como asesores militares y propagandistas, entre ellos Johann von Leers (convertido al islam como Omar Amin) y Alois Brunner.",
+   "resumen": "En los años cincuenta, varios antiguos nazis encontraron trabajo en Egipto como asesores militares, propagandistas y técnicos, sobre todo a partir de la llegada al poder de Mohamed Naguib en 1952 y durante la etapa de Nasser. En 1953 Reinhard Gehlen, que ya colaboraba indirectamente con la CIA, envió a Otto Skorzeny, antiguo jefe de comandos de las SS, como asesor militar de Naguib; este reunió a antiguos oficiales de las SS y la Wehrmacht, además de dos jefes de la Gestapo. Johann von Leers, propagandista antisemita del ministerio de Goebbels, se convirtió al islam como Omar Amin y dirigió la propaganda contra Israel hasta su muerte en 1965. Alois Brunner, responsable de la deportación de más de cien mil judíos, huyó a Egipto en 1954 y después a Siria. El país empleó además a científicos alemanes en un programa de cohetes, contra el que Israel lanzó en 1962 la llamada Operación Damocles, con cartas bomba y secuestros. Después se supo que el Mossad había reclutado a exnazis para espiar a países árabes, entre ellos, según varias versiones, al propio Skorzeny. Que este entrenara a Yasir Arafat se afirma, pero sin confirmación firme.",
    "segun": [
     {
      "autor": "guillermo-masarellano",
@@ -95062,7 +95062,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "En los años 50 trabajaron en Egipto varios exnazis como asesores militares y propagandistas, entre ellos Johann von Leers (convertido al islam como Omar Amin) y Alois Brunner. La participación de Skorzeny como asesor está documentada. Que entrenara a Arafat lo afirman la Wikipedia en inglés y obras de divulgación, sin que se haya hallado un documento o estudio que lo confirme.",
+    "resumen": "En los años cincuenta, varios antiguos nazis encontraron trabajo en Egipto como asesores militares, propagandistas y técnicos, sobre todo a partir de la llegada al poder de Mohamed Naguib en 1952 y durante la etapa de Nasser. En 1953 Reinhard Gehlen, que ya colaboraba indirectamente con la CIA, envió a Otto Skorzeny, antiguo jefe de comandos de las SS, como asesor militar de Naguib; este reunió a antiguos oficiales de las SS y la Wehrmacht, además de dos jefes de la Gestapo. Johann von Leers, propagandista antisemita del ministerio de Goebbels, se convirtió al islam como Omar Amin y dirigió la propaganda contra Israel hasta su muerte en 1965. Alois Brunner, responsable de la deportación de más de cien mil judíos, huyó a Egipto en 1954 y después a Siria. El país empleó además a científicos alemanes en un programa de cohetes, contra el que Israel lanzó en 1962 la llamada Operación Damocles, con cartas bomba y secuestros. Después se supo que el Mossad había reclutado a exnazis para espiar a países árabes, entre ellos, según varias versiones, al propio Skorzeny. Que este entrenara a Yasir Arafat se afirma, pero sin confirmación firme. Que entrenara a Arafat lo afirman la Wikipedia en inglés y obras de divulgación, sin que se haya hallado un documento o estudio que lo confirme.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Johann von Leers",
@@ -96262,7 +96262,7 @@ window.CRONO = {
     "desde": 1974,
     "fuente": "oficial"
    },
-   "resumen": "El NSSM 200 se encargó el 24-4-1974 (firmado por Kissinger) para estudiar las implicaciones del crecimiento de la población mundial para la seguridad y los intereses de EE. UU., y se completó en diciembre de 1974.",
+   "resumen": "El Memorando de Estudio de Seguridad Nacional 200 (NSSM 200), conocido como Informe Kissinger, es un estudio interno del Gobierno de Estados Unidos sobre las implicaciones del crecimiento de la población mundial para la seguridad y los intereses exteriores del país. Lo pidió el presidente Richard Nixon el 24 de abril de 1974, con la firma de Henry Kissinger, en vísperas de la Conferencia Mundial de Población que la ONU celebró en Bucarest ese agosto con 135 países. El informe se completó el 10 de diciembre de 1974 y cuatro días después se envió al presidente Gerald Ford un resumen de sus recomendaciones. Su tesis central era que el crecimiento demográfico de los países menos desarrollados preocupaba a la seguridad nacional estadounidense, porque podía provocar disturbios e inestabilidad política. El texto, hoy desclasificado, consta de una parte analítica, con capítulos sobre demografía, alimentos, minerales y combustible, desarrollo y seguridad, y de otra de recomendaciones de política. Tanto el memorando como la conferencia han dado pie a numerosas teorías conspirativas de signo neomaltusiano.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -96274,7 +96274,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "El NSSM 200 se encargó el 24-4-1974 (firmado por Kissinger) para estudiar las implicaciones del crecimiento de la población mundial para la seguridad y los intereses de EE. UU., y se completó en diciembre de 1974. Es un estudio interno del Consejo de Seguridad Nacional, hoy desclasificado.",
+    "resumen": "El Memorando de Estudio de Seguridad Nacional 200 (NSSM 200), conocido como Informe Kissinger, es un estudio interno del Gobierno de Estados Unidos sobre las implicaciones del crecimiento de la población mundial para la seguridad y los intereses exteriores del país. Lo pidió el presidente Richard Nixon el 24 de abril de 1974, con la firma de Henry Kissinger, en vísperas de la Conferencia Mundial de Población que la ONU celebró en Bucarest ese agosto con 135 países. El informe se completó el 10 de diciembre de 1974 y cuatro días después se envió al presidente Gerald Ford un resumen de sus recomendaciones. Su tesis central era que el crecimiento demográfico de los países menos desarrollados preocupaba a la seguridad nacional estadounidense, porque podía provocar disturbios e inestabilidad política. El texto, hoy desclasificado, consta de una parte analítica, con capítulos sobre demografía, alimentos, minerales y combustible, desarrollo y seguridad, y de otra de recomendaciones de política. Tanto el memorando como la conferencia han dado pie a numerosas teorías conspirativas de signo neomaltusiano.",
     "fuentes": [
      {
       "titulo": "FRUS 1969-76: NSSM 200 (24-4-1974)",
@@ -96546,7 +96546,7 @@ window.CRONO = {
     "desde": 1951,
     "fuente": "oficial"
    },
-   "resumen": "En 1951 se fundaron en Malmö el Movimiento Social Europeo, alianza neofascista impulsada por el MSI y Oswald Mosley, y una escisión más radical, el Nuevo Orden Europeo, con sede en Suiza.",
+   "resumen": "El Nuevo Orden Europeo fue una red neofascista de ámbito europeo nacida en 1951 como escisión radical de otra alianza creada ese mismo año, el Movimiento Social Europeo. El impulso partió del Movimiento Social Italiano, que en 1950 había reunido en Roma a Oswald Mosley, a representantes de la Falange y a otras figuras de extrema derecha. En un segundo congreso en Malmö surgió el Movimiento Social Europeo, dirigido por un consejo de cuatro con el sueco Per Engdahl al frente, que proponía un imperio europeo anticomunista y corporativo. Un grupo encabezado por René Binet lo consideró tibio en lo racial y en el anticomunismo y formó en Zúrich, con Gaston-Armand Amaudruz, una oficina de enlace. Esta tomó en 1954 el nombre de Nuevo Orden Europeo, con secretaría en Lausana dirigida por Amaudruz; defendía un orden mundial basado en la jerarquía racial y negaba el Holocausto. A sus reuniones asistieron miembros de la Falange, del MSI y del Partido Socialista del Reich. En 1955 la disputa por el Tirol del Sur provocó la salida de grupos de habla alemana. La red sobrevivió de forma intermitente, con Amaudruz como figura visible.",
    "segun": [
     {
      "autor": "guillermo-masarellano",
@@ -96558,7 +96558,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "En 1951 se fundaron en Malmö el Movimiento Social Europeo, alianza neofascista impulsada por el MSI y Oswald Mosley, y una escisión más radical, el Nuevo Orden Europeo, con sede en Suiza.",
+    "resumen": "El Nuevo Orden Europeo fue una red neofascista de ámbito europeo nacida en 1951 como escisión radical de otra alianza creada ese mismo año, el Movimiento Social Europeo. El impulso partió del Movimiento Social Italiano, que en 1950 había reunido en Roma a Oswald Mosley, a representantes de la Falange y a otras figuras de extrema derecha. En un segundo congreso en Malmö surgió el Movimiento Social Europeo, dirigido por un consejo de cuatro con el sueco Per Engdahl al frente, que proponía un imperio europeo anticomunista y corporativo. Un grupo encabezado por René Binet lo consideró tibio en lo racial y en el anticomunismo y formó en Zúrich, con Gaston-Armand Amaudruz, una oficina de enlace. Esta tomó en 1954 el nombre de Nuevo Orden Europeo, con secretaría en Lausana dirigida por Amaudruz; defendía un orden mundial basado en la jerarquía racial y negaba el Holocausto. A sus reuniones asistieron miembros de la Falange, del MSI y del Partido Socialista del Reich. En 1955 la disputa por el Tirol del Sur provocó la salida de grupos de habla alemana. La red sobrevivió de forma intermitente, con Amaudruz como figura visible.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Nuevo Orden Europeo",
@@ -96883,7 +96883,7 @@ window.CRONO = {
     "texto": "enero–febrero de 1961",
     "fuente": "oficial"
    },
-   "resumen": "La Organización del Ejército Secreto (OAS), contraria a la independencia de Argelia, se fundó a comienzos de 1961 en Madrid por militares y activistas franceses refugiados en la España de Franco; cometió atentados en Argelia y Francia.",
+   "resumen": "La Organización del Ejército Secreto (OAS) fue un grupo armado contrario a la independencia de Argelia, fundado en enero de 1961 en Madrid, en la España de Franco. Surgió como respuesta al referéndum del 8 de enero de 1961, que abría la puerta a una salida negociada, y en un momento de creciente oposición a la política de De Gaulle entre los ciudadanos de origen europeo y un sector de musulmanes partidarios de seguir siendo franceses. La crearon Raoul Salan, Pierre Lagaillarde y Jean-Jacques Susini, junto a otros militares franceses como Yves Guérin-Sérac. Contó con apoyos en la extrema derecha europea, entre ellos el activista italiano Guido Giannettini. Sus acciones, al principio selectivas, derivaron en un terrorismo cada vez más indiscriminado en Francia, Argelia y otros países europeos; en marzo de 1962 llegó a colocar más de cien bombas al día, con hospitales y escuelas entre sus objetivos. Los acuerdos de Evian concedieron la independencia a Argelia y marcaron el éxodo de los europeos. Salan fue capturado en abril y la organización declaró el alto el fuego en junio de 1962.",
    "segun": [
     {
      "autor": "guillermo-masarellano",
@@ -96895,7 +96895,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "La Organización del Ejército Secreto (OAS), contraria a la independencia de Argelia, se fundó a comienzos de 1961 en Madrid por militares y activistas franceses refugiados en la España de Franco; cometió atentados en Argelia y Francia.",
+    "resumen": "La Organización del Ejército Secreto (OAS) fue un grupo armado contrario a la independencia de Argelia, fundado en enero de 1961 en Madrid, en la España de Franco. Surgió como respuesta al referéndum del 8 de enero de 1961, que abría la puerta a una salida negociada, y en un momento de creciente oposición a la política de De Gaulle entre los ciudadanos de origen europeo y un sector de musulmanes partidarios de seguir siendo franceses. La crearon Raoul Salan, Pierre Lagaillarde y Jean-Jacques Susini, junto a otros militares franceses como Yves Guérin-Sérac. Contó con apoyos en la extrema derecha europea, entre ellos el activista italiano Guido Giannettini. Sus acciones, al principio selectivas, derivaron en un terrorismo cada vez más indiscriminado en Francia, Argelia y otros países europeos; en marzo de 1962 llegó a colocar más de cien bombas al día, con hospitales y escuelas entre sus objetivos. Los acuerdos de Evian concedieron la independencia a Argelia y marcaron el éxodo de los europeos. Salan fue capturado en abril y la organización declaró el alto el fuego en junio de 1962.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Organisation de l'armée secrète",
@@ -97342,7 +97342,7 @@ window.CRONO = {
     "desde": 1951,
     "fuente": "autor"
    },
-   "resumen": "La OIM se creó en 1951 y es organismo conexo de la ONU desde 2016; tiene sede en Ginebra.",
+   "resumen": "La Organización Internacional para las Migraciones (OIM) es un organismo intergubernamental dedicado a las personas migrantes. Nació en 1951 como Comité Intergubernamental Provisional para los Movimientos Migratorios de Europa, creado para atender a la multitud de desplazados y refugiados de la posguerra. Empezó como un organismo logístico que organizó el traslado de casi un millón de migrantes en los años cincuenta, en competencia con las agencias de viajes privadas. Cambió de nombre en 1952 y en 1980, y adoptó el actual en 1989. Obtuvo el estatus de observador en la Asamblea General de la ONU en 1992 y en 2016 pasó a ser organización asociada a las Naciones Unidas. Apoyó el Pacto Mundial para la Migración, adoptado en Marrakech en diciembre de 2018, que no es jurídicamente vinculante y reconoce la soberanía de los Estados sobre su política migratoria; la OIM coordina la red de la ONU creada para aplicarlo. Cuenta con 174 Estados miembros y declaró en 2024 un presupuesto de unos 3.700 millones de dólares procedentes de aportaciones voluntarias. Ha recibido críticas de organizaciones de derechos humanos por gestionar centros para solicitantes de asilo por encargo de Australia.",
    "segun": [
     {
      "autor": "giuseppe-nocera",
@@ -97354,7 +97354,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "La OIM se creó en 1951 y es organismo conexo de la ONU desde 2016; tiene sede en Ginebra. Que controle a los migrantes es lectura de Nocera.",
+    "resumen": "La Organización Internacional para las Migraciones (OIM) es un organismo intergubernamental dedicado a las personas migrantes. Nació en 1951 como Comité Intergubernamental Provisional para los Movimientos Migratorios de Europa, creado para atender a la multitud de desplazados y refugiados de la posguerra. Empezó como un organismo logístico que organizó el traslado de casi un millón de migrantes en los años cincuenta, en competencia con las agencias de viajes privadas. Cambió de nombre en 1952 y en 1980, y adoptó el actual en 1989. Obtuvo el estatus de observador en la Asamblea General de la ONU en 1992 y en 2016 pasó a ser organización asociada a las Naciones Unidas. Apoyó el Pacto Mundial para la Migración, adoptado en Marrakech en diciembre de 2018, que no es jurídicamente vinculante y reconoce la soberanía de los Estados sobre su política migratoria; la OIM coordina la red de la ONU creada para aplicarlo. Cuenta con 174 Estados miembros y declaró en 2024 un presupuesto de unos 3.700 millones de dólares procedentes de aportaciones voluntarias. Ha recibido críticas de organizaciones de derechos humanos por gestionar centros para solicitantes de asilo por encargo de Australia. Que controle a los migrantes es lectura de Nocera.",
     "fuentes": [
      {
       "titulo": "Wikipedia: OIM",
@@ -97648,7 +97648,7 @@ window.CRONO = {
    "fecha": {
     "desde": 2013
    },
-   "resumen": "Guía de la OMS que simplifica el sistema de alertas de pandemia de gripe.",
+   "resumen": "En junio de 2013 la Organización Mundial de la Salud (OMS) publicó la guía provisional «Pandemic Influenza Risk Management», que cambió la forma de describir las fases de una pandemia de gripe y sustituyó a la versión de 2009. La organización había publicado su guía de preparación en 1999 y la revisó en 2005 y en 2009; la última revisión se cerró antes de que apareciera el virus H1N1. Con aquel sistema, la OMS declaró la pandemia de gripe A el 11 de junio de 2009, al elevar la fase al nivel 6, y anunció su fin en agosto de 2010. La guía de 2013 pasó de seis fases a cuatro fases globales, llamadas interpandémica, alerta, pandemia y transición, definió la pandemia como el periodo de propagación global de la gripe humana causada por un nuevo subtipo e incorporó la valoración de la gravedad. Además, separó esas fases de la determinación de una emergencia de salud pública de importancia internacional, que corresponde al director general asesorado por un comité de emergencia según el Reglamento Sanitario Internacional.",
    "segun": [
     {
      "autor": "jorge-guerra",
@@ -97661,7 +97661,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: una guía de la OMS de junio de 2013 que cambia cómo se describen las fases de una pandemia de gripe. En junio de 2013 la OMS publicó la guía provisional «Pandemic Influenza Risk Management», que sustituye a la de 2009: pasa de seis a cuatro fases globales (interpandémica, alerta, pandemia y transición), define la pandemia como periodo de propagación global de gripe humana por un nuevo subtipo e incorpora la valoración de la gravedad. Antes se declaraba cuando había brotes comunitarios en al menos dos regiones de la OMS y en dos países de una región, así que la descripción del autor es en parte correcta; la OMS dijo que cambiaba el sistema tras las críticas a su gestión de la gripe A de 2009. Es una guía sobre la gripe, no un protocolo general para cualquier enfermedad. Época y lugar: Ginebra (Suiza), sede de la OMS, 2013.",
+    "resumen": "En junio de 2013 la Organización Mundial de la Salud (OMS) publicó la guía provisional «Pandemic Influenza Risk Management», que cambió la forma de describir las fases de una pandemia de gripe y sustituyó a la versión de 2009. La organización había publicado su guía de preparación en 1999 y la revisó en 2005 y en 2009; la última revisión se cerró antes de que apareciera el virus H1N1. Con aquel sistema, la OMS declaró la pandemia de gripe A el 11 de junio de 2009, al elevar la fase al nivel 6, y anunció su fin en agosto de 2010. La guía de 2013 pasó de seis fases a cuatro fases globales, llamadas interpandémica, alerta, pandemia y transición, definió la pandemia como el periodo de propagación global de la gripe humana causada por un nuevo subtipo e incorporó la valoración de la gravedad. Además, separó esas fases de la determinación de una emergencia de salud pública de importancia internacional, que corresponde al director general asesorado por un comité de emergencia según el Reglamento Sanitario Internacional. Antes se declaraba cuando había brotes comunitarios en al menos dos regiones de la OMS y en dos países de una región, así que la descripción del autor es en parte correcta; la OMS dijo que cambiaba el sistema tras las críticas a su gestión de la gripe A de 2009.",
     "fuentes": [
      {
       "titulo": "KFF: WHO publishes new plan on how to alert the world about possible flu pandemics (2013)",
@@ -98095,7 +98095,7 @@ window.CRONO = {
     "texto": "2009–2016"
    },
    "fecha_autor": "sin fecha («supuestas pandemias»)",
-   "resumen": "Críticas a que la OMS exageró tres crisis sanitarias y las farmacéuticas se beneficiaron.",
+   "resumen": "La actuación de la Organización Mundial de la Salud (OMS) ante la gripe A de 2009, la epidemia de ébola de 2014-2016 y la del virus del zika recibió fuertes críticas. La pandemia de gripe A, causada por el virus H1N1, se declaró en 2009 y se desarrollaron con rapidez vacunas de las que varios países compraron grandes cantidades. En 2010 un diputado alemán del Consejo de Europa acusó a la organización de haber declarado una falsa pandemia; la OMS respondió que era real, y la directora de la revista médica BMJ publicó que algunos de sus expertos tenían vínculos financieros con fabricantes de antivirales y vacunas. En el ébola, la primera epidemia de esa enfermedad de tal magnitud, se le reprochó la tardanza: Médicos Sin Fronteras denunció la falta de ayuda y un borrador interno admitió errores. La epidemia de zika, iniciada en Brasil en 2015, se produjo sin vacuna segura ni cura conocida. La acusación de que se infló el pánico para beneficiar a las farmacéuticas no está comprobada en lo que se refiere al ébola y al zika.",
    "segun": [
     {
      "autor": "jorge-guerra",
@@ -98108,7 +98108,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: las críticas a cómo la OMS gestionó la gripe A, el ébola y el zika, y la sospecha de que las farmacéuticas se beneficiaron. En 2010 el comité de salud de la Asamblea Parlamentaria del Consejo de Europa denunció «graves deficiencias» de transparencia en la gestión de la gripe A y la posible influencia de la industria; la OMS y los fabricantes lo negaron y expertos en salud pública lo rechazaron. La OMS declaró la pandemia de H1N1 el 11-6-2009; resultó menos grave de lo temido y varios países quedaron con excedentes de vacunas. En 2013 la OMS simplificó su sistema de alertas tras las críticas. Sobre el ébola (2014–2016) y el zika no se ha contrastado la acusación de inflar el pánico para vender reservas. Época y lugar: Ginebra (Suiza), sede de la OMS, y los países afectados (2009-2016). En junio de 2010 el BMJ publicó que tres expertos que ayudaron a redactar la guía de pandemia de la OMS de 2004 habían trabajado para fabricantes de antivirales o vacunas, y que la OMS no lo hizo público; la OMS negó la influencia de la industria.",
+    "resumen": "La actuación de la Organización Mundial de la Salud (OMS) ante la gripe A de 2009, la epidemia de ébola de 2014-2016 y la del virus del zika recibió fuertes críticas. La pandemia de gripe A, causada por el virus H1N1, se declaró en 2009 y se desarrollaron con rapidez vacunas de las que varios países compraron grandes cantidades. En 2010 un diputado alemán del Consejo de Europa acusó a la organización de haber declarado una falsa pandemia; la OMS respondió que era real, y la directora de la revista médica BMJ publicó que algunos de sus expertos tenían vínculos financieros con fabricantes de antivirales y vacunas. En el ébola, la primera epidemia de esa enfermedad de tal magnitud, se le reprochó la tardanza: Médicos Sin Fronteras denunció la falta de ayuda y un borrador interno admitió errores. La epidemia de zika, iniciada en Brasil en 2015, se produjo sin vacuna segura ni cura conocida. La acusación de que se infló el pánico para beneficiar a las farmacéuticas no está comprobada en lo que se refiere al ébola y al zika. Sobre el ébola (2014–2016) y el zika no se ha contrastado la acusación de inflar el pánico para vender reservas.",
     "fuentes": [
      {
       "titulo": "Consejo de Europa (PACE): Swine flu, unjustified scare, waste of public money",
@@ -98597,7 +98597,7 @@ window.CRONO = {
     "desde": 1960,
     "fuente": "autor"
    },
-   "resumen": "Organización de Países Exportadores de Petróleo, fundada en Bagdad en septiembre de 1960 por cinco países productores y con sede en Viena desde 1965.",
+   "resumen": "La Organización de Países Exportadores de Petróleo (OPEP) nació el 14 de septiembre de 1960, en una conferencia celebrada en Bagdad, con cinco miembros fundadores: Irán, Irak, Kuwait, Arabia Saudí y Venezuela. Ya en 1949 Venezuela había invitado a otros exportadores a intercambiar información, en un mercado dominado por las grandes petroleras multinacionales conocidas como las «Siete Hermanas». En los años setenta los Estados miembros tomaron el control de la industria y ganaron voz en la fijación de precios, en un periodo marcado por dos grandes crisis: la de 1973, con el embargo árabe, y la de 1979, con la revolución iraní. En 1982 la organización adoptó por primera vez cuotas de producción, y el abandono por Arabia Saudí de su papel de productor regulador contribuyó al desplome de precios de 1986. A finales de 2016 se creó la OPEP+, que reúne a los miembros y a otros productores. Tras salidas como las de Angola, Ecuador, Indonesia, Catar y los Emiratos Árabes Unidos, que la dejó en 2026, cuenta con once miembros.",
    "segun": [
     {
      "autor": "giuseppe-nocera",
@@ -98609,7 +98609,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "La OPEP se fundó en Bagdad en septiembre de 1960 por cinco países productores y tiene su sede en Viena desde 1965. Que dependa jerárquicamente del WEC es tesis de Nocera.",
+    "resumen": "La Organización de Países Exportadores de Petróleo (OPEP) nació el 14 de septiembre de 1960, en una conferencia celebrada en Bagdad, con cinco miembros fundadores: Irán, Irak, Kuwait, Arabia Saudí y Venezuela. Ya en 1949 Venezuela había invitado a otros exportadores a intercambiar información, en un mercado dominado por las grandes petroleras multinacionales conocidas como las «Siete Hermanas». En los años setenta los Estados miembros tomaron el control de la industria y ganaron voz en la fijación de precios, en un periodo marcado por dos grandes crisis: la de 1973, con el embargo árabe, y la de 1979, con la revolución iraní. En 1982 la organización adoptó por primera vez cuotas de producción, y el abandono por Arabia Saudí de su papel de productor regulador contribuyó al desplome de precios de 1986. A finales de 2016 se creó la OPEP+, que reúne a los miembros y a otros productores. Tras salidas como las de Angola, Ecuador, Indonesia, Catar y los Emiratos Árabes Unidos, que la dejó en 2026, cuenta con once miembros. Que dependa jerárquicamente del WEC es tesis de Nocera.",
     "fuentes": [
      {
       "titulo": "Wikipedia: OPEP",
@@ -98968,7 +98968,7 @@ window.CRONO = {
     "hasta": 1990,
     "fuente": "oficial"
    },
-   "resumen": "Red «stay-behind» de la OTAN en Italia para resistir una posible invasión soviética, creada en 1956 y revelada por el primer ministro Andreotti en 1990.",
+   "resumen": "La Operación Gladio fue una red clandestina de tipo «stay-behind» organizada en Italia para resistir tras las líneas enemigas, mediante sabotaje y guerrilla, ante una posible invasión soviética. Estas redes nacieron de la decisión británica y estadounidense, tras la Segunda Guerra Mundial, de crear estructuras con antiguos miembros del servicio británico de operaciones especiales. La rama italiana se organizó bajo el ministro de Defensa Paolo Taviani. En 1984 el terrorista neofascista Vincenzo Vinciguerra reveló durante un juicio la existencia de la red, y el 24 de octubre de 1990 la confirmó ante la Cámara de Diputados el primer ministro Giulio Andreotti, que habló de una estructura de información y salvaguarda con alijos de armas y oficiales de reserva, entregó una lista de 622 civiles y dijo que se habían desmantelado 127 depósitos. La red se ha vinculado con diversos episodios de violencia política, en Italia y fuera de ella; en España se ha señalado el caso de Montejurra de 1976, en el que participó el neofascista Stefano Delle Chiaie. Otras atribuciones, como supuestos campos de entrenamiento en Canarias, se han considerado disparatadas.",
    "segun": [
     {
      "autor": "guillermo-masarellano",
@@ -99052,7 +99052,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Red «stay-behind» de la OTAN en Italia para resistir una posible invasión soviética, creada en 1956 y revelada por el primer ministro Andreotti en 1990. Investigaciones judiciales la relacionaron con la «estrategia de la tensión». No consta que Borghese la dirigiera ni que la financiaran fundaciones Rockefeller o Mellon; sí que Angleton, de la OSS, lo rescató en 1945.",
+    "resumen": "La Operación Gladio fue una red clandestina de tipo «stay-behind» organizada en Italia para resistir tras las líneas enemigas, mediante sabotaje y guerrilla, ante una posible invasión soviética. Estas redes nacieron de la decisión británica y estadounidense, tras la Segunda Guerra Mundial, de crear estructuras con antiguos miembros del servicio británico de operaciones especiales. La rama italiana se organizó bajo el ministro de Defensa Paolo Taviani. En 1984 el terrorista neofascista Vincenzo Vinciguerra reveló durante un juicio la existencia de la red, y el 24 de octubre de 1990 la confirmó ante la Cámara de Diputados el primer ministro Giulio Andreotti, que habló de una estructura de información y salvaguarda con alijos de armas y oficiales de reserva, entregó una lista de 622 civiles y dijo que se habían desmantelado 127 depósitos. La red se ha vinculado con diversos episodios de violencia política, en Italia y fuera de ella; en España se ha señalado el caso de Montejurra de 1976, en el que participó el neofascista Stefano Delle Chiaie. Otras atribuciones, como supuestos campos de entrenamiento en Canarias, se han considerado disparatadas. No consta que Borghese la dirigiera ni que la financiaran fundaciones Rockefeller o Mellon; sí que Angleton, de la OSS, lo rescató en 1945.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Operación Gladio",
@@ -101838,7 +101838,7 @@ window.CRONO = {
     "desde": 1952,
     "fuente": "autor"
    },
-   "resumen": "La Organización Mundial de Aduanas es una organización intergubernamental que coordina y armoniza los procedimientos aduaneros de sus países miembros. El Consejo de Cooperación Aduanera empezó a funcionar en 1952 en Bruselas y tomó el nombre de Organización Mundial de Aduanas en 1994.",
+   "resumen": "La Organización Mundial de Aduanas (OMA) es el organismo intergubernamental que se ocupa de las cuestiones aduaneras. Nació como Consejo de Cooperación Aduanera y adoptó su nombre actual en 1994. Su origen está en la reconstrucción de posguerra: en 1947 un comité europeo de cooperación económica creó un grupo para estudiar una unión aduanera compatible con el Acuerdo General sobre Aranceles y Comercio (GATT), y de ese trabajo salió la convención firmada en Bruselas en 1950. La convención entró en vigor en 1952 y el consejo celebró su primera sesión en Bruselas el 26 de enero de 1953, con 17 miembros fundadores. Más tarde se extendió fuera de Europa, en especial con los países surgidos de la descolonización. Desde 1988 rige el Sistema Armonizado, que sirve para clasificar las mercancías, y administra los aspectos técnicos de los acuerdos sobre valoración en aduana y normas de origen de la Organización Mundial del Comercio. Sus miembros controlan las aduanas de 187 países, por las que pasa más del 98 % del comercio internacional. Se ocupa de la seguridad de la cadena de suministro, el contrabando y las falsificaciones, y la dirige desde 2024 el estadounidense Ian Saunders.",
    "segun": [
     {
      "autor": "giuseppe-nocera",
@@ -101850,7 +101850,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "El Consejo de Cooperación Aduanera empezó a funcionar en 1952 en Bruselas y tomó el nombre de Organización Mundial de Aduanas en 1994. Sus programas de apoyo a los Objetivos de Desarrollo Sostenible son públicos; su papel de control global es tesis de Nocera.",
+    "resumen": "La Organización Mundial de Aduanas (OMA) es el organismo intergubernamental que se ocupa de las cuestiones aduaneras. Nació como Consejo de Cooperación Aduanera y adoptó su nombre actual en 1994. Su origen está en la reconstrucción de posguerra: en 1947 un comité europeo de cooperación económica creó un grupo para estudiar una unión aduanera compatible con el Acuerdo General sobre Aranceles y Comercio (GATT), y de ese trabajo salió la convención firmada en Bruselas en 1950. La convención entró en vigor en 1952 y el consejo celebró su primera sesión en Bruselas el 26 de enero de 1953, con 17 miembros fundadores. Más tarde se extendió fuera de Europa, en especial con los países surgidos de la descolonización. Desde 1988 rige el Sistema Armonizado, que sirve para clasificar las mercancías, y administra los aspectos técnicos de los acuerdos sobre valoración en aduana y normas de origen de la Organización Mundial del Comercio. Sus miembros controlan las aduanas de 187 países, por las que pasa más del 98 % del comercio internacional. Se ocupa de la seguridad de la cadena de suministro, el contrabando y las falsificaciones, y la dirige desde 2024 el estadounidense Ian Saunders. Sus programas de apoyo a los Objetivos de Desarrollo Sostenible son públicos; su papel de control global es tesis de Nocera.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Organización Mundial de Aduanas",
@@ -103166,7 +103166,7 @@ window.CRONO = {
     "desde": 2003,
     "fuente": "oficial"
    },
-   "resumen": "Empresa de análisis de datos.",
+   "resumen": "Palantir Technologies es una empresa estadounidense que desarrolla programas para integrar y analizar grandes volúmenes de datos. La fundaron en 2003 en Palo Alto Peter Thiel, Alex Karp, Stephen Cohen, Joe Lonsdale y Nathan Gettings, cuando los atentados del 11 de septiembre habían abierto el debate sobre los poderes de vigilancia. Thiel, nacido en Fráncfort en 1967, cofundador de PayPal y primer inversor externo de Facebook, pagó el prototipo y preside la compañía; Karp es su consejero delegado. Entre los primeros financiadores figura el fondo de inversión ligado a la CIA. Trabaja para agencias federales como la CIA, la NSA o el FBI, para otros gobiernos y para empresas, y en 2023 obtuvo un contrato del sistema de salud inglés para unir los datos de pacientes. Cotiza en bolsa desde 2020. Organizaciones de derechos civiles la acusan de extender la vigilancia y la llamada policía predictiva, y la Asociación Médica Británica criticó su contrato por la privacidad; la empresa lo niega y otros señalan que no recoge datos, sino que analiza los de sus clientes.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -103239,7 +103239,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Palantir Technologies es una empresa estadounidense que desarrolla software de integración y análisis de datos. Se fundó en 2003 en Palo Alto (California) por Peter Thiel, Alex Karp, Stephen Cohen, Joe Lonsdale y Nathan Gettings, y hoy tiene su sede en Miami. Sus clientes son agencias federales, gobiernos estatales y locales, organizaciones internacionales y empresas privadas; sus cuatro sistemas principales son Gotham, Foundry, Apollo y AIP. Peter Thiel nació en Fráncfort del Meno (Hesse) en 1967; Alex Karp se doctoró en la Universidad Goethe de Fráncfort. No hay relación documentada con la casa de Hesse.",
+    "resumen": "Palantir Technologies es una empresa estadounidense que desarrolla programas para integrar y analizar grandes volúmenes de datos. La fundaron en 2003 en Palo Alto Peter Thiel, Alex Karp, Stephen Cohen, Joe Lonsdale y Nathan Gettings, cuando los atentados del 11 de septiembre habían abierto el debate sobre los poderes de vigilancia. Thiel, nacido en Fráncfort en 1967, cofundador de PayPal y primer inversor externo de Facebook, pagó el prototipo y preside la compañía; Karp es su consejero delegado. Entre los primeros financiadores figura el fondo de inversión ligado a la CIA. Trabaja para agencias federales como la CIA, la NSA o el FBI, para otros gobiernos y para empresas, y en 2023 obtuvo un contrato del sistema de salud inglés para unir los datos de pacientes. Cotiza en bolsa desde 2020. Organizaciones de derechos civiles la acusan de extender la vigilancia y la llamada policía predictiva, y la Asociación Médica Británica criticó su contrato por la privacidad; la empresa lo niega y otros señalan que no recoge datos, sino que analiza los de sus clientes. No hay relación documentada con la casa de Hesse.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Palantir Technologies",
@@ -103600,7 +103600,7 @@ window.CRONO = {
     "hasta": 2023,
     "fuente": "oficial"
    },
-   "resumen": "La COVID-19 es la enfermedad infecciosa causada por el virus SARS-CoV-2; la OMS declaró la pandemia el 11 de marzo de 2020.",
+   "resumen": "La pandemia de COVID-19 fue la propagación mundial de la enfermedad infecciosa causada por el coronavirus SARS-CoV-2. Los primeros casos se identificaron en diciembre de 2019 en Wuhan (China), como neumonías de origen desconocido, muchas relacionadas con un mercado de mariscos. El virus se considera de origen zoonótico, aunque no se ha identificado el reservorio. La enfermedad produce fiebre, tos, dificultad respiratoria y fatiga, y en los casos graves neumonía y fallo de órganos. La Organización Mundial de la Salud (OMS) declaró la pandemia el 11 de marzo de 2020 y dio por terminada la emergencia internacional el 5 de mayo de 2023. Los gobiernos respondieron con restricciones de viajes, cuarentenas, confinamientos y cierres, mientras circulaban desinformación y teorías conspirativas. En diciembre de 2020 comenzó la vacunación, tras una carrera entre empresas y centros de investigación; las vacunas reducen la probabilidad y la gravedad de la infección, aunque no impiden por completo el contagio, y su reparto fue muy desigual entre países ricos y pobres. Hasta finales de 2020 los Estados ya habían comprado por adelantado más de 10.000 millones de dosis.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -103701,7 +103701,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: la COVID-19 es una enfermedad infecciosa causada por el SARS-CoV-2. Produce fiebre, tos, dificultad respiratoria, dolor muscular y fatiga; en los casos graves, neumonía, síndrome de dificultad respiratoria aguda, sepsis y choque circulatorio. Según Wikipedia, hasta 2024 habían muerto 6.881.955 personas. La OMS declaró la pandemia el 11-3-2020. Los CDC y la FDA describen la PCR de SARS-CoV-2 como prueba diseñada para detectar el virus; la afirmación de que no distingue el virus es falsa. El CDC retiró en 2021 el panel PCR original y lo sustituyó por uno multiplex que también detecta gripe. Época y lugar: Mundial, con los primeros casos en Wuhan (China) a finales de 2019.",
+    "resumen": "La pandemia de COVID-19 fue la propagación mundial de la enfermedad infecciosa causada por el coronavirus SARS-CoV-2. Los primeros casos se identificaron en diciembre de 2019 en Wuhan (China), como neumonías de origen desconocido, muchas relacionadas con un mercado de mariscos. El virus se considera de origen zoonótico, aunque no se ha identificado el reservorio. La enfermedad produce fiebre, tos, dificultad respiratoria y fatiga, y en los casos graves neumonía y fallo de órganos. La Organización Mundial de la Salud (OMS) declaró la pandemia el 11 de marzo de 2020 y dio por terminada la emergencia internacional el 5 de mayo de 2023. Los gobiernos respondieron con restricciones de viajes, cuarentenas, confinamientos y cierres, mientras circulaban desinformación y teorías conspirativas. En diciembre de 2020 comenzó la vacunación, tras una carrera entre empresas y centros de investigación; las vacunas reducen la probabilidad y la gravedad de la infección, aunque no impiden por completo el contagio, y su reparto fue muy desigual entre países ricos y pobres. Hasta finales de 2020 los Estados ya habían comprado por adelantado más de 10.000 millones de dosis. Los CDC y la FDA describen la PCR de SARS-CoV-2 como prueba diseñada para detectar el virus; la afirmación de que no distingue el virus es falsa.",
     "fuentes": [
      {
       "titulo": "OMS: cronología COVID-19",
@@ -104502,7 +104502,7 @@ window.CRONO = {
     "texto": "años 60 – 1991",
     "fuente": "oficial"
    },
-   "resumen": "Investigación estatal soviética en fenómenos psíquicos.",
+   "resumen": "La parapsicología en la Unión Soviética fue la investigación sobre supuestos fenómenos psíquicos, como la telepatía o la telequinesis, que allí recibió el nombre de «psicotrónica». La parapsicología estudia la percepción extrasensorial y otras experiencias paranormales; el término psicotrónica nació a finales de los años sesenta en Checoslovaquia como una alternativa de apariencia materialista a la parapsicología considerada burguesa, impulsada por Zdeněk Rejdák. La URSS financió durante décadas trabajos de este tipo, con investigaciones y congresos regulares, que combinaron métodos fantásticos e ineficaces con intentos científicos y pseudocientíficos de influir en la conciencia. Un repaso publicado en 2013 estima que aquella investigación costó cientos de millones de dólares. A mediados de los sesenta, el laboratorio de Leningrado fundado por Vasíliev era el único centro universitario del país dedicado a ella. En Novosibirsk, el médico y académico Vlail Kaznachéyev, director del Instituto de Medicina Clínica y Experimental creado en 1970, investigó una posible comunicación a distancia entre células; según otro académico, al revisarla especialistas el efecto no se confirmó, y sus trabajos se consideran pseudocientíficos.",
    "segun": [
     {
      "autor": "artur-sala",
@@ -104523,7 +104523,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: la investigación soviética sobre fenómenos psíquicos, a la que la URSS llamó «psicotrónica». La URSS financió durante décadas investigación sobre fenómenos psíquicos, que llamó «psicotrónica», coordinada en los años 60 a 80 por la Academia de Ciencias y después por el Comité Estatal de Ciencia y Técnica, con participación de Defensa y el KGB; un repaso de 2013 estima su coste en cientos de millones de dólares. Vlail Kaznachéyev dirigió en Novosibirsk el Instituto de Medicina Clínica y Experimental, donde su grupo hizo entre los años 60 y 80 muchos experimentos sobre una posible comunicación no química entre cultivos de células; los intentos de confirmar efectos de este tipo han dado resultados dispares. Las fuentes consultadas no recogen una carrera universitaria de parapsicología ni pruebas de que las leyes físicas cambien con el tiempo. Época y lugar: Unión Soviética, en la Guerra Fría (años 60-1991).",
+    "resumen": "La parapsicología en la Unión Soviética fue la investigación sobre supuestos fenómenos psíquicos, como la telepatía o la telequinesis, que allí recibió el nombre de «psicotrónica». La parapsicología estudia la percepción extrasensorial y otras experiencias paranormales; el término psicotrónica nació a finales de los años sesenta en Checoslovaquia como una alternativa de apariencia materialista a la parapsicología considerada burguesa, impulsada por Zdeněk Rejdák. La URSS financió durante décadas trabajos de este tipo, con investigaciones y congresos regulares, que combinaron métodos fantásticos e ineficaces con intentos científicos y pseudocientíficos de influir en la conciencia. Un repaso publicado en 2013 estima que aquella investigación costó cientos de millones de dólares. A mediados de los sesenta, el laboratorio de Leningrado fundado por Vasíliev era el único centro universitario del país dedicado a ella. En Novosibirsk, el médico y académico Vlail Kaznachéyev, director del Instituto de Medicina Clínica y Experimental creado en 1970, investigó una posible comunicación a distancia entre células; según otro académico, al revisarla especialistas el efecto no se confirmó, y sus trabajos se consideran pseudocientíficos. Las fuentes consultadas no recogen una carrera universitaria de parapsicología ni pruebas de que las leyes físicas cambien con el tiempo.",
     "fuentes": [
      {
       "titulo": "S. Kernbach, Unconventional research in USSR and Russia (arXiv, 2013)",
@@ -107366,7 +107366,7 @@ window.CRONO = {
     "desde": 1956
    },
    "fecha_autor": "«1925» (según Nocera)",
-   "resumen": "El IMEMO se creó en 1956 como sucesor del Instituto de Economía y Política Mundiales (1925-1948), dentro de la Academia de Ciencias de la URSS y hoy lleva el nombre de Yevgueni Primakov; es un instituto de investigación sobre economía y política internacional.",
+   "resumen": "El Instituto Primakov de Economía Mundial y Relaciones Internacionales, conocido por las siglas IMEMO, es un centro de investigación ruso dedicado a la economía y la política internacional. Se fundó en Moscú en 1956 como organización sin ánimo de lucro dentro de la Academia de Ciencias y se presenta como sucesor del Instituto de Economía y Política Mundiales, que existió entre 1925 y 1948. Entre sus directores figuran Anushaván Arzumanián, Nikolái Inozémtsev, Alexander Yákovlev, Vladlén Martýnov, Nodari Simonia y Alexander Dynkin, que lo dirigió desde 2006 y es su presidente desde 2016. El más conocido es Yevgueni Primakov: entró como investigador en 1962, fue subdirector entre 1970 y 1977 y lo dirigió de 1985 a 1989. Después presidió una de las cámaras del parlamento soviético, dirigió el servicio de inteligencia exterior de Rusia, fue ministro de Asuntos Exteriores y primer ministro entre 1998 y 1999. En agosto de 2015 el instituto adoptó su nombre actual en su memoria y mantiene su condición de entidad sin ánimo de lucro vinculada a la Academia de Ciencias.",
    "segun": [
     {
      "autor": "giuseppe-nocera",
@@ -107378,7 +107378,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "El IMEMO se creó en 1956 como sucesor del Instituto de Economía y Política Mundiales (1925-1948), dentro de la Academia de Ciencias de la URSS y hoy lleva el nombre de Yevgueni Primakov; es un instituto de investigación sobre economía y política internacional. La equiparación con Chatham House como brazo de lobby es de Nocera.",
+    "resumen": "El Instituto Primakov de Economía Mundial y Relaciones Internacionales, conocido por las siglas IMEMO, es un centro de investigación ruso dedicado a la economía y la política internacional. Se fundó en Moscú en 1956 como organización sin ánimo de lucro dentro de la Academia de Ciencias y se presenta como sucesor del Instituto de Economía y Política Mundiales, que existió entre 1925 y 1948. Entre sus directores figuran Anushaván Arzumanián, Nikolái Inozémtsev, Alexander Yákovlev, Vladlén Martýnov, Nodari Simonia y Alexander Dynkin, que lo dirigió desde 2006 y es su presidente desde 2016. El más conocido es Yevgueni Primakov: entró como investigador en 1962, fue subdirector entre 1970 y 1977 y lo dirigió de 1985 a 1989. Después presidió una de las cámaras del parlamento soviético, dirigió el servicio de inteligencia exterior de Rusia, fue ministro de Asuntos Exteriores y primer ministro entre 1998 y 1999. En agosto de 2015 el instituto adoptó su nombre actual en su memoria y mantiene su condición de entidad sin ánimo de lucro vinculada a la Academia de Ciencias. La equiparación con Chatham House como brazo de lobby es de Nocera.",
     "fuentes": [
      {
       "titulo": "Wikipedia: IMEMO",
@@ -109980,7 +109980,7 @@ window.CRONO = {
    "fecha": {
     "desde": 1987
    },
-   "resumen": "El BPI goza en Suiza de inviolabilidad de sus edificios, exención fiscal e inmunidad de sus directivos. El estatuto jurídico del BPI en Suiza lo regula el Acuerdo de Sede firmado con el Consejo Federal suizo el 10 de febrero de 1987, que confirma los privilegios e inmunidades que el banco tiene desde su fundación en 1930; la Carta constitutiva de 1930 ya recogía exenciones fiscales.",
+   "resumen": "El Banco de Pagos Internacionales (BPI), propiedad de bancos centrales y con sede en Basilea, goza en Suiza de un estatuto especial de inmunidades y privilegios. Lo regula el Acuerdo de Sede firmado con el Consejo Federal suizo en Berna el 10 de febrero de 1987, con efecto desde el 1 de enero de ese año, que confirma los que el banco tiene desde su fundación en 1930. El acuerdo, de treinta artículos, le reconoce personalidad jurídica internacional e independencia y «libertad absoluta» de reunión, discusión y decisión, declara inviolables sus edificios, terrenos, archivos y documentos, permite usar códigos y valijas diplomáticas y concede protecciones a los miembros del consejo, a los representantes de bancos centrales, al presidente, al director general y a los funcionarios. Ya en 1936 el Protocolo de Bruselas, firmado por dieciséis gobiernos, había regulado inmunidades del banco sobre activos depositados en otros países. En cuanto a la transparencia, el BPI abrió su archivo histórico en 1998: los documentos de más de treinta años son consultables, salvo los que el propio banco decide reservar.",
    "segun": [
     {
      "autor": "jorge-guerra",
@@ -110020,7 +110020,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "oficial": {
-    "resumen": "El estatuto jurídico del BPI en Suiza lo regula el Acuerdo de Sede firmado con el Consejo Federal suizo el 10 de febrero de 1987, que confirma los privilegios e inmunidades que el banco tiene desde su fundación en 1930; la Carta constitutiva de 1930 ya recogía exenciones fiscales. El autor acierta en el fondo. No se ha abierto el texto del Acuerdo ni confirmado el plazo de 30 años para abrir archivos que menciona.",
+    "resumen": "El Banco de Pagos Internacionales (BPI), propiedad de bancos centrales y con sede en Basilea, goza en Suiza de un estatuto especial de inmunidades y privilegios. Lo regula el Acuerdo de Sede firmado con el Consejo Federal suizo en Berna el 10 de febrero de 1987, con efecto desde el 1 de enero de ese año, que confirma los que el banco tiene desde su fundación en 1930. El acuerdo, de treinta artículos, le reconoce personalidad jurídica internacional e independencia y «libertad absoluta» de reunión, discusión y decisión, declara inviolables sus edificios, terrenos, archivos y documentos, permite usar códigos y valijas diplomáticas y concede protecciones a los miembros del consejo, a los representantes de bancos centrales, al presidente, al director general y a los funcionarios. Ya en 1936 el Protocolo de Bruselas, firmado por dieciséis gobiernos, había regulado inmunidades del banco sobre activos depositados en otros países. En cuanto a la transparencia, el BPI abrió su archivo histórico en 1998: los documentos de más de treinta años son consultables, salvo los que el propio banco decide reservar. El autor acierta en el fondo. No se ha abierto el texto del Acuerdo ni confirmado el plazo de 30 años para abrir archivos que menciona.",
     "fuentes": [
      {
       "titulo": "BPI: información legal",
@@ -111259,7 +111259,7 @@ window.CRONO = {
     "hasta": 1957,
     "fuente": "oficial"
    },
-   "resumen": "Las autoridades de EE. UU. destruyeron publicaciones de Wilhelm Reich.",
+   "resumen": "La quema de los libros de Wilhelm Reich es la destrucción de publicaciones de este médico y psicoanalista austriaco (1897-1957), discípulo de Freud y autor de obras como La función del orgasmo, Análisis del carácter y La psicología de masas del fascismo. Sus libros ardieron primero en las quemas nazis de 1933. Instalado después en Estados Unidos, desarrolló la teoría del orgón y desde 1940 vendió los llamados acumuladores de orgón, a los que atribuía efectos curativos. En 1954 la fiscalía federal de Maine pidió prohibir su envío entre estados y su publicidad; Reich se negó a comparecer, alegando que ningún tribunal podía evaluar su trabajo, y la orden se dictó en rebeldía. En junio se destruyeron acumuladores, material de promoción y 251 ejemplares de sus libros, y el 23 de agosto de 1956 se quemaron en Nueva York unas seis toneladas de libros, revistas y papeles. La asociación de libertades civiles protestó, con poco eco. Reich perdió las apelaciones, ingresó en prisión en marzo de 1957 y murió ese año.",
    "segun": [
     {
      "autor": "artur-sala",
@@ -111279,7 +111279,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: la destrucción de publicaciones de Wilhelm Reich, primero por los nazis en 1933 y después por orden judicial en Estados Unidos en 1956. Los nazis incluyeron sus libros en las quemas de 1933. En EE. UU., tras una demanda de la FDA (1954) contra sus acumuladores de orgón, Reich fue condenado en 1956 por desacato, y en 1956 se quemaron unas seis toneladas de sus publicaciones por orden judicial. Murió en prisión en 1957. Las fuentes consultadas no documentan una quema en la URSS. El 23 de agosto de 1956 se quemaron seis toneladas de libros, revistas y papeles de Reich en el incinerador de Gansevoort, en Nueva York, entre ellos «La revolución sexual», «Análisis del carácter» y «La psicología de masas del fascismo». Época y lugar: Alemania nazi (1933) y Estados Unidos en la Guerra Fría (1956).",
+    "resumen": "La quema de los libros de Wilhelm Reich es la destrucción de publicaciones de este médico y psicoanalista austriaco (1897-1957), discípulo de Freud y autor de obras como La función del orgasmo, Análisis del carácter y La psicología de masas del fascismo. Sus libros ardieron primero en las quemas nazis de 1933. Instalado después en Estados Unidos, desarrolló la teoría del orgón y desde 1940 vendió los llamados acumuladores de orgón, a los que atribuía efectos curativos. En 1954 la fiscalía federal de Maine pidió prohibir su envío entre estados y su publicidad; Reich se negó a comparecer, alegando que ningún tribunal podía evaluar su trabajo, y la orden se dictó en rebeldía. En junio se destruyeron acumuladores, material de promoción y 251 ejemplares de sus libros, y el 23 de agosto de 1956 se quemaron en Nueva York unas seis toneladas de libros, revistas y papeles. La asociación de libertades civiles protestó, con poco eco. Reich perdió las apelaciones, ingresó en prisión en marzo de 1957 y murió ese año. Las fuentes consultadas no documentan una quema en la URSS.",
     "fuentes": [
      {
       "titulo": "Encyclopedia.com: Wilhelm Reich Trial, 1956",
@@ -115696,7 +115696,7 @@ window.CRONO = {
    "fecha": {
     "desde": 2013
    },
-   "resumen": "Los gobernadores de los grandes bancos centrales se reúnen cada dos meses en la sede del BPI en Basilea. El Comité Consultivo Económico es un grupo informal de los gobernadores del consejo del BPI, más los de India y Brasil y el director general; prepara propuestas para la Reunión de Economía Global (30 bancos centrales, cerca de cuatro quintos del PIB mundial).",
+   "resumen": "Las reuniones de gobernadores de bancos centrales en el Banco de Pagos Internacionales (BPI), en Basilea, son el centro de la actividad de esta institución desde su origen: en los años treinta eran mensuales y desde 1998 se celebran cada dos meses. De las antiguas reuniones de gobernadores del grupo de los diez países más industrializados salieron los foros actuales, entre ellos la Reunión de Economía Global, que reúne a unos treinta bancos centrales que suman cerca de cuatro quintas partes del producto mundial, y el Comité Consultivo Económico, limitado a 18 participantes: los gobernadores del consejo del BPI, los de India y Brasil y el director general, que prepara propuestas para la reunión global. En noviembre de 2011 se nombró presidente de ambos foros al gobernador del Banco de Inglaterra, Mervyn King, que los presidía a comienzos de 2013. Ese junio dejó el banco, y desde el 1 de julio le sustituyó al frente de ambos Agustín Carstens, gobernador del Banco de México, mientras que Mario Draghi le relevó en el grupo de gobernadores y supervisores.",
    "segun": [
     {
      "autor": "jorge-guerra",
@@ -115771,7 +115771,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "oficial": {
-    "resumen": "El Comité Consultivo Económico es un grupo informal de los gobernadores del consejo del BPI, más los de India y Brasil y el director general; prepara propuestas para la Reunión de Economía Global (30 bancos centrales, cerca de cuatro quintos del PIB mundial). Se reúnen en Basilea en domingo, como en septiembre de 2012. Mervyn King presidía ambos foros desde noviembre de 2011 por tres años, así que a principios de 2013 era el presidente y dejó el Banco de Inglaterra en junio de 2013: lo que dice el autor encaja. No se ha abierto fuente que confirme quién le sucedió en la presidencia.",
+    "resumen": "Las reuniones de gobernadores de bancos centrales en el Banco de Pagos Internacionales (BPI), en Basilea, son el centro de la actividad de esta institución desde su origen: en los años treinta eran mensuales y desde 1998 se celebran cada dos meses. De las antiguas reuniones de gobernadores del grupo de los diez países más industrializados salieron los foros actuales, entre ellos la Reunión de Economía Global, que reúne a unos treinta bancos centrales que suman cerca de cuatro quintas partes del producto mundial, y el Comité Consultivo Económico, limitado a 18 participantes: los gobernadores del consejo del BPI, los de India y Brasil y el director general, que prepara propuestas para la reunión global. En noviembre de 2011 se nombró presidente de ambos foros al gobernador del Banco de Inglaterra, Mervyn King, que los presidía a comienzos de 2013. Ese junio dejó el banco, y desde el 1 de julio le sustituyó al frente de ambos Agustín Carstens, gobernador del Banco de México, mientras que Mario Draghi le relevó en el grupo de gobernadores y supervisores. Mervyn King presidía ambos foros desde noviembre de 2011 por tres años, así que a principios de 2013 era el presidente y dejó el Banco de Inglaterra en junio de 2013: lo que dice el autor encaja. No se ha abierto fuente que confirme quién le sucedió en la presidencia.",
     "fuentes": [
      {
       "titulo": "BPI: comunicado del Comité Consultivo Económico, 10-9-2012",
@@ -122503,7 +122503,7 @@ window.CRONO = {
    "fecha": {
     "desde": 1977
    },
-   "resumen": "Tras 47 años en un antiguo hotel junto a la estación de Basilea, el BPI pasó en 1977 a su sede actual en Centralbahnplatz 2.",
+   "resumen": "El Banco de Pagos Internacionales (BPI), fundado en enero de 1930 con sede en Basilea, se instaló en su torre actual en 1977. Antes había alquilado el antiguo Grand Hôtel et Savoy Hôtel Univers, junto a la estación central, pensando usarlo dos años; compró el inmueble en 1949 y lo ocupó hasta los años setenta, con una entrada discreta junto a una tienda de chocolate. En 1969 el arquitecto Martin Burckhardt presentó tres proyectos para un nuevo solar; la sociedad de patrimonio de la ciudad objetó la altura de la torre elegida, de 82 metros, que se redujo a 69,5 metros y 20 plantas, con forma cilíndrica. La primera piedra se puso en mayo de 1973, el banco empezó a trabajar en ella el 21 de marzo de 1977 y la inauguración oficial fue el 9 de mayo. Hoy es la sede administrativa del banco y, con el vecino edificio Botta, alberga unos 600 puestos; su archivo está catalogado como bien cultural de importancia nacional. Por acuerdos especiales, el edificio y su terreno son inviolables, con un trato parecido al de una embajada.",
    "segun": [
     {
      "autor": "jorge-guerra",
@@ -122523,7 +122523,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "oficial": {
-    "resumen": "El BPI alquiló en 1930 el Grand Hôtel et Savoy Hôtel Univers (Centralbahnstrasse 7, Basilea) pensando quedarse dos años y permaneció allí hasta 1977. La Torre, de Martin Burckhardt, se construyó de 1972 a 1977: el banco empezó a trabajar en ella el 21 de marzo de 1977 y se inauguró el 9 de mayo. El autor coincide.",
+    "resumen": "El Banco de Pagos Internacionales (BPI), fundado en enero de 1930 con sede en Basilea, se instaló en su torre actual en 1977. Antes había alquilado el antiguo Grand Hôtel et Savoy Hôtel Univers, junto a la estación central, pensando usarlo dos años; compró el inmueble en 1949 y lo ocupó hasta los años setenta, con una entrada discreta junto a una tienda de chocolate. En 1969 el arquitecto Martin Burckhardt presentó tres proyectos para un nuevo solar; la sociedad de patrimonio de la ciudad objetó la altura de la torre elegida, de 82 metros, que se redujo a 69,5 metros y 20 plantas, con forma cilíndrica. La primera piedra se puso en mayo de 1973, el banco empezó a trabajar en ella el 21 de marzo de 1977 y la inauguración oficial fue el 9 de mayo. Hoy es la sede administrativa del banco y, con el vecino edificio Botta, alberga unos 600 puestos; su archivo está catalogado como bien cultural de importancia nacional. Por acuerdos especiales, el edificio y su terreno son inviolables, con un trato parecido al de una embajada. El autor coincide.",
     "fuentes": [
      {
       "titulo": "BPI: edificios de Basilea",
@@ -123664,7 +123664,7 @@ window.CRONO = {
     "texto": "1971",
     "fuente": "oficial"
    },
-   "resumen": "Cambios económicos de 1971 de Nixon, entre ellos la cancelación unilateral de la convertibilidad directa del dólar en oro.",
+   "resumen": "El llamado shock de Nixon fue el conjunto de medidas económicas que el presidente estadounidense Richard Nixon anunció el 15 de agosto de 1971, la principal de ellas la suspensión de la convertibilidad del dólar en oro. El sistema monetario de posguerra, acordado en Bretton Woods en 1944, se basaba en que los países saldaban sus cuentas en dólares convertibles a 35 dólares la onza, con las demás monedas ligadas a él. Con el tiempo, el déficit de la balanza de pagos, el gasto de la guerra de Vietnam y una política monetaria inflacionista minaron la confianza: en 1966 los bancos centrales extranjeros tenían más dólares que oro Estados Unidos. En 1971 Alemania Occidental salió del sistema y Francia y Suiza tomaron medidas de desconfianza. Tras reunirse en secreto en Camp David con sus asesores, Nixon suspendió la convertibilidad. No abolió formalmente Bretton Woods, pero lo dejó inoperante; el dólar pasó de hecho a ser una moneda fiduciaria y en 1973 los principales países dejaron flotar sus monedas. El precio del oro en el mercado libre siguió presionando y en febrero de 1973 se anunció una nueva devaluación del dólar del 10 %.",
    "segun": [
     {
      "autor": "giuseppe-nocera",
@@ -123685,7 +123685,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "El «shock de Nixon» fue una serie de cambios que el presidente Richard Nixon hizo en 1971 en las políticas económicas y exteriores de Estados Unidos, como respuesta a la creciente inflación. Los más importantes fueron la congelación de precios y salarios, los recargos a las importaciones y la cancelación unilateral de la convertibilidad internacional directa del dólar al oro.",
+    "resumen": "El llamado shock de Nixon fue el conjunto de medidas económicas que el presidente estadounidense Richard Nixon anunció el 15 de agosto de 1971, la principal de ellas la suspensión de la convertibilidad del dólar en oro. El sistema monetario de posguerra, acordado en Bretton Woods en 1944, se basaba en que los países saldaban sus cuentas en dólares convertibles a 35 dólares la onza, con las demás monedas ligadas a él. Con el tiempo, el déficit de la balanza de pagos, el gasto de la guerra de Vietnam y una política monetaria inflacionista minaron la confianza: en 1966 los bancos centrales extranjeros tenían más dólares que oro Estados Unidos. En 1971 Alemania Occidental salió del sistema y Francia y Suiza tomaron medidas de desconfianza. Tras reunirse en secreto en Camp David con sus asesores, Nixon suspendió la convertibilidad. No abolió formalmente Bretton Woods, pero lo dejó inoperante; el dólar pasó de hecho a ser una moneda fiduciaria y en 1973 los principales países dejaron flotar sus monedas. El precio del oro en el mercado libre siguió presionando y en febrero de 1973 se anunció una nueva devaluación del dólar del 10 %.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Shock de Nixon",
@@ -139773,7 +139773,7 @@ window.CRONO = {
     "fuente": "autor"
    },
    "fecha_autor": "«en el 2018»",
-   "resumen": "El USS Enterprise (CVN-65) causó baja en 2017 y no pudo visitar Nápoles en 2018. La visita oficial de Carlos y Camila de Borbón-Dos Sicilias a Nápoles fue del 3 al 5 de noviembre de 2018 (aniversario de bodas y 25 años del movimiento neoborbónico), sin portaaviones.",
+   "resumen": "La noticia de que un portaaviones estadounidense recibió en Nápoles a Carlos de Borbón-Dos Sicilias en 2018 no tiene respaldo documental. El príncipe Carlos, duque de Castro, nacido en 1963, es uno de los dos pretendientes a la jefatura de la casa que reinó en las Dos Sicilias, un reino desaparecido en 1861 tras la expedición de Garibaldi y el sitio de Gaeta. Del 3 al 5 de noviembre de 2018 visitó oficialmente Nápoles con su esposa Camilla, coincidiendo con su aniversario de bodas y con los 25 años del movimiento neoborbónico, una forma de nostalgia por aquel reino. En esa visita no hubo portaaviones. Con el USS Enterprise, además, no pudo ocurrir: el primer portaaviones nuclear del mundo, en servicio desde 1961, fue dado de baja en 2017 y en abril de 2018 se completó su inactivación en Estados Unidos. En cuanto a las relaciones históricas, el Reino de Nápoles reconoció a Estados Unidos en 1796 y estableció relaciones plenas en 1832, con tratados de comercio y reclamaciones, pero sin alianza militar.",
    "segun": [
     {
      "autor": "giuseppe-nocera",
@@ -139785,7 +139785,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "El USS Enterprise (CVN-65) causó baja en 2017 y no pudo visitar Nápoles en 2018. La visita oficial de Carlos y Camila de Borbón-Dos Sicilias a Nápoles fue del 3 al 5 de noviembre de 2018 (aniversario de bodas y 25 años del movimiento neoborbónico), sin portaaviones. No se ha encontrado ninguna visita de un portaaviones estadounidense a Nápoles para recoger a Carlos de Borbón en 2018, ni esa conmemoración de 150 años.",
+    "resumen": "La noticia de que un portaaviones estadounidense recibió en Nápoles a Carlos de Borbón-Dos Sicilias en 2018 no tiene respaldo documental. El príncipe Carlos, duque de Castro, nacido en 1963, es uno de los dos pretendientes a la jefatura de la casa que reinó en las Dos Sicilias, un reino desaparecido en 1861 tras la expedición de Garibaldi y el sitio de Gaeta. Del 3 al 5 de noviembre de 2018 visitó oficialmente Nápoles con su esposa Camilla, coincidiendo con su aniversario de bodas y con los 25 años del movimiento neoborbónico, una forma de nostalgia por aquel reino. En esa visita no hubo portaaviones. Con el USS Enterprise, además, no pudo ocurrir: el primer portaaviones nuclear del mundo, en servicio desde 1961, fue dado de baja en 2017 y en abril de 2018 se completó su inactivación en Estados Unidos. En cuanto a las relaciones históricas, el Reino de Nápoles reconoció a Estados Unidos en 1796 y estableció relaciones plenas en 1832, con tratados de comercio y reclamaciones, pero sin alianza militar. No se ha encontrado ninguna visita de un portaaviones estadounidense a Nápoles para recoger a Carlos de Borbón en 2018, ni esa conmemoración de 150 años.",
     "fuentes": [
      {
       "titulo": "Real Casa di Borbone: visita oficial a Nápoles (5-11-2018)",
@@ -141281,7 +141281,7 @@ window.CRONO = {
     "hasta": 2001,
     "fuente": "oficial"
    },
-   "resumen": "Las obras del World Trade Center empezaron en 1966 y se inauguró en 1973; las torres gemelas fueron destruidas el 11-9-2001. El One World Trade Center abrió el 3-11-2014 y mide 1776 pies (año de la Declaración de Independencia).",
+   "resumen": "El World Trade Center es un complejo de rascacielos de oficinas del sur de Manhattan, en Nueva York. La idea se propuso en 1943, quedó aparcada y se retomó años después; en marzo de 1966 comenzó la demolición del barrio previo y las Torres Gemelas, diseñadas por Minoru Yamasaki, se levantaron desde 1968. El complejo se inauguró el 4 de abril de 1973, con un coste para la Autoridad Portuaria de unos 900 millones de dólares. Sufrió un incendio en 1975 y un atentado con bomba en 1993. En 1998 la Autoridad Portuaria decidió privatizarlo mediante arrendamiento, y el 24 de julio de 2001 cerró con Silverstein Properties un contrato de 99 años por 3.220 millones de dólares. Las torres fueron destruidas en los atentados del 11 de septiembre de 2001. Después se abrió un debate sobre el futuro del solar; en 2003 un concurso lo ganó el proyecto de Daniel Libeskind, revisado más tarde por desacuerdos con el arrendatario, Larry Silverstein. El nuevo edificio principal, el One World Trade Center, abrió en 2014 y mide 1776 pies, el año de la Declaración de Independencia.",
    "segun": [
     {
      "autor": "guillermo-masarellano",
@@ -141333,7 +141333,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Las obras del World Trade Center empezaron en 1966 y se inauguró en 1973; las torres gemelas fueron destruidas el 11-9-2001. El One World Trade Center abrió el 3-11-2014 y mide 1776 pies (año de la Declaración de Independencia). Tisha b'Av no cae el 11 de septiembre. Larry Silverstein tenía el arrendamiento desde julio de 2001; el edificio era de la Autoridad Portuaria. Fechas oficiales: primera piedra el 5-8-1966, inauguración el 4-4-1973, arrendamiento de 99 años a Larry Silverstein firmado el 24-7-2001, destrucción el 11-9-2001. Entre la primera piedra y la caída pasaron 35 años, no 33 (33 años serían de 1968 a 2001, desde el inicio de la obra del North Tower). 4 WTC abrió el 12 o 13-11-2013 y One WTC el 3-11-2014; mide 1.776 pies. Lo de Bush con Eclesiastés 9:11 y la amistad personal de Silverstein con Netanyahu no se han contrastado.",
+    "resumen": "El World Trade Center es un complejo de rascacielos de oficinas del sur de Manhattan, en Nueva York. La idea se propuso en 1943, quedó aparcada y se retomó años después; en marzo de 1966 comenzó la demolición del barrio previo y las Torres Gemelas, diseñadas por Minoru Yamasaki, se levantaron desde 1968. El complejo se inauguró el 4 de abril de 1973, con un coste para la Autoridad Portuaria de unos 900 millones de dólares. Sufrió un incendio en 1975 y un atentado con bomba en 1993. En 1998 la Autoridad Portuaria decidió privatizarlo mediante arrendamiento, y el 24 de julio de 2001 cerró con Silverstein Properties un contrato de 99 años por 3.220 millones de dólares. Las torres fueron destruidas en los atentados del 11 de septiembre de 2001. Después se abrió un debate sobre el futuro del solar; en 2003 un concurso lo ganó el proyecto de Daniel Libeskind, revisado más tarde por desacuerdos con el arrendatario, Larry Silverstein. El nuevo edificio principal, el One World Trade Center, abrió en 2014 y mide 1776 pies, el año de la Declaración de Independencia. Tisha b'Av no cae el 11 de septiembre. Entre la primera piedra y la caída pasaron 35 años, no 33 (33 años serían de 1968 a 2001, desde el inicio de la obra del North Tower). Lo de Bush con Eclesiastés 9:11 y la amistad personal de Silverstein con Netanyahu no se han contrastado.",
     "fuentes": [
      {
       "titulo": "Silverstein Properties: WTC Rebuilding Timeline",
@@ -141549,7 +141549,7 @@ window.CRONO = {
    "fecha": {
     "desde": 1961
    },
-   "resumen": "Nacimiento del WWF y quiénes lo dirigieron. El WWF (World Wildlife Fund, hoy World Wide Fund for Nature) se fundó el 29-4-1961 en Morges (Suiza), impulsado por Julian Huxley, Peter Scott, Max Nicholson y Anton Rupert, entre otros.",
+   "resumen": "El World Wildlife Fund, hoy World Wide Fund for Nature (WWF), es una fundación dedicada a la conservación de la naturaleza, concebida el 29 de abril de 1961 y con su primera oficina abierta ese septiembre en Morges (Suiza), en la sede de la Unión Internacional para la Conservación de la Naturaleza. La idea de un fondo para los animales en peligro la planteó Victor Stolan al biólogo Julian Huxley a raíz de unos artículos de este en el diario The Observer, y entre sus impulsores figuran también Peter Scott, Max Nicholson y Guy Mountfort. Su emblema, el panda, se inspiró en Chi Chi, del zoo de Londres. El príncipe Bernardo de los Países Bajos presidió la organización en sus primeros años y en 1970 creó con otros el fondo «1001» para financiarla. Con el tiempo pasó de dar subvenciones a ejecutar proyectos propios y amplió su campo a la biodiversidad, la contaminación y el clima. Ha recibido críticas por acusaciones de lavado verde y por abusos atribuidos a guardas financiados por ella en la cuenca del Congo.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -141569,7 +141569,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "El WWF (World Wildlife Fund, hoy World Wide Fund for Nature) se fundó el 29-4-1961 en Morges (Suiza), impulsado por Julian Huxley, Peter Scott, Max Nicholson y Anton Rupert, entre otros. Su emblema es el panda.",
+    "resumen": "El World Wildlife Fund, hoy World Wide Fund for Nature (WWF), es una fundación dedicada a la conservación de la naturaleza, concebida el 29 de abril de 1961 y con su primera oficina abierta ese septiembre en Morges (Suiza), en la sede de la Unión Internacional para la Conservación de la Naturaleza. La idea de un fondo para los animales en peligro la planteó Victor Stolan al biólogo Julian Huxley a raíz de unos artículos de este en el diario The Observer, y entre sus impulsores figuran también Peter Scott, Max Nicholson y Guy Mountfort. Su emblema, el panda, se inspiró en Chi Chi, del zoo de Londres. El príncipe Bernardo de los Países Bajos presidió la organización en sus primeros años y en 1970 creó con otros el fondo «1001» para financiarla. Con el tiempo pasó de dar subvenciones a ejecutar proyectos propios y amplió su campo a la biodiversidad, la contaminación y el clima. Ha recibido críticas por acusaciones de lavado verde y por abusos atribuidos a guardas financiados por ella en la cuenca del Congo.",
     "fuentes": [
      {
       "titulo": "WWF: Our history",
@@ -143249,7 +143249,7 @@ window.CRONO = {
     "desde": 1953,
     "fuente": "oficial"
    },
-   "resumen": "Guionista de cómics británico, autor de Watchmen y V de Vendetta.",
+   "resumen": "Alan Moore es un escritor y guionista de cómics británico, autor de obras como Watchmen, V de Vendetta y From Hell. Nació en Northampton el 18 de noviembre de 1953 en una familia obrera. Fue expulsado del instituto en 1970 por vender LSD, encadenó varios empleos y participó en fanzines y colectivos artísticos. Empezó a publicar en revistas británicas como 2000 AD y Warrior, y en 1983 la editorial estadounidense DC Comics lo fichó para La Cosa del Pantano, donde creó al personaje de John Constantine, un mago inglés de clase obrera. Después llegaron Watchmen y V de Vendetta, hasta que rompió con DC por los derechos de autor y el reparto de beneficios. Al cumplir cuarenta años se declaró mago ceremonial: sostiene que la magia y el arte son lo mismo, estudió la cábala y a Aleister Crowley y llevó esos temas a la serie Promethea. Pide que se retire su nombre de las adaptaciones de obras que no le pertenecen y renuncia al dinero que generan. Publicó la novela Jerusalem en 2016, dejó el cómic en 2019 y en 2024 inició la serie de novelas Long London.",
    "segun": [
     {
      "autor": "alberto-avila-salazar",
@@ -143262,7 +143262,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: escritor y guionista de cómics británico, nacido en Northampton en 1953, autor de Watchmen, V de Vendetta y From Hell.",
+    "resumen": "Alan Moore es un escritor y guionista de cómics británico, autor de obras como Watchmen, V de Vendetta y From Hell. Nació en Northampton el 18 de noviembre de 1953 en una familia obrera. Fue expulsado del instituto en 1970 por vender LSD, encadenó varios empleos y participó en fanzines y colectivos artísticos. Empezó a publicar en revistas británicas como 2000 AD y Warrior, y en 1983 la editorial estadounidense DC Comics lo fichó para La Cosa del Pantano, donde creó al personaje de John Constantine, un mago inglés de clase obrera. Después llegaron Watchmen y V de Vendetta, hasta que rompió con DC por los derechos de autor y el reparto de beneficios. Al cumplir cuarenta años se declaró mago ceremonial: sostiene que la magia y el arte son lo mismo, estudió la cábala y a Aleister Crowley y llevó esos temas a la serie Promethea. Pide que se retire su nombre de las adaptaciones de obras que no le pertenecen y renuncia al dinero que generan. Publicó la novela Jerusalem en 2016, dejó el cómic en 2019 y en 2024 inició la serie de novelas Long London.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Alan Moore",
@@ -146817,7 +146817,7 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "vivo": true,
-   "resumen": "Inventor italiano conocido por el ECAT, el generador de energía que presentó en 2011.",
+   "resumen": "Andrea Rossi es un empresario e inventor italiano, nacido en Milán el 3 de junio de 1950 y licenciado en Filosofía en 1973, conocido por promover el E-Cat o Energy Catalyzer, presentado como una fuente de calor basada en la fusión fría o en reacciones nucleares de baja energía. Antes había fundado Petroldragon, que aseguraba convertir residuos tóxicos en productos petrolíferos; las investigaciones abiertas tras las incautaciones de 1989 mostraron que ese petróleo nunca llegó al mercado y que se almacenaban o vertían ilegalmente mezclas peligrosas. En 1996 se trasladó a Estados Unidos. Intentó patentar el E-Cat desde 2008 y en 2011 hizo en Bolonia varias demostraciones con el físico Sergio Focardi, pero no encontraron una revista revisada por pares que publicara su explicación. En 2012 no aceptó el millón de dólares que le ofrecía un escéptico si demostraba que el aparato producía mucha más energía de la que consumía. La oficina de patentes estadounidense rechazó provisionalmente su solicitud en 2014 y, según la enciclopedia consultada, nunca se han hecho pruebas independientes del dispositivo. En 2016 demandó a la empresa que había comprado los derechos y en 2019 presentó un nuevo modelo, el E-Cat SK.",
    "segun": [
     {
      "autor": "artur-sala",
@@ -146837,7 +146837,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Empresario e inventor italiano (nacido en 1950), conocido por promover el E-Cat o Energy Catalyzer, un supuesto reactor de fusión fría presentado en 2011 con el físico Sergio Focardi. El dispositivo nunca ha sido validado de forma independiente y la comunidad científica lo considera no demostrado; la solicitud de patente internacional recibió en 2011 un informe desfavorable por contravenir las leyes de la física aceptadas. Rossi y Focardi decían que el aparato transmutaba níquel en cobre, no cobre en níquel.",
+    "resumen": "Andrea Rossi es un empresario e inventor italiano, nacido en Milán el 3 de junio de 1950 y licenciado en Filosofía en 1973, conocido por promover el E-Cat o Energy Catalyzer, presentado como una fuente de calor basada en la fusión fría o en reacciones nucleares de baja energía. Antes había fundado Petroldragon, que aseguraba convertir residuos tóxicos en productos petrolíferos; las investigaciones abiertas tras las incautaciones de 1989 mostraron que ese petróleo nunca llegó al mercado y que se almacenaban o vertían ilegalmente mezclas peligrosas. En 1996 se trasladó a Estados Unidos. Intentó patentar el E-Cat desde 2008 y en 2011 hizo en Bolonia varias demostraciones con el físico Sergio Focardi, pero no encontraron una revista revisada por pares que publicara su explicación. En 2012 no aceptó el millón de dólares que le ofrecía un escéptico si demostraba que el aparato producía mucha más energía de la que consumía. La oficina de patentes estadounidense rechazó provisionalmente su solicitud en 2014 y, según la enciclopedia consultada, nunca se han hecho pruebas independientes del dispositivo. En 2016 demandó a la empresa que había comprado los derechos y en 2019 presentó un nuevo modelo, el E-Cat SK. El dispositivo nunca ha sido validado de forma independiente y la comunidad científica lo considera no demostrado; la solicitud de patente internacional recibió en 2011 un informe desfavorable por contravenir las leyes de la física aceptadas. Rossi y Focardi decían que el aparato transmutaba níquel en cobre, no cobre en níquel.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Energy Catalyzer",
@@ -150360,7 +150360,7 @@ window.CRONO = {
     "desde": 1953,
     "fuente": "oficial"
    },
-   "resumen": "Presidente de la Reserva Federal de EE. UU. en 2013.",
+   "resumen": "Ben Shalom Bernanke es un economista estadounidense que presidió la Reserva Federal entre 2006 y 2014, durante la crisis financiera de 2008. Nació en Augusta (Georgia) el 13 de diciembre de 1953 y creció en Dillon (Carolina del Sur), hijo de un farmacéutico y una maestra. Fue profesor en Princeton, donde dirigió el departamento de Economía, y estudió la Gran Depresión y el papel de la banca en ella. Fue gobernador de la Reserva Federal de 2002 a 2005, presidió el consejo de asesores económicos de George W. Bush y en febrero de 2006 sucedió a Alan Greenspan. Ante la crisis bajó el tipo de interés hasta cero en menos de un año, creó 1,3 billones de dólares para comprar activos y respaldó rescates como el de la aseguradora AIG. Se le criticó no haber previsto la crisis y salvar a Wall Street. El Senado lo confirmó en 2010 por un margen muy estrecho y dejó el cargo en enero de 2014. Después se incorporó al centro de estudios Brookings, asesoró al fondo Citadel y a la gestora PIMCO, recibió el Nobel de Economía en 2022 y en 2026 entró en el consejo fiduciario de Anthropic.",
    "segun": [
     {
      "autor": "jorge-guerra",
@@ -150381,7 +150381,7 @@ window.CRONO = {
    "estado": "aprobado",
    "vivo": true,
    "oficial": {
-    "resumen": "Ben Bernanke (Augusta, Georgia, 13-12-1953), economista estadounidense, presidió la Reserva Federal de 2006 a 2014, durante la crisis financiera de 2008. Recibió el Nobel de Economía de 2022, junto con Douglas Diamond y Philip Dybvig, por sus estudios sobre los bancos y las crisis financieras.",
+    "resumen": "Ben Shalom Bernanke es un economista estadounidense que presidió la Reserva Federal entre 2006 y 2014, durante la crisis financiera de 2008. Nació en Augusta (Georgia) el 13 de diciembre de 1953 y creció en Dillon (Carolina del Sur), hijo de un farmacéutico y una maestra. Fue profesor en Princeton, donde dirigió el departamento de Economía, y estudió la Gran Depresión y el papel de la banca en ella. Fue gobernador de la Reserva Federal de 2002 a 2005, presidió el consejo de asesores económicos de George W. Bush y en febrero de 2006 sucedió a Alan Greenspan. Ante la crisis bajó el tipo de interés hasta cero en menos de un año, creó 1,3 billones de dólares para comprar activos y respaldó rescates como el de la aseguradora AIG. Se le criticó no haber previsto la crisis y salvar a Wall Street. El Senado lo confirmó en 2010 por un margen muy estrecho y dejó el cargo en enero de 2014. Después se incorporó al centro de estudios Brookings, asesoró al fondo Citadel y a la gestora PIMCO, recibió el Nobel de Economía en 2022 y en 2026 entró en el consejo fiduciario de Anthropic.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Ben Bernanke",
@@ -152523,7 +152523,7 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "vivo": true,
-   "resumen": "Pretendiente a la jefatura de la Casa de Borbón-Dos Sicilias.",
+   "resumen": "Carlo de Borbón-Dos Sicilias, duque de Castro, es un príncipe de la rama de la casa de Borbón que reinó en el sur de Italia y en Sicilia. Nació el 24 de febrero de 1963 en Saint-Raphaël (Francia), hijo único del príncipe Fernando y de Chantal de Chevron-Villette, y estudió en el Collège Stanislas y en la Université Libérale de París. La casa desciende en línea masculina de Felipe V de España, nieto de Luis XIV. La jefatura está en disputa desde la muerte en 1960 de Fernando Pío, último jefe no discutido, que no dejó hijos varones; las dos ramas enfrentadas se disputan también el gran maestrazgo de la Orden Constantiniana, orden de caballería reconocida por la ley italiana de 1951 pero que la Santa Sede no cuenta entre sus órdenes papales. Carlo ha recibido condecoraciones de varios países y casas reales, entre ellas la Orden al Mérito de la República Italiana y reconocimientos de las casas italiana y portuguesa. En lo privado es padrino de una hija de los reyes de Dinamarca, de los que se le considera amigo cercano.",
    "segun": [
     {
      "autor": "jorge-guerra",
@@ -152632,7 +152632,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Carlo de Borbón-Dos Sicilias, duque de Castro (nacido en 1963), es uno de los dos pretendientes a la jefatura de la Casa de Borbón-Dos Sicilias y, con ella, al gran maestrazgo de la Orden Constantiniana, una orden dinástica católica de caballería. Se lo disputa la rama española, la de Pedro, duque de Calabria, que es la que reconocen el Gobierno y la Casa Real de España. La casa heredó derechos de los Farnese a través de Isabel de Farnesio, madre de Carlos III, y los Chigi llevan el título de príncipes de Farnese. Las fuentes de referencia no le atribuyen ningún papel sobre los jesuitas.",
+    "resumen": "Carlo de Borbón-Dos Sicilias, duque de Castro, es un príncipe de la rama de la casa de Borbón que reinó en el sur de Italia y en Sicilia. Nació el 24 de febrero de 1963 en Saint-Raphaël (Francia), hijo único del príncipe Fernando y de Chantal de Chevron-Villette, y estudió en el Collège Stanislas y en la Université Libérale de París. La casa desciende en línea masculina de Felipe V de España, nieto de Luis XIV. La jefatura está en disputa desde la muerte en 1960 de Fernando Pío, último jefe no discutido, que no dejó hijos varones; las dos ramas enfrentadas se disputan también el gran maestrazgo de la Orden Constantiniana, orden de caballería reconocida por la ley italiana de 1951 pero que la Santa Sede no cuenta entre sus órdenes papales. Carlo ha recibido condecoraciones de varios países y casas reales, entre ellas la Orden al Mérito de la República Italiana y reconocimientos de las casas italiana y portuguesa. En lo privado es padrino de una hija de los reyes de Dinamarca, de los que se le considera amigo cercano. Se lo disputa la rama española, la de Pedro, duque de Calabria, que es la que reconocen el Gobierno y la Casa Real de España. Las fuentes de referencia no le atribuyen ningún papel sobre los jesuitas.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Prince Carlo, Duke of Castro",
@@ -155121,7 +155121,7 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "vivo": true,
-   "resumen": "Químico e investigador italiano de las abducciones.",
+   "resumen": "Corrado Malanga es un químico italiano, nacido en La Spezia en 1951, conocido sobre todo por sus estudios y libros acerca de los relatos de abducciones extraterrestres. Se licenció en Química en la Universidad de Pisa en 1978 y desarrolló en esa universidad su carrera académica: el repositorio institucional lo registra adscrito al Departamento de Química y Química Industrial y reúne veintisiete publicaciones suyas, muchas de ellas fechadas entre 1998 y 2010, dedicadas a la síntesis orgánica y a los cristales líquidos. En el curso 2016-2017 figuraba como docente de la asignatura Química Orgánica I y Laboratorio, junto a Valeria Di Bussolo. Según la semblanza que ofrece la librería que lo publica, mientras trabajaba en la universidad investigaba por su cuenta el fenómeno ovni en Italia y, en particular, los testimonios de personas que decían haber sido abducidas. Ha seguido publicando en la editorial Spazio Interiore, con títulos recientes como un libro de 2025 que compara relatos de contacto extraterrestre con apariciones marianas y otro de 2026 sobre Giza, firmado junto con Filippo Biondi y Armando Mei. Su obra química académica y sus libros sobre abducciones son actividades distintas.",
    "segun": [
     {
      "autor": "nacho-lopez-cabanas",
@@ -155133,7 +155133,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Químico orgánico de la Universidad de Pisa nacido en La Spezia en 1951, conocido por sus libros sobre abducciones extraterrestres. Vivo según las fuentes consultadas.",
+    "resumen": "Corrado Malanga es un químico italiano, nacido en La Spezia en 1951, conocido sobre todo por sus estudios y libros acerca de los relatos de abducciones extraterrestres. Se licenció en Química en la Universidad de Pisa en 1978 y desarrolló en esa universidad su carrera académica: el repositorio institucional lo registra adscrito al Departamento de Química y Química Industrial y reúne veintisiete publicaciones suyas, muchas de ellas fechadas entre 1998 y 2010, dedicadas a la síntesis orgánica y a los cristales líquidos. En el curso 2016-2017 figuraba como docente de la asignatura Química Orgánica I y Laboratorio, junto a Valeria Di Bussolo. Según la semblanza que ofrece la librería que lo publica, mientras trabajaba en la universidad investigaba por su cuenta el fenómeno ovni en Italia y, en particular, los testimonios de personas que decían haber sido abducidas. Ha seguido publicando en la editorial Spazio Interiore, con títulos recientes como un libro de 2025 que compara relatos de contacto extraterrestre con apariciones marianas y otro de 2026 sobre Giza, firmado junto con Filippo Biondi y Armando Mei. Su obra química académica y sus libros sobre abducciones son actividades distintas.",
     "fuentes": [
      {
       "titulo": "Macrolibrarsi (ficha de autor)",
@@ -159511,7 +159511,7 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "vivo": true,
-   "resumen": "Empresario sudafricano-estadounidense (Tesla, SpaceX, X).",
+   "resumen": "Elon Reeve Musk es un empresario nacido en Pretoria (Sudáfrica) el 28 de junio de 1971, hijo de una modelo y dietista canadiense y de un ingeniero y promotor inmobiliario. En 1995 fundó con su hermano y un socio Zip2, una guía urbana en internet que Compaq compró en 1999. Fundó SpaceX, cuyo cohete Falcon 1 alcanzó la órbita en 2008 tras varios fracasos, año en que la NASA le adjudicó un contrato para llevar carga a la Estación Espacial Internacional. Ese mismo año asumió como consejero delegado de Tesla, empresa en la que había entrado en 2004. En 2015 cofundó OpenAI, cuyo consejo abandonó en 2018. En las elecciones de 2024 fue el mayor donante individual, en apoyo de Trump, y después impulsó desde el Departamento de Eficiencia Gubernamental despidos masivos y el desmantelamiento de la agencia de ayuda exterior USAID, con un coste humano discutido. Al salir del Gobierno en 2025 rompió públicamente con Trump, aunque se disculpó, y en 2026 volvió a ser el mayor donante individual de unas elecciones.",
    "segun": [
     {
      "autor": "guillermo-masarellano",
@@ -159556,7 +159556,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Elon Reeve Musk (Pretoria, 28-6-1971), empresario, inversor y magnate sudafricano naturalizado estadounidense. Fundador, consejero delegado e ingeniero jefe de SpaceX; director general y arquitecto de producto de Tesla; fundador de The Boring Company y cofundador de Neuralink y OpenAI; director de tecnología de X Corp. Entre enero y mayo de 2025 ejerció como administrador de facto del Departamento de Eficiencia Gubernamental (DOGE). Vivo según las fuentes consultadas.",
+    "resumen": "Elon Reeve Musk es un empresario nacido en Pretoria (Sudáfrica) el 28 de junio de 1971, hijo de una modelo y dietista canadiense y de un ingeniero y promotor inmobiliario. En 1995 fundó con su hermano y un socio Zip2, una guía urbana en internet que Compaq compró en 1999. Fundó SpaceX, cuyo cohete Falcon 1 alcanzó la órbita en 2008 tras varios fracasos, año en que la NASA le adjudicó un contrato para llevar carga a la Estación Espacial Internacional. Ese mismo año asumió como consejero delegado de Tesla, empresa en la que había entrado en 2004. En 2015 cofundó OpenAI, cuyo consejo abandonó en 2018. En las elecciones de 2024 fue el mayor donante individual, en apoyo de Trump, y después impulsó desde el Departamento de Eficiencia Gubernamental despidos masivos y el desmantelamiento de la agencia de ayuda exterior USAID, con un coste humano discutido. Al salir del Gobierno en 2025 rompió públicamente con Trump, aunque se disculpó, y en 2026 volvió a ser el mayor donante individual de unas elecciones.",
     "fuentes": [
      {
       "titulo": "Encyclopaedia Britannica",
@@ -164661,7 +164661,7 @@ window.CRONO = {
     "desde": 1952,
     "fuente": "oficial"
    },
-   "resumen": "Politólogo estadounidense, autor de El fin de la Historia y el último hombre.",
+   "resumen": "Francis Fukuyama es un politólogo estadounidense, conocido por haber sostenido que, con el final de la Guerra Fría, la democracia liberal y el capitalismo podían ser la forma final de gobierno. Nació en Chicago el 27 de octubre de 1952, nieto de un emigrante japonés e hijo de un pastor congregacionalista doctor en sociología. Estudió clásicas en Cornell con Allan Bloom y se doctoró en ciencia política en Harvard con una tesis sobre la amenaza soviética en Oriente Próximo. En 1979 entró en la RAND Corporation y en los años ochenta trabajó en el Departamento de Estado. Su tesis, adelantada en un artículo, apareció desarrollada en 1992 en «El fin de la Historia y el último hombre». Participó en el Proyecto para el Nuevo Siglo Estadounidense, firmó en 1998 la carta que pedía derrocar a Sadam Husein y apoyó la guerra de Irak, a la que ya se oponía en 2004; en 2006 comparó el neoconservadurismo con el leninismo y en 2008 votó a Obama. En 2002 matizó su tesis al advertir que la biotecnología puede alterar la naturaleza humana. Desde 2010 está en Stanford y en 2026 se definía como socialdemócrata.",
    "segun": [
     {
      "autor": "pit-saliendo-de-la-caverna",
@@ -164674,7 +164674,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: politólogo estadounidense nacido en 1952; en El fin de la Historia (1992) sostuvo que la democracia liberal culminaba la evolución ideológica.",
+    "resumen": "Francis Fukuyama es un politólogo estadounidense, conocido por haber sostenido que, con el final de la Guerra Fría, la democracia liberal y el capitalismo podían ser la forma final de gobierno. Nació en Chicago el 27 de octubre de 1952, nieto de un emigrante japonés e hijo de un pastor congregacionalista doctor en sociología. Estudió clásicas en Cornell con Allan Bloom y se doctoró en ciencia política en Harvard con una tesis sobre la amenaza soviética en Oriente Próximo. En 1979 entró en la RAND Corporation y en los años ochenta trabajó en el Departamento de Estado. Su tesis, adelantada en un artículo, apareció desarrollada en 1992 en «El fin de la Historia y el último hombre». Participó en el Proyecto para el Nuevo Siglo Estadounidense, firmó en 1998 la carta que pedía derrocar a Sadam Husein y apoyó la guerra de Irak, a la que ya se oponía en 2004; en 2006 comparó el neoconservadurismo con el leninismo y en 2008 votó a Obama. En 2002 matizó su tesis al advertir que la biotecnología puede alterar la naturaleza humana. Desde 2010 está en Stanford y en 2026 se definía como socialdemócrata.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Francis Fukuyama",
@@ -166787,7 +166787,7 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "vivo": true,
-   "resumen": "Escritor estadounidense de teorías conspirativas.",
+   "resumen": "Fritz Artz Springmeier es un autor estadounidense de literatura sobre teorías de la conspiración. Nació el 24 de septiembre de 1955 en Garden City con el nombre de Viktor E. Schoof; su padre trabajaba como agrónomo internacional para la agencia estadounidense de desarrollo, sobre todo en una zona de Pakistán. Obtuvo un máster en Literatura inglesa por la Universidad de Kansas y residió en Oregón. Escribió y autopublicó libros sobre los supuestos linajes de los Illuminati y su uso del control mental, y dio por existente el Proyecto Monarch, un presunto programa de la CIA, apoyándose en parte en los relatos de Cathy O'Brien. Definió su objetivo como exponer la agenda del Nuevo Orden Mundial. Su primer trabajo trataba de la relación entre los Testigos de Jehová y la masonería, y en 1998 publicó Bloodlines of the Illuminati. En 2002 fue acusado de un robo a mano armada y en 2003 declarado culpable de atraco a un banco y de complicidad en el uso de un rifle semiautomático; fue condenado a penas de prisión, confirmadas en apelación, y salió en libertad en 2011. En 2025 seguía hablando de control mental en un pódcast.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -166799,7 +166799,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Fritz Artz Springmeier (nacido Viktor E. Schoof, 24-9-1955), autor estadounidense de literatura de teoría de la conspiración, que sostiene en varios libros que una élite global de «linajes satánicos» conspira para dominar el mundo; define su objetivo como «exponer la agenda del Nuevo Orden Mundial». Autor de «Bloodlines of the Illuminati»; condenado en 2003 por un atraco a mano armada. Vivo según las fuentes consultadas.",
+    "resumen": "Fritz Artz Springmeier es un autor estadounidense de literatura sobre teorías de la conspiración. Nació el 24 de septiembre de 1955 en Garden City con el nombre de Viktor E. Schoof; su padre trabajaba como agrónomo internacional para la agencia estadounidense de desarrollo, sobre todo en una zona de Pakistán. Obtuvo un máster en Literatura inglesa por la Universidad de Kansas y residió en Oregón. Escribió y autopublicó libros sobre los supuestos linajes de los Illuminati y su uso del control mental, y dio por existente el Proyecto Monarch, un presunto programa de la CIA, apoyándose en parte en los relatos de Cathy O'Brien. Definió su objetivo como exponer la agenda del Nuevo Orden Mundial. Su primer trabajo trataba de la relación entre los Testigos de Jehová y la masonería, y en 1998 publicó Bloodlines of the Illuminati. En 2002 fue acusado de un robo a mano armada y en 2003 declarado culpable de atraco a un banco y de complicidad en el uso de un rifle semiautomático; fue condenado a penas de prisión, confirmadas en apelación, y salió en libertad en 2011. En 2025 seguía hablando de control mental en un pódcast.",
     "fuentes": [
      {
       "titulo": "Wikipedia",
@@ -178929,7 +178929,7 @@ window.CRONO = {
     "desde": 1952,
     "fuente": "oficial"
    },
-   "resumen": "Director general del BPI de 2009 a 2017; antes gobernador del Banco de España.",
+   "resumen": "Jaime Caruana es un economista español que fue gobernador del Banco de España y director general del Banco de Pagos Internacionales (BPI), la institución conocida como el banco de los bancos centrales. Nació en Valencia el 14 de marzo de 1952 y se tituló como ingeniero de telecomunicación en la Universidad Politécnica de Madrid en 1974. Entre 1996 y 1999 fue director general del Tesoro y Política Financiera. Gobernó el Banco de España de julio de 2000 a julio de 2006 y desde 2003 presidió el Comité de Basilea sobre regulación bancaria, donde sacó adelante el acuerdo conocido como Basilea II, de 2004. En mayo de 2006, poco antes de acabar su mandato, la asociación de inspectores del banco alertó de la pasividad ante el crecimiento del crédito, que más tarde se relacionó con la burbuja inmobiliaria. En agosto de ese año Rodrigo Rato, con quien había coincidido cuando aquel era ministro de Economía, lo incorporó al Fondo Monetario Internacional como director del departamento monetario y de capital. Dirigió el BPI de abril de 2009 a noviembre de 2017. En 2018 entró como consejero independiente en BBVA y es miembro del Grupo de los Treinta.",
    "segun": [
     {
      "autor": "jorge-guerra",
@@ -178950,7 +178950,7 @@ window.CRONO = {
    "estado": "aprobado",
    "vivo": true,
    "oficial": {
-    "resumen": "Jaime Caruana (Valencia, 14-3-1952), economista español. Fue gobernador del Banco de España de julio de 2000 a julio de 2006 y director general del Banco de Pagos Internacionales (BPI) del 1-4-2009 al 30-11-2017.",
+    "resumen": "Jaime Caruana es un economista español que fue gobernador del Banco de España y director general del Banco de Pagos Internacionales (BPI), la institución conocida como el banco de los bancos centrales. Nació en Valencia el 14 de marzo de 1952 y se tituló como ingeniero de telecomunicación en la Universidad Politécnica de Madrid en 1974. Entre 1996 y 1999 fue director general del Tesoro y Política Financiera. Gobernó el Banco de España de julio de 2000 a julio de 2006 y desde 2003 presidió el Comité de Basilea sobre regulación bancaria, donde sacó adelante el acuerdo conocido como Basilea II, de 2004. En mayo de 2006, poco antes de acabar su mandato, la asociación de inspectores del banco alertó de la pasividad ante el crecimiento del crédito, que más tarde se relacionó con la burbuja inmobiliaria. En agosto de ese año Rodrigo Rato, con quien había coincidido cuando aquel era ministro de Economía, lo incorporó al Fondo Monetario Internacional como director del departamento monetario y de capital. Dirigió el BPI de abril de 2009 a noviembre de 2017. En 2018 entró como consejero independiente en BBVA y es miembro del Grupo de los Treinta.",
     "fuentes": [
      {
       "titulo": "BPI: Jaime Caruana, antiguo director general",
@@ -179095,7 +179095,7 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "vivo": true,
-   "resumen": "Político brasileño, presidente de Brasil (2019–2022).",
+   "resumen": "Jair Messias Bolsonaro es un capitán retirado y político brasileño que presidió Brasil de 2019 a 2022. Nació el 21 de marzo de 1955 en el estado de São Paulo. En 1986 fue arrestado por un artículo que criticaba los sueldos de los oficiales, y después fue concejal de Río de Janeiro y diputado federal durante casi tres décadas, conocido por sus posiciones nacionalistas y conservadoras y por defender la dictadura militar de 1964. En septiembre de 2018, en plena campaña presidencial, fue apuñalado en Juiz de Fora. Como presidente situó a muchos militares en puestos clave, facilitó la posesión de armas, redujo la protección de los indígenas y de la Amazonía y fue muy criticado por restar importancia a la pandemia de COVID-19. Perdió en 2022 frente a Lula, y el 8 de enero de 2023 sus partidarios asaltaron las sedes de los tres poderes en Brasilia. En junio de 2023 el Tribunal Superior Electoral lo declaró inelegible hasta 2030. Imputado en 2025 por intento de golpe de Estado, fue arrestado en noviembre tras intentar quitarse la tobillera y el Tribunal Supremo ordenó ejecutar la pena.",
    "segun": [
     {
      "autor": "jorge-guerra",
@@ -179115,7 +179115,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Jair Messias Bolsonaro, nacido en 1955; capitán retirado y presidente de Brasil de 2019 a 2022. En septiembre de 2025 el Supremo Tribunal Federal lo condenó a 27 años y 3 meses de prisión por intentar un golpe de Estado tras perder las elecciones de 2022; agotados los recursos, empezó a cumplir la pena. Un miembro de la casa de Orléans-Braganza, Luiz Philippe, fue diputado de su partido y sonó como su candidato a vicepresidente en 2018, así que el autor acierta en parte. Vivo según las fuentes consultadas.",
+    "resumen": "Jair Messias Bolsonaro es un capitán retirado y político brasileño que presidió Brasil de 2019 a 2022. Nació el 21 de marzo de 1955 en el estado de São Paulo. En 1986 fue arrestado por un artículo que criticaba los sueldos de los oficiales, y después fue concejal de Río de Janeiro y diputado federal durante casi tres décadas, conocido por sus posiciones nacionalistas y conservadoras y por defender la dictadura militar de 1964. En septiembre de 2018, en plena campaña presidencial, fue apuñalado en Juiz de Fora. Como presidente situó a muchos militares en puestos clave, facilitó la posesión de armas, redujo la protección de los indígenas y de la Amazonía y fue muy criticado por restar importancia a la pandemia de COVID-19. Perdió en 2022 frente a Lula, y el 8 de enero de 2023 sus partidarios asaltaron las sedes de los tres poderes en Brasilia. En junio de 2023 el Tribunal Superior Electoral lo declaró inelegible hasta 2030. Imputado en 2025 por intento de golpe de Estado, fue arrestado en noviembre tras intentar quitarse la tobillera y el Tribunal Supremo ordenó ejecutar la pena. Un miembro de la casa de Orléans-Braganza, Luiz Philippe, fue diputado de su partido y sonó como su candidato a vicepresidente en 2018, así que el autor acierta en parte.",
     "fuentes": [
      {
       "titulo": "Wikipedia",
@@ -180209,7 +180209,7 @@ window.CRONO = {
     "fuente": "oficial",
     "vivo": true
    },
-   "resumen": "Príncipe Napoleón, pretendiente a la jefatura de la Casa Imperial de Bonaparte; financiero.",
+   "resumen": "Jean-Christophe Napoléon es un descendiente de la familia imperial francesa a quien sus partidarios consideran jefe de la Casa Imperial de Francia. Jean-Christophe Louis Ferdinand Albéric Napoléon Bonaparte nació el 11 de julio de 1986 en Saint-Raphaël (Francia), hijo de Charles Napoléon y de Béatrice de Borbón-Dos Sicilias. Su abuelo, el príncipe Louis, fallecido en 1997, dispuso en un testamento hecho público ese año que fuera su nieto, y no su hijo, quien le sucediera: apartó a Charles por su divorcio, por su nuevo matrimonio y por sus ideas republicanas y autonomistas corsas. La jefatura está por ello disputada entre padre e hijo. Estudió en centros de Neuilly y París, se graduó en la escuela de negocios HEC en 2011 y completó un MBA en Harvard en 2017. En octubre de 2019 se casó con la condesa Olympia von und zu Arco-Zinneberg, bisnieta del emperador Carlos I de Austria. Acude cada 5 de mayo a la ceremonia en los Inválidos que recuerda la muerte de Napoleón y habla francés, inglés y español.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -180229,7 +180229,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Jean-Christophe Louis Ferdinand Albéric Napoléon Bonaparte nació el 11-7-1986 en Saint-Raphaël (Var). Es hijo de Charles Napoléon y de Béatrice de Borbón-Dos Sicilias. Sus partidarios lo tienen por jefe de la Casa Imperial de Francia desde el 3-5-1997 (lo es por decisión de su abuelo), pero la jefatura está disputada con su padre. Se formó en HEC Paris y Harvard y trabajó en Morgan Stanley y Blackstone, en Nueva York y Londres; después fundó la firma de capital privado Leon Capital.",
+    "resumen": "Jean-Christophe Napoléon es un descendiente de la familia imperial francesa a quien sus partidarios consideran jefe de la Casa Imperial de Francia. Jean-Christophe Louis Ferdinand Albéric Napoléon Bonaparte nació el 11 de julio de 1986 en Saint-Raphaël (Francia), hijo de Charles Napoléon y de Béatrice de Borbón-Dos Sicilias. Su abuelo, el príncipe Louis, fallecido en 1997, dispuso en un testamento hecho público ese año que fuera su nieto, y no su hijo, quien le sucediera: apartó a Charles por su divorcio, por su nuevo matrimonio y por sus ideas republicanas y autonomistas corsas. La jefatura está por ello disputada entre padre e hijo. Estudió en centros de Neuilly y París, se graduó en la escuela de negocios HEC en 2011 y completó un MBA en Harvard en 2017. En octubre de 2019 se casó con la condesa Olympia von und zu Arco-Zinneberg, bisnieta del emperador Carlos I de Austria. Acude cada 5 de mayo a la ceremonia en los Inválidos que recuerda la muerte de Napoleón y habla francés, inglés y español.",
     "fuentes": [
      {
       "titulo": "Wikipedia — Jean-Christophe, Prince Napoléon",
@@ -180645,7 +180645,7 @@ window.CRONO = {
     "hasta": 2019,
     "fuente": "oficial"
    },
-   "resumen": "Financiero estadounidense condenado por delitos sexuales.",
+   "resumen": "Jeffrey Edward Epstein fue un financiero estadounidense acusado de tráfico sexual de menores. Nació en Brooklyn (Nueva York) el 20 de enero de 1953 y murió el 10 de agosto de 2019 en una cárcel de Manhattan. En 1981 fundó una consultoría dedicada a recuperar dinero sustraído por intermediarios fraudulentos, y decía trabajar a veces para gobiernos y grandes fortunas; en los años ochenta llegó a presentarse ante algunas personas como agente de inteligencia. En 1991 conoció a Ghislaine Maxwell, hija del empresario británico Robert Maxwell, que fue su pareja y a la que varias víctimas señalaron como reclutadora de menores. En 2005 una mujer denunció en Palm Beach que su hijastra de catorce años había sido llevada a su mansión. El 6 de julio de 2019 fue detenido por tráfico sexual, y el registro de su casa de Manhattan halló pruebas y cientos de fotografías de carácter sexual. Antes de morir ya había sido hallado herido en su celda. Maxwell fue condenada en 2021 por tráfico sexual de menores. Su fortuna se valoró en unos 600 millones de dólares y su patrimonio ha pagado cientos de millones en acuerdos con las víctimas.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -180698,7 +180698,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Murió en agosto de 2019 en una cárcel de Nueva York; la autopsia oficial concluyó suicidio, y el Departamento de Justicia lo reafirmó en 2025. La princesa heredera Mette-Marit de Noruega lamentó públicamente haber tenido contacto con él. No hay relación documentada con el señorío de Eppstein.",
+    "resumen": "Jeffrey Edward Epstein fue un financiero estadounidense acusado de tráfico sexual de menores. Nació en Brooklyn (Nueva York) el 20 de enero de 1953 y murió el 10 de agosto de 2019 en una cárcel de Manhattan. En 1981 fundó una consultoría dedicada a recuperar dinero sustraído por intermediarios fraudulentos, y decía trabajar a veces para gobiernos y grandes fortunas; en los años ochenta llegó a presentarse ante algunas personas como agente de inteligencia. En 1991 conoció a Ghislaine Maxwell, hija del empresario británico Robert Maxwell, que fue su pareja y a la que varias víctimas señalaron como reclutadora de menores. En 2005 una mujer denunció en Palm Beach que su hijastra de catorce años había sido llevada a su mansión. El 6 de julio de 2019 fue detenido por tráfico sexual, y el registro de su casa de Manhattan halló pruebas y cientos de fotografías de carácter sexual. Antes de morir ya había sido hallado herido en su celda. Maxwell fue condenada en 2021 por tráfico sexual de menores. Su fortuna se valoró en unos 600 millones de dólares y su patrimonio ha pagado cientos de millones en acuerdos con las víctimas. No hay relación documentada con el señorío de Eppstein.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Jeffrey Epstein",
@@ -180866,7 +180866,7 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "vivo": true,
-   "resumen": "Presidente de la Reserva Federal de EE. UU.",
+   "resumen": "Jerome Hayden «Jay» Powell es un abogado y banquero estadounidense que presidió la Reserva Federal de 2018 a 2026. Nació en Washington el 4 de febrero de 1953, estudió en una escuela preparatoria jesuita de Georgetown, se licenció en ciencias políticas en Princeton y se doctoró en Derecho en Georgetown. Trabajó como abogado y en el banco de inversión Dillon, Read & Co., pasó por el Tesoro con George H. W. Bush y fue socio del grupo Carlyle entre 1997 y 2005. Trump lo nombró para presidir la Reserva y tomó posesión en febrero de 2018. Subió los tipos y redujo el balance, lo que le valió duras críticas del presidente. En 2020, ante la covid, amplió el balance y puso en marcha compras de deuda corporativa y programas de préstamo, medidas que coincidieron con una fuerte subida de las bolsas y con un aumento de la desigualdad de riqueza; él defendió que no buscaban aliviar a Wall Street. Biden lo volvió a proponer en 2021. En enero de 2026 denunció que el Departamento de Justicia había emitido citaciones por su testimonio, y varios antiguos responsables económicos salieron en su defensa.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -180878,7 +180878,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Jerome Hayden «Jay» Powell (Washington, 4-2-1953), banquero central, abogado y banquero de inversión estadounidense, graduado en Princeton y Georgetown. Fue el 16.º presidente de la Reserva Federal de 2018 a 2026: nominado por Trump y renominado por Biden en 2021, su mandato como presidente terminó el 22-5-2026. Sigue como miembro de la Junta de Gobernadores hasta el 31-1-2028.",
+    "resumen": "Jerome Hayden «Jay» Powell es un abogado y banquero estadounidense que presidió la Reserva Federal de 2018 a 2026. Nació en Washington el 4 de febrero de 1953, estudió en una escuela preparatoria jesuita de Georgetown, se licenció en ciencias políticas en Princeton y se doctoró en Derecho en Georgetown. Trabajó como abogado y en el banco de inversión Dillon, Read & Co., pasó por el Tesoro con George H. W. Bush y fue socio del grupo Carlyle entre 1997 y 2005. Trump lo nombró para presidir la Reserva y tomó posesión en febrero de 2018. Subió los tipos y redujo el balance, lo que le valió duras críticas del presidente. En 2020, ante la covid, amplió el balance y puso en marcha compras de deuda corporativa y programas de préstamo, medidas que coincidieron con una fuerte subida de las bolsas y con un aumento de la desigualdad de riqueza; él defendió que no buscaban aliviar a Wall Street. Biden lo volvió a proponer en 2021. En enero de 2026 denunció que el Departamento de Justicia había emitido citaciones por su testimonio, y varios antiguos responsables económicos salieron en su defensa.",
     "fuentes": [
      {
       "titulo": "Wikipedia",
@@ -189517,7 +189517,7 @@ window.CRONO = {
     "fuente": "oficial",
     "hasta": 2026
    },
-   "resumen": "Senador republicano por Carolina del Sur (1955–2026), halcón en política exterior y muy influyente en la guerra de 2026.",
+   "resumen": "Lindsey Olin Graham fue un político republicano estadounidense, representante y senador por Carolina del Sur. Nació el 9 de julio de 1955 en una familia que tenía un restaurante y otros negocios en la localidad de Central, fue el primero de ella en ir a la universidad y, tras la muerte de sus padres, se hizo cargo de su hermana pequeña. Fue miembro de la Cámara de Representantes de 1995 a 2003 y actuó como uno de los fiscales del juicio político a Bill Clinton. Senador desde 2003, revalidó el escaño en 2008, 2014 y 2020, presidió la Comisión de Justicia entre 2019 y 2021 y desde 2025 la de Presupuesto. Defendió con insistencia una línea dura frente a Irán: ya en 2010 pidió un ataque preventivo y en enero de 2026 instó a Trump a matar al líder supremo iraní. En marzo de ese año defendió que Estados Unidos se asociara con las reservas de petróleo de Venezuela e Irán. En junio de 2026 ganó la primaria republicana que lo encaminaba a un quinto mandato, y murió el 11 de julio, a los 71 años, poco después de visitar Kiev.",
    "segun": [
     {
      "autor": "guillermo-masarellano",
@@ -189529,7 +189529,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Lindsey Olin Graham (Central, Carolina del Sur, 9-7-1955 – 11-7-2026), político republicano estadounidense. Oficial de la Fuerza Aérea, fue representante (1995-2003) y senador por Carolina del Sur desde 2003 hasta su muerte; según el examen forense preliminar, la causa fue una disección aórtica.",
+    "resumen": "Lindsey Olin Graham fue un político republicano estadounidense, representante y senador por Carolina del Sur. Nació el 9 de julio de 1955 en una familia que tenía un restaurante y otros negocios en la localidad de Central, fue el primero de ella en ir a la universidad y, tras la muerte de sus padres, se hizo cargo de su hermana pequeña. Fue miembro de la Cámara de Representantes de 1995 a 2003 y actuó como uno de los fiscales del juicio político a Bill Clinton. Senador desde 2003, revalidó el escaño en 2008, 2014 y 2020, presidió la Comisión de Justicia entre 2019 y 2021 y desde 2025 la de Presupuesto. Defendió con insistencia una línea dura frente a Irán: ya en 2010 pidió un ataque preventivo y en enero de 2026 instó a Trump a matar al líder supremo iraní. En marzo de ese año defendió que Estados Unidos se asociara con las reservas de petróleo de Venezuela e Irán. En junio de 2026 ganó la primaria republicana que lo encaminaba a un quinto mandato, y murió el 11 de julio, a los 71 años, poco después de visitar Kiev.",
     "fuentes": [
      {
       "titulo": "Britannica: Lindsey Graham",
@@ -196312,7 +196312,7 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "vivo": true,
-   "resumen": "Rey de Marruecos desde 1999.",
+   "resumen": "Mohamed VI es el rey de Marruecos desde el 23 de julio de 1999, cuando sucedió a su padre, Hasán II. Nació en Rabat el 21 de agosto de 1963 y pertenece a la dinastía alauí, que reina en el país desde 1666. Ingresó de niño en la escuela coránica del Palacio Real, estudió en el Collège Royal y se formó en árabe, francés, español e inglés. Como monarca es además jefe religioso de los fieles y presidente del Consejo de Ulemas. En su primer discurso prometió combatir la pobreza y la corrupción y mejorar los derechos humanos, destituyó al ministro del Interior Driss Basri y colocó a antiguos compañeros de estudios en puestos clave. Es el principal empresario y banquero del país, con estimaciones de fortuna muy dispares. Ante las protestas de 2011 anunció una reforma constitucional, aprobada en referéndum. En política exterior ha mantenido la línea moderadora de su padre, ha diversificado las relaciones con Estados Unidos, la Unión Europea y China y ha dado prioridad a África y al reconocimiento de la soberanía marroquí sobre el Sáhara Occidental; en 2020 intervino militarmente en Guerguerat.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -196332,7 +196332,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Mohamed VI (Rabat, 21-8-1963), de la dinastía alauí, es rey de Marruecos desde el 23 de julio de 1999, cuando sucedió a su padre, Hasán II. Los Shriners son una fraternidad masónica estadounidense con sede en Tampa; usan una estética árabe (el fez), pero no tienen relación con Marruecos ni con el islam. España le ha concedido tres collares: los de las órdenes del Mérito Civil (1979), de Isabel la Católica (2000) y de Carlos III (2005), así que el autor acierta en eso. El holding real Al Mada controla grandes empresas del país. Sobre su papel en el narcotráfico o al servicio de otro país no hay versión oficial.",
+    "resumen": "Mohamed VI es el rey de Marruecos desde el 23 de julio de 1999, cuando sucedió a su padre, Hasán II. Nació en Rabat el 21 de agosto de 1963 y pertenece a la dinastía alauí, que reina en el país desde 1666. Ingresó de niño en la escuela coránica del Palacio Real, estudió en el Collège Royal y se formó en árabe, francés, español e inglés. Como monarca es además jefe religioso de los fieles y presidente del Consejo de Ulemas. En su primer discurso prometió combatir la pobreza y la corrupción y mejorar los derechos humanos, destituyó al ministro del Interior Driss Basri y colocó a antiguos compañeros de estudios en puestos clave. Es el principal empresario y banquero del país, con estimaciones de fortuna muy dispares. Ante las protestas de 2011 anunció una reforma constitucional, aprobada en referéndum. En política exterior ha mantenido la línea moderadora de su padre, ha diversificado las relaciones con Estados Unidos, la Unión Europea y China y ha dado prioridad a África y al reconocimiento de la soberanía marroquí sobre el Sáhara Occidental; en 2020 intervino militarmente en Guerguerat. España le ha concedido tres collares: los de las órdenes del Mérito Civil (1979), de Isabel la Católica (2000) y de Carlos III (2005), así que el autor acierta en eso. Sobre su papel en el narcotráfico o al servicio de otro país no hay versión oficial.",
     "fuentes": [
      {
       "titulo": "Wikipedia: List of honours of Spain awarded to heads of state and royalty (resultado de búsqueda)",
@@ -197227,7 +197227,7 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "vivo": true,
-   "resumen": "Investigador suizo de física alternativa.",
+   "resumen": "Nassim Haramein es un investigador suizo de física alternativa, nacido en Ginebra en 1962, que divulga una «teoría del campo unificado» propia y que se sitúa fuera de la ciencia académica: la física académica considera pseudocientífica su teoría. En física, una teoría del campo unificado aspira a describir con un único campo todas las fuerzas fundamentales de la naturaleza (gravitación, electromagnetismo e interacciones fuerte y débil) y todas las partículas elementales. James Clerk Maxwell dio en 1864 el primer ejemplo de unificación al reunir electricidad y magnetismo, y Albert Einstein unió espacio y tiempo en 1905 y describió en 1915 la gravedad como curvatura del espacio-tiempo. Hoy los físicos teóricos no han formulado todavía una teoría ampliamente aceptada y coherente que combine la relatividad general con la mecánica cuántica: el Modelo Estándar describe tres de las cuatro fuerzas, mientras la gravedad se explica por la geometría del espacio-tiempo, y sumar el gravitón a las demás interacciones conduce a dificultades matemáticas. Es en ese terreno abierto donde Haramein propone su propia versión.",
    "segun": [
     {
      "autor": "nacho-lopez-cabanas",
@@ -197248,7 +197248,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Nacido en Ginebra en 1962; divulgador de una «teoría del campo unificado» propia, considerada pseudocientífica por la física académica. Vivo según las fuentes consultadas.",
+    "resumen": "Nassim Haramein es un investigador suizo de física alternativa, nacido en Ginebra en 1962, que divulga una «teoría del campo unificado» propia y que se sitúa fuera de la ciencia académica: la física académica considera pseudocientífica su teoría. En física, una teoría del campo unificado aspira a describir con un único campo todas las fuerzas fundamentales de la naturaleza (gravitación, electromagnetismo e interacciones fuerte y débil) y todas las partículas elementales. James Clerk Maxwell dio en 1864 el primer ejemplo de unificación al reunir electricidad y magnetismo, y Albert Einstein unió espacio y tiempo en 1905 y describió en 1915 la gravedad como curvatura del espacio-tiempo. Hoy los físicos teóricos no han formulado todavía una teoría ampliamente aceptada y coherente que combine la relatividad general con la mecánica cuántica: el Modelo Estándar describe tres de las cuatro fuerzas, mientras la gravedad se explica por la geometría del espacio-tiempo, y sumar el gravitón a las demás interacciones conduce a dificultades matemáticas. Es en ese terreno abierto donde Haramein propone su propia versión.",
     "fuentes": [
      {
       "titulo": "Graham Hancock (biografía del autor)",
@@ -199748,7 +199748,7 @@ window.CRONO = {
     "fuente": "oficial",
     "texto": "1956 – 2010"
    },
-   "resumen": "Mujer estadounidense cuya experiencia cercana a la muerte durante una operación en 1991 se cita como caso de percepción sin cerebro.",
+   "resumen": "Pam Reynolds Lowery (1956-2010) fue una estadounidense de Atlanta conocida por relatar una experiencia cercana a la muerte vivida durante una operación cerebral. En 1991, tras sufrir mareos, pérdida del habla y dificultades de movimiento, se le descubrió un gran aneurisma junto al tronco encefálico. El neurocirujano Robert F. Spetzler, del Barrow Neurological Institute de Phoenix, recurrió como último recurso a una técnica poco frecuente, la parada circulatoria hipotérmica profunda. La intervención duró unas siete horas, tuvo algunas complicaciones y terminó bien, con recuperación completa. Reynolds contó que durante ella oyó un sonido que parecía tirar de ella fuera del cuerpo, que flotaba sobre el quirófano y veía trabajar a los médicos, y que se sentía más consciente y veía con más nitidez de lo normal. El cardiólogo Michael Sabom recogió el caso en su libro Light and Death (1998) y en 2003 la BBC le dedicó un documental. Estudios posteriores sobre paradas cardíacas no han obtenido una verificación con imágenes ocultas de este tipo de percepciones. Murió por un fallo cardíaco en Atlanta.",
    "segun": [
     {
      "autor": "nacho-lopez-cabanas",
@@ -199779,7 +199779,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Pam Reynolds Lowery (31-5-1956 – 22-5-2010), de Atlanta, afirmó haber tenido una experiencia cercana a la muerte durante la operación de 1991 del neurocirujano Robert Spetzler en Phoenix. Los críticos sostienen que ocurrió bajo anestesia general con el cerebro aún activo.",
+    "resumen": "Pam Reynolds Lowery (1956-2010) fue una estadounidense de Atlanta conocida por relatar una experiencia cercana a la muerte vivida durante una operación cerebral. En 1991, tras sufrir mareos, pérdida del habla y dificultades de movimiento, se le descubrió un gran aneurisma junto al tronco encefálico. El neurocirujano Robert F. Spetzler, del Barrow Neurological Institute de Phoenix, recurrió como último recurso a una técnica poco frecuente, la parada circulatoria hipotérmica profunda. La intervención duró unas siete horas, tuvo algunas complicaciones y terminó bien, con recuperación completa. Reynolds contó que durante ella oyó un sonido que parecía tirar de ella fuera del cuerpo, que flotaba sobre el quirófano y veía trabajar a los médicos, y que se sentía más consciente y veía con más nitidez de lo normal. El cardiólogo Michael Sabom recogió el caso en su libro Light and Death (1998) y en 2003 la BBC le dedicó un documental. Estudios posteriores sobre paradas cardíacas no han obtenido una verificación con imágenes ocultas de este tipo de percepciones. Murió por un fallo cardíaco en Atlanta. Los críticos sostienen que ocurrió bajo anestesia general con el cerebro aún activo.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Pam Reynolds case",
@@ -200477,7 +200477,7 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "vivo": true,
-   "resumen": "Robert Prevost, papa desde 2025.",
+   "resumen": "León XIV, nacido Robert Francis Prevost, es el papa de la Iglesia católica elegido el 8 de mayo de 2025, el primero de nacionalidad estadounidense. Nació en Chicago el 14 de septiembre de 1955, hijo de un administrador escolar y de una bibliotecaria, se crio en Dolton (Illinois) y estudió matemáticas y filosofía en la Universidad Villanova. Religioso agustino, fue provincial de su orden en Chicago y más tarde obispo de Chiclayo, en Perú. Una red de víctimas de abusos lo acusó de encubrir casos en ambas etapas; la diócesis peruana lo niega y afirma que envió las denuncias a Roma. Fue elegido en la cuarta votación del segundo día del cónclave y tomó el nombre de León XIV. Pocos días después pidió el alto el fuego en Ucrania y Gaza y proclamó «No más guerras». Se le describe como moderado o centrista, ha criticado algunas políticas migratorias y en 2026 votó por correo en las elecciones de medio mandato de Estados Unidos, según la enciclopedia consultada el primer papa que ejerce ese derecho como ciudadano de un país.",
    "segun": [
     {
      "autor": "jorge-guerra",
@@ -200521,7 +200521,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Robert Francis Prevost, nacido en Chicago en 1955, obispo de Chiclayo (Perú) de 2015 a 2023, fue elegido papa el 8 de mayo de 2025: el primero estadounidense. Grupos de víctimas lo acusaron de encubrir abusos de sacerdotes en Chiclayo y, antes, como provincial agustino en Chicago; la diócesis lo niega y dice que envió las denuncias a Roma, la fiscalía peruana archivó el caso por prescripción (no por el fondo) y ninguna acusación está probada; él ha lamentado la lentitud de la justicia canónica. La operación «León ascendente» (Rising Lion) fue la ofensiva de Israel contra Irán del 13 de junio de 2025; EE. UU. bombardeó tres instalaciones nucleares iraníes el 22 de junio. Arturo Sosa, venezolano, es superior general de los jesuitas desde 2016.",
+    "resumen": "León XIV, nacido Robert Francis Prevost, es el papa de la Iglesia católica elegido el 8 de mayo de 2025, el primero de nacionalidad estadounidense. Nació en Chicago el 14 de septiembre de 1955, hijo de un administrador escolar y de una bibliotecaria, se crio en Dolton (Illinois) y estudió matemáticas y filosofía en la Universidad Villanova. Religioso agustino, fue provincial de su orden en Chicago y más tarde obispo de Chiclayo, en Perú. Una red de víctimas de abusos lo acusó de encubrir casos en ambas etapas; la diócesis peruana lo niega y afirma que envió las denuncias a Roma. Fue elegido en la cuarta votación del segundo día del cónclave y tomó el nombre de León XIV. Pocos días después pidió el alto el fuego en Ucrania y Gaza y proclamó «No más guerras». Se le describe como moderado o centrista, ha criticado algunas políticas migratorias y en 2026 votó por correo en las elecciones de medio mandato de Estados Unidos, según la enciclopedia consultada el primer papa que ejerce ese derecho como ciudadano de un país. Grupos de víctimas lo acusaron de encubrir abusos de sacerdotes en Chiclayo y, antes, como provincial agustino en Chicago; la diócesis lo niega y dice que envió las denuncias a Roma, la fiscalía peruana archivó el caso por prescripción (no por el fondo) y ninguna acusación está probada; él ha lamentado la lentitud de la justicia canónica.",
     "fuentes": [
      {
       "titulo": "Chequeado: qué se sabe de las denuncias contra León XIV (mayo de 2025)",
@@ -201927,7 +201927,7 @@ window.CRONO = {
     "hasta": 2026,
     "fuente": "oficial"
    },
-   "resumen": "Ocultista y escritor inglés, uno de los fundadores de la teoría de la magia del caos.",
+   "resumen": "Peter James Carroll fue un ocultista y escritor inglés, uno de los creadores de la teoría conocida como magia del caos. Nació el 8 de enero de 1953 en Patching (Reino Unido), estudió química en la Universidad de Londres y trabajó como profesor de ciencias mientras viajaba por el Himalaya y construía barcos en la India y en Australia. A finales de los años setenta él y Ray Sherwin, ambos ligados a la escena ocultista en torno a una librería del East End londinense, empezaron a publicar la revista The New Equinox. En 1978 publicó Liber Null y en 1982 Psychonaut, reunidos en 1987 en un solo volumen que se considera definitorio del movimiento; la primera edición de Liber Null aún no usaba el término magia del caos y proponía librar a la magia de ideas supersticiosas y religiosas. Escribió después Liber Kaos, The Apophenion, The Octavo y Epoch, entre otros, y fundó y presidió Arcanorium College. En 1995 anunció su deseo de dejar sus cargos en la orden mágica que había ayudado a crear. Su último libro apareció en 2025 y murió el 22 de abril de 2026, a los 73 años.",
    "segun": [
     {
      "autor": "alberto-avila-salazar",
@@ -201940,7 +201940,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: ocultista y escritor inglés (1953 – 22 de abril de 2026), uno de los creadores de la teoría de la magia del caos, cofundador de los Illuminates of Thanateros.",
+    "resumen": "Peter James Carroll fue un ocultista y escritor inglés, uno de los creadores de la teoría conocida como magia del caos. Nació el 8 de enero de 1953 en Patching (Reino Unido), estudió química en la Universidad de Londres y trabajó como profesor de ciencias mientras viajaba por el Himalaya y construía barcos en la India y en Australia. A finales de los años setenta él y Ray Sherwin, ambos ligados a la escena ocultista en torno a una librería del East End londinense, empezaron a publicar la revista The New Equinox. En 1978 publicó Liber Null y en 1982 Psychonaut, reunidos en 1987 en un solo volumen que se considera definitorio del movimiento; la primera edición de Liber Null aún no usaba el término magia del caos y proponía librar a la magia de ideas supersticiosas y religiosas. Escribió después Liber Kaos, The Apophenion, The Octavo y Epoch, entre otros, y fundó y presidió Arcanorium College. En 1995 anunció su deseo de dejar sus cargos en la orden mágica que había ayudado a crear. Su último libro apareció en 2025 y murió el 22 de abril de 2026, a los 73 años.",
     "fuentes": [
      {
       "titulo": "Wikipedia (en): Peter J. Carroll",
@@ -207049,7 +207049,7 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "vivo": true,
-   "resumen": "Exsenador estadounidense por Nueva Jersey.",
+   "resumen": "Robert Guy Torricelli es un político demócrata estadounidense que representó a Nueva Jersey en el Congreso y en el Senado. Nació en Paterson el 27 de agosto de 1951, hijo de un abogado, a su vez hijo de inmigrantes sicilianos, y de una bibliotecaria escolar. Estudió en Rutgers y Harvard, trabajó para el gobernador Brendan Byrne y para el vicepresidente Walter Mondale y participó en la campaña de Carter de 1980. Como congresista destacó en política exterior e inteligencia: fue el principal impulsor de la ley de 1992 que endureció el embargo a Cuba y en 1995 acusó a la CIA de ocultar información sobre dos asesinatos en Guatemala. Fue senador desde 1997 y en 2000 dirigió la campaña de los senadores demócratas. La investigación penal sobre donaciones ilegales a su campaña de 1996 se cerró a comienzos de 2002, pero ese verano el Comité de Ética del Senado lo amonestó por aceptar regalos indebidos del empresario David Chang. El 30 de septiembre abandonó la carrera por la reelección y le sustituyó Frank Lautenberg. Después montó una consultora y una inmobiliaria y representó al grupo opositor iraní MEK.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -207061,7 +207061,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Robert Guy Torricelli, nacido en 1951; congresista (1983–1997) y senador demócrata por Nueva Jersey (1997–2003). El Departamento de Justicia cerró en enero de 2002 su investigación por donaciones ilegales de campaña sin presentar cargos; en julio de 2002 el Comité de Ética del Senado lo amonestó con severidad por aceptar regalos del empresario David Chang, y el 30 de septiembre renunció a la reelección. Nunca se le acusó de ningún delito, y las fuentes de referencia no lo vinculan con la mafia ni con familias nobles italianas.",
+    "resumen": "Robert Guy Torricelli es un político demócrata estadounidense que representó a Nueva Jersey en el Congreso y en el Senado. Nació en Paterson el 27 de agosto de 1951, hijo de un abogado, a su vez hijo de inmigrantes sicilianos, y de una bibliotecaria escolar. Estudió en Rutgers y Harvard, trabajó para el gobernador Brendan Byrne y para el vicepresidente Walter Mondale y participó en la campaña de Carter de 1980. Como congresista destacó en política exterior e inteligencia: fue el principal impulsor de la ley de 1992 que endureció el embargo a Cuba y en 1995 acusó a la CIA de ocultar información sobre dos asesinatos en Guatemala. Fue senador desde 1997 y en 2000 dirigió la campaña de los senadores demócratas. La investigación penal sobre donaciones ilegales a su campaña de 1996 se cerró a comienzos de 2002, pero ese verano el Comité de Ética del Senado lo amonestó por aceptar regalos indebidos del empresario David Chang. El 30 de septiembre abandonó la carrera por la reelección y le sustituyó Frank Lautenberg. Después montó una consultora y una inmobiliaria y representó al grupo opositor iraní MEK. Nunca se le acusó de ningún delito, y las fuentes de referencia no lo vinculan con la mafia ni con familias nobles italianas.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Robert Torricelli",
@@ -212745,7 +212745,7 @@ window.CRONO = {
     "vivo": true,
     "fuente": "oficial"
    },
-   "resumen": "Cardenal estadounidense (n. 1950), arzobispo de Nueva York entre 2009 y 2025 y hoy arzobispo emérito.",
+   "resumen": "Timothy Michael Dolan es un cardenal católico estadounidense, arzobispo de Nueva York entre 2009 y 2025. Nació en San Luis (Misuri) el 6 de febrero de 1950, el mayor de cinco hijos de un ingeniero aeronáutico. Estudió en el seminario y en Roma, se ordenó en 1976, se doctoró en historia del catolicismo estadounidense y en 1987 fue secretario de la nunciatura en Washington. Después fue rector del Colegio Norteamericano de Roma (1994-2001), obispo auxiliar de San Luis y arzobispo de Milwaukee (2002-2009). Benedicto XVI lo trasladó a Nueva York en 2009 y lo creó cardenal en 2012. Presidió la conferencia episcopal de su país entre 2010 y 2013, se opuso a la obligación de cubrir anticonceptivos en los seguros de empresa y rezó en la investidura de Trump en 2017. En 2012 la prensa reveló que la archidiócesis de Milwaukee bajo su mando había pagado a sacerdotes abusadores para que dejaran el sacerdocio, y documentos publicados en 2013 mostraron que pidió permiso al Vaticano para proteger 57 millones de dólares en un fideicomiso frente a las demandas. Participó en el cónclave de 2025 que eligió a León XIV; el papa aceptó su renuncia por edad en diciembre de ese año.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -212757,7 +212757,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Timothy Michael Dolan nació en San Luis (Misuri) en 1950, fue arzobispo de Nueva York entre 2009 y 2025 y es cardenal desde 2012; hoy es arzobispo emérito. La archidiócesis de Nueva York ha afrontado numerosas denuncias por abusos sexuales del clero. No hay constancia de que intervenga en las elecciones presidenciales ni de que su familia sea dueña de Cablevisión.",
+    "resumen": "Timothy Michael Dolan es un cardenal católico estadounidense, arzobispo de Nueva York entre 2009 y 2025. Nació en San Luis (Misuri) el 6 de febrero de 1950, el mayor de cinco hijos de un ingeniero aeronáutico. Estudió en el seminario y en Roma, se ordenó en 1976, se doctoró en historia del catolicismo estadounidense y en 1987 fue secretario de la nunciatura en Washington. Después fue rector del Colegio Norteamericano de Roma (1994-2001), obispo auxiliar de San Luis y arzobispo de Milwaukee (2002-2009). Benedicto XVI lo trasladó a Nueva York en 2009 y lo creó cardenal en 2012. Presidió la conferencia episcopal de su país entre 2010 y 2013, se opuso a la obligación de cubrir anticonceptivos en los seguros de empresa y rezó en la investidura de Trump en 2017. En 2012 la prensa reveló que la archidiócesis de Milwaukee bajo su mando había pagado a sacerdotes abusadores para que dejaran el sacerdocio, y documentos publicados en 2013 mostraron que pidió permiso al Vaticano para proteger 57 millones de dólares en un fideicomiso frente a las demandas. Participó en el cónclave de 2025 que eligió a León XIV; el papa aceptó su renuncia por edad en diciembre de ese año. No hay constancia de que intervenga en las elecciones presidenciales ni de que su familia sea dueña de Cablevisión.",
     "fuentes": [
      {
       "titulo": "Santa Sede: DOLAN Card. Timothy Michael",
@@ -214085,7 +214085,7 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "vivo": true,
-   "resumen": "Presidente de Rusia.",
+   "resumen": "Vladímir Vladímirovich Putin es un político ruso, presidente de Rusia entre 2000 y 2008 y de nuevo desde 2012. Nació en Leningrado el 7 de octubre de 1952, estudió Derecho en la universidad de su ciudad y fue miembro del Partido Comunista hasta 1991, año en que, según su versión, dejó el servicio activo con el rango de teniente coronel. En 1996 se incorporó en Moscú a la administración de Yeltsin, en 1998 pasó a dirigir el FSB y en agosto de 1999 fue nombrado primer ministro. Asumió la presidencia en funciones el 31 de diciembre de 1999 y ganó las elecciones en marzo de 2000. Dirigió la segunda guerra de Chechenia y pactó con los oligarcas su alineamiento con el Gobierno. Entre 2008 y 2012 fue primer ministro con Medvédev como presidente. En 2014 Rusia se anexionó Crimea, en 2015 intervino en la guerra de Siria y el 24 de febrero de 2022 lanzó la invasión a gran escala de Ucrania. Las enmiendas aprobadas en 2020 le permiten optar a nuevos mandatos. La enciclopedia consultada describe su régimen como una dictadura autoritaria con corrupción y represión de opositores y medios independientes.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -214130,7 +214130,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Vladímir Vladímirovich Putin, nacido en Leningrado el 7-10-1952; antiguo agente del KGB, presidente de Rusia (1999–2008 y desde 2012) y primer ministro (1999 y 2008–2012). Vivo según las fuentes consultadas.",
+    "resumen": "Vladímir Vladímirovich Putin es un político ruso, presidente de Rusia entre 2000 y 2008 y de nuevo desde 2012. Nació en Leningrado el 7 de octubre de 1952, estudió Derecho en la universidad de su ciudad y fue miembro del Partido Comunista hasta 1991, año en que, según su versión, dejó el servicio activo con el rango de teniente coronel. En 1996 se incorporó en Moscú a la administración de Yeltsin, en 1998 pasó a dirigir el FSB y en agosto de 1999 fue nombrado primer ministro. Asumió la presidencia en funciones el 31 de diciembre de 1999 y ganó las elecciones en marzo de 2000. Dirigió la segunda guerra de Chechenia y pactó con los oligarcas su alineamiento con el Gobierno. Entre 2008 y 2012 fue primer ministro con Medvédev como presidente. En 2014 Rusia se anexionó Crimea, en 2015 intervino en la guerra de Siria y el 24 de febrero de 2022 lanzó la invasión a gran escala de Ucrania. Las enmiendas aprobadas en 2020 le permiten optar a nuevos mandatos. La enciclopedia consultada describe su régimen como una dictadura autoritaria con corrupción y represión de opositores y medios independientes.",
     "fuentes": [
      {
       "titulo": "Encyclopaedia Britannica",
@@ -217735,7 +217735,7 @@ window.CRONO = {
     "religion"
    ],
    "fecha": null,
-   "resumen": "Antigua práctica protocientífica y disciplina filosófica que combina química, metalurgia, física, medicina, astrología y misticismo; se practicó hasta el siglo XVIII.",
+   "resumen": "La alquimia es una antigua práctica protocientífica y filosófica que combinó química, metalurgia, medicina, astrología, mística y arte, y que se considera antecedente de la química moderna. Sus metas habituales eran transmutar metales viles en oro, crear un elixir de inmortalidad y hallar remedios universales. Hubo tradiciones china, india y occidental; esta última nació en el Egipto helenístico, sobre todo en Alejandría. En el mundo islámico se conservaron las obras griegas y se hicieron aportaciones como la destilación y los ácidos minerales, y desde 1144 se tradujo al latín. En el Renacimiento recobró impulso, y Paracelso la orientó hacia la medicina con remedios hechos de minerales. Príncipes como Rodolfo II patrocinaron a alquimistas. Desde el siglo XVII la ciencia experimental fue desplazándola, y hacia 1720 empezó a distinguirse con claridad entre alquimia y química; la primera quedó asociada a la fabricación de oro y a la charlatanería, y la medicina del siglo XIX la desplazó de sus usos médicos. En China, en cambio, su gran objetivo fue el elixir de la inmortalidad y tuvo una relación estrecha con la medicina.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -217755,7 +217755,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: en la historia de la ciencia, la alquimia (del árabe al-khīmiyā) es una antigua práctica protocientífica y una disciplina filosófica que combina elementos de la química, la metalurgia, la física, la medicina, la astrología, el misticismo y el arte. Se practicó en Mesopotamia, el Antiguo Egipto, Persia, la India, China, Grecia y Roma, el mundo islámico y Europa hasta el siglo XVIII. La alquimia fue una práctica de la Antigüedad y el Medievo —del Egipto helenístico al mundo islámico y a la Europa del siglo XII— centrada en la transmutación de los metales, que dejó procedimientos y sustancias como los ácidos minerales y el alcohol. Se la considera un antecedente de la química moderna, y su búsqueda de remedios alimentó también la medicina premoderna; la medicina actual se construyó sobre la fisiología y la experimentación modernas. Contexto: la alquimia occidental estuvo muy ligada al hermetismo, un sistema filosófico y espiritual con raíces en Hermes Trismegisto, y ambos influyeron en el nacimiento del rosacrucismo, un movimiento esotérico del siglo XVII. En los comienzos de la época moderna la alquimia dominante evolucionó a la química actual, y muchas de sus sustancias, herramientas y procesos son pilares de la industria química y metalúrgica.",
+    "resumen": "La alquimia es una antigua práctica protocientífica y filosófica que combinó química, metalurgia, medicina, astrología, mística y arte, y que se considera antecedente de la química moderna. Sus metas habituales eran transmutar metales viles en oro, crear un elixir de inmortalidad y hallar remedios universales. Hubo tradiciones china, india y occidental; esta última nació en el Egipto helenístico, sobre todo en Alejandría. En el mundo islámico se conservaron las obras griegas y se hicieron aportaciones como la destilación y los ácidos minerales, y desde 1144 se tradujo al latín. En el Renacimiento recobró impulso, y Paracelso la orientó hacia la medicina con remedios hechos de minerales. Príncipes como Rodolfo II patrocinaron a alquimistas. Desde el siglo XVII la ciencia experimental fue desplazándola, y hacia 1720 empezó a distinguirse con claridad entre alquimia y química; la primera quedó asociada a la fabricación de oro y a la charlatanería, y la medicina del siglo XIX la desplazó de sus usos médicos. En China, en cambio, su gran objetivo fue el elixir de la inmortalidad y tuvo una relación estrecha con la medicina.",
     "fuentes": [
      {
       "titulo": "Britannica, «History of alchemy»",
@@ -219680,7 +219680,7 @@ window.CRONO = {
     "religion"
    ],
    "fecha": null,
-   "resumen": "Marco cíclico de edades (oro, plata, bronce, hierro) desde el que Trallero lee la historia como descenso colectivo, con liberación individual.",
+   "resumen": "El ciclo de las edades es la idea de que la historia de la humanidad desciende por etapas desde un estado de plenitud hacia otro de degradación. En el hinduismo, cada gran era se divide en cuatro yugas, ordenados del más perfecto al más degradado: Satya o Krita, de 1.728.000 años; Treta, de 1.296.000; Dvapara, de 864.000; y Kali, de 432.000, la última y peor, asociada al conflicto y al pecado. Las fuentes puránicas sitúan el comienzo del Kali Yuga en 3102 antes de Cristo, con la muerte de Krishna. En Grecia, Hesíodo contó en «Trabajos y días» una sucesión de cinco razas, desde la de oro, que vive como los dioses, hasta la de hierro, y Platón ofreció en el «Político» una versión con dos edades. En el siglo XX la idea tuvo eco en la teosofía, la antroposofía y en autores tradicionalistas como Guénon y Evola; el maestro indio Sri Yukteswar sostuvo, en cambio, que la humanidad ya no estaba en el Kali Yuga. Es un marco religioso y simbólico, no una cronología histórica comprobada.",
    "segun": [
     {
      "autor": "sergio-trallero",
@@ -219709,7 +219709,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: el marco de las cuatro edades (oro, plata, bronce y hierro), que en el hinduismo son los yugas y el último es el Kali Yuga; Sergio Trallero lo usa para leer la historia. En el hinduismo, un yuga es cada una de las cuatro eras en que se divide un mahayuga o «gran era». El Kali Yuga es la última. Los cuatro yugas duran 1 728 000, 1 296 000, 864 000 y 432 000 años (el Kali Yuga, el último, 432 000). En Hesíodo («Trabajos y días», vv. 106-202), la humanidad pasa por cinco edades, desde una raza de oro que vive como los dioses hasta la de hierro; el mito de las edades del hombre es la versión griega de la idea.",
+    "resumen": "El ciclo de las edades es la idea de que la historia de la humanidad desciende por etapas desde un estado de plenitud hacia otro de degradación. En el hinduismo, cada gran era se divide en cuatro yugas, ordenados del más perfecto al más degradado: Satya o Krita, de 1.728.000 años; Treta, de 1.296.000; Dvapara, de 864.000; y Kali, de 432.000, la última y peor, asociada al conflicto y al pecado. Las fuentes puránicas sitúan el comienzo del Kali Yuga en 3102 antes de Cristo, con la muerte de Krishna. En Grecia, Hesíodo contó en «Trabajos y días» una sucesión de cinco razas, desde la de oro, que vive como los dioses, hasta la de hierro, y Platón ofreció en el «Político» una versión con dos edades. En el siglo XX la idea tuvo eco en la teosofía, la antroposofía y en autores tradicionalistas como Guénon y Evola; el maestro indio Sri Yukteswar sostuvo, en cambio, que la humanidad ya no estaba en el Kali Yuga. Es un marco religioso y simbólico, no una cronología histórica comprobada.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Yuga",
@@ -220145,7 +220145,7 @@ window.CRONO = {
    "naturaleza": "teoria-alternativa",
    "temas": [],
    "fecha": null,
-   "resumen": "Según la teoría microbiana de la enfermedad, las enfermedades infecciosas las causan microorganismos que pasan de una persona a otra por contacto, aire, agua o vectores.",
+   "resumen": "La idea de que el contagio es una transmisión de información, y no de microbios, es una tesis alternativa que se opone a la teoría microbiana de la enfermedad, la explicación científica aceptada para las infecciones. Según esta, microorganismos patógenos como bacterias, virus, hongos o parásitos invaden un organismo, se reproducen en él y pueden enfermarlo, y pasan de unos individuos a otros. Antes predominaba la teoría de los miasmas, que atribuía epidemias como el cólera o la peste a un aire corrompido; ya Tucídides observó que las enfermedades pasaban de unos enfermos a otros y Girolamo Fracastoro propuso en 1546 una primera versión de la teoría microbiana. En el cuerpo humano conviven además enormes cantidades de microorganismos: se estiman unas 38 billones de bacterias frente a 30 billones de células humanas, una cantidad de virus del mismo orden, en su mayoría bacteriófagos que infectan bacterias, y restos de antiguos virus integrados en el genoma, en torno al 5-8 %. Esta convivencia no invalida el contagio por agentes infecciosos. En 1762 Marcus von Plenciz amplió la propuesta de Fracastoro.",
    "segun": [
     {
      "autor": "ignacio-roman",
@@ -220174,7 +220174,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "oficial": {
-    "resumen": "Según la teoría microbiana, las enfermedades infecciosas las causan microorganismos que pasan de una persona a otra. La proporción de bacterias por célula humana se revisó en 2016: ronda 1:1 (unos 38 billones de bacterias y 30 de células humanas) y no 10:1. Los retrovirus endógenos suponen alrededor del 8 % del genoma humano, no más del 50 %. La revisión de Liang y Bushman estima el viroma humano en unos 10^13 partículas por persona, con una proporción virus/bacterias de 0,1 a 10, es decir, del orden del número de células humanas y bacterianas (~10^13), y no de «más de 100 virus por célula»; la mayoría son bacteriófagos, que infectan bacterias. Sobre el contagio: las enfermedades infecciosas las causan microorganismos que pasan de una persona a otra, y esa transmisión se ha demostrado en numerosos casos; ninguna fuente respalda que no exista el contagio. En un ensayo de 2022, 36 voluntarios sanos de 18 a 29 años recibieron SARS-CoV-2 en la nariz, y se infectaron 18 de los 34 analizados; el ensayo prueba que inocular el virus produce infección, no mide el paso de una persona a otra.",
+    "resumen": "La idea de que el contagio es una transmisión de información, y no de microbios, es una tesis alternativa que se opone a la teoría microbiana de la enfermedad, la explicación científica aceptada para las infecciones. Según esta, microorganismos patógenos como bacterias, virus, hongos o parásitos invaden un organismo, se reproducen en él y pueden enfermarlo, y pasan de unos individuos a otros. Antes predominaba la teoría de los miasmas, que atribuía epidemias como el cólera o la peste a un aire corrompido; ya Tucídides observó que las enfermedades pasaban de unos enfermos a otros y Girolamo Fracastoro propuso en 1546 una primera versión de la teoría microbiana. En el cuerpo humano conviven además enormes cantidades de microorganismos: se estiman unas 38 billones de bacterias frente a 30 billones de células humanas, una cantidad de virus del mismo orden, en su mayoría bacteriófagos que infectan bacterias, y restos de antiguos virus integrados en el genoma, en torno al 5-8 %. Esta convivencia no invalida el contagio por agentes infecciosos. En 1762 Marcus von Plenciz amplió la propuesta de Fracastoro. Los retrovirus endógenos suponen alrededor del 8 % del genoma humano, no más del 50 %. Sobre el contagio: las enfermedades infecciosas las causan microorganismos que pasan de una persona a otra, y esa transmisión se ha demostrado en numerosos casos; ninguna fuente respalda que no exista el contagio.",
     "fuentes": [
      {
       "titulo": "Sender, Fuchs y Milo (2016): Revised Estimates for the Number of Human and Bacteria Cells (PubMed)",
@@ -220285,7 +220285,7 @@ window.CRONO = {
     "religion"
    ],
    "fecha": null,
-   "resumen": "Nombre que da el autor a la infiltración de las escuelas espirituales tradicionales para desviarlas desde dentro.",
+   "resumen": "La contrainiciación es, en la obra del intelectual francés René Guénon (1886-1951) y de la escuela tradicionalista, una desviación o inversión de la iniciación auténtica: una fuerza opuesta que la imita como una sombra invertida. Guénon la desarrolló en «El reino de la cantidad y los signos de los tiempos», de 1945, y la distinguió de la pseudoiniciación, que sería solo una parodia sin valor propio. Antes había escrito contra la Sociedad Teosófica, movimiento esotérico fundado en Nueva York en 1875 por Helena Blavatsky y Henry Steel Olcott, que mezcla ocultismo europeo con elementos del hinduismo y el budismo: en 1921 publicó una serie de artículos que dieron lugar al libro «La teosofía: historia de una pseudorreligión», en el que sostenía que la sociedad había servido a los intereses del Imperio británico en la India. El término se emplea también para hablar de una supuesta infiltración de escuelas espirituales para desviarlas desde dentro, algo que no está documentado como operación de ningún servicio secreto. Autores posteriores de la misma escuela, como Julius Evola, desarrollaron esa crítica de las corrientes que consideraban pseudoiniciáticas.",
    "segun": [
     {
      "autor": "artur-sala",
@@ -220297,7 +220297,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: el nombre que da un autor a la infiltración de las escuelas espirituales tradicionales para desviarlas desde dentro. No hay una versión oficial sobre la infiltración de la MI5 en la Sociedad Teosófica ni sobre una «contrainiciación» dirigida desde servicios secretos; lo que sí consta es que la noción de contra-iniciación pertenece a la obra de René Guénon y a la escuela tradicionalista, donde designa una desviación o inversión de la iniciación auténtica. Guénon consideraba a la teosofía una corriente pseudo-iniciática, y esa idea la desarrollaron después autores tradicionalistas como Evola. La Sociedad Teosófica, fundada en 1875 por Helena Blavatsky y Henry Olcott, fue un movimiento esotérico de alcance internacional.",
+    "resumen": "La contrainiciación es, en la obra del intelectual francés René Guénon (1886-1951) y de la escuela tradicionalista, una desviación o inversión de la iniciación auténtica: una fuerza opuesta que la imita como una sombra invertida. Guénon la desarrolló en «El reino de la cantidad y los signos de los tiempos», de 1945, y la distinguió de la pseudoiniciación, que sería solo una parodia sin valor propio. Antes había escrito contra la Sociedad Teosófica, movimiento esotérico fundado en Nueva York en 1875 por Helena Blavatsky y Henry Steel Olcott, que mezcla ocultismo europeo con elementos del hinduismo y el budismo: en 1921 publicó una serie de artículos que dieron lugar al libro «La teosofía: historia de una pseudorreligión», en el que sostenía que la sociedad había servido a los intereses del Imperio británico en la India. El término se emplea también para hablar de una supuesta infiltración de escuelas espirituales para desviarlas desde dentro, algo que no está documentado como operación de ningún servicio secreto. Autores posteriores de la misma escuela, como Julius Evola, desarrollaron esa crítica de las corrientes que consideraban pseudoiniciáticas. No hay una versión oficial sobre la infiltración de la MI5 en la Sociedad Teosófica ni sobre una «contrainiciación» dirigida desde servicios secretos; lo que sí consta es que la noción de contra-iniciación pertenece a la obra de René Guénon y a la escuela tradicionalista, donde designa una desviación o inversión de la iniciación auténtica.",
     "fuentes": [
      {
       "titulo": "Wikipedia: René Guénon",
@@ -220477,7 +220477,7 @@ window.CRONO = {
    "naturaleza": "teoria-alternativa",
    "temas": [],
    "fecha": null,
-   "resumen": "La propuesta de Artur Sala de que el corazón no es una bomba sino un estructurador del agua, apoyada en el modelo helicoidal de Torrent-Guasp. Francisco Torrent-Guasp describió la banda miocárdica ventricular enrollada en doble hélice; su modelo explica la succión ventricular por contracción de la banda, no por agua estructurada, y sigue debatido frente al modelo clásico del corazón como bomba.",
+   "resumen": "La propuesta de que el corazón no es una bomba sino un estructurador del agua es una tesis alternativa que se apoya en el modelo anatómico de Francisco Torrent-Guasp y en la idea del agua estructurada. Torrent-Guasp (Gandia, 1931 – Madrid, 2005), cardiólogo español, sostuvo tras cientos de disecciones que los ventrículos forman una banda muscular continua plegada en hélice y que su contracción crea una succión activa durante la diástole. Su modelo explica esa succión por la acción del músculo, no por ningún estado especial del agua, y la existencia misma de la banda sigue siendo muy discutida en fisiología. En cuanto al agua, la llamada agua hexagonal o estructurada se usa en reclamos comerciales. Las observaciones de Gerald Pollack sobre la llamada zona de exclusión se han reproducido en parte, pero su explicación con un agua de estructura hexagonal no tiene base ni publicación revisada, y los enlaces del agua líquida se rehacen en una fracción ínfima de segundo. La idea de que el agua estructurada mueve la sangre no tiene respaldo.",
    "segun": [
     {
      "autor": "artur-sala",
@@ -220511,7 +220511,7 @@ window.CRONO = {
    "estado": "aprobado",
    "citas": [],
    "oficial": {
-    "resumen": "Qué es: la propuesta de Artur Sala de que el corazón no es una bomba sino un estructurador del agua, apoyada en el modelo helicoidal de Torrent-Guasp. Francisco Torrent-Guasp describió la banda miocárdica ventricular enrollada en doble hélice; su modelo explica la succión ventricular por contracción de la banda, no por agua estructurada, y sigue debatido frente al modelo clásico del corazón como bomba. Murió súbitamente en Madrid en 2005 tras dar una conferencia de clausura en una reunión de electrofisiología, no en Valencia tras presentar su modelo. La idea de agua EZ como motor de la circulación no tiene respaldo.",
+    "resumen": "La propuesta de que el corazón no es una bomba sino un estructurador del agua es una tesis alternativa que se apoya en el modelo anatómico de Francisco Torrent-Guasp y en la idea del agua estructurada. Torrent-Guasp (Gandia, 1931 – Madrid, 2005), cardiólogo español, sostuvo tras cientos de disecciones que los ventrículos forman una banda muscular continua plegada en hélice y que su contracción crea una succión activa durante la diástole. Su modelo explica esa succión por la acción del músculo, no por ningún estado especial del agua, y la existencia misma de la banda sigue siendo muy discutida en fisiología. En cuanto al agua, la llamada agua hexagonal o estructurada se usa en reclamos comerciales. Las observaciones de Gerald Pollack sobre la llamada zona de exclusión se han reproducido en parte, pero su explicación con un agua de estructura hexagonal no tiene base ni publicación revisada, y los enlaces del agua líquida se rehacen en una fracción ínfima de segundo. La idea de que el agua estructurada mueve la sangre no tiene respaldo. La idea de agua EZ como motor de la circulación no tiene respaldo.",
     "fuentes": [
      {
       "titulo": "Rev Esp Cardiol: In memoriam Torrent-Guasp (2005)",
@@ -220688,7 +220688,7 @@ window.CRONO = {
    "naturaleza": "teoria-alternativa",
    "temas": [],
    "fecha": null,
-   "resumen": "La COVID-19 es una enfermedad causada por el coronavirus SARS-CoV-2, detectado a finales de 2019 en Wuhan (China) y declarada pandemia por la OMS el 11 de marzo de 2020. Puede cursar con neumonía y alteraciones de la coagulación.",
+   "resumen": "La tesis de que la COVID-19 es una intoxicación por microondas y sustancias químicas niega que la causa sea un virus. La explicación aceptada es que se trata de una enfermedad contagiosa provocada por el coronavirus SARS-CoV-2, identificado primero en Wuhan en diciembre de 2019, que se transmite al respirar partículas en suspensión o por contacto con ojos, nariz y boca, sobre todo en lugares cerrados y concurridos, y entra en las células uniéndose al receptor ACE2. Las teorías que la vinculan con las redes móviles 5G aparecieron ya a finales de enero de 2020 y se difundieron con rapidez por las redes sociales, entre ellas la afirmación de que África apenas se veía afectada por carecer de esa tecnología. Wuhan había sido una de las ciudades piloto del 5G en China. Las alteraciones de la coagulación descritas en los casos graves no se han atribuido a las microondas ni a la vacuna antigripal, que la OMS considera segura y sin relación con la enfermedad. No hay pruebas de que las microondas de la telefonía causen la COVID-19.",
    "segun": [
     {
      "autor": "ignacio-roman",
@@ -220717,7 +220717,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "oficial": {
-    "resumen": "La OMS incluye entre sus mitos que las redes móviles 5G propagan la COVID-19: el virus se transmite por gotículas respiratorias y la enfermedad se extiende también en países sin 5G; la UIT y el Gobierno británico llegan a la misma conclusión. El SARS-CoV-2 fue identificado como causa a partir de muestras clínicas. No consta ninguna prueba de que las microondas de la telefonía móvil causen la enfermedad.",
+    "resumen": "La tesis de que la COVID-19 es una intoxicación por microondas y sustancias químicas niega que la causa sea un virus. La explicación aceptada es que se trata de una enfermedad contagiosa provocada por el coronavirus SARS-CoV-2, identificado primero en Wuhan en diciembre de 2019, que se transmite al respirar partículas en suspensión o por contacto con ojos, nariz y boca, sobre todo en lugares cerrados y concurridos, y entra en las células uniéndose al receptor ACE2. Las teorías que la vinculan con las redes móviles 5G aparecieron ya a finales de enero de 2020 y se difundieron con rapidez por las redes sociales, entre ellas la afirmación de que África apenas se veía afectada por carecer de esa tecnología. Wuhan había sido una de las ciudades piloto del 5G en China. Las alteraciones de la coagulación descritas en los casos graves no se han atribuido a las microondas ni a la vacuna antigripal, que la OMS considera segura y sin relación con la enfermedad. No hay pruebas de que las microondas de la telefonía causen la COVID-19. No consta ninguna prueba de que las microondas de la telefonía móvil causen la enfermedad.",
     "fuentes": [
      {
       "titulo": "Naciones Unidas: la OMS y la UIT sobre el mito 5G y COVID-19 (2020)",
@@ -224143,7 +224143,7 @@ window.CRONO = {
     "texto": "comienzos de los años 90",
     "fuente": "oficial"
    },
-   "resumen": "Qué es: unas instalaciones reflectantes usadas en Novosibirsk en pruebas de percepción extrasensorial; llevan el nombre de Kózyrev, aunque ese nombre se popularizó después de su muerte.",
+   "resumen": "Los «espejos de Kozyrev» son dispositivos de aluminio pulido, a veces de vidrio u otro material reflector, con superficie en forma de espiral, normalmente de una vuelta y media, dentro de los cuales entraban voluntarios. Se usaron en experimentos sobre percepción extrasensorial del Instituto de Medicina Experimental de Siberia, ligado al médico y académico Vlail Kaznachéyev. Llevan el nombre del astrónomo soviético Nikolái Kozyrev (1908-1983), pero este no tuvo relación ni con su construcción ni con el efecto que se les atribuye: el término se popularizó después de su muerte, según se ha afirmado, por iniciativa de Kaznachéyev. En 1991 la prensa soviética anunció una sesión telepática exitosa entre el instituto de Novosibirsk y una universidad estadounidense, anuncio que un académico recibió con ironía. Los espejos se difundieron en un documental de la televisión rusa y en tabloides, no en revistas científicas, y una patente rusa de 1998 sobre un dispositivo para trastornos psicosomáticos está relacionada con ellos. No hay confirmación científica de los efectos que se les atribuyen. Los voluntarios entraban en espirales cilíndricas de aluminio, casi siempre dispuestas en el sentido de las agujas del reloj.",
    "segun": [
     {
      "autor": "artur-sala",
@@ -224156,7 +224156,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Kózyrev murió en 1983. Según la Wikipedia en ruso, no tuvo nada que ver con la construcción ni con el efecto que llevan su nombre: el término lo habría popularizado Vlail Kaznachéyev después, y las pruebas se hicieron a comienzos de los años 90 en su instituto de Novosibirsk. El académico E. Krugliakov criticó el anuncio de una sesión telepática en 1991. No consta publicación científica que confirme la telepatía ni la cifra del 95 %.",
+    "resumen": "Los «espejos de Kozyrev» son dispositivos de aluminio pulido, a veces de vidrio u otro material reflector, con superficie en forma de espiral, normalmente de una vuelta y media, dentro de los cuales entraban voluntarios. Se usaron en experimentos sobre percepción extrasensorial del Instituto de Medicina Experimental de Siberia, ligado al médico y académico Vlail Kaznachéyev. Llevan el nombre del astrónomo soviético Nikolái Kozyrev (1908-1983), pero este no tuvo relación ni con su construcción ni con el efecto que se les atribuye: el término se popularizó después de su muerte, según se ha afirmado, por iniciativa de Kaznachéyev. En 1991 la prensa soviética anunció una sesión telepática exitosa entre el instituto de Novosibirsk y una universidad estadounidense, anuncio que un académico recibió con ironía. Los espejos se difundieron en un documental de la televisión rusa y en tabloides, no en revistas científicas, y una patente rusa de 1998 sobre un dispositivo para trastornos psicosomáticos está relacionada con ellos. No hay confirmación científica de los efectos que se les atribuyen. Los voluntarios entraban en espirales cilíndricas de aluminio, casi siempre dispuestas en el sentido de las agujas del reloj. No consta publicación científica que confirme la telepatía ni la cifra del 95 %.",
     "fuentes": [
      {
       "titulo": "Wikipedia (ru): Vlail Petróvich Kaznachéyev",
@@ -228691,7 +228691,7 @@ window.CRONO = {
     "desde": 1988,
     "fuente": "oficial"
    },
-   "resumen": "La hipótesis de que el agua conserva la información de lo que ha estado disuelto en ella, que Jacques Benveniste defendió en 1988 y que sostienen otros autores para explicar la homeopatía.",
+   "resumen": "La «memoria del agua» es la idea de que el agua conserva alguna huella de las sustancias que ha tenido disueltas, incluso cuando, tras diluir y agitar muchas veces, ya no queda ninguna molécula de ellas. La defendió el inmunólogo francés Jacques Benveniste (1935-2004), cuyo equipo publicó en Nature en 1988 un trabajo sobre altas diluciones, financiado en parte por laboratorios homeopáticos. Una visita de inspección encabezada por el director de la revista no logró reproducir el efecto en condiciones ciegas, y estudios posteriores tampoco, aunque otros grupos han declarado resultados favorables. La principal objeción es que los enlaces entre moléculas de agua se rompen y rehacen en una billonésima de segundo. Benveniste sostuvo después que la información podía grabarse como señal electromagnética y enviarse a distancia. El japonés Masaru Emoto (1943-2014) popularizó fotografías de cristales de hielo que, según él, cambiaban con palabras, imágenes o música. La radiónica y otras propuestas afines comparten esa idea, que la ciencia no acepta. Desde el propio campo homeopático se ha admitido que el método de Benveniste no da resultados reproducibles.",
    "segun": [
     {
      "autor": "nacho-lopez-cabanas",
@@ -228740,7 +228740,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: la hipótesis de que el agua conserva la información de lo que ha estado disuelto en ella, que Jacques Benveniste defendió en 1988 y que sostienen otros autores para explicar la homeopatía. La «memoria del agua» no está aceptada por la ciencia. En 1988 Benveniste publicó en Nature que diluciones extremas de un anticuerpo seguían activando basófilos; una investigación supervisada por la propia revista (Maddox, Randi y Stewart) no logró reproducirlo en pruebas ciegas y otros grupos tampoco. Se considera que los enlaces de hidrógeno del agua líquida se reorganizan en picosegundos, sin margen para guardar información. Sobre los cristales de Emoto, Dean Radin es coautor de un ensayo a doble ciego (2006) y de otro posterior a triple ciego, y presenta ambos como positivos en la valoración estética de las fotos, aunque reconoce en el primero un efecto menor que el que sugieren los libros de Emoto. Brian Dunning (Skeptoid) critica que en el de 2006 la selección de las imágenes era subjetiva, y en lo consultado no consta una confirmación independiente. En esta búsqueda no se consultó ninguna fuente sobre la radiónica de Rae ni el cuarzo de Vogel, ni sobre Dankachov o Schweitzer.",
+    "resumen": "La «memoria del agua» es la idea de que el agua conserva alguna huella de las sustancias que ha tenido disueltas, incluso cuando, tras diluir y agitar muchas veces, ya no queda ninguna molécula de ellas. La defendió el inmunólogo francés Jacques Benveniste (1935-2004), cuyo equipo publicó en Nature en 1988 un trabajo sobre altas diluciones, financiado en parte por laboratorios homeopáticos. Una visita de inspección encabezada por el director de la revista no logró reproducir el efecto en condiciones ciegas, y estudios posteriores tampoco, aunque otros grupos han declarado resultados favorables. La principal objeción es que los enlaces entre moléculas de agua se rompen y rehacen en una billonésima de segundo. Benveniste sostuvo después que la información podía grabarse como señal electromagnética y enviarse a distancia. El japonés Masaru Emoto (1943-2014) popularizó fotografías de cristales de hielo que, según él, cambiaban con palabras, imágenes o música. La radiónica y otras propuestas afines comparten esa idea, que la ciencia no acepta. Desde el propio campo homeopático se ha admitido que el método de Benveniste no da resultados reproducibles. Brian Dunning (Skeptoid) critica que en el de 2006 la selección de las imágenes era subjetiva, y en lo consultado no consta una confirmación independiente.",
     "fuentes": [
      {
       "titulo": "Nature, Philip Ball, «The memory of water» (2004)",
@@ -231071,7 +231071,7 @@ window.CRONO = {
     "fuente": "oficial",
     "texto": "1983 (primer artículo en 1985)"
    },
-   "resumen": "Técnica de laboratorio que copia millones de veces un fragmento concreto de ADN en pocas horas, repitiendo ciclos de temperatura con una enzima resistente al calor. La ideó Kary Mullis en 1983 en la empresa Cetus. Se usa en investigación, medicina, pruebas forenses y de paternidad y para detectar microbios, entre ellos el SARS-CoV-2.",
+   "resumen": "La reacción en cadena de la polimerasa (PCR) es una técnica de biología molecular que amplifica un fragmento concreto de ADN, del que se obtienen muchísimas copias. Se basa en que las ADN polimerasas copian hebras de ADN: se mezclan el ADN molde, dos cebadores, que son secuencias cortas complementarias a los extremos del fragmento buscado, los cuatro nucleótidos, magnesio, una solución tampón y una polimerasa resistente al calor, normalmente la Taq, que soporta las temperaturas necesarias para separar las dos hebras en cada ciclo. Kary Mullis, químico estadounidense que trabajaba en la empresa Cetus, la demostró en el laboratorio en diciembre de 1983 y recibió por ello el Nobel de Química de 1993; las patentes pasaron después a Roche. Se usa para clonar y secuenciar genes, reconstruir parentescos entre especies, diagnosticar enfermedades hereditarias y detectar mutaciones y microorganismos, incluidos virus. La prueba solo detecta lo que buscan sus cebadores, diseñados para una secuencia concreta, y por eso cada ensayo se evalúa por su capacidad de evitar falsos negativos y falsos positivos.",
    "segun": [
     {
      "autor": "ignacio-roman",
@@ -231102,7 +231102,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "La PCR es una técnica de biología molecular que amplifica un fragmento concreto de ADN: en cada ciclo se separan las dos hebras con calor, se unen unos cebadores que marcan el fragmento buscado y una ADN polimerasa resistente al calor fabrica la copia, de modo que el número de copias se dobla en cada ciclo. Para ARN, como el del SARS-CoV-2, se pasa antes a ADN (RT-PCR). Sobre los autores: la prueba solo detecta lo que buscan sus cebadores, que se diseñan para una secuencia concreta. Eso no es un fraude: es como funciona la técnica, y su fiabilidad se mide con la sensibilidad (falsos negativos) y la especificidad (falsos positivos). Que los CDC dijeran que su PCR no distingue la covid de la gripe es falso: en julio de 2021 retiraron su panel original, hecho solo para el SARS-CoV-2, y recomendaron pruebas que detectan los dos virus a la vez.",
+    "resumen": "La reacción en cadena de la polimerasa (PCR) es una técnica de biología molecular que amplifica un fragmento concreto de ADN, del que se obtienen muchísimas copias. Se basa en que las ADN polimerasas copian hebras de ADN: se mezclan el ADN molde, dos cebadores, que son secuencias cortas complementarias a los extremos del fragmento buscado, los cuatro nucleótidos, magnesio, una solución tampón y una polimerasa resistente al calor, normalmente la Taq, que soporta las temperaturas necesarias para separar las dos hebras en cada ciclo. Kary Mullis, químico estadounidense que trabajaba en la empresa Cetus, la demostró en el laboratorio en diciembre de 1983 y recibió por ello el Nobel de Química de 1993; las patentes pasaron después a Roche. Se usa para clonar y secuenciar genes, reconstruir parentescos entre especies, diagnosticar enfermedades hereditarias y detectar mutaciones y microorganismos, incluidos virus. La prueba solo detecta lo que buscan sus cebadores, diseñados para una secuencia concreta, y por eso cada ensayo se evalúa por su capacidad de evitar falsos negativos y falsos positivos. Que los CDC dijeran que su PCR no distingue la covid de la gripe es falso: en julio de 2021 retiraron su panel original, hecho solo para el SARS-CoV-2, y recomendaron pruebas que detectan los dos virus a la vez.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Reacción en cadena de la polimerasa",
@@ -233154,7 +233154,7 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "fecha_autor": "No da fecha",
-   "resumen": "Idea de Teilhard sobre el destino de la evolución; Guerra la lee como pasaje a otra esfera y acceso a lo transhumano.",
+   "resumen": "El punto omega es, en el pensamiento de Pierre Teilhard de Chardin, la meta hacia la que converge la evolución: una colectividad armonizada de conciencias, una especie de superconciencia. Teilhard (1881-1955), jesuita, paleontólogo y filósofo francés, sirvió como camillero en la Primera Guerra Mundial y participó en el descubrimiento del hombre fósil de Pekín. Sostenía que la materia, la vida y el pensamiento forman un proceso evolutivo con sentido, regido por la ley de complejidad-conciencia, y que la conciencia forma una capa, la noosfera, que converge hacia ese punto. Lo expuso en «El fenómeno humano», escrito entre 1938 y 1940 y publicado en 1955, tras su muerte. La autoridad doctrinal de la Iglesia pidió en 1958 retirar sus libros de las bibliotecas y en 1962 condenó varias de sus obras. Décadas después otros autores retomaron el término, entre ellos el físico Frank Tipler, que lo aplicó a la cosmología con una tesis que algunos científicos consideran pseudociencia. En el siglo XXI ha tenido además una recepción transhumanista que lo relaciona con la llamada singularidad tecnológica.",
    "segun": [
     {
      "autor": "jorge-guerra",
@@ -233166,7 +233166,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: la idea de Pierre Teilhard de Chardin de que la evolución culmina en una convergencia de la conciencia, que Jorge Guerra lee como acceso a lo transhumano. El punto omega es, para Teilhard de Chardin, la culminación de la evolución: una convergencia de la consciencia. Lo expone en «El fenómeno humano», escrito entre 1938 y 1940 y publicado en 1955, tras su muerte. La lectura como «pasaje a otra esfera» o «transhumano» es del autor.",
+    "resumen": "El punto omega es, en el pensamiento de Pierre Teilhard de Chardin, la meta hacia la que converge la evolución: una colectividad armonizada de conciencias, una especie de superconciencia. Teilhard (1881-1955), jesuita, paleontólogo y filósofo francés, sirvió como camillero en la Primera Guerra Mundial y participó en el descubrimiento del hombre fósil de Pekín. Sostenía que la materia, la vida y el pensamiento forman un proceso evolutivo con sentido, regido por la ley de complejidad-conciencia, y que la conciencia forma una capa, la noosfera, que converge hacia ese punto. Lo expuso en «El fenómeno humano», escrito entre 1938 y 1940 y publicado en 1955, tras su muerte. La autoridad doctrinal de la Iglesia pidió en 1958 retirar sus libros de las bibliotecas y en 1962 condenó varias de sus obras. Décadas después otros autores retomaron el término, entre ellos el físico Frank Tipler, que lo aplicó a la cosmología con una tesis que algunos científicos consideran pseudociencia. En el siglo XXI ha tenido además una recepción transhumanista que lo relaciona con la llamada singularidad tecnológica. La lectura como «pasaje a otra esfera» o «transhumano» es del autor.",
     "fuentes": [
      {
       "titulo": "EBSCO Research Starters: Teilhard de Chardin attempts to reconcile religion and evolution",
