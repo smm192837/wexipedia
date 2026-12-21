@@ -5585,6 +5585,15 @@ window.CRONO = {
      "referencia": "Canal de YouTube Bivos LAB; ciclo Noosfera. Título, canal, fecha y duración leídos en YouTube el 21-12-2026. Transcripción sin minutos aportada por SMiguel1; el modelo no consta.",
      "resumen": "Conferencia de Sandín en el ciclo Noosfera. Según él, bacterias y virus hicieron posible y construyeron la vida; el genoma y el microbioma muestran cooperación y no competencia; los grandes cambios evolutivos son bruscos y colectivos, ligados a catástrofes; y los australopitecos no serían antepasados del ser humano.",
      "estado": "procesada"
+    },
+    {
+     "id": "biologia-sin-base-teorica",
+     "titulo": "La biología sin base teórica (título provisional)",
+     "tipo": "video",
+     "url": null,
+     "referencia": "Conferencia aportada por SMiguel1 el 21-12-2026 como «otro vídeo Sandín», con marcas de tiempo; sin enlace, título ni fecha.",
+     "resumen": "Conferencia de Sandín sobre la crisis teórica de la biología. Según él, el darwinismo nace de Smith, Malthus y Spencer, los datos del genoma dejan sin base el gen como unidad y virus y bacterias, activados por el ambiente, explican cambios bruscos.",
+     "estado": "procesada"
     }
    ],
    "ambito": [
@@ -52962,6 +52971,15 @@ window.CRONO = {
      "ubicacion": "min. 43:21–43:37",
      "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=2601s",
      "resumen": "Según Sandín, un artículo que le parece muy interesante afirma que el efecto de Dawkins («Akin» en la transcripción) ha sido nefasto porque ha obstaculizado la profundización del conocimiento: la parte fundamental del genoma habría estado sin estudiar por considerarse basura. Lo considera por eso una catástrofe, también por lo que transmite a los jóvenes sobre la vida como competencia.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-sin-base-teorica",
+     "ubicacion": "min. 1:43",
+     "url": null,
+     "resumen": "Sandín presenta el gen egoísta como una teoría extremadamente reduccionista y competitiva, de origen cultural, que todavía influye en la genética.",
      "contradice": [],
      "coincide": []
     }
@@ -102005,6 +102023,15 @@ window.CRONO = {
      "resumen": "Denuncia que el darwinismo haya pasado a ocupar el lugar de una religión y que se le atribuya la capacidad de aclararlo absolutamente todo; le replica que tampoco él ofrece una explicación completa. Recuerda que el trabajo científico reconoce sus límites y solo se aproxima a la verdad, y pone de ejemplo a los físicos frente a los biólogos que dan por explicado todo con la selección natural.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-sin-base-teorica",
+     "ubicacion": "min. 12:47, 14:57",
+     "url": null,
+     "resumen": "Según Sandín, el libro extrapola a la naturaleza la cría de animales domésticos, aplica la doctrina de Malthus, incluye el uso y desuso y solo habla de «evolución» desde la sexta edición.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -141359,6 +141386,15 @@ window.CRONO = {
      "resumen": "Atribuye a Huxley (transcrito «Hasley») la idea de que el evolucionismo desbancó a las viejas doctrinas sobre un origen sobrenatural de las especies y puso en su lugar una confianza cuasi religiosa en la evolución; Sandín apostilla que eso equivale a una creencia.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-sin-base-teorica",
+     "ubicacion": "min. 14:16",
+     "url": null,
+     "resumen": "Según Sandín, el X Club fue un grupo muy poderoso, con Huxley, que «montó el tinglado» del darwinismo.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -142038,6 +142074,15 @@ window.CRONO = {
      "ubicacion": "min. 12:45–13:19",
      "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=765s",
      "resumen": "Señala que Darwin tomó de Malthus la idea de una pugna por sobrevivir y que la trasladó, con enorme intensidad, al mundo de los animales y las plantas. Añade que, al hacerlo, prolongaba la doctrina de Adam Smith (transcrito «An Smith») según la cual la búsqueda egoísta de cada cual redunda en beneficio común.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-sin-base-teorica",
+     "ubicacion": "min. 3:03",
+     "url": null,
+     "resumen": "Sandín lee la «mano invisible» de Smith como el origen cultural de una visión competitiva y egoísta de la naturaleza, que pasaría a la biología.",
      "contradice": [],
      "coincide": []
     }
@@ -145068,6 +145113,53 @@ window.CRONO = {
      ]
     }
    ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "alfred-russel-wallace",
+   "tipo": "persona",
+   "titulo": "Alfred Russel Wallace (1823-1913)",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": {
+    "desde": 1823,
+    "hasta": 1913
+   },
+   "resumen": "Alfred Russel Wallace (1823-1913) fue un naturalista, explorador y biólogo británico que concibió de forma independiente la teoría de la evolución por selección natural; en 1858 se presentó su trabajo junto a escritos de Darwin.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-sin-base-teorica",
+     "ubicacion": "min. 10:25",
+     "url": null,
+     "resumen": "Sandín dice que Wallace, como Darwin, se inspiró en la economía de Malthus para formular la selección natural.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "charles-darwin",
+     "nota": "Coautor de la idea de selección natural."
+    },
+    {
+     "id": "thomas-robert-malthus",
+     "nota": "Lectura que le inspiró."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "Alfred Russel Wallace (1823-1913) fue un naturalista, explorador y biólogo británico que concibió de forma independiente la teoría de la evolución por selección natural; en 1858 se presentó su trabajo junto a escritos de Darwin.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Alfred Russel Wallace",
+      "url": "https://en.wikipedia.org/wiki/Alfred_Russel_Wallace",
+      "consultado": "2026-12-21"
+     }
+    ]
+   },
    "vista": "ciencia"
   },
   {
@@ -151204,6 +151296,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=d1O8AvtEzVQ&t=2102s",
      "resumen": "Hacia 1750 Buffon escribió 44 tomos en los que ya se preguntaba cómo aparecen las especies, viendo rasgos comunes en el desarrollo embrionario. La nueva especie no estaría grabada en los genes, sino que se manifestaría según el entorno.",
      "contradice": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-sin-base-teorica",
+     "ubicacion": "min. 6:34",
+     "url": null,
+     "resumen": "Sandín lo cita entre quienes ya estudiaban la evolución en las universidades del continente cien años antes de Darwin.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -173059,6 +173160,15 @@ window.CRONO = {
      "resumen": "Enmarca el darwinismo como «el apéndice científico» de la teoría del libre mercado de Adam Smith y como continuación de la idea de que del egoísmo individual viene el bien general; presenta a Malthus como «alumno de Adam Smith» y dice que Darwin aplicó la teoría de Malthus a los reinos animal y vegetal.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-sin-base-teorica",
+     "ubicacion": "min. 4:49",
+     "url": null,
+     "resumen": "Según Sandín, Spencer aplicó en 1851, antes que Darwin, la competencia entre especies a las sociedades humanas y defendió no auxiliar a los pobres; Darwin se habría basado en él.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -178983,6 +179093,15 @@ window.CRONO = {
      "ubicacion": "min. 21:05–22:01",
      "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=1265s",
      "resumen": "Sitúa a principios del siglo XX un gran debate entre científicos lamarckistas y se declara seguidor de Lamarck, de quien dice que fundó la biología y la teoría de la evolución. Sostiene que el ambiente influye en los organismos y modela el cerebro y el desarrollo embrionario; lo ilustra con el niño nacido en un barrio «chavolista» que probablemente acabará siendo delincuente frente al mismo niño nacido en la calle Serrano, que «puede ser un Yupi».",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-sin-base-teorica",
+     "ubicacion": "min. 6:34",
+     "url": null,
+     "resumen": "Sandín lo defiende como un científico denigrado que ya proponía una tendencia a la complejidad y respuestas de los organismos a cambios ambientales intensos o duraderos.",
      "contradice": [],
      "coincide": []
     }
@@ -211573,6 +211692,15 @@ window.CRONO = {
      "resumen": "Señala que, según la autobiografía de Darwin, la lectura de Malthus le proporcionó la teoría que buscaba y que la pugna por la vida procede de él. Añade que en «El origen de las especies» Darwin declara que su propia explicación consiste en la doctrina malthusiana trasladada a los reinos animal y vegetal con vigor acrecentado, y que el darwinismo prosigue la idea de Adam Smith de que el egoísmo de cada uno acaba produciendo un bien colectivo.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-sin-base-teorica",
+     "ubicacion": "min. 10:25",
+     "url": null,
+     "resumen": "Según Sandín, tanto Darwin como Wallace tomaron de Malthus, clérigo contrario a las ayudas a los pobres, la idea base de la selección natural.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -215906,6 +216034,15 @@ window.CRONO = {
      "ubicacion": "min. 43:21–43:37",
      "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=2601s",
      "resumen": "Según Sandín, un artículo que le parece muy interesante afirma que el efecto de Dawkins («Akin» en la transcripción) ha sido nefasto porque ha obstaculizado la profundización del conocimiento: la parte fundamental del genoma habría estado sin estudiar por considerarse basura. Lo considera por eso una catástrofe, también por lo que transmite a los jóvenes sobre la vida como competencia.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-sin-base-teorica",
+     "ubicacion": "min. 26:15, 32:24",
+     "url": null,
+     "resumen": "Según Sandín, la parte no codificante controla la expresión de los genes y quedó años sin estudiar por considerarse basura egoísta; cita a Sternberg contra esa narrativa.",
      "contradice": [],
      "coincide": []
     }
@@ -220932,6 +221069,46 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "dogma-central-biologia-molecular",
+   "tipo": "saber",
+   "titulo": "El dogma central de la biología molecular",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": null,
+   "resumen": "El dogma central, formulado por Francis Crick, afirma que la información secuencial pasa de los ácidos nucleicos a las proteínas y no puede volver de una proteína a otra proteína ni a un ácido nucleico. El empalme alternativo permite que un mismo gen dé varias proteínas.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-sin-base-teorica",
+     "ubicacion": "min. 19:05, 20:20",
+     "url": null,
+     "resumen": "Según Sandín, el esquema de un gen, una proteína está superado por el empalme alternativo y la regulación del conjunto del genoma, de modo que la base teórica de la biología no vale.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "informacion-genetica-relacional",
+     "nota": "Su alternativa al gen aislado."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "El dogma central, formulado por Francis Crick, afirma que la información secuencial pasa de los ácidos nucleicos a las proteínas y no puede volver de una proteína a otra proteína ni a un ácido nucleico. El empalme alternativo permite que un mismo gen dé varias proteínas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Central dogma of molecular biology",
+      "url": "https://en.wikipedia.org/wiki/Central_dogma_of_molecular_biology",
+      "consultado": "2026-12-21"
+     }
+    ]
+   },
+   "vista": "ciencia"
+  },
+  {
    "id": "dominios-coherentes-del-giudice-preparata",
    "tipo": "saber",
    "titulo": "Dominios coherentes del agua (Del Giudice y Preparata)",
@@ -221867,6 +222044,15 @@ window.CRONO = {
      "resumen": "Sandín cita a un investigador (el nombre no se entiende bien en la transcripción) para sostener que las novedades evolutivas no salen de mutaciones al azar, sino de una edición del genoma hecha por virus.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-sin-base-teorica",
+     "ubicacion": "min. 31:20, 51:33",
+     "url": null,
+     "resumen": "Según Sandín, el ambiente activa los elementos móviles, que se insertan en puntos preferentes y no al azar, con reordenamientos en parte preestablecidos.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "citas": [],
@@ -222338,6 +222524,46 @@ window.CRONO = {
      "texto": "Se discute si sus dioses existen fuera de la mente o solo como ideales. Sobre el final de la escuela, Wikipedia (es) dice en un lugar que casi desapareció a fines del siglo III y en otro que estaba prácticamente extinta a principios del V. Cicerón y Plutarco, fuentes importantes, le eran muy hostiles."
     }
    ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "epigenetica-modificaciones-ambiente",
+   "tipo": "saber",
+   "titulo": "La epigenética",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": null,
+   "resumen": "La epigenética estudia cambios heredables en la actividad de los genes que no alteran la secuencia del ADN, como la metilación del ADN o la modificación de las histonas; pueden depender del ambiente.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-sin-base-teorica",
+     "ubicacion": "min. 24:15",
+     "url": null,
+     "resumen": "Según Sandín, son modificaciones producidas por el ambiente, heredables un tiempo y reversibles, y la investigación del cáncer debería buscar sus causas en vez de cambiar genes.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "enfermedad-ambiente-no-genes",
+     "nota": "Sandín atribuye al ambiente buena parte de la enfermedad."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "La epigenética estudia cambios heredables en la actividad de los genes que no alteran la secuencia del ADN, como la metilación del ADN o la modificación de las histonas; pueden depender del ambiente.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Epigenetics",
+      "url": "https://en.wikipedia.org/wiki/Epigenetics",
+      "consultado": "2026-12-21"
+     }
+    ]
+   },
    "vista": "ciencia"
   },
   {
@@ -223683,6 +223909,15 @@ window.CRONO = {
      "resumen": "Según Sandín, la célula eucariota nació de la fusión repetida de bacterias, no de una captura casual; el genoma lineal, los telómeros y la telomerasa procederían de virus, de modo que la célula sería una suma de componentes bacterianos y virales.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-sin-base-teorica",
+     "ubicacion": "min. 39:32",
+     "url": null,
+     "resumen": "Según Sandín, las células son agregaciones de bacterias, y lo que no tienen las bacterias (cromosomas lineales, telómeros) sería de origen viral.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "citas": [],
@@ -223905,6 +224140,15 @@ window.CRONO = {
      "resumen": "Según Sandín, los cambios de organización ocurren de golpe, incluso en una generación, por cambios en las redes de genes que regulan el desarrollo; los genes Hox y de los ojos se comparten entre animales muy distintos y sus duplicaciones las producirían elementos móviles.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-sin-base-teorica",
+     "ubicacion": "min. 50:27, 53:27",
+     "url": null,
+     "resumen": "Según Sandín, la repetición de genes homeóticos por retrotransposones permite saltos de organización, incluso directos de una forma de dinosaurio a una de mamífero.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "citas": [],
@@ -224078,6 +224322,15 @@ window.CRONO = {
      "ubicacion": "conferencia Noosfera (sin minutos), E19, E20",
      "url": "https://www.youtube.com/watch?v=64BYXLC2FtE",
      "resumen": "Según Sandín, los grandes tipos de organización animal aparecen de golpe y el registro fósil, que no estaría tan incompleto como se dice, contradice el cambio gradual de Darwin.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-sin-base-teorica",
+     "ubicacion": "min. 43:22, 45:20",
+     "url": null,
+     "resumen": "Según Sandín, los grandes tipos de organización aparecen de repente tras una gran extinción, al revés de lo que dibujaban los árboles filogenéticos.",
      "contradice": [],
      "coincide": []
     }
@@ -225530,6 +225783,15 @@ window.CRONO = {
      "resumen": "Según Sandín, la vacuna de la gripe H1N1 se cultivó en una nueva modalidad llamada «líneas celulares»; como en los tejidos celulares humanos y animales se expresan virus endógenos, cultivar virus en ellos podría tener consecuencias muy peligrosas, y dice haber visto artículos sobre el riesgo de cáncer a medio y largo plazo de esta vacuna.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-sin-base-teorica",
+     "ubicacion": "min. 40:52",
+     "url": null,
+     "resumen": "Según Sandín, cultivar el virus de la gripe en embriones de pollo, llenos de virus endógenos activos, produce virus híbridos.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "citas": [],
@@ -226491,6 +226753,46 @@ window.CRONO = {
      "texto": "No se ha fijado un año de composición: la ficha mantiene el siglo. Wikipedia trae noticias antiguas sobre su edición (por partes, con acusación de plagio) que la segunda fuente no trata."
     }
    ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "ley-hardy-weinberg",
+   "tipo": "saber",
+   "titulo": "El principio de Hardy-Weinberg",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": null,
+   "resumen": "El principio de Hardy-Weinberg establece que las frecuencias de alelos y genotipos de una población se mantienen constantes entre generaciones si no actúan fuerzas evolutivas, bajo supuestos ideales como cruzamiento al azar y tamaño muy grande.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-sin-base-teorica",
+     "ubicacion": "min. 15:55",
+     "url": null,
+     "resumen": "Según Sandín, se asumió como base de la teoría de la evolución a partir de supuestos irreales (cruce al azar en toda la especie, población infinita).",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "origen-de-las-especies",
+     "nota": "Base matemática de la síntesis posterior."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "El principio de Hardy-Weinberg establece que las frecuencias de alelos y genotipos de una población se mantienen constantes entre generaciones si no actúan fuerzas evolutivas, bajo supuestos ideales como cruzamiento al azar y tamaño muy grande.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Hardy–Weinberg principle",
+      "url": "https://en.wikipedia.org/wiki/Hardy%E2%80%93Weinberg_principle",
+      "consultado": "2026-12-21"
+     }
+    ]
+   },
    "vista": "ciencia"
   },
   {
@@ -229683,6 +229985,15 @@ window.CRONO = {
      "resumen": "Según Sandín, buena parte del agua y la materia orgánica llegó en asteroides, las bacterias y los virus resisten el espacio y la vida sería un fenómeno inherente al universo que germina donde puede.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-sin-base-teorica",
+     "ubicacion": "min. 37:12",
+     "url": null,
+     "resumen": "Sandín prefiere pensar que la vida es una propiedad de la materia y llega de fuera antes que un surgimiento al azar en la Tierra, y dice que es algo por investigar.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "citas": [],
@@ -232506,6 +232817,15 @@ window.CRONO = {
      "resumen": "Según Sandín, los virus endógenos se expresan en las primeras fases del embrión y en muchos tejidos en desarrollo y adultos, como parte de los genes que gobiernan el desarrollo.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-sin-base-teorica",
+     "ubicacion": "min. 26:39, 41:45",
+     "url": null,
+     "resumen": "Según Sandín, hay muchas más secuencias de retrovirus endógenos que genes codificantes, activas en el desarrollo y en los tejidos; al deteriorarse un órgano pueden emitir partículas virales.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "citas": [],
@@ -233126,6 +233446,15 @@ window.CRONO = {
      "ubicacion": "min. 1:20:05–1:20:12",
      "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=4805s",
      "resumen": "Según Sandín, tiene «casos concretos» de trabajadores de hospitales que le habrían dicho que a los pobres a quienes administran antirretrovirales («antipetrovirales», sic) les duran muy poco tiempo.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-sin-base-teorica",
+     "ubicacion": "min. 42:25",
+     "url": null,
+     "resumen": "Sandín vuelve a relacionar el sida con una vacuna contra la polio cultivada en riñones de primates y administrada a un millón de niños en África.",
      "contradice": [],
      "coincide": []
     }
@@ -237140,6 +237469,15 @@ window.CRONO = {
      "resumen": "Según Sandín, vulcanismo, meteoritos e inversiones magnéticas provocan estrés genómico y los elementos móviles saltan en muchos individuos a la vez, a puntos preferentes; la evolución sería colectiva, respuesta al ambiente y en parte predeterminada.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-sin-base-teorica",
+     "ubicacion": "min. 48:50",
+     "url": null,
+     "resumen": "Según Sandín, meteoritos, volcanes, inversiones magnéticas y pérdida de ozono provocan estrés genómico y explican las extinciones seguidas de faunas nuevas.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "citas": [],
@@ -237375,6 +237713,15 @@ window.CRONO = {
      "ubicacion": "conferencia Noosfera (sin minutos), E05, E06",
      "url": "https://www.youtube.com/watch?v=64BYXLC2FtE",
      "resumen": "Según Sandín, hay entre 5 y 25 veces más virus que bacterias; intervienen en los ciclos de nutrientes y en la formación de nubes y, al infectar el exceso de bacterias y algas, permiten que entre la luz y la vida continúe.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "biologia-sin-base-teorica",
+     "ubicacion": "min. 36:18",
+     "url": null,
+     "resumen": "Sandín repite la cifra de 10.000 millones de virus por litro en aguas superficiales y les atribuye el control de la base de la cadena marina y un papel en la formación de nubes.",
      "contradice": [],
      "coincide": []
     }
