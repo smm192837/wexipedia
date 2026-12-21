@@ -5599,6 +5599,24 @@ window.CRONO = {
    "ambito": [
     "ciencia"
    ]
+  },
+  {
+   "id": "dalmacio-negro",
+   "nombre": "Dalmacio Negro Pavón",
+   "obras": [
+    {
+     "id": "ley-de-hierro-coloquio",
+     "titulo": "Coloquio sobre La ley de hierro de la oligarquía (título provisional)",
+     "tipo": "video",
+     "fecha": null,
+     "duracion": "1 h 7 min aprox.",
+     "url": null,
+     "referencia": "Transcripción con minutos y descripción pegadas por SMiguel1 el 2026-12-21; faltan enlace, título y fecha.",
+     "resumen": "Coloquio de presentación del libro La ley de hierro de la oligarquía (Ediciones Encuentro, colección Mínima Política). Según Negro, el Estado es un aparato técnico que en la práctica concentra el poder y nunca es neutral; todo gobierno es oligárquico, las oligarquías actuales miran por sí mismas y para renovarlas hay que recuperar la cultura occidental tradicional.",
+     "estado": "procesada"
+    }
+   ],
+   "ambito": []
   }
  ],
  "fichas": [
@@ -41538,6 +41556,15 @@ window.CRONO = {
      "url": null,
      "contradice": [],
      "resumen": "Según Pit, con ella se asentó un sistema de partidos diseñado como en el resto de la Europa de la OTAN."
+    },
+    {
+     "autor": "dalmacio-negro",
+     "obra": "ley-de-hierro-coloquio",
+     "ubicacion": "min. 53:41",
+     "url": null,
+     "resumen": "constitucion-espanola-de-1978",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -111140,7 +111167,17 @@ window.CRONO = {
     "hasta": 1122
    },
    "resumen": "Disputa entre papas y emperadores sobre quién nombraba los cargos de la Iglesia, resuelta en el concordato de Worms.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "dalmacio-negro",
+     "obra": "ley-de-hierro-coloquio",
+     "ubicacion": "min. 9:56",
+     "url": null,
+     "resumen": "querella-de-las-investiduras",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
    "oficial": {
     "resumen": "Disputa entre papas y emperadores sobre quién nombraba los cargos de la Iglesia, resuelta en el concordato de Worms.",
     "fuentes": [
@@ -117977,6 +118014,15 @@ window.CRONO = {
      "url": null,
      "resumen": "Añade que se preparaba el asedio a la Rusia zarista por su simpatía con Roma y por ser un modelo monárquico.",
      "contradice": []
+    },
+    {
+     "autor": "dalmacio-negro",
+     "obra": "ley-de-hierro-coloquio",
+     "ubicacion": "min. 48:39",
+     "url": null,
+     "resumen": "revolucion-rusa-1917",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -129904,7 +129950,17 @@ window.CRONO = {
     "hasta": 1274
    },
    "resumen": "Fraile dominico, teólogo y filósofo, principal representante de la enseñanza escolástica.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "dalmacio-negro",
+     "obra": "ley-de-hierro-coloquio",
+     "ubicacion": "min. 20:49",
+     "url": null,
+     "resumen": "tomas-de-aquino-escolastica",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
    "oficial": {
     "resumen": "Fraile dominico, teólogo y filósofo, principal representante de la enseñanza escolástica.",
     "fuentes": [
@@ -144469,6 +144525,45 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "alexis-de-tocqueville",
+   "tipo": "persona",
+   "titulo": "Alexis de Tocqueville",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": 1805,
+    "fuente": "oficial",
+    "hasta": 1859
+   },
+   "resumen": "Pensador e historiador francés (1805-1859), autor de La democracia en América y El antiguo régimen y la revolución.",
+   "segun": [
+    {
+     "autor": "dalmacio-negro",
+     "obra": "ley-de-hierro-coloquio",
+     "ubicacion": "min. 5:41",
+     "url": null,
+     "resumen": "alexis-de-tocqueville",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Pensador e historiador francés (1805-1859), autor de La democracia en América y El antiguo régimen y la revolución.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Alexis de Tocqueville",
+      "url": "https://es.wikipedia.org/wiki/Alexis_de_Tocqueville",
+      "consultado": "2026-12-21"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "vista": "ciencia"
+  },
+  {
    "id": "alfonso-armada",
    "tipo": "persona",
    "titulo": "Alfonso Armada",
@@ -147511,6 +147606,45 @@ window.CRONO = {
     }
    ],
    "naturaleza": "ideales-sociales",
+   "vista": "politica"
+  },
+  {
+   "id": "antonio-gramsci",
+   "tipo": "persona",
+   "titulo": "Antonio Gramsci",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 1891,
+    "fuente": "oficial",
+    "hasta": 1937
+   },
+   "resumen": "Teórico marxista italiano (1891-1937), fundador del Partido Comunista de Italia y autor del concepto de hegemonía cultural; el régimen fascista lo encarceló en 1926.",
+   "segun": [
+    {
+     "autor": "dalmacio-negro",
+     "obra": "ley-de-hierro-coloquio",
+     "ubicacion": "min. 33:51",
+     "url": null,
+     "resumen": "antonio-gramsci",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Teórico marxista italiano (1891-1937), fundador del Partido Comunista de Italia y autor del concepto de hegemonía cultural; el régimen fascista lo encarceló en 1926.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Antonio Gramsci",
+      "url": "https://es.wikipedia.org/wiki/Antonio_Gramsci",
+      "consultado": "2026-12-21"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
    "vista": "politica"
   },
   {
@@ -151152,6 +151286,45 @@ window.CRONO = {
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
+  },
+  {
+   "id": "bertrand-de-jouvenel",
+   "tipo": "persona",
+   "titulo": "Bertrand de Jouvenel",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": 1903,
+    "fuente": "oficial",
+    "hasta": 1987
+   },
+   "resumen": "Politólogo y economista francés (1903-1987), estudioso de la filosofía política y miembro del Club de Roma.",
+   "segun": [
+    {
+     "autor": "dalmacio-negro",
+     "obra": "ley-de-hierro-coloquio",
+     "ubicacion": "min. 41:22",
+     "url": null,
+     "resumen": "bertrand-de-jouvenel",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Politólogo y economista francés (1903-1987), estudioso de la filosofía política y miembro del Club de Roma.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Bertrand de Jouvenel",
+      "url": "https://es.wikipedia.org/wiki/Bertrand_de_Jouvenel",
+      "consultado": "2026-12-21"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "vista": "ciencia"
   },
   {
    "id": "bram-stoker",
@@ -154984,6 +155157,54 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "vista": "politica"
+  },
+  {
+   "id": "dalmacio-negro",
+   "tipo": "persona",
+   "titulo": "Dalmacio Negro Pavón",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": 1931,
+    "fuente": "oficial",
+    "hasta": 2024
+   },
+   "resumen": "Politólogo y filósofo español (1931-2024), catedrático de Ciencia Política y de Historia de las Ideas y miembro de la Real Academia de Ciencias Morales y Políticas.",
+   "segun": [
+    {
+     "autor": "dalmacio-negro",
+     "obra": "ley-de-hierro-coloquio",
+     "ubicacion": "min. 22:41",
+     "url": null,
+     "resumen": "En este coloquio sostiene que la única verdad política es la libertad política (que todos puedan participar si quieren) y que la legitimidad la da la religión, que en Europa corresponde a la Iglesia.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Politólogo y filósofo español (1931-2024), catedrático de Ciencia Política y de Historia de las Ideas y miembro de la Real Academia de Ciencias Morales y Políticas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Dalmacio Negro Pavón",
+      "url": "https://es.wikipedia.org/wiki/Dalmacio_Negro_Pav%C3%B3n",
+      "consultado": "2026-12-21"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "ley-de-hierro-de-la-oligarquia",
+     "nota": ""
+    },
+    {
+     "id": "estado-aparato-tecnico",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "ciencia"
   },
   {
    "id": "dante-alighieri",
@@ -162718,6 +162939,45 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "ferdinand-lassalle",
+   "tipo": "persona",
+   "titulo": "Ferdinand Lassalle",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 1825,
+    "fuente": "oficial",
+    "hasta": 1864
+   },
+   "resumen": "Jurista y político socialista alemán (1825-1864), iniciador del movimiento socialdemócrata en Alemania.",
+   "segun": [
+    {
+     "autor": "dalmacio-negro",
+     "obra": "ley-de-hierro-coloquio",
+     "ubicacion": "min. 50:15",
+     "url": null,
+     "resumen": "ferdinand-lassalle",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Jurista y político socialista alemán (1825-1864), iniciador del movimiento socialdemócrata en Alemania.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Ferdinand Lassalle",
+      "url": "https://es.wikipedia.org/wiki/Ferdinand_Lassalle",
+      "consultado": "2026-12-21"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "vista": "politica"
+  },
+  {
    "id": "fernand-braudel",
    "tipo": "persona",
    "titulo": "Fernand Braudel",
@@ -169651,6 +169911,45 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "gonzalo-fernandez-de-la-mora",
+   "tipo": "persona",
+   "titulo": "Gonzalo Fernández de la Mora",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 1924,
+    "fuente": "oficial",
+    "hasta": 2002
+   },
+   "resumen": "Político, diplomático y filósofo político español (1924-2002), ideólogo de la tecnocracia, ministro de Obras Públicas de Franco y opuesto a la Constitución de 1978.",
+   "segun": [
+    {
+     "autor": "dalmacio-negro",
+     "obra": "ley-de-hierro-coloquio",
+     "ubicacion": "min. 18:33",
+     "url": null,
+     "resumen": "gonzalo-fernandez-de-la-mora",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Político, diplomático y filósofo político español (1924-2002), ideólogo de la tecnocracia, ministro de Obras Públicas de Franco y opuesto a la Constitución de 1978.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Gonzalo Fernández de la Mora",
+      "url": "https://es.wikipedia.org/wiki/Gonzalo_Fern%C3%A1ndez_de_la_Mora",
+      "consultado": "2026-12-21"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "vista": "politica"
+  },
+  {
    "id": "gregg-braden",
    "tipo": "persona",
    "titulo": "Gregg Braden",
@@ -170095,6 +170394,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=UDWUUrEbiYc&t=2247s",
      "resumen": "Sarpi recuperó a Guillermo de Ockham y su navaja.",
      "contradice": []
+    },
+    {
+     "autor": "dalmacio-negro",
+     "obra": "ley-de-hierro-coloquio",
+     "ubicacion": "min. 7:01",
+     "url": null,
+     "resumen": "guillermo-de-ockham",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -175134,6 +175442,15 @@ window.CRONO = {
      "url": null,
      "resumen": "Para Steiner, Kant se equivoca al decir que solo conocemos fenómenos y nunca la verdad: el pensamiento es activo y participa en lo real.",
      "contradice": []
+    },
+    {
+     "autor": "dalmacio-negro",
+     "obra": "ley-de-hierro-coloquio",
+     "ubicacion": "min. 46:31",
+     "url": null,
+     "resumen": "immanuel-kant",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -179309,6 +179626,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=GwXPd3oV6x4",
      "resumen": "Según el autor (siguiendo a Gauthier), Juan de Mariana se opone a Bodin, teórico del poder real absoluto y del derecho divino, por ver en su obra una justificación de la tiranía. La transcripción escribe «Jean Baudet».",
      "contradice": []
+    },
+    {
+     "autor": "dalmacio-negro",
+     "obra": "ley-de-hierro-coloquio",
+     "ubicacion": "min. 43:49",
+     "url": null,
+     "resumen": "jean-bodin",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -179598,6 +179924,45 @@ window.CRONO = {
     }
    ],
    "vista": "politica"
+  },
+  {
+   "id": "jean-jacques-rousseau",
+   "tipo": "persona",
+   "titulo": "Jean-Jacques Rousseau",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": 1712,
+    "fuente": "oficial",
+    "hasta": 1778
+   },
+   "resumen": "Escritor y filósofo ginebrino (1712-1778), autor de El contrato social, obra fundamental del pensamiento político moderno.",
+   "segun": [
+    {
+     "autor": "dalmacio-negro",
+     "obra": "ley-de-hierro-coloquio",
+     "ubicacion": "min. 50:55",
+     "url": null,
+     "resumen": "jean-jacques-rousseau",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Escritor y filósofo ginebrino (1712-1778), autor de El contrato social, obra fundamental del pensamiento político moderno.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Jean-Jacques Rousseau",
+      "url": "https://es.wikipedia.org/wiki/Jean-Jacques_Rousseau",
+      "consultado": "2026-12-21"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
+   "vista": "ciencia"
   },
   {
    "id": "jean-pierre-garnier-malet",
@@ -195813,6 +196178,15 @@ window.CRONO = {
      "resumen": "Según el autor: la tiranía es la forma natural del poder; todo poder es tiránico si no encuentra mecanismos que lo impidan.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "dalmacio-negro",
+     "obra": "ley-de-hierro-coloquio",
+     "ubicacion": "min. 28:02",
+     "url": null,
+     "resumen": "montesquieu",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -197091,6 +197465,45 @@ window.CRONO = {
      ]
     }
    ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "nicolas-maquiavelo",
+   "tipo": "persona",
+   "titulo": "Nicolás Maquiavelo",
+   "carril": "ciencia-saber",
+   "naturaleza": "filosofia",
+   "temas": [],
+   "fecha": {
+    "desde": 1469,
+    "fuente": "oficial",
+    "hasta": 1527
+   },
+   "resumen": "Diplomático y escritor florentino (1469-1527), autor de El príncipe y considerado padre de la filosofía política moderna.",
+   "segun": [
+    {
+     "autor": "dalmacio-negro",
+     "obra": "ley-de-hierro-coloquio",
+     "ubicacion": "min. 26:23",
+     "url": null,
+     "resumen": "nicolas-maquiavelo",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Diplomático y escritor florentino (1469-1527), autor de El príncipe y considerado padre de la filosofía política moderna.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Nicolás Maquiavelo",
+      "url": "https://es.wikipedia.org/wiki/Nicol%C3%A1s_Maquiavelo",
+      "consultado": "2026-12-21"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [],
+   "estado": "aprobado",
    "vista": "ciencia"
   },
   {
@@ -211325,6 +211738,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=UDWUUrEbiYc&t=1047s",
      "resumen": "Tradujo multitud de cartas y en 1614 visitó Venecia y Padua para reunirse con Sarpi; según Gregorio Baldin, Sarpi inspiró su filosofía. Hobbes admiraba a Galileo, al que consideraba el mayor filósofo de todos los tiempos.",
      "contradice": []
+    },
+    {
+     "autor": "dalmacio-negro",
+     "obra": "ley-de-hierro-coloquio",
+     "ubicacion": "min. 55:07",
+     "url": null,
+     "resumen": "thomas-hobbes",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -213194,6 +213616,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=KIdt_RtP-q8&t=4640s",
      "resumen": "Nocera sostiene que detrás de Putin están los Saboya, los Grimaldi y los Romanov, y que hay evidencias de reuniones suyas con la última heredera de los Romanov.",
      "contradice": []
+    },
+    {
+     "autor": "dalmacio-negro",
+     "obra": "ley-de-hierro-coloquio",
+     "ubicacion": "min. 1:01:09",
+     "url": null,
+     "resumen": "vladimir-putin",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -223326,6 +223757,54 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "estado-aparato-tecnico",
+   "tipo": "saber",
+   "titulo": "El Estado como aparato de poder (tesis de Dalmacio Negro)",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Tesis que entiende el Estado como un aparato artificial de concentración del poder, distinto del gobierno y de la nación. En la versión comúnmente aceptada, el Estado es una organización política de instituciones burocráticas estables que ejerce el monopolio de la fuerza sobre una población y un territorio.",
+   "segun": [
+    {
+     "autor": "dalmacio-negro",
+     "obra": "ley-de-hierro-coloquio",
+     "ubicacion": "min. 3:18",
+     "url": null,
+     "resumen": "Según Negro, el Estado es un aparato técnico sin ética propia, pero por sus estructuras concentra el poder, tiende a crecer y es revolucionario: sustituye el derecho por legislación, masifica, deshace la nación y facilita que las oligarquías se instalen en él. Por eso, en la historia, nunca es neutral.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Tesis que entiende el Estado como un aparato artificial de concentración del poder, distinto del gobierno y de la nación. En la versión comúnmente aceptada, el Estado es una organización política de instituciones burocráticas estables que ejerce el monopolio de la fuerza sobre una población y un territorio.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Estado",
+      "url": "https://es.wikipedia.org/wiki/Estado",
+      "consultado": "2026-12-21"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "thomas-hobbes",
+     "nota": ""
+    },
+    {
+     "id": "jean-bodin",
+     "nota": ""
+    },
+    {
+     "id": "bertrand-de-jouvenel",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
+  },
+  {
    "id": "estados-ampliados-de-conciencia",
    "tipo": "saber",
    "titulo": "Estados ampliados de conciencia como herramienta terapéutica y evolutiva",
@@ -226754,6 +227233,49 @@ window.CRONO = {
     }
    ],
    "vista": "ciencia"
+  },
+  {
+   "id": "ley-de-hierro-de-la-oligarquia",
+   "tipo": "saber",
+   "titulo": "La ley de hierro de la oligarquía",
+   "carril": "politica-economia",
+   "naturaleza": "ideales-sociales",
+   "temas": [],
+   "fecha": {
+    "desde": 1911,
+    "fuente": "oficial"
+   },
+   "resumen": "La ley de hierro de la oligarquía es una teoría política formulada por el sociólogo Robert Michels en 1911: en toda organización grande y compleja, por democrática que nazca, el poder acaba en manos de una minoría.",
+   "segun": [
+    {
+     "autor": "dalmacio-negro",
+     "obra": "ley-de-hierro-coloquio",
+     "ubicacion": "min. 14:47",
+     "url": null,
+     "resumen": "ley-de-hierro-de-la-oligarquia Sostiene además, frente a Marx, que la historia es sobre todo lucha entre oligarquías; que la Unión Europea es una oligarquía que ampara a las de los Estados, y que para renovarlas hay que recuperar la cultura occidental tradicional.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "La ley de hierro de la oligarquía es una teoría política formulada por el sociólogo Robert Michels en 1911: en toda organización grande y compleja, por democrática que nazca, el poder acaba en manos de una minoría.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Ley de hierro de la oligarquía",
+      "url": "https://es.wikipedia.org/wiki/Ley_de_hierro_de_la_oligarqu%C3%ADa",
+      "consultado": "2026-12-21"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "gonzalo-fernandez-de-la-mora",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "politica"
   },
   {
    "id": "ley-hardy-weinberg",
