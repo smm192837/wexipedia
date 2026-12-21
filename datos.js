@@ -11763,7 +11763,7 @@ window.CRONO = {
   {
    "id": "asiento-de-negros",
    "tipo": "hecho",
-   "titulo": "El asiento de negros (1479-1750)",
+   "titulo": "El asiento de negros (1518-1750)",
    "carril": "politica-economia",
    "naturaleza": "banca",
    "temas": [],
@@ -11771,15 +11771,15 @@ window.CRONO = {
     "espana"
    ],
    "fecha": {
-    "desde": 1479,
+    "desde": 1518,
     "hasta": 1750,
-    "texto": "1479 – 1750",
+    "texto": "1518 – 1750",
     "fuente": "oficial"
    },
    "resumen": "Contrato de monopolio de la Corona española para suministrar esclavos africanos a la América española, adjudicado a comerciantes y bancos extranjeros.",
    "segun": [],
    "oficial": {
-    "resumen": "El asiento de negros era un contrato de monopolio entre la Corona española y varios comerciantes por el derecho a proporcionar esclavos africanos a las colonias de la América española. El Imperio español rara vez participó directamente en el comercio atlántico de esclavos desde África y optó por subcontratar la importación a comerciantes extranjeros, típicamente portugueses y genoveses, y más tarde holandeses, franceses y británicos. El asiento no concernía al Caribe francés o británico, sino a la América española. El Tratado de Alcazobas de 1479 dividió el Atlántico en zonas española y portuguesa; los españoles se quedaron el oeste y dependían de traficantes portugueses para la mano de obra. El contrato lo obtenían normalmente bancos comerciales extranjeros que cooperaban con comerciantes locales o extranjeros. Tras el Tratado de Münster de 1648 los comerciantes holandeses entraron en el asiento; en 1713 los británicos obtuvieron el derecho en el Tratado de Utrecht y el gobierno lo cedió a la Compañía del Mar del Sur. El asiento británico terminó con el Tratado de Madrid de 1750.",
+    "resumen": "El asiento de negros era un contrato de monopolio entre la Corona española y varios comerciantes por el derecho a proporcionar esclavos africanos a las colonias de la América española. El Imperio español rara vez participó directamente en el comercio atlántico de esclavos desde África y optó por subcontratar la importación a comerciantes extranjeros, típicamente portugueses y genoveses, y más tarde holandeses, franceses y británicos. El asiento no concernía al Caribe francés o británico, sino a la América española. La Corona concedió en 1518 a Lorenzo de Gorrevod una licencia para enviar 4.000 esclavos, antecedente del sistema; el primer asiento propiamente dicho se firmó en 1595 con Pedro Gomes Reinel. Antes, el Tratado de Alcazobas de 1479 había dividido el Atlántico en zonas española y portuguesa; los españoles se quedaron el oeste y dependían de traficantes portugueses para la mano de obra. El contrato lo obtenían normalmente bancos comerciales extranjeros que cooperaban con comerciantes locales o extranjeros. Tras el Tratado de Münster de 1648 los comerciantes holandeses entraron en el asiento; en 1713 los británicos obtuvieron el derecho en el Tratado de Utrecht y el gobierno lo cedió a la Compañía del Mar del Sur. El asiento británico terminó con el Tratado de Madrid de 1750.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Asiento de negros",
@@ -11790,6 +11790,11 @@ window.CRONO = {
       "titulo": "Britannica, «asiento de negros»",
       "url": "https://www.britannica.com/topic/asiento-de-negros",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Estudios Americanos (CSIC): licencias y asientos",
+      "url": "https://estudiosamericanos.revistas.csic.es/index.php/estudiosamericanos/article/download/954/946/1005",
+      "consultado": "2026-12-21"
      }
     ]
    },
@@ -11819,12 +11824,12 @@ window.CRONO = {
     {
      "titulo": "Contratistas y cifras",
      "nivel": "hecho",
-     "texto": "El primer contratista fue una compañía genovesa, en 1517 (1.000 esclavos en ocho años); en 1528 lo tuvo una firma alemana (4.000, a cambio de 20.000 ducados anuales a la Corona). El de 1713 daba a la Compañía del Mar del Sur 4.800 al año durante 30 años y un barco de comercio; no le resultó rentable. Entre 1600 y 1750 se calculan unos 450.000 africanos enviados a la América española bajo este sistema."
+     "texto": "En 1518 Gorrevod recibió licencia para 4.000 esclavos y la traspasó a comerciantes genoveses; en 1528 lo tuvo una firma alemana (4.000, a cambio de 20.000 ducados anuales a la Corona). El de 1713 daba a la Compañía del Mar del Sur 4.800 al año durante 30 años y un barco de comercio; no le resultó rentable. Entre 1600 y 1750 se calculan unos 450.000 africanos enviados a la América española bajo este sistema."
     },
     {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
-     "texto": "Britannica lo sitúa desde principios del siglo XVI; la ficha arranca en 1479 (tratado de Alcazobas). Beneficiarios concretos."
+     "texto": "Entre 1518 y 1595 el comercio se reguló por licencias; según qué se considere asiento, el arranque cambia. Beneficiarios concretos."
     }
    ],
    "vista": "economia"
@@ -21975,7 +21980,7 @@ window.CRONO = {
     "espana"
    ],
    "fecha": {
-    "desde": 1838
+    "desde": 1836
    },
    "resumen": "El libro «Los condes de Barcelona vindicados» de Próspero de Bofarull, director del Archivo de la Corona de Aragón. Próspero de Bofarull (Reus, 1777-1859), director del Archivo de la Corona de Aragón, publicó «Los condes de Barcelona vindicados» en 1836 (dos tomos), no en 1838.",
    "segun": [
@@ -36950,7 +36955,7 @@ window.CRONO = {
       },
       {
        "nivel": "tesis",
-       "texto": "Otros autores llevan más lejos la lectura política y sostienen que Constantino nunca fue cristiano y que actuó por estrategia, apoyándose en la tesis de Rodney Stark. La versión oficial rechaza que el concilio fuera una maniobra puramente política y recuerda que Constantino se bautizó poco antes de morir; la enciclopedia añade que lo bautizó el obispo arriano Eusebio de Nicomedia."
+       "texto": "Otros autores llevan más lejos la lectura política y sostienen que Constantino nunca fue cristiano y que actuó por estrategia, y alguno dice apoyarse en Rodney Stark (no se ha podido comprobar en la obra de Stark). La versión oficial rechaza que el concilio fuera una maniobra puramente política y recuerda que Constantino se bautizó poco antes de morir; la enciclopedia añade que lo bautizó el obispo arriano Eusebio de Nicomedia."
       }
      ]
     },
@@ -62769,7 +62774,7 @@ window.CRONO = {
    "fecha": {
     "desde": 1920
    },
-   "resumen": "Churchill, entonces ministro de Guerra y del Aire, defendió desarrollar bombas de gas (incluido el gas mostaza) contra rebeldes en Mesopotamia y la frase «estoy firmemente a favor de usar gas venenoso contra tribus incivilizadas» se le atribuye con frecuencia; hay historiadores que sostienen que se refería a gases lacrimógenos no letales.",
+   "resumen": "Churchill, ministro de Guerra y del Aire desde 1919, defendió desarrollar bombas de gas (incluido el gas mostaza) contra rebeldes en Mesopotamia y la frase «estoy firmemente a favor de usar gas venenoso contra tribus incivilizadas» procede de una minuta suya del 12 de mayo de 1919; hay historiadores que sostienen que se refería a gases lacrimógenos no letales.",
    "segun": [
     {
      "autor": "ruben-ndm",
@@ -62796,7 +62801,7 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "oficial": {
-    "resumen": "Churchill, entonces ministro de Guerra y del Aire, defendió desarrollar bombas de gas (incluido el gas mostaza) contra rebeldes en Mesopotamia y la frase «estoy firmemente a favor de usar gas venenoso contra tribus incivilizadas» se le atribuye con frecuencia; hay historiadores que sostienen que se refería a gases lacrimógenos no letales. Si Gran Bretaña llegó a usar gas en la revuelta iraquí de 1920 es objeto de debate (la fuente más citada es Geoff Simons, 1994), y no consta que fuera la primera vez que se gaseaba a civiles. Los muertos en combate de toda la revuelta de 1920-1921 se estiman en torno a 9.500, sin que se atribuyan al gas. Sobre Galípoli (1915): la campaña causó unos 214.000 bajas británicas e imperiales y unos 34.000 muertos británicos según el recuento de Magdalen College, no 150.000 muertos británicos.",
+    "resumen": "Churchill, ministro de Guerra y del Aire desde 1919, defendió desarrollar bombas de gas (incluido el gas mostaza) contra rebeldes en Mesopotamia y la frase «estoy firmemente a favor de usar gas venenoso contra tribus incivilizadas» procede de una minuta suya del 12 de mayo de 1919; hay historiadores que sostienen que se refería a gases lacrimógenos no letales. Si Gran Bretaña llegó a usar gas en la revuelta iraquí de 1920 es objeto de debate (la fuente más citada es Geoff Simons, 1994), y no consta que fuera la primera vez que se gaseaba a civiles. Los muertos en combate de toda la revuelta de 1920-1921 se estiman en torno a 9.500, sin que se atribuyan al gas. Sobre Galípoli (1915): la campaña causó unos 214.000 bajas británicas e imperiales y unos 34.000 muertos británicos según el recuento de Magdalen College, no 150.000 muertos británicos.",
     "fuentes": [
      {
       "titulo": "Wikipedia: presunto uso británico de armas químicas en Mesopotamia (resultado de búsqueda)",
@@ -62832,6 +62837,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Alleged British use of chemical weapons in the Iraqi Revolt",
       "url": "https://en.wikipedia.org/wiki/Alleged_British_use_of_chemical_weapons_in_the_Iraqi_Revolt",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikisource: minuta de Churchill en el War Office (1919)",
+      "url": "https://en.wikisource.org/wiki/Churchill%27s_1919_War_Office_Memorandum",
+      "consultado": "2026-12-21"
      }
     ]
    },
@@ -131985,7 +131995,7 @@ window.CRONO = {
    "resumen": "Pactos para afianzar la paz en Europa, con Alemania reconociendo su frontera occidental.",
    "segun": [],
    "oficial": {
-    "resumen": "Negociados en Locarno en octubre de 1925 y firmados en Londres el 1 de diciembre, fueron ocho pactos entre Alemania, Francia, el Reino Unido, Italia, Bélgica, Polonia y Checoslovaquia. Francia, Bélgica y Alemania renunciaron a cambiar por la fuerza sus fronteras.",
+    "resumen": "Negociados en Locarno en octubre de 1925 y firmados en Londres el 1 de diciembre, fueron siete acuerdos entre Alemania, Francia, el Reino Unido, Italia, Bélgica, Polonia y Checoslovaquia. Francia, Bélgica y Alemania renunciaron a cambiar por la fuerza sus fronteras.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Tratados de Locarno",
@@ -131996,6 +132006,11 @@ window.CRONO = {
       "titulo": "Avalon Project (Universidad de Yale): Treaty of Mutual Guarantee (Locarno), 16-10-1925",
       "url": "https://avalon.law.yale.edu/20th_century/locarno_001.asp",
       "consultado": "2026-11-29"
+     },
+     {
+      "titulo": "Wikiwand (en): Locarno Treaties",
+      "url": "https://www.wikiwand.com/en/Locarno_Treaties",
+      "consultado": "2026-12-21"
      }
     ]
    },
