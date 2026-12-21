@@ -5358,6 +5358,17 @@ window.CRONO = {
      "referencia": "Canal «Saliendo De La Caverna».",
      "resumen": "Pit sostiene que EE. UU. y la OTAN estuvieron probablemente detrás del 23-F, con el golpe turco de 1980 como modelo, y deja abiertas varias hipótesis sobre el papel del rey.",
      "estado": "procesada"
+    },
+    {
+     "id": "nobleza-negra-los-liberales",
+     "titulo": "Los Liberales y Nicolás Morás me entrevista para hablar de la posible historia del poder europeo",
+     "tipo": "video",
+     "fecha": "2025-07-04",
+     "duracion": "54 min",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "referencia": "Canal Saliendo De La Caverna; título y fecha leídos en YouTube el 2026-12-21. SRT aportado por SMiguel1 el 2026-12-21.",
+     "resumen": "Pit (Saliendo de la Caverna) conversa con Nicolás, de Los Liberales, sobre la nobleza negra veneciana. Según Pit, el término oficial induce a error: la nobleza negra deriva de Venecia y, tras el interdicto de 1606, se internacionaliza vía Ámsterdam, Londres y EE. UU., con banca central privada, jesuitas como avanzadilla y familias de origen asquenazí como testaferros; la conecta con Rhodes, la Reserva Federal, Trump, Epstein y los Clinton. Tesis delicadas, sin fuentes en el vídeo.",
+     "estado": "procesada"
     }
    ]
   },
@@ -15055,6 +15066,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=5152s",
      "resumen": "Según el autor, el modelo del Banco de Inglaterra no vino de Holanda, sino del banco central sueco.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 12:32",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, el concepto de banca central privada es un invento veneciano que luego se replicó en el Banco de Inglaterra. Contraste: Sin comprobar: las fuentes leídas dan el modelo de Rialto a Ámsterdam, pero no vinculan a Venecia con la fundación del Banco de Inglaterra (1694).",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -16221,6 +16241,15 @@ window.CRONO = {
      "ubicacion": "1:32:06–1:32:30",
      "url": null,
      "resumen": "Sostiene que fueron los venecianos quienes crearon el sistema moderno de banca centralizada y que importa la relación entre jesuitas y venecianos.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 9:36",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, la república veneciana desarrolló en el Renacimiento un modelo de banca central con el Banco del Giro y el de Rialto, que tendría su homólogo en el Banco de Ámsterdam y luego en el de Inglaterra. Contraste: Matiz: el Banco de Rialto (1587) fue el modelo directo del Banco de Ámsterdam (1609); el Banco del Giro (1619) es posterior y lo sustituyó en 1637, no son dos bancos contemporáneos como sugiere Pit.",
      "contradice": [],
      "coincide": []
     }
@@ -23907,6 +23936,15 @@ window.CRONO = {
      "url": null,
      "resumen": "Según el autor, 1453 (=1260) es la ocupación de Constantinopla por Mehmet II (= Mahoma); la Jerusalén de Palestina se crea en el siglo XVI y es ocupada por los seguidores de Mahoma entre 1650 y 1700; tras caer Napoleón en Egipto y Siria (1801) se construye el Santo Sepulcro cristiano (1810) por Nikolaos Komnenos.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 8:54",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, tras la caída de Constantinopla Venecia jugó a varias bandas: se presentaba como católica y a la vez pactaba con los turcos, con ejércitos y armadas de alquiler. Contraste: Sin comprobar: las fuentes leídas no tratan los pactos de Venecia con los turcos tras 1453.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -25896,7 +25934,17 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Casa nobiliaria española originaria de Castilla, una de las principales estirpes de la nobleza española, con el ducado de Alba de Tormes y una gran colección de arte.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 52:52",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, en España la casa de Alba y los Fitz-James Stuart serían nobleza de segunda fila vinculada a la nobleza negra, con presencia en Sudamérica. Contraste: Sin comprobar: la vinculación de la casa de Alba con la nobleza negra no tiene fuente.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
    "oficial": {
     "resumen": "La casa de Alba de Tormes, conocida simplemente como casa de Alba, es una casa nobiliaria española originaria de la corona de Castilla que se remonta al siglo XIV. Su nombre proviene del ducado de Alba de Tormes, título de nobleza con Grandeza de España otorgado a los Álvarez de Toledo, del linaje de la casa de Toledo. Tradicionalmente el heredero del ducado ostenta el ducado de Huéscar. La casa correspondió a los Álvarez de Toledo durante trescientos años hasta que, a la muerte sin descendencia de la XIII duquesa, pasó al linaje de los Fitz-James Stuart. A lo largo de su historia entroncó con la dinastía portuguesa y con importantes casas nobiliarias españolas, teniendo como ancestro al conde-duque de Olivares. Es la principal estirpe de la nobleza del Reino de España y posee una de las mejores colecciones privadas de arte de la península.",
     "fuentes": [
@@ -26471,7 +26519,17 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Dinastía que reinó en Escocia, Inglaterra e Irlanda, con el paréntesis de la República.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 14:38",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, a una aristocracia de origen veneciana le interesaba un rey que uniera Inglaterra y Escocia, y por eso promovió a los Estuardo; se llegó a crear un partido veneciano. Contraste: Sin comprobar: las fuentes leídas no mencionan un «partido veneciano» que promoviera a los Estuardo.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
    "oficial": {
     "resumen": "La casa de Estuardo fue la dinastía reinante en Escocia desde 1371 hasta 1603 y, desde entonces, en el conjunto formado por Escocia, Inglaterra e Irlanda hasta 1714, salvo durante la República (1649-1660).",
     "fuentes": [
@@ -29403,6 +29461,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=KIdt_RtP-q8&t=3556s",
      "resumen": "Guerra afirma que los Grimaldi crearon Mónaco con el dinero que se llevaron del sur de Italia.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 50:15",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, Putin mantiene buena relación con las casas Saboya-Aosta y Grimaldi de Mónaco, donde muchos magnates rusos guardan su dinero. Contraste: Sin comprobar: la relación de Putin con los Grimaldi y Saboya-Aosta, y el dinero ruso en Mónaco, no aparecen en las fuentes leídas.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -30688,6 +30755,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=8849s",
      "resumen": "Según el autor, los Torlonia, de catolicismo solo de fachada, están detrás de la creación del Banco de Pagos Internacionales (se apoya en una foto).",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 51:03",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, las casas Torlonia y Borghese tuvieron participación en la creación del Banco de Pagos Internacionales y operan por encima de la jurisdicción italiana, con policía propia. Contraste: Sin confirmar: la historia del BPI lo atribuye a bancos centrales y no cita a los Torlonia ni a los Borghese entre sus fundadores.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -30740,6 +30816,11 @@ window.CRONO = {
       "titulo": "Santa Sede: Pablo VI, Pontificalis Domus (texto italiano, 28-3-1968)",
       "url": "https://www.vatican.va/content/paul-vi/it/motu_proprio/documents/hf_p-vi_motu-proprio_19680328_pontificalis-domus.html",
       "consultado": "2026-11-28"
+     },
+     {
+      "titulo": "BIS: historia",
+      "url": "https://www.bis.org/about/history/overview",
+      "consultado": "2026-12-21"
      }
     ]
    },
@@ -44881,7 +44962,17 @@ window.CRONO = {
     "hasta": 1204
    },
    "resumen": "Proclamada por Inocencio III para recuperar Tierra Santa, se desvió y terminó saqueando Constantinopla y creando el efímero Imperio latino.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 8:35",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, durante las cruzadas mercenarios venecianos entraron en Constantinopla, la saquearon y se llevaron el León de San Marcos y otras riquezas. Contraste: Confirmado en parte: tras el saqueo de 1204 las fuerzas venecianas se llevaron los caballos de bronce, hoy en San Marcos; en las fuentes leídas aparecen los caballos, no el león.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
    "oficial": {
     "resumen": "Proclamada por Inocencio III para recuperar Tierra Santa, se desvió y terminó saqueando Constantinopla y creando el efímero Imperio latino.",
     "fuentes": [
@@ -44894,6 +44985,11 @@ window.CRONO = {
       "titulo": "World History Encyclopedia: La cuarta cruzada saquea Constantinopla",
       "url": "https://www.worldhistory.org/Fourth_Crusade/",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Horses of Saint Mark",
+      "url": "https://en.wikipedia.org/wiki/Horses_of_Saint_Mark",
+      "consultado": "2026-12-21"
      }
     ]
    },
@@ -46139,6 +46235,15 @@ window.CRONO = {
      "url": null,
      "resumen": "La presenta como un respaldo oficial de Londres, fechado en noviembre de 1917, a la idea de una patria judía en la Palestina que antes dominaban los turcos.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 19:03",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, aunque los Rothschild fueran precursores de un Estado secular en Oriente Medio, la declaración de Balfour fue obra del Imperio Británico. Contraste: Matiz: la declaración es una carta de Balfour (2-11-1917) a Walter Rothschild, a quien el gobierno pidió con Weizmann un borrador en junio; fue política del gobierno británico, con participación de Rothschild en el texto.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -46158,6 +46263,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Balfour Declaration",
       "url": "https://en.wikipedia.org/wiki/Balfour_Declaration",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Rothschild Archive: Walter Rothschild y la declaración Balfour",
+      "url": "https://rothschildarchive.org/family/family_interests/walter_rothschild_and_the_balfour_declaration",
+      "consultado": "2026-12-21"
      }
     ]
    },
@@ -60306,6 +60416,54 @@ window.CRONO = {
    "vista": "politica"
   },
   {
+   "id": "familia-agnelli",
+   "tipo": "hecho",
+   "titulo": "Familia Agnelli",
+   "carril": "politica-economia",
+   "naturaleza": "banca",
+   "temas": [],
+   "fecha": {
+    "desde": 1899,
+    "fuente": "oficial"
+   },
+   "resumen": "Los Agnelli son una histórica familia de la burguesía aristocrática italiana, accionistas principales de Fiat desde su fundación en 1899; John Elkann, tataranieto de Giovanni Agnelli, preside hoy el grupo.",
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 15:58",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, los Agnelli comparten ascendencia con la nobleza negra a través de la casa Borromeo y están emparentados con la casa de Saboya y con personas de origen asquenazí. Contraste: Confirmado en parte: John Elkann, presidente del grupo, se casó en 2004 con Lavinia Borromeo. La cadena con la casa de Saboya y Robert de Balkany no se ha podido comprobar.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "oficial": {
+    "resumen": "Los Agnelli son una histórica familia de la burguesía aristocrática italiana, accionistas principales de Fiat desde su fundación en 1899; John Elkann, tataranieto de Giovanni Agnelli, preside hoy el grupo.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Familia Agnelli",
+      "url": "https://es.wikipedia.org/wiki/Familia_Agnelli",
+      "consultado": "2026-12-21"
+     },
+     {
+      "titulo": "Wikipedia (en): John Elkann",
+      "url": "https://en.wikipedia.org/wiki/John_Elkann",
+      "consultado": "2026-12-21"
+     }
+    ]
+   },
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "nobleza-negra",
+     "nota": ""
+    }
+   ],
+   "estado": "aprobado",
+   "vista": "economia"
+  },
+  {
    "id": "familia-bush",
    "tipo": "hecho",
    "titulo": "La familia Bush",
@@ -60639,7 +60797,17 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Dinastía europea de origen judeoalemán cuyos miembros fundaron bancos a finales del siglo XVIII y se convirtieron en uno de los linajes de banqueros más influyentes del mundo.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 17:34",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, los Rothschild y otras familias de origen asquenazí darían la cara como testaferros de una nobleza negra de mayor peso, y se interesarían más por la cábala y el ocultismo que por la Torá. Tesis delicada, sin fuente aportada en el vídeo. Contraste: Sin comprobar: que los Rothschild actúen como testaferros de una nobleza negra no tiene fuente en el vídeo ni se halló en las fuentes leídas.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
    "oficial": {
     "resumen": "La familia Rothschild, también llamada Casa Rothschild o «los Rothschild», es una dinastía europea de origen judeoalemán. Algunos de sus miembros fundaron bancos e instituciones financieras a finales del siglo XVIII y, a partir del siglo XIX, la casa se convirtió en uno de los linajes de banqueros y financieros más influyentes del mundo. En 1816 el emperador Francisco I de Austria concedió baronías hereditarias a cinco hermanos de la rama austríaca, y la rama británica fue elevada a la nobleza por la reina Victoria. Durante más de dos siglos la familia ha sido objeto frecuente de teorías conspirativas, a menudo de origen antisemita.",
     "fuentes": [
@@ -63746,6 +63914,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=6560s",
      "resumen": "Según el autor, los jesuitas formaron a la clase criolla que impulsó las independencias, y hoy forman en sus universidades (Georgetown, Fordham, Boston College) a la élite dirigente.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 49:36",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, en Georgetown, universidad jesuita, estudió Bill Clinton, y el confesor de Biden fue también tutor y confesor de Felipe VI. Contraste: Confirmado en parte: Bill Clinton (promoción de 1968) y Felipe VI (1993-95) estudiaron en Georgetown, y Fauci se formó en dos centros jesuitas (Regis y Holy Cross). Que Clinton fuera becario Rhodes no aparece en las fuentes leídas y lo del confesor de Biden no se ha comprobado.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -63800,6 +63977,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Felipe VI de España",
       "url": "https://es.wikipedia.org/wiki/Felipe_VI_de_España",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Georgetown: Fauci reflects on Jesuit values",
+      "url": "https://www.georgetown.edu/news/fauci-reflects-on-jesuit-values-in-his-career/",
+      "consultado": "2026-12-21"
      }
     ]
    },
@@ -70261,6 +70443,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=5447s",
      "resumen": "Según el autor, las Trece Colonias se rebelaron contra un sistema que les prohibía pasar los Apalaches y tener metalurgia, y porque tras la guerra de los Siete Años se les pidió pagarla.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 19:42",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, la constitución estadounidense es genuina y los padres fundadores buscaban evitar injerencias del Imperio Británico; los apoyos de Francia y España vendrían de una masonería continental inofensiva, no jacobina. Contraste: Confirmado en parte: la logia parisina de las Nueve Hermanas, de la que Franklin fue venerable en 1779, ayudó a organizar el apoyo francés a la causa estadounidense. El papel de la masonería española, Aranda y Carlos III no aparece en las fuentes leídas.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -70275,6 +70466,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Financial costs of the American Revolutionary War",
       "url": "https://en.wikipedia.org/wiki/Financial_costs_of_the_American_Revolutionary_War",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Les Neuf Sœurs",
+      "url": "https://en.wikipedia.org/wiki/Les_Neuf_S%C5%93urs",
+      "consultado": "2026-12-21"
      }
     ]
    },
@@ -74971,6 +75167,15 @@ window.CRONO = {
      "url": null,
      "resumen": "Según el autor, se crean la Logia de Inglaterra (1717), la de Irlanda (1725), la de Francia (1728), la de Escocia (1736) y la de Prusia (1737); el 1 de mayo de 1776 el «sacerdote jesuita» Adam Weishaupt funda los Iluminados de Baviera para infiltrar y controlar el resto de órdenes masónicas.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 30:27",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, siguiendo a Robison, los Illuminati de Baviera serían los viejos jesuitas con ropajes seculares, infiltrados en la masonería de la Europa continental. Contraste: Sin comprobar: la identificación de los Illuminati con jesuitas disfrazados no aparece en las fuentes leídas sobre Robison y Barruel.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -77265,6 +77470,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=6560s",
      "resumen": "Según el autor, los jesuitas formaron a la clase criolla que impulsó las independencias, y hoy forman en sus universidades (Georgetown, Fordham, Boston College) a la élite dirigente.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 32:29",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, que cita a la historiadora Cristina Torales Pacheco, los jesuitas facilitaron mapas y ayudaron a Miranda, y desde las misiones inclinaron a los indígenas a favor de la independencia, en colaboración con Inglaterra. Contraste: Confirmado en parte: los jesuitas novohispanos exiliados tras 1767 (Clavijero, Landívar, Márquez) alimentaron el discurso emancipador según estudios recientes. Los mapas para Miranda y la obra de Torales Pacheco no se han podido comprobar.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -77324,6 +77538,11 @@ window.CRONO = {
       "titulo": "Blanca López de Mariscal y Nancy Joe Dyer (eds.): El sermón novohispano como texto de cultura. Ocho estudios (IDEA, 2012), sobre la devoción guadalupana antes de 1572",
       "url": "https://dadun.unav.edu/server/api/core/bitstreams/a832d02b-1e6a-408a-bb26-e545d32c4825/content",
       "consultado": "2026-12-20"
+     },
+     {
+      "titulo": "Wikipedia (en): Francisco Javier Clavijero",
+      "url": "https://en.wikipedia.org/wiki/Francisco_Javier_Clavijero",
+      "consultado": "2026-12-21"
      }
     ]
    },
@@ -81129,6 +81348,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=k1Hu1RZCK-0",
      "resumen": "Enumera una serie de responsables de la agencia que habrían pasado por aulas jesuitas —Gates, Tenet, Panetta, Morell, Petraeus y Brennan— y añade que Clapper dio clases en Washington.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 47:59",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, varios cargos del primer gobierno de Trump (Manafort, Bannon, Kelly, Mulvaney, McGahn) serían jesuitas o formados por ellos, y habría caballeros de Malta entre los directores de la CIA. Contraste: Matiz: haber estudiado con jesuitas no es ser jesuita; que Manafort, Bannon, Kelly, Mulvaney o McGahn sean miembros de la Compañía no se ha comprobado.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -92327,7 +92555,17 @@ window.CRONO = {
     "texto": "23 de marzo de 1766"
    },
    "resumen": "Revuelta popular en Madrid contra el ministro Esquilache, en el reinado de Carlos III.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 29:09",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, los jesuitas movilizaron a las masas en el motín de Esquilache y desde entonces Carlos III y Tanucci los vieron como un elemento apátrida que conspiraba contra el absolutismo. Contraste: Matiz: la acusación contra los jesuitas salió de la pesquisa secreta de Campomanes y de ministros hostiles; los historiadores discuten cuánto tuvo de real, y no consta prueba de que los jesuitas movilizaran a las masas.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
    "oficial": {
     "resumen": "Revuelta popular de Madrid en marzo de 1766, en el reinado de Carlos III, contra el marqués de Esquilache, ministro de origen italiano. Empezó el Domingo de Ramos, 23 de marzo, y acabó con el destierro de Esquilache y un cambio de gobierno.",
     "fuentes": [
@@ -92335,6 +92573,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): Motín de Esquilache",
       "url": "https://es.wikipedia.org/wiki/Mot%C3%ADn_de_Esquilache",
       "consultado": "2026-12-09"
+     },
+     {
+      "titulo": "Wikipedia (en): Esquilache Riots",
+      "url": "https://en.wikipedia.org/wiki/Esquilache_Riots",
+      "consultado": "2026-12-21"
      }
     ]
    },
@@ -95748,6 +95991,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=jPF_VLt3s88&t=6358s",
      "resumen": "La nobleza española está casada entre sí y sus casas principales con la nobleza negra italiana; por aquí andan los Corsini.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 4:58",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, el término oficial (la nobleza fiel al Papa en la unificación italiana) induce a error: la nobleza negra deriva de la nobleza veneciana, señalada y excomulgada por el Papa, que se aparta del mundo medieval, publica libros del índice prohibido y finge un bajo perfil. Contraste: Sin comprobar: el origen veneciano del término nobleza negra es una tesis de Pit (que dice tomarla de Guerra); la versión oficial lo refiere a la nobleza romana fiel al Papa tras 1870. Lo mismo vale para su reparto en Nueva York, Washington y Los Ángeles.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -100832,6 +101084,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=KIdt_RtP-q8&t=7305s",
      "resumen": "Nocera afirma que la Orden del Templo figura entre los organismos consultivos del sistema de Naciones Unidas.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 29:54",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Pit compara a los jesuitas con los templarios: banqueros con flota y más castillos que el rey, rivales del poder tradicional. Contraste: Confirmado en parte: Felipe IV arrestó a los templarios en octubre de 1307 y estaba muy endeudado con la orden, que tenía funciones bancarias. Su flota y su número de castillos frente a los del rey no se han comprobado en fuentes fiables.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -100864,6 +101125,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Knights Templar",
       "url": "https://en.wikipedia.org/wiki/Knights_Templar",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Trials of the Knights Templar",
+      "url": "https://en.wikipedia.org/wiki/Trials_of_the_Knights_Templar",
+      "consultado": "2026-12-21"
      }
     ]
    },
@@ -114949,6 +115215,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=G5krK3-SyEs",
      "resumen": "Lo presenta como el arranque de la absorción de la Iglesia católica por la Compañía, que se habría consumado en 1870.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 34:40",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, el periodo entre la expulsión y la restauración de los jesuitas (hasta 1813-14) es cuando habrían infiltrado la masonería. Contraste: Confirmado en parte: Pío VII restauró la Compañía en 1814 (Solicitudo omnium ecclesiarum). Que durante la supresión infiltraran la masonería es la tesis de Pit, sin comprobar.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -119465,6 +119740,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=2832s",
      "resumen": "Según el autor, en la Royal Society pesó un rosacrucismo alemán alterado hacia el materialismo, traído por gente ligada a Venecia (nombra a Hartlib, Ashmole y Newton).",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 12:48",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, Paolo Sarpi fue precursor de un modelo científico empirista y materialista cuyo culmen sería, un siglo después, la Royal Society de Londres. Contraste: Sin comprobar: no se halló fuente que relacione a Sarpi con los fundadores de la Royal Society.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -119963,6 +120247,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=fshwO20Ysw0",
      "resumen": "Tesis del autor: el interdicto de Pablo V no cambió nada, porque Venecia ya sabía que su decadencia era inevitable y Sarpi usó el conflicto para separar sus intereses de los católicos; Quevedo los llamaba «disfrazados de católicos».",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 6:47",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, el interdicto de Pablo V en 1606, bajo el dux Leonardo Donato, es lo que marca y señala a la nobleza veneciana que luego se llamará negra. Contraste: Confirmado en parte: Pablo V excomulgó en 1606 al dux Leonardo Donato, al Senado y al gobierno e impuso el interdicto; Sarpi aconsejó rechazarlo y los jesuitas fueron expulsados de Venecia. La excomunión no recayó sobre una «nobleza» en general.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -120536,7 +120829,17 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Tropas amotinadas de Carlos V saquean Roma.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 12:00",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, Carlos V llegó a Roma y la saqueó al enterarse de la alianza (Liga de Cognac) que Venecia promovió entre el Papa y Francisco I contra España en Nápoles. Contraste: Matiz: lo saquearon tropas imperiales amotinadas por falta de pago; las fuentes leídas discrepan sobre si Carlos V lo quiso y él negó la responsabilidad. No consta que estuviera presente.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
    "oficial": {
     "resumen": "Saqueo de Roma del 6 de mayo de 1527 por tropas alemanas y españolas amotinadas del emperador Carlos V. Fue una victoria imperial clave frente a la Liga de Cognac, alianza del Papado, Francia, Milán, Venecia y Florencia firmada el 2 de mayo de 1526.",
     "fuentes": [
@@ -120549,6 +120852,11 @@ window.CRONO = {
       "titulo": "Encyclopaedia Britannica: Sack of Rome (1527)",
       "url": "https://www.britannica.com/event/Sack-of-Rome-1527",
       "consultado": "2026-12-11"
+     },
+     {
+      "titulo": "Wikipedia (en): Sack of Rome (1527)",
+      "url": "https://en.wikipedia.org/wiki/Sack_of_Rome_(1527)",
+      "consultado": "2026-12-21"
      }
     ]
    },
@@ -123907,6 +124215,15 @@ window.CRONO = {
      "resumen": "Cuenta que, rechazado el plan de Aldrich, los promotores se reunieron en secreto en Jekyll Island y volvieron a presentarlo con otro nombre tras las elecciones.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 36:30",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, la Reserva Federal es una copia del viejo modelo veneciano de banca central privada, creada con la mano de la City de Londres y familias de industriales como testaferros. Contraste: Confirmado en parte: la ley la firmó Wilson el 23-12-1913 y buena parte de su estructura procede del borrador de la reunión secreta de Jekyll Island (1910) de Aldrich y varios banqueros, aunque Wilson rechazó el plan de Aldrich. La mano de la City de Londres y los industriales como testaferros no aparece en las fuentes leídas; el veto de Jackson no se ha contrastado.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -123966,6 +124283,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Paul Warburg",
       "url": "https://en.wikipedia.org/wiki/Paul_Warburg",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Federal Reserve History: Federal Reserve Act signed",
+      "url": "https://www.federalreservehistory.org/essays/federal_reserve_act_signed",
+      "consultado": "2026-12-21"
      }
     ]
    },
@@ -124269,6 +124591,15 @@ window.CRONO = {
      "ubicacion": "25:53–29:51 (voz probable)",
      "url": null,
      "resumen": "Lee la calavera de la sociedad como iconografía mistérica de las catacumbas y la liga al culto a Saturno; es interpretación simbólica sin fuente.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 37:57",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, Skull and Bones es un vivero de líderes políticos de ambos partidos, en una Yale vinculada históricamente a la Compañía de las Indias y al opio. Contraste: Confirmado en parte: Skull and Bones se fundó en 1832 y tuvo miembros de ambos partidos (Taft, los dos Bush, Kerry). Su vínculo con la Compañía de las Indias y el opio no aparece en las fuentes leídas.",
      "contradice": [],
      "coincide": []
     }
@@ -124839,6 +125170,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=v8AXJRSc0FU&t=8631s",
      "resumen": "Dice que Rex Tillerson, amigo de Putin, es miembro confirmado de los Peregrinos y fue secretario de Estado de Trump (lo sitúa en 2016, solo un año).",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 39:46",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Pit cita la Sociedad de los Peregrinos entre los think tanks que vinculan Londres y Washington. Contraste: Sin comprobar: la fuente hallada sobre la Sociedad de los Peregrinos es un estudio autopublicado de enfoque conspirativo.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -126939,6 +127279,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=GwXPd3oV6x4",
      "resumen": "Según el autor, por sus actividades antimonárquicas los jesuitas fueron expulsados de varios reinos católicos y la presión de los monarcas llevó al papa a suprimirlos en 1773.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 29:42",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, Clemente XIV disolvió la Compañía de Jesús porque el propio Papa veía en ella un poder superior al de los cardenales y un rival del poder tradicional. Contraste: Confirmado en parte: Clemente XIV suprimió la Compañía con el breve Dominus ac Redemptor (1773). El motivo que da Pit (poder superior al de los cardenales) no aparece en las fuentes leídas.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -130621,6 +130970,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=KIdt_RtP-q8&t=4060s",
      "resumen": "Guerra, con un gráfico, afirma que Venecia traspasó su capital a Holanda cuando decaía, después a Alemania de forma transitoria y finalmente al Reino Unido.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 7:14",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, Paolo Sarpi representaba al clan de los jóvenes frente a los viejos, partidarios de pactar con el Vaticano, y defendía mudar el capital veneciano al Atlántico; Venecia, desplazada por Castilla y Aragón, habría decidido ir a Ámsterdam y Londres y fomentar la Reforma. Contraste: Confirmado en parte: Sarpi dirigió la resistencia veneciana al interdicto. Que defendiera mudar el capital veneciano al Atlántico no aparece en las fuentes leídas.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -152262,6 +152620,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=k1Hu1RZCK-0",
      "resumen": "Dice que visitó a Donald Trump en Mar-a-Lago con su familia.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 45:52",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, Carlos de Borbón Dos Sicilias, jefe de la Orden Constantiniana, tiene inmunidad diplomática, título de rey de Nápoles y poder real en el Vaticano. Contraste: Sin comprobar: hay dos ramas rivales de la casa y el Carlos de Borbón Dos Sicilias más conocido murió en 2015; no consta la inmunidad diplomática ni el recibimiento a bordo del USS Enterprise.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -152296,6 +152663,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Sacred Military Constantinian Order of Saint George",
       "url": "https://en.wikipedia.org/wiki/Sacred_Military_Constantinian_Order_of_Saint_George",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Real Academia de la Historia: Carlos de Borbón Dos Sicilias",
+      "url": "https://dbe.rah.es/biografias/8868/carlos-de-borbon-dos-sicilias-y-borbon-parma",
+      "consultado": "2026-12-21"
      }
     ]
    },
@@ -153044,6 +153416,15 @@ window.CRONO = {
      "resumen": "Lo cita como un conocedor que habla de un cártel de bancos centrales con agenda propia.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 39:06",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, Carroll Quigley describe un establishment angloamericano con vasos comunicantes entre los servicios de inteligencia y los think tanks. Contraste: Confirmado en parte: «The Anglo-American Establishment» (escrito en 1949, publicado en 1981) trata de un grupo fundado por Rhodes y Milner; no lleva notas y no se halló en las fuentes leídas que describa lazos entre MI6, CIA y think tanks.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -153135,7 +153516,17 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Emperatriz de Rusia durante 34 años; llegó al poder derrocando a su marido, Pedro III.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 34:09",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, que cita a Rodolfo Terragno, Catalina la Grande acogió también a los jesuitas expulsados. Contraste: Confirmado: Catalina II dio refugio a los jesuitas y prohibió promulgar la supresión en Rusia.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
    "oficial": {
     "resumen": "Catalina II de Rusia, llamada la Grande, fue emperatriz reinante durante 34 años, desde el 28 de junio de 1762 hasta su muerte, a los 67. Llegó al poder tras derrocar a su marido, Pedro III. Su reinado, inspirado por las ideas de la Ilustración, trajo un renacimiento cultural y científico, nuevas ciudades, universidades y teatros, inmigración desde Europa y el reconocimiento de Rusia como gran potencia.",
     "fuentes": [
@@ -153148,6 +153539,11 @@ window.CRONO = {
       "titulo": "EBSCO Research Starters, C. D. Akerley, «Catherine the Great» (2024)",
       "url": "https://www.ebsco.com/research-starters/history/catherine-great/",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (en): Suppression of the Society of Jesus",
+      "url": "https://en.wikipedia.org/wiki/Suppression_of_the_Society_of_Jesus",
+      "consultado": "2026-12-21"
      }
     ]
    },
@@ -153224,6 +153620,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=v8AXJRSc0FU&t=4307s",
      "resumen": "Cita «Tragedia y esperanza» de Carroll Quigley para relacionar America First con el grupo de la Mesa Redonda (herederos de Cecil Rhodes) y con la Liga Anticomunista Mundial.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 37:15",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, las becas Rhodes y la red de think tanks sirvieron para extender la influencia inglesa en las universidades estadounidenses; Rhodes aspiraba a fusionar Londres y Washington. Contraste: Matiz: la ley de Glen Grey (1894) la concibió Rhodes y limitó el voto de africanos, pero los historiadores discuten si fue el origen del apartheid. «Socialista fabiano» no consta en las fuentes leídas.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -153258,6 +153663,11 @@ window.CRONO = {
       "titulo": "Britannica: Lionel George Curtis",
       "url": "https://www.britannica.com/biography/Lionel-George-Curtis",
       "consultado": "2026-11-13"
+     },
+     {
+      "titulo": "Wikipedia (en): Glen Grey Act",
+      "url": "https://en.wikipedia.org/wiki/Glen_Grey_Act",
+      "consultado": "2026-12-21"
      }
     ]
    },
@@ -155483,6 +155893,15 @@ window.CRONO = {
      "url": null,
      "resumen": "David de Rothschild está casado con la princesa Olimpia Aldobrandini, que según el autor desciende de los Bonaparte por el príncipe Camillo Borghese, marido de Paulina Bonaparte.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 17:04",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, la princesa Olimpia Aldobrandini se casó con David de Rothschild en los años setenta, como ejemplo de enlaces entre nobleza negra y familias de origen asquenazí. Contraste: Confirmado: David de Rothschild se casó en 1974 con la princesa Olimpia Anna Aldobrandini.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -157115,6 +157534,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=gyELvwNH3p0&t=885s",
      "resumen": "Según el invitado, EE. UU. fue instrumentalizado por Israel; Trump cayó en una trampa política que puede costarle su legado, y su base MAGA le habría dado la espalda por traicionar el «America First».",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 45:16",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, Trump se ha relacionado con la alta aristocracia: con los Rothschild (que rescataron su casino de Atlantic City en los ochenta) y con príncipes de la nobleza negra italiana. Contraste: Sin confirmar: que los Rothschild rescataran el Taj Mahal no consta en las fuentes leídas; el rescate de 1990 lo pactaron bancos y tenedores de bonos (Wilbur Ross aparece en las audiencias de 1991).",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -161637,7 +162065,17 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "resumen": "Tercer rey de Prusia, figura del despotismo ilustrado y superviviente de la guerra de los Siete Años.",
-   "segun": [],
+   "segun": [
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 33:54",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, que cita a Rodolfo Terragno, solo Federico el Grande acogió a los jesuitas expulsados y con ellos creó el modelo de educación prusiana basado en la memorización. Contraste: Confirmado en parte: Federico II mantuvo a los jesuitas como cuerpo docente hasta 1780 aproximadamente. Que crearan con él el modelo educativo prusiano no se ha comprobado.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
    "oficial": {
     "resumen": "Federico II de Prusia, llamado el Grande, fue el tercer rey de Prusia (1740-1786). De la casa de Hohenzollern, hijo de Federico Guillermo I y Sofía Dorotea de Hannover, fue uno de los máximos representantes del despotismo ilustrado del siglo XVIII. Se le conoce por sus victorias militares, por reorganizar el ejército prusiano y por su éxito en la guerra de los Siete Años pese a una situación casi desesperada.",
     "fuentes": [
@@ -180248,6 +180686,15 @@ window.CRONO = {
      "url": null,
      "resumen": "Recoge que Leon Black pagó 62,5 millones a las Islas Vírgenes para evitar demandas del caso Epstein y que había pagado a Epstein hasta 158 millones.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 44:19",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, Epstein trabajaba para servicios de inteligencia y Ghislaine Maxwell era hija de un agente británico; sería un maestro de ceremonias que grababa y chantajeaba para otros, no el director de la orquesta. Contraste: Sin confirmar: los vínculos de Robert Maxwell con el MI6 o el Mossad son denuncias sin confirmación oficial; las fuentes leídas son en su mayoría periodísticas o de blogs.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -181394,6 +181841,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=JY0Y4OeYsC0&t=769s",
      "resumen": "Según el autor, el primero en inculcar en la corte de Isabel I la idea de expansión más allá de las islas fue John Dee.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 13:58",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, John Dee, asesor, astrólogo y agente de Isabel I, ya tenía la idea de Imperio Británico y la convenció de morir virgen porque la facción veneciana quería gobernar con los Estuardo. Contraste: Confirmado en parte: Dee asesoró a Isabel I y propuso la idea de un «imperio británico» en 1577, pero la reina fue cauta. Que la convenciera de no tener hijos no consta en las fuentes leídas.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -182087,6 +182543,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=jPF_VLt3s88&t=3081s",
      "resumen": "Según el autor, hay que leer a Robison sobre la infiltración jesuita en la masonería.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 30:15",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Pit presenta la tesis de Robison: expulsados de España, Portugal y Francia, los jesuitas volvieron disfrazados de Illuminati de Baviera para infiltrar las logias y radicalizar la masonería hasta la Revolución francesa. Contraste: Sin comprobar: Robison culpó a los Illuminati y a la masonería de la Revolución francesa; en las fuentes leídas no consta que sostuviera que fueran jesuitas disfrazados.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -182106,6 +182571,11 @@ window.CRONO = {
       "titulo": "Wikipedia (es): John Robison",
       "url": "https://es.wikipedia.org/wiki/John_Robison",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Augustin Barruel",
+      "url": "https://en.wikipedia.org/wiki/Augustin_Barruel",
+      "consultado": "2026-12-21"
      }
     ]
    },
@@ -205682,6 +206152,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=UDWUUrEbiYc&t=997s",
      "resumen": "Según el autor, Robert Cecil estuvo con Bacon al frente del «Venetian Party» de Londres, «el primer partido político inglés».",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 14:51",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, Robert Cecil fue amigo del agente veneciano Francesco Sorsi y principal precursor del puente financiero con Venecia, que se apoyaba con capital y no con soldados. Contraste: Sin comprobar: no se halló fuente sobre la amistad de Cecil con Francesco Sorsi ni sobre el «puente financiero» veneciano.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -207369,6 +207848,15 @@ window.CRONO = {
      "url": "https://www.youtube.com/watch?v=v8AXJRSc0FU&t=7188s",
      "resumen": "Afirma que Cohn puso en contacto a Trump con Rupert Murdoch (dueño de Fox News) y con Roger Stone, director de campaña de Nixon y Reagan.",
      "contradice": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 42:55",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, Roy Cohn fue abogado de las siete familias de la mafia de Nueva York y mentor de Trump, a quien habría enseñado a grabar a la gente para chantajearla. Contraste: Confirmado en parte: Cohn defendió a jefes mafiosos (Salerno, Galante, Gotti) y fue mentor de Trump; que fuera abogado de «las siete familias» no consta.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -211747,6 +212235,15 @@ window.CRONO = {
      "resumen": "thomas-hobbes",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "pit-saliendo-de-la-caverna",
+     "obra": "nobleza-negra-los-liberales",
+     "ubicacion": "min. 15:08",
+     "url": "https://youtu.be/C98GtWsY9e4",
+     "resumen": "Según Pit, Paolo Sarpi influyó en figuras como Thomas Hobbes, que lo cita. Contraste: Confirmado en parte: Hobbes conoció en Venecia a Fulgenzio Micanzio, asociado de Sarpi, y se señalan paralelos entre sus ideas políticas.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "oficial": {
@@ -211771,6 +212268,11 @@ window.CRONO = {
       "titulo": "Wikipedia (en): Fulgenzio Micanzio",
       "url": "https://en.wikipedia.org/wiki/Fulgenzio_Micanzio",
       "consultado": "2026-12-19"
+     },
+     {
+      "titulo": "Wikipedia (en): Paolo Sarpi",
+      "url": "https://en.wikipedia.org/wiki/Paolo_Sarpi",
+      "consultado": "2026-12-21"
      }
     ]
    },
