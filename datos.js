@@ -5574,6 +5574,17 @@ window.CRONO = {
      "referencia": "Canal de YouTube Plural-21. Entrevista realizada por Alish (Alícia Ninou) en 2010; publicada como extracto el 4-5-2025. Título, canal, fecha y duración leídos en YouTube el 20-12-2026. Transcripción con minutos y descripción pegadas por SMiguel1 el 20-12-2026; el modelo de transcripción no consta.",
      "resumen": "Entrevista de Alícia Ninou (Alish) a Máximo Sandín, doctor en Biología y profesor de Evolución Humana en la Universidad Autónoma de Madrid. Según Sandín, el darwinismo no es una teoría científica consistente sino una creencia al servicio del orden económico y social; propone una «otra biología» en la que bacterias y virus, integrados en los genomas, serían los motores de los cambios de organización por estrés ambiental, y critica la eugenesia, el determinismo genético, la medicina antiviral y las vacunas. Repasa también el viaje del Beagle, el X Club, la genética, el cáncer, el sida y la docencia universitaria.",
      "estado": "procesada"
+    },
+    {
+     "id": "noosfera",
+     "titulo": "Noosfera: el alcance de la Nueva Biología",
+     "tipo": "video",
+     "fecha": "2016-08-19",
+     "duracion": "1 h 25 min",
+     "url": "https://www.youtube.com/watch?v=64BYXLC2FtE",
+     "referencia": "Canal de YouTube Bivos LAB; ciclo Noosfera. Título, canal, fecha y duración leídos en YouTube el 21-12-2026. Transcripción sin minutos aportada por SMiguel1; el modelo no consta.",
+     "resumen": "Conferencia de Sandín en el ciclo Noosfera. Según él, bacterias y virus hicieron posible y construyeron la vida; el genoma y el microbioma muestran cooperación y no competencia; los grandes cambios evolutivos son bruscos y colectivos, ligados a catástrofes; y los australopitecos no serían antepasados del ser humano.",
+     "estado": "procesada"
     }
    ],
    "ambito": [
@@ -82960,6 +82971,15 @@ window.CRONO = {
      "ubicacion": "min. 2:28–2:45",
      "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=148s",
      "resumen": "Relata que su obra de 1995, titulada «Lamarck y los mensajeros» y centrada en el papel evolutivo de los virus, nació de su propósito de examinar el darwinismo y de proponer una explicación distinta. Confiesa que aguardaba un escándalo mayúsculo y que, en cambio, obtuvo un mutismo total.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "noosfera",
+     "ubicacion": "conferencia Noosfera (sin minutos), E24",
+     "url": "https://www.youtube.com/watch?v=64BYXLC2FtE",
+     "resumen": "Sandín recuerda que en ese libro de 1995 propuso la vida como integración de sistemas cada vez más complejos, con las bacterias como unidades básicas y los virus introduciendo las secuencias de nuevos tejidos y órganos.",
      "contradice": [],
      "coincide": []
     }
@@ -190831,6 +190851,15 @@ window.CRONO = {
      "resumen": "Cuenta que Mae-Wan Ho observó una larva viva con un microscopio de luz polarizada de geólogo y vio el mismo patrón de birrefringencia que un mineral; lo interpreta como señal de que el agua celular es cristalina.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "noosfera",
+     "ubicacion": "conferencia Noosfera (sin minutos), E25",
+     "url": "https://www.youtube.com/watch?v=64BYXLC2FtE",
+     "resumen": "Sandín la presenta como una de las biólogas más importantes del siglo XX, ignorada por la biología oficial, y cuenta que Ho veía tan fecunda la investigación posterior a Darwin que no le preocupaba persuadir a los neodarwinistas.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "conexiones": [],
@@ -194130,6 +194159,15 @@ window.CRONO = {
      "ubicacion": "min. 1:24–1:56",
      "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=84s",
      "resumen": "Cuenta que en sus clases de ecología humana y de origen y evolución del hombre encontró crecientes inconsistencias en la base teórica convencional, el darwinismo. Al ver que sus becarios no tenían futuro en la universidad, disolvió el equipo de investigación; ellos siguieron en trabajos relacionados y él se dedicó a estudiar la teoría evolutiva.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "noosfera",
+     "ubicacion": "conferencia Noosfera (sin minutos), E11",
+     "url": "https://www.youtube.com/watch?v=64BYXLC2FtE",
+     "resumen": "En la conferencia del ciclo Noosfera resume su propuesta: cada organismo es una comunidad de bacterias y virus, y la vida funciona por cooperación y equilibrio y no por competencia.",
      "contradice": [],
      "coincide": []
     }
@@ -217064,6 +217102,51 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "australopitecos-postura-sandin",
+   "tipo": "saber",
+   "titulo": "Los australopitecos y el origen humano",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Australopithecus es un género extinto de homínidos bípedos que vivió en África desde hace algo más de 3,9 hasta unos dos millones de años; hay consenso en que una de sus especies dio origen al género Homo. La posición de Sahelanthropus (Toumaï, unos 7 millones de años) es incierta: se ha propuesto como homínido temprano y también como pariente de los gorilas.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "noosfera",
+     "ubicacion": "conferencia Noosfera (sin minutos), E26, E27",
+     "url": "https://www.youtube.com/watch?v=64BYXLC2FtE",
+     "resumen": "Según Sandín, los australopitecos son simios de la línea de chimpancés y gorilas que convivieron con Homo desde el principio, y Toumaï sería un cráneo de hembra de gorila; cuenta que un alumno suyo lo apoyó con un análisis de índices craneales.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "maximo-sandin",
+     "nota": "Fue profesor de Evolución Humana."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "Australopithecus es un género extinto de homínidos bípedos que vivió en África desde hace algo más de 3,9 hasta unos dos millones de años; hay consenso en que una de sus especies dio origen al género Homo. La posición de Sahelanthropus (Toumaï, unos 7 millones de años) es incierta: se ha propuesto como homínido temprano y también como pariente de los gorilas.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Australopithecus",
+      "url": "https://es.wikipedia.org/wiki/Australopithecus",
+      "consultado": "2026-12-21"
+     },
+     {
+      "titulo": "Wikipedia (es): Sahelanthropus tchadensis",
+      "url": "https://es.wikipedia.org/wiki/Sahelanthropus_tchadensis",
+      "consultado": "2026-12-21"
+     }
+    ]
+   },
+   "vista": "ciencia"
+  },
+  {
    "id": "biblioteca-de-alejandria",
    "tipo": "saber",
    "titulo": "La Biblioteca de Alejandría",
@@ -221758,6 +221841,59 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "elementos-moviles-transposones",
+   "tipo": "saber",
+   "titulo": "Elementos móviles: transposones y retrotransposones",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Los elementos transponibles son secuencias de ADN que pueden cambiar de posición dentro del genoma. Los hay de ADN, que cortan y pegan, y retrotransposones, que se copian a través de ARN. Ocupan una parte grande del genoma humano, pueden causar mutaciones y algunos han sido aprovechados como elementos reguladores.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "noosfera",
+     "ubicacion": "conferencia Noosfera (sin minutos), E13, E15",
+     "url": "https://www.youtube.com/watch?v=64BYXLC2FtE",
+     "resumen": "Según Sandín, hay más secuencias de origen viral que genes codificantes; transposones y retrotransposones derivan de virus, producen duplicaciones y traslocaciones y son lo que da sentido a los genes.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "noosfera",
+     "ubicacion": "conferencia Noosfera (sin minutos), E14",
+     "url": "https://www.youtube.com/watch?v=64BYXLC2FtE",
+     "resumen": "Sandín cita a un investigador (el nombre no se entiende bien en la transcripción) para sostener que las novedades evolutivas no salen de mutaciones al azar, sino de una edición del genoma hecha por virus.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "retrovirus-endogenos-genoma-humano",
+     "nota": "Sandín relaciona los elementos móviles con los virus integrados."
+    },
+    {
+     "id": "adn-basura",
+     "nota": "Las secuencias repetidas formaban parte del llamado ADN basura."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "Los elementos transponibles son secuencias de ADN que pueden cambiar de posición dentro del genoma. Los hay de ADN, que cortan y pegan, y retrotransposones, que se copian a través de ARN. Ocupan una parte grande del genoma humano, pueden causar mutaciones y algunos han sido aprovechados como elementos reguladores.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Transposable element",
+      "url": "https://en.wikipedia.org/wiki/Transposable_element",
+      "consultado": "2026-12-21"
+     }
+    ]
+   },
+   "vista": "ciencia"
+  },
+  {
    "id": "empirismo",
    "tipo": "saber",
    "titulo": "El empirismo según Jorge Guerra",
@@ -223530,6 +223666,50 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "eucariogenesis-bacterias-virus",
+   "tipo": "saber",
+   "titulo": "El origen de la célula eucariota",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": null,
+   "resumen": "La eucariogénesis es el proceso que dio lugar a la célula eucariota. Hay amplio acuerdo en que hubo simbiogénesis entre una arquea y una o más bacterias, de una de las cuales proceden las mitocondrias, además de transferencia horizontal de genes. El orden de los pasos se discute, y una de las hipótesis propone que una infección vírica intervino.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "noosfera",
+     "ubicacion": "conferencia Noosfera (sin minutos), E07, E08",
+     "url": "https://www.youtube.com/watch?v=64BYXLC2FtE",
+     "resumen": "Según Sandín, la célula eucariota nació de la fusión repetida de bacterias, no de una captura casual; el genoma lineal, los telómeros y la telomerasa procederían de virus, de modo que la célula sería una suma de componentes bacterianos y virales.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "simbiogenesis-margulis",
+     "nota": "La simbiogénesis es la base de la explicación aceptada de las mitocondrias."
+    },
+    {
+     "id": "virus-bacterias-arquitectos-evolucion",
+     "nota": "Parte de su propuesta sobre virus y bacterias."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "La eucariogénesis es el proceso que dio lugar a la célula eucariota. Hay amplio acuerdo en que hubo simbiogénesis entre una arquea y una o más bacterias, de una de las cuales proceden las mitocondrias, además de transferencia horizontal de genes. El orden de los pasos se discute, y una de las hipótesis propone que una infección vírica intervino.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Eukaryogenesis",
+      "url": "https://en.wikipedia.org/wiki/Eukaryogenesis",
+      "consultado": "2026-12-21"
+     }
+    ]
+   },
+   "vista": "ciencia"
+  },
+  {
    "id": "eugenesia",
    "tipo": "saber",
    "titulo": "Eugenesia",
@@ -223716,6 +223896,15 @@ window.CRONO = {
      "resumen": "Según Sandín, los cambios de organización se asocian con apariciones bruscas de nuevas morfologías; aunque es extraño pensar en un cambio en una generación, sería la única forma posible porque la organización se forma en el desarrollo embrionario: un cambio exigiría que el embrión «tirara» hacia un ave o un mamífero y sólo podría darse en una generación.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "noosfera",
+     "ubicacion": "conferencia Noosfera (sin minutos), E16, E21, E23",
+     "url": "https://www.youtube.com/watch?v=64BYXLC2FtE",
+     "resumen": "Según Sandín, los cambios de organización ocurren de golpe, incluso en una generación, por cambios en las redes de genes que regulan el desarrollo; los genes Hox y de los ojos se comparten entre animales muy distintos y sus duplicaciones las producirían elementos móviles.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "citas": [],
@@ -223871,6 +224060,46 @@ window.CRONO = {
      ]
     }
    ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "explosion-cambrica",
+   "tipo": "saber",
+   "titulo": "La explosión cámbrica",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": null,
+   "resumen": "La explosión cámbrica fue una diversificación rápida, en términos geológicos, de animales complejos al comienzo del Cámbrico (hace unos 541-518 millones de años), a lo largo de unos 40 millones de años según la estimación citada, en la que aparecen las formas basales de muchos filos actuales.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "noosfera",
+     "ubicacion": "conferencia Noosfera (sin minutos), E19, E20",
+     "url": "https://www.youtube.com/watch?v=64BYXLC2FtE",
+     "resumen": "Según Sandín, los grandes tipos de organización animal aparecen de golpe y el registro fósil, que no estaría tan incompleto como se dice, contradice el cambio gradual de Darwin.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "evolucion-por-saltos-genes-hox",
+     "nota": "Sandín la explica por cambios bruscos en las redes de desarrollo."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "La explosión cámbrica fue una diversificación rápida, en términos geológicos, de animales complejos al comienzo del Cámbrico (hace unos 541-518 millones de años), a lo largo de unos 40 millones de años según la estimación citada, en la que aparecen las formas basales de muchos filos actuales.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Explosión cámbrica",
+      "url": "https://es.wikipedia.org/wiki/Explosi%C3%B3n_c%C3%A1mbrica",
+      "consultado": "2026-12-21"
+     }
+    ]
+   },
    "vista": "ciencia"
   },
   {
@@ -227902,6 +228131,55 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
+   "id": "microbioma-viroma-humano",
+   "tipo": "saber",
+   "titulo": "Microbioma y viroma humanos",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": null,
+   "resumen": "El cuerpo humano alberga de forma normal una comunidad de microorganismos (microbiota) en relación de beneficio mutuo: ayuda a digerir, produce vitaminas y protege frente a patógenos. El viroma es el conjunto de virus del cuerpo, que infectan células humanas y bacterias; algunos causan enfermedad, otros no, y aún está poco explorado.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "noosfera",
+     "ubicacion": "conferencia Noosfera (sin minutos), E09, E10, E11",
+     "url": "https://www.youtube.com/watch?v=64BYXLC2FtE",
+     "resumen": "Según Sandín, los genes microbianos del intestino, unas 150 veces más que los humanos, son parte de nuestro genoma; los virus, que intercambian genes entre bacterias y protegen las mucosas, podrían ser los que dirigen el sistema.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "virus-bacterias-arquitectos-evolucion",
+     "nota": "Base de su visión cooperativa de la vida."
+    },
+    {
+     "id": "microbiota-limpieza-colon",
+     "nota": "Otra ficha sobre la microbiota."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "El cuerpo humano alberga de forma normal una comunidad de microorganismos (microbiota) en relación de beneficio mutuo: ayuda a digerir, produce vitaminas y protege frente a patógenos. El viroma es el conjunto de virus del cuerpo, que infectan células humanas y bacterias; algunos causan enfermedad, otros no, y aún está poco explorado.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (es): Microbiota normal",
+      "url": "https://es.wikipedia.org/wiki/Microbiota_normal",
+      "consultado": "2026-12-21"
+     },
+     {
+      "titulo": "Wikipedia (en): Human virome",
+      "url": "https://en.wikipedia.org/wiki/Human_virome",
+      "consultado": "2026-12-21"
+     }
+    ]
+   },
+   "vista": "ciencia"
+  },
+  {
    "id": "microbiota-limpieza-colon",
    "tipo": "saber",
    "titulo": "Microbiota, terreno intestinal y limpieza del colon",
@@ -229319,6 +229597,15 @@ window.CRONO = {
      "resumen": "Según Sandín, la vida apareció en la Tierra nada más formarse, ya en forma de bacterias y virus; con eso dice poder explicar la evolución sin el «invento del mundo ARN» ni LUCA.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "noosfera",
+     "ubicacion": "conferencia Noosfera (sin minutos), E01, E02, E03",
+     "url": "https://www.youtube.com/watch?v=64BYXLC2FtE",
+     "resumen": "Según Sandín, la vida apareció en forma de bacterias cuando la Tierra aún se estaba formando; aquellas bacterias eran ya tan complejas como las actuales, por lo que no se sostendría un ascenso gradual desde un antepasado simple, y las cianobacterias hicieron habitable el planeta al producir la mayor parte del oxígeno.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "citas": [],
@@ -229385,6 +229672,15 @@ window.CRONO = {
      "ubicacion": "min. 1:01:12–1:02:02",
      "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3672s",
      "resumen": "Según Sandín, la aparición de las bacterias es tan repentina que empieza a investigarse si vinieron del espacio: la vida sería un fenómeno inherente al universo que germina donde hay condiciones favorables; considera absurda y egocéntrica la idea de un origen único, casual y gradual en la Tierra. Añade que las bacterias forman esporas, pueden viajar por el universo y que bacterias normales habrían subido y bajado en una cápsula espacial y vuelto indemnes; sus capacidades extremófilas las harían estar «preparadas para generar vida».",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "noosfera",
+     "ubicacion": "conferencia Noosfera (sin minutos), E04",
+     "url": "https://www.youtube.com/watch?v=64BYXLC2FtE",
+     "resumen": "Según Sandín, buena parte del agua y la materia orgánica llegó en asteroides, las bacterias y los virus resisten el espacio y la vida sería un fenómeno inherente al universo que germina donde puede.",
      "contradice": [],
      "coincide": []
     }
@@ -232199,6 +232495,15 @@ window.CRONO = {
      "ubicacion": "min. 1:04:26–1:04:42",
      "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=3866s",
      "resumen": "Según Sandín, muchas proteínas celulares son de origen viral; cita las sincitinas y otros nombres deformados en la transcripción («ricos trasferas», «prones»: nombres dudosos en la transcripción).",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "noosfera",
+     "ubicacion": "conferencia Noosfera (sin minutos), E18",
+     "url": "https://www.youtube.com/watch?v=64BYXLC2FtE",
+     "resumen": "Según Sandín, los virus endógenos se expresan en las primeras fases del embrión y en muchos tejidos en desarrollo y adultos, como parte de los genes que gobiernan el desarrollo.",
      "contradice": [],
      "coincide": []
     }
@@ -236700,6 +237005,15 @@ window.CRONO = {
      "resumen": "Según Sandín, el estrés genómico y los elementos móviles se asocian con apariciones bruscas de nuevas morfologías: aunque es extraño pensar en un cambio de organización en una generación, desde el punto de vista biológico sería la única forma posible, porque la organización se produce en el desarrollo embrionario y un cambio exigiría que el embrión «tirara» hacia un ave o un mamífero; sería un cambio embrionario y sólo podría darse en una generación.",
      "contradice": [],
      "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "noosfera",
+     "ubicacion": "conferencia Noosfera (sin minutos), E12",
+     "url": "https://www.youtube.com/watch?v=64BYXLC2FtE",
+     "resumen": "Según Sandín, el estado patógeno de una bacteria como E. coli no es el natural: aparece cuando una agresión ambiental la lleva a intercambiar fragmentos de ADN mediante virus y plásmidos.",
+     "contradice": [],
+     "coincide": []
     }
    ],
    "citas": [],
@@ -236815,6 +237129,15 @@ window.CRONO = {
      "ubicacion": "min. 1:26:49–1:27:10",
      "url": "https://www.youtube.com/watch?v=Le_6fnpnh90&t=5209s",
      "resumen": "Según Sandín, virus y bacterias actuarían como creadores de vida y, llegado el caso, también como sus destructores; si el desorden del entorno alcanza gran magnitud, recuperarían su carácter dañino y facilitarían un nuevo salto, un nuevo cambio.",
+     "contradice": [],
+     "coincide": []
+    },
+    {
+     "autor": "maximo-sandin",
+     "obra": "noosfera",
+     "ubicacion": "conferencia Noosfera (sin minutos), E17, E22",
+     "url": "https://www.youtube.com/watch?v=64BYXLC2FtE",
+     "resumen": "Según Sandín, vulcanismo, meteoritos e inversiones magnéticas provocan estrés genómico y los elementos móviles saltan en muchos individuos a la vez, a puntos preferentes; la evolución sería colectiva, respuesta al ambiente y en parte predeterminada.",
      "contradice": [],
      "coincide": []
     }
@@ -237034,6 +237357,46 @@ window.CRONO = {
      ]
     }
    ],
+   "vista": "ciencia"
+  },
+  {
+   "id": "virus-marinos",
+   "tipo": "saber",
+   "titulo": "Los virus del mar",
+   "carril": "ciencia-saber",
+   "naturaleza": "ciencia",
+   "temas": [],
+   "fecha": null,
+   "resumen": "Los virus marinos son muy abundantes: una cucharadita de agua de mar suele contener unos cincuenta millones. La mayoría son bacteriófagos que infectan bacterias y controlan el crecimiento del fitoplancton, en la base de la red trófica marina, y son esenciales para reciclar carbono y nutrientes.",
+   "segun": [
+    {
+     "autor": "maximo-sandin",
+     "obra": "noosfera",
+     "ubicacion": "conferencia Noosfera (sin minutos), E05, E06",
+     "url": "https://www.youtube.com/watch?v=64BYXLC2FtE",
+     "resumen": "Según Sandín, hay entre 5 y 25 veces más virus que bacterias; intervienen en los ciclos de nutrientes y en la formación de nubes y, al infectar el exceso de bacterias y algas, permiten que entre la luz y la vida continúe.",
+     "contradice": [],
+     "coincide": []
+    }
+   ],
+   "citas": [],
+   "conexiones": [
+    {
+     "id": "virus-abundancia-genes-nuevos",
+     "nota": "Trata de la abundancia de virus."
+    }
+   ],
+   "estado": "aprobado",
+   "oficial": {
+    "resumen": "Los virus marinos son muy abundantes: una cucharadita de agua de mar suele contener unos cincuenta millones. La mayoría son bacteriófagos que infectan bacterias y controlan el crecimiento del fitoplancton, en la base de la red trófica marina, y son esenciales para reciclar carbono y nutrientes.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia (en): Marine viruses",
+      "url": "https://en.wikipedia.org/wiki/Marine_viruses",
+      "consultado": "2026-12-21"
+     }
+    ]
+   },
    "vista": "ciencia"
   },
   {
