@@ -37511,7 +37511,7 @@ window.CRONO = {
     "fuente": "oficial"
    },
    "fecha_autor": "comienzos de los años 60",
-   "resumen": "Concilio ecuménico convocado por Juan XXIII y clausurado por Pablo VI (1962–1965). Reformó la liturgia y la relación de la Iglesia con el mundo moderno.",
+   "resumen": "El Concilio Vaticano II fue el concilio ecuménico de la Iglesia católica convocado por Juan XXIII, que anunció su convocatoria el 25 de enero de 1959, y clausurado por Pablo VI. Se reunió en cuatro sesiones, una cada otoño, entre el 11 de octubre de 1962 y el 8 de diciembre de 1965, en la basílica de San Pedro, con unos 2.900 padres conciliares. Continuó la tarea que el Vaticano I (1869-1870) dejó interrumpida cuando el ejército italiano entró en Roma, y recogió el impulso de la renovación bíblica y litúrgica del siglo XX. Tras una preparación a cargo de la Curia romana, que había recibido más de nueve mil propuestas, los padres rehicieron en el aula buena parte de los borradores y aprobaron dieciséis documentos sobre la liturgia, la naturaleza de la Iglesia, la revelación, la relación con el mundo moderno, el ecumenismo, la libertad religiosa y las religiones no cristianas. Entre ellos están Sacrosanctum Concilium, que pidió una participación plena y activa de los fieles y amplió el uso de las lenguas vernáculas, y Lumen gentium, que presentó a la Iglesia como Pueblo de Dios. Su recepción fue una disputa por interpretar los textos, entre continuidad y ruptura, y algunos grupos tradicionalistas, como la Fraternidad San Pío X, rechazan parte de sus reformas.",
    "segun": [
     {
      "autor": "jorge-guerra",
@@ -37531,7 +37531,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Concilio ecuménico convocado por Juan XXIII y clausurado por Pablo VI (1962–1965). Reformó la liturgia y la relación de la Iglesia con el mundo moderno. Algunos grupos tradicionalistas rechazan parte de sus reformas.",
+    "resumen": "El Concilio Vaticano II fue el concilio ecuménico de la Iglesia católica convocado por Juan XXIII, que anunció su convocatoria el 25 de enero de 1959, y clausurado por Pablo VI. Se reunió en cuatro sesiones, una cada otoño, entre el 11 de octubre de 1962 y el 8 de diciembre de 1965, en la basílica de San Pedro, con unos 2.900 padres conciliares. Continuó la tarea que el Vaticano I (1869-1870) dejó interrumpida cuando el ejército italiano entró en Roma, y recogió el impulso de la renovación bíblica y litúrgica del siglo XX. Tras una preparación a cargo de la Curia romana, que había recibido más de nueve mil propuestas, los padres rehicieron en el aula buena parte de los borradores y aprobaron dieciséis documentos sobre la liturgia, la naturaleza de la Iglesia, la revelación, la relación con el mundo moderno, el ecumenismo, la libertad religiosa y las religiones no cristianas. Entre ellos están Sacrosanctum Concilium, que pidió una participación plena y activa de los fieles y amplió el uso de las lenguas vernáculas, y Lumen gentium, que presentó a la Iglesia como Pueblo de Dios. Su recepción fue una disputa por interpretar los textos, entre continuidad y ruptura, y algunos grupos tradicionalistas, como la Fraternidad San Pío X, rechazan parte de sus reformas.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Concilio Vaticano II",
@@ -130570,7 +130570,7 @@ window.CRONO = {
    "fecha": {
     "desde": 1957
    },
-   "resumen": "El origen del término «transhumanismo», que Julian Huxley popularizó en 1951 y desarrolló en «New Bottles for New Wine» (1957). El término ya se había usado antes en otros contextos.",
+   "resumen": "«Transhumanismo» designa la idea de que la especie humana puede superar conscientemente sus límites mediante la razón, la ciencia y la tecnología, sin dejar de ser fundamentalmente humana. El biólogo evolutivo Julian Huxley, primer director general de la UNESCO, popularizó el término en los años cincuenta (se cita una conferencia de 1951 y, con certeza, su libro «New Bottles for New Wine», 1957, pp. 13-17) y volvió sobre él en un artículo de 1968 en el Journal of Humanistic Psychology. Huxley no lo inventó: la palabra ya aparece en 1940 en un artículo del filósofo canadiense William Douw Lighthall, y las aspiraciones de mejora humana son mucho más antiguas (el Poema de Gilgamesh, Descartes, Godwin), con precursores científicos como Haldane en 1923 y Bernal en 1929. El sentido actual se formó después: FM-2030 empezó a hablar de «transhumanos» en 1966, Max More formuló los Principios de la Extropía en 1990 y Nick Bostrom y David Pearce fundaron la World Transhumanist Association en 1998. Hoy es un movimiento cultural e intelectual que recibe apoyos y críticas filosóficas, religiosas, éticas y políticas, entre ellas la de ser una nueva eugenesia.",
    "segun": [
     {
      "autor": "jorge-guerra",
@@ -130615,7 +130615,7 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Qué es: el origen del término «transhumanismo», que Julian Huxley popularizó en 1951 y desarrolló en «New Bottles for New Wine» (1957). Julian Huxley popularizó «transhumanismo» en una conferencia de 1951 y en «New Bottles for New Wine» (1957, pp. 13-17), donde expone la idea de que la especie humana trascienda sus límites. El término ya se había usado antes en otros contextos. Época y lugar: Reino Unido, en la posguerra (1951-1957).",
+    "resumen": "«Transhumanismo» designa la idea de que la especie humana puede superar conscientemente sus límites mediante la razón, la ciencia y la tecnología, sin dejar de ser fundamentalmente humana. El biólogo evolutivo Julian Huxley, primer director general de la UNESCO, popularizó el término en los años cincuenta (se cita una conferencia de 1951 y, con certeza, su libro «New Bottles for New Wine», 1957, pp. 13-17) y volvió sobre él en un artículo de 1968 en el Journal of Humanistic Psychology. Huxley no lo inventó: la palabra ya aparece en 1940 en un artículo del filósofo canadiense William Douw Lighthall, y las aspiraciones de mejora humana son mucho más antiguas (el Poema de Gilgamesh, Descartes, Godwin), con precursores científicos como Haldane en 1923 y Bernal en 1929. El sentido actual se formó después: FM-2030 empezó a hablar de «transhumanos» en 1966, Max More formuló los Principios de la Extropía en 1990 y Nick Bostrom y David Pearce fundaron la World Transhumanist Association en 1998. Hoy es un movimiento cultural e intelectual que recibe apoyos y críticas filosóficas, religiosas, éticas y políticas, entre ellas la de ser una nueva eugenesia.",
     "fuentes": [
      {
       "titulo": "Wikipedia: Transhumanism",
