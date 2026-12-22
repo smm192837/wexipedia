@@ -1,6 +1,6 @@
 // Generado por herramientas/compilar.py — no editar a mano.
 window.CRONO = {
- "generado": "2026-12-21",
+ "generado": "2026-12-22",
  "publica": false,
  "carriles": [
   {
@@ -1585,7 +1585,6 @@ window.CRONO = {
     "guerras-cantabras",
     "cultura-nazca",
     "imperio-kushan",
-    "hermetismo",
     "almagesto",
     "sistema-geocentrico-ptolemaico",
     "tetrabiblos",
@@ -1971,7 +1970,7 @@ window.CRONO = {
      "Más figuras de esos años: {{ignacio-de-loyola|Ignacio de Loyola}} (fundador de la Compañía de Jesús); {{immanuel-kant|Immanuel Kant}} (filósofo alemán); {{joseph-scaliger|José Justo Escalígero}} (Humanista y cronólogo franco-neerlandés); {{mauricio-de-nassau|Mauricio de Nassau}} (Estatúder de las Provincias Unidas); {{oliver-cromwell|Oliver Cromwell}} (líder político y militar inglés, lord protector de Inglaterra, Escocia e Irlanda de 1653 a 1658); {{paulo-v|Paulo V}} (Camillo Borghese, papa de 1605 a 1621).",
      "Más figuras de esos años: {{tomas-moro|Tomás Moro}} (Humanista inglés autor de «Utopía»); {{adam-smith|Adam Smith}} (economista y filósofo escocés); {{alejandro-vii|Alejandro VII}} (papa 237); {{athanasius-kircher|Athanasius Kircher}} (jesuita y erudito alemán); {{bartolome-de-las-casas|Bartolomé de las Casas}} (Fraile dominico que denunció los abusos de la conquista contra los indígenas); {{buffon|Conde de Buffon}} (naturalista francés).",
      "Más figuras de esos años: {{david-hume|David Hume}} (filósofo escocés); {{dionisio-petavio|Dionisio Petavio}} (jesuita francés, teólogo y cronólogo); {{edward-jenner|Edward Jenner}} (médico inglés que desarrolló la vacuna de la viruela); {{georg-hegel|Georg Wilhelm Friedrich Hegel}} (filósofo alemán (Stuttgart, 1770 – Berlín, 1831), figura central del idealismo); {{georges-cuvier|Georges Cuvier}} (naturalista francés); {{jean-baptiste-lamarck|Jean-Baptiste Lamarck}} (naturalista francés).",
-     "[tesis] La Edad Moderna reordena el saber. {{eter-luminifero|El éter luminífero}} es el medio que los físicos suponen para que la luz sea onda; {{dualismo-materia-pensamiento|la división entre materia y pensamiento}} separa el mundo en sustancia material y sustancia pensante; {{empirismo|el empirismo}}, según Jorge Guerra, nace para frenar la ciencia. Los autores añaden {{tria-prima-azufre-mercurio-sal|la tria prima}}, {{vitalismo-medico|la medicina vitalista}}, {{filosofia-perenne|la filosofía perenne}} y {{maria-magdalena-cambio-de-era-xvi|el cambio de era de María Magdalena}}. En España, {{castellanizacion-historia-de-espana|la «castellanización» de la historia}} es tesis de un autor.",
+     "[tesis] La Edad Moderna reordena el saber. {{eter-luminifero|El éter luminífero}} es el medio que los físicos suponen para que la luz sea onda; {{dualismo-materia-pensamiento|la división entre materia y pensamiento}} separa el mundo en sustancia material y sustancia pensante; el empirismo, según Jorge Guerra, nace para frenar la ciencia. Los autores añaden la tria prima, {{vitalismo-medico|la medicina vitalista}}, la filosofía perenne y {{maria-magdalena-cambio-de-era-xvi|el cambio de era de María Magdalena}}. En España, {{castellanizacion-historia-de-espana|la «castellanización» de la historia}} es tesis de un autor.",
      "Y también, entre los nacidos en esos años: {{robespierre|Maximilien Robespierre}}; {{isabel-de-farnesio|Isabel de Farnesio}}; {{leopoldo-i-habsburgo|Leopoldo I de Habsburgo}}; {{samuel-oppenheimer|Samuel Oppenheimer}}; {{abraham-ortelius|Abraham Ortelius}}; {{hernan-cortes|Hernán Cortés}}; {{jacques-necker|Jacques Necker (1732-1804)}}; {{jean-bodin|Jean Bodin}} (jurista y pensador político francés, teórico de la soberanía y del absolutismo).",
      "Y también, entre los nacidos en esos años: {{johannes-kepler|Johannes Kepler}} (astrónomo y matemático alemán); {{john-law|John Law}} (economista y financiero escocés); {{levinus-hulsius|Levinus Hulsius}}; {{mably|Gabriel Bonnot de Mably}} (filósofo francés, autor de De los derechos y deberes del ciudadano); {{marques-de-la-ensenada|El marqués de la Ensenada}} (Ministro ilustrado de Hacienda, Guerra, Marina e Indias; figura clave de la Gran Redada de gitanos); {{mazarino|El cardenal Mazarino (1602-1661)}}; {{nicolaes-van-geelkercken|Nicolaes van Geelkercken}}; {{philippe-duplessis-mornay|Philippe Duplessis-Mornay}} (diplomático y polemista hugonote).",
      "Y también, entre los nacidos en esos años: {{richelieu|Cardenal Richelieu}} (cardenal y estadista francés, ministro principal de Luis XIII de 1624 a 1642); {{samuel-hartlib|Samuel Hartlib}} (Polígrafo y reformador germano-británico); {{simon-marius|Simon Marius}} (astrónomo alemán); {{stepan-razin|Stepán Razin}}; {{thomas-hobbes|Thomas Hobbes}} (filósofo inglés); {{thomas-robert-malthus|Thomas Robert Malthus}}; {{yemelian-pugachov|Yemelián Pugachov}}; {{andrew-jackson|Andrew Jackson}} (Séptimo presidente de Estados Unidos (1829-1837); vetó la renovación del Segundo Banco de los Estados Unidos).",
@@ -2160,7 +2159,6 @@ window.CRONO = {
     "union-iberica-1580",
     "congregacionalismo",
     "edicto-de-nantes-1598",
-    "empirismo",
     "galicanismo",
     "voc-1602",
     "casa-de-estuardo",
@@ -2262,7 +2260,7 @@ window.CRONO = {
      "Más figuras de esos años: {{james-clerk-maxwell|James Clerk Maxwell}} (físico escocés, autor de las ecuaciones del electromagnetismo); {{jefe-seattle|Jefe Seattle (Si'ahl)}} (Jefe de los pueblos duwamish y suquamish); {{joseph-lister|Joseph Lister}} (Cirujano británico, pionero de la antisepsia); {{juan-donoso-cortes|Juan Donoso Cortés}} (Político, diplomático y pensador español del siglo XIX); {{lord-palmerston|Lord Palmerston}} (político británico, secretario de Exteriores y primer ministro); {{victor-manuel-ii|Víctor Manuel II}} (rey de Cerdeña y primer rey de Italia (1861-1878)).",
      "Más figuras de esos años: {{william-wynn-westcott|William Wynn Westcott}} (ocultista inglés, cofundador de la Golden Dawn).",
      "Goethe escribe {{metamorfosis-de-las-plantas-goethe|La metamorfosis de las plantas}} (1790) y {{teoria-del-color-goethe|la teoría del color}} (1810), que se aparta de Newton; Cuvier propone {{catastrofismo|el catastrofismo}}.",
-     "[tesis] Los autores añaden {{precursores-transmutacion-siglo-xix|los precursores del efecto Kervran}}, {{tuberculosis-arsenico|la tuberculosis como intoxicación por arsénico}} (tesis de Román) y {{teoria-de-las-eras-astrologicas|las eras astrológicas}}.",
+     "[tesis] Los autores añaden {{precursores-transmutacion-siglo-xix|los precursores del efecto Kervran}}, {{tuberculosis-arsenico|la tuberculosis como intoxicación por arsénico}} (tesis de Román) y las eras astrológicas.",
      "Y también, entre los nacidos en esos años: {{abraham-lincoln|Abraham Lincoln}}; {{albert-pike|Albert Pike}}; {{franz-brentano|Franz Brentano}}; {{isidor-straus|Isidor Straus}}."
     ],
     "fuentes": [
@@ -2384,7 +2382,6 @@ window.CRONO = {
     "tuberculosis-arsenico",
     "experimento-doble-rendija",
     "legion-de-honor",
-    "casa-imperial-bonaparte",
     "batalla-de-trafalgar-1805",
     "casa-de-reuss",
     "guerra-independencia-espanola",
@@ -2788,7 +2785,6 @@ window.CRONO = {
     "congreso-solvay-1927",
     "generador-hendershot",
     "opus-dei",
-    "hombre-de-pekin",
     "torches-of-freedom-1929",
     "pacto-de-san-sebastian-1930",
     "banco-central-de-turquia-1930",
@@ -2951,7 +2947,7 @@ window.CRONO = {
      "Más figuras de esos años: {{jack-lew|Jack Lew}} (político estadounidense, secretario del Tesoro (2013–2017)); {{jean-baptiste-de-franssu|Jean-Baptiste de Franssu}} (Financiero francés, presidente del consejo del IOR (Banco Vaticano)); {{jerome-powell|Jerome Powell}} (presidente de la Reserva Federal de EE); {{luc-frieden|Luc Frieden}} (Primer ministro de Luxemburgo); {{nassim-haramein|Nassim Haramein}} (Investigador suizo de física alternativa); {{nicholas-goodrick-clarke|Nicholas Goodrick-Clarke}} (historiador británico del esoterismo).",
      "Más figuras de esos años: {{pablo-escobar|Pablo Escobar}} (Narcotraficante colombiano, jefe del cártel de Medellín); {{robert-torricelli|Robert Torricelli}} (Exsenador estadounidense por Nueva Jersey); {{tilman-fertitta|Tilman Fertitta}} (empresario estadounidense, dueño de los Houston Rockets); {{timothy-dolan|Timothy Dolan}} (cardenal estadounidense (n); {{timothy-geithner|Timothy Geithner}} (Secretario del Tesoro de EE); {{uki-goni|Uki Goñi}} (periodista e historiador argentino).",
      "Más figuras de esos años: {{vladimir-putin|Vladímir Putin}} (presidente de Rusia).",
-     "[tesis] La ciencia heterodoxa de posguerra: {{transmutaciones-biologicas-kervran|las transmutaciones biológicas de Kervran}} y {{transmutaciones-geologicas-kervran|las geológicas}}, {{campos-morficos|los campos mórficos}} de Sheldrake, {{simbiogenesis-margulis|la simbiogénesis de Margulis}}, {{ondas-de-torsion|las ondas de torsión}} de Kozyrev, {{efecto-marte-gauquelin|el efecto Marte de Gauquelin}}, {{punto-omega|el punto omega}} de Teilhard, {{hormus-hudson-ziegler|el Hormus}} y {{peptidos-moleculas-de-la-emocion|las moléculas de la emoción}}. También {{eje-medio-duramadre-tensegridad|el eje medio y la tensegridad}}, {{trauma-carga-energetica-neurosis-psicosis|el trauma como carga energética}}, {{corazon-cerebro-glandula-campo-heartmath|el corazón de HeartMath}} y {{programacion-predictiva-cine-11s|la programación predictiva del 11-S}}, esta última teoría de la conspiración.",
+     "[tesis] La ciencia heterodoxa de posguerra: {{transmutaciones-biologicas-kervran|las transmutaciones biológicas de Kervran}} y {{transmutaciones-geologicas-kervran|las geológicas}}, {{campos-morficos|los campos mórficos}} de Sheldrake, {{simbiogenesis-margulis|la simbiogénesis de Margulis}}, {{ondas-de-torsion|las ondas de torsión}} de Kozyrev, {{punto-omega|el punto omega}} de Teilhard, {{hormus-hudson-ziegler|el Hormus}} y {{peptidos-moleculas-de-la-emocion|las moléculas de la emoción}}. También {{eje-medio-duramadre-tensegridad|el eje medio y la tensegridad}}, {{trauma-carga-energetica-neurosis-psicosis|el trauma como carga energética}}, {{corazon-cerebro-glandula-campo-heartmath|el corazón de HeartMath}} y {{programacion-predictiva-cine-11s|la programación predictiva del 11-S}}, esta última teoría de la conspiración.",
      "Y también, entre los nacidos en esos años: {{maximo-sandin|Máximo Sandín}}; {{arturo-sosa|Arturo Sosa}}; {{candace-pert|Candace Pert}}; {{hans-ulrich-niemitz|Hans-Ulrich Niemitz}}; {{pam-reynolds|Pam Reynolds}}; {{benjamin-netanyahu|Benjamin Netanyahu}}; {{lindsey-graham|Lindsey Graham}}."
     ],
     "fuentes": [
@@ -3276,7 +3272,6 @@ window.CRONO = {
     "oms-definicion-pandemia-2013",
     "abdicacion-de-juan-carlos-i-2014",
     "horizonte-2020",
-    "dimensiones-de-lo-real",
     "epidemia-ebola-2014",
     "strick-wilhelm-reich-biologist-2015",
     "transduccion-informacion-agua-montagnier",
@@ -3286,12 +3281,10 @@ window.CRONO = {
     "psincronologia",
     "papas-negro-blanco-gris",
     "accion-cosmica",
-    "congreso-iberico-astrologia-vigo-2016",
     "referendum-cataluna-2017",
     "nudo-de-tiempo-complejo-subconsciente",
     "formacion-de-complejos-subconscientes",
     "estados-ampliados-de-conciencia",
-    "los-planetas-trallero",
     "etapas-criticas-complejos-intrauterina-parto-infancia",
     "vaciar-subconsciente-testigo-voluntad",
     "caso-david-sanchez",
@@ -3302,11 +3295,9 @@ window.CRONO = {
     "evento-201-2019",
     "boda-jean-christophe-napoleon-olimpia-2019",
     "cowan-cancer-potencial-agua",
-    "conjuncion-jupiter-saturno-2020",
     "europa-autosabotaje",
     "monarquias-accionistas-multinacionales",
     "respiramos-electrones-pollack",
-    "cuatro-carceles-mentales",
     "elecciones-generales-2026"
    ]
   }
@@ -21942,10 +21933,6 @@ window.CRONO = {
     {
      "id": "jean-christophe-napoleon",
      "nota": ""
-    },
-    {
-     "id": "casa-imperial-bonaparte",
-     "nota": ""
     }
    ],
    "estado": "aprobado",
@@ -29565,206 +29552,6 @@ window.CRONO = {
     }
    ],
    "naturaleza": "gobiernos",
-   "vista": "politica"
-  },
-  {
-   "id": "casa-imperial-bonaparte",
-   "tipo": "hecho",
-   "titulo": "La Casa Imperial de Bonaparte, según Rubén",
-   "carril": "politica-economia",
-   "naturaleza": "gobiernos",
-   "temas": [],
-   "fecha": {
-    "desde": 1804,
-    "fuente": "oficial"
-   },
-   "fecha_autor": "El autor no da fecha; habla de una casa que «todavía» gobierna.",
-   "resumen": "Familia de origen toscano, con una rama establecida en Córcega en el siglo XVI, de la que salieron los emperadores franceses Napoleón I y Napoleón III. Desde la deposición de este en 1870 no gobierna, y hoy es una casa pretendiente sin poder político.",
-   "segun": [
-    {
-     "autor": "ruben-ndm",
-     "obra": "video-casa-imperial-bonaparte",
-     "ubicacion": "transcripción .txt, sin minutos («La Casa de Bonaparte es una familia imperial…»)",
-     "url": null,
-     "resumen": "La casa imperial seguiría gobernando Francia sin mostrarse; contaría con el respaldo de Roma y de la nobleza italiana.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "video-casa-imperial-bonaparte",
-     "ubicacion": "transcripción .txt, sin minutos («La familia Bonaparte se originó en secreto en Florencia…»)",
-     "url": null,
-     "resumen": "Los Bonaparte nacieron en secreto en Florencia y siguen muy unidos a los Médici y a los Corsini; el autor lo ata a la cercanía de Córcega con la costa toscana.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "video-casa-imperial-bonaparte",
-     "ubicacion": "transcripción .txt, sin minutos («Los Bonapartes son parte del clan Bon…»)",
-     "url": null,
-     "resumen": "Los Bonaparte pertenecerían a un grupo de familias florentinas de apellido «Bon» (Bonciani, Bonsi, Buondelmonti, Buonarroti).",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "video-casa-imperial-bonaparte",
-     "ubicacion": "transcripción .txt, sin minutos («Las familias Bonaparte, Médici y Corsini son las propietarias…»)",
-     "url": null,
-     "resumen": "Esas tres familias poseerían las mafias corsas que actúan desde Francia y Córcega. El vídeo no aporta pruebas.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "video-casa-imperial-bonaparte",
-     "ubicacion": "transcripción .txt, sin minutos («El presidente de Francia es un frente para la casa Bonaparte…»)",
-     "url": null,
-     "resumen": "El presidente francés sería una pantalla de la casa; recuerda que el primer presidente de la república fue Luis Napoleón Bonaparte, después Napoleón III.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "video-casa-imperial-bonaparte",
-     "ubicacion": "transcripción .txt, sin minutos («La Casa de Noailles es una nobleza francesa…»)",
-     "url": null,
-     "resumen": "Una red de casas nobles y banqueras francesas respaldaría a los Bonaparte: Noailles, los banqueros Fould (uno fue ministro de Finanzas de Napoleón III), Maupeou, La Rochefoucauld y una rama de los Dreyfus.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "video-casa-imperial-bonaparte",
-     "ubicacion": "transcripción .txt, sin minutos («Los Bonapartes también se casaron con la familia Gabrielli…»)",
-     "url": null,
-     "resumen": "Los Bonaparte emparentaron con las familias italianas Gabrielli y Colonna.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "video-casa-imperial-bonaparte",
-     "ubicacion": "transcripción .txt, sin minutos («La nobleza italiana y la familia Bonaparte están trabajando…»)",
-     "url": null,
-     "resumen": "La nobleza italiana y los Bonaparte actuarían de común acuerdo como organización criminal para dominar la sociedad. El vídeo no aporta pruebas.",
-     "contradice": []
-    },
-    {
-     "autor": "ruben-ndm",
-     "obra": "video-casa-imperial-bonaparte",
-     "ubicacion": "transcripción .txt, sin minutos («El príncipe Carlos de Napoleón Bonaparte…»)",
-     "url": null,
-     "resumen": "Hoy la casa la forman Charles, Jean-Christophe y Jérôme Napoléon.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Los Buonaparte eran una familia patricia de origen toscano (Florencia, San Miniato y Sarzana); una rama pasó a Córcega en el siglo XVI, cuando la isla era genovesa. Napoleón I, de esa familia, fue emperador de los franceses (1804-1814/15); el último gobernante de la casa fue Napoleón III, depuesto en 1870. Hoy la casa es pretendiente sin poder político, y la jefatura está disputada entre Charles Napoléon y su hijo Jean-Christophe. No consta en las fuentes consultadas que gobierne en la sombra ni que posea mafias.",
-    "fuentes": [
-     {
-      "titulo": "Britannica — Bonaparte family",
-      "url": "https://www.britannica.com/topic/Bonaparte-family",
-      "consultado": "2026-11-18"
-     },
-     {
-      "titulo": "Wikipedia — House of Bonaparte",
-      "url": "https://en.wikipedia.org/wiki/House_of_Bonaparte",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Wikipedia — Jean-Christophe, Prince Napoléon",
-      "url": "https://en.wikipedia.org/wiki/Jean-Christophe,_Prince_Napol%C3%A9on",
-      "consultado": "2026-11-18"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "napoleon-bonaparte",
-     "nota": "Fundador del Primer Imperio."
-    },
-    {
-     "id": "legion-de-honor",
-     "nota": "Orden creada por Napoleón; según el autor, instrumento de la casa."
-    },
-    {
-     "id": "jean-christophe-napoleon",
-     "nota": "Jefe de la casa, según el autor."
-    },
-    {
-     "id": "nobleza-negra",
-     "nota": "El autor la sitúa como aliada."
-    },
-    {
-     "id": "david-de-rothschild",
-     "nota": "Casado con una Aldobrandini."
-    },
-    {
-     "id": "emmanuel-macron",
-     "nota": "El autor lo cita como ejemplo de presidente «frente»."
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "Orígenes italianos",
-     "cuando": "h. 1200 – 1771",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Los Buonaparte fueron patricios de Sarzana, San Miniato y Florencia; no se conoce la relación entre la familia florentina y las otras. El primero conocido en Sarzana es Gianfaldo, hacia 1200. Jacopo Buonaparte, de San Miniato, fue amigo y consejero del papa Clemente VII, un Médici; dos sobrinos suyos se rebelaron contra los Médici en 1527, fueron desterrados y luego rehabilitados.\n\nFrancesco Buonaparte, mercenario a caballo del Banco de San Jorge de Génova, pasó en 1490 a Córcega, que ese banco controlaba, y en 1493 se casó con la hija del representante del banco en Ajaccio. Sus descendientes ocuparon cargos municipales. Carlo, padre de Napoleón, obtuvo patente de nobleza del rey de Francia en 1771."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Algunos autores sostienen que la familia nació en secreto en Florencia, que pertenecía a un grupo de casas florentinas cuyo apellido empieza por «Bon» (Bonciani, Bonsi, Buondelmonti, Buonarroti) y que sigue muy unida a los Médici y a los Corsini, algo que relacionan con la cercanía de Córcega a la costa toscana."
-      }
-     ]
-    },
-    {
-     "titulo": "El Primer Imperio",
-     "cuando": "1799 – 1815",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Napoleón tomó el poder con el golpe del 18 de brumario (1799) y en 1804 convirtió la República en Imperio. Puso a parientes en tronos de España, Nápoles, Holanda y Westfalia, entre otros. Austria, Gran Bretaña, Rusia, Prusia y los realistas fueron sus enemigos; la dinastía cayó tras Waterloo y volvieron los Borbones."
-      }
-     ]
-    },
-    {
-     "titulo": "Segundo Imperio",
-     "cuando": "1848 – 1870",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Luis Napoleón, sobrino de Napoleón I, fue presidente de la República y desde 1852 emperador como Napoleón III, hasta que cayó en la guerra franco-prusiana."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "En la lectura de algunos autores, a los Bonaparte los respalda una red de casas nobles y banqueras: los Noailles, los banqueros Fould (uno fue ministro de Finanzas de Napoleón III), los Maupeou, los La Rochefoucauld y una rama de los Dreyfus. Añaden los matrimonios con las familias italianas Gabrielli y Colonna."
-      }
-     ]
-    },
-    {
-     "titulo": "Casa pretendiente",
-     "cuando": "1879 – hoy",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El hijo de Napoleón III murió en 1879 combatiendo contra los zulúes, y con él la familia perdió buena parte de su fuerza política. La jefatura se disputa desde 1997 entre Charles Napoléon y su hijo Jean-Christophe, nombrado heredero en el testamento de su abuelo. Los otros varones son Jérôme, hermano de Charles, y Louis, hijo de Jean-Christophe, nacido en 2022."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sostiene que la casa sigue gobernando Francia sin mostrarse, con apoyo de Roma y de la nobleza italiana, y que el presidente de la República es su pantalla; recuerdan que el primer presidente francés fue un Bonaparte. La misma lectura atribuye a los Bonaparte, los Médici y los Corsini el control de las mafias corsas, y presenta a la familia y a la nobleza italiana como una organización criminal para dominar la sociedad. No aporta pruebas."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "Constan el origen italiano y el paso a Córcega al servicio de un banco genovés, una pista del siglo XV que no dice nada del presente. Ninguna fuente leída muestra un gobierno oculto ni actividad criminal."
-      }
-     ]
-    }
-   ],
    "vista": "politica"
   },
   {
@@ -39002,59 +38789,6 @@ window.CRONO = {
    "vista": "politica"
   },
   {
-   "id": "congreso-iberico-astrologia-vigo-2016",
-   "tipo": "hecho",
-   "titulo": "33.º Congreso Ibérico de Astrología, Vigo (2016)",
-   "carril": "ciencia-saber",
-   "naturaleza": "organizaciones",
-   "temas": [],
-   "fecha": {
-    "desde": 2016,
-    "aprox": false,
-    "texto": "24-26 de junio de 2016"
-   },
-   "resumen": "Congreso celebrado en Vigo en junio de 2016 con el tema «El saber cosmológico», donde Trallero dio la conferencia «La alquimia de la astrología».",
-   "segun": [
-    {
-     "autor": "sergio-trallero",
-     "obra": "alquimia-de-la-astrologia-congreso-vigo",
-     "ubicacion": "l. 1",
-     "url": null,
-     "resumen": "Según Trallero, el 33.º congreso, con el saber cosmológico como tema, se celebró en tierra de Santiago Apóstol, patrón de los alquimistas según él; da la conferencia sobre astrología y alquimia.",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "alquimia-y-astrologia-ciencias-hermanas",
-     "nota": "Conferencia que Trallero dio allí."
-    }
-   ],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "Qué es: un congreso de astrología celebrado en Vigo en junio de 2016, con el tema «El saber cosmológico». El 33.º Congreso Ibérico de Astrología se celebró en Vigo del 24 al 26 de junio de 2016, en el Museo de Arte Contemporáneo de Vigo (MARCO), con el título «El Saber Cosmológico». En el programa, Sergio Trallero figura el sábado 25 de junio a las 10:00 con la conferencia «La Alquimia en la Carta Natal», que relaciona la astrología con la alquimia como saberes cosmológicos tradicionales. Lo promovió SAGA, la Sociedade Astrolóxica de Galicia. En la transcripción la conferencia aparece como «La alquimia de la astrología», que es el título con el que Trallero la cita en su propio currículo; en el programa figura como «La Alquimia en la Carta Natal». Época y lugar: Vigo (España), junio de 2016.",
-    "fuentes": [
-     {
-      "titulo": "Programa del 33.º Congreso Ibérico de Astrología, Vigo 2016 (astro3z)",
-      "url": "https://astro3z.wordpress.com/programa/",
-      "consultado": "2026-11-22"
-     },
-     {
-      "titulo": "Historia de los Congresos Ibéricos de Astrología (Astralis)",
-      "url": "https://www.astralis.es/novedades/congresosibericos_historia.htm",
-      "consultado": "2026-11-22"
-     },
-     {
-      "titulo": "Congreso Ibérico de Astrología: Información del 33.º congreso",
-      "url": "https://astro3z.wordpress.com/informacion/",
-      "consultado": "2026-11-28"
-     }
-    ]
-   },
-   "vista": "ciencia"
-  },
-  {
    "id": "congreso-nacional-indio-1885",
    "tipo": "hecho",
    "titulo": "Fundación del Congreso Nacional Indio (1885)",
@@ -39395,57 +39129,6 @@ window.CRONO = {
    ],
    "naturaleza": "gobiernos",
    "vista": "politica"
-  },
-  {
-   "id": "conjuncion-jupiter-saturno-2020",
-   "tipo": "hecho",
-   "titulo": "Gran conjunción de Júpiter y Saturno (2020)",
-   "carril": "ciencia-saber",
-   "naturaleza": "saber-ancestral",
-   "temas": [],
-   "fecha": {
-    "desde": 2020,
-    "texto": "21.12.2020"
-   },
-   "resumen": "Conjunción de Júpiter y Saturno el 21 de diciembre de 2020, a 0° de Acuario; Trallero la lee como cierre de 200 años de conjunciones en tierra y apertura de otro ciclo en aire, ligado a la digitalización.",
-   "segun": [
-    {
-     "autor": "sergio-trallero",
-     "obra": "entrevista-sala-amigos-de-magna-ciencia",
-     "ubicacion": "min. 1:02:46–1:03:51",
-     "url": null,
-     "resumen": "Según Trallero, 2020 cerró dos siglos de conjunciones de Júpiter y Saturno en signos de tierra y abrió otra serie en aire; lo asocia al paso de la industrialización a lo digital y a la inteligencia artificial, aunque dice que aún no se ve qué forma tomará.",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "pandemia-covid-19",
-     "nota": "Trallero sitúa en 2020 un cambio de ciclo."
-    },
-    {
-     "id": "transhumanismo-termino-huxley",
-     "nota": "Lo liga a la digitalización y la IA."
-    }
-   ],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "Qué es: la conjunción de Júpiter y Saturno del 21 de diciembre de 2020, el momento en que ambos planetas se ven más cerca en el cielo, que ocurre más o menos cada 20 años. Una gran conjunción es la conjunción de Júpiter y Saturno, cuando ambos planetas se ven más cerca en el cielo; ocurre aproximadamente cada 20 años, cuando Júpiter adelanta a Saturno. La más reciente fue el 21 de diciembre de 2020, con los planetas separados 6 minutos de arco, la menor distancia entre ellos desde 1623. La siguiente será el 31 de octubre de 2040 (en longitud eclíptica).",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Great conjunction (en)",
-      "url": "https://en.wikipedia.org/wiki/Great_conjunction",
-      "consultado": "2026-11-22"
-     },
-     {
-      "titulo": "EarthSky: 2020’s great conjunction of Jupiter and Saturn",
-      "url": "https://earthsky.org/astronomy-essentials/great-jupiter-saturn-conjunction-dec-21-2020/",
-      "consultado": "2026-12-04"
-     }
-    ]
-   },
-   "vista": "ciencia"
   },
   {
    "id": "conquista-britanica-de-egipto-1882",
@@ -47710,130 +47393,6 @@ window.CRONO = {
    "vista": "religion"
   },
   {
-   "id": "detencion-jesus-cohorte-romana",
-   "tipo": "hecho",
-   "titulo": "La «cohorte» del arresto de Jesús (lectura de Nocera)",
-   "carril": "religion",
-   "naturaleza": "tratados-y-escritos",
-   "temas": [],
-   "fecha": {
-    "desde": 30,
-    "aprox": true,
-    "margen": 3,
-    "fuente": "oficial"
-   },
-   "resumen": "En el relato del arresto de Jesús (Juan 18:3) la palabra griega speira se traduce como «cohorte», unidad de unos 600 hombres sobre el papel, aunque el término también se usaba para destacamentos menores; el tamaño real no se sabe.",
-   "segun": [
-    {
-     "autor": "giuseppe-nocera",
-     "obra": "mientras-dormiamos",
-     "ubicacion": "cap. 1, p. 12",
-     "url": null,
-     "resumen": "Nocera afirma, apoyándose en Mauro Biglino, que la palabra griega del relato evangélico (speira) designa una cohorte romana de unos 600 soldados y deduce que Roma vio en Jesús una amenaza política seria, tras la ejecución de Juan y de Jesús. Es una lectura suya.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "En Juan 18:3 la palabra speira se traduce como «cohorte»; su tamaño nominal era de unos 600 hombres, pero el término se usaba también de forma laxa para destacamentos menores. La interpretación política de Nocera no forma parte de la versión académica. Los comentarios consultados leen speira como cohorte romana al mando de un tribuno (quiliarca, Juan 18:12), de unos 400-600 hombres en teoría; algunos autores piensan que aquí designa un destacamento menor, y otros, como Weymouth, que eran guardias del Templo. El tamaño real sigue sin saberse. Delicado: tema religioso.",
-    "fuentes": [
-     {
-      "titulo": "Biblia: Juan 18",
-      "url": "https://www.bibliatodo.com/la-biblia/Juan-18",
-      "consultado": "2026-11-23"
-     },
-     {
-      "titulo": "Comentario IVP: Jesús es arrestado (Juan 18:1-11)",
-      "url": "https://www.biblegateway.com/resources/ivp-nt/Jesus-Is-Arrested",
-      "consultado": "2026-11-25"
-     },
-     {
-      "titulo": "Biblehub: speira (Strong 4686)",
-      "url": "https://biblehub.com/greek/4686.htm",
-      "consultado": "2026-11-25"
-     },
-     {
-      "titulo": "Wikipedia (en): Arrest of Jesus",
-      "url": "https://en.wikipedia.org/wiki/Arrest_of_Jesus",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia (en): John 18",
-      "url": "https://en.wikipedia.org/wiki/John_18",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia (en): Cohort (military unit)",
-      "url": "https://en.wikipedia.org/wiki/Cohort_(military_unit)",
-      "consultado": "2026-12-19"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "concilio-nicea-325",
-     "nota": "Misma tesis de control romano de la religión."
-    }
-   ],
-   "estado": "borrador",
-   "detalle": [
-    {
-     "titulo": "La noche de la detención",
-     "cuando": "c. 30",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Los cuatro evangelios canónicos narran la detención de Jesús después de la última cena, en un huerto al otro lado del torrente Cedrón, identificado con Getsemaní en los sinópticos. En el Evangelio de Juan, Judas llega con la tropa, un capitán y oficiales y servidores de los sumos sacerdotes y fariseos, provistos de antorchas, linternas y armas (Juan 18:2-3). Los sinópticos cuentan que Judas dio a Jesús un beso como señal previamente acordada; Juan no relata ese beso. Cuando lo detienen, Pedro hiere con una espada la oreja de Malco, siervo del sumo sacerdote Caifás; Jesús reprende la violencia.\n\nSolo el Evangelio de Juan menciona que soldados romanos participan en la detención. Según los evangelios, el arresto llevó de inmediato a un juicio ante el Sanedrín, que condenó a muerte a Jesús y lo entregó a Poncio Pilato a la mañana siguiente. El capítulo 18 de Juan sitúa estos hechos antes de la Pascua."
-      }
-     ]
-    },
-    {
-     "titulo": "La palabra griega: speira",
-     "cuando": "Siglo I",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El Evangelio de Juan usa la palabra griega σπεῖρα (speira) para la tropa que detiene a Jesús (Juan 18:3). El término, de origen latino, alude a algo enrollado y, por extensión, a un cuerpo de soldados. Suele traducirse por «cohorte», la décima parte de una legión, con unos 600 hombres según la ficha oficial, o entre 500 y 1000 en las tropas auxiliares. El léxico consultado recoge también usos para unidades menores, como un manípulo, o para grupos de guardianes levitas."
-      }
-     ]
-    },
-    {
-     "titulo": "La cohorte romana: tamaño y mando",
-     "cuando": "Siglo I – III",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En el ejército romano del Alto Imperio, una cohorte legionaria solía tener 480 legionarios: seis centurias de 80 hombres, cada una mandada por un centurión. Diez cohortes formaban una legión de unos 5000 hombres. La primera cohorte era la más prestigiosa y tenía una fuerza doble, unos 800 hombres. Las cohortes auxiliares podían ser nominalmente de 500 (cohors quinquagenaria) o de 1000 hombres (cohors milliaria). Además de las legionarias y auxiliares existían las cohortes pretorianas, las urbanas y las de vigilancia. La palabra latina cohors también se usaba de forma más laxa para una «compañía» grande de personas.\n\nEn Juan 18:12 se menciona al mando de la tropa a un quiliarca o tribuno. La ficha oficial resume que los comentarios consultados leen speira como una cohorte romana al mando de un tribuno, de unos 400–600 hombres en teoría; otros autores piensan que aquí designa un destacamento menor, y otros, como el comentarista Weymouth, que eran guardias del Templo. El tamaño real no se sabe."
-      }
-     ]
-    },
-    {
-     "titulo": "La lectura política",
-     "cuando": "Siglos XX–XXI",
-     "partes": [
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sostiene, apoyándose en una lectura divulgativa anterior, que la palabra griega del relato evangélico designa una cohorte romana de unos 600 soldados. De ahí deduce que Roma vio en Jesús una amenaza política seria, después de la ejecución de Juan y de Jesús. Es una interpretación particular, no la versión académica."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "La versión académica recogida en la ficha no incluye esa interpretación política. Los artículos consultados señalan que solo el Evangelio de Juan menciona soldados romanos en la detención; que el término speira también podía aplicarse a destacamentos menores y a grupos de guardianes del Templo; y que el tamaño real de la tropa no se sabe. El texto de Juan presenta a Judas con la tropa, un capitán y servidores de los sumos sacerdotes y fariseos, y no afirma que la partida se hubiera organizado por una amenaza política de Jesús a Roma."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "El sentido de cohorte es posible y frecuente, pero la palabra admite destacamentos menores, así que la cifra no se deduce del término solo. El tamaño real de la tropa que detuvo a Jesús sigue sin saberse. Ninguna de las fuentes consultadas confirma que Roma viera en Jesús una amenaza política seria ni que enviara 600 soldados por ese motivo."
-      }
-     ]
-    }
-   ],
-   "vista": "religion"
-  },
-  {
    "id": "deuda-naciente-eeuu-1783-1813",
    "tipo": "hecho",
    "titulo": "La deuda de los primeros Estados Unidos (1783–1813)",
@@ -48670,116 +48229,6 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
-   "id": "dieciseis-fuentes-de-poder",
-   "tipo": "hecho",
-   "titulo": "Las 16 fuentes de poder de Giuseppe Nocera",
-   "carril": "politica-economia",
-   "temas": [],
-   "fecha": null,
-   "resumen": "El esquema de las dieciséis fuentes de poder es una clasificación propuesta por un autor sobre los orígenes del poder en la sociedad, y no figura entre las tipologías académicas más citadas. En ciencia política, el poder es la capacidad de dirigir las acciones y la conducta de otros. Suele ejercerse mediante cargos de gobierno con autoridad sobre los Estados, pero no se limita a la fuerza: puede actuar también por medios difusos, como las instituciones. La autoridad designa el poder percibido como legítimo, y los estudiosos distinguen entre poder blando y poder duro. El concepto ha sido muy debatido: Robert Dahl lo entendía como una relación entre personas en la que una puede mandar sobre otra, y Hannah Arendt lo separó de la mera capacidad de usar la violencia. La clasificación más conocida es la de John French y Bertram Raven, que en 1959 distinguieron cinco bases del poder social: coercitiva, de recompensa, legítima, referente y experta; en 1965 Raven añadió una sexta, la informativa. Se usa para analizar cómo se logra cambiar la conducta de otros.",
-   "segun": [
-    {
-     "autor": "giuseppe-nocera",
-     "obra": "casta-parasitaria-con-guerra",
-     "ubicacion": "min. 0:24:07",
-     "url": "https://www.youtube.com/watch?v=KIdt_RtP-q8&t=1447s",
-     "resumen": "Nocera presenta el esquema de su libro de 296 páginas: 16 fuentes de poder (salud, energía, tecnología y aprendizaje) entre las que no está el dinero, más una posible 17.ª, la vida eterna que dice buscar Google.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "El esquema de las dieciséis fuentes de poder es una clasificación propuesta por un autor sobre los orígenes del poder en la sociedad, y no figura entre las tipologías académicas más citadas. En ciencia política, el poder es la capacidad de dirigir las acciones y la conducta de otros. Suele ejercerse mediante cargos de gobierno con autoridad sobre los Estados, pero no se limita a la fuerza: puede actuar también por medios difusos, como las instituciones. La autoridad designa el poder percibido como legítimo, y los estudiosos distinguen entre poder blando y poder duro. El concepto ha sido muy debatido: Robert Dahl lo entendía como una relación entre personas en la que una puede mandar sobre otra, y Hannah Arendt lo separó de la mera capacidad de usar la violencia. La clasificación más conocida es la de John French y Bertram Raven, que en 1959 distinguieron cinco bases del poder social: coercitiva, de recompensa, legítima, referente y experta; en 1965 Raven añadió una sexta, la informativa. Se usa para analizar cómo se logra cambiar la conducta de otros. El esquema de dieciséis fuentes de poder es una clasificación propia de Nocera: no se ha localizado en la bibliografía académica consultada.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Power (political science)",
-      "url": "https://en.wikipedia.org/wiki/Power_(political_science)",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Wikipedia (es): Poder (social y político)",
-      "url": "https://es.wikipedia.org/wiki/Poder_(social_y_pol%C3%ADtico)",
-      "consultado": "2026-11-27"
-     },
-     {
-      "titulo": "Wikipedia (en): French and Raven's bases of power",
-      "url": "https://en.wikipedia.org/wiki/French_and_Raven%27s_bases_of_power",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Wikipedia (en): Calico (company)",
-      "url": "https://en.wikipedia.org/wiki/Calico_(company)",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Entrevista «La casta parasitaria que nadie señala» (Giuseppe Nocera con Jorge Guerra, 12-02-2023), min. 24:07–26:43, transcripción",
-      "url": "https://www.youtube.com/watch?v=KIdt_RtP-q8&t=1447s",
-      "consultado": "2026-12-20"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "esquema-poder-mundial",
-     "nota": "Otro esquema del poder, el de Jorge Guerra."
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "Qué es el poder en la ciencia política",
-     "cuando": "siglo XX",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En ciencia política, el poder es la capacidad de dirigir las acciones y la conducta de otros. Suele ejercerse mediante cargos de gobierno con autoridad sobre sociedades políticas, a menudo llamadas Estados, y no se limita a la amenaza o al uso de la fuerza: también puede ejercerse por medios difusos, como las instituciones. La autoridad se usa a menudo para el poder percibido como legítimo o aprobado socialmente, y los estudiosos distinguen entre poder blando y poder duro.\n\nEl concepto ha sido debatido y muchos pensadores han ofrecido definiciones distintas. El politólogo Robert Dahl ve el poder como una forma de «relaciones entre personas» en la que una parte tiene la capacidad de mandar sobre otra. Hannah Arendt lo definió como instrumento del dominio político y lo separó de la capacidad de un actor de emplear la violencia. Max Weber lo definió como «cualquier probabilidad (sea cual sea la base de esa probabilidad) de imponer la propia voluntad», incluso frente a una oposición abierta. El poder duro emplea medios militares y económicos para influir en otros cuerpos políticos; el blando persuade sin la fuerza."
-      }
-     ]
-    },
-    {
-     "titulo": "Las bases de poder de French y Raven",
-     "cuando": "1959 – 1965",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En un estudio notable sobre el poder, los psicólogos sociales John R. P. French y Bertram Raven dividieron en 1959 el poder en cinco formas distintas: coercitiva, de recompensa, legítima, referente y experta. En 1965 Raven añadió una sexta base, el poder informativo, y desde entonces el modelo ha tenido desarrollos importantes.\n\nFrench y Raven definieron la influencia social como un cambio en la creencia, actitud o conducta de una persona (el blanco de la influencia) que resulta de la acción de otra persona, y el poder social como el potencial de esa influencia: la capacidad del agente para provocar tal cambio con los recursos disponibles. La teoría de las bases del poder se usa mucho para identificar el tipo de poder adecuado para lograr un cambio de conducta o un resultado en la persona influida. Según el modelo, coerción y recompensa pueden tener formas personales e impersonales, el poder experto y el referente pueden ser positivos o negativos, y el poder legítimo puede apoyarse en obligaciones normativas como la reciprocidad, la equidad y la responsabilidad."
-      }
-     ]
-    },
-    {
-     "titulo": "La propuesta de las dieciséis fuentes",
-     "cuando": "siglo XXI",
-     "partes": [
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien presenta un esquema propio de dieciséis fuentes de poder, expuesto en un libro de 296 páginas, en el que el dinero no figura entre ellas. El esquema se ordena en cuatro verticales: salud (alimentos, agua, aire, vivienda, medicamentos y drogas), energía (su generación y distribución), tecnología (transporte, información y comunicación, seguridad y defensa, calidad de vida y textiles) y aprendizaje (universidades, ciencia, artes, educación para la creatividad e innovación y desarrollo emocional). La exposición oral no permite contar las dieciséis fuentes una a una. La misma propuesta añade una posible decimoséptima fuente: la vida eterna, que según ella buscaría Google."
-      }
-     ]
-    },
-    {
-     "titulo": "Google, Calico y la longevidad",
-     "cuando": "2013 – actualidad",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En septiembre de 2013 Google anunció Calico (California Life Company), empresa de biotecnología centrada en la biología del envejecimiento y en conseguir vidas más largas y saludables. Larry Page la presentó en la carta fundacional de 2013 como una compañía dedicada a la «salud, el bienestar y la longevidad». Calico es desde 2015 una subsidiaria de Alphabet. Las fuentes leídas no dicen que su objetivo sea la vida eterna."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "Las tipologías académicas leídas hoy no recogen este esquema: es una propuesta propia que no tiene equivalente en lo consultado. La entrevista sí detalla las cuatro verticales y los sectores que las componen —salud (alimentos, agua, aire, vivienda, medicamentos, drogas), energía, tecnología (transporte, información y comunicación, seguridad y defensa, calidad de vida y textiles) y aprendizaje (universidades, ciencia, artes, educación para la creatividad e innovación y desarrollo emocional)—, aunque la enumeración oral no permite contar dieciséis fuentes una a una. Google anunció Calico en 2013 para investigar el envejecimiento, pero no consta que persiga la vida eterna."
-      }
-     ]
-    }
-   ],
-   "naturaleza": "ideales-sociales",
-   "vista": "politica"
-  },
-  {
    "id": "dieta-de-worms-1521",
    "tipo": "hecho",
    "titulo": "La Dieta de Worms (1521)",
@@ -48846,61 +48295,6 @@ window.CRONO = {
     }
    ],
    "vista": "religion"
-  },
-  {
-   "id": "dimensiones-de-lo-real",
-   "tipo": "hecho",
-   "titulo": "«Dimensiones de lo real», de Sergio Trallero (2014)",
-   "carril": "ciencia-saber",
-   "naturaleza": "filosofia",
-   "temas": [
-    "religion"
-   ],
-   "fecha": {
-    "desde": 2014,
-    "aprox": false,
-    "fuente": "oficial"
-   },
-   "resumen": "Primer ensayo de Trallero; Sala lo recomienda como introducción al esoterismo, la astrología, la alquimia y las ciencias sagradas.",
-   "segun": [
-    {
-     "autor": "sergio-trallero",
-     "obra": "entrevista-sala-amigos-de-magna-ciencia",
-     "ubicacion": "min. 4:31 y 1:19:08–1:19:45",
-     "url": null,
-     "resumen": "Según Artur Sala (en la entrevista), Dimensiones de lo real es el primer ensayo de Trallero, publicado hacia 2014, y una introducción al esoterismo, la astrología, la alquimia y las ciencias sagradas hacia la metafísica.",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "los-planetas-trallero",
-     "nota": "Su segundo ensayo."
-    },
-    {
-     "id": "astrologia-sacra",
-     "nota": "Concepto que Trallero desarrolla."
-    }
-   ],
-   "estado": "aprobado",
-   "fecha_autor": "2014 (según Sala, de memoria)",
-   "oficial": {
-    "resumen": "Qué es: un ensayo de Sergio Trallero de 2014 sobre esoterismo, astrología y alquimia. Ensayo de Sergio Trallero publicado en 2014 por Liber Factory (ISBN 978-84-9949-557-6), según el catálogo de Open Library.",
-    "fuentes": [
-     {
-      "titulo": "Open Library: obras de Sergio Trallero",
-      "url": "https://openlibrary.org/search?q=sergio+trallero",
-      "consultado": "2026-11-22"
-     },
-     {
-      "titulo": "Madrid Astrológico: Sergio Trallero",
-      "url": "https://www.madridastrologico.net/sergio-trallero",
-      "consultado": "2026-12-08"
-     }
-    ]
-   },
-   "vista": "ciencia"
   },
   {
    "id": "dimision-de-adolfo-suarez-1981",
@@ -73354,119 +72748,6 @@ window.CRONO = {
    "vista": "politica"
   },
   {
-   "id": "hombre-de-pekin",
-   "tipo": "hecho",
-   "titulo": "El hombre de Pekín, «engaño» según Guerra",
-   "carril": "ciencia-saber",
-   "naturaleza": "ciencia",
-   "temas": [],
-   "fecha": {
-    "desde": 1929,
-    "fuente": "oficial"
-   },
-   "fecha_autor": "No da fecha",
-   "resumen": "El hombre de Pekín (Homo erectus pekinensis) es una subespecie de Homo erectus hallada en Zhoukoudian, cerca de Pekín; Guerra lo llama engaño de Chardin.",
-   "segun": [
-    {
-     "autor": "jorge-guerra",
-     "obra": "huxley-orwell-wells-fabianismo",
-     "ubicacion": "línea 3",
-     "url": "https://www.youtube.com/watch?v=L0CdIxr-FZU",
-     "resumen": "Afirma que el hombre de Pekín fue un engaño de Chardin y que Julian Huxley lo homenajeó en 1957.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: subespecie de Homo erectus propia de China, de entre 780.000 y 230.000 años (Pleistoceno medio). Sus restos aparecieron en una cueva de Zhoukoudian, al suroeste de Pekín, entre 1921 y 1937, y en su día se consideró el primer «eslabón perdido». Los restos se perdieron en 1941, durante la guerra sino-japonesa, y hoy se conservan réplicas, fotografías y descripciones. El hombre de Pekín (Homo erectus pekinensis) es un hallazgo auténtico de Zhoukoudian: el primer cráneo se halló en 1929 y Teilhard de Chardin participó en las excavaciones. Los fósiles originales se perdieron en 1941-45; se conservan moldes. Época y lugar: Zhoukoudian (China), en la República de China (1912-1949).",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Peking Man",
-      "url": "https://en.wikipedia.org/wiki/Peking_Man",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Britannica: Peking man",
-      "url": "https://www.britannica.com/topic/Peking-man",
-      "consultado": "2026-11-14"
-     },
-     {
-      "titulo": "Wikipedia (es): Homo erectus pekinensis",
-      "url": "https://es.wikipedia.org/wiki/Hombre_de_Pek%C3%ADn",
-      "consultado": "2026-11-24"
-     },
-     {
-      "titulo": "Wikipedia (en): Pierre Teilhard de Chardin",
-      "url": "https://en.wikipedia.org/wiki/Pierre_Teilhard_de_Chardin",
-      "consultado": "2026-12-20"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "teilhard-de-chardin",
-     "nota": "Participó en el estudio."
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "Los primeros hallazgos",
-     "cuando": "1918 – 1927",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En 1918 el geólogo sueco Johan Gunnar Andersson conoció el yacimiento de Zhoukoudian, a unos 50 km de Pekín. El paleontólogo austriaco Otto Zdansky halló allí un diente humano en 1921. En 1926 Andersson interesó en el lugar al anatomista canadiense Davidson Black, del Peking Union Medical College (financiado por la Fundación Rockefeller), al geólogo chino Weng Wenhao y a Teilhard de Chardin. En 1927 Black nombró con un solo diente nuevo el Sinanthropus pekinensis; Teilhard llegó a dudar de que fuera humano."
-      }
-     ]
-    },
-    {
-     "titulo": "Las grandes excavaciones",
-     "cuando": "1928 – 1937",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Teilhard se incorporó como asesor y geólogo; las excavaciones fueron un trabajo de equipo chino y occidental. En 1929 Black logró que la Fundación Rockefeller financiara un laboratorio propio, y el 2 de diciembre de ese año el chino Pei Wenzhong descubrió una bóveda craneal casi completa. Hasta 1936 aparecieron otras cuatro, y en total salieron restos de al menos 40 individuos y más de 100 000 piezas de herramientas de piedra. Hoy se clasifica como Homo erectus, de hace entre unos 800 000 y 230 000 años, aunque la cronología es imprecisa."
-      }
-     ]
-    },
-    {
-     "titulo": "La pérdida de los fósiles",
-     "cuando": "1937 – 1941",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "La guerra con Japón frenó las excavaciones. Franz Weidenreich, sucesor de Black, hizo moldes y dibujos detallados. En 1941 se acordó enviar los originales a Estados Unidos en dos cajas, escoltadas por los marines; salieron del colegio el 4 de diciembre, el barco que debía recogerlos fue atacado y no se sabe qué fue de ellos. Cuatro dientes de las primeras campañas siguen en Upsala. Las excavaciones se reanudaron desde 1949."
-      }
-     ]
-    },
-    {
-     "titulo": "Teilhard y la acusación de engaño",
-     "cuando": "1953 – 1957",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "La sospecha de fraude que sí ha rodeado a Teilhard es la de otro fósil: el hombre de Piltdown, en Inglaterra, destapado como falso en 1953. Había ayudado allí unos días en 1913; Stephen Jay Gould lo acusó de complicidad y otros especialistas lo rechazaron. Julian Huxley elogió su pensamiento en el prólogo de «El fenómeno humano», de 1955."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sostiene que el hombre de Pekín fue un engaño urdido por Teilhard y que Julian Huxley le rindió homenaje en 1957."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "Ninguna fuente leída apoya que el hombre de Pekín sea falso: hay restos de muchos individuos, hallados por varios equipos y en campañas posteriores a 1949. Tampoco aparece el homenaje de 1957. Se ignora el paradero de los originales y se discute si aquellos homínidos dominaban el fuego o vivían en la cueva."
-      }
-     ]
-    }
-   ],
-   "vista": "ciencia"
-  },
-  {
    "id": "home-rule-irlandes-1886",
    "tipo": "hecho",
    "titulo": "El primer proyecto de autonomía para Irlanda (1886)",
@@ -84034,10 +83315,6 @@ window.CRONO = {
      "nota": "Su fundador."
     },
     {
-     "id": "casa-imperial-bonaparte",
-     "nota": ""
-    },
-    {
      "id": "louis-pasteur",
      "nota": "El autor lo cita como caballero."
     }
@@ -87089,61 +86366,6 @@ window.CRONO = {
    ],
    "naturaleza": "banca",
    "vista": "economia"
-  },
-  {
-   "id": "los-planetas-trallero",
-   "tipo": "hecho",
-   "titulo": "«Los planetas», de Sergio Trallero (2017-2018)",
-   "carril": "ciencia-saber",
-   "naturaleza": "filosofia",
-   "temas": [
-    "religion"
-   ],
-   "fecha": {
-    "desde": 2017,
-    "aprox": false,
-    "fuente": "oficial"
-   },
-   "fecha_autor": "2017 o 2018",
-   "resumen": "Segundo ensayo de Trallero, de astrología aplicada y psicológica; Sala lo recomienda tras leer Dimensiones de lo real.",
-   "segun": [
-    {
-     "autor": "sergio-trallero",
-     "obra": "entrevista-sala-amigos-de-magna-ciencia",
-     "ubicacion": "min. 4:31 y 1:19:08–1:19:45",
-     "url": null,
-     "resumen": "Según Artur Sala (en la entrevista), Los planetas es el segundo ensayo de Trallero, publicado hacia 2017 o 2018, y trata de astrología psicológica aplicada.",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "dimensiones-de-lo-real",
-     "nota": "Su primer ensayo."
-    },
-    {
-     "id": "astrologia-sacra",
-     "nota": "Marco del autor."
-    }
-   ],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "Qué es: un ensayo de Sergio Trallero de 2017 sobre astrología aplicada y psicológica. Ensayo de Sergio Trallero publicado en 2017 por CreateSpace Independent Publishing Platform (ISBN 978-1-5452-2635-3), según el catálogo de Open Library.",
-    "fuentes": [
-     {
-      "titulo": "Open Library: obras de Sergio Trallero",
-      "url": "https://openlibrary.org/search?q=sergio+trallero",
-      "consultado": "2026-11-22"
-     },
-     {
-      "titulo": "Amazon: Los Planetas, funciones de la conciencia humana",
-      "url": "https://www.amazon.com/Los-Planetas-Funciones-Conciencia-Spanish/dp/1545226350",
-      "consultado": "2026-12-08"
-     }
-    ]
-   },
-   "vista": "ciencia"
   },
   {
    "id": "lunes-negro-1987",
@@ -96063,10 +95285,6 @@ window.CRONO = {
     {
      "id": "mafia-siciliana",
      "nota": "Según Rubén, la dirigen estas familias."
-    },
-    {
-     "id": "casa-imperial-bonaparte",
-     "nota": ""
     }
    ],
    "estado": "aprobado",
@@ -119784,10 +119002,6 @@ window.CRONO = {
     {
      "id": "isaac-newton",
      "nota": ""
-    },
-    {
-     "id": "empirismo",
-     "nota": ""
     }
    ],
    "estado": "aprobado",
@@ -142529,10 +141743,6 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "empirismo",
-     "nota": ""
-    },
-    {
      "id": "escuela-de-salamanca",
      "nota": ""
     },
@@ -154049,10 +153259,6 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "casa-imperial-bonaparte",
-     "nota": "Rama americana de la familia."
-    },
-    {
      "id": "napoleon-bonaparte",
      "nota": "Sobrino nieto."
     }
@@ -155947,10 +155153,6 @@ window.CRONO = {
     },
     {
      "id": "mayer-amschel-rothschild",
-     "nota": ""
-    },
-    {
-     "id": "casa-imperial-bonaparte",
      "nota": ""
     },
     {
@@ -160147,10 +159349,6 @@ window.CRONO = {
    },
    "citas": [],
    "conexiones": [
-    {
-     "id": "casa-imperial-bonaparte",
-     "nota": "El autor lo presenta como ejemplo de presidente «frente»."
-    },
     {
      "id": "david-de-rothschild",
      "nota": "Trabajó en su banco."
@@ -164552,10 +163750,6 @@ window.CRONO = {
      "nota": ""
     },
     {
-     "id": "empirismo",
-     "nota": ""
-    },
-    {
      "id": "venetian-party",
      "nota": ""
     }
@@ -167017,10 +166211,6 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "empirismo",
-     "nota": ""
-    },
-    {
      "id": "isaac-newton",
      "nota": ""
     },
@@ -169290,12 +168480,7 @@ window.CRONO = {
      }
     ]
    },
-   "conexiones": [
-    {
-     "id": "hermetismo",
-     "nota": "Tradición relacionada."
-    }
-   ],
+   "conexiones": [],
    "citas": [],
    "estado": "aprobado",
    "detalle": [
@@ -170859,12 +170044,7 @@ window.CRONO = {
     ]
    },
    "citas": [],
-   "conexiones": [
-    {
-     "id": "empirismo",
-     "nota": ""
-    }
-   ],
+   "conexiones": [],
    "estado": "aprobado",
    "detalle": [
     {
@@ -180276,10 +179456,6 @@ window.CRONO = {
    "citas": [],
    "conexiones": [
     {
-     "id": "casa-imperial-bonaparte",
-     "nota": ""
-    },
-    {
      "id": "boda-jean-christophe-napoleon-olimpia-2019",
      "nota": ""
     },
@@ -182413,10 +181589,6 @@ window.CRONO = {
    },
    "citas": [],
    "conexiones": [
-    {
-     "id": "empirismo",
-     "nota": ""
-    },
     {
      "id": "escuela-de-salamanca",
      "nota": ""
@@ -197095,10 +196267,6 @@ window.CRONO = {
      "nota": ""
     },
     {
-     "id": "casa-imperial-bonaparte",
-     "nota": ""
-    },
-    {
      "id": "legion-de-honor",
      "nota": "La creó en 1802."
     },
@@ -197815,12 +196983,7 @@ window.CRONO = {
     ]
    },
    "citas": [],
-   "conexiones": [
-    {
-     "id": "empirismo",
-     "nota": "Visión opuesta, según el autor."
-    }
-   ],
+   "conexiones": [],
    "estado": "aprobado",
    "detalle": [
     {
@@ -200081,10 +199244,6 @@ window.CRONO = {
     {
      "id": "gasparo-contarini",
      "nota": "Su predecesor en la línea de los Giovani."
-    },
-    {
-     "id": "empirismo",
-     "nota": ""
     },
     {
      "id": "historia-concilio-trento",
@@ -205059,10 +204218,6 @@ window.CRONO = {
     }
    ],
    "conexiones": [
-    {
-     "id": "empirismo",
-     "nota": "Artur Sala lo menciona en «El empirismo según Jorge Guerra»."
-    },
     {
      "id": "epistemologia-steiner-pensamiento-activo",
      "nota": "Citado por el autor como blanco indirecto de Steiner."
@@ -212281,10 +211436,6 @@ window.CRONO = {
     {
      "id": "galileo-galilei",
      "nota": ""
-    },
-    {
-     "id": "empirismo",
-     "nota": ""
     }
    ],
    "estado": "aprobado",
@@ -217784,10 +216935,6 @@ window.CRONO = {
     {
      "id": "culto-asclepio-incubacion",
      "nota": ""
-    },
-    {
-     "id": "alquimia-y-astrologia-ciencias-hermanas",
-     "nota": "Relación con la astrología."
     }
    ],
    "estado": "borrador",
@@ -217923,66 +217070,6 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
-   "id": "alquimia-y-astrologia-ciencias-hermanas",
-   "tipo": "saber",
-   "titulo": "Alquimia y astrología, ciencias hermanas (según Trallero)",
-   "carril": "ciencia-saber",
-   "naturaleza": "saber-ancestral",
-   "temas": [
-    "religion"
-   ],
-   "fecha": null,
-   "resumen": "La tesis de Sergio Trallero de que astrología y alquimia forman una sola ciencia sagrada hermética. La alquimia es una antigua práctica protocientífica y disciplina filosófica que combinaba química, metalurgia, medicina, astrología y misticismo; se practicó en Mesopotamia, Egipto, Persia, India, China, Grecia, Roma y el mundo islámico, y en Europa hasta el siglo XVIII.",
-   "segun": [
-    {
-     "autor": "sergio-trallero",
-     "obra": "alquimia-de-la-astrologia-congreso-vigo",
-     "ubicacion": "l. 1, 7, 67–77, 93",
-     "url": null,
-     "resumen": "Según Trallero, astrología y alquimia son un solo saber cosmológico (misterios menores de Eleusis y Egipto): sin alquimia la astrología es «una cabeza sin cuerpo». Propone el término «astrología sacra», menos predictiva, y ve el objetivo en solarizar la conciencia, con el Sol como logos en el corazón; el astrólogo auténtico sería un hermetista que transmuta Saturno por dentro.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: la tesis de Sergio Trallero de que astrología y alquimia forman una sola ciencia sagrada hermética. La alquimia es una antigua práctica protocientífica y disciplina filosófica que combinaba química, metalurgia, medicina, astrología y misticismo; se practicó en Mesopotamia, Egipto, Persia, India, China, Grecia, Roma y el mundo islámico, y en Europa hasta el siglo XVIII. La alquimia occidental estuvo muy ligada al hermetismo, y dio origen a la química moderna.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Alquimia",
-      "url": "https://es.wikipedia.org/wiki/Alquimia",
-      "consultado": "2026-11-22"
-     }
-    ]
-   },
-   "citas": [
-    {
-     "resumen": "El sabio domina a sus astros.",
-     "atribuida_a": "Adagio medieval (cita Trallero)",
-     "verificacion": "sin-comprobar",
-     "fuente": "Sapiens dominabitur astris; Trallero, Vigo 2016"
-    }
-   ],
-   "conexiones": [
-    {
-     "id": "astrologia-sacra",
-     "nota": "Mismo concepto, desarrollado aquí."
-    },
-    {
-     "id": "hermetismo",
-     "nota": "Marco en el que lo sitúa."
-    },
-    {
-     "id": "piedra-filosofal",
-     "nota": "Meta de la obra."
-    },
-    {
-     "id": "congreso-iberico-astrologia-vigo-2016",
-     "nota": "Dónde lo expuso."
-    }
-   ],
-   "estado": "aprobado",
-   "vista": "ciencia"
-  },
-  {
    "id": "apologia-de-socrates",
    "tipo": "saber",
    "titulo": "La Apología de Sócrates de Platón (siglo IV a. C.)",
@@ -218104,71 +217191,6 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
-   "vista": "ciencia"
-  },
-  {
-   "id": "astrologia-sacra",
-   "tipo": "saber",
-   "titulo": "Astrología sacra (según Trallero)",
-   "carril": "ciencia-saber",
-   "naturaleza": "saber-ancestral",
-   "temas": [
-    "religion"
-   ],
-   "fecha": null,
-   "resumen": "Término de Trallero para una astrología entendida como ciencia cosmológica sagrada, unida a alquimia, numerología y cábala, y distinta de la predictiva y de la psicológica.",
-   "segun": [
-    {
-     "autor": "sergio-trallero",
-     "obra": "entrevista-sala-amigos-de-magna-ciencia",
-     "ubicacion": "min. 17:16–21:22, 1:19:08–1:21:28",
-     "url": null,
-     "resumen": "Según Trallero, la astrología es una ciencia cosmológica (estudia el devenir cíclico) que va de lo sutil a lo denso; prefiere llamarla «sacra» y no «tradicional» porque la liga a alquimia, numerología y cábala. Distingue metafísica y cosmología, y misterios menores (solares, horizontales) y mayores (axiales, verticales).",
-     "contradice": []
-    },
-    {
-     "autor": "sergio-trallero",
-     "obra": "alquimia-de-la-astrologia-congreso-vigo",
-     "ubicacion": "l. 7",
-     "url": null,
-     "resumen": "Según Trallero, la astrología tradicional no estaba desligada de la alquimia; prefiere llamarla «sacra» para rescatar su núcleo esotérico, más ligado a la magia y la iniciación que a predecir. Cree que parte del determinismo planetario viene del estoicismo.",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "filosofia-perenne",
-     "nota": "Marco del que parte."
-    },
-    {
-     "id": "zodiaco-sideral-y-tropical",
-     "nota": "Su lectura de las dos astrologías."
-    },
-    {
-     "id": "dimensiones-de-lo-real",
-     "nota": "Libro donde la introduce."
-    },
-    {
-     "id": "los-planetas-trallero",
-     "nota": "Libro de astrología aplicada."
-    },
-    {
-     "id": "efecto-marte-gauquelin",
-     "nota": "Intento estadístico que Trallero critica."
-    }
-   ],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "Qué es: el término de Sergio Trallero para una astrología entendida como ciencia cosmológica sagrada, unida a alquimia, numerología y cábala. La astrología, en su acepción más amplia, es un conjunto de tradiciones y creencias que sostienen que es posible reconocer o construir un significado de los eventos celestes y de las constelaciones, basándose en la interpretación de su correlación con los sucesos terrenales. Este paralelismo se utiliza como método de adivinación y de inferencia del carácter de las personas.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Astrología",
-      "url": "https://es.wikipedia.org/wiki/Astrolog%C3%ADa",
-      "consultado": "2026-11-22"
-     }
-    ]
-   },
    "vista": "ciencia"
   },
   {
@@ -219671,183 +218693,6 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
-   "id": "ciclo-de-las-edades-kali-yuga",
-   "tipo": "saber",
-   "titulo": "Ciclo de las edades y Kali Yuga (según Trallero)",
-   "carril": "ciencia-saber",
-   "naturaleza": "filosofia",
-   "temas": [
-    "religion"
-   ],
-   "fecha": null,
-   "resumen": "El ciclo de las edades es la idea de que la historia de la humanidad desciende por etapas desde un estado de plenitud hacia otro de degradación. En el hinduismo, cada gran era se divide en cuatro yugas, ordenados del más perfecto al más degradado: Satya o Krita, de 1.728.000 años; Treta, de 1.296.000; Dvapara, de 864.000; y Kali, de 432.000, la última y peor, asociada al conflicto y al pecado. Las fuentes puránicas sitúan el comienzo del Kali Yuga en 3102 antes de Cristo, con la muerte de Krishna. En Grecia, Hesíodo contó en «Trabajos y días» una sucesión de cinco razas, desde la de oro, que vive como los dioses, hasta la de hierro, y Platón ofreció en el «Político» una versión con dos edades. En el siglo XX la idea tuvo eco en la teosofía, la antroposofía y en autores tradicionalistas como Guénon y Evola; el maestro indio Sri Yukteswar sostuvo, en cambio, que la humanidad ya no estaba en el Kali Yuga. Es un marco religioso y simbólico, no una cronología histórica comprobada.",
-   "segun": [
-    {
-     "autor": "sergio-trallero",
-     "obra": "entrevista-sala-amigos-de-magna-ciencia",
-     "ubicacion": "min. 11:09–12:50, 1:04:06–1:09:29",
-     "url": null,
-     "resumen": "Según Trallero, en la edad de oro había un estado de conciencia no dual y las tradiciones nacen en la edad de plata como vías de regreso; estamos en el Kali Yuga y los cambios de ciclo son un descenso colectivo, mientras que la liberación es individual. La ciencia moderna sería una «alquimia al revés» nacida de ese descenso.",
-     "contradice": []
-    },
-    {
-     "autor": "sergio-trallero",
-     "obra": "alquimia-de-la-astrologia-congreso-vigo",
-     "ubicacion": "l. 11, 13 y 17",
-     "url": null,
-     "resumen": "Según Trallero, el andrógino de la edad de oro simboliza el estado de no dualidad que busca la alquimia, y Saturno-Cronos es el regente de esa edad.",
-     "contradice": []
-    },
-    {
-     "autor": "artur-sala",
-     "obra": "magna-ciencia-presentacion",
-     "ubicacion": "min. 35:13",
-     "url": "https://www.youtube.com/watch?v=pFFTjUbH2Iw&t=2113s",
-     "resumen": "Dice que el tiempo tradicional es cualitativo y sagrado: una edad de oro (Hiperbórea, según algunos), una de plata (quizá la Atlántida, cosa discutible), la de bronce o de los héroes, cuyo paso a la actual narraría el Mahabharata, y la era oscura de hoy.",
-     "contradice": [],
-     "coincide": []
-    }
-   ],
-   "oficial": {
-    "resumen": "El ciclo de las edades es la idea de que la historia de la humanidad desciende por etapas desde un estado de plenitud hacia otro de degradación. En el hinduismo, cada gran era se divide en cuatro yugas, ordenados del más perfecto al más degradado: Satya o Krita, de 1.728.000 años; Treta, de 1.296.000; Dvapara, de 864.000; y Kali, de 432.000, la última y peor, asociada al conflicto y al pecado. Las fuentes puránicas sitúan el comienzo del Kali Yuga en 3102 antes de Cristo, con la muerte de Krishna. En Grecia, Hesíodo contó en «Trabajos y días» una sucesión de cinco razas, desde la de oro, que vive como los dioses, hasta la de hierro, y Platón ofreció en el «Político» una versión con dos edades. En el siglo XX la idea tuvo eco en la teosofía, la antroposofía y en autores tradicionalistas como Guénon y Evola; el maestro indio Sri Yukteswar sostuvo, en cambio, que la humanidad ya no estaba en el Kali Yuga. Es un marco religioso y simbólico, no una cronología histórica comprobada.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Yuga",
-      "url": "https://es.wikipedia.org/wiki/Yuga",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia: Edades del hombre",
-      "url": "https://es.wikipedia.org/wiki/Edades_del_hombre",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia (en): Kali Yuga",
-      "url": "https://en.wikipedia.org/wiki/Kali_Yuga",
-      "consultado": "2026-12-19"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "filosofia-perenne",
-     "nota": "Marco doctrinal de Trallero."
-    },
-    {
-     "id": "transhumanismo-termino-huxley",
-     "nota": "Lo ve como destino final de la ciencia moderna."
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "Los cuatro yugas del hinduismo",
-     "cuando": "3102 a. C. – 428 899 d. C. (cronología tradicional)",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En el marco del hinduismo, un yuga —«era» en sánscrito— es cada una de las cuatro etapas en que se divide un mahā yuga o «gran era». La tradición las ordena de la más perfecta a la más degradada: Satya-yuga o Krita-yuga (era de la verdad o de lo cumplido), de 1.728.000 años; Treta-yuga, de 1.296.000; Dvāpara-yuga, de 864.000; y Kali-yuga —la era del demonio Kali—, de 432.000 años. Las cuatro suman 4,32 millones de años humanos."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "El descenso de Satya-yuga a Kali-yuga se asocia a un deterioro progresivo del dharma, el deber religioso, que se manifiesta en una menor duración de la vida humana y en una caída de la calidad moral. La tradición hinduista describe un ciclo continuo: cada Satya-yuga se degrada hasta convertirse en Kali-yuga; luego vendría una etapa de renacimiento que las escrituras no describen y comenzaría otro Satya-yuga, seguido de otra fase descendente. Setenta y un mahā yugas forman un manu antara, el intervalo de un Manu, y al término de cada uno sobreviene un periodo de disolución tras el cual el ciclo recomienza.\n\nCada era tiene su método de liberación: la meditación (dhyāna) en Satya-yuga, el sacrificio (yajña) en Treta-yuga, la adoración (archana) en Dvāpara-yuga y la caridad (dāna) en Kali-yuga. En Satya-yuga, llamada Edad de Oro, todas las personas podían experimentar la espiritualidad por intuición directa. El final de Dvāpara-yuga se relaciona con la muerte de Krishna y los sucesos del Mahābhārata, y la guerra del Rāmāyaṇa se sitúa en Treta-yuga."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "El Kali-yuga es la cuarta y última era del ciclo, la más breve y la peor; se le describe como una edad de conflicto y pecado. Kali significa «el lado del dado marcado con un uno», y no debe confundirse con la diosa Kālī. Según las fuentes puránicas, empezó con la muerte de Krishna en la medianoche del 17 al 18 de febrero de 3102 a. C. (calendario juliano), dura 432.000 años —1.200 años divinos— y terminaría en el año 428.899 d. C.; la fuente inglesa calcula que en 2026 le quedaban unos 426.873 años. Hacia el final, cuando los vicios lleguen a su extremo, una catástrofe restablecerá el dharma con la llegada de Kalki y abrirá el siguiente Satya-yuga. La moral se representa como un toro: tiene cuatro patas en Satya-yuga y pierde una en cada edad, hasta quedarse solo con la verdad en Kali-yuga."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "La datación del inicio se atribuye también a un cálculo astronómico: el matemático y astrónomo Aryabhata, nacido en 476 d. C., terminó su Aryabhatiya en 499 y escribió que habían pasado 3.600 años del Kali-yuga; de ahí se deduce el año 3102 a. C. La fuente inglesa cita como una de las inscripciones más antiguas que nombran a los yugas la donación Pikira de Pallava Simhavarman, de mediados del siglo V d. C. Otras tradiciones dentro del hinduismo suavizan la era: un diálogo del Brahma Vaivarta Purana dice que los primeros 10.000 años de Kali-yuga sus males se ven reducidos por la presencia de yoguis; el vaishnavismo de Gaudiya sitúa ese periodo desde el nacimiento de Chaitanya Mahaprabhu, en 1486."
-      }
-     ]
-    },
-    {
-     "titulo": "Las edades de Hesíodo: oro, plata, bronce, héroes y hierro",
-     "cuando": "1710 a. C. – 1103 a. C. (datación de san Jerónimo)",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El primer testimonio del mito griego de las razas está en «Trabajos y días» de Hesíodo (vv. 106-202). El poeta cuenta cómo los dioses y los seres humanos tuvieron el mismo origen. Al principio los dioses crearon una estirpe de oro: vivió en tiempos del reinado de Crono, como los dioses, sin fatigas, preocupaciones ni miserias; era siempre joven y fuerte, disfrutaba de fiestas, no conocía el mal y la tierra fértil la proveía de frutos sin esfuerzo. No conocía la muerte, sino que se sumía en un sueño. Una vez sepultada, Zeus la convirtió en démones protectores de los mortales y proveedores de riqueza, vigilantes de las sentencias y las malas acciones."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "La segunda raza, de plata, era peor en belleza e inteligencia. Los niños pasaban cien años junto a su madre y luego vivían poco tiempo, sufriendo por su ignorancia; ejercían la violencia y no querían rendir culto a los dioses con sacrificios, por lo que Zeus los exterminó, aunque les concedió el rango inferior de mortales bienaventurados. La tercera raza, de bronce, nacida de los fresnos, era temible y fuerte, no comía pan y solo se interesaba por la guerra y la soberbia; todo en ella era de bronce y murió sin dejar nombre."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Después Zeus creó una raza justa y virtuosa, la de los héroes o semidioses, que pereció en gran parte en las guerras de Troya y Tebas; a unos pocos los llevó a las Islas de los Bienaventurados, donde no conocen dolores. La quinta raza es la de hierro, la de los contemporáneos de Hesíodo, que se lamenta de haber nacido en ella: no se verá libre de fatigas ni miserias, aunque conocerá algunas alegrías mezcladas con males. Cuando los hombres nazcan ya con canas, dice el poema, los padres y los hijos no se parecerán, el anfitrión no apreciará al huésped, los amigos y los hermanos dejarán de quererse; el hijo insultará al padre viejo, los malhechores recibirán beneficios y los justos no tendrán reconocimiento. La justicia se confundirá con la fuerza, y Aidos y Némesis abandonarán la tierra para vivir en el Olimpo: al ser humano solo le quedarán sus amarguras."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "San Jerónimo intentó fijar estas edades en el calendario juliano: la de oro hacia 1710-1674 a. C.; la de plata, 1674-1628 a. C.; la de bronce, 1628-1472 a. C.; la heroica griega, 1460-1103 a. C.; y la de hierro desde 1103 a. C. hasta su presente. El poeta romano Ovidio, en el libro I de «Las metamorfosis», contó solo cuatro edades y omitió la de los héroes: en la de oro reinaban la justicia y la paz y los hombres no conocían la navegación; en la de plata Júpiter les dio las estaciones y aprendieron la agricultura y la arquitectura; en la de bronce vivían para la guerra sin ser impiadosos; y en la de hierro marcaron fronteras entre naciones, desarrollaron la navegación y la minería, y con la guerra, la codicia y la crueldad desaparecieron la verdad, la modestia y la lealtad."
-      }
-     ]
-    },
-    {
-     "titulo": "Otras versiones griegas y la estructura del mito",
-     "cuando": "siglo IV a. C. – siglo I d. C.; interpretación de 1973",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Platón, en su diálogo «Político», ofrece una versión distinta con dos edades. En la edad de Cronos el universo era guiado directamente por la divinidad: los hombres no envejecían, sino que rejuvenecían hasta desaparecer, nacían de la tierra y no había guerras ni discordias; la tierra daba frutos espontáneos. En la edad de Zeus el universo quedó librado a sí mismo: los hombres envejecen, tienen hambre y necesidades, los animales se vuelven salvajes y los dioses les enseñan las artes para sobrevivir. Platón no se atreve a afirmar que los hombres de la edad de Cronos fueran más felices: tenían tiempo para filosofar, pero también podían entregarse a la comida y la bebida en exceso."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "El helenista Jean-Pierre Vernant sostiene que Hesíodo da una lección a su hermano Perses y a los reyes: «escucha a la Justicia, no dejes crecer la desmesura». Las razas se suceden como los metales, del más preciado al menos preciado, pero la inserción de la edad de los héroes entre las de bronce y hierro interrumpe la decadencia continua y supone una irregularidad que la crítica debe explicar. Para Vernant, cada raza posee su propia clase de tiempo y la sucesión reproduce el orden jerárquico del universo; las edades forman un ciclo completo que, una vez acabado, recomienza. En otra lectura estructural, inspirada en Georges Dumézil, las razas se emparejan por funciones: la real (oro y plata), la guerrera (bronce y héroes) y la campesina, desdoblada en el presente y el futuro de la edad de hierro."
-      }
-     ]
-    },
-    {
-     "titulo": "Lecturas modernas: de Sri Yukteswar a la teosofía",
-     "cuando": "siglo XX – siglo XXI",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El escritor indio hinduista Sri Yukteswar Giri propuso a principios del siglo XX una interpretación diferente del ciclo de yugas. En su libro «La ciencia sagrada» sostuvo, con cálculos matemáticos, que la humanidad no está en Kali-yuga: si esta era debiera tener menos longevidad y menos conocimiento, la realidad de su tiempo lo contradecía. Según su cómputo, Kali-yuga comprende 1.000 años más 200; Dvāpara, 2.000 más 400; Treta, 3.000 más 600; y Satya, 4.000 más 800, con dos fases de transición en cada una. En una imagen de reloj, el punto espiritual más bajo estaría hacia el año 1000 d. C., en el centro de Kali-yuga (la Edad Media), y el más alto en el centro de Satya-yuga. Del punto más bajo al más alto pasarían unos 12.500 años, y unos 25.000 la vuelta completa; él consideraba que la humanidad estaba ya ascendiendo en Dvāpara-yuga o Edad de Bronce."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "La fuente inglesa señala que el Kali-yuga es una idea importante tanto en la teosofía como en la antroposofía, y cita entre quienes la cultivaron a Helena Blavatsky, W. Q. Judge, Rudolf Steiner, Savitri Devi y los tradicionalistas René Guénon y Julius Evola. Rudolf Steiner creía que el Kali-yuga había terminado en 1900. El concepto también ha servido a lecturas del presente: la fuente describe la era como un tiempo de conflicto, oscuridad, vicio y miseria, y recuerda que el kali del nombre significa «el lado del dado marcado con un uno», no la diosa Kālī."
-      }
-     ]
-    },
-    {
-     "titulo": "La historia como descenso: la lectura esotérica de las edades",
-     "cuando": "siglos XX – XXI (interpretaciones)",
-     "partes": [
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien lee la historia desde el ciclo de las edades como un descenso colectivo. En la edad de oro habría existido un estado de conciencia no dual; las tradiciones habrían nacido en la edad de plata como vías de regreso, y la humanidad estaría hoy en el Kali Yuga. Los cambios de ciclo serían un descenso colectivo, mientras que la liberación es individual. Desde esta lectura, la ciencia moderna sería una «alquimia al revés» nacida de ese mismo descenso."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "En esa interpretación, el andrógino de la edad de oro simboliza el estado de no dualidad que busca la alquimia, y Saturno-Cronos es el regente de esa edad."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Algunos autores describen el tiempo tradicional como cualitativo y sagrado, y ordenan las eras así: una edad de oro (Hiperbórea, según algunos); una de plata (quizá la Atlántida, cosa que consideran discutible); la edad de bronce o de los héroes, cuyo paso a la actual narraría el Mahābhārata; y la era oscura de hoy."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "No hay acuerdo sobre cuándo empieza el Kali-yuga ni sobre si la humanidad está en él. La tradición puránica lo hace comenzar en 3102 a. C.; Sri Yukteswar sostenía que ya se había salido de esa era y que la humanidad ascendía en Dvāpara-yuga; Rudolf Steiner, desde la antroposofía, lo daba por terminado en 1900. Son cronologías religiosas o esotéricas que ninguna fuente leída contrasta con la investigación histórica."
-      },
-      {
-       "nivel": "hipotesis",
-       "texto": "Queda abierto también si el esquema griego de las edades y el de los yugas hindúes tienen un origen común: las fuentes describen parecidos, pero no documentan un contacto que lo demuestre. Tampoco se ha comprobado la lectura esotérica de la ciencia moderna como «alquimia al revés», ni el papel que esa lectura atribuye a Hiperbórea o a la Atlántida. La fecha del inicio del Kali-yuga se apoya en tradiciones y cálculos antiguos —la muerte de Krishna, el cómputo atribuido a Aryabhata—, no en una datación independiente."
-      }
-     ]
-    }
-   ],
-   "vista": "ciencia"
-  },
-  {
    "id": "ciclo-krebs-dudas",
    "tipo": "saber",
    "titulo": "Dudas del autor sobre el ciclo de Krebs",
@@ -221041,84 +219886,6 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
-   "id": "cuatro-carceles-mentales",
-   "tipo": "saber",
-   "titulo": "Las «cuatro cárceles mentales»: el paradigma de Jorge Guerra",
-   "color": "gris",
-   "carril": "ciencia-saber",
-   "naturaleza": "teoria-alternativa",
-   "temas": [],
-   "fecha": {
-    "desde": 2026,
-    "aprox": true,
-    "texto": "2026 (tesis del vídeo)"
-   },
-   "resumen": "Una tesis de Jorge Guerra según la cual Brentano, Freud, Tavistock y Bernays construyeron paso a paso un «diván» donde se nos analiza. No hay una doctrina de las «cuatro cárceles mentales» en Freud.",
-   "segun": [
-    {
-     "autor": "jorge-guerra",
-     "obra": "paradigma-freud-tavistock-bernays",
-     "ubicacion": "0:09–12:33 (transcripción)",
-     "url": null,
-     "resumen": "Sostiene que Brentano plantó la semilla, Freud la hizo germinar, Tavistock la convirtió en manipulación de masas y Bernays en propaganda y relaciones públicas; los cuatro construyen el «diván» donde se nos analiza. Cierra llamando a derribar los esquemas mentales inyectados.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: una tesis de Jorge Guerra según la cual Brentano, Freud, Tavistock y Bernays construyeron paso a paso un «diván» donde se nos analiza. No hay una doctrina de las «cuatro cárceles mentales» en Freud. La cadena Brentano → Freud → Tavistock → Bernays es una tesis de Jorge Guerra: Brentano fue profesor de Freud; Bernays, su doble sobrino, trabajó en la Committee on Public Information y escribió Propaganda (1928); Tavistock se fundó en 1947; MKUltra fue un programa de la CIA (1953-1973), no de Tavistock. La ingeniería del consentimiento y la propaganda están documentadas; la cadena como plan único, no.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Tavistock Institute",
-      "url": "https://en.wikipedia.org/wiki/Tavistock_Institute",
-      "consultado": "2026-11-20"
-     },
-     {
-      "titulo": "Wikipedia: Edward Bernays",
-      "url": "https://en.wikipedia.org/wiki/Edward_Bernays",
-      "consultado": "2026-11-20"
-     },
-     {
-      "titulo": "Wikipedia: Franz Brentano",
-      "url": "https://en.wikipedia.org/wiki/Franz_Brentano",
-      "consultado": "2026-11-20"
-     },
-     {
-      "titulo": "Wikipedia: MKUltra",
-      "url": "https://en.wikipedia.org/wiki/MKUltra",
-      "consultado": "2026-11-20"
-     }
-    ]
-   },
-   "citas": [
-    {
-     "resumen": "«Mientras no derribemos nuestros esquemas mentales... seguiremos siendo sus productos».",
-     "atribuida_a": "Jorge Guerra",
-     "verificacion": "dudosa",
-     "fuente": "Transcripción del vídeo, 12:18–12:33; sin URL. Contrastador (28-11-2026): revisada y no localizada en fuente abierta; queda como atribución dudosa (REGLAS §2.4)."
-    }
-   ],
-   "conexiones": [
-    {
-     "id": "sigmund-freud",
-     "nota": "Persona central de la tesis."
-    },
-    {
-     "id": "edward-bernays",
-     "nota": "Tercera estación: propaganda y relaciones públicas."
-    },
-    {
-     "id": "franz-brentano",
-     "nota": "Primera estación: la semilla."
-    },
-    {
-     "id": "instituto-tavistock",
-     "nota": "Segunda estación: la manipulación de masas."
-    }
-   ],
-   "estado": "aprobado",
-   "vista": "ciencia"
-  },
-  {
    "id": "cuatro-elementos-tres-principios",
    "tipo": "saber",
    "titulo": "Los cuatro elementos y los tres principios",
@@ -222275,56 +221042,6 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
-   "id": "efecto-marte-gauquelin",
-   "tipo": "saber",
-   "titulo": "El efecto Marte de Gauquelin (según Trallero)",
-   "carril": "ciencia-saber",
-   "naturaleza": "teoria-alternativa",
-   "temas": [],
-   "fecha": {
-    "desde": 1955,
-    "aprox": false,
-    "texto": "1955 (L'influence des astres)",
-    "fuente": "oficial"
-   },
-   "fecha_autor": "años 70",
-   "resumen": "Correlación estadística entre campeones deportivos y la posición de Marte al nacer, propuesta por Michel Gauquelin; Trallero cree que el intento estadístico parte de un método equivocado, de abajo arriba.",
-   "segun": [
-    {
-     "autor": "sergio-trallero",
-     "obra": "entrevista-sala-amigos-de-magna-ciencia",
-     "ubicacion": "min. 40:25–42:08",
-     "url": null,
-     "resumen": "Según Trallero, el intento estadístico de los años 70 con atletas de élite y ascendentes parte del método equivocado, de abajo arriba. El nombre («heno» en la transcripción) es dudoso; la identificación con Gauquelin la hace Nexus a partir del contexto y debe confirmarse en el vídeo.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: la supuesta correlación entre los campeones deportivos y la posición de Marte al nacer, propuesta por Michel Gauquelin. El efecto Marte es una supuesta correlación estadística entre la excelencia deportiva y la posición del planeta Marte respecto al horizonte en el momento y lugar de nacimiento. Lo propuso el psicólogo francés Michel Gauquelin en L'influence des astres (1955): según él, un número estadísticamente significativo de campeones nació poco después de que Marte saliera o culminara. Su trabajo lo aceptó el psicólogo Hans Eysenck entre otros, pero los intentos posteriores de validarlo y replicarlo dieron resultados desiguales, sobre todo por desacuerdos sobre la selección y el análisis de los datos; trabajos posteriores lo explican por sesgo de selección. El Comité Para belga lo replicó en 1967, pero retuvo ocho años los resultados y alegó «errores demográficos». El efecto sigue siendo controvertido.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Mars effect (en)",
-      "url": "https://en.wikipedia.org/wiki/Mars_effect",
-      "consultado": "2026-11-22"
-     },
-     {
-      "titulo": "J. W. Nienhuys, The Mars Effect in Retrospect (Skepsis; Skeptical Inquirer 1997)",
-      "url": "https://skepsis.nl/mars-effect/",
-      "consultado": "2026-12-04"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "astrologia-sacra",
-     "nota": "Trallero distingue esta astrología científica, estadística, de la suya."
-    }
-   ],
-   "estado": "aprobado",
-   "vista": "ciencia"
-  },
-  {
    "id": "efecto-warburg",
    "tipo": "saber",
    "titulo": "El efecto Warburg",
@@ -223013,224 +221730,6 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
-   "id": "empirismo",
-   "tipo": "saber",
-   "titulo": "El empirismo según Jorge Guerra",
-   "carril": "ciencia-saber",
-   "naturaleza": "filosofia",
-   "temas": [
-    "politica-economia",
-    "religion"
-   ],
-   "fecha": {
-    "desde": 1600,
-    "hasta": 1620,
-    "aprox": true,
-    "texto": "c. 1600",
-    "fuente": "autor"
-   },
-   "resumen": "La tesis de que el método científico moderno nació para frenar la ciencia.",
-   "segun": [
-    {
-     "autor": "jorge-guerra",
-     "obra": "documental-paolo-sarpi",
-     "ubicacion": "min. 34:58",
-     "url": "https://www.youtube.com/watch?v=UDWUUrEbiYc&t=2098s",
-     "resumen": "Sarpi diseñó una triple estrategia: crear una ciencia materialista radical, el empirismo; atribuirse los descubrimientos ajenos; y difundirla por sus redes hasta imponerla. Solo valdría lo que perciben los sentidos; lo demás sería estadística o agencias ocultas, lo que deja sitio a «poderes mágicos».",
-     "contradice": []
-    },
-    {
-     "autor": "jorge-guerra",
-     "obra": "documental-paolo-sarpi",
-     "ubicacion": "min. 39:45",
-     "url": "https://www.youtube.com/watch?v=UDWUUrEbiYc&t=2385s",
-     "resumen": "Redujo el universo a cuerpos con extensión y movimiento; la mente solo tendría sensaciones, la razón no existiría y el creador sería poderoso pero no razonable.",
-     "contradice": []
-    },
-    {
-     "autor": "jorge-guerra",
-     "obra": "documental-paolo-sarpi",
-     "ubicacion": "min. 42:10",
-     "url": "https://www.youtube.com/watch?v=UDWUUrEbiYc&t=2530s",
-     "resumen": "El sabio de Sarpi vive en el presente, sin verdades, solo opiniones; el autor le atribuye la frase «sed degenerados: seguid la opinión que lleva el título de placer o utilidad».",
-     "contradice": []
-    },
-    {
-     "autor": "jorge-guerra",
-     "obra": "documental-paolo-sarpi",
-     "ubicacion": "min. 45:03",
-     "url": "https://www.youtube.com/watch?v=UDWUUrEbiYc&t=2703s",
-     "resumen": "La idea era conservar el nombre de ciencia eliminando el descubrimiento, para destruirla desde dentro.",
-     "contradice": []
-    },
-    {
-     "autor": "jorge-guerra",
-     "obra": "documental-paolo-sarpi",
-     "ubicacion": "min. 33:06",
-     "url": "https://www.youtube.com/watch?v=UDWUUrEbiYc&t=1986s",
-     "resumen": "Era un materialismo aristotélico apto para la usura; por eso se considera a Sarpi fundador del capitalismo moderno.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: la corriente filosófica que funda el conocimiento en la experiencia, con Bacon, Locke, Berkeley y Hume; la ficha recoge la tesis de que el método científico moderno nació para frenar la ciencia. El empirismo es la corriente filosófica que funda el conocimiento en la experiencia; sus grandes representantes son Bacon, Locke, Berkeley y Hume. El método científico moderno combina observación, hipótesis, matemáticas y experimento (Galileo, Kepler, Newton) y ha producido descubrimientos verificables. Sarpi tuvo ideas empiristas en sus Pensieri, pero los historiadores de la filosofía no lo consideran fundador del empirismo ni del capitalismo. El planteamiento del documental coincide en parte con escritos del movimiento de Lyndon LaRouche (por ejemplo, de Webster Tarpley). Las dos frases que el documental atribuye a Sarpi no se han localizado en sus Pensieri.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Empirismo",
-      "url": "https://es.wikipedia.org/wiki/Empirismo",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia: Método científico",
-      "url": "https://es.wikipedia.org/wiki/Método_científico",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Schiller Institute (movimiento de LaRouche): Sarpi, Galileo y Hobbes como origen del empirismo",
-      "url": "https://r.schillerinstitute.org/fid_91-96/961_lyn-hobbes.html",
-      "consultado": "2026-11-13"
-     },
-     {
-      "titulo": "Encyclopedia.com: Paolo Sarpi (los Pensieri, publicados completos en 1996)",
-      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/paolo-sarpi",
-      "consultado": "2026-11-13"
-     },
-     {
-      "titulo": "Wikipedia (es): Paolo Sarpi",
-      "url": "https://es.wikipedia.org/wiki/Paolo_Sarpi",
-      "consultado": "2026-12-19"
-     }
-    ]
-   },
-   "citas": [
-    {
-     "resumen": "«Sed degenerados: no sigáis la opinión que lleva el título de verdad, sino la que lleva el título de placer o utilidad»",
-     "atribuida_a": "Paolo Sarpi",
-     "verificacion": "dudosa",
-     "fuente": "Según el documental. No localizada en los Pensieri de Sarpi; el planteamiento procede de textos del movimiento de LaRouche (búsqueda del 13-11-2026)."
-    },
-    {
-     "resumen": "«Distinguimos entre nuestros sentidos y nuestra razón solo para deslindarnos de la responsabilidad de nuestros actos»",
-     "atribuida_a": "Paolo Sarpi",
-     "verificacion": "dudosa",
-     "fuente": "Según el documental. No localizada en los Pensieri de Sarpi (búsqueda del 13-11-2026)."
-    }
-   ],
-   "conexiones": [
-    {
-     "id": "paolo-sarpi",
-     "nota": ""
-    },
-    {
-     "id": "francis-bacon",
-     "nota": ""
-    },
-    {
-     "id": "royal-society",
-     "nota": ""
-    },
-    {
-     "id": "nicolas-de-cusa",
-     "nota": "Visión opuesta."
-    },
-    {
-     "id": "guillermo-de-ockham",
-     "nota": ""
-    },
-    {
-     "id": "galileo-galilei",
-     "nota": ""
-    },
-    {
-     "id": "rene-descartes",
-     "nota": ""
-    },
-    {
-     "id": "john-locke",
-     "nota": ""
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "La experiencia antes del empirismo moderno",
-     "cuando": "Antigüedad clásica – siglo XIV",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El término «empirismo» viene del griego empeiría, traducido al latín como experientia, de donde sale «experiencia». En la Antigüedad clásica, lo empírico era el saber que médicos, arquitectos, artistas y artesanos obtenían por su experiencia y orientaban a lo útil y técnico; el conocimiento teórico, en cambio, se entendía como contemplación de la verdad. Aristóteles expresó el valor de la experiencia como fuente de conocimiento, aunque la subordinaba a lo teórico: la acumulación de experiencia hace a los hombres «expertos» y, unida a la reflexión, los convierte en artesanos.\n\nEn la Edad Media, la recuperación de Aristóteles y la disputa sobre los universales abrieron paso al nominalismo. Roger Bacon, Duns Scoto y, sobre todo, Guillermo de Ockham revalorizaron el conocimiento de lo individual desde la orden franciscana y la Universidad de Oxford. De Ockham procede la «navaja» o principio de parsimonia: no multiplicar las entidades sin necesidad. En París, Nicolás Oresme estudió el movimiento mediante tablas y relaciones de cantidades, y Jean Buridan avanzó la teoría del ímpetu, antecedente del principio de inercia."
-      }
-     ]
-    },
-    {
-     "titulo": "El método científico moderno",
-     "cuando": "siglos XVI – XVII",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El método científico es una metodología para obtener nuevos conocimientos que consiste en la observación sistemática, la medición, la experimentación y la formulación, análisis y modificación de hipótesis. Entre sus características están la falsabilidad y la reproducibilidad de los resultados, corroborada por la revisión por pares; no existe un único modelo y cada ciencia puede requerir el suyo. En las ciencias empíricas no hay verificación definitiva: toda teoría queda abierta a ser refutada.\n\nEn la Edad Moderna, la filosofía aristotélica entró en crisis con el heliocentrismo y los nuevos métodos de investigación, entre ellos el «resolutivo-compositivo» de Galileo y los modelos de Francis Bacon y Descartes. La ciencia moderna se apoyó en la medida y la cuantificación de hechos observables. Newton pretendía deducir sus leyes de los fenómenos observados por Kepler y afirmaba no hacer suposiciones, aunque tuvo que introducir su teoría de las perturbaciones y no llegó a explicar la gravedad.\n\nLa versión oficial de la ficha resume que el método científico moderno combina observación, hipótesis, matemáticas y experimento, con Galileo, Kepler y Newton, y que ha producido descubrimientos verificables."
-      }
-     ]
-    },
-    {
-     "titulo": "Paolo Sarpi, teólogo y defensor de la observación",
-     "cuando": "1552 – 1623",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Pietro Sarpi, fray Paolo Sarpi, nació en Venecia el 14 de agosto de 1552 y murió en la misma ciudad el 15 de enero de 1623. Religioso de la Orden de los Siervos de María, fue teólogo, historiador, astrónomo, matemático, físico, anatomista, escritor y polemista. Entró en la orden en 1566, estudió en Mantua, Milán y Roma, y en 1585 alcanzó el cargo de procurador general de su orden.\n\nDesde 1606 defendió a Venecia frente al papa Paulo V en el conflicto del interdicto; el Senado veneciano lo nombró teólogo consultor y después miembro del Consejo de los Diez, y sufrió el interdicto y la excomunión. En la Universidad de Padua encontró a Galileo Galilei, con quien trabó amistad. La noche del 5 de octubre de 1607 fue atacado por asesinos al servicio de la curia y dado por muerto; se recuperó a costa del gobierno. El artículo lo describe como gran defensor de la ciencia experimental y cerrado opositor de los privilegios del clero. Sus Pensieri naturali, metafisici e matematici se publicaron en 1951."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "La versión oficial de la ficha afirma que Sarpi tuvo ideas empiristas en sus Pensieri, pero que los historiadores de la filosofía no lo consideran fundador del empirismo ni del capitalismo."
-      }
-     ]
-    },
-    {
-     "titulo": "El empirismo inglés",
-     "cuando": "siglos XVII – XVIII",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El empirismo, con ese nombre, surge en la Edad Moderna como fruto maduro de una tendencia filosófica desarrollada sobre todo en el Reino Unido desde la Baja Edad Media. Se le suele oponer el racionalismo continental (Descartes, Spinoza, Malebranche, Leibniz, Wolff), y la discusión se concentra en la admisión o no de ideas innatas. Sus representantes modernos más influyentes son Francis Bacon, John Locke, George Berkeley y David Hume.\n\nLocke respondió al racionalismo con su Ensayo sobre el entendimiento humano (1689): para él todo conocimiento es a posteriori y la mente es una tabula rasa en la que escribe la experiencia; distingue ideas simples, recibidas pasivamente, e ideas complejas, formadas por combinación, comparación o abstracción. Berkeley (1685-1753) llevó el empirismo a un idealismo con su esse est percipi: ser es ser percibido, y Dios garantiza la percepción cuando ningún humano percibe. Hume redujo el conocimiento a impresiones e ideas y sostuvo que la relación de causa no se deriva de ninguna impresión, sino de la costumbre de asociar impresiones sucesivas.\n\nLa versión oficial de la ficha define el empirismo como la corriente filosófica que funda el conocimiento en la experiencia, con Bacon, Locke, Berkeley y Hume como grandes representantes."
-      }
-     ]
-    },
-    {
-     "titulo": "La tesis: una ciencia creada para destruir la ciencia",
-     "cuando": "c. 1600",
-     "partes": [
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sostiene que Sarpi diseñó una triple estrategia: crear una ciencia materialista radical —el empirismo—, atribuirse los descubrimientos ajenos y difundirla por sus redes hasta imponerla. El objetivo no habría sido fundar la ciencia moderna, sino conservar su nombre eliminando el descubrimiento y destruirla desde dentro."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Según esa lectura, ese empirismo reduce el universo a cuerpos con extensión y movimiento; la mente solo tendría sensaciones, la razón no existiría y el creador sería poderoso pero no razonable. Solo valdría lo que perciben los sentidos; lo demás sería estadística o agencias ocultas, con lo que quedaría sitio para «poderes mágicos».\n\nEl sabio de Sarpi viviría en el presente, sin verdades y solo con opiniones. Se le atribuye una máxima que invita a ser degenerados y a seguir la opinión que lleva el título de placer o utilidad, no la que se presenta como verdad. También se le atribuye la idea de que distinguir entre los sentidos y la razón sirve para eludir la responsabilidad de los propios actos."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay además quien encaja a Sarpi en una tradición de materialismo aristotélico apto para la usura, y por eso lo presenta como fundador del capitalismo moderno."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "La versión oficial de la ficha señala que el planteamiento del documental coincide en parte con escritos del movimiento de Lyndon LaRouche, por ejemplo de Webster Tarpley."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "Las dos frases que el documental atribuye a Sarpi no se han localizado en sus Pensieri. Nada de lo leído prueba que Sarpi creara el empirismo, que se atribuyera descubrimientos ajenos ni que dirigiera una red para imponerlo: la versión oficial recoge sus ideas empiristas, pero no lo cuenta entre los fundadores del empirismo ni del capitalismo. La intención oculta y la autoría de las frases quedan sin prueba documental."
-      }
-     ]
-    }
-   ],
-   "vista": "ciencia"
-  },
-  {
    "id": "enfermedad-ambiente-no-genes",
    "tipo": "saber",
    "titulo": "La enfermedad como consecuencia del ambiente, no de genes malos (tesis de Sandín)",
@@ -223581,10 +222080,6 @@ window.CRONO = {
     {
      "id": "rene-descartes",
      "nota": "Citado como uno de los «pervertidores»."
-    },
-    {
-     "id": "empirismo",
-     "nota": "Corriente que el autor ve criticada por Steiner."
     },
     {
      "id": "positivismo",
@@ -224265,8 +222760,14 @@ window.CRONO = {
    "carril": "politica-economia",
    "naturaleza": "ideales-sociales",
    "temas": [],
-   "fecha": null,
-   "resumen": "Tesis que entiende el Estado como un aparato artificial de concentración del poder, distinto del gobierno y de la nación. En la versión comúnmente aceptada, el Estado es una organización política de instituciones burocráticas estables que ejerce el monopolio de la fuerza sobre una población y un territorio.",
+   "fecha": {
+    "desde": 1401,
+    "hasta": 1600,
+    "aprox": true,
+    "texto": "siglos XV-XVI (Estado moderno)",
+    "fuente": "oficial"
+   },
+   "resumen": "El Estado es, en la versión comúnmente aceptada, una organización política formada por instituciones burocráticas estables que ejerce el monopolio de la fuerza sobre una población y un territorio. Max Weber lo definió en 1919 como una asociación de dominación que ha logrado monopolizar la violencia legítima dentro de un territorio. No debe confundirse con el país, la nación ni el gobierno, aunque en el habla corriente Estado y gobierno se usan a menudo como sinónimos: puede haber naciones sin Estado y Estados que agrupan varias naciones. El Estado moderno surgió entre los siglos XV y XVI, cuando los reyes aprovecharon la crisis del feudalismo, con antecedentes en Francia e Inglaterra en los siglos XIII y XIV, y alcanzó su madurez con las revoluciones liberales de los siglos XVIII y XIX. Sobre los primeros Estados no hay acuerdo: unos los sitúan hace unos 5500 años, junto a las ciudades y la escritura, y otros, como Hermann Heller, niegan que lo hubiera en la Antigüedad. Existe además una tesis que lo entiende como un aparato artificial que concentra el poder y nunca es neutral; es una interpretación política, no el consenso.",
    "segun": [
     {
      "autor": "dalmacio-negro",
@@ -224279,11 +222780,16 @@ window.CRONO = {
     }
    ],
    "oficial": {
-    "resumen": "Tesis que entiende el Estado como un aparato artificial de concentración del poder, distinto del gobierno y de la nación. En la versión comúnmente aceptada, el Estado es una organización política de instituciones burocráticas estables que ejerce el monopolio de la fuerza sobre una población y un territorio.",
+    "resumen": "El Estado es, en la versión comúnmente aceptada, una organización política formada por instituciones burocráticas estables que ejerce el monopolio de la fuerza sobre una población y un territorio. Max Weber lo definió en 1919 como una asociación de dominación que ha logrado monopolizar la violencia legítima dentro de un territorio. No debe confundirse con el país, la nación ni el gobierno, aunque en el habla corriente Estado y gobierno se usan a menudo como sinónimos: puede haber naciones sin Estado y Estados que agrupan varias naciones. El Estado moderno surgió entre los siglos XV y XVI, cuando los reyes aprovecharon la crisis del feudalismo, con antecedentes en Francia e Inglaterra en los siglos XIII y XIV, y alcanzó su madurez con las revoluciones liberales de los siglos XVIII y XIX. Sobre los primeros Estados no hay acuerdo: unos los sitúan hace unos 5500 años, junto a las ciudades y la escritura, y otros, como Hermann Heller, niegan que lo hubiera en la Antigüedad. Existe además una tesis que lo entiende como un aparato artificial que concentra el poder y nunca es neutral; es una interpretación política, no el consenso.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Estado",
       "url": "https://es.wikipedia.org/wiki/Estado",
+      "consultado": "2026-12-21"
+     },
+     {
+      "titulo": "Wikipedia (es): Estado moderno",
+      "url": "https://es.wikipedia.org/wiki/Estado_moderno",
       "consultado": "2026-12-21"
      }
     ]
@@ -224304,6 +222810,72 @@ window.CRONO = {
     }
    ],
    "estado": "aprobado",
+   "detalle": [
+    {
+     "titulo": "Los primeros Estados y la discusión sobre la palabra",
+     "cuando": "Antigüedad",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "Una parte de la historiografía sitúa los primeros Estados hace unos 5500 años, junto con el crecimiento de las ciudades y la invención de la escritura. Hermann Heller, en cambio, sostiene que no hay Estado en la Edad Antigua y que solo surge con las monarquías absolutas del siglo XV."
+      },
+      {
+       "nivel": "hecho",
+       "texto": "El uso político de la palabra «Estado» se atribuye a Maquiavelo en El príncipe."
+      }
+     ]
+    },
+    {
+     "titulo": "El Estado moderno y la soberanía",
+     "cuando": "siglos XIII – XIX",
+     "partes": [
+      {
+       "nivel": "hecho",
+       "texto": "El Estado moderno surgió entre los siglos XV y XVI, al aprovechar los reyes la crisis del feudalismo, con antecedentes medievales en Francia e Inglaterra. Jean Bodin trató el absolutismo en Los seis libros de la República. La madurez llega en los siglos XVIII y XIX, con las revoluciones liberales."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Según Dalmacio Negro, el Estado de Maquiavelo todavía no era soberano; la soberanía, posterior, es la clave del Estado porque le permite crear el derecho."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Según Negro, el Estado imita al papado, que llegó a reunir los tres poderes, y hoy ha asumido la autoridad que tuvo la Iglesia. En Hobbes, el Estado de paz busca acabar con la política."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué es para Negro: aparato, poder y nación",
+     "cuando": "coloquio sobre La ley de hierro de la oligarquía",
+     "partes": [
+      {
+       "nivel": "tesis",
+       "texto": "El Estado es un aparato técnico sin moral propia, pero concentra todo el poder político; los Estados actuales tienden a ser totalitarios e intentan cambiar la naturaleza humana con su legislación. En abstracto el aparato puede ser neutro, pero en la historia no hay Estado neutral."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Es un producto histórico y artificial que está destruyendo la nación, a la que considera la forma política propia de Europa."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "El derecho nace de la costumbre y la tradición, y la legislación estatal lo ha sustituido. Con ella el Estado masifica."
+      },
+      {
+       "nivel": "tesis",
+       "texto": "Es una máquina revolucionaria, porque el poder tiende a crecer; aquí Negro se apoya en Bertrand de Jouvenel."
+      }
+     ]
+    },
+    {
+     "titulo": "Qué sigue abierto",
+     "cuando": "",
+     "partes": [
+      {
+       "nivel": "hipotesis",
+       "texto": "No hay una definición única de Estado ni acuerdo sobre su origen. Que sea totalitario por tendencia o que destruya la nación son juicios políticos del autor, que no se han contrastado aquí."
+      }
+     ]
+    }
+   ],
    "vista": "politica"
   },
   {
@@ -225649,144 +224221,6 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
-   "id": "filosofia-perenne",
-   "tipo": "saber",
-   "titulo": "Filosofía perenne",
-   "carril": "ciencia-saber",
-   "naturaleza": "filosofia",
-   "temas": [
-    "religion"
-   ],
-   "fecha": {
-    "desde": 1540,
-    "aprox": false,
-    "texto": "1540 (De perenni philosophia, de Steuco)",
-    "fuente": "oficial"
-   },
-   "resumen": "La corriente que sostiene que las tradiciones espirituales del mundo comparten un núcleo universal. La filosofía perenne (philosophia perennis) es una corriente que sostiene que la recurrencia de temas comunes en las religiones del mundo revela verdades universales sobre la realidad, la humanidad, la ética y la conciencia.",
-   "segun": [
-    {
-     "autor": "sergio-trallero",
-     "obra": "entrevista-sala-amigos-de-magna-ciencia",
-     "ubicacion": "min. 8:12–10:43, 11:09–12:50",
-     "url": null,
-     "resumen": "Según Trallero, es la esfera universal y atemporal presente en el núcleo de toda tradición espiritual, con capas exotéricas encima. Atribuye a Leibniz uno de los primeros usos del término, que tomó relevancia en el siglo XX con Guénon y la escuela tradicionalista.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: la corriente que sostiene que las tradiciones espirituales del mundo comparten un núcleo universal. La filosofía perenne (philosophia perennis) es una corriente que sostiene que la recurrencia de temas comunes en las religiones del mundo revela verdades universales sobre la realidad, la humanidad, la ética y la conciencia. Tiene raíces en el neoplatonismo renacentista (Ficino, Pico della Mirandola) y el término lo acuñó Agostino Steuco (1497-1548), que lo usó en el título de su tratado De perenni philosophia (1540); Trallero lo atribuye a Leibniz, y la versión oficial no lo recoge así.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Filosofía perenne",
-      "url": "https://es.wikipedia.org/wiki/Filosof%C3%ADa_perenne",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia: Perennial philosophy (en)",
-      "url": "https://en.wikipedia.org/wiki/Perennial_philosophy",
-      "consultado": "2026-12-19"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "rene-guenon",
-     "nota": "Trallero la liga a la escuela tradicionalista de Guénon."
-    },
-    {
-     "id": "martin-lings",
-     "nota": "Citado entre los tradicionalistas."
-    },
-    {
-     "id": "astrologia-sacra",
-     "nota": "Marco desde el que Trallero entiende la astrología."
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "Raíces antiguas y renacentistas",
-     "cuando": "siglos III – XV",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "La filosofía perenne —en latín philosophia perennis—, llamada también perennialismo o sabiduría perenne, es una escuela de pensamiento en filosofía y espiritualidad que sostiene que la recurrencia de temas comunes en las religiones del mundo ilumina verdades universales sobre la naturaleza de la realidad, la humanidad, la ética y la conciencia. La noción supone un conjunto universal de verdades y valores comunes a todos los pueblos y culturas; unos perennialistas insisten en los temas comunes de la experiencia religiosa y las tradiciones místicas, y otros en una única verdad u origen metafísico del que derivan todos los conocimientos y doctrinas esotéricas y exotéricas."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "El perennialismo se origina en la fusión del neoplatonismo con el cristianismo. El neoplatonismo nació en el siglo III, fundado por Plotino, y describía la derivación de toda la realidad de un único principio, «el Uno»; pensadores medievales musulmanes, cristianos y judíos lo integraron en sus obras. En el Renacimiento, Marsilio Ficino (1433–1499) quiso integrar el hermetismo con el pensamiento griego y cristiano y distinguió una prisca theologia o antigua teología presente en todas las épocas; su discípulo Giovanni Pico della Mirandola (1463–1494) sostuvo que la verdad podía encontrarse en muchas tradiciones, no solo en dos, y propuso la armonía entre Platón y Aristóteles, viendo atisbos de la prisca theologia en Averroes, el Corán, la cábala y otras fuentes. La Wikipedia inglesa añade la huella antigua de Filón de Alejandría, que intentó reconciliar el racionalismo griego con la Torá."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Una lectura describe la filosofía perenne como la esfera universal y atemporal presente en el núcleo de toda tradición espiritual, con capas exotéricas por encima. Los artículos consultados recogen, en efecto, la distinción perennialista entre una dimensión exotérica, doctrinal y cultural, y otra esotérica o mística, común por debajo de las diferencias."
-      }
-     ]
-    },
-    {
-     "titulo": "Steuco acuña el término",
-     "cuando": "1540 – 1687",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El término philosophia perennis lo acuñó Agostino Steuco (1497–1548), que lo usó para titular su tratado De perenni philosophia libri X, publicado en 1540. La expresión aparece solo dos veces en la obra, el intento más sostenido de síntesis y armonía filosófica de su tiempo. Steuco afirma que hay «un solo principio de todas las cosas, del que siempre ha habido un mismo conocimiento entre todos los pueblos»; prefiere Platón a Aristóteles, considera la filosofía en armonía con la religión y encaminada al conocimiento de Dios, y sostiene que la verdad procede de una única fuente más antigua que los griegos. Lo influyen Iamblichus y Hermes Trismegisto. La Wikipedia española dice que la filosofía escolástica es vista como la cumbre de la sabiduría cristiana a la que todas las demás corrientes apuntan."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "El tratado fue apreciado por algunos eruditos durante los dos siglos siguientes, pero en conjunto no fue muy influyente y quedó casi olvidado hasta que Otto Willmann lo redescubrió a finales del siglo XIX; no fue incluido en el Índice, aunque sí su Cosmopoeia. Sus mejores acogidas fueron sobre todo protestantes e inglesas. Gottfried Leibniz recogió más tarde el término: conocía la obra de Steuco al menos desde 1687, su filosofía de la armonía tenía afinidad con esas ideas y fue el primer filósofo que se refirió a la filosofía perenne sin mencionar al italiano; la Wikipedia española dice que la usó para designar la filosofía común y eterna que subyace tras todas las religiones y en particular tras las corrientes místicas."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien atribuye a Leibniz uno de los primeros usos del término. La Wikipedia inglesa lo sitúa más bien como continuador del acuñado por Steuco en 1540 y solo le reconoce el haber sido el primero en referirse a la filosofía perenne sin nombrar a Steuco; la ficha oficial atribuye a Steuco la acuñación."
-      }
-     ]
-    },
-    {
-     "titulo": "Del universalismo del siglo XIX a Huxley",
-     "cuando": "siglo XIX – 1945",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En los siglos XIX y XX el perennialismo integró religiones orientales y universalismo, la idea de que todas las religiones, bajo aparentes diferencias, apuntan a una misma verdad. A principios del siglo XIX los trascendentalistas, con Ralph Waldo Emerson entre sus figuras, propagaron una verdad metafísica y el universalismo; influyeron en los unitarios, que predicaron entre las élites indias. Hacia el final del siglo, la Sociedad Teosófica, con Helena Blavatsky y Annie Besant, popularizó el universalismo en Occidente y sus colonias bajo los nombres de «religión de la sabiduría» o «sabiduría antigua». Reformadores hindúes como Ram Mohan Roy, fundador del Brahmo Samaj, Ramakrishna y Swami Vivekananda, que viajó a Estados Unidos en la década de 1890 y fundó allí la Sociedad Vedanta, se apoyaron en el Advaita Vedanta y contribuyeron a difundir esa visión."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "En el siglo XX el término lo popularizó Aldous Huxley con su libro The Perennial Philosophy (1945), influido por el neovédanta de Vivekananda y el universalismo. Huxley define la filosofía perenne como la metafísica que reconoce una Realidad divina sustancial al mundo, a la vida y a las mentes; la psicología que halla en el alma algo similar, o incluso idéntico, a esa Realidad divina; y la ética que pone el fin último del hombre en el conocimiento de la Base inmanente y trascendente de todo ser, inmemorial y universal. Ve sus rudimentos en el saber tradicional de pueblos primitivos de todas las regiones y, en su forma plenamente desarrollada, en cada una de las grandes religiones. Para Huxley la filosofía perenne se resume en la fórmula sánscrita tat tvam asi («eso eres tú») y en la experiencia mística de lo divino más que en la metafísica; exige condiciones como ser amante, puro de corazón y pobre de espíritu, que muy pocos alcanzan."
-      }
-     ]
-    },
-    {
-     "titulo": "Tradicionalismo, Nueva Era y críticas",
-     "cuando": "siglo XX – hoy",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En el siglo XX surgió, frente al perennialismo universalista, la escuela tradicionalista antimoderna, inspirada en el Advaita Vedanta, el sufismo y obras críticas con la modernidad como La crisis del mundo moderno de René Guénon. Sus primeros exponentes fueron Guénon, Ananda Coomaraswamy y Frithjof Schuon. La Wikipedia española dice que la existencia de una filosofía perenne es el principio fundamental del tradicionalismo, formalizado en los escritos de Guénon, y cita también a Titus Burckhardt, Martin Lings, Seyyed Hossein Nasr, Huston Smith o, en España, Antonio Medrano. El tradicionalismo subraya una fuente metafísica unitaria de las grandes religiones en sus formas «ortodoxas» y rechaza el sincretismo, el cientificismo y el secularismo; entiende la philosophia perennis como una visión contraria a la ciencia moderna secular. Huston Smith señala que la visión tradicionalista no se basa en experiencias místicas, sino en intuiciones metafísicas. La idea influyó también en el movimiento de la Nueva Era y en la teoría integral de Ken Wilber."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Perennialistas y críticos discrepan. La Wikipedia inglesa recoge críticas académicas: que el perennialismo hace afirmaciones ontológicas sobre lo divino y poderes sobrenaturales no verificables y adopta una mirada ahistórica que exagera semejanzas y minimiza diferencias; Craig Martin añade que sus afirmaciones empíricas son infalsificables. Críticas religiosas desde el cristianismo, el islam y el hinduismo reprochan que posponga la revelación y los textos sagrados o reinterprete a figuras históricas para confirmar sus tesis, y Gary Stogsdill ve consecuencias sociales negativas en su individualismo. Algunos pensadores tradicionalistas han sido criticados por su influencia en la extrema derecha: Julius Evola militó en el fascismo italiano y es invocado en la alt-right. La Wikipedia inglesa también recuerda el debate académico sobre si la experiencia mística tiene un núcleo común: William James, W. T. Stace, Huston Smith o Robert Forman lo defienden, y otros, como Richard King, objetan que ese enfoque privatiza la mística y desatiende la justicia social."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Una lectura afirma que el término tomó relevancia en el siglo XX con Guénon y la escuela tradicionalista. Los artículos leídos confirman ese lugar del tradicionalismo, aunque añaden que la popularización del término se debió sobre todo a Huxley y su libro de 1945."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "No hay una definición universalmente acordada de «filosofía perenne»: sus defensores difieren sobre si puede definirse y cómo, y unos subrayan la participación mística en una verdad inefable mientras otros buscan una metafísica más elaborada. Queda abierto si las semejanzas entre tradiciones prueban de verdad su origen común o apuntan a verdades universales; los críticos señalan que las afirmaciones ontológicas del perennialismo no pueden verificarse en la práctica y que el enfoque ahistórico exagera las coincidencias. Tampoco consta una lista cerrada de autores o de corrientes que deban incluirse bajo el rótulo."
-      }
-     ]
-    }
-   ],
-   "vista": "ciencia"
-  },
-  {
    "id": "filosofia-presocratica",
    "tipo": "saber",
    "titulo": "La filosofía presocrática",
@@ -226934,142 +225368,6 @@ window.CRONO = {
    ],
    "estado": "aprobado",
    "vista": "ciencia"
-  },
-  {
-   "id": "hermetismo",
-   "tipo": "saber",
-   "titulo": "Hermetismo",
-   "carril": "religion",
-   "naturaleza": "ocultismo",
-   "temas": [
-    "ciencia-saber"
-   ],
-   "fecha": {
-    "desde": 100,
-    "hasta": 300,
-    "aprox": true,
-    "texto": "hacia 100-300 d. C. (Corpus Hermeticum)",
-    "fuente": "oficial"
-   },
-   "resumen": "Tradición filosófica y religiosa basada en los Hermética, textos atribuidos a Hermes Trismegisto, combinación helenística del dios griego Hermes y el egipcio Thot.",
-   "segun": [
-    {
-     "autor": "sergio-trallero",
-     "obra": "alquimia-de-la-astrologia-congreso-vigo",
-     "ubicacion": "l. 7",
-     "url": null,
-     "resumen": "Según Trallero, la astrología occidental viene del hermetismo, de Grecia y Egipto, y se transmitió por los árabes a la cristiandad medieval; hermetismo y alquimia serían términos casi equivalentes y Thoth-Hermes una función del logos divino.",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "El hermetismo es una tradición filosófica y religiosa basada en los textos pseudoepigráficos Hermética, atribuidos a Hermes Trismegisto («el tres veces grande»), combinación helenística del dios griego Hermes y el egipcio Thot. Los Hermética se escribieron a lo largo de muchos siglos (hacia 300 a. C.-1200 d. C.); el más famoso es el Corpus Hermeticum (hacia 100-300 d. C.). Sobre la palabra «alquimia», es.wikipedia da su origen en el árabe al-khīmiyā y recoge la hipótesis de que venga del copto kēme («Egipto», la «tierra negra»).",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Hermetismo",
-      "url": "https://es.wikipedia.org/wiki/Hermetismo",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia: Alquimia (etimología)",
-      "url": "https://es.wikipedia.org/wiki/Alquimia",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Wikipedia (en): Hermeticism",
-      "url": "https://en.wikipedia.org/wiki/Hermeticism",
-      "consultado": "2026-12-19"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "alquimia-y-astrologia-ciencias-hermanas",
-     "nota": "Su marco para unir ambas ciencias."
-    },
-    {
-     "id": "paracelso",
-     "nota": "Alquimista citado en la conferencia."
-    }
-   ],
-   "estado": "aprobado",
-   "detalle": [
-    {
-     "titulo": "Hermes Trismegisto: el dios triple",
-     "cuando": "siglo V a. C. – 30 a. C.",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Hermes Trismegisto es una figura legendaria, una combinación helenística del dios griego Hermes y el dios egipcio Thot. El sincretismo entre deidades egipcias y griegas es anterior a la conquista de Egipto por Alejandro Magno, en el siglo IV a. C.; Heródoto ya identificó a Hermes con Thot en el siglo V a. C. Hermes era psicopompo y ctónico, y en época helenística se le consideró también el logos demiúrgico, la razón creadora del universo; Thot era dios de la magia y del conocimiento, con dominio sobre la palabra escrita y hablada, y se le asociaba igualmente al logos creador.\n\nEl apelativo «Trismegisto» significa «tres veces grande». La Wikipedia española lo documenta en epítetos aplicados a Thot desde el siglo III a. C. y en la piedra Rosetta (197 a. C.). Tras la conquista romana de Egipto, en el 30 a. C., las clases sacerdotales perdieron prestigio bajo el control imperial; la religiosidad se trasladó al ámbito doméstico y los sacerdotes empezaron a presentarse como guardianes de un saber ancestral."
-      }
-     ]
-    },
-    {
-     "titulo": "Los Hermética y el Corpus Hermeticum",
-     "cuando": "c. 300 a. C. – siglo III d. C.",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El hermetismo es una tradición filosófica y religiosa basada en los Hermética, textos pseudoepigráficos atribuidos a Hermes Trismegisto. Se escribieron a lo largo de muchos siglos, entre c. 300 a. C. y 1200 d. C., y pueden diferir mucho en contenido y alcance. Los Hermética filosóficos se escribieron en Egipto hacia 100–300 d. C.; su obra más famosa es el Corpus Hermeticum, colección de diecisiete tratados herméticos en griego, a la que se asocia el Asclepio, conservado sobre todo en traducción latina. La Wikipedia española cita influencias platónicas, pitagóricas y estoicas y la posibilidad de que sus redactores fueran sacerdotes egipcios helenizados.\n\nLa mayoría de los tratados son diálogos en los que Hermes u otras figuras, como Asclepio o Isis, instruyen a un discípulo. Su doctrina no es uniforme, pero suele girar en torno a Dios, el cosmos y el hombre, con la búsqueda de la unión con Dios mediante la gnosis. El ser humano es presentado como microcosmos; el nous o inteligencia divina ocupa un lugar central, y el tratado XIII describe la regeneración o segundo nacimiento. La clasificación moderna distingue entre hermetismo filosófico y técnico (astrología, magia y alquimia), aunque algunos textos mezclan ambos."
-      }
-     ]
-    },
-    {
-     "titulo": "Astrología, alquimia y magia: el hermetismo técnico",
-     "cuando": "siglos I – V d. C.",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Entre los Hermética técnicos ocupa un lugar la astrología: según la idea de simpatía, lo celestial influye en lo terrenal y el ser humano es un microcosmos; el astrólogo podía adivinar y ofrecer remedios de medicina astral. La Wikipedia española recoge manuales herméticos de astrología ya entre los siglos II y I a. C., y cita a Galeno, en el siglo I d. C., que alude a un tratado hermético de astrología botánica, y a Clemente de Alejandría, hacia el 200, que menciona cuatro libros de Hermes sobre astrología.\n\nLa alquimia se centró en transmutar metales, fabricar piedras preciosas y buscar la panacea o la piedra filosofal, y también fue leída como transformación espiritual. Los egipcios practicaban la tintura de metales desde el Imperio Nuevo; la alquimia occidental se relaciona con el hermetismo desde sus raíces en Hermes Trismegisto, y de ahí le viene el nombre de «arte hermético». Los Papiros Mágicos Griegos, de los siglos II a V d. C., contienen conjuros con Hermes, Thot, Tat o Isis."
-      }
-     ]
-    },
-    {
-     "titulo": "La Tabla de Esmeralda y el paso por el mundo árabe",
-     "cuando": "fines del siglo VIII – siglo XII",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "La Tabla de Esmeralda, texto breve atribuido a Hermes Trismegisto, aparece por primera vez en fuentes árabes altomedievales; la más antigua data de finales del siglo VIII o principios del IX. Se tradujo al latín varias veces en los siglos XII y XIII y llegó a ser base de la alquimia occidental. Su sentencia «lo que está arriba es como lo que está abajo» resume la relación macrocosmos-microcosmos. La Wikipedia inglesa explica que el texto alquímico se valoró entre alquimistas islámicos y europeos, y la española añade que buena parte de los primeros escritos alquímicos que sobreviven lo hacen como traducciones islámicas y que en el mundo islámico se desarrolló la alquimia con figuras como al-Razi y Jabir ibn Hayyan.\n\nDesde el siglo XII el hermetismo europeo cobró popularidad con el redescubrimiento del Asclepio, la Tabla de Esmeralda y el Libro de Picatrix. La alquimia pasó a la Europa medieval a través del conocimiento islámico."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sostiene que la astrología occidental procede del hermetismo, de Grecia y Egipto, y que llegó a la cristiandad medieval por transmisión árabe. La misma lectura presenta hermetismo y alquimia como términos casi equivalentes y entiende a Thoth-Hermes como una función del logos divino. Esa equiparación choca con la versión oficial de la ficha, que recuerda que la práctica alquímica es anterior y más amplia que el hermetismo y que el origen de la astrología occidental es más complejo que una sola vía."
-      }
-     ]
-    },
-    {
-     "titulo": "El Renacimiento hermético",
-     "cuando": "1460 – siglo XVII",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "En 1460 un agente de Cosimo de' Medici llevó el Corpus Hermeticum a Pistoia. Su traducción por Marsilio Ficino (1433–1499) y Ludovico Lazzarelli (1447–1500) y la medicina de Paracelso (1494–1541), basada en los Hermética técnicos, dieron nueva vida al hermetismo. En esa época se le atribuía una sabiduría divina primitiva; de ahí la idea de una «teología antigua» o prisca theologia, sostenida por pensadores como Giovanni Pico della Mirandola (1463–1494) y Agostino Steuco (1497–1548). Hermes Trismegisto fue tenido por muchos cristianos —entre ellos Lactancio, Tomás de Aquino, Giordano Bruno, Marsilio Ficino, Campanella y Pico della Mirandola— por un sabio profeta pagano que habría previsto el cristianismo; antes, Agustín de Hipona y otros teólogos lo habían condenado por su secretismo y su sincretismo.\n\nEn la Inglaterra del siglo XVII se usó el término «hermético» y el hermetismo inspiró a rosacruces, masones y teósofos. La alquimia, llamada a menudo «arte hermético», se entendió también como regeneración espiritual."
-      }
-     ]
-    },
-    {
-     "titulo": "La antigüedad en disputa",
-     "cuando": "siglos III – XXI",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Ya Porfirio, en los siglos III–IV, dijo que los escritos herméticos no eran egipcios sino griegos. En 1614 Isaac Casaubon analizó su estilo griego y concluyó que los textos atribuidos a Hermes no eran de un antiguo sacerdote egipcio, sino de los siglos II–III d. C.; en 1678 Ralph Cudworth objetó que su acusación de falsedad solo valía para tres de los diecisiete tratados del Corpus y que la compilación podía recoger una tradición oral anterior.\n\nLa historiografía moderna ha vuelto una y otra vez sobre el origen. Richard Reitzenstein defendió en 1904 el origen egipcio; André-Jean Festugière, entre 1949 y 1954, el griego; Jean-Pierre Mahé, en 1982, otra vez el egipcio; y Garth Fowden, en 1986, un contacto cultural entre egipcios y griegos sin predominio claro. Por su parte, Flinders Petrie situó los textos en el siglo VI a. C. según la Wikipedia española, o entre el 200 y el 500 a. C. según la inglesa, y Erik Hornung sugirió en 2001 orígenes en el segundo milenio a. C.\n\nEn 1945 se hallaron textos herméticos cerca de Nag Hammadi, uno de ellos en copto. Gilles Quispel defendió que existió una suerte de sociedad secreta alejandrina anterior y posterior al cristianismo; Christian Bull responde que no hay pruebas internas ni externas de una logia hermética en Alejandría. Frances Yates publicó en 1964 la tesis de que el hermetismo renacentista fue decisivo en el nacimiento de la ciencia moderna; la Wikipedia inglesa señala que esa tesis ha sido hoy mayoritariamente rechazada, aunque se reconoce el papel de la alquimia en autores como van Helmont, Boyle o Newton."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "De dónde vienen exactamente los Hermética sigue sin resolverse: las hipótesis van del Egipto faraónico o persa al origen griego, egipcio o mixto, y los márgenes de datación son amplios. La visión de un hermetismo unitario oculta mucho de la variedad interna de los textos.\n\nEl paso árabe de textos herméticos y el vínculo con la alquimia constan, pero la práctica alquímica es anterior y más amplia que el hermetismo, así que no son lo mismo, y el origen de la astrología occidental es más complejo que una sola vía. Tampoco hay acuerdo sobre si hubo una comunidad o logia hermética en Alejandría: las fuentes no lo confirman."
-      }
-     ]
-    }
-   ],
-   "vista": "religion"
   },
   {
    "id": "hidrogeno-atomico",
@@ -230551,56 +228849,6 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
-   "id": "obra-al-negro-blanco-y-rojo",
-   "tipo": "saber",
-   "titulo": "Obra al negro, al blanco y al rojo (según Trallero)",
-   "carril": "ciencia-saber",
-   "naturaleza": "saber-ancestral",
-   "temas": [
-    "religion"
-   ],
-   "fecha": null,
-   "resumen": "Las tres fases de la Gran Obra alquímica, que Trallero asocia a Saturno (negro), la Luna (blanco) y el Sol (rojo).",
-   "segun": [
-    {
-     "autor": "sergio-trallero",
-     "obra": "alquimia-de-la-astrologia-congreso-vigo",
-     "ubicacion": "l. 37–49",
-     "url": null,
-     "resumen": "Según Trallero, la obra al negro es Saturno y la contracción y muerte al mundo profano; la obra al blanco es la Luna y la purificación del alma; la obra al rojo es el Sol, cuando desciende el espíritu (ave fénix, y en el tantra el fuego de la Kundalini).",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "piedra-filosofal",
-     "nota": "Meta de las tres fases."
-    },
-    {
-     "id": "siete-metales-y-siete-planetas",
-     "nota": "Planetas y metales de cada fase."
-    }
-   ],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "Qué es: las tres fases de la Gran Obra de la alquimia, la nigredo (negro), la albedo (blanco) y la rubedo (rojo), que Sergio Trallero asocia a Saturno, la Luna y el Sol. La nigredo es un concepto alquímico: la primera de tres fases, previa a la albedo y la rubedo, en la transmutación de la materia. Se asocia a la putrefacción y a la disolución de la materia prima para generar otra superior. Muchos alquimistas creían que, como primer paso hacia la piedra filosofal, todos los ingredientes debían purificarse y cocerse hasta formar una materia negra uniforme.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Nigredo",
-      "url": "https://es.wikipedia.org/wiki/Nigredo",
-      "consultado": "2026-11-22"
-     },
-     {
-      "titulo": "Wikipedia: Nigredo (en)",
-      "url": "https://en.wikipedia.org/wiki/Nigredo",
-      "consultado": "2026-11-22"
-     }
-    ]
-   },
-   "vista": "ciencia"
-  },
-  {
    "id": "odisea",
    "tipo": "saber",
    "titulo": "La Odisea (siglo VIII a. C.)",
@@ -231331,12 +229579,7 @@ window.CRONO = {
      }
     ]
    },
-   "conexiones": [
-    {
-     "id": "hermetismo",
-     "nota": "Tradición relacionada."
-    }
-   ],
+   "conexiones": [],
    "citas": [],
    "estado": "aprobado",
    "detalle": [
@@ -231404,51 +229647,6 @@ window.CRONO = {
      ]
     }
    ],
-   "vista": "ciencia"
-  },
-  {
-   "id": "piedra-filosofal",
-   "tipo": "saber",
-   "titulo": "Piedra filosofal",
-   "carril": "ciencia-saber",
-   "naturaleza": "saber-ancestral",
-   "temas": [
-    "religion"
-   ],
-   "fecha": null,
-   "resumen": "Sustancia alquímica legendaria; Trallero la entiende como el alma iluminada y, en la carta natal, la integración de Sol, Luna y Ascendente.",
-   "segun": [
-    {
-     "autor": "sergio-trallero",
-     "obra": "alquimia-de-la-astrologia-congreso-vigo",
-     "ubicacion": "l. 5 y 79–89",
-     "url": null,
-     "resumen": "Según Trallero, la piedra filosofal es el alma iluminada en estado áureo y, en la carta, el equilibrio entre Sol, Luna y Ascendente (espíritu, alma y cuerpo): su logro sería la «medicina universal».",
-     "contradice": []
-    }
-   ],
-   "oficial": {
-    "resumen": "Qué es: una sustancia legendaria de la alquimia a la que se atribuía el poder de convertir metales bajos en oro o plata; Sergio Trallero la entiende como el alma iluminada. La piedra filosofal es una sustancia alquímica legendaria a la que se atribuía el poder de convertir metales básicos como el plomo en oro o plata y, a veces, de dar un elixir de vida e inmortalidad. Fue durante siglos el objetivo más codiciado de la alquimia y símbolo de perfección e iluminación; su búsqueda se llamó Opus magnum, la «Gran Obra».",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Piedra filosofal",
-      "url": "https://es.wikipedia.org/wiki/Piedra_filosofal",
-      "consultado": "2026-11-22"
-     }
-    ]
-   },
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "alquimia-y-astrologia-ciencias-hermanas",
-     "nota": "Meta de la obra."
-    },
-    {
-     "id": "obra-al-negro-blanco-y-rojo",
-     "nota": "Las fases que llevan a ella."
-    }
-   ],
-   "estado": "aprobado",
    "vista": "ciencia"
   },
   {
@@ -234542,142 +232740,6 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
-   "id": "siete-metales-y-siete-planetas",
-   "tipo": "saber",
-   "titulo": "Siete metales y siete planetas (según Trallero)",
-   "carril": "ciencia-saber",
-   "naturaleza": "saber-ancestral",
-   "temas": [],
-   "fecha": null,
-   "resumen": "Correspondencia alquímica entre los siete planetas clásicos y siete metales (plomo-Saturno, estaño-Júpiter, hierro-Marte, oro-Sol, cobre-Venus, plata-Luna, mercurio); Trallero la usa como mapa de la obra interior.",
-   "segun": [
-    {
-     "autor": "sergio-trallero",
-     "obra": "alquimia-de-la-astrologia-congreso-vigo",
-     "ubicacion": "l. 1, 35, 49–63",
-     "url": null,
-     "resumen": "Según Trallero, los siete planetas y los siete metales son los mismos principios universales vistos desde el cielo y la tierra; el oro madura por el sol y los demás metales son «oro imperfecto». Lee los glifos planetarios como círculo, media luna y cruz, y ordena la obra menor lunar (plomo, estaño, plata) y la mayor solar (cobre, hierro, oro). Afirma que hubo alquimistas que lograron transmutar plomo en oro.",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "obra-al-negro-blanco-y-rojo",
-     "nota": "Las fases que recorren la serie."
-    },
-    {
-     "id": "alquimia-y-astrologia-ciencias-hermanas",
-     "nota": "Marco general."
-    }
-   ],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "Qué es: la correspondencia alquímica entre los siete planetas clásicos y siete metales, como el plomo con Saturno y el oro con el Sol. En los escritos alquímicos aparecen los siete planetas clásicos y los siete metales de la Antigüedad que se les correspondían, junto con los dioses romanos asociados a esos astros. El planeta clásico es un astro visible a simple vista que se mueve sobre el fondo de estrellas fijas: Sol, Luna, Venus, Júpiter, Mercurio, Marte y Saturno.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Alchemy (en)",
-      "url": "https://en.wikipedia.org/wiki/Alchemy",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Wikipedia: Classical planet (en)",
-      "url": "https://en.wikipedia.org/wiki/Classical_planet",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Wikipedia (en): Metals of antiquity",
-      "url": "https://en.wikipedia.org/wiki/Metals_of_antiquity",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Wikipedia (en): Planetary symbols",
-      "url": "https://en.wikipedia.org/wiki/Planetary_symbols",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "M. M. Pattison Muir: «Heroes of Science: Chemists» (capítulo «Alchemy and the Dawn of Chemistry»), archive.org",
-      "url": "https://archive.org/details/heroesofsciencec00muirrich",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Wikipedia (en): Nuclear transmutation",
-      "url": "https://en.wikipedia.org/wiki/Nuclear_transmutation",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Wikipedia (en): Synthesis of precious metals",
-      "url": "https://en.wikipedia.org/wiki/Synthesis_of_precious_metals",
-      "consultado": "2026-12-20"
-     }
-    ]
-   },
-   "detalle": [
-    {
-     "titulo": "Los siete astros errantes",
-     "cuando": "Antigüedad – siglo II",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Un planeta clásico es un objeto visible a simple vista que se desplaza por el cielo sobre el fondo de las estrellas fijas, como si fuera una estrella errante. A simple vista se ven siete: el Sol, la Luna, Venus, Júpiter, Mercurio, Marte y Saturno, ordenados de más brillante a más tenue. Los babilonios ya reconocían siete planetas. Astrónomos griegos como Gémino y Ptolomeo los registraron en la Antigüedad clásica y extendieron el término «planeta», que en griego significa «errante».\n\nLas horas planetarias relacionaban cada día con uno de esos astros y dieron origen a la semana de siete días de los romanos. Hoy, con la definición moderna de planeta, solo cinco de los siete clásicos siguen siendo planetas, junto con la Tierra, Urano y Neptuno."
-      }
-     ]
-    },
-    {
-     "titulo": "Los siete metales de la Antigüedad",
-     "cuando": "Prehistoria – siglo XVIII",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Los siete metales de la Antigüedad son los que el ser humano identificó y usó ya en la prehistoria en África, Europa y Asia: oro, plata, cobre, estaño, plomo, hierro y mercurio. El zinc, el arsénico y el antimonio también se conocían en la Antigüedad, pero no se reconocieron como metales distintos hasta más tarde. Los siete metales antiguos se reconocieron como elementos distintos en la nomenclatura química de 1787.\n\nEn la alquimia occidental, cada planeta clásico se asoció con uno de esos siete metales, de modo que el glifo del metal y el del planeta coinciden. Los alquimistas creían además que los demás metales eran variantes de esos siete: el zinc, por ejemplo, se llamó «estaño indio» o «plata simulada». El enlace entre alquimia y astrología era estrecho."
-      }
-     ]
-    },
-    {
-     "titulo": "La correspondencia entre cielos y metales",
-     "cuando": "Antigüedad tardía – siglo XVIII",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "La tabla de correspondencias más común, heredada de la Antigüedad, asigna el oro al Sol; la plata a la Luna; el hierro a Marte; el mercurio a Mercurio; el estaño a Júpiter; el cobre a Venus, y el plomo a Saturno. Las asociaciones se explicaban por las propiedades de cada metal: el brillo amarillo del oro con el Sol; el lustre blanco de la plata con la Luna; el uso del hierro en armas con Marte, dios de la guerra; el mercurio líquido y en movimiento continuo con el dios del comercio; la resistencia del estaño a la herrumbre con Júpiter, protector de Roma; el uso cosmético del cobre con Venus, diosa de la belleza, y la densidad del plomo con Saturno.\n\nEn los escritos alquímicos aparecen los siete planetas clásicos, los siete metales y los dioses romanos asociados a los astros. La alquimia occidental nace de la cosmovisión de la Antigüedad tardía, con elementos de neoplatonismo y cosmología griega. Entre sus objetivos estaban la crisopeya o transmutación de metales viles, como el plomo, en nobles, sobre todo oro; el elixir de inmortalidad; las panaceas y la perfección del cuerpo y del alma mediante la Gran Obra y la piedra filosofal."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "El artículo de Wikipedia sobre los símbolos planetarios no respalda que los glifos se formen todos con un círculo, una media luna y una cruz. El de Marte representa un escudo con una lanza; el de Júpiter procede de la letra griega zeta y el de Saturno de las iniciales de Cronos. El de Venus es un círculo con una cruz pequeña debajo, añadida tarde, y el de Mercurio procede de un caduceo al que se añadió una cruz después del siglo XI. El Sol se representa con un círculo con punto o rayo, y la Luna con un creciente. Las cruces de varios símbolos actuales datan de finales del siglo XV o principios del XVI."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "La clasificación lunar o solar de los metales tiene precedente histórico. Un manual de historia de la química de Pattison Muir explica que el oro se representaba con el círculo del Sol y la plata con el semicírculo de la Luna, que el cobre y el hierro se consideraban de la misma clase que el oro y el estaño y el plomo de la clase lunar, y que el mercurio era a la vez solar y lunar. La química moderna considera imposible transmutar plomo en oro por medios químicos; sí es posible por reacciones nucleares. La Wikipedia inglesa recoge que en 1980 se convirtieron unos miles de átomos de bismuto en oro y que en 2002 y 2004 se produjeron núcleos de oro en colisiones de iones de plomo en el CERN, en cantidades ínfimas y a un coste estimado de un billón de veces el precio del oro. No hay prueba de que un alquimista lo lograra."
-      }
-     ]
-    },
-    {
-     "titulo": "La tesis de los metales como principios universales",
-     "cuando": "Actualidad",
-     "partes": [
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sostiene que los siete planetas y los siete metales son los mismos principios universales vistos desde el cielo y desde la tierra. Según esta lectura, el oro madura por obra del Sol y los demás metales son «oro imperfecto»."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "La misma tesis lee los glifos planetarios como un círculo, una media luna y una cruz, y ordena la obra menor, lunar, con el plomo, el estaño y la plata, y la obra mayor, solar, con el cobre, el hierro y el oro. Afirma también que hubo alquimistas que lograron transmutar el plomo en oro."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "La correspondencia entre los siete planetas clásicos y los siete metales está documentada en la alquimia occidental. Que sean los mismos principios universales, o que el oro madure por el Sol, es una lectura simbólica que no se ha comprobado. Los glifos planetarios no son todos una combinación de círculo, media luna y cruz: tienen orígenes distintos, como la zeta de Júpiter, las iniciales de Cronos para Saturno o el escudo y la lanza de Marte. La clasificación de los metales en clases lunares y solares tiene precedente histórico, pero no se ha encontrado la distinción concreta entre una «obra menor, lunar» y una «obra mayor, solar» tal como la formula la tesis. Tampoco hay prueba de que algún alquimista transmutara plomo en oro; la ciencia moderna solo lo ha logrado con reacciones nucleares, en cantidades ínfimas."
-      }
-     ]
-    }
-   ],
-   "vista": "ciencia"
-  },
-  {
    "id": "sifilis-salvarsan-arsenico",
    "tipo": "saber",
    "titulo": "La sífilis, el Salvarsán y el arsénico (tesis de Román)",
@@ -235656,116 +233718,6 @@ window.CRONO = {
      "titulo": "Qué queda abierto",
      "nivel": "hipotesis",
      "texto": "Quién lo demostró primero y si se descubrió una o varias veces. Tampoco está claro si la demostración atribuida a Pitágoras es suya o de sus discípulos. Sobre la tablilla Plimpton 322, MacTutor la lee como relacionada con ternas pitagóricas, pero recoge que hay historiadores que lo niegan."
-    }
-   ],
-   "vista": "ciencia"
-  },
-  {
-   "id": "teoria-de-las-eras-astrologicas",
-   "tipo": "saber",
-   "titulo": "Teoría de las eras astrológicas (según Trallero)",
-   "carril": "ciencia-saber",
-   "naturaleza": "teoria-alternativa",
-   "temas": [
-    "religion"
-   ],
-   "fecha": {
-    "desde": 1790,
-    "aprox": true,
-    "margen": 10,
-    "fuente": "autor"
-   },
-   "fecha_autor": "siglo XVIII",
-   "resumen": "La idea de las eras zodiacales (Piscis, Acuario…), periodos asociados al desplazamiento de 30 grados del eje terrestre por la precesión de los equinoccios.",
-   "segun": [
-    {
-     "autor": "sergio-trallero",
-     "obra": "entrevista-sala-amigos-de-magna-ciencia",
-     "ubicacion": "min. 1:10:17–1:12:02",
-     "url": null,
-     "resumen": "Según Trallero, la teoría de las eras, basada en la precesión de los equinoccios, nace en el siglo XVIII en el progresismo ilustrado y en logias masónicas y no es tradicional; técnicamente seguimos en Piscis y faltarían unos 300 años para Acuario.",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "zodiaco-sideral-y-tropical",
-     "nota": "El desfase entre zodiacos produce las eras."
-    }
-   ],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "Qué es: la idea de las eras zodiacales (Piscis, Acuario…). La era astrológica, en astrología, es un periodo de tiempo correspondiente al desplazamiento de 30 grados de arco del eje terrestre por la precesión de los equinoccios. Equivale a un mes del año platónico o ciclo equinoccial: el periodo que tarda la precesión de la Tierra en dar una vuelta completa de 360°, aproximadamente 25.920 años.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Era astrológica",
-      "url": "https://es.wikipedia.org/wiki/Era_astrol%C3%B3gica",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Wikipedia (en): Astrological age",
-      "url": "https://en.wikipedia.org/wiki/Astrological_age",
-      "consultado": "2026-12-20"
-     }
-    ]
-   },
-   "detalle": [
-    {
-     "titulo": "La astronomía de fondo",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El eje de la Tierra cabecea y el punto del equinoccio de primavera retrocede sobre las estrellas, aproximadamente un grado cada 72 años: un signo en unos 2.150 años y la vuelta entera en unos 25.772. Se atribuye el descubrimiento a Hiparco, que no muestra conocer ninguna era astrológica."
-      }
-     ],
-     "cuando": "hacia 127 a. C."
-    },
-    {
-     "titulo": "La precesión antes de las eras",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Ptolomeo y los astrónomos medievales manejaron la precesión con ritmos equivocados. En el siglo XV Pico della Mirandola ya observaba que el equinoccio estaba en la constelación de Piscis, y Newton explicó la causa del movimiento."
-      }
-     ],
-     "cuando": "siglos II-XVII"
-    },
-    {
-     "titulo": "Cuándo nace la idea",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Las fuentes leídas sitúan el interés de los astrólogos por relacionar la historia con las eras a finales del siglo XIX, y el concepto, en las corrientes esotéricas y teosóficas de principios del XX, con Rudolf Steiner y Paul Le Cour entre los primeros en darle forma. La cultura popular lo difundió en los años sesenta con la «era de Acuario»."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sostiene que la teoría no es tradicional, sino moderna: habría nacido en el siglo XVIII, en el progresismo ilustrado y en logias masónicas."
-      }
-     ],
-     "cuando": "siglos XVIII-XX"
-    },
-    {
-     "titulo": "En qué era estamos",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "No hay acuerdo: las fechas propuestas para el comienzo de Acuario difieren en siglos, entre ellas 2062, hacia 2150, 2595, 2658 o 3573. Autores de astrología reconocen que es una de las partes más difusas de su disciplina, y la influencia de las eras sobre la historia carece de fundamento científico."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "Según esta misma lectura, técnicamente seguimos en Piscis y faltarían unos 300 años para Acuario."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "Ninguna fuente leída hoy documenta el origen ilustrado o masónico en el siglo XVIII; las que hay apuntan más tarde. Haría falta rastrear los textos del XVIII."
-      }
-     ]
     }
    ],
    "vista": "ciencia"
@@ -237496,156 +235448,6 @@ window.CRONO = {
    "vista": "ciencia"
   },
   {
-   "id": "tria-prima-azufre-mercurio-sal",
-   "tipo": "saber",
-   "titulo": "Tria prima: azufre, mercurio y sal (según Trallero)",
-   "carril": "ciencia-saber",
-   "naturaleza": "saber-ancestral",
-   "temas": [
-    "religion"
-   ],
-   "fecha": {
-    "desde": 1530,
-    "aprox": true,
-    "margen": 10,
-    "texto": "hacia 1530 (Opus paramirum)",
-    "fuente": "oficial"
-   },
-   "resumen": "Los tres principios de la alquimia: azufre (espíritu), mercurio (alma) y sal (cuerpo); Trallero los correlaciona con Sol, Luna y Ascendente.",
-   "segun": [
-    {
-     "autor": "sergio-trallero",
-     "obra": "alquimia-de-la-astrologia-congreso-vigo",
-     "ubicacion": "l. 11–21",
-     "url": null,
-     "resumen": "Según Trallero, la alquimia se basa en azufre (espíritu, fuego, masculino), mercurio (alma, acuoso, femenino; el flujo temporal que hay que «fijar») y sal (cuerpo); dice que el ternario cobró importancia a partir de Paracelso y propone ligarlos a Sol, Luna y Ascendente.",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "paracelso",
-     "nota": "Trallero le atribuye la importancia del ternario."
-    },
-    {
-     "id": "alquimia-y-astrologia-ciencias-hermanas",
-     "nota": "Parte de su correlación."
-    }
-   ],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "Qué es: los tres principios de la alquimia de Paracelso, azufre, mercurio y sal, que Sergio Trallero asocia al Sol, la Luna y el Ascendente. Paracelso adoptó la idea de que los medicamentos se componen de tres principios, la tria prima: azufre (lo combustible), mercurio (lo fluido y cambiante) y sal (lo sólido y permanente). La primera mención del modelo está en el Opus paramirum, hacia 1530. Para él, en una madera que arde, lo que se quema es el azufre, el humo es el mercurio y la ceniza es la sal.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Paracelsus (en)",
-      "url": "https://en.wikipedia.org/wiki/Paracelsus",
-      "consultado": "2026-12-19"
-     },
-     {
-      "titulo": "Michaleas, Laios, Tsoucalas y Androutsos, «Theophrastus Bombastus Von Hohenheim (Paracelsus) (1493–1541)», Toxicology Reports (2021)",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7920879/",
-      "consultado": "2026-12-03"
-     },
-     {
-      "titulo": "Wikipedia (es): Paracelso",
-      "url": "https://es.wikipedia.org/wiki/Paracelso",
-      "consultado": "2026-12-19"
-     }
-    ]
-   },
-   "detalle": [
-    {
-     "titulo": "Paracelso, médico y alquimista del Renacimiento",
-     "cuando": "1493 – 1541",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Theophrastus Bombast von Hohenheim, conocido como Paracelso, nació el 10 de noviembre de 1493 en Einsiedeln, cerca del paso de Etzel, en el cantón suizo de Schwyz, y murió el 24 de septiembre de 1541 en Salzburgo. Fue médico, alquimista, teólogo laico y filósofo del Renacimiento alemán. Su padre, Wilhelm, químico y médico, lo educó en botánica, medicina, mineralogía, minería y filosofía natural; estudió después en Basilea y Viena y se doctoró en Ferrara hacia 1515 o 1516. La Wikipedia española lo recuerda como alquimista, médico y astrólogo suizo."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Entre 1517 y 1524 viajó por Europa como cirujano militar. En 1527 fue médico de la ciudad de Basilea y dio clase en alemán, no en latín; criticó a los médicos y boticarios de la ciudad y quemó públicamente obras de Galeno y Avicena. Dejó Basilea en 1528 y llevó vida itinerante. Completada su «Paragranum» hacia 1530, en 1531 dedicó a Joachim Vadian el «Opus Paramirum»; en 1536 publicó «Die große Wundarzney». Rechazó en gran parte las filosofías de Aristóteles y Galeno y la teoría de los cuatro humores, aunque aceptó los cuatro elementos como base sobre la que construir."
-      }
-     ]
-    },
-    {
-     "titulo": "Su medicina: química, dosis y astros",
-     "cuando": "1526 – 1536",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Paracelso fue uno de los primeros profesores de medicina que reconocieron que el médico necesitaba química. Usó productos químicos y minerales para curar, practicó la terapia química y el urianálisis químico, y sostuvo que los órganos funcionaban alquímicamente, separando lo puro de lo impuro. Frente a los cuatro humores de Galeno, habló de tres —sal, azufre y mercurio— y definió la enfermedad como la separación de uno de ellos de los otros dos. Para atacar la sífilis empleó dosis medidas de mercurio; también se sirvió del azufre y del mercurio para combatir enfermedades."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Se le atribuyen el uso del láudano, el nombre del zinc («zincum», hacia 1526) y la máxima «sola dosis facit venenum»: solo la dosis hace al veneno. Sostuvo que sustancias venenosas en dosis grandes podían ser curativas en dosis pequeñas. Practicó la astrología y escribió secciones sobre talismanes astrológicos para curar; concibió el firmamento dentro del cuerpo humano («Astrum in corpore») y llamó a esa constelación individual «Ascendente» u horóscopo. En 1536 defendió en «Die große Wundarzney» limpiar las heridas en vez de aplicarles sustancias nocivas."
-      }
-     ]
-    },
-    {
-     "titulo": "La tria prima: azufre, mercurio y sal",
-     "cuando": "Hacia 1530",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Del estudio de los elementos, Paracelso tomó la idea de tres principios o «tria prima» para explicar la naturaleza de los medicamentos, que creía compuestos de ellos: el azufre, combustible; el mercurio, fluido y cambiante, y la sal, sólida y permanente. La primera mención del modelo mercurio-azufre-sal está en el «Opus Paramirum», fechado hacia 1530 (la biografía del artículo lo da por completado en 1531). Paracelso tomó la importancia de estos tres cuerpos de la alquimia medieval, donde ocupaban un lugar destacado."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "Lo demostraba quemando un trozo de madera: el fuego era obra del azufre, el humo era el mercurio y la ceniza que quedaba era la sal. Creía que los tres principios contenían los venenos que contribuyen a todas las enfermedades y que cada enfermedad tenía tres curas distintas según cuál de ellos estuviera afectado. También le servían para explicar la medicina porque cada propiedad existía en muchas formas físicas."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "La Wikipedia inglesa añade que la tria prima definía la identidad humana: la sal representaba el cuerpo; el mercurio, el espíritu (imaginación, juicio moral y facultades mentales superiores), y el azufre, el alma (emociones y deseos). El resumen de la ficha recoge otra correspondencia —azufre-espíritu, mercurio-alma y sal-cuerpo—, que es la que defiende la lectura recogida como tesis."
-      }
-     ]
-    },
-    {
-     "titulo": "Lectura simbólica y astrológica de la tria prima",
-     "cuando": "Hacia 1530 – actualidad",
-     "partes": [
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien presenta la alquimia como un sistema basado en tres principios: el azufre (espíritu, fuego, masculino), el mercurio (alma, acuoso, femenino, el flujo temporal que hay que «fijar») y la sal (cuerpo), y sostiene que ese ternario cobró importancia a partir de Paracelso. La versión oficial confirma que Paracelso adoptó la tria prima, pero describe el azufre como lo combustible, el mercurio como lo fluido y cambiante y la sal como lo sólido y permanente, sin asignarles esos géneros ni ese sentido astrológico. La Wikipedia inglesa invierte además las correspondencias anímicas: sal-cuerpo, mercurio-espíritu y azufre-alma."
-      },
-      {
-       "nivel": "tesis",
-       "texto": "La misma lectura propone ligar azufre, mercurio y sal con el Sol, la Luna y el Ascendente. Las fuentes leídas confirman que Paracelso fue astrólogo practicante y que dio al Ascendente un lugar central en su idea del «Astrum in corpore», pero no contienen esa correlación concreta con los tres principios; la ficha la recoge como propuesta de un autor, no como hecho."
-      }
-     ]
-    },
-    {
-     "titulo": "Después de Paracelso: ediciones, seguidores y críticas",
-     "cuando": "1541 – 1661",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Paracelso murió en Salzburgo en 1541 sin publicar buena parte de su obra. Sus manuscritos se perdieron, pero Johannes Huser editó en Basilea muchas de sus obras entre 1589 y 1591. Las reimpresiones se multiplicaron entre finales del siglo XVI y comienzos del XVII y el movimiento paracelsiano se extendió; una farmacopea del Real Colegio de Médicos de Londres de 1618 incluía remedios «paracelsianos». En el mismo periodo abundó la escritura pseudo-paracelsiana, hasta el punto de que los biógrafos no pueden separar tradición y leyenda. La Wikipedia española señala además que el personaje de Fausto, en la obra de Goethe de 1808, tiene influencia de Paracelso."
-      },
-      {
-       "nivel": "hecho",
-       "texto": "En 1661 Robert Boyle publicó «The Sceptical Chymist». En ese diálogo rechazó tanto los tres principios de Paracelso —sal, azufre y mercurio— como los cuatro elementos aristotélicos, y en general cualquier sistema con un número predeterminado de elementos; sus argumentos se dirigían sobre todo a la teoría paracelsiana por ser la que más se apoyaba en la experiencia."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "No se sabe con exactitud cuándo se redactó el «Opus Paramirum»: la ficha y un pasaje del artículo inglés datan la primera mención de la tria prima hacia 1530, mientras la biografía del mismo artículo dice que lo completó en 1531.\n\nTampoco está claro si la identificación de azufre, mercurio y sal con espíritu, alma y cuerpo fue la de Paracelso o una sistematización posterior: las fuentes leídas dan correspondencias distintas y aquí no se han consultado los textos originales."
-      },
-      {
-       "nivel": "hipotesis",
-       "texto": "No hay en las fuentes leídas ninguna prueba de que Paracelso asociara los tres principios con el Sol, la Luna y el Ascendente. La propuesta queda como lectura simbólica sin confirmar."
-      }
-     ]
-    }
-   ],
-   "vista": "ciencia"
-  },
-  {
    "id": "trinidad-espiritu-alma-cuerpo",
    "tipo": "saber",
    "titulo": "Espíritu, alma y cuerpo: la enfermedad como somatización del alma",
@@ -239136,110 +236938,6 @@ window.CRONO = {
      }
     ]
    },
-   "vista": "ciencia"
-  },
-  {
-   "id": "zodiaco-sideral-y-tropical",
-   "tipo": "saber",
-   "titulo": "Zodiaco sideral y tropical (según Trallero)",
-   "carril": "ciencia-saber",
-   "naturaleza": "saber-ancestral",
-   "temas": [],
-   "fecha": null,
-   "resumen": "La diferencia entre el zodiaco sideral, fijado a las estrellas, y el tropical, fijado a las estaciones; Sergio Trallero sostiene que la astrología original era sideral. El zodiaco o zodíaco es una región del cielo en forma de cinturón o banda de la esfera celeste que se extiende aproximadamente 8° al norte y al sur de la eclíptica, que es la trayectoria aparente del Sol a través de la esfera celeste a lo largo del año.",
-   "segun": [
-    {
-     "autor": "sergio-trallero",
-     "obra": "entrevista-sala-amigos-de-magna-ciencia",
-     "ubicacion": "min. 32:48–36:21",
-     "url": null,
-     "resumen": "Según Trallero, en el origen todas las astrologías eran siderales (basadas en las constelaciones) y lunares; la tropical, basada en equinoccios y solsticios, es una abstracción geométrica que se desarrolla en Occidente y sobre todo en Grecia, ligada a una sociedad más individual y solar. Cree que ambos sistemas son válidos y que la tropical funciona bien para los occidentales.",
-     "contradice": []
-    }
-   ],
-   "citas": [],
-   "conexiones": [
-    {
-     "id": "astrologia-sacra",
-     "nota": "Parte de su visión de la astrología."
-    },
-    {
-     "id": "teoria-de-las-eras-astrologicas",
-     "nota": "El desfase entre ambos zodiacos produce las eras."
-    }
-   ],
-   "estado": "aprobado",
-   "oficial": {
-    "resumen": "Qué es: la diferencia entre el zodiaco sideral, fijado a las estrellas, y el tropical, fijado a las estaciones; Sergio Trallero sostiene que la astrología original era sideral. El zodiaco o zodíaco es una región del cielo en forma de cinturón o banda de la esfera celeste que se extiende aproximadamente 8° al norte y al sur de la eclíptica, que es la trayectoria aparente del Sol a través de la esfera celeste a lo largo del año. Los caminos orbitales de la Luna y los planetas principales están dentro del cinturón del zodíaco.",
-    "fuentes": [
-     {
-      "titulo": "Wikipedia: Zodiaco",
-      "url": "https://es.wikipedia.org/wiki/Zodiaco",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Wikipedia (en): Sidereal and tropical astrology",
-      "url": "https://en.wikipedia.org/wiki/Sidereal_and_tropical_astrology",
-      "consultado": "2026-12-20"
-     },
-     {
-      "titulo": "Wikipedia (en): Zodiac",
-      "url": "https://en.wikipedia.org/wiki/Zodiac",
-      "consultado": "2026-12-20"
-     }
-    ]
-   },
-   "detalle": [
-    {
-     "titulo": "El zodiaco como cinturón celeste",
-     "cuando": "Primer milenio a. C. – siglo XX",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El zodiaco o zodíaco es una región del cielo en forma de cinturón o banda de la esfera celeste que se extiende aproximadamente 8° al norte y al sur de la eclíptica, la trayectoria aparente del Sol a través de la esfera celeste a lo largo del año. Dentro de esa banda se encuentran los caminos orbitales de la Luna y de los planetas principales.\n\nEl zodiaco se divide a lo largo de la eclíptica en doce partes iguales llamadas signos, de 30° cada una, que se corresponden aproximadamente con las constelaciones de Aries, Tauro, Géminis, Cáncer, Leo, Virgo, Libra, Escorpio, Sagitario, Capricornio, Acuario y Piscis. El sistema y su medida angular de 360° se originaron en la astronomía babilónica durante el primer milenio antes de Cristo; hacia el final del siglo V a. C. los astrónomos babilónicos dividieron la eclíptica en doce signos iguales, según cálculos modernos entre el 409 y el 398 a. C. Los signos astrológicos no coinciden con las constelaciones astronómicas: hay trece constelaciones que tocan la eclíptica, con Ofiuco, y las fechas en que el Sol está en una constelación no son las del signo correspondiente.\n\nEl artículo de la Wikipedia en inglés añade que esa división babilónica de la eclíptica en doce signos iguales se hizo por analogía con doce meses esquemáticos de treinta días cada uno."
-      }
-     ]
-    },
-    {
-     "titulo": "De Babilonia a Grecia y a la astrología occidental",
-     "cuando": "Siglos IV a. C. – siglo II d. C.",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "El zodiaco babilónico pasó a la astronomía griega hacia el siglo II a. C. y también al zodiaco hindú. En época romana se usaba ya el zodiaco heredado de la astronomía helenística, y Ptolomeo describió su construcción en el «Almagesto» en el siglo II d. C. Su «Tetrabiblos» puso las bases de la tradición astrológica occidental. El zodiaco hindú emplea el sistema sideral, que se refiere a las estrellas fijas, mientras que el zodiaco tropical, de origen mesopotámico, se divide por las intersecciones de la eclíptica con el ecuador.\n\nDebido a la precesión de los equinoccios, el punto del equinoccio de marzo se ha desplazado de Aries a Piscis, y la época del año en que el Sol está en una constelación ha cambiado desde tiempos babilónicos."
-      }
-     ]
-    },
-    {
-     "titulo": "Sideral y tropical: dos formas de dividir la eclíptica",
-     "cuando": "Siglo XX – 2026",
-     "partes": [
-      {
-       "nivel": "hecho",
-       "texto": "Tanto la astrología sideral como la tropical dividen la eclíptica en doce signos de 30°, pero parten de referencias distintas. Los sistemas siderales calculan los signos según el cielo observable y tienen en cuenta el aparente movimiento retrógrado de las estrellas fijas, de aproximadamente 1° cada 72 años por la precesión axial de la Tierra; mantienen la alineación entre signos y constelaciones mediante correcciones llamadas ayanamsas, como la de Lahiri, la más usada en la astrología hindú, o la de Fagan-Bradley en la sideral occidental.\n\nLos sistemas tropicales consideran que los 0° de Aries coinciden siempre con el equinoccio de marzo y definen los doce signos a partir de las estaciones, no del cielo observable, sin tener en cuenta la precesión. Ambos sistemas estuvieron alineados hace unos 2000 años y se han ido separando; hacia 2020, con la ayanamsa de Sri Yukteswar, los signos solares quedaban unos 23° por detrás de los tropicales. Así, quien nace entre el 12 de marzo y el 12 de abril sería de Piscis según ese cálculo sideral, mientras que en el tropical le correspondería Aries entre el 21 de marzo y el 19 de abril."
-      }
-     ]
-    },
-    {
-     "titulo": "La tesis: el origen sideral y lunar de la astrología",
-     "cuando": "Siglo XXI",
-     "partes": [
-      {
-       "nivel": "tesis",
-       "texto": "Hay quien sostiene que en su origen todas las astrologías eran siderales, basadas en las constelaciones, y lunares. La astrología tropical, basada en los equinoccios y los solsticios, sería una abstracción geométrica que se desarrolla en Occidente, sobre todo en Grecia, ligada a una sociedad más individual y solar. La misma tesis considera que ambos sistemas son válidos y que el tropical funciona bien para los occidentales."
-      }
-     ]
-    },
-    {
-     "titulo": "Lo que queda abierto",
-     "partes": [
-      {
-       "nivel": "hipotesis",
-       "texto": "Los artículos leídos hoy confirman que el zodiaco de doce signos procede de la astronomía babilónica, que el hindú es sideral y que el tropical se basa en los equinoccios y las estaciones, con una separación creciente por la precesión. Ninguno afirma que todas las astrologías primitivas fueran lunares y siderales, ni que la tropical sea una abstracción ligada a una sociedad solar e individual: son afirmaciones que no se han comprobado. Tampoco hay datos en lo consultado sobre la validez de uno u otro sistema ni sobre su mejor ajuste a los occidentales."
-      }
-     ]
-    }
-   ],
    "vista": "ciencia"
   }
  ],
@@ -243347,44 +241045,6 @@ window.CRONO = {
      "oposiciones": []
     }
    },
-   "congreso-iberico-astrologia-vigo-2016": {
-    "fecha": "2016-06-26",
-    "pos": {
-     "Sol": "5°Can",
-     "Mercurio": "22°Gem",
-     "Venus": "10°Can",
-     "Marte": "23°Esc",
-     "Júpiter": "16°Vir",
-     "Saturno": "11°Sag",
-     "Urano": "24°Ari",
-     "Neptuno": "11°Pis",
-     "Plutón": "16°Cap"
-    },
-    "aspectos": [
-     {
-      "a": "Júpiter",
-      "b": "Plutón",
-      "aspecto": "trígono",
-      "orbe": 0.0
-     },
-     {
-      "a": "Saturno",
-      "b": "Neptuno",
-      "aspecto": "cuadratura",
-      "orbe": 0.5
-     }
-    ],
-    "sin_pluton": false,
-    "luna": {
-     "pos": "18°Pis",
-     "oposiciones": [
-      {
-       "planeta": "Júpiter",
-       "orbe": 2.5
-      }
-     ]
-    }
-   },
    "congreso-wilhelmsbad": {
     "fecha": "1782-07-16",
     "pos": {
@@ -243427,39 +241087,6 @@ window.CRONO = {
     "sin_pluton": false,
     "luna": {
      "pos": "5°Lib",
-     "oposiciones": []
-    }
-   },
-   "conjuncion-jupiter-saturno-2020": {
-    "fecha": "2020-12-21",
-    "pos": {
-     "Sol": "0°Cap",
-     "Mercurio": "0°Cap",
-     "Venus": "7°Sag",
-     "Marte": "23°Ari",
-     "Júpiter": "0°Acu",
-     "Saturno": "0°Acu",
-     "Urano": "6°Tau",
-     "Neptuno": "18°Pis",
-     "Plutón": "23°Cap"
-    },
-    "aspectos": [
-     {
-      "a": "Marte",
-      "b": "Plutón",
-      "aspecto": "cuadratura",
-      "orbe": 0.7
-     },
-     {
-      "a": "Júpiter",
-      "b": "Saturno",
-      "aspecto": "conjunción",
-      "orbe": 0.0
-     }
-    ],
-    "sin_pluton": false,
-    "luna": {
-     "pos": "24°Pis",
      "oposiciones": []
     }
    },
@@ -252823,7 +250450,6 @@ window.CRONO = {
      "conferencia-de-bandung-1955",
      "conferencia-de-berlin-1884",
      "conferencia-de-la-haya-1899",
-     "conjuncion-jupiter-saturno-2020",
      "conquista-britanica-de-egipto-1882",
      "consejo-de-seguridad-estadounidense",
      "consejo-mundial-de-la-energia-1923",
@@ -253144,7 +250770,6 @@ window.CRONO = {
      "guerra-de-afganistan-2001",
      "movimiento-15-m-2011",
      "agenda-2030",
-     "congreso-iberico-astrologia-vigo-2016",
      "mocion-de-censura-2018",
      "visita-uss-enterprise-napoles-2018",
      "evento-201-2019",
