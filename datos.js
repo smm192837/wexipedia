@@ -47339,10 +47339,10 @@ window.CRONO = {
     "texto": "70 d.C.",
     "fuente": "oficial"
    },
-   "resumen": "Sitio y conquista de Jerusalén por el ejército romano de Tito en el año 70, con la destrucción del Templo, en la primera guerra judeo-romana.",
+   "resumen": "Sitio y conquista de Jerusalén por el ejército romano de Tito en el año 70, con la destrucción del Templo, en la primera guerra judeo-romana. De los templos queda en pie, entre otros restos, el Muro de las Lamentaciones: no es una pared del santuario, sino parte del muro que sostenía la enorme explanada sobre la que se alzaba.",
    "segun": [],
    "oficial": {
-    "resumen": "El sitio de Jerusalén del año 70 fue un acontecimiento decisivo en la primera guerra judeo-romana, que finalizó con la caída de Masada en el año 73. El ejército romano, dirigido por el futuro emperador Tito, con Tiberio Julio Alejandro como segundo al mando, sitió y conquistó Jerusalén, que había estado ocupada por sus defensores judíos desde el año 66. La ciudad y su importante templo fueron destruidos el mismo año de su conquista. La destrucción del Templo todavía se lamenta anualmente en la festividad judía de Tisha b'Av y aparece en el Arco de Tito, en Roma, donde se representa y celebra el saqueo de Jerusalén y del Templo. El hecho es importante también para la teología cristiana y lo relató en detalle Flavio Josefo.",
+    "resumen": "El sitio de Jerusalén del año 70 fue un acontecimiento decisivo en la primera guerra judeo-romana, que finalizó con la caída de Masada en el año 73. El ejército romano, dirigido por el futuro emperador Tito, con Tiberio Julio Alejandro como segundo al mando, sitió y conquistó Jerusalén, que había estado ocupada por sus defensores judíos desde el año 66. La ciudad y su importante templo fueron destruidos el mismo año de su conquista. La destrucción del Templo todavía se lamenta anualmente en la festividad judía de Tisha b'Av y aparece en el Arco de Tito, en Roma, donde se representa y celebra el saqueo de Jerusalén y del Templo. El hecho es importante también para la teología cristiana y lo relató en detalle Flavio Josefo. Lo que hoy queda a la vista ayuda a medir su tamaño. El Muro de las Lamentaciones, o Muro Occidental, no es una pared del santuario: es uno de los cuatro muros de contención levantados en el monte Moriá para ampliar la explanada de los templos, obra atribuida a Herodes hacia el 19 a.C. La sección que se ve en el barrio judío mide unos 60 metros, pero el muro completo alcanza 488, casi todo tapado por edificios. La explanada que sostienen esos muros ocupa unas 15 hectáreas, algo así como veinte campos de fútbol. Y eso era el basamento: el Templo estaba encima. También sobrevivieron en parte los muros este y sur.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Sitio de Jerusalén (70)",
@@ -47353,6 +47353,16 @@ window.CRONO = {
       "titulo": "EBSCO Research Starters, K. J. Udd, «Temple of Jerusalem» (2022)",
       "url": "https://www.ebsco.com/research-starters/history/temple-jerusalem/",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (es): Muro de las Lamentaciones",
+      "url": "https://es.wikipedia.org/wiki/Muro_de_las_Lamentaciones",
+      "consultado": "2026-12-22"
+     },
+     {
+      "titulo": "Wikipedia (es): Monte del Templo",
+      "url": "https://es.wikipedia.org/wiki/Monte_del_Templo",
+      "consultado": "2026-12-22"
      }
     ]
    },
@@ -47378,6 +47388,11 @@ window.CRONO = {
      "titulo": "Qué fue",
      "nivel": "hecho",
      "texto": "El final del Segundo Templo y de Jerusalén como centro del judaísmo sacrificial; a partir de ahí se impone el judaísmo rabínico y se consolida la diáspora."
+    },
+    {
+     "titulo": "Lo que queda: el Muro de las Lamentaciones",
+     "nivel": "hecho",
+     "texto": "Lo que hoy queda a la vista ayuda a medir su tamaño. El Muro de las Lamentaciones, o Muro Occidental, no es una pared del santuario: es uno de los cuatro muros de contención levantados en el monte Moriá para ampliar la explanada de los templos, obra atribuida a Herodes hacia el 19 a.C. La sección que se ve en el barrio judío mide unos 60 metros, pero el muro completo alcanza 488, casi todo tapado por edificios. La explanada que sostienen esos muros ocupa unas 15 hectáreas, algo así como veinte campos de fútbol. Y eso era el basamento: el Templo estaba encima. También sobrevivieron en parte los muros este y sur."
     },
     {
      "titulo": "El final",
@@ -122571,10 +122586,10 @@ window.CRONO = {
     "texto": "c. 515 a.C. – 70 d.C.",
     "fuente": "oficial"
    },
-   "resumen": "Templo reconstruido tras el exilio, reformado por Herodes el Grande y destruido por los romanos en el año 70.",
+   "resumen": "Templo reconstruido tras el exilio, reformado por Herodes el Grande y destruido por los romanos en el año 70. De los templos queda en pie, entre otros restos, el Muro de las Lamentaciones: no es una pared del santuario, sino parte del muro que sostenía la enorme explanada sobre la que se alzaba.",
    "segun": [],
    "oficial": {
-    "resumen": "El Segundo Templo fue el sagrado Templo de Jerusalén, erigido en el Monte del Templo entre c. 515 a.C. y c. 70 d.C. Dio nombre al periodo del Segundo Templo, fue símbolo fundamental de la identidad judía y base del judaísmo del Segundo Templo. Servía como principal lugar de culto, sacrificio ritual y reunión comunitaria, y atraía peregrinos para las tres fiestas de peregrinación: Pésaj, Shavuot y Sucot. Según la Biblia hebrea, sustituyó al Templo de Salomón, destruido por Babilonia en 586 a.C. Fue originalmente una estructura modesta construida por exiliados que volvían de Babilonia bajo el gobernador Zorobabel, nombrado por los aqueménidas; durante el reinado de Herodes I el Grande fue completamente reformado y ampliado. Los romanos lo destruyeron hacia el año 70 como represalia por una revuelta judía. Duró en total 585 años, del 516 a.C. al 70 d.C.",
+    "resumen": "El Segundo Templo fue el sagrado Templo de Jerusalén, erigido en el Monte del Templo entre c. 515 a.C. y c. 70 d.C. Dio nombre al periodo del Segundo Templo, fue símbolo fundamental de la identidad judía y base del judaísmo del Segundo Templo. Servía como principal lugar de culto, sacrificio ritual y reunión comunitaria, y atraía peregrinos para las tres fiestas de peregrinación: Pésaj, Shavuot y Sucot. Según la Biblia hebrea, sustituyó al Templo de Salomón, destruido por Babilonia en 586 a.C. Fue originalmente una estructura modesta construida por exiliados que volvían de Babilonia bajo el gobernador Zorobabel, nombrado por los aqueménidas; durante el reinado de Herodes I el Grande fue completamente reformado y ampliado. Los romanos lo destruyeron hacia el año 70 como represalia por una revuelta judía. Duró en total 585 años, del 516 a.C. al 70 d.C. Lo que hoy queda a la vista ayuda a medir su tamaño. El Muro de las Lamentaciones, o Muro Occidental, no es una pared del santuario: es uno de los cuatro muros de contención levantados en el monte Moriá para ampliar la explanada de los templos, obra atribuida a Herodes hacia el 19 a.C. La sección que se ve en el barrio judío mide unos 60 metros, pero el muro completo alcanza 488, casi todo tapado por edificios. La explanada que sostienen esos muros ocupa unas 15 hectáreas, algo así como veinte campos de fútbol. Y eso era el basamento: el Templo estaba encima. También sobrevivieron en parte los muros este y sur.",
     "fuentes": [
      {
       "titulo": "Wikipedia (es): Segundo Templo",
@@ -122585,6 +122600,16 @@ window.CRONO = {
       "titulo": "EBSCO Research Starters, J. R. Rosenbloom, «Jews Return from the Babylonian Captivity» (2022)",
       "url": "https://www.ebsco.com/research-starters/history/jews-return-babylonian-captivity/",
       "consultado": "2026-12-03"
+     },
+     {
+      "titulo": "Wikipedia (es): Muro de las Lamentaciones",
+      "url": "https://es.wikipedia.org/wiki/Muro_de_las_Lamentaciones",
+      "consultado": "2026-12-22"
+     },
+     {
+      "titulo": "Wikipedia (es): Monte del Templo",
+      "url": "https://es.wikipedia.org/wiki/Monte_del_Templo",
+      "consultado": "2026-12-22"
      }
     ]
    },
@@ -122610,6 +122635,11 @@ window.CRONO = {
      "titulo": "Qué fue",
      "nivel": "hecho",
      "texto": "El centro del judaísmo durante Medio Milenio: reconstruido por los repatriados, ampliado por Herodes y destruido por Tito. Su pérdida dio paso al judaísmo rabínico."
+    },
+    {
+     "titulo": "Lo que queda: el Muro de las Lamentaciones",
+     "nivel": "hecho",
+     "texto": "Lo que hoy queda a la vista ayuda a medir su tamaño. El Muro de las Lamentaciones, o Muro Occidental, no es una pared del santuario: es uno de los cuatro muros de contención levantados en el monte Moriá para ampliar la explanada de los templos, obra atribuida a Herodes hacia el 19 a.C. La sección que se ve en el barrio judío mide unos 60 metros, pero el muro completo alcanza 488, casi todo tapado por edificios. La explanada que sostienen esos muros ocupa unas 15 hectáreas, algo así como veinte campos de fútbol. Y eso era el basamento: el Templo estaba encima. También sobrevivieron en parte los muros este y sur."
     },
     {
      "titulo": "Del regreso a la destrucción",
